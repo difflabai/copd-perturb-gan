@@ -12,13 +12,23 @@ python scripts/primary.py
 python scripts/atlas.py
 python scripts/adams.py
 python scripts/bulk.py
-python scripts/train.py
-python scripts/duration.py --workers 6
-python scripts/holdout.py
-python scripts/duration_summary.py
+python scripts/train.py --pilot
+python scripts/conditional_checks.py
+python scripts/independent.py
+for arm in legacy native_fixed native_all; do
+    python scripts/duration.py --arm "$arm" --workers 6
+    python scripts/holdout.py --arm "$arm" --cohort atlas
+    python scripts/duration_summary.py --arm "$arm"
+done
+for arm in legacy native_fixed native_all; do
+    python scripts/holdout.py --arm "$arm" --cohort GSE171541
+done
+python scripts/compare_arms.py
 ```
 
-The acquisition manifest pins 13 public inputs by URL, byte count and SHA-256. `fetch.py --verify-only` checks the local copies. GEO sometimes republishes series matrices with revised metadata and HGNC updates its orthology table. A digest mismatch requires reviewing and versioning the new source before reusing these results. The four human cohorts and the mouse experiment retain their source terms. [Input manifest](data/sources.json)
+For a new fit after preparing the cohort, `python scripts/train.py --workers 6` prepares the folds and trains the corrected all-cell model with nested duration selection. The explicit pilot flag above reproduces the historical comparison.
+
+The acquisition manifest pins 17 public inputs by URL, byte count and SHA-256. `fetch.py --verify-only` checks the local copies. GEO sometimes republishes series matrices with revised metadata and HGNC updates its orthology table. A digest mismatch requires reviewing and versioning the new source before reusing these results. The five human cohorts and the mouse experiment retain their source terms. [Input manifest](data/sources.json)
 
 The next commands reproduce the drug predictions and figures. The Google model downloads to the Hugging Face cache at revision `6212145e0131d3744171739ea5232afc6aaa7c76`. Select a GPU with enough free memory. For a fresh prediction run use a clean checkout or supply a separate output directory with `--out`. A rerun verifies each existing batch's prompt digest and inference settings before reusing it. GPU libraries and quantization can affect sampled genes across hardware. The committed raw prefixes support exact rescoring without GPU access. [Official CellGemma model card](https://huggingface.co/google/cellgemma-e4b)
 
@@ -31,7 +41,7 @@ python scripts/figure.py
 python scripts/verify.py
 ```
 
-`scripts/compounds.py` can refresh chemical structures from PubChem. Review changes against the committed panel before rerunning inference. The three original 300-update runs per fold are under `models/at2/` with the training-only gene panels, principal-component loadings and scaling factors. The duration confirmation stores the selected and terminal weights under `models/duration/`. Each sample is an eight-dimensional cell-expression summary in that fold's standardized principal-component coordinates. The model supports COPD and smoking-exposed control conditions.
+`scripts/compounds.py` can refresh chemical structures from PubChem. Review changes against the committed panel before rerunning inference. The three original 300-update runs per fold are under `models/at2/` with the training-only gene panels, principal-component loadings and scaling factors. The original duration confirmation stores its selected and terminal weights under `models/duration/`. New fits and the sampling CLI default to explicit EMPF diagnosis conditioning and fresh donor-balanced cells (`native_all`). The comparison arm `native_fixed` uses the same diagnosis conditioning with the pilot minibatches. Both store selected and terminal weights under `models/conditional/`. Pass `--arm legacy` to replay the previous duration-selected model. Each sample is an eight-dimensional cell-expression summary in that fold's standardized principal-component coordinates. The model supports COPD and smoking-exposed control conditions.
 
 ```bash
 python scripts/sample.py --fold 0 --seed 11 --condition copd --count 32

@@ -1,5 +1,6 @@
 """Summarize the nested training curves and held-donor comparisons."""
 
+import argparse
 import json
 from pathlib import Path
 
@@ -8,13 +9,15 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import pandas as pd
-
-OUT = Path("results/duration")
+from train import ARMS, run_folder
 
 
 def main():
-    selection = json.loads((OUT / "selection.json").read_text())
-    inner = pd.concat(pd.read_csv(p) for p in sorted(OUT.glob("inner*-seed*.csv")))
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--arm", choices=ARMS, default="native_all")
+    out = Path("results") / run_folder(parser.parse_args().arm)
+    selection = json.loads((out / "selection.json").read_text())
+    inner = pd.concat(pd.read_csv(p) for p in sorted(out.glob("inner*-seed*.csv")))
     curves = (
         inner.groupby(["fold", "steps", "group", "seed"])
         .energy.mean()
@@ -26,7 +29,7 @@ def main():
     curves["selected"] = [
         selection["selected"][str(row.fold)] == row.steps for row in curves.itertuples()
     ]
-    curves.to_csv(OUT / "learning_curves.csv", index=False)
+    curves.to_csv(out / "learning_curves.csv", index=False)
     fig, ax = plt.subplots(figsize=(7.7, 4.3), layout="constrained")
     for (fold, group), color in zip(
         curves.groupby("fold"), ["#075D87", "#ad5828", "#607521"], strict=True
@@ -67,12 +70,12 @@ def main():
     ax.spines[["right", "top"]].set_visible(False)
     ax.grid(axis="y", color="#d9dfe3", lw=0.6)
     ax.legend(frameon=False, ncols=3)
-    fig.savefig(OUT / "learning_curves.png", dpi=160)
+    fig.savefig(out / "learning_curves.png", dpi=160)
     plt.close(fig)
 
-    internal = pd.read_csv(OUT / "outer_scores.csv")
-    baseline = pd.read_csv(OUT / "all_cells_baseline.csv")
-    external = pd.read_csv(OUT / "external_at2_scores.csv")
+    internal = pd.read_csv(out / "outer_scores.csv")
+    baseline = pd.read_csv(out / "all_cells_baseline.csv")
+    external = pd.read_csv(out / "external_at2_scores.csv")
     rows = []
 
     def add(dataset, model, scores, column="energy"):
@@ -99,7 +102,7 @@ def main():
     add("External atlas", "selected, matched", external, "particle_gan")
     add("External atlas", "empirical", external, "empirical")
     summary = pd.DataFrame(rows, columns=["cohort", "model", "fold", "mean_energy"])
-    summary.to_csv(OUT / "heldout_summary.csv", index=False)
+    summary.to_csv(out / "heldout_summary.csv", index=False)
     print(summary[summary.fold == "all"].to_string(index=False))
 
 

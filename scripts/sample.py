@@ -1,20 +1,24 @@
 """Sample standardized cell-expression PC coordinates from a retained AT2 network."""
 
 import argparse
+import json
 import sys
 from pathlib import Path
 
 import numpy as np
 import torch
-from train import SEEDS, create, set_condition
+from train import ARMS, SEEDS, create, run_folder, set_condition, unpack_checkpoint
 
 
 def sample(path, seed, count, draw_seed, group):
-    state = torch.load(path, map_location="cpu", weights_only=True)
+    arm, state = unpack_checkpoint(
+        torch.load(path, map_location="cpu", weights_only=True)
+    )
     trainer, nets = create(
         int(seed),
         total_steps=state["recipe"]["total_steps"],
         max_steps=state.get("max_steps"),
+        native_condition=arm != "legacy",
     )
     trainer.load_state_dict(state)
     set_condition(nets, group)
@@ -33,22 +37,25 @@ def main():
     parser.add_argument("--condition", choices=("copd", "control"), required=True)
     parser.add_argument("--count", type=int, default=32)
     parser.add_argument("--draw-seed", type=int, default=2026)
-    parser.add_argument(
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument(
         "--pilot", action="store_true", help="Use the original 300-update checkpoint"
     )
+    group.add_argument("--arm", choices=ARMS, default="native_all")
     args = parser.parse_args()
     if args.count < 1:
         parser.error("--count must be positive")
     if args.pilot:
         path = Path(f"models/at2/fold{args.fold}-seed{args.seed}.pt")
     else:
-        import json
-
-        selected = json.loads(Path("results/duration/selection.json").read_text())[
-            "selected"
-        ][str(args.fold)]
-        path = Path(
-            f"models/duration/outer{args.fold}-seed{args.seed}-step{selected}.pt"
+        folder = run_folder(args.arm)
+        selected = json.loads(
+            (Path("results") / folder / "selection.json").read_text()
+        )["selected"][str(args.fold)]
+        path = (
+            Path("models")
+            / folder
+            / f"outer{args.fold}-seed{args.seed}-step{selected}.pt"
         )
     output = sample(
         path, args.seed, args.count, args.draw_seed, int(args.condition == "copd")

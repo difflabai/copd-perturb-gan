@@ -4,6 +4,7 @@ Conditional networks follow Differential AI Lab's ALZ paper_watch/alztest/harnes
 (03897c5, MIT license in ALZ-LICENSE). These fits start with new weights.
 """
 
+import argparse
 from pathlib import Path
 
 import numpy as np
@@ -11,6 +12,7 @@ import pandas as pd
 import torch
 from atlas import PROCESSED
 from particlegan import GANTrainer, get_recipe
+from particlegan.empf import EMPFCriticPenalty
 from particlegan.init import deterministic_orthogonal_
 from scipy import sparse
 from scipy.spatial.distance import cdist, pdist
@@ -20,6 +22,13 @@ from torch import nn
 
 SEEDS = (11, 23, 37)
 STEPS = 300
+ARMS = ("legacy", "native_fixed", "native_all")
+
+
+def run_folder(arm):
+    if arm not in ARMS:
+        raise ValueError(f"Unknown training arm {arm}")
+    return Path("duration") if arm == "legacy" else Path("conditional") / arm
 
 
 class Conditioned(nn.Module):
@@ -34,8 +43,28 @@ class Conditioned(nn.Module):
         )
         self.register_buffer("condition", torch.zeros(2))
 
-    def forward(self, x):
-        return self.net(torch.cat([x, self.condition.expand(len(x), -1)], dim=1))
+    def labels_for(self, x):
+        return self.condition.argmax().expand(len(x))
+
+    def forward(self, x, labels=None):
+        context = (
+            self.condition.expand(len(x), -1)
+            if labels is None
+            else nn.functional.one_hot(labels, num_classes=2).to(x)
+        )
+        return self.net(torch.cat([x, context], dim=1))
+
+
+def add_diagnosis(critic, args):
+    # The scalar trainer calls D(x). The released EMPF hook inspects D's actual
+    # arguments to distinguish per-row diagnosis labels from continuous pairs.
+    if len(args) == 1:
+        return args[0], critic.labels_for(args[0])
+
+
+class DiagnosisPenalty(EMPFCriticPenalty):
+    def __call__(self, critic, real, fake):
+        return super().__call__(critic, real, fake, self.critic.labels_for(real))
 
 
 def set_condition(networks, label):
@@ -44,7 +73,7 @@ def set_condition(networks, label):
         net.condition[label] = 1.0
 
 
-def create(seed, total_steps=None, max_steps=None):
+def create(seed, total_steps=None, max_steps=None, *, native_condition=True):
     torch.manual_seed(seed)
     schedule = {} if total_steps is None else {"total_steps": total_steps}
     recipe = get_recipe(
@@ -52,6 +81,8 @@ def create(seed, total_steps=None, max_steps=None):
     )
     generator = Conditioned(16, 8)
     critic = Conditioned(8, 1)
+    if native_condition:
+        critic.register_forward_pre_hook(add_diagnosis)
     deterministic_orthogonal_(generator, seed=seed)
     deterministic_orthogonal_(critic, seed=seed + 1)
     prior = recipe.make_prior(sigma=0.025)
@@ -63,8 +94,22 @@ def create(seed, total_steps=None, max_steps=None):
         seed=seed,
         serial_backward=True,
         max_steps=max_steps,
+        penalty_options={"input_domain": "continuous"} if native_condition else None,
     )
+    if native_condition:
+        trainer.penalty = DiagnosisPenalty(
+            recipe, trainer.opt_d, **trainer.penalty_options
+        )
     return trainer, (generator, critic)
+
+
+def unpack_checkpoint(saved):
+    if "trainer" not in saved:
+        return "legacy", saved
+    arm = saved["copd_arm"]
+    if arm not in ("native_fixed", "native_all"):
+        raise ValueError(f"Unsupported conditional checkpoint {arm}")
+    return arm, saved["trainer"]
 
 
 def energy(x, y):
@@ -83,7 +128,7 @@ def project(cells, selections):
     return (coord / sd).astype(np.float32), panel, pca, sd
 
 
-def main():
+def prepare_folds(*, run_pilot):
     torch.set_num_threads(1)
     cells = sparse.load_npz(PROCESSED / "cells.npz")
     cells = cells.multiply(10000 / np.maximum(1, cells.sum(axis=1))).tocsr()
@@ -126,10 +171,12 @@ def main():
             training=training.to_numpy(dtype=str),
             selected_rows=chosen,
         )
+        if not run_pilot:
+            continue
         fit_labels = label.loc[cell_donor[chosen]].to_numpy()
         pool = [pc[chosen[fit_labels == k]] for k in (0, 1)]
         for seed in SEEDS:
-            trainer, networks = create(seed)
+            trainer, networks = create(seed, native_condition=False)
             fit_rng = np.random.default_rng(seed)
             labels = [0, 1]
             for step in range(STEPS):
@@ -179,6 +226,11 @@ def main():
                             }
                         )
             print(path, flush=True)
+    pd.DataFrame(splits, columns=["fold", "donor", "role"]).to_csv(
+        "results/generator_splits.csv", index=False
+    )
+    if not run_pilot:
+        return
     scores = pd.DataFrame(results)
     assert np.isfinite(scores.energy).all()
     scores.to_csv("results/generator_scores.csv", index=False)
@@ -189,10 +241,30 @@ def main():
         .mean()
     )
     summary.sort_values().to_csv("results/generator_summary.csv")
-    pd.DataFrame(splits, columns=["fold", "donor", "role"]).to_csv(
-        "results/generator_splits.csv", index=False
-    )
     print(summary)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument(
+        "--pilot",
+        action="store_true",
+        help="Reproduce the historical 300-update comparison",
+    )
+    group.add_argument(
+        "--arm",
+        choices=ARMS,
+        default="native_all",
+        help="Duration-selected training arm",
+    )
+    parser.add_argument("--workers", type=int, default=6)
+    args = parser.parse_args()
+    prepare_folds(run_pilot=args.pilot)
+    if not args.pilot:
+        from duration import run
+
+        run(args.arm, args.workers)
 
 
 if __name__ == "__main__":

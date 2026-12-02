@@ -11,7 +11,7 @@ from bulk import read
 from sample import sample
 from scipy import sparse
 from score import reversal, signed_prefix
-from train import SEEDS, energy
+from train import ARMS, SEEDS, energy, run_folder, unpack_checkpoint
 
 
 def fev1():
@@ -52,7 +52,6 @@ def generators():
     genes = pd.Index(pd.read_csv(PROCESSED / "genes.csv").gene)
     donors = pd.read_csv(PROCESSED / "cell_donors.csv").donor_id
     baseline = pd.read_csv("results/generator_scores.csv").query('arm=="particle_gan"')
-    duration = Path("results/duration/selection.json")
     for fold in range(3):
         with np.load(f"models/at2/fold{fold}-projection.npz") as p:
             panel = genes.get_indexer(p["genes"])
@@ -61,23 +60,35 @@ def generators():
             assert set(donors.iloc[p["selected_rows"]]) == set(p["training"])
             held = baseline[baseline.fold == fold]
             assert set(p["training"]).isdisjoint(held.donor)
-        tasks = [(300, False, held)]
-        if duration.exists():
-            extra = pd.read_csv("results/duration/outer_scores.csv")
-            for step, group in extra[
-                (extra.fold == fold)
-                & (extra.condition == "matched")
-                & (extra.selected | extra.terminal)
-            ].groupby("steps"):
-                tasks.append((step, True, group))
-        for step, extended, rows in tasks:
-            for (seed, group), block in rows.groupby(["seed", "group"]):
-                path = (
-                    Path(f"models/duration/outer{fold}-seed{seed}-step{step}.pt")
-                    if extended
-                    else Path(f"models/at2/fold{fold}-seed{seed}.pt")
+        tasks = [
+            (Path("models/at2") / f"fold{fold}-seed{{seed}}.pt", 300, held, "legacy")
+        ]
+        for arm in ARMS:
+            folder = run_folder(arm)
+            outer = pd.read_csv(Path("results") / folder / "outer_scores.csv")
+            matched = outer[
+                (outer.fold == fold)
+                & (outer.condition == "matched")
+                & (outer.selected | outer.terminal)
+            ]
+            for step, rows in matched.groupby("steps"):
+                tasks.append(
+                    (
+                        Path("models")
+                        / folder
+                        / f"outer{fold}-seed{{seed}}-step{step}.pt",
+                        step,
+                        rows,
+                        arm,
+                    )
                 )
-                assert torch.load(path, weights_only=True)["completed_steps"] == step
+        for template, step, rows, arm in tasks:
+            for (seed, group), block in rows.groupby(["seed", "group"]):
+                path = Path(str(template).format(seed=seed))
+                saved_arm, state = unpack_checkpoint(
+                    torch.load(path, weights_only=True)
+                )
+                assert arm == saved_arm and state["completed_steps"] == step
                 generated = sample(path, seed, 256, 1200 + seed, int(group))
                 for item in block.itertuples():
                     np.testing.assert_allclose(

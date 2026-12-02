@@ -1,5 +1,6 @@
 """Evaluate duration-selected models in the independent six-donor Emphysema Cell Atlas."""
 
+import argparse
 import json
 from pathlib import Path
 
@@ -11,7 +12,7 @@ from atlas import PROCESSED, RAW, column
 from sample import sample
 from scipy import sparse
 from scipy.spatial.distance import cdist, pdist
-from train import SEEDS, energy
+from train import ARMS, SEEDS, run_folder
 
 
 def normalize(cells):
@@ -20,11 +21,7 @@ def normalize(cells):
     return cells
 
 
-def main():
-    torch.set_num_threads(1)
-    selected = json.loads(Path("results/duration/selection.json").read_text())[
-        "selected"
-    ]
+def atlas_cells():
     with h5py.File(RAW / "atlas-at2.h5ad") as f:
         cells = f["raw/X"]
         counts = sparse.csr_matrix(
@@ -42,11 +39,34 @@ def main():
         external = normalize((counts[:, keep] @ merge).tocsr())
         donor = column(f, "obs/donor_id")
         status = column(f, "obs/disease") == "pulmonary emphysema"
+    return external, genes, donor, status
+
+
+def main():
+    torch.set_num_threads(1)
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--arm", choices=ARMS, default="native_all")
+    parser.add_argument("--cohort", choices=("atlas", "GSE171541"), default="atlas")
+    args = parser.parse_args()
+    folder = run_folder(args.arm)
+    metrics = Path("results") / folder
+    selected = json.loads((metrics / "selection.json").read_text())["selected"]
+    if args.cohort == "atlas":
+        external, genes, donor, status = atlas_cells()
+        output = metrics / "external_at2_scores.csv"
+    else:
+        external = normalize(sparse.load_npz(PROCESSED / "GSE171541_cells.npz"))
+        genes = pd.read_csv(PROCESSED / "GSE171541_genes.csv").gene
+        cells = pd.read_csv(PROCESSED / "GSE171541_cell_donors.csv")
+        donor = cells.donor.to_numpy()
+        status = cells.copd.to_numpy()
+        output = Path("results/conditional") / f"GSE171541_{args.arm}_scores.csv"
     before = normalize(sparse.load_npz(PROCESSED / "cells.npz"))
     source_genes = pd.Index(pd.read_csv(PROCESSED / "genes.csv").gene)
     train_donor = pd.read_csv(PROCESSED / "cell_donors.csv").donor_id.to_numpy()
     meta = pd.read_csv("results/cohort.csv").set_index("donor")
     y = meta.group.loc[train_donor].eq("COPD").to_numpy()
+    repeats = 8 if args.cohort == "GSE171541" else 1
     result = []
     for fold in range(3):
         with np.load(f"models/at2/fold{fold}-projection.npz") as p:
@@ -76,41 +96,49 @@ def main():
             w /= w.sum()
             self_distance = w @ cdist(x, x) @ w
             draws = {
-                s: sample(
-                    f"models/duration/outer{fold}-seed{s}-step{step}.pt",
+                (s, repeat): sample(
+                    Path("models") / folder / f"outer{fold}-seed{s}-step{step}.pt",
                     s,
                     256,
-                    1200 + s,
+                    1200 + s + repeat * 10000,
                     k,
                 )
                 for s in SEEDS
+                for repeat in range(repeats)
             }
             for d in np.unique(donor[status == k]):
                 observed = test_pc[donor == d]
+                observed_self = pdist(observed).mean()
                 empirical = (
                     2 * w @ cdist(x, observed).mean(axis=1)
                     - self_distance
-                    - pdist(observed).mean()
+                    - observed_self
                 )
-                for s, generated in draws.items():
+                for (s, repeat), generated in draws.items():
                     result.append(
                         {
                             "fold": fold,
                             "seed": s,
+                            "draw_repeat": repeat,
                             "donor": d,
                             "group": k,
                             "panel_genes_measured": int(found.sum()),
-                            "particle_gan": energy(generated, observed),
+                            "particle_gan": 2 * cdist(generated, observed).mean()
+                            - pdist(generated).mean()
+                            - observed_self,
                             "empirical": empirical,
                         }
                     )
     result = pd.DataFrame(result)
     assert (
-        len(result) == 3 * 3 * 6
+        len(result) == 3 * len(SEEDS) * len(np.unique(donor)) * repeats
         and np.isfinite(result[["empirical", "particle_gan"]]).all().all()
     )
-    result.to_csv("results/duration/external_at2_scores.csv", index=False)
-    print(result[["particle_gan", "empirical"]].mean())
+    if repeats > 1:
+        result.to_csv(output.with_stem(output.stem + "_draws"), index=False)
+    primary = result[result.draw_repeat == 0].drop(columns="draw_repeat")
+    primary.to_csv(output, index=False)
+    print(primary[["particle_gan", "empirical"]].mean())
 
 
 if __name__ == "__main__":
