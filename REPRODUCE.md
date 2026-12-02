@@ -28,7 +28,7 @@ python scripts/compare_arms.py
 
 For a new fit after preparing the cohort, `python scripts/train.py --workers 6` prepares the folds and trains the corrected all-cell model with nested duration selection. The explicit pilot flag above reproduces the historical comparison.
 
-The acquisition manifest pins 20 public inputs by URL, byte count and SHA-256. `fetch.py --verify-only` checks the local copies. GEO sometimes republishes series matrices with revised metadata and HGNC updates its orthology table. Drugs@FDA updates its archive regularly. A digest mismatch requires reviewing and versioning the new source before reusing these results. The five human cohorts and the mouse experiment retain their source terms. [Input manifest](data/sources.json)
+The acquisition manifest pins 23 public inputs by URL, byte count and SHA-256. `fetch.py --verify-only` checks the local copies. GEO sometimes republishes series matrices with revised metadata and HGNC updates its orthology table. Drugs@FDA updates its archive regularly. A digest mismatch requires reviewing and versioning the new source before reusing these results. The five human cohorts and the mouse experiment retain their source terms. [Input manifest](data/sources.json)
 
 The next commands reproduce the drug predictions and figures. The Google model downloads to the Hugging Face cache at revision `6212145e0131d3744171739ea5232afc6aaa7c76`. Select a GPU with enough free memory. For a fresh prediction run use a clean checkout or supply a separate output directory with `--out`. A rerun verifies each existing batch's prompt digest and inference settings before reusing it. GPU libraries and quantization can affect sampled genes across hardware. The committed raw prefixes support exact rescoring without GPU access. [Official CellGemma model card](https://huggingface.co/google/cellgemma-e4b)
 
@@ -61,3 +61,7 @@ python scripts/discovery_check.py
 ```
 
 The committed structures and raw Google model outputs allow replay of both scoring stages without contacting PubChem or running the GPU. Run the first and last commands above. The six compounds occupied each of the six batch positions once. [Discovery protocol](protocols/discovery.md) · [Pinned structures](data/discovery_compounds.csv) · [Decisions](results/discovery/decisions.csv)
+
+## Randomized budesonide airway check
+
+Run `python scripts/disarm.py` after preparing the two AT2 references, the committed discovery predictions and the three pinned DISARM and GENCODE files through `scripts/fetch.py`. The program matches pretreatment and post-treatment samples by participant, maps versioned identifiers against GENCODE v31 on GRCh37, and resamples participants within treatment arm. It writes individual changes, group differences, intervals and mapping coverage. [Frozen comparison](protocols/budesonide_trial.md) · [Group estimates](results/disarm/effects.csv)
