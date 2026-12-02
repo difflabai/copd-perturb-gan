@@ -36,6 +36,12 @@ def main():
     )
     parser.add_argument("--batch-size", default=4, type=int)
     parser.add_argument("--out", type=Path, default=Path("results/cellgemma"))
+    parser.add_argument("--panel", type=Path, default=Path("data/compounds.csv"))
+    parser.add_argument(
+        "--rotate-positions",
+        action="store_true",
+        help="Cycle compounds through the sampling slots across donors and seeds",
+    )
     args = parser.parse_args()
     snapshot = snapshot_download(
         MODEL,
@@ -57,7 +63,11 @@ def main():
         "data/processed/atlas_logcp10k.tsv.gz", sep="\t", index_col="gene"
     )
     atlas = atlas.loc[atlas.index.intersection(mean_shift.index)]
-    drugs = pd.read_csv("data/compounds.csv")
+    panel = pd.read_csv(args.panel)
+    if panel.empty or not panel.drug.is_unique or panel.smiles.isna().any():
+        raise ValueError(
+            "Expected a nonempty panel with unique drugs and complete structures"
+        )
     donors = (
         pd.read_csv("results/atlas_donors.csv")
         .query('disease == "pulmonary emphysema"')
@@ -76,10 +86,14 @@ def main():
     ).eval()
     args.out.mkdir(parents=True, exist_ok=True)
     eot = tok.convert_tokens_to_ids("<turn|>")
-    for donor in donors:
+    for donor_idx, donor in enumerate(donors):
         source = ranked(atlas[donor])
         mean = ranked((atlas[donor] + mean_shift.loc[atlas.index]).clip(lower=0))
-        for seed in (17, 43):
+        for seed_idx, seed in enumerate((17, 43)):
+            offset = (
+                (donor_idx * 2 + seed_idx) % len(panel) if args.rotate_positions else 0
+            )
+            drugs = pd.concat([panel.iloc[offset:], panel.iloc[:offset]])
             for start in range(0, len(drugs), args.batch_size):
                 batch = drugs.iloc[start : start + args.batch_size]
                 prompts = [
