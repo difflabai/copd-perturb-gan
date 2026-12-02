@@ -4,6 +4,8 @@
 
 The project asks whether a drug can preserve breathing capacity and daily function after long-term smoking, and eventually recover function already lost. This first study focuses on alveolar type II (AT2) cells, which maintain the lining of the air sacs. The available measurements are snapshots of human lung RNA, spirometry and a published mouse perturbation study. [Study design and amendments](protocols/pilot.md) · [Reproduction and model use](REPRODUCE.md)
 
+Correcting how ParticleGAN receives diagnosis and samples training cells improved its distribution estimates on both external cohorts. Donor-balanced resampling still scored better for every external COPD donor. The CellGemma screen used measured RNA from the outset. [ParticleGAN conditioning audit](#particlegan-conditioning-audit)
+
 ## Drug screen
 
 The primary contrast used **1,627 AT2 cells from 12 former smokers**, including eight donors with COPD and four without COPD. Each person received equal weight. All had quit smoking at least two months before surgery for lung cancer. The COPD group was older, with a median age of 72 years compared with 61.5 in controls. There were four eligible exposed controls, which limits adjustment for age, time since quitting, cumulative exposure, medications and other differences. The comparison describes RNA associated with COPD after smoking cessation. It cannot isolate damage caused by smoking or demonstrate what happens to a person over time. [Original study](https://doi.org/10.1165/rcmb.2021-0555OC) · [Donor inclusion](results/cohort.csv)
@@ -39,9 +41,9 @@ The next decision is whether any compound produces recovery after a measured def
 
 ## What the trained networks learned
 
-The COPD generator and critic were trained from scratch using ParticleGAN EMPF and whole-donor splits. They learn distributions of eight principal-component coordinates from a 256-gene panel fitted within each training fold. The 300-update pilot's average held-out energy distance was 0.851 versus 0.879 for same-group cell resampling, 0.893 for pooled resampling and 0.929 for a mean-shift baseline. Lower is better. The generator beat same-group resampling in six of nine fold/seed fits. [Donor-level scores](results/generator_scores.csv) · [Splits](results/generator_splits.csv)
+The original COPD generator and critic were trained from scratch using ParticleGAN EMPF and whole-donor splits. This implementation gave each network the diagnosis, while the native EMPF penalty received only the real and generated cell coordinates. They learn distributions of eight principal-component coordinates from a 256-gene panel fitted within each training fold. The 300-update pilot's average held-out energy distance was 0.851 versus 0.879 for same-group cell resampling, 0.893 for pooled resampling and 0.929 for a mean-shift baseline. Lower is better. The generator beat same-group resampling in six of nine fold/seed fits. [Donor-level scores](results/generator_scores.csv) · [Splits](results/generator_splits.csv)
 
-### How much training helped
+### Training duration in the original implementation
 
 All **18 confirmation fits ran for 20,000 updates apiece**. Within each of the three outer folds, three fits reserved additional donors for duration selection and three used all outer-training donors. We evaluated nine checkpoints per validation fit. The earliest checkpoints within 1% of the best validation energy were **300, 2,000 and 1,000 updates** for folds 1, 2 and 3 respectively. The validation minimum in each fold came before the final two checkpoints. [Frozen stopping rule](protocols/pilot.md#training-duration-confirmation) · [Validation scores](results/duration/learning_curves.csv)
 
@@ -50,6 +52,31 @@ All **18 confirmation fits ran for 20,000 updates apiece**. Within each of the t
 On the held-out primary donors, the selected models scored **0.841**. Continuing to 20,000 updates worsened the score to **0.882**. The stronger baseline, using every measured training cell and weighting donors equally, scored **0.847**. The selected models beat it in five of nine fold/seed comparisons. Swapping the COPD and control labels worsened the selected models' score to 1.099. These outer donors also appeared in the earlier pilot evaluation. [Held-out comparisons](results/duration/heldout_summary.csv)
 
 For a separate test, we took the selected generators to **six donors and 3,662 AT2 cells in the Emphysema Cell Atlas**. Each training panel had 255 of 256 genes measured there. The selected generators scored **1.622**, compared with **1.589** for the donor-balanced baseline. Averaged over fits, the baseline performed better for all three emphysema donors and the generator performed better for all three controls. The small advantage within the training study did not transfer to the independent disease group. Measured donor RNA supplies the references used in the drug screen. [External donor results](results/duration/external_at2_scores.csv) · [Retained model weights](models/duration)
+
+### ParticleGAN conditioning audit
+
+The original project adapted the small ALZ paper-watch harness. Both networks read a stored diagnosis label. ParticleGAN 0.10.0 decides whether to use its conditional regularizer from the arguments supplied to the penalty. Our wrapper omitted the label at that call. Its checkpoint retained 64 shared prototypes, and the running conditional-energy statistic stayed at its initial 0.5. The production ALZ comparison explicitly passed context to the penalty. This was an integration error in the COPD project. [Original ALZ harness](https://github.com/difflabai/alz-perturb-gan/blob/03897c5c65910ffccef242faf45793b4872ad3a6/paper_watch/alztest/harness.py) · [ALZ production comparison](https://github.com/difflabai/alz-perturb-gan/blob/274c88b46cb6fe022ff7517eb17e942191f8a412/analysis/empf_comparison_20261117/README.txt) · [Released EMPF implementation](https://github.com/HyperGAN/ParticleGAN/blob/952c3b62ba434f7da194067923351ff5748ef8dd/particlegan/_empf/penalty.py#L530-L555) · [Prespecified comparisons](protocols/conditional.md)
+
+The corrected implementation supplies a categorical diagnosis for each real and generated row. One arm used the same initialization and real batches as the original. The second also sampled fresh cells by drawing a training donor uniformly and then a cell uniformly within that donor. In the three outer folds, the frozen pools contained 304 of 1,362, 302 of 401 and 375 of 1,491 available training cells, respectively. All three arms used the compact 64-particle generator, eight PC coordinates, and the same training-only projection within each split. The production ALZ configuration uses 512 particles and donor-level expression profiles. The COPD experiment isolates conditioning and minibatch selection within its smaller architecture. [ALZ model configuration](https://github.com/difflabai/alz-perturb-gan/blob/274c88b46cb6fe022ff7517eb17e942191f8a412/configs/microglia_default.json)
+
+The diagnosis is a group label. These data contain no within-person treatment trajectory.
+
+The independent GSE171541 test used 3,007 author-annotated AT2 cells from two COPD donors and two controls, all recorded as smokers. The GEO count columns use barcodes, while the annotations use numeric cell indices. Using the manufacturer's original 96-position bead codebooks, we uniquely joined 65,978 of 66,610 labeled cells by donor and identifier. We excluded the 632 unmatched cells before applying eligibility. One donor contributed 2,600 cells and another contributed 76, so each donor was weighted equally within diagnosis. Duration and all three arms were fixed before scoring this cohort. [Source study](https://pubmed.ncbi.nlm.nih.gov/36539833/) · [Manufacturer's codebooks](https://bd-rhapsody-bioinfo-docs.genomics.bd.com/steps/steps_cell_label.html) · [Donor inclusion](results/conditional/GSE171541_donors.csv)
+
+All **36 new fits** reached 20,000 updates. The fixed-pool arm selected 300, 12,000 and 1,000 updates. For the all-cell arm, fold 2 met the late-improvement criterion. Its three validation fits and three outer-training fits continued to 40,000. The final validation-selected durations were **300, 16,000 and 1,000**. The retained outer checkpoints recorded one penalty evaluation per optimizer update, an active conditional-energy calculation and zero pooled prototypes in every corrected fit. [Checkpoint audit](results/conditional/checkpoint_audit.csv) · [All-cell learning curves](results/conditional/native_all/learning_curves.png)
+
+| Selected model or comparator | Held-out primary donors | Previously inspected atlas | New smoking-exposed cohort |
+| --- | ---: | ---: | ---: |
+| Original ParticleGAN | 0.8412 | 1.6220 | 3.1415 |
+| Explicit diagnosis, original cells | 0.8490 | 1.6107 | 3.0940 |
+| Explicit diagnosis, fresh draws from every training donor | **0.8232** | 1.5939 | 3.0603 |
+| Donor-balanced empirical baseline | 0.8474 | **1.5885** | **3.0517** |
+
+Scores are group-balanced energy distances. Lower is better within each cohort. Correcting the diagnosis path alone improved transfer to both external cohorts and slightly worsened the primary average. Giving the corrected model all training cells improved all three cohort averages relative to the original implementation. The all-cell model beat the baseline on all five external controls, while the baseline beat it on all five external COPD donors. In the new cohort, mean COPD energy was 2.387 for the corrected model and 2.258 for the baseline. [Comparisons](results/conditional/comparison.csv) · [Per-donor scores](results/conditional/donor_comparisons.csv)
+
+![Energy distance relative to the empirical baseline by cohort and diagnosis](results/conditional/generalization.png)
+
+Across eight paired draw seeds in the new cohort, the corrected all-cell model improved over the original in all eight. Its difference from the baseline ranged from −0.009 to +0.081 and averaged +0.013. It beat the baseline in three draws. With only four eligible people and opposing errors in cases and controls, empirical resampling remains the stronger comparator for the external COPD donors. Training and sampling now default to the corrected implementation. Ranking treatments requires measured perturbations and functional outcomes. [Draw sensitivity](results/conditional/draw_sensitivity.csv) · [Reproduce the comparison](REPRODUCE.md)
 
 ### Lung function
 
