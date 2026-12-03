@@ -85,3 +85,12 @@ python scripts/expanded_verify.py
 ```
 
 The broad run used the same frozen CellGemma checkpoint and NF4 linear layers as the pilot. To share GPU memory with other workloads, the inference script reads the pretrained per-layer embedding rows from host memory and performs the original scaling in bfloat16. Batches and seed schedules are recorded with the prompt hashes. For the published run, base batches of six ran on two GPUs using `--shards 2 --shard 0` and `--shards 2 --shard 1`. The six supplemental structures ran with `--only-additions --batch-limit 3`. Smaller batches or different GPU libraries can change stochastic outputs. All three scoring stages, the permutation diagnostic and input verification replay the committed raw outputs without regenerating model responses. The ParticleGAN comparison samples 2,048 profiles per diagnosis for each selected network. The FEV1 sensitivity applies a signed change of one tenth of a training standard deviation per overlapping gene to each held-out COPD profile. It reports local model sensitivity in a cross-sectional predictor.
+
+## Build the public research report
+
+The report is written in Markdown. The published HTML and figure are in `docs/`. From the repository root, run the following with Pandoc installed.
+
+```bash
+cp results/expanded/replication.png docs/replication.png
+pandoc --from=gfm --to=html5 --standalone --metadata lang=en --metadata pagetitle='Screening 355 marketed drugs for smoking-related COPD' --css=report.css docs/REPORT.md -o docs/index.html
+```
