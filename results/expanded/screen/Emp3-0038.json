@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 38,
+    "prompts_sha256": "43a9123e945eaa0c2a1c06ca28ece4114ff93273f64ea6c1218c96dc4bffac4b"
+  },
+  "predictions": [
+    {
+      "drug": "finasteride",
+      "text": "+TMSB10 -CXCL2 +HMGA1 -STEAP4 +PHLDA1 -ALCAM +PKM -CXCL1 +FTH1 -NKAIN3 +FTL -DYRK3 +GM2A -BHLHE41 +PLP2 -SEMA4A +KDELR1 -KLRC4-KLRK1 +SMIM26 -ARHGAP20 +CNIH4 -MMD +ZMIZ2 -GTF2F1 +PPIB -TRIM6 +RPS26 -ZNF576 +DPH2 -PON3 +RPL36A -ARRDC4 +RIPOR1 -KLRK1 +PXN -KLRC4 +CSNK1D -TMEM231 +BAZ2A -UNC13A",
+      "ended": false,
+      "seed": 172038,
+      "prompt_sha256": "5b7d97b11b90e965f5784c9fa749556a166b40837a76d31cf386aac352a681e5",
+      "batch_drugs": [
+        "finasteride",
+        "eptifibatide",
+        "olaparib",
+        "levomenthol",
+        "etravirine",
+        "minoxidil"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "eptifibatide",
+      "text": "+TMSB10 -CXCL2 +PLEC -SFTPA2 +SLC2A1 -MT-ND5 +ACTG1 -MT-CYB +ACTB -CXCL1 +AHNAK -MT-CO3 +HLA-B -MT-ND4 +NECTIN4 -MT2A +FTH1 -FOSB +QSOX1 -CXCL8 +PGK1 -RTN4 +P4HA1 -MT-ND1 +MYL6 -EPS8 +GPI -YBX3 +PKM -SLC7A11 +HLA-A -MT-ND4L +PFKFB4 -TMEM231 +LTB -AIM2 +SLC4A2 -ATF4 +PFKFB3 -ALCAM",
+      "ended": false,
+      "seed": 172038,
+      "prompt_sha256": "10c12b678a72a001f451b5c8c0d8af77b60d8076d039ac979241652993180070",
+      "batch_drugs": [
+        "finasteride",
+        "eptifibatide",
+        "olaparib",
+        "levomenthol",
+        "etravirine",
+        "minoxidil"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "olaparib",
+      "text": "+CSF2RA -MT-CYB +TMSB10 -RRAD +FTH1 -RTN4 +RFX1 -MT2A +PFKFB4 -MT-ND5 +PRKCZ -PRRC2C +PLEC -SRSF7 +TAC3 -ALCAM +EEF1A2 -PPP2CB +UBC -MT-ND1 +KDELR1 -ATF4 +VWA5B2 -BHLHE41 +NKAIN1 -ZNF576 +IGDCC4 -MED12L +RPL18A -SURF6 +SLC4A2 -TMEM231 +DVL3 -PCDHGA8 +C1ORF226 -COQ9 +RPS15A -ZNF576 +PIAS3 -ARHGAP20",
+      "ended": false,
+      "seed": 172038,
+      "prompt_sha256": "8ee80bda4c85da84d20b3abc63655c929fbc97c2230c0937cfd9e7ba88a18493",
+      "batch_drugs": [
+        "finasteride",
+        "eptifibatide",
+        "olaparib",
+        "levomenthol",
+        "etravirine",
+        "minoxidil"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "levomenthol",
+      "text": "+TMSB10 -SFTPA2 +PLEC -SFTPA1 +PRRC2A -CYP4B1 +CLIP2 -RTN4 +TMEM130 -MT2A +RNF187 -RGCC +PRR36 -NFKBIZ +MARCKSL1 -MAP4K3 +RFX1 -AIM2 +NKAIN1 -PRRC2C +CAMKK2 -TMEM231 +ISYNA1 -ATF4 +TCIRG1 -RND3 +CRTC1 -PELO +SLC4A2 -DHRS7B +DVL3 -DOCK3 +RPS15A -NKAIN3 +LRRC20 -SYT9 +IGDCC4 -SEMA4A +SMYD2 -PHF6",
+      "ended": false,
+      "seed": 172038,
+      "prompt_sha256": "61e05600b476ae38da4bc8b683845bd7f9d22bf2a5498230f40b5b0df9619032",
+      "batch_drugs": [
+        "finasteride",
+        "eptifibatide",
+        "olaparib",
+        "levomenthol",
+        "etravirine",
+        "minoxidil"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "etravirine",
+      "text": "+TMSB10 -ALCAM +FTH1 -FOSB +PLEC -MT2A +FN1 -PPP1R15A +ACTG1 -PRRC2C +CDH1 -MT-ND5 +PRKCZ -TFPI +PYGB -MIDN +C15ORF39 -RND3 +KDELR1 -DOCK3 +MYH14 -CCDC88A +LSR -MT-ND1 +LASP1 -SECISBP2L +PFKFB4 -SRSF10 +TGFBI -ETNK1 +EEF1A2 -SURF6 +IL32 -BHLHE41 +P4HA1 -PHF6 +SMYD2 -SEMA4A +CAST -SPRED3",
+      "ended": false,
+      "seed": 172038,
+      "prompt_sha256": "82fda2a843845e30b7237294da5cd6ff4469c3e2980909b0b05582d17f46833b",
+      "batch_drugs": [
+        "finasteride",
+        "eptifibatide",
+        "olaparib",
+        "levomenthol",
+        "etravirine",
+        "minoxidil"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "minoxidil",
+      "text": "+FTH1 -MT2A +TMSB10 -TMEM231 +TIMP1 -KLRC4-KLRK1 +PLEC -ARHGAP20 +PKM -TMEM231 +GPI -DYRK3 +CLIP2 -KLRK1 +LSR -SEMA4A +MED15 -DHRS7B +SOX4 -MED12L +PHLDA1 -UNC13A +PRR36 -MMD +PXN -DESI1 +VEGFA -ARHGDIA +SLC4A2 -DHRS7B +PLP2 -BHLHE41 +ITPA -ZNF576 +RPS25 -SYT9 +VEZF1 -TRIM54 +HPCAL4 -AIM2",
+      "ended": false,
+      "seed": 172038,
+      "prompt_sha256": "3b1c7f885db63879941185fa77b223389c3cae135abd6013c8f3fd2e97f3f4c8",
+      "batch_drugs": [
+        "finasteride",
+        "eptifibatide",
+        "olaparib",
+        "levomenthol",
+        "etravirine",
+        "minoxidil"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

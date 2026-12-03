@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 2,
+    "prompts_sha256": "6157f91a10988fd336b47fe163203e56824c938a90caaeeb71140df3a5dbed5f"
+  },
+  "predictions": [
+    {
+      "drug": "famotidine",
+      "text": "+FTH1 -MT-ND5 +TMSB10 -CXCL1 +TAC3 -PON3 +SOX4 -MMD +PLEC -ARHGAP20 +RASA4 -TMEM231 +C15ORF39 -KLRC4-KLRK1 +SLC4A2 -MTMR2 +FBRS -SEMA4A +RPS15A -BHLHE41 +ISYNA1 -COL24A1 +RPS25 -SURF6 +DVL3 -KLRC4 +STARD10 -DYRK3 +KDELR1 -ZNF576 +HPCAL4 -ZNF704 +NKAIN1 -MED12L +PER3 -UNC13A +PFKFB4 -KLRK1 +TCEAL8 -DPM2",
+      "ended": false,
+      "seed": 172002,
+      "prompt_sha256": "8751c55f2736c7a72e1bb5ffcbd2386024a9104b83b49ee0f0526c24760cd9fe",
+      "batch_drugs": [
+        "famotidine",
+        "levonorgestrel",
+        "tetracaine",
+        "silodosin",
+        "desoximetasone",
+        "penciclovir"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "levonorgestrel",
+      "text": "+TMSB10 -CXCL2 +ACTG1 -CYP4B1 +FTH1 -SEMA4A +ACTB -DYRK3 +PKM -DHRS7B +CSTB -KLRC4-KLRK1 +FTL -ZNF12 +MYL12A -BHLHE41 +HMGA1 -CCNT1 +AREG -TMEM231 +PXN -MMD +PLEC -MTMR2 +S100A16 -ZNF576 +KDELR1 -MRPS14 +SOX4 -SURF6 +PHLDA1 -KLRK1 +PLP2 -MORN2 +GPX4 -PLEKHM3 +SEC61G -LINS1 +UBE2L3 -KLRC4",
+      "ended": false,
+      "seed": 172002,
+      "prompt_sha256": "29a25028184fb06ef99aec4bc5cc006e6c0b447eaef682a102dfa3570dce9f30",
+      "batch_drugs": [
+        "famotidine",
+        "levonorgestrel",
+        "tetracaine",
+        "silodosin",
+        "desoximetasone",
+        "penciclovir"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tetracaine",
+      "text": "+FTH1 -CYP4B1 +TMSB10 -SDC4 +PLEC -SEMA4A +PSD3 -ARHGAP20 +S100A1 -KLRC4-KLRK1 +PRR36 -TMEM231 +CLIP2 -GUCY1A2 +RPS25 -KLRK1 +KDELR1 -PON3 +VEGFA -ZNF576 +LSR -MED12L +RPS15A -MMD +PGK1 -MOB3B +CIB1 -UNC13A +RPL18A -MTMR2 +RPL28 -ZNF704 +RPL32 -CCN1 +RPL37 -BCL3 +RPS27A -MRPS14 +RPL35A -FIGN",
+      "ended": false,
+      "seed": 172002,
+      "prompt_sha256": "9b98257a920448ffc40340997c9e9f7ece23470a6e710869b870e81b40f41089",
+      "batch_drugs": [
+        "famotidine",
+        "levonorgestrel",
+        "tetracaine",
+        "silodosin",
+        "desoximetasone",
+        "penciclovir"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "silodosin",
+      "text": "+TMSB10 -CXCL2 +PFKFB4 -MT-ND5 +RIPOR1 -CYP4B1 +PHLDA1 -DHRS7B +PLEC -BHLHE41 +C15ORF39 -DYRK3 +ERF -DHRS7B +CD276 -SEMA4A +ISYNA1 -SURF6 +INF2 -ZNF576 +LSR -UNC13A +HMGA1 -MAP9 +CTDSP2 -KLRC4 +SLC4A2 -MORN2 +BAZ2A -AIM2 +CLIP2 -TMEM231 +NKAIN1 -KLRC4-KLRK1 +GPI -TMEM116 +AGRN -ZNF576 +MEF2D -FZD7",
+      "ended": false,
+      "seed": 172002,
+      "prompt_sha256": "60afc7a44c9f62c62ca673641085f54799e60fe1bfa18b3009473dd7bbaf19e7",
+      "batch_drugs": [
+        "famotidine",
+        "levonorgestrel",
+        "tetracaine",
+        "silodosin",
+        "desoximetasone",
+        "penciclovir"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "desoximetasone",
+      "text": "+FN1 -CYP4B1 +TMSB10 -MT2A +FTH1 -TFPI +HLA-B -NFKBIZ +PLEC -ATF4 +KRT18 -MT-ND5 +IFI27 -RTN4 +IFITM3 -NKAIN3 +ACTG1 -RND3 +IFITM1 -PON3 +ACTB -ETNK1 +HLA-A -DYRK3 +ISG15 -CTTNBP2NL +IFI6 -PHF6 +IL27RA -KIF5B +EPS8L2 -H1-10 +C15ORF48 -HSPH1 +STAT1 -HMGCS1 +IFI44L -RYBP +TNNT1 -MS4A4A",
+      "ended": false,
+      "seed": 172002,
+      "prompt_sha256": "0e2acc978aaefa28587617089066ff1ca7f81c7a2f23b19221264262fc4a69a2",
+      "batch_drugs": [
+        "famotidine",
+        "levonorgestrel",
+        "tetracaine",
+        "silodosin",
+        "desoximetasone",
+        "penciclovir"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "penciclovir",
+      "text": "+FN1 -MT2A +FTH1 -FOSB +ACTG1 -AKAP13 +TMSB10 -EPS8 +HLA-B -EZR +ACTB -PRRC2C +PGK1 -ALCAM +HLA-A -SRSF7 +PKM -ATF4 +IL13RA1 -CTTNBP2NL +QSOX1 -SEMA4A +HLA-C -RND3 +ST6GALNAC5 -FAM107B +CAST -DCUN1D3 +COL6A2 -BHLHE41 +TCEANC2 -MED12L +RASA4 -MMD +SLC4A2 -MTMR2 +PRR36 -ZNF704 +IGDCC4 -SMIM31",
+      "ended": false,
+      "seed": 172002,
+      "prompt_sha256": "c0200cbb3bdfccc484c28902a6a8c87d9367d727ea43f87149255b4fcdac0550",
+      "batch_drugs": [
+        "famotidine",
+        "levonorgestrel",
+        "tetracaine",
+        "silodosin",
+        "desoximetasone",
+        "penciclovir"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

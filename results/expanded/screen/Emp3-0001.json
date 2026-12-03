@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 1,
+    "prompts_sha256": "4329ac18726cf61a2d2b355c79fa748c50ea295b208756ed71fbf555f7e1b321"
+  },
+  "predictions": [
+    {
+      "drug": "permethrin",
+      "text": "+FN1 -RRAD +FTH1 -MT2A +TMSB10 -ALCAM +PLEC -PRRC2C +ACTG1 -SRSF7 +PFKFB4 -ATF4 +INF2 -TFPI +PRKCZ -DYRK3 +SLC4A2 -SYT9 +DVL3 -SEMA4A +CTSD -GUCY1A2 +C15ORF39 -MMD +CEP170B -PHF6 +EEF1A2 -MORN2 +ISYNA1 -TMEM231 +TCIRG1 -PCDHGA8 +ANKS3 -MED12L +CAMKK2 -KLRC4-KLRK1 +PRR36 -DHRS7B +CAPN15 -ZNF365",
+      "ended": false,
+      "seed": 172001,
+      "prompt_sha256": "50a45f974fd7171fceb1447c21193f62ed252e6fa1bcf842d73a8936d2329e20",
+      "batch_drugs": [
+        "permethrin",
+        "voriconazole",
+        "bexarotene",
+        "calcitriol",
+        "prednisolone",
+        "glimepiride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "voriconazole",
+      "text": "+TMSB10 -MT2A +RFX1 -RRAD +KDELR2 -PRRC2C +CSF2RA -EPS8 +RCAN3 -CSNK1A1 +NUDC -MIDN +ACTB -CRIM1 +PTMA -LIF +FN1 -MMD +FOXJ1 -ZNF576 +FTH1 -SENP3 +NKAIN1 -AIM2 +IFITM3 -PELO +KRT18 -ABL2 +ARPC3 -UNC13A +RPS27A -MAP9 +RPL17 -DNM1L +RPL23A -NKAIN3 +RPL31 -PHF6 +PABPC1 -ZNF704",
+      "ended": false,
+      "seed": 172001,
+      "prompt_sha256": "50862b2e2d5ff1e208a78fba0fc36ebe984de6ef6b5f707de4625fe829210cd0",
+      "batch_drugs": [
+        "permethrin",
+        "voriconazole",
+        "bexarotene",
+        "calcitriol",
+        "prednisolone",
+        "glimepiride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "bexarotene",
+      "text": "+TMSB10 -MT-ND5 +PLEC -MT2A +CSF2RA -CRIM1 +FTH1 -MMD +P4HA1 -SLC7A11 +PFKFB4 -LIF +AFAP1 -ETNK1 +ISYNA1 -SEMA4A +PPARD -ARHGDIA +PRR36 -ARHGAP20 +NKAIN1 -AIM2 +GATD1 -MTMR2 +VWA5B2 -ATF4 +RASA4 -UNC13A +CREB3L1 -ZNF704 +UBE2L3 -PRRC2C +TMEM130 -KLRC4-KLRK1 +VWA5B2 -TMEM231 +RASA4 -ZNF568 +TMEM30B -KLRK1",
+      "ended": false,
+      "seed": 172001,
+      "prompt_sha256": "ef16ed919b917089226935249cc81dff5b152528da9cd112c762e50b4f4f03d6",
+      "batch_drugs": [
+        "permethrin",
+        "voriconazole",
+        "bexarotene",
+        "calcitriol",
+        "prednisolone",
+        "glimepiride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "calcitriol",
+      "text": "+FTH1 -ARHGAP20 +TMSB10 -ALCAM +PLEC -CXCL2 +CSF2RA -MT2A +PPARD -MB +PHLDA1 -DHRS7B +CLIP2 -SEMA4A +C15ORF39 -ATF4 +SLC4A2 -TFPI +ISYNA1 -MORN2 +VEZF1 -ZNF576 +DPH2 -KLRC4 +RHOC -TMEM231 +ITPA -KLRC4-KLRK1 +MINK1 -DYRK3 +BCL9L -KLRK1 +TCEAL8 -GUCY1A2 +LRRC20 -UNC13A +LTBP3 -ZNF12 +RNF187 -IL1A",
+      "ended": false,
+      "seed": 172001,
+      "prompt_sha256": "f082f5d7424f07c6f0c695414f2fa31407088d2967c65a6178442c8d19fd7dc8",
+      "batch_drugs": [
+        "permethrin",
+        "voriconazole",
+        "bexarotene",
+        "calcitriol",
+        "prednisolone",
+        "glimepiride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "prednisolone",
+      "text": "+TMSB10 -CXCL2 +FTH1 -EZR +ACTG1 -MT2A +ACTB -FOSB +FN1 -PRRC2C +PKM -TFPI +TGFBI -CYP4B1 +EEF1A2 -LIF +KRT18 -RDH10 +PLEC -SOD2 +SCNN1A -ETNK1 +MT1E -RND3 +COL6A1 -MIDN +ATP2B4 -ATF4 +KRT8 -DYRK3 +EVL -RTN4 +PTPRF -ASH1L +COL6A2 -PHF6 +COL1A1 -DYRK3 +EPS8L2 -FAM171B",
+      "ended": false,
+      "seed": 172001,
+      "prompt_sha256": "0c813b3e459a4612d2a10d2d9fe2d0f170f82f51aa3f726d4984b087e62bfa58",
+      "batch_drugs": [
+        "permethrin",
+        "voriconazole",
+        "bexarotene",
+        "calcitriol",
+        "prednisolone",
+        "glimepiride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "glimepiride",
+      "text": "+AHNAK -MT2A +PLEC -FTL +NCOR2 -CXCL2 +ANKRD11 -IFI27 +CDC42BPA -JUNB +RRP1 -NPC2 +NAA25 -ATF4 +EPS8L1 -TXNDC17 +KIFC3 -DSTN +CTTN -TPT1 +SLC4A2 -SDC4 +NDST1 -PCBP1 +MKRN1 -RPS24 +CEP170B -PIP4P1 +ANO1 -RPL24 +C1ORF226 -TFPI +FKBP9 -ATF4 +TRIP6 -ROMO1 +ZNF471 -MT-ND1 +ALS2CL -MT-CO3",
+      "ended": false,
+      "seed": 172001,
+      "prompt_sha256": "d4a1aa362a86fa255664ad955cd972b3270ef6efcda8a42d3bed53053b41b3ff",
+      "batch_drugs": [
+        "permethrin",
+        "voriconazole",
+        "bexarotene",
+        "calcitriol",
+        "prednisolone",
+        "glimepiride"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

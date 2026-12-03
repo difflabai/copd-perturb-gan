@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 8,
+    "prompts_sha256": "a6ed68be21e99a340a4606d194bf2e981dfdaf4073ff275967e4802c8d5933a1"
+  },
+  "predictions": [
+    {
+      "drug": "permethrin",
+      "text": "+FN1 -RRAD +PFKFB4 -MT2A +PLEC -RTN4 +GPI -ALCAM +TMSB10 -CCN1 +PKM -PPP2CB +FTH1 -ATF4 +EEF1A2 -SEMA4A +TGFBI -PRRC2C +ACTB -FOSB +INF2 -PPP1R15A +KDELR1 -MIDN +ACTG1 -UBXN4 +ZMIZ2 -TOR1AIP2 +BCL9L -BHLHE41 +PRR36 -SURF6 +ISYNA1 -DPM2 +NCOR2 -MED21 +DDR1 -CETN2 +C15ORF39 -ZNF576",
+      "ended": false,
+      "seed": 171008,
+      "prompt_sha256": "07526bc145f669f02feba8df253d23f84f64f9c47bebd55e463db4d8b5eab8cf",
+      "batch_drugs": [
+        "permethrin",
+        "triamterene",
+        "diphenhydramine hydrochloride",
+        "vorinostat",
+        "tretinoin",
+        "everolimus"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "triamterene",
+      "text": "+TMSB10 -RTN4 +PLEC -MT2A +CTSD -ZNF576 +FTH1 -SEMA4A +PPARD -BHLHE41 +VEZF1 -SYT9 +HPCAL4 -DHRS7B +C15ORF39 -CCDC88A +TCIRG1 -SURF6 +DVL3 -UNC13A +MED15 -MAP9 +CEP170B -CDKN2AIPNL +PFKFB4 -KLRC4 +HPCAL4 -TMEM231 +ISYNA1 -GUCY1A2 +STARD10 -COMMD2 +SYVN1 -FZD7 +LTBP3 -SPX +ITPA -MED12L +ZFYVE1 -ZNF576",
+      "ended": false,
+      "seed": 171008,
+      "prompt_sha256": "9bf67a56dbd7e55c1b4f7130e88d01bcfb88d2a15b4980dd98505bda93c68f9d",
+      "batch_drugs": [
+        "permethrin",
+        "triamterene",
+        "diphenhydramine hydrochloride",
+        "vorinostat",
+        "tretinoin",
+        "everolimus"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "diphenhydramine hydrochloride",
+      "text": "+FN1 -CYP4B1 +FTH1 -DYRK3 +PLEC -SYT9 +P4HA1 -SEMA4A +CLIP2 -KLRC4-KLRK1 +CIB1 -ARHGAP20 +STARD10 -SENP3 +CTSD -CCNT1 +PSAP -PON3 +TMSB10 -TMEM231 +TIMP1 -BHLHE41 +CD151 -ZNF576 +PKM -MED12L +PHLDA1 -SURF6 +BCL9L -DHRS7B +KDELR1 -DPM2 +IFNGR2 -PCDHGA8 +C15ORF39 -GINS3 +ZMIZ2 -PLEKHM3 +VEGFA -MAP9",
+      "ended": false,
+      "seed": 171008,
+      "prompt_sha256": "e33fd72d58980a92fd7760d3bf73ac3dc2ab624a6ecbe6cd11e9bbbd312726bf",
+      "batch_drugs": [
+        "permethrin",
+        "triamterene",
+        "diphenhydramine hydrochloride",
+        "vorinostat",
+        "tretinoin",
+        "everolimus"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "vorinostat",
+      "text": "+PLEC -CXCL2 +COL1A1 -JUN +TMSB10 -JUND +SLC2A1 -FOSB +KDELR1 -KLF6 +BCL9L -GUCY1A2 +MED15 -ZNF576 +PKM -KLRC4-KLRK1 +VEZF1 -SEMA4A +DRAP1 -SPX +DVL3 -TMEM231 +DDX42 -ATF4 +TCIRG1 -BHLHE41 +LSR -SYT9 +CNIH4 -TRIM54 +HPCAL4 -AIM2 +HPCAL4 -DHRS7B +LTBP3 -SEMA4A +CEP170B -KLRC4-KLRK1 +RNF187 -MRPS14",
+      "ended": false,
+      "seed": 171008,
+      "prompt_sha256": "eae6cf684632766cf7cee37cd3028492c04feee1f977346bb671db3c6d6209de",
+      "batch_drugs": [
+        "permethrin",
+        "triamterene",
+        "diphenhydramine hydrochloride",
+        "vorinostat",
+        "tretinoin",
+        "everolimus"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tretinoin",
+      "text": "+FTH1 -MT-CYB +PLEC -MT2A +AGRN -MT-CO3 +PSAP -NPC2 +BCL9L -CXCL2 +MIDEAS -MT-ND1 +VEGFA -MT-ND5 +MED15 -SDC4 +NBEAL2 -SFTPB +CTDSP2 -FOSB +SLC2A1 -MT-ND3 +NCSTN -ALCAM +PFKFB4 -MT-ND4L +CTSD -IFI27 +BEST1 -SEMA4A +TMEM127 -MT-CO2 +GGA1 -MT-ATP6 +CEP170B -ATF4 +LENG8 -ARHGAP20 +CERS2 -TMEM231",
+      "ended": false,
+      "seed": 171008,
+      "prompt_sha256": "e1921f6715882e791698a3be8d52e45ea14de6b01a26b96d9d2f980bdb87fc37",
+      "batch_drugs": [
+        "permethrin",
+        "triamterene",
+        "diphenhydramine hydrochloride",
+        "vorinostat",
+        "tretinoin",
+        "everolimus"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "everolimus",
+      "text": "+DSP -SFTPB +MYH9 -SFTPA2 +ALDOA -MT-ND1 +PLEC -MT-CO3 +KTN1 -MT-CO1 +KRT18 -MT-CYB +MSN -MT-CO2 +MYL6 -MT-ND2 +APLP2 -MT-ATP6 +EIF3A -FOSB +EHBP1L1 -JUND +TNIP1 -NPC2 +APLP2 -JUN +EIF4G1 -ZFP36 +HMGN2 -RNASE1 +HSPA8 -MDK +HNRNPH1 -CITED2 +HADHA -MT-ND4L +CTNNB1 -LITAF +HNRNPUL2 -AMIGO2",
+      "ended": false,
+      "seed": 171008,
+      "prompt_sha256": "661e0ec40633b874a90c2f47b1f228c6f08898b478602d7fceb6c48535a7a59f",
+      "batch_drugs": [
+        "permethrin",
+        "triamterene",
+        "diphenhydramine hydrochloride",
+        "vorinostat",
+        "tretinoin",
+        "everolimus"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

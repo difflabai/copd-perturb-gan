@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 49,
+    "prompts_sha256": "6f1b0189c1c9390ab4242cae304aee31a4e66ac0880bc8aace881b1a4fa18a99"
+  },
+  "predictions": [
+    {
+      "drug": "spironolactone",
+      "text": "+TMSB10 -ATF4 +PLEC -SEMA4A +HLA-B -TMEM163 +VEZF1 -TMEM231 +HLA-A -BHLHE41 +COPG1 -SURF6 +SYVN1 -MT2A +ATPAF2 -IL1A +PXN -MTMR2 +PLEC -KLRK1 +GSDMA -MORN2 +CD276 -LINS1 +PDLIM4 -ZNF576 +SLC4A2 -UNC13A +LRRC20 -COMMD2 +ZFYVE1 -MMD +NKAIN1 -AIM2 +PRR36 -KLRC4-KLRK1 +C1ORF226 -KLRC4 +RASA4 -DHRS7B",
+      "ended": false,
+      "seed": 172049,
+      "prompt_sha256": "d3ea2fc2be7f3e252fcf0b881d83a4c957572ca2785f0af9c848029309fd4d4f",
+      "batch_drugs": [
+        "spironolactone",
+        "vincristine sulfate",
+        "mesna",
+        "norgestrel",
+        "larotrectinib",
+        "methylene blue"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "vincristine sulfate",
+      "text": "+SEC14L5 -CXCL2 +NOX5 -NFKBIZ +CSF2RA -TFPI +PTCRA -NAMPT +BRF1 -ASPH +ERMAP -CRIM1 +KLK6 -MT2A +RIPPLY3 -CSNK1A1 +IGSF11 -ETNK1 +SCUBE3 -DNM1L +P2RY6 -BOD1L1 +POLR2F -SENP3 +STX3 -RDH10 +HAX1 -UBXN1 +PYGB -RO60 +TCEANC2 -RND3 +PRR36 -PPFIBP1 +AFAP1 -MYEF2 +POGLUT1 -HAS2 +TCEANC2 -CDH11",
+      "ended": false,
+      "seed": 172049,
+      "prompt_sha256": "c6516e348277bf0466fb1da7e180466063826fedb67145a426fb4d4435ec1070",
+      "batch_drugs": [
+        "spironolactone",
+        "vincristine sulfate",
+        "mesna",
+        "norgestrel",
+        "larotrectinib",
+        "methylene blue"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "mesna",
+      "text": "+TMSB10 -MT-ND5 +FTH1 -ARHGAP20 +PLEC -DHRS7B +SOX4 -MT-CO3 +HLA-B -SPX +HLA-A -SEMA4A +HMGA1 -TMEM231 +PKM -KLRC4-KLRK1 +LSR -KLRK1 +BEST1 -MT-CYB +TIMP1 -ZNF12 +PHLDA1 -ABITRAM +PGK1 -TMEM231 +CLIP2 -ZNF816 +HLA-C -KLRC4 +STARD10 -ZNF346 +SLC4A2 -BHLHE41 +ZMIZ2 -ZNF576 +CNIH4 -TRIM54 +MRPL49 -UNC13A",
+      "ended": false,
+      "seed": 172049,
+      "prompt_sha256": "7d86d6d1e6bc133bda21d9f40b67b371c1fb83ca4602e77b77711e8612d0bbc2",
+      "batch_drugs": [
+        "spironolactone",
+        "vincristine sulfate",
+        "mesna",
+        "norgestrel",
+        "larotrectinib",
+        "methylene blue"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "norgestrel",
+      "text": "+TMSB10 -MT-ND5 +PLEC -CXCL2 +FTH1 -MT-CYB +ACTG1 -NFKBIZ +PFKFB4 -MT2A +FN1 -FOSB +ESRP1 -RND3 +PYGB -SDC4 +PRKCZ -DOCK3 +FN3K -MMD +ISYNA1 -PTP4A1 +MPI -PON3 +RPS15A -LIF +PRR36 -PPP1R15A +INTS11 -NKAIN3 +SLC4A2 -SYT9 +C15ORF39 -MT-ND1 +RPS27A -JUNB +RPS17 -ARHGAP20 +ATP5F1E -HS6ST3",
+      "ended": false,
+      "seed": 172049,
+      "prompt_sha256": "bce0b35d67b1869f74c4c41519a9d85dfa64536f6c08d3e2936c18878c650a21",
+      "batch_drugs": [
+        "spironolactone",
+        "vincristine sulfate",
+        "mesna",
+        "norgestrel",
+        "larotrectinib",
+        "methylene blue"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "larotrectinib",
+      "text": "+TMSB10 -CYP4B1 +FTH1 -RTN4 +SOX4 -MIDN +PLEC -TFPI +HLA-B -NKAIN3 +CDH3 -PON3 +KRT18 -DYRK3 +ACTG1 -CCNT1 +OCIAD2 -MT2A +ACTB -PHF6 +CGN -ZNF365 +TPM4 -GUCY1A2 +DSP -TMEM231 +KRT7 -ZNF576 +RFX1 -MAP4K3 +INF2 -PCDHGA8 +MYH14 -SURF6 +EEF1A2 -PPM1N +LY6K -CFAP210 +SLC4A2 -HSPH1",
+      "ended": false,
+      "seed": 172049,
+      "prompt_sha256": "7aa061fbacfa1e9ecfac77456898dc48670d9092025d7f4be540ebe9696f393d",
+      "batch_drugs": [
+        "spironolactone",
+        "vincristine sulfate",
+        "mesna",
+        "norgestrel",
+        "larotrectinib",
+        "methylene blue"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "methylene blue",
+      "text": "+HES1 -ARHGAP20 +FOS -MMD +BHLHE40 -TMEM231 +DDIT4 -NCOA6 +EGR1 -MID1IP1 +TMSB10 -KLRC4-KLRK1 +JUNB -SEMA4A +ACTB -ZNF346 +FOSB -ARHGDIA +PPP1R15A -PTPN4 +SLC2A3 -DHRS7B +HNRNPH1 -CDKN2AIPNL +PLEC -ATF4 +PHLDA1 -H1-4 +PHLDA2 -DHRS7B +VEGFA -COQ9 +PKM -KRIT1 +LSR -PLEKHM3 +AGRN -ZNF576 +CSF2RA -ZNF268",
+      "ended": false,
+      "seed": 172049,
+      "prompt_sha256": "127c45f7f15b4322a15307b2333a308d902e8327ab1c9b45421b22a9a43145d0",
+      "batch_drugs": [
+        "spironolactone",
+        "vincristine sulfate",
+        "mesna",
+        "norgestrel",
+        "larotrectinib",
+        "methylene blue"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

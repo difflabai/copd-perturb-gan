@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 28,
+    "prompts_sha256": "c734a0c4bf75dc41929c60e64ffe6e9511668f7a10891d9163cba22c1ddef2d2"
+  },
+  "predictions": [
+    {
+      "drug": "omeprazole magnesium",
+      "text": "+FN1 -SFTPA1 +TMSB10 -SLC34A2 +PLEC -NNMT +COL6A2 -MT2A +FTH1 -SFTPA2 +SOX4 -CYB5A +PSD3 -JUN +HLA-B -PTP4A1 +MAP1B -NEDD9 +KRT19 -CD55 +C15ORF48 -FOSB +CSTB -SRSF7 +SCUBE3 -RASD1 +EPS8L2 -APLP2 +GPX4 -PRRC2C +MIF -CSNK1A1 +ZMIZ2 -EPS8 +INF2 -TBC1D15 +SBF2 -ETNK1 +CDH1 -ZRANB1",
+      "ended": false,
+      "seed": 170028,
+      "prompt_sha256": "1c8b7dbc07e20fdfa6bc438b408115466aacdc83a93b01316312b95890fca0c9",
+      "batch_drugs": [
+        "omeprazole magnesium",
+        "miglitol",
+        "amlodipine",
+        "zileuton",
+        "finafloxacin",
+        "mavacamten"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "miglitol",
+      "text": "+TMSB10 -MT2A +FTH1 -JUN +FN1 -TFPI +HLA-B -FOSB +ACTB -EZR +TGFBI -AKAP13 +IFITM3 -ADGRF5 +COL6A2 -DUSP1 +COL1A1 -RND3 +EEF1A2 -NR4A2 +RPL28 -NFKBIZ +RPL18A -DNM1L +C15ORF39 -CTTNBP2NL +RPL36A -ERGIC2 +PABPC1 -JUNB +RPL36 -CRIM1 +RPS15A -LIF +RPS17 -MMD +RPS27A -C1D +RPS19 -GUCY1A2",
+      "ended": false,
+      "seed": 170028,
+      "prompt_sha256": "19b205544183fdb8ed07a8d14af2898229821c4094ccb120d46a2f9c03b34d19",
+      "batch_drugs": [
+        "omeprazole magnesium",
+        "miglitol",
+        "amlodipine",
+        "zileuton",
+        "finafloxacin",
+        "mavacamten"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "amlodipine",
+      "text": "+TMSB10 -ADCK5 +FTH1 -ARHGAP20 +PLEC -ZNF576 +PXN -KCTD8 +CSTB -ADCK5 +HMGA1 -PYGO2 +CSNK1D -SYT9 +SNX3 -FXYD3 +ZMIZ2 -ZNF268 +DRAP1 -PICK1 +IGF2 -STK11 +PCBP1 -MMD +INF2 -PCDHGA8 +STARD10 -ARHGDIA +SELENON -FZD2 +MT-ND4L -KLRC4 +BEST1 -SPX +PTPRH -ZNF671 +RASA4 -MRM3 +DKK3 -MAP9",
+      "ended": false,
+      "seed": 170028,
+      "prompt_sha256": "7430da695e4d72ad8b6cb16a612f8bddfc6558e1380eb6a5bfb866bf2d6b32fc",
+      "batch_drugs": [
+        "omeprazole magnesium",
+        "miglitol",
+        "amlodipine",
+        "zileuton",
+        "finafloxacin",
+        "mavacamten"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "zileuton",
+      "text": "+TMSB10 -MT2A +PLEC -SEMA4A +ISYNA1 -SDC4 +PSG5 -TMEM116 +PRR36 -TMEM231 +CSF2RA -KLRC4-KLRK1 +PFKFB4 -KLRK1 +PRR36 -ARHGAP20 +INTS11 -ZNF268 +STARD10 -ZNF576 +DDX42 -ATF4 +LTBP3 -UNC13A +MGRN1 -ROMO1 +CRTC1 -ARHGDIA +RPS15A -MMD +NKAIN1 -MTMR2 +CAMKK2 -SOX12 +GATD1 -KBTBD6 +MST1R -ZNF704 +MARCKSL1 -CDKN2AIPNL",
+      "ended": false,
+      "seed": 170028,
+      "prompt_sha256": "97d6a2abd9f258504db3d16515e90b5855248d6665814c05268be6ce6e355d66",
+      "batch_drugs": [
+        "omeprazole magnesium",
+        "miglitol",
+        "amlodipine",
+        "zileuton",
+        "finafloxacin",
+        "mavacamten"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "finafloxacin",
+      "text": "+TMSB10 -CXCL2 +PLEC -MT2A +PRKCZ -JUN +FN1 -FOSB +FTH1 -RND3 +GATAD2B -PPP1R15A +BCL9L -SEMA4A +PFKFB4 -ARHGAP20 +VEZF1 -IL1A +RNF187 -SYT9 +CEP170B -ZNF576 +ZMIZ2 -SURF6 +KDELR1 -GUCY1A2 +MGRN1 -CDKN2AIPNL +INTS11 -MMD +C15ORF39 -BHLHE41 +CTSD -CFAP210 +SLC4A2 -AGO3 +CLIP2 -LINS1 +CD276 -DHRS7B",
+      "ended": false,
+      "seed": 170028,
+      "prompt_sha256": "e5475a2e53d43d73467ab12f7c24b8f77aaef4f000c6b82a5d8e0c22740e5c5a",
+      "batch_drugs": [
+        "omeprazole magnesium",
+        "miglitol",
+        "amlodipine",
+        "zileuton",
+        "finafloxacin",
+        "mavacamten"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "mavacamten",
+      "text": "+TMSB10 -SFTPA1 +FTH1 -SFTPA2 +MDK -KLF6 +FN1 -FOSB +RCAN3 -EZR +EEF1A2 -AKAP13 +IFI27 -SRSF7 +IFITM3 -SRRM2 +RFX1 -PRRC2C +PLEC -MT2A +IFITM1 -TFPI +RPS17 -RTN4 +RPS15A -APLP2 +RPS19 -PPP1R15A +ISYNA1 -SLIT2 +RPL36 -PHF6 +SFTPA2 -RND3 +RPS25 -HAS2 +RPL35A -CHD2 +RPS27A -H1-10",
+      "ended": false,
+      "seed": 170028,
+      "prompt_sha256": "4d66b7dcfbc5ba5477189894ddf1a191366156cb0e4d3482c9f11a739848cd30",
+      "batch_drugs": [
+        "omeprazole magnesium",
+        "miglitol",
+        "amlodipine",
+        "zileuton",
+        "finafloxacin",
+        "mavacamten"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

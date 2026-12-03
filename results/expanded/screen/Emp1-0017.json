@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 17,
+    "prompts_sha256": "fbb3dcb224ea49c70501d225711b1555dd0796dbb7da52aa93967047c2db5dab"
+  },
+  "predictions": [
+    {
+      "drug": "adapalene",
+      "text": "+PFKFB4 -MT-CYB +TMSB10 -MT2A +CLIP2 -JUN +PYCR1 -ELF3 +FN1 -TCIM +EEF1A2 -MT-ND5 +CACNG2 -FTL +TUBA4B -ASPH +ZMIZ2 -PPP1R15A +RASA4 -FOSB +APOA2 -JUNB +RIPPLY3 -ALCAM +GSDMA -DSTN +PLEC -PRRC2C +MTURN -ZNF576 +C15ORF39 -SENP3 +NKAIN1 -DCUN1D3 +PER3 -MTMR2 +PHLDA1 -SPRED3 +GJA3 -MED12L",
+      "ended": false,
+      "seed": 170017,
+      "prompt_sha256": "fa133643fd4da77186b61216dc5cb3b6f30f5396d8a0c164b72520d58a1d5b51",
+      "batch_drugs": [
+        "adapalene",
+        "clindamycin",
+        "ketoconazole",
+        "lomustine",
+        "pimozide",
+        "lamivudine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "clindamycin",
+      "text": "+TMSB10 -CXCL2 +FTH1 -SFTPA2 +PLEC -KLF6 +UPP1 -JUN +ZMIZ2 -NPC2 +ZC3H14 -MT2A +FN1 -ELF3 +ANKRD11 -AREG +PFKFB4 -NFKBIZ +RIPOR1 -YBX3 +FN3K -GPRC5A +HLA-B -FTL +SLC4A2 -CALM1 +C15ORF39 -JUNB +NCOR2 -FOSB +CEP170B -RND3 +ISYNA1 -SDC4 +TCIRG1 -DYNLL1 +CEP170B -ATF4 +FOXP4 -SURF6",
+      "ended": false,
+      "seed": 170017,
+      "prompt_sha256": "e33c67322ddc721c7389cbf01dc27ea4880a549a3d1449508f7954e375225e0c",
+      "batch_drugs": [
+        "adapalene",
+        "clindamycin",
+        "ketoconazole",
+        "lomustine",
+        "pimozide",
+        "lamivudine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ketoconazole",
+      "text": "+TMSB10 -SFTPA2 +HMGA1 -SFTPA1 +CACNG2 -JUN +RCAN3 -SFTPD +RPL35A -AKAP13 +RPS17 -TFPI +CSF2RA -FOSB +FTH1 -SMURF1 +RPLP2 -MT2A +RPS15A -DNM1L +RPL31 -DTX3 +RPL17 -ARHGDIA +RPS27A -SEMA4A +RPL32 -MMD +RPS19 -RRAD +RPS25 -KRIT1 +RPL9 -ZNF576 +RPL36 -LIF +UBA52 -SPRED3 +RPS14 -ADAM19",
+      "ended": false,
+      "seed": 170017,
+      "prompt_sha256": "35d1eefa9eb4e1c3b9c16c8fd2c789b631690d14b90ac8f719bea7419f7a532b",
+      "batch_drugs": [
+        "adapalene",
+        "clindamycin",
+        "ketoconazole",
+        "lomustine",
+        "pimozide",
+        "lamivudine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "lomustine",
+      "text": "+TMSB10 -MT2A +FN1 -PPP1R15A +FTH1 -FOSB +HLA-B -CXCL2 +ADIRF -APLP2 +TIMP1 -NFKBIZ +PLEC -RTN4 +CTSD -SRSF7 +ACTB -TOR1AIP2 +HLA-A -CLINT1 +PKM -PRRC2C +IFITM3 -TFPI +TGFBI -PPP2CB +EEF1A2 -RND3 +ACTG1 -ETNK1 +PHLDA1 -BHLHE41 +SOX4 -KPNA4 +COL6A2 -ATF4 +GM2A -SRSF10 +KRT18 -SEMA4A",
+      "ended": false,
+      "seed": 170017,
+      "prompt_sha256": "2cfb6b147885e613ac06cff32bfa90be02a60de15525cad98c393bf650b0c1f1",
+      "batch_drugs": [
+        "adapalene",
+        "clindamycin",
+        "ketoconazole",
+        "lomustine",
+        "pimozide",
+        "lamivudine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "pimozide",
+      "text": "+FN1 -MT2A +TMSB10 -AKAP13 +FTH1 -TOP1 +PABPC1 -SRSF7 +HLA-B -FOSB +RFX1 -LTBP1 +PLEC -PTP4A1 +INF2 -CTTNBP2NL +C15ORF39 -MED12L +MARCKSL1 -SPX +BCL9L -TMEM231 +SFTPA2 -ZNF576 +PRR36 -SYT9 +REC8 -UNC13A +FKBP10 -SEMA4A +SOX4 -MTMR2 +LSR -PCDHGA8 +SLC4A2 -SPRED3 +SMYD2 -MB +RPS15A -KLRC4-KLRK1",
+      "ended": false,
+      "seed": 170017,
+      "prompt_sha256": "8bcd91c98460ce85aeee0c1b9e752e0fdc047803be3c6ef38fe15908f800fb2c",
+      "batch_drugs": [
+        "adapalene",
+        "clindamycin",
+        "ketoconazole",
+        "lomustine",
+        "pimozide",
+        "lamivudine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "lamivudine",
+      "text": "+FN1 -MT2A +TMSB10 -CXCL2 +FTH1 -FOSB +PLEC -PPP1R15A +EEF1A2 -TFPI +INF2 -SRSF7 +C15ORF39 -PRRC2C +ZMIZ2 -RND3 +PFKFB4 -CCDC88A +TCIRG1 -SYT9 +C1ORF226 -SEMA4A +PRR36 -LINS1 +GM2A -CDKN2AIPNL +CRTC2 -BHLHE41 +KDELR1 -MMD +ISYNA1 -ZNF576 +CAPN15 -DHRS7B +CLIP2 -MED12L +INTS11 -SURF6 +DVL3 -ATF4",
+      "ended": false,
+      "seed": 170017,
+      "prompt_sha256": "a34875f400c51a11922964efa8d814773c2018208833cace4b0a349a75bb4b21",
+      "batch_drugs": [
+        "adapalene",
+        "clindamycin",
+        "ketoconazole",
+        "lomustine",
+        "pimozide",
+        "lamivudine"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

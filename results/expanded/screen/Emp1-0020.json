@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 20,
+    "prompts_sha256": "d0e5d46c2c0e543dfbfa39e8296a3843c9bc9db1e9f4a3cc6383c46a27f745f2"
+  },
+  "predictions": [
+    {
+      "drug": "sertraline hydrochloride",
+      "text": "+TMSB10 -SFTPA1 +SOX4 -CXCL2 +PLEC -SLC34A2 +GATAD2B -MT2A +PFKFB4 -CYB5A +LSR -JUN +PRAG1 -NPC2 +C15ORF39 -GSTP1 +CLIP2 -NNMT +AGO2 -JUND +TCIRG1 -SDC4 +HIBADH -PGC +PPARD -MT-CYB +PRR36 -KLF6 +GPI -NFKBIZ +SLC4A2 -UBB +NKAIN1 -ATF4 +RNF187 -ALCAM +AFAP1 -SEMA4A +PLA1A -ARHGDIA",
+      "ended": false,
+      "seed": 170020,
+      "prompt_sha256": "194c5a734dc50704ebf4a5b9b2688d57aca4591be078496663fdf7125741ffc2",
+      "batch_drugs": [
+        "sertraline hydrochloride",
+        "beclomethasone dipropionate",
+        "norgestrel",
+        "prednisolone acetate",
+        "permethrin",
+        "larotrectinib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "beclomethasone dipropionate",
+      "text": "+TMSB10 -JUN +CPD -MT-CYB +SERPINA1 -MT-CO3 +SAA1 -MT-ND1 +KRT18 -CXCL2 +BCL2L1 -MT-ND2 +ATP2B4 -WSB1 +BIRC3 -MT-ND4 +COL6A1 -ASPH +PLEC -DSTN +AHNAK -MT-ATP6 +SAA2 -MT-ND5 +MT1E -MT-CO1 +MT2A -MT-ND3 +KRT7 -ALCAM +KRT8 -HES1 +MICAL2 -RBM39 +LHFPL2 -MT-ND4L +ZNF185 -VMP1 +SCNN1A -RND3",
+      "ended": false,
+      "seed": 170020,
+      "prompt_sha256": "de3b1c59158c781df71b0af34f0a8e5f9c0eefe22eb5aa5841dd3d765b0bd882",
+      "batch_drugs": [
+        "sertraline hydrochloride",
+        "beclomethasone dipropionate",
+        "norgestrel",
+        "prednisolone acetate",
+        "permethrin",
+        "larotrectinib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "norgestrel",
+      "text": "+PLEC -FTL +TMSB10 -CXCL2 +ACTB -C4BPA +COL1A1 -MT2A +COL6A2 -SLC7A11 +FN1 -ZNF576 +KRT7 -AIM2 +FTH1 -PCBP1 +PYGB -ARHGAP20 +ABCC3 -MMD +ACTG1 -SPX +ZC3H14 -ATF4 +PRR36 -NKAIN3 +RETREG3 -TMEM231 +ISYNA1 -ZNF704 +C15ORF39 -SEMA4A +ZNF619 -SYT9 +NKAIN1 -PON3 +MPI -MAP9 +TMC4 -MTMR2",
+      "ended": false,
+      "seed": 170020,
+      "prompt_sha256": "e9259cf299f2c159f66726b9f32c4dfe42855c38d38fd617e4a6492af1aa10cf",
+      "batch_drugs": [
+        "sertraline hydrochloride",
+        "beclomethasone dipropionate",
+        "norgestrel",
+        "prednisolone acetate",
+        "permethrin",
+        "larotrectinib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "prednisolone acetate",
+      "text": "+TMSB10 -SFTPA2 +ACTB -MT2A +FN1 -ALCAM +ACTG1 -APLP2 +HLA-B -ELF3 +PLEC -YBX3 +HLA-A -DYNLL1 +PSAP -AIM2 +BCL9L -RPS24 +PRRC2A -ATF4 +KDELR1 -HMGCS1 +HDGF -SEMA4A +CTSD -BHLHE41 +PHLDA1 -DPM2 +CTDSP2 -KLHL29 +ZFYVE1 -MED12L +DVL3 -SURF6 +PKM -ZNF576 +DUSP5 -TRIM6 +HPCAL4 -LINS1",
+      "ended": false,
+      "seed": 170020,
+      "prompt_sha256": "1a47ff1c94928208766e47096bc3695a278cd7539a73ece2b1e260605208aaf9",
+      "batch_drugs": [
+        "sertraline hydrochloride",
+        "beclomethasone dipropionate",
+        "norgestrel",
+        "prednisolone acetate",
+        "permethrin",
+        "larotrectinib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "permethrin",
+      "text": "+TMSB10 -MT2A +FN1 -TFPI +ACTB -MT-ND5 +FTH1 -MT-CYB +PLEC -JUNB +ACTG1 -TOP1 +HLA-B -AKAP13 +TGFBI -SRSF7 +EEF1A2 -FOSB +OCIAD2 -RND3 +PFKFB4 -CRIM1 +SOX4 -PRRC2C +SFTPA2 -PPP1R15A +PYGB -ATF4 +MCF2L2 -ETNK1 +DDR1 -ATP6V1D +RPS15A -TLE4 +CIB1 -SAR1A +IL13RA1 -AFTPH +C15ORF39 -RO60",
+      "ended": false,
+      "seed": 170020,
+      "prompt_sha256": "e370cde97061ec74aec8d014404764be7546cb9a390cd02b9a44188f10df70e3",
+      "batch_drugs": [
+        "sertraline hydrochloride",
+        "beclomethasone dipropionate",
+        "norgestrel",
+        "prednisolone acetate",
+        "permethrin",
+        "larotrectinib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "larotrectinib",
+      "text": "+TMSB10 -SFTPD +PLEC -MT2A +PABPC1 -TFPI +PFKFB4 -MT-CYB +FN1 -MT-ND5 +GSDMA -TOP1 +RFX1 -FOSB +SOX4 -JUNB +PRR36 -SRSF7 +RASA4 -ETNK1 +OCIAD2 -RND3 +GPI -AGO3 +POGLUT1 -PON3 +ISYNA1 -MMD +VWA5B2 -SYT9 +CGN -ZNF576 +NKAIN1 -TMEM231 +SFTPA2 -MAP4K3 +EEF1A2 -ATF4 +CSF2RA -LIF",
+      "ended": false,
+      "seed": 170020,
+      "prompt_sha256": "7070392e215889e52da7c098b6ba0e6ce6fc5eefffe8475f70a503219b745cfc",
+      "batch_drugs": [
+        "sertraline hydrochloride",
+        "beclomethasone dipropionate",
+        "norgestrel",
+        "prednisolone acetate",
+        "permethrin",
+        "larotrectinib"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

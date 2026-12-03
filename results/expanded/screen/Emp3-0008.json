@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 8,
+    "prompts_sha256": "1feb7990da68ea87f99076c2e967a800d38e759025778e20bdd8594ce900b4c7"
+  },
+  "predictions": [
+    {
+      "drug": "capecitabine",
+      "text": "+EGR1 -NPC2 +NXF1 -RPS9 +PLEC -MT2A +CSRNP1 -RPS27 +SON -RPS8 +GAK -RPL24 +ANKRD11 -TPT1 +HSPA1B -RPLP2 +NCOR2 -RPS12 +PRRC2A -RPL37A +ITGA3 -RPLP1 +GPI -RPS4X +SFPQ -RPS24 +KDM6B -RPS11 +ZSWIM8 -RPS18 +RPRD1B -RPL13 +MICALL2 -RPL31 +DDX39B -SERF2 +SF1 -RPL28 +SGTA -RPS27A",
+      "ended": false,
+      "seed": 172008,
+      "prompt_sha256": "63a2e7f3a348184b3ce6f40bc0fadca8aff4684a49022208bcd1349ce4016fe2",
+      "batch_drugs": [
+        "capecitabine",
+        "clozapine",
+        "ibuprofen",
+        "tazarotene",
+        "mercaptopurine",
+        "vorinostat"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "clozapine",
+      "text": "+TMSB10 -ARHGAP20 +FTH1 -TMEM231 +ZMIZ2 -KLRC4-KLRK1 +TIMP1 -DYRK3 +PLEC -ZNF346 +PXN -KLRK1 +CSF2RA -SEMA4A +LSR -NCOA6 +RPS25 -MMD +CLIP2 -ZNF576 +RPS27A -MID1IP1 +NKAIN1 -UNC13A +MGRN1 -TSEN2 +RPL23A -ARHGDIA +SMYD2 -COMMD2 +VEZF1 -FZD7 +PRR36 -BCL3 +RPL36A -DPP9 +RPL18A -H1-4 +RPL17 -COQ9",
+      "ended": false,
+      "seed": 172008,
+      "prompt_sha256": "f5ac25a16f878b469f125f14de8b48ab64c6d21ac6f6fdc8f1d4278af277f51e",
+      "batch_drugs": [
+        "capecitabine",
+        "clozapine",
+        "ibuprofen",
+        "tazarotene",
+        "mercaptopurine",
+        "vorinostat"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ibuprofen",
+      "text": "+TMSB10 -RTN4 +PLEC -MT2A +FTH1 -SEMA4A +CEP170B -TMEM231 +EEF1A2 -SURF6 +ACTG1 -ZNF576 +CLIP2 -BHLHE41 +VEZF1 -COMMD2 +PRR36 -DHRS7B +LSR -PIP4P1 +DVL3 -UNC13A +SLC4A2 -KLRC4 +HPCAL4 -KBTBD6 +ISYNA1 -ABITRAM +DPH2 -SPX +HPCAL4 -LINS1 +C15ORF39 -ATF4 +MED15 -ABHD10 +RETREG3 -MED12L +DCAF15 -CCDC88A",
+      "ended": false,
+      "seed": 172008,
+      "prompt_sha256": "b521ca7077cb12afb1148036771cf19fcd7cd900784cc96f257681f0aeb81934",
+      "batch_drugs": [
+        "capecitabine",
+        "clozapine",
+        "ibuprofen",
+        "tazarotene",
+        "mercaptopurine",
+        "vorinostat"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tazarotene",
+      "text": "+FN1 -ADCK5 +COL6A3 -ARHGAP20 +IGF2 -IL1A +TMSB10 -SEMA4A +PCBP1 -HPS5 +HLA-B -ZNF576 +HMGA1 -DYRK3 +MT-ND4 -ARHGDIA +MT-ND4L -SYT9 +MT-ND5 -TRIM54 +SLC25A6 -MID1IP1 +MT-ND1 -HDAC9 +P4HB -TMEM231 +PXN -PCDHGA8 +FLNC -BDNF +MT-ND2 -KPNA4 +PRSS23 -PYGO2 +OS9 -DTX3 +CDC42EP1 -UNC13A +SNX3 -SPX",
+      "ended": false,
+      "seed": 172008,
+      "prompt_sha256": "54efb2113b31c07f2a14f47c98e2fd9e675bf09b4c992cb9218fda5f97082c02",
+      "batch_drugs": [
+        "capecitabine",
+        "clozapine",
+        "ibuprofen",
+        "tazarotene",
+        "mercaptopurine",
+        "vorinostat"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "mercaptopurine",
+      "text": "+FTH1 -SFTPA1 +TMSB10 -SFTPA2 +HLA-B -CYP4B1 +PLEC -SEMA4A +HLA-A -TMEM231 +C15ORF48 -DHRS7B +PKM -MMD +DCAF12 -MT2A +HLA-C -ARHGAP20 +PGK1 -KLRC4-KLRK1 +KRT18 -P2RY1 +SOX4 -AIM2 +EPS8L2 -GUCY1A2 +ISYNA1 -TMEM231 +PHLDA1 -ATF4 +GDPD3 -MTMR2 +LTBP3 -UNC13A +SLC4A2 -ZNF704 +CEP170B -BHLHE41 +NKAIN1 -NKAIN3",
+      "ended": false,
+      "seed": 172008,
+      "prompt_sha256": "eec22f6a645be9b857be40c7f69b61d7b81f6869f8f265c78187082e0898bf3d",
+      "batch_drugs": [
+        "capecitabine",
+        "clozapine",
+        "ibuprofen",
+        "tazarotene",
+        "mercaptopurine",
+        "vorinostat"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "vorinostat",
+      "text": "+TMSB10 -CXCL2 +PPARD -ZNF576 +PLEC -KLRC4-KLRK1 +PXN -SEMA4A +VEZF1 -ARHGAP20 +RNF187 -BHLHE41 +STARD10 -TMEM231 +BCL9L -GUCY1A2 +C15ORF39 -DHRS7B +CEP170B -MRPS14 +HPCAL4 -ATF4 +GJA3 -SPX +MED15 -SYT9 +PRKCZ -MED12L +PKM -GINS3 +DVL3 -CDKN2AIPNL +BICRA -UNC13A +TCIRG1 -ESRRG +SOX13 -PON1 +HPCAL4 -MRPS18B",
+      "ended": false,
+      "seed": 172008,
+      "prompt_sha256": "f8b89a9999d2edfd23edced5851c585bc7017d74e5ed860e02408817e7cc5b89",
+      "batch_drugs": [
+        "capecitabine",
+        "clozapine",
+        "ibuprofen",
+        "tazarotene",
+        "mercaptopurine",
+        "vorinostat"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 36,
+    "prompts_sha256": "4466a34ea4f5627b57695f85490ff79b1310be881274a9e1f4b0a42faa8f47fb"
+  },
+  "predictions": [
+    {
+      "drug": "acetaminophen",
+      "text": "+FTH1 -NPC2 +TMSB10 -CXCL2 +PLEC -ZNF576 +GPI -SEMA4A +LENG8 -TMEM231 +BAZ2A -KLRC4-KLRK1 +PKM -KLRK1 +STARD10 -DYRK3 +DDX42 -ARHGAP20 +C15ORF39 -MMD +CAPN15 -BHLHE41 +MGRN1 -MED12L +DVL3 -KLRC4 +RNF187 -KBTBD6 +C1ORF226 -TRIM54 +BCL9L -DPM2 +INF2 -COMMD2 +DXO -TMEM231 +MED15 -UNC13A +SYVN1 -PTER",
+      "ended": false,
+      "seed": 171036,
+      "prompt_sha256": "25de4c585ade8477a30250ae899cd3a8fd2cb5509592aff9bd4b97c12663cb77",
+      "batch_drugs": [
+        "acetaminophen",
+        "guaifenesin",
+        "prednisolone",
+        "lusutrombopag",
+        "nilotinib",
+        "olanzapine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "guaifenesin",
+      "text": "+PLEC -MT-CYB +PKM -MT-CO3 +BHLHE40 -MT-ATP6 +TMSB10 -MT2A +C15ORF39 -MT-ND4 +FN1 -MT-ND3 +LENG8 -MT-ND1 +PPARD -CYB5A +PHLDA1 -NPC2 +CTSA -MT-ND2 +GPI -SDC4 +SLC2A1 -CXCL2 +KDELR1 -ARHGAP20 +DHCR24 -KLRC4-KLRK1 +VEGFA -MMD +SEMA3B -SEMA4A +PPP1CA -DHRS7B +CEP170B -PIP4P1 +STARD10 -LINS1 +DVL3 -TMEM231",
+      "ended": false,
+      "seed": 171036,
+      "prompt_sha256": "1fafebba64670c015e02ffaa6f535ed34aa7172b2048a3ced59f75aad4266817",
+      "batch_drugs": [
+        "acetaminophen",
+        "guaifenesin",
+        "prednisolone",
+        "lusutrombopag",
+        "nilotinib",
+        "olanzapine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "prednisolone",
+      "text": "+FTH1 -CXCL2 +TMSB10 -JUN +AREG -MT2A +ACTB -FOSB +KRT18 -GPRC5A +KRT7 -C4BPA +PLEC -SOD2 +ACTG1 -EZR +PKM -NFKB1 +KRT8 -CTTNBP2NL +MT1E -RND3 +EREG -AIM2 +HOPX -BHLHE41 +CPD -ASPH +ATP1A1 -PTP4A1 +MPRIP -PON3 +PFN1 -AHCYL1 +S100A16 -PMM2 +LHFPL2 -DYRK3 +EDN1 -SEMA4A",
+      "ended": false,
+      "seed": 171036,
+      "prompt_sha256": "89cff0efeff8de3b6a8f4ddef80a118837fe16bf8b5368cec077eae1da44547f",
+      "batch_drugs": [
+        "acetaminophen",
+        "guaifenesin",
+        "prednisolone",
+        "lusutrombopag",
+        "nilotinib",
+        "olanzapine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "lusutrombopag",
+      "text": "+PLEC -NPC2 +CEP170B -JUN +LTBP3 -MT2A +BCL9L -CXCL2 +FBRS -MT-CO3 +C15ORF39 -MT-CYB +ISYNA1 -ZNF576 +PRKCZ -SURF6 +INPPL1 -CDKN2AIPNL +RNF187 -ARHGAP20 +NCOR2 -ATF4 +MYH14 -DHRS7B +RAB15 -ZNF576 +LAMA5 -KLRC4-KLRK1 +AGRN -DYRK3 +PFKFB4 -SEMA4A +MINK1 -UNC13A +VCF2 -KLRC4 +SLC4A2 -BHLHE41 +DVL3 -FZD7",
+      "ended": false,
+      "seed": 171036,
+      "prompt_sha256": "0fc445c4610561f15441b4b7770491102d5de11561b33487a42d6878a4fb87b6",
+      "batch_drugs": [
+        "acetaminophen",
+        "guaifenesin",
+        "prednisolone",
+        "lusutrombopag",
+        "nilotinib",
+        "olanzapine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "nilotinib",
+      "text": "+TMSB10 -SFTPD +FN1 -MT-ND5 +FTH1 -MT2A +RFX1 -MT-CYB +PYCR1 -AKAP13 +TTLL9 -EZR +NUDC -SRSF7 +PHLDA1 -PRRC2C +CSF2RA -ASPH +RPS15A -UBL3 +RPS27A -ETNK1 +KDELR1 -PTP4A1 +RPL17 -TLE4 +SFTPA2 -SRRM2 +RPL35A -ARIH1 +RPL31 -MIDN +UBA52 -EPS8 +RPL30 -ABL2 +RPL36A -SAR1A +NKAIN1 -MAP4K3",
+      "ended": false,
+      "seed": 171036,
+      "prompt_sha256": "9922d053085112659d06d6b176a426e45b3052a012e855b195a114dbfa7b9099",
+      "batch_drugs": [
+        "acetaminophen",
+        "guaifenesin",
+        "prednisolone",
+        "lusutrombopag",
+        "nilotinib",
+        "olanzapine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "olanzapine",
+      "text": "+CACNG2 -MT2A +FN1 -RTN4 +TMSB10 -JUNB +ACTB -CRIM1 +PLEC -ETNK1 +FTH1 -KIF5B +EEF1A2 -ATF4 +TGFBI -PRRC2C +ABCC3 -SLC25A36 +NES -MIDN +INF2 -PPP1R15A +IL13RA1 -SRSF10 +NSFL1C -SCML1 +MST1R -NPM1 +MARCKSL1 -RAB8B +KRT18 -SURF6 +ACTG1 -PHF6 +NKAIN1 -BHLHE41 +CSNK1G2 -SPRED3 +BCL9L -GUCY1A2",
+      "ended": false,
+      "seed": 171036,
+      "prompt_sha256": "3ef6fe70a8a40e025c9ae500ce6154b73a68f1f1670d8b78a9e0764ac285f359",
+      "batch_drugs": [
+        "acetaminophen",
+        "guaifenesin",
+        "prednisolone",
+        "lusutrombopag",
+        "nilotinib",
+        "olanzapine"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

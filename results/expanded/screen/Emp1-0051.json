@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 51,
+    "prompts_sha256": "67eec3db649cfbf41b07a88844f174854da6515bf3723151f4ad6c89817e726a"
+  },
+  "predictions": [
+    {
+      "drug": "dacarbazine",
+      "text": "+TMSB10 -CXCL2 +PLEC -MT2A +PFKFB4 -MT-ND5 +FTH1 -MT-CYB +HLA-B -TFPI +HLA-A -CD55 +AGRN -FOSB +CTSD -PPP1R15A +ZMIZ2 -UBB +LAMA5 -YBX3 +C15ORF39 -TM4SF1 +CEP170B -ASPH +PRR36 -RBM8A +FBRS -ATF4 +BCL9L -MT-CO3 +CERS2 -ALCAM +MYH14 -HMGCS1 +ISYNA1 -MT-ND4L +SLC4A2 -CCDC88A +TCIRG1 -ARHGAP20",
+      "ended": false,
+      "seed": 170051,
+      "prompt_sha256": "3d5a13da35da1178ab6f780d0d26346d660bec21791b6e5ac81c266ceaa2e0b3",
+      "batch_drugs": [
+        "dacarbazine",
+        "misoprostol",
+        "asenapine",
+        "trofinetide",
+        "crizotinib",
+        "lenalidomide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "misoprostol",
+      "text": "+TMSB10 -SFTPA2 +ALDOA -SFTPB +RPS19 -SLC34A2 +RPL36 -MT-CYB +RPLP2 -MT-CO3 +RPS3 -MT-ND1 +RPS27A -MT-CO2 +RPL36A -MT-CO1 +RPL13A -AREG +RPS17 -NFKBIA +RPL35A -MT-ATP6 +RPL26 -ZFP36 +RPL31 -NPC2 +RPL37 -CD55 +RPLP1 -JUND +RPS29 -ELF3 +RPS12 -FOSB +RPS15A -TM4SF1 +RPL37A -NFKBIZ +RPS6 -KRT7",
+      "ended": false,
+      "seed": 170051,
+      "prompt_sha256": "8958dfaed5ad088b53a4a5e726f38ea5d32ae2c26a0c482c20a6e40c249e75ec",
+      "batch_drugs": [
+        "dacarbazine",
+        "misoprostol",
+        "asenapine",
+        "trofinetide",
+        "crizotinib",
+        "lenalidomide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "asenapine",
+      "text": "+TMSB10 -MT-CYB +PLEC -CXCL2 +HLA-B -MT-ND5 +FTH1 -MT-CO3 +C15ORF39 -MT-ND1 +PFKFB4 -PON3 +CLIP2 -ARHGAP20 +ZMIZ2 -NKAIN3 +VEZF1 -IL6 +MEST -KRIT1 +DKK3 -DHRS7B +PXN -TMEM231 +GID8 -KLRC4-KLRK1 +STARD10 -KLRK1 +BEST1 -COQ9 +PRR36 -UNC13A +BCL9L -SEMA4A +SLC19A1 -ZNF816 +RGS14 -ZNF268 +SELENOM -MRPS14",
+      "ended": false,
+      "seed": 170051,
+      "prompt_sha256": "b923e2bccb858d4e5028ecfb613eb8ccc4887fe273cae555df812de1094ecca4",
+      "batch_drugs": [
+        "dacarbazine",
+        "misoprostol",
+        "asenapine",
+        "trofinetide",
+        "crizotinib",
+        "lenalidomide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "trofinetide",
+      "text": "+TMSB10 -SFTPA2 +PLEC -MT2A +PPARD -MT-CYB +MARCKSL1 -ELF3 +AFAP1 -MT-ND5 +INF2 -ATF4 +CEP170B -SPOCK1 +EPS8L2 -ZNF576 +FBRS -AIM2 +ANKRD52 -RPS24 +CLIP3 -MT-CO3 +CLPTM1 -DHRS7B +GLUL -BHLHE41 +CRTC1 -KLRC4 +STARD10 -SEMA4A +ISYNA1 -TMEM116 +LTBP3 -SURF6 +PLEC -FZD7 +TCIRG1 -COMMD2 +MAU2 -MORN2",
+      "ended": false,
+      "seed": 170051,
+      "prompt_sha256": "c36956041de6dcbeb63d3e191eed82f4d10aa0161e4a1f40c2c7c8551583675e",
+      "batch_drugs": [
+        "dacarbazine",
+        "misoprostol",
+        "asenapine",
+        "trofinetide",
+        "crizotinib",
+        "lenalidomide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "crizotinib",
+      "text": "+TMSB10 -MT2A +PFKFB4 -CXCL2 +PKM -MT-ND5 +HMGA1 -MT-CYB +EGR1 -SDC4 +PLEC -PPP1R15A +PHLDA1 -TFPI +GPI -MED12L +GM2A -SYT9 +PXN -DHRS7B +NKAIN1 -TMEM231 +CEP170B -BHLHE41 +VEZF1 -ZNF576 +LSR -KRIT1 +PGK1 -SEMA4A +PLP2 -SURF6 +INF2 -KLRC4-KLRK1 +ZMIZ2 -KLRK1 +C15ORF39 -ATF4 +PRR36 -MORN2",
+      "ended": false,
+      "seed": 170051,
+      "prompt_sha256": "32b1597c73d78df973e5bfd4ebd7f881a716093371e9ca0406b7cc21fec1e5c5",
+      "batch_drugs": [
+        "dacarbazine",
+        "misoprostol",
+        "asenapine",
+        "trofinetide",
+        "crizotinib",
+        "lenalidomide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "lenalidomide",
+      "text": "+TMSB10 -MT2A +PLEC -CXCL2 +EGR1 -TFPI +ABCC3 -FOSB +INF2 -RND3 +RNF187 -ZNF576 +C15ORF39 -AIM2 +TCIRG1 -GUCY1A2 +C1ORF226 -SEMA4A +ITPA -DYNLL1 +LAMA5 -LINS1 +ISYNA1 -DHRS7B +PPARD -TMEM231 +HPCAL4 -SPX +GSK3A -MRM3 +GJA3 -MED12L +AGRN -MORN2 +RETREG3 -ZNF365 +ZFAND2B -TMEM116 +CAPN15 -GINS3",
+      "ended": false,
+      "seed": 170051,
+      "prompt_sha256": "5b5dc4da61c507530848d45d361288c2950c7550423473bfbb572f84e090d4b2",
+      "batch_drugs": [
+        "dacarbazine",
+        "misoprostol",
+        "asenapine",
+        "trofinetide",
+        "crizotinib",
+        "lenalidomide"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

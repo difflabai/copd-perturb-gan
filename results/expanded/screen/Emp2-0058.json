@@ -1,0 +1,25 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 58,
+    "prompts_sha256": "049d538b8fc4e917b0630128bc096f0e05519bc53a30d7cd3c81f519aeb92605"
+  },
+  "predictions": [
+    {
+      "drug": "glucagon",
+      "text": "+TMSB10 -PON3 +FTL -NKAIN3 +RPS27A -MMD +MYL6 -ARHGAP20 +MIF -KLRC4-KLRK1 +FTH1 -ATF4 +GM2A -TMEM231 +RPL14 -ZNF576 +RPL9 -MRPS14 +RPLP2 -TMEM231 +RPS15A -SPX +RPS19 -SEMA4A +RPL15 -KRIT1 +RPL29 -UNC13A +RPL13A -CCDC174 +RPS26 -BCL3 +RPL24 -FZD7 +UBA52 -ZNF704 +RPL35A -COL24A1 +RPS29 -ARHGDIA",
+      "ended": false,
+      "seed": 171058,
+      "prompt_sha256": "0cbe261b97cc970d64cb2c2aab2c9b1f03495f05a28cf8eb0dbcc6c9875c9d26",
+      "batch_drugs": [
+        "glucagon"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

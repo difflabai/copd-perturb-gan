@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 41,
+    "prompts_sha256": "aebed31ee25439447f90103176345b1e99db38619f620124a8587d97fab8abda"
+  },
+  "predictions": [
+    {
+      "drug": "donepezil hydrochloride",
+      "text": "+FTH1 -SFTPA2 +FN1 -SFTPC +TMSB10 -PELO +PLEC -ATF4 +HLA-B -DHRS7B +PHLDA1 -SEMA4A +HLA-A -ZNF576 +ACTG1 -BHLHE41 +ZMIZ2 -SURF6 +HLA-C -MED12L +PGK1 -MTMR2 +STARD10 -PRRC2C +CTSD -UNC13A +GPX4 -TMEM231 +PKM -KLRC4 +C15ORF39 -PCDHGA8 +TGFBI -DPM2 +CEP170B -COMMD2 +PRR36 -MT2A +TCIRG1 -ZNF704",
+      "ended": false,
+      "seed": 172041,
+      "prompt_sha256": "a13610d4c986fdf405c9ccc2360cf02549064ab7bc466eea0695428a926efb60",
+      "batch_drugs": [
+        "donepezil hydrochloride",
+        "difluprednate",
+        "chlorzoxazone",
+        "droxidopa",
+        "ofloxacin",
+        "natamycin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "difluprednate",
+      "text": "+GPI -NPC2 +EGR1 -ATF4 +PXN -ZNF576 +PLEC -CDKN2AIPNL +SON -COMMD2 +ANKRD11 -KRIT1 +PTPRS -MT2A +EWSR1 -IL6 +MED15 -POLD4 +NSD2 -TMEM116 +HYOU1 -PIP4P1 +ELP2 -ZNF576 +EGLN1 -TMEM231 +MAPKAPK2 -KLRC4 +HPCAL1 -ARHGAP20 +EPN1 -SPX +SH3GLB1 -GUCY1A2 +GATAD2B -SIAH1 +BAZ2A -SEMA4A +DVL3 -MRPS14",
+      "ended": false,
+      "seed": 172041,
+      "prompt_sha256": "d07894b769dacafaa55d5fd6377a7aeaa6b6e08785dacde93f312b28b8f8c8f6",
+      "batch_drugs": [
+        "donepezil hydrochloride",
+        "difluprednate",
+        "chlorzoxazone",
+        "droxidopa",
+        "ofloxacin",
+        "natamycin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "chlorzoxazone",
+      "text": "+FTH1 -NFKB1 +HLA-B -MT2A +FN1 -CRIM1 +TMSB10 -PRRC2C +KRT18 -FOSB +PLEC -ETNK1 +HLA-C -MMD +PLEC -TDG +AGRN -ATF4 +IFITM3 -SRSF10 +COL6A2 -CTTNBP2NL +HLA-A -SEMA4A +EPS8L2 -RAB8B +ALDOA -SAR1A +INF2 -MT-ND5 +IL27RA -PTP4A1 +MARCKSL1 -MT-ATP6 +DBN1 -RTN4 +CEP170B -TMEM161B +ACTB -MT-CO3",
+      "ended": false,
+      "seed": 172041,
+      "prompt_sha256": "70375cd839d2cd88a872b15bd8dbe487d38ea4035ca298df4ffe63eb994cb609",
+      "batch_drugs": [
+        "donepezil hydrochloride",
+        "difluprednate",
+        "chlorzoxazone",
+        "droxidopa",
+        "ofloxacin",
+        "natamycin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "droxidopa",
+      "text": "+TMSB10 -SFTPA2 +PLEC -MT-ND5 +PKM -MT-CYB +CLIP2 -MT2A +PHLDA1 -ALCAM +TIMP1 -PPP1R15A +SOX4 -SEMA4A +PPARD -ARHGAP20 +CSNK1D -TMEM231 +TCIRG1 -BHLHE41 +SLC4A2 -KLRC4 +LSR -DHRS7B +RNF187 -UNC13A +GPI -KLRC4-KLRK1 +DVL3 -DYRK3 +VEZF1 -ZNF12 +EPN1 -FZD7 +C15ORF39 -FBLN5 +INF2 -MAP9 +KDELR1 -ATF4",
+      "ended": false,
+      "seed": 172041,
+      "prompt_sha256": "fe466816fbab52212cbd076596f4c6eae51c46dcfb70379f4405bdbcea7edc05",
+      "batch_drugs": [
+        "donepezil hydrochloride",
+        "difluprednate",
+        "chlorzoxazone",
+        "droxidopa",
+        "ofloxacin",
+        "natamycin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ofloxacin",
+      "text": "+TMSB10 -SFTPA2 +PLEC -MT-ND5 +FTH1 -TFPI +ACTG1 -MT-CYB +PPARD -GUCY1A2 +S100A1 -ZNF576 +SOX4 -TMEM231 +PGK1 -DHRS7B +PHLDA1 -MMD +VEGFA -UNC13A +C15ORF39 -MED12L +INF2 -SEMA4A +TMEM130 -ATF4 +STARD10 -ZNF704 +HMGA1 -KLRC4 +CTSD -BHLHE41 +HLA-B -MTMR2 +CEP170B -NKAIN3 +TCIRG1 -DYRK3 +SLC4A2 -ARHGAP20",
+      "ended": false,
+      "seed": 172041,
+      "prompt_sha256": "d8f7afb66fcb0fba942a3655bbdea58370acdbd8d047c7e114fcb0ecc2a2c261",
+      "batch_drugs": [
+        "donepezil hydrochloride",
+        "difluprednate",
+        "chlorzoxazone",
+        "droxidopa",
+        "ofloxacin",
+        "natamycin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "natamycin",
+      "text": "+TMSB10 -ELF3 +FTH1 -JUN +ALDOA -FOSB +PGK1 -CD55 +HSPA8 -ZFP36 +RPS27A -AREG +ENO1 -MT-ND1 +KRT18 -NFKBIZ +TMSB4X -MT-CO3 +ACTB -MT-CYB +MYH9 -JUND +MSN -PTP4A1 +PLEC -SFTPA2 +APLP2 -ANKRD50 +MYL6 -SEMA4A +FLNA -MT-ND2 +RPLP0 -RHOB +HNRNPH1 -MX2 +AP2A1 -PNRC1 +DSP -DHFR",
+      "ended": false,
+      "seed": 172041,
+      "prompt_sha256": "f55aeb54bfb7009ebe1e67b65aac85da7e4121f36a6237d0086123f0dbc17b23",
+      "batch_drugs": [
+        "donepezil hydrochloride",
+        "difluprednate",
+        "chlorzoxazone",
+        "droxidopa",
+        "ofloxacin",
+        "natamycin"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

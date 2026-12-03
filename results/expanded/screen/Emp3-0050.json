@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 50,
+    "prompts_sha256": "8128eae116b059d83bdd33cc250bad0a6779b975fc5bd5707dacae747cba7e05"
+  },
+  "predictions": [
+    {
+      "drug": "brompheniramine maleate",
+      "text": "+TMSB10 -MT-ND5 +PLEC -MT2A +FN1 -FOSB +ACTG1 -TFPI +ACTB -MT-CYB +FTH1 -LTBP1 +C15ORF39 -NKAIN3 +PHLDA1 -SEMA4A +INF2 -TMEM231 +TGFBI -DHRS7B +HMGA1 -MTMR2 +SOX4 -PHF6 +LSR -KLRC4-KLRK1 +ZMIZ2 -DYRK3 +ZBTB7B -BHLHE41 +PXN -PYGO2 +SLC4A2 -MMD +AGRN -AIM2 +TCIRG1 -ZNF576 +SEMA3B -ZNF704",
+      "ended": false,
+      "seed": 172050,
+      "prompt_sha256": "8b85607a94c7794b7aa51fb2cb70c9f999b30dc97cb563a9745df4ab43b60d75",
+      "batch_drugs": [
+        "brompheniramine maleate",
+        "nevirapine",
+        "teriflunomide",
+        "alcaftadine",
+        "binimetinib",
+        "floxuridine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "nevirapine",
+      "text": "+PFKFB4 -NFKBIZ +TMSB10 -MT2A +ACTB -FOSB +PLEC -TFPI +FN1 -MT-ND5 +NES -CRIM1 +ACTG1 -SYT9 +P4HA1 -MMD +PYGB -SEMA4A +TCEANC2 -RND3 +ISYNA1 -RTN4 +RFX1 -LIF +SLC4A2 -GUCY1A2 +NKAIN1 -MTMR2 +CAMKK2 -SURF6 +NBEAL2 -ZNF576 +PRR36 -SPRED3 +TMEM130 -TMEM231 +CSF2RA -ZNF365 +HPCAL4 -PHF6",
+      "ended": false,
+      "seed": 172050,
+      "prompt_sha256": "64066f35874c83409ab89e33f162590528b1e3b0540eb661514d1a8abcc57a87",
+      "batch_drugs": [
+        "brompheniramine maleate",
+        "nevirapine",
+        "teriflunomide",
+        "alcaftadine",
+        "binimetinib",
+        "floxuridine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "teriflunomide",
+      "text": "+PLEC -SFTPA2 +VEGFA -MT-ND1 +MED15 -MT-CO3 +FEM1C -MT-ND3 +LENG8 -MT-CYB +BHLHE40 -MT-ATP6 +PKM -MT-CO1 +ALDOA -CD55 +KCMF1 -ZFP36 +UPP1 -ALCAM +PTPRF -FOSB +PSAP -PNRC1 +NONO -APLP2 +SF3B1 -ARHGAP20 +FLNA -MT-CO2 +ZMIZ1 -ETNK1 +NCOR2 -STEAP4 +ARRDC3 -MT-ND2 +MYH14 -HDX +NAB2 -RPS24",
+      "ended": false,
+      "seed": 172050,
+      "prompt_sha256": "5a1be05b072cb65e5059187ff24893c04de5ad20a11be4776e09bf7526aa356e",
+      "batch_drugs": [
+        "brompheniramine maleate",
+        "nevirapine",
+        "teriflunomide",
+        "alcaftadine",
+        "binimetinib",
+        "floxuridine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "alcaftadine",
+      "text": "+FN1 -FOSB +TMSB10 -APLP2 +FTH1 -PRRC2C +VEGFA -ASPH +HLA-B -SEMA4A +AHNAK -MT-ND5 +PKM -SAR1A +IFITM3 -DYRK3 +PLEC -ARHGAP20 +PSAP -TMEM231 +ITGA3 -SYT9 +TGFBI -MMD +HLA-A -ZNF704 +HLA-C -KLRC4-KLRK1 +EIF4H -PHF6 +ZMIZ2 -BHLHE41 +BHLHE40 -DHRS7B +SEMA3B -NKAIN3 +CIB1 -SURF6 +SCNN1A -ABITRAM",
+      "ended": false,
+      "seed": 172050,
+      "prompt_sha256": "b5112b89f2c268a40b2b60a8d97f477a33ea2cb981a3843457f5a8f918020054",
+      "batch_drugs": [
+        "brompheniramine maleate",
+        "nevirapine",
+        "teriflunomide",
+        "alcaftadine",
+        "binimetinib",
+        "floxuridine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "binimetinib",
+      "text": "+TMSB10 -SFTPC +FTH1 -CXCL2 +FN1 -PELO +HLA-B -MT2A +PLEC -AREG +PHLDA1 -PRRC2C +C15ORF39 -DSTN +KDELR1 -AHCYL1 +PGK1 -RND3 +ZMIZ2 -ETNK1 +BCL9L -MTMR2 +TGFBI -LIF +SLC4A2 -PON3 +CEP170B -UNC13B +NKAIN1 -PHF6 +ISYNA1 -RO60 +RPS15A -ZNF704 +RPL18A -SURF6 +GAS6 -BHLHE41 +TCIRG1 -GUCY1A2",
+      "ended": false,
+      "seed": 172050,
+      "prompt_sha256": "0f6d2877b66492ccb4690694c95f94d0f4127b9eb9ade2374dedcce707410544",
+      "batch_drugs": [
+        "brompheniramine maleate",
+        "nevirapine",
+        "teriflunomide",
+        "alcaftadine",
+        "binimetinib",
+        "floxuridine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "floxuridine",
+      "text": "+TMSB10 -MT2A +ACTB -SLIT2 +FTH1 -TFPI +PLEC -DOCK3 +CSF2RA -NKAIN3 +CDH3 -UTP25 +KRT18 -MMD +ACTG1 -ZNF704 +TPM4 -FOSB +OCIAD2 -C14ORF132 +HLA-B -UNC13B +TMSB4X -MAP4K3 +IFI27 -RND3 +EPS8L2 -PHF6 +MYH9 -HAS2 +CGN -ZNF365 +MYL6 -UBR3 +CFL1 -SRSF7 +DSP -PLAA +IFITM3 -SYT9",
+      "ended": false,
+      "seed": 172050,
+      "prompt_sha256": "a5af67a2feb75ee0dee25c31af8449ebc7d7800736c73ffb4dc3614e46bdc7fa",
+      "batch_drugs": [
+        "brompheniramine maleate",
+        "nevirapine",
+        "teriflunomide",
+        "alcaftadine",
+        "binimetinib",
+        "floxuridine"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

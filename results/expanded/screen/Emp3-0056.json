@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 56,
+    "prompts_sha256": "29e68a8bf17c98595349e07f829a597f20ecb475ff253c1ed55b7a3f10af3c3f"
+  },
+  "predictions": [
+    {
+      "drug": "daptomycin",
+      "text": "+TPM4 -SFTPB +PLEC -NPC2 +DST -HOPX +MYH9 -ELF3 +ACTG1 -SLC34A2 +MAP1B -MT-CO3 +SBF2 -MT-CYB +SEMA3B -ASPH +CD151 -MT-CO1 +THSD4 -NFKBIA +KCNQ5 -NDUFA4 +AKAP12 -TUBB4B +AHNAK2 -MT-ATP6 +PALM2AKAP2 -POLR2L +NR3C2 -YBX3 +PIK3CD -ID1 +LPP -FUCA1 +NHS -POLR2A +SHANK2 -MAP3K8 +RRAS2 -RGS2",
+      "ended": false,
+      "seed": 172056,
+      "prompt_sha256": "38f4accc0d57796cf71fd196ba74dd03d0b927c433ff975b550242e253db3ebb",
+      "batch_drugs": [
+        "daptomycin",
+        "voclosporin",
+        "cosyntropin",
+        "pramlintide acetate",
+        "semaglutide",
+        "dasiglucagon"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "voclosporin",
+      "text": "+TMSB10 -SFTPA2 +PLEC -MT-ND5 +FTH1 -MT-CYB +FN1 -TFPI +HLA-B -MT2A +EEF1A2 -FOSB +PFKFB4 -EPS8 +BEST1 -RTN4 +LENG8 -ALCAM +ACTG1 -LIF +PKM -NFKB1 +TCIRG1 -PPP1R15A +PHLDA1 -NFKBIZ +GM2A -SEMA4A +RPS15A -RND3 +ISYNA1 -SDC4 +PRR36 -ATF4 +SLC4A2 -AIM2 +SMYD2 -KLHL29 +LSR -TMEM231",
+      "ended": false,
+      "seed": 172056,
+      "prompt_sha256": "33b0011c50cb975ee0d6004b4b168a7ec65fecff8080f1b00863a65f3e8883ed",
+      "batch_drugs": [
+        "daptomycin",
+        "voclosporin",
+        "cosyntropin",
+        "pramlintide acetate",
+        "semaglutide",
+        "dasiglucagon"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cosyntropin",
+      "text": "+TMSB10 -SFTPA2 +PLEC -SFTPA1 +PHLDA1 -CYP4B1 +RPS27A -SEMA4A +PFKFB4 -ARHGAP20 +IL27RA -TMEM231 +SLC18B1 -KLRC4-KLRK1 +DDX42 -MT2A +CSF2RA -MMD +STARD10 -KRIT1 +NKAIN1 -JUNB +MRPL49 -LIF +MPND -BCL3 +CUL9 -ARHGDIA +GATD1 -ATF4 +DPH2 -DPP9 +CACNG7 -MTMR2 +TNPO2 -UNC13A +NKD2 -TMEM231 +MSI1 -ZNF704",
+      "ended": false,
+      "seed": 172056,
+      "prompt_sha256": "895b585f2eb694d35dc13c3f87a558339c0fdd223d520df253237af35850c09d",
+      "batch_drugs": [
+        "daptomycin",
+        "voclosporin",
+        "cosyntropin",
+        "pramlintide acetate",
+        "semaglutide",
+        "dasiglucagon"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "pramlintide acetate",
+      "text": "+TMSB10 -PON3 +HMGA1 -MMD +UBA52 -KRIT1 +MYL6 -KLRC4-KLRK1 +RPS27A -ARHGAP20 +RPL9 -TMEM231 +PXN -COQ9 +ATP5F1E -H1-4 +KDELR1 -ARHGDIA +RPL35A -MRPS14 +PKM -ATF4 +RPS15A -ZNF576 +RPS26 -DHRS7B +RPL29 -NKAIN3 +ANAPC15 -SEMA4A +RPL23A -UNC13A +RPS29 -BDNF +RAN -ZNF576 +RPL10 -MTMR2 +DRAP1 -ZNF268",
+      "ended": false,
+      "seed": 172056,
+      "prompt_sha256": "606db0100991fcb3007f1eb870a56ddeecab86b5d008497589dd6cd45b455aad",
+      "batch_drugs": [
+        "daptomycin",
+        "voclosporin",
+        "cosyntropin",
+        "pramlintide acetate",
+        "semaglutide",
+        "dasiglucagon"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "semaglutide",
+      "text": "+TMSB10 -SFTPB +HMGA1 -CXCL2 +PHLDA1 -SFTPA2 +PKM -SFTPD +PLEC -MT-ND5 +HSPA8 -MT-CYB +EEF1A1 -ARHGAP20 +RPL36A -ZNF576 +RPL9 -COQ9 +UBA52 -KLRC4-KLRK1 +RPL10 -DHRS7B +DCBLD2 -BHLHE41 +MIF -SEMA4A +RPS26 -UNC13A +DRAP1 -ARHGDIA +RPL17 -ZNF576 +RPS19 -KRIT1 +RPL35A -ABITRAM +RPLP2 -MTMR2 +RPL23A -KIAA0753",
+      "ended": false,
+      "seed": 172056,
+      "prompt_sha256": "f76301b47f165a1ffaaf548f90c5acfe9902f9add2c5127327b41e0d21974698",
+      "batch_drugs": [
+        "daptomycin",
+        "voclosporin",
+        "cosyntropin",
+        "pramlintide acetate",
+        "semaglutide",
+        "dasiglucagon"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "dasiglucagon",
+      "text": "+TMSB10 -SFTPD +CACNG2 -JUN +MDK -ELF3 +FTH1 -MT2A +HLA-B -FOSB +CSF2RA -NFKBIZ +RPS27A -MT-ND5 +RPS29 -CXCL2 +RPLP2 -AKAP13 +RPS21 -SRRM2 +UBA52 -PPP1R15A +RPL35A -H1-10 +RPL31 -EPS8 +RPL13A -APLP2 +RPS19 -SEMA4A +RPS17 -TMEM231 +RPL37 -HEXA +RPS15A -KLRC4-KLRK1 +RPL23A -SENP3 +RPL36A -PON3",
+      "ended": false,
+      "seed": 172056,
+      "prompt_sha256": "cf97166d45d60d84804799ae1c3c1c2c41a97382e5b59c5dd91c600be8f64fef",
+      "batch_drugs": [
+        "daptomycin",
+        "voclosporin",
+        "cosyntropin",
+        "pramlintide acetate",
+        "semaglutide",
+        "dasiglucagon"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

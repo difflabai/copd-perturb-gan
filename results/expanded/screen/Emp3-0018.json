@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 18,
+    "prompts_sha256": "e12d6a295cf4166a88e6a7de424274fe9d6d6c569ebd2a12d51df9423a765ab4"
+  },
+  "predictions": [
+    {
+      "drug": "lomustine",
+      "text": "+PLEC -SFTPA2 +FTH1 -ATF4 +TMSB10 -DYRK3 +FN1 -SEMA4A +HLA-B -TMEM231 +CLIP2 -BHLHE41 +CTSD -ARHGAP20 +HLA-C -KLRC4-KLRK1 +ZMIZ2 -DHRS7B +DKK3 -UNC13A +L1CAM -KLRK1 +PKM -KLRC4 +PHLDA1 -ABITRAM +HLA-A -MORN2 +GM2A -MED12L +HID1 -ARHGDIA +CLCF1 -ZNF12 +BHLHE40 -DPM2 +CEP170B -LINS1 +RASA4 -ZNF365",
+      "ended": false,
+      "seed": 172018,
+      "prompt_sha256": "c674f89f461643787d2a9d1494e157281606364444df9c86cde558113385cb9d",
+      "batch_drugs": [
+        "lomustine",
+        "plerixafor",
+        "terlipressin",
+        "daprodustat",
+        "flibanserin",
+        "nitisinone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "plerixafor",
+      "text": "+CACNG2 -RRAD +TMSB10 -MT2A +FTH1 -AKAP13 +RCAN3 -FOSB +PLEC -PRRC2C +SQSTM1 -MMD +KRT7 -ATF4 +HLA-B -PTP4A1 +SOX4 -ZNF365 +EEF1A2 -CTTNBP2NL +MDK -DNM1L +FN1 -RDH10 +SFTPA2 -ERGIC2 +ACTG1 -ADGRA3 +CDC42EP1 -LIF +NES -ZNF704 +KRT18 -SCML1 +C15ORF39 -SPRED3 +STARD10 -MTMR2 +LITAF -ZNF576",
+      "ended": false,
+      "seed": 172018,
+      "prompt_sha256": "24507fe4b85a6d2d016bc0f6d5c5b0b0d2083d3db3fa38a5d5a4ff61746da237",
+      "batch_drugs": [
+        "lomustine",
+        "plerixafor",
+        "terlipressin",
+        "daprodustat",
+        "flibanserin",
+        "nitisinone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "terlipressin",
+      "text": "+TMSB10 -MT-CYB +PLEC -MT2A +FTH1 -ARHGAP20 +PGK1 -TMEM231 +CLIP2 -KLRC4-KLRK1 +TPD52L2 -MT-ND5 +CEP170B -BCL3 +GPI -UNC13A +VEZF1 -MMD +PRRC2A -ATF4 +CTDSP2 -ZNF576 +SLC4A2 -KLRK1 +C15ORF39 -DHRS7B +SOX13 -MRPS14 +HPCAL4 -COMMD2 +DPH2 -AIM2 +C12ORF76 -COQ9 +SMYD2 -DHRS7B +MGRN1 -ARHGDIA +ISYNA1 -LINS1",
+      "ended": false,
+      "seed": 172018,
+      "prompt_sha256": "ce68c8938b0c1d890ef6489037e7f46000de286994ffa59879a94a39210a9231",
+      "batch_drugs": [
+        "lomustine",
+        "plerixafor",
+        "terlipressin",
+        "daprodustat",
+        "flibanserin",
+        "nitisinone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "daprodustat",
+      "text": "+ACTB -MT2A +FN1 -FOSB +TMSB10 -RTN4 +FTH1 -EPS8 +PLEC -EMP1 +HLA-B -RND3 +IL13RA1 -SYT9 +MDH2 -PRRC2C +SLC4A2 -CSNK1A1 +LTBP3 -SUCO +HLA-A -ATF4 +KRT7 -AHR +EEF1A2 -CRIM1 +PRR36 -PPP2CB +IPO13 -SENP3 +RABGGTA -SURF6 +XAB2 -SPX +SYVN1 -ZNF365 +ISYNA1 -GDAP2 +ST6GALNAC5 -UTP25",
+      "ended": false,
+      "seed": 172018,
+      "prompt_sha256": "610f7480c080cb083ef0816cee38b4d3da013c13cece56a414f5e76b69e43a6a",
+      "batch_drugs": [
+        "lomustine",
+        "plerixafor",
+        "terlipressin",
+        "daprodustat",
+        "flibanserin",
+        "nitisinone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "flibanserin",
+      "text": "+TMSB10 -ARHGAP20 +PLEC -ALCAM +FTH1 -MT2A +PGK1 -GUCY1A2 +CAST -ZNF576 +PKM -DHRS7B +ACTG1 -SURF6 +PHLDA1 -TMEM231 +CEP170B -KLRC4 +BHLHE40 -BHLHE41 +CLCF1 -SEMA4A +HMGA1 -KLRC4-KLRK1 +CNIH4 -PCDHGA8 +KDELR1 -MMD +CDCP1 -MED12L +RETREG3 -SPRED3 +SYVN1 -COL24A1 +PXN -COMMD2 +DDX42 -SPX +VEZF1 -UNC13A",
+      "ended": false,
+      "seed": 172018,
+      "prompt_sha256": "6bbab14d9ba4fba5324a88b29ad78de2abb7d6c9bc0a6f0595b9eca4d5711ee2",
+      "batch_drugs": [
+        "lomustine",
+        "plerixafor",
+        "terlipressin",
+        "daprodustat",
+        "flibanserin",
+        "nitisinone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "nitisinone",
+      "text": "+PLEC -CXCL2 +PHLDA1 -ARHGAP20 +PKM -DHRS7B +SEMA3B -BHLHE41 +TMSB10 -TMEM231 +PGK1 -KLRC4-KLRK1 +P4HA1 -DYRK3 +PLP2 -SYT9 +ZMIZ2 -PON3 +BHLHE40 -KLRK1 +GPI -SURF6 +KDELR1 -SEMA4A +CSTB -ARHGDIA +PXN -SPTBN4 +CAST -PYGO2 +DNAJC5 -H1-4 +DKK3 -PLEKHM3 +INF2 -ZNF816 +IGF2 -PICK1 +PFKFB4 -MECR",
+      "ended": false,
+      "seed": 172018,
+      "prompt_sha256": "198703343b63784debefcae97b170adfcba94b26352a70647a03a1fce8674fe0",
+      "batch_drugs": [
+        "lomustine",
+        "plerixafor",
+        "terlipressin",
+        "daprodustat",
+        "flibanserin",
+        "nitisinone"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

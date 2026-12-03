@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 8,
+    "prompts_sha256": "436fafb5a54aabc82dbfa470cf4d7d3d3aada4bdd17d154fdf031e678625d218"
+  },
+  "predictions": [
+    {
+      "drug": "valrubicin",
+      "text": "+TMSB10 -ALCAM +PKM -PON3 +HLA-B -GUCY1A2 +LENG8 -SPOCK1 +PLEC -MMD +TCIRG1 -BHLHE41 +CEP170B -KLRC4-KLRK1 +TMEM248 -ZNF576 +PFKFB4 -ZNF568 +BAZ2A -DHRS7B +GPI -SYT9 +PXN -SEMA4A +BCL9L -PTER +PRRC2A -KLRC4 +CSNK1D -TMEM231 +GATAD2B -AIM2 +SMTN -SURF6 +C15ORF39 -NDUFB3 +ZFYVE1 -MRPS14 +CD276 -CDKN2AIPNL",
+      "ended": false,
+      "seed": 170008,
+      "prompt_sha256": "b751c7d4ea4cccf57ae79d0d052c10776437a613d3ea8cf33f796ff0b098cba9",
+      "batch_drugs": [
+        "valrubicin",
+        "bexarotene",
+        "ergocalciferol",
+        "triclosan",
+        "stiripentol",
+        "canagliflozin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "bexarotene",
+      "text": "+TMSB10 -MT2A +PLEC -CD55 +FN1 -SDC4 +ISYNA1 -FOSB +FTH1 -RTN4 +PFKFB4 -CRIM1 +EEF1A2 -ALCAM +RASA4 -SYT9 +SLC4A2 -MMD +PRR36 -AIM2 +INTS11 -SENP3 +NKAIN1 -ZNF704 +C15ORF39 -LIF +CEP170B -GUCY1A2 +CAPN15 -TMEM116 +PRR36 -SEMA4A +NKAIN1 -BHLHE41 +CSF2RA -ZNF576 +HFM1 -KLRK1 +CAMKK2 -UNC13A",
+      "ended": false,
+      "seed": 170008,
+      "prompt_sha256": "9fad865e5bc3ba1384a4e0c9062dbbcbfd6221d79a9b99b83fc077e3528111b6",
+      "batch_drugs": [
+        "valrubicin",
+        "bexarotene",
+        "ergocalciferol",
+        "triclosan",
+        "stiripentol",
+        "canagliflozin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ergocalciferol",
+      "text": "+TMSB10 -SFTPA2 +FTH1 -SFTPB +ALDOA -MT-CO2 +RPS19 -MT-ND1 +KRT18 -MT-CO3 +MYH9 -MT-CYB +ACTB -MT-CO1 +PLEC -MT-ND2 +HNRNPH1 -MT-ND4L +TACSTD2 -NPC2 +DSP -MT-ATP6 +S100A13 -JUND +MYL6 -MT-ND3 +APLP2 -MDK +ENO1 -DPP4 +EIF3A -DHFR +LSR -AMIGO2 +SERPINE1 -MUC20 +TNIP1 -MGLL +BIRC3 -LITAF",
+      "ended": false,
+      "seed": 170008,
+      "prompt_sha256": "d44740ee58862f5ced07daea89774938344848a4b8db64fb3cee6b4a30130c1a",
+      "batch_drugs": [
+        "valrubicin",
+        "bexarotene",
+        "ergocalciferol",
+        "triclosan",
+        "stiripentol",
+        "canagliflozin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "triclosan",
+      "text": "+TMSB10 -SFTPA2 +FN1 -MT2A +SFTPA2 -MT-ND5 +PLEC -TFPI +FTH1 -MT-CYB +EEF1A2 -NFKBIZ +C15ORF39 -SENP3 +KDELR1 -ZNF576 +SMIM26 -DHRS7B +CTSD -TMEM231 +LSR -BHLHE41 +ISYNA1 -KLRC4-KLRK1 +MED15 -MED12L +TCIRG1 -ARHGAP20 +GPI -SEMA4A +MGRN1 -MMD +RPS15A -ZNF704 +HPCAL4 -UNC13A +DKK3 -ZNF576 +NKAIN1 -SPRED3",
+      "ended": false,
+      "seed": 170008,
+      "prompt_sha256": "63d094fd838476a0b992847930c7fecc69b5523deda2afb523b7e3c29c34f53d",
+      "batch_drugs": [
+        "valrubicin",
+        "bexarotene",
+        "ergocalciferol",
+        "triclosan",
+        "stiripentol",
+        "canagliflozin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "stiripentol",
+      "text": "+RCAN3 -SFTPA2 +PFKFB4 -MT2A +TMSB10 -CXCL2 +CSF2RA -LMO7 +RIPOR2 -ERRFI1 +ACTB -TFPI +PTCRA -JUNB +PYCR1 -RND3 +PRR36 -NRG1 +DUSP15 -PELO +MARCKSL1 -CDH11 +ABCC3 -CRIM1 +ATP13A2 -IGF2 +ERMAP -ETNK1 +ITPKA -USP32 +PLEC -HAS2 +PEAK3 -TMEM163 +TCEANC2 -LIF +SSNA1 -SMURF1 +DACT3 -LHFPL2",
+      "ended": false,
+      "seed": 170008,
+      "prompt_sha256": "3e274bcd864c1b43cb776928862f5d2acb0441a15f9101b7b77adfc94c4f99ca",
+      "batch_drugs": [
+        "valrubicin",
+        "bexarotene",
+        "ergocalciferol",
+        "triclosan",
+        "stiripentol",
+        "canagliflozin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "canagliflozin",
+      "text": "+TMSB10 -CYP4B1 +PLEC -ZNF576 +PHLDA1 -MT2A +GPI -DHRS7B +PKM -ARHGAP20 +VEZF1 -MMD +HMGA1 -MRPS14 +CTDSP2 -ATF4 +GATAD2B -UNC13A +BAZ2A -SEMA4A +CEP170B -MTMR2 +DDX42 -TMEM231 +DPH2 -KLRC4-KLRK1 +C15ORF39 -PCDHGA8 +RGS14 -ZNF576 +PRR36 -KRIT1 +CRTC1 -ARHGDIA +NTAQ1 -COMMD2 +MED15 -BHLHE41 +RRP1 -IL6",
+      "ended": false,
+      "seed": 170008,
+      "prompt_sha256": "a97c320c7633ded702d4a31e2c82726c4e77c2b925ae8c6b17129b1194baad14",
+      "batch_drugs": [
+        "valrubicin",
+        "bexarotene",
+        "ergocalciferol",
+        "triclosan",
+        "stiripentol",
+        "canagliflozin"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

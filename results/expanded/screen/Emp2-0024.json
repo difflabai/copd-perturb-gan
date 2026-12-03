@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 24,
+    "prompts_sha256": "9134e2ea7d56df0a3868e8fc31aa264a58ae7f81d2d0cab83d939635153e69ea"
+  },
+  "predictions": [
+    {
+      "drug": "ceftazidime",
+      "text": "+PLEC -MT-CYB +FTH1 -NPC2 +TMSB10 -MT2A +FN1 -MT-CO3 +ACTG1 -CXCL2 +PGK1 -MT-ND5 +UPP1 -ALCAM +PSAP -PPP2CB +BHLHE40 -ATF4 +INF2 -SEMA4A +SEMA3B -PRRC2C +AHNAK -TMEM231 +PKM -ARHGAP20 +EEF1A2 -SURF6 +GPI -ZNF576 +ALDOA -DHRS7B +PHLDA1 -KLRC4-KLRK1 +EIF3D -PIP4P1 +KRT18 -BHLHE41 +MDH2 -IL1A",
+      "ended": false,
+      "seed": 171024,
+      "prompt_sha256": "f68eb5f8953470987a5e22f8bee579a510d6f8bc61c9bf666da3e05f9e54b983",
+      "batch_drugs": [
+        "ceftazidime",
+        "avacopan",
+        "naltrexone hydrochloride",
+        "lansoprazole",
+        "levomenthol",
+        "pasireotide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "avacopan",
+      "text": "+TMSB10 -MT2A +FN1 -EZR +FTH1 -FOSB +PLEC -AKAP13 +ACTG1 -RRAD +SCNN1A -SRSF7 +RPS15A -PPP1R15A +RPL36 -RND3 +RPS21 -TOR1AIP2 +RPL35A -FAM107B +RPLP2 -MIDN +RPL17 -RTN4 +C15ORF39 -DNM1L +RPL23A -PRRC2C +RPL30 -KIF5B +RPS25 -CSNK1A1 +RPL18A -DOCK3 +RPS27A -SLIT2 +RPL31 -EMP1 +RPL28 -CDH11",
+      "ended": false,
+      "seed": 171024,
+      "prompt_sha256": "6bc494dce3436278284ac604c664eca68770cac62225353cba56a0a3e6f164be",
+      "batch_drugs": [
+        "ceftazidime",
+        "avacopan",
+        "naltrexone hydrochloride",
+        "lansoprazole",
+        "levomenthol",
+        "pasireotide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "naltrexone hydrochloride",
+      "text": "+TMSB10 -MT2A +FTH1 -IFI27 +UBE2S -ARHGAP20 +PHLDA2 -JUNB +GRK6 -CYB5A +KLF10 -POLD4 +UBC -HERPUD1 +HMGN2 -IFITM3 +MIF -DYNLL1 +PTTG1 -ETV6 +CKS1B -GOLGA5 +NUP58 -MIA2 +BIRC2 -MYO5A +SUN3 -MT-CYB +HES1 -DOCK3 +IL27RA -DTX3 +STIP1 -SLC7A11 +EIF4A3 -USP6NL +GDPD4 -GOSR1 +OPA3 -EVL",
+      "ended": false,
+      "seed": 171024,
+      "prompt_sha256": "b1a908dcbb97eef52c3a96763400219e498220d726b8c0a7186130274a8f9e5e",
+      "batch_drugs": [
+        "ceftazidime",
+        "avacopan",
+        "naltrexone hydrochloride",
+        "lansoprazole",
+        "levomenthol",
+        "pasireotide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "lansoprazole",
+      "text": "+FN1 -MT2A +TMSB10 -FOSB +RFX1 -TOP1 +RCAN3 -PRRC2C +NUDC -AHR +FTH1 -RND3 +OCIAD2 -HNRNPU +SQSTM1 -CTTNBP2NL +UBC -CRIM1 +EEF1A2 -KRIT1 +PLEC -TLE4 +STARD10 -RO60 +INF2 -CUL3 +KDELR1 -MIDN +LGALS3 -UBXN4 +LITAF -RBMS1 +TGFBI -LIF +ACTG1 -MED13 +KRT18 -RAB8B +RPS15A -SPRED3",
+      "ended": false,
+      "seed": 171024,
+      "prompt_sha256": "3327140a6e41e1e83274a054fce984aad3e09210866c3f1ec42da5626fc5317c",
+      "batch_drugs": [
+        "ceftazidime",
+        "avacopan",
+        "naltrexone hydrochloride",
+        "lansoprazole",
+        "levomenthol",
+        "pasireotide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "levomenthol",
+      "text": "+TMSB10 -C4BPA +FTH1 -MT2A +PLEC -RTN4 +ACTG1 -SLIT2 +TMEM130 -AIM2 +MARCKSL1 -MAP4K3 +ACTB -DYRK3 +PGK1 -PRRC2C +SMYD2 -ZNF704 +KRT18 -SPX +FN1 -SYT9 +ISYNA1 -DHRS7B +KDELR1 -NRBF2 +CAMKK2 -NKAIN3 +STARD10 -ZNF365 +OCIAD2 -SEMA4A +PFKFB4 -BHLHE41 +IGDCC4 -PCDHGA8 +TAC3 -ZNF576 +NKAIN1 -PHF6",
+      "ended": false,
+      "seed": 171024,
+      "prompt_sha256": "b782c1a7eaafa75777c598ac60201893888579cd603da3baafd2bd5c60132412",
+      "batch_drugs": [
+        "ceftazidime",
+        "avacopan",
+        "naltrexone hydrochloride",
+        "lansoprazole",
+        "levomenthol",
+        "pasireotide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "pasireotide",
+      "text": "+TMSB10 -JUN +RCAN3 -MT-CYB +UBC -MT2A +PSMG3 -CXCL2 +NUDC -MT-ND5 +CSF2RA -MT-CO3 +RPS27A -MT-ND4 +RPL31 -PON3 +MARCKSL1 -ARHGAP20 +ATP5F1E -KRIT1 +MYL6 -ATF4 +RPS15A -TMEM231 +KIAA0040 -AOPEP +RPL29 -ZNF576 +HMGA1 -UNC13A +RPL36 -COL24A1 +UBA52 -KLRC4-KLRK1 +RPL13A -MMD +RPL17 -TMEM231 +RPS23 -MTMR2",
+      "ended": false,
+      "seed": 171024,
+      "prompt_sha256": "e0b4a80250626b9e6125336b04c429d3e85eeb4098e4c6dc36bd5abec163a91c",
+      "batch_drugs": [
+        "ceftazidime",
+        "avacopan",
+        "naltrexone hydrochloride",
+        "lansoprazole",
+        "levomenthol",
+        "pasireotide"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

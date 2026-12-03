@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 18,
+    "prompts_sha256": "7c167f3cfbc36d542018ce6d642d2ff6d0536cc7a60bc92981c6a06a6bf17e05"
+  },
+  "predictions": [
+    {
+      "drug": "etravirine",
+      "text": "+TMSB10 -MT2A +FN1 -FOSB +PLEC -RND3 +FTH1 -NR4A2 +SOX4 -NFKBIZ +HLA-B -PPP1R15A +VEGFA -PRRC2C +PHLDA1 -TOR1AIP2 +C15ORF39 -ATF4 +IL13RA1 -RTN4 +ANKS3 -CCDC88A +LSR -SRSF7 +CIB1 -BHLHE41 +PRKCZ -PTP4A1 +SLC4A2 -ETNK1 +ISYNA1 -ZNF365 +NKAIN1 -CETN2 +LTBP3 -SLC7A11 +LASP1 -PHF6 +C17ORF100 -ZNF704",
+      "ended": false,
+      "seed": 170018,
+      "prompt_sha256": "80b5aeaf3f9f73306cd6fbc21ef12b1f13cd273001b387b2eccc3cb8f04fbd89",
+      "batch_drugs": [
+        "etravirine",
+        "lusutrombopag",
+        "avacopan",
+        "palbociclib",
+        "pentoxifylline",
+        "lumateperone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "lusutrombopag",
+      "text": "+PLEC -MT-CO3 +ZMIZ1 -MT-CYB +TMSB10 -CXCL2 +SOX4 -MT-ND4 +FTH1 -MT-ND1 +CEP170B -MT-CO2 +BCL9L -MT-ND5 +C15ORF39 -MT-ND3 +PKM -TFPI +HLA-B -MT-ND4L +LTBP3 -ZNF576 +IHO1 -DHRS7B +ISYNA1 -ARHGAP20 +MED15 -KLRC4-KLRK1 +STARD10 -TMEM231 +SLC4A2 -DYRK3 +BSG -SEMA4A +CLIP2 -BHLHE41 +CTSD -CCDC88A +HPCAL4 -SYT9",
+      "ended": false,
+      "seed": 170018,
+      "prompt_sha256": "93fcf412745e7709d6bcf63dac3d61f37445867b70be162df29be264bfecd816",
+      "batch_drugs": [
+        "etravirine",
+        "lusutrombopag",
+        "avacopan",
+        "palbociclib",
+        "pentoxifylline",
+        "lumateperone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "avacopan",
+      "text": "+PLEC -CYP4B1 +TMSB10 -SYT9 +FTH1 -MT2A +MRPL49 -ALCAM +C15ORF39 -SEC22B +SOX4 -SEMA4A +TCEAL4 -CSNK1A1 +RPS25 -DNM1L +RPS15A -GBF1 +WWP2 -ZNF12 +ZMIZ2 -CTTNBP2NL +KDELR1 -ZNF576 +ISYNA1 -MED12L +PFKFB4 -PCDHGA8 +HPCAL4 -TMEM231 +PRR36 -KLRC4-KLRK1 +NKAIN1 -SURF6 +BTBD8 -MMD +CAPN15 -SPX +VWA5B2 -GUCY1A2",
+      "ended": false,
+      "seed": 170018,
+      "prompt_sha256": "37768f76c6780be4eceeccc816c65e4a52f351f0340dfcc849d00806199bb108",
+      "batch_drugs": [
+        "etravirine",
+        "lusutrombopag",
+        "avacopan",
+        "palbociclib",
+        "pentoxifylline",
+        "lumateperone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "palbociclib",
+      "text": "+FN1 -MT2A +HLA-B -CYB5A +TMSB10 -ELF3 +FTH1 -SDC4 +PLEC -CYP4B1 +PGK1 -RPS24 +COL6A2 -YBX3 +HLA-A -PPP1R15A +HLA-C -AQP1 +PKM -RTN4 +IL13RA1 -ALCAM +TGFBI -SEMA4A +ZMIZ2 -HMGCS1 +GPI -ATF4 +AGRN -DNAJA1 +LRP10 -BHLHE41 +BCL9L -SURF6 +SLC4A2 -TRIM6 +CTSD -TMEM231 +TCIRG1 -COMMD2",
+      "ended": false,
+      "seed": 170018,
+      "prompt_sha256": "903c497591339d832b4e1d3586c07687d246eac30041a6e794641a52c7c456bc",
+      "batch_drugs": [
+        "etravirine",
+        "lusutrombopag",
+        "avacopan",
+        "palbociclib",
+        "pentoxifylline",
+        "lumateperone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "pentoxifylline",
+      "text": "+TMSB10 -MT2A +FN1 -FOSB +ACTB -ASPH +FTH1 -PRRC2C +HLA-B -HMGCS1 +SFTPA2 -TOR1AIP2 +HLA-A -DOCK3 +ACTG1 -SYT9 +CTSD -ELF1 +PLEC -CRIM1 +PRR36 -UNC13B +SOX4 -MYEF2 +TCIRG1 -GMDS +C15ORF39 -TLE4 +KDELR1 -ZNF704 +CDH1 -ARRDC4 +TMSB4X -DYRK3 +TGFBI -THAP12 +STARD10 -SEMA4A +SLC44A2 -PHF6",
+      "ended": false,
+      "seed": 170018,
+      "prompt_sha256": "a70e635e99b76e0eda78e1edae6fdb9d4255e2a442f2ec1e97db9f72b153f1cd",
+      "batch_drugs": [
+        "etravirine",
+        "lusutrombopag",
+        "avacopan",
+        "palbociclib",
+        "pentoxifylline",
+        "lumateperone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "lumateperone",
+      "text": "+FTH1 -CYB5A +TMSB10 -SLC34A2 +ACTB -CXCL2 +PLEC -NPC2 +PKM -MT2A +PSAP -CCL4 +PLEC -TM4SF1 +SLC39A14 -IL6 +ACTG1 -ARHGAP20 +CDC42EP1 -TMEM231 +C15ORF39 -ZNF576 +CLIP2 -SEMA4A +DPH2 -SURF6 +BEST1 -BHLHE41 +PRR36 -CDKN2AIPNL +C19ORF33 -KRIT1 +CTSD -CCDC106 +KDELR1 -UNC13A +SYPL1 -TRIM54 +PXN -ITGBL1",
+      "ended": false,
+      "seed": 170018,
+      "prompt_sha256": "518cca8bd9bd846f21e7e5be05966d196fd57dfa70545695e314db6f0334a50e",
+      "batch_drugs": [
+        "etravirine",
+        "lusutrombopag",
+        "avacopan",
+        "palbociclib",
+        "pentoxifylline",
+        "lumateperone"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

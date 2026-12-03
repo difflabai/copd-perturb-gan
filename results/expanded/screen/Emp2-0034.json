@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 34,
+    "prompts_sha256": "ff8e11a6a3fa76dbe6a930de7e67c24ba1d9a2faba2403e80849babbcf7489d5"
+  },
+  "predictions": [
+    {
+      "drug": "voriconazole",
+      "text": "+PLEC -SFTPA2 +GPI -SFTPD +INF2 -MT-CYB +TMSB10 -FOSB +ISYNA1 -MT2A +FN1 -MT-ND5 +CGN -EZR +GSDMA -AKAP13 +NES -TOP1 +ACTG1 -C4BPA +RFX1 -AHR +PGK1 -PELO +KRT18 -RND3 +IQANK1 -LIF +NKAIN1 -AIM2 +VWA5B2 -HAS2 +RASA4 -CRIM1 +CTCFL -SENP3 +POGLUT1 -DOCK3 +NKAIN1 -EDC3",
+      "ended": false,
+      "seed": 171034,
+      "prompt_sha256": "16635fd9c2dadd39f4c69e9063cacbef84ad0697a7930350e1d99f83b50c30a4",
+      "batch_drugs": [
+        "voriconazole",
+        "brompheniramine maleate",
+        "chloroxylenol",
+        "chlorzoxazone",
+        "beclomethasone dipropionate",
+        "vandetanib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "brompheniramine maleate",
+      "text": "+PLEC -MT2A +FN1 -FOSB +TMSB10 -CXCL2 +FTH1 -EZR +PHLDA1 -MT-CYB +BHLHE40 -MT-ND5 +PGK1 -SEMA4A +VEGFA -TMEM231 +CTSD -ARHGAP20 +INF2 -NKAIN3 +MEST -BHLHE41 +C15ORF39 -MTMR2 +PKM -ZNF704 +DVL3 -ZNF576 +LSR -KLRC4-KLRK1 +ZMIZ2 -DHRS7B +OR14J1 -UNC13A +KDELR1 -SPX +ISYNA1 -IL1A +LAMA5 -TMEM231",
+      "ended": false,
+      "seed": 171034,
+      "prompt_sha256": "3ae5b4cdcccf15a59f5c6748a61800f3cf4063538f2e0c99b576e1350ed96545",
+      "batch_drugs": [
+        "voriconazole",
+        "brompheniramine maleate",
+        "chloroxylenol",
+        "chlorzoxazone",
+        "beclomethasone dipropionate",
+        "vandetanib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "chloroxylenol",
+      "text": "+TMSB10 -MT-ND5 +FTH1 -ARHGAP20 +PLEC -SEMA4A +C15ORF39 -TMEM231 +PKM -KLRC4-KLRK1 +BCL9L -UNC13A +PXN -ZNF576 +PFKFB4 -ZNF268 +PRR36 -KLRK1 +ITPA -DYRK3 +TIMP1 -ZNF346 +HMGA1 -DHRS7B +CLIP2 -KIF5C +HPCAL4 -TMEM231 +SOX4 -AIM2 +KDELR1 -KBTBD6 +CTDSP2 -TRIM54 +PHLDA1 -ABITRAM +DPH2 -P2RY1 +DVL3 -NDUFB3",
+      "ended": false,
+      "seed": 171034,
+      "prompt_sha256": "6c1b36281cf90ca7b627724706a75f24229c0549d2ff64cc204952e0e0364ee2",
+      "batch_drugs": [
+        "voriconazole",
+        "brompheniramine maleate",
+        "chloroxylenol",
+        "chlorzoxazone",
+        "beclomethasone dipropionate",
+        "vandetanib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "chlorzoxazone",
+      "text": "+FTH1 -MT-CYB +FN1 -MT2A +PLEC -FOSB +TMSB10 -MT-ND5 +KRT18 -CRIM1 +CRABP2 -ETNK1 +CTSD -SEMA4A +SLC2A1 -MMD +EEF1A2 -ATF4 +BHLHE40 -MT-ATP6 +PFKFB4 -SAR1A +HLA-A -CTTNBP2NL +CFL1 -MIDN +EPS8L2 -HAS2 +INF2 -MTMR2 +PHLDA1 -ZRANB1 +COL6A2 -BHLHE41 +HLA-C -ZNF576 +HLA-B -TMEM231 +ISYNA1 -ZNF704",
+      "ended": false,
+      "seed": 171034,
+      "prompt_sha256": "2adb640a3f27a7fa0d04ef691dfdfce22e493d39f4c933a5593909e1ecd200b2",
+      "batch_drugs": [
+        "voriconazole",
+        "brompheniramine maleate",
+        "chloroxylenol",
+        "chlorzoxazone",
+        "beclomethasone dipropionate",
+        "vandetanib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "beclomethasone dipropionate",
+      "text": "+TMSB10 -C4BPA +CPD -JUN +COL6A1 -MT2A +SERPINA1 -ALCAM +PLEC -SDC4 +ATP2B4 -JUNB +ELOVL6 -ATF3 +KRT18 -FOSB +PYGB -CXCL2 +BCL2L1 -MT-CYB +HOPX -NFKBIZ +ZNF185 -MT-CO3 +BIRC3 -EZR +KRT8 -NCOA7 +MT1E -VMP1 +LHFPL2 -RND3 +MT1F -ETNK1 +COL6A2 -KLF6 +S100A14 -PTP4A1 +SNTB1 -MT-CO1",
+      "ended": false,
+      "seed": 171034,
+      "prompt_sha256": "6012faa854452bb7c25d5d2720778d27afb2b204bb4d956e02d1ff027e3a52de",
+      "batch_drugs": [
+        "voriconazole",
+        "brompheniramine maleate",
+        "chloroxylenol",
+        "chlorzoxazone",
+        "beclomethasone dipropionate",
+        "vandetanib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "vandetanib",
+      "text": "+FN1 -MT2A +FTH1 -FOSB +TMSB10 -AKAP13 +PLEC -ELF3 +RHOD -EZR +ACTG1 -JUN +DSG2 -CXCL2 +PGK1 -ASPH +ACTB -CYB5A +SLC2A1 -TOP1 +CAST -DUSP1 +PKM -SDC4 +MDK -PPP1R15A +PSAP -PRRC2C +ZMIZ2 -SEMA4A +MARCKSL1 -MTMR2 +BCL9L -CRIM1 +MDH2 -CSNK1A1 +PTTG1IP -DNM1L +TGFBI -FAM107B",
+      "ended": false,
+      "seed": 171034,
+      "prompt_sha256": "b777c134cc3a0cab70830d1527715d734a3cbc1b6ae6b782193ba99f2676dce5",
+      "batch_drugs": [
+        "voriconazole",
+        "brompheniramine maleate",
+        "chloroxylenol",
+        "chlorzoxazone",
+        "beclomethasone dipropionate",
+        "vandetanib"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

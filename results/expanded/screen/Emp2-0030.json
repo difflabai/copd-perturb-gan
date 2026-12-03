@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 30,
+    "prompts_sha256": "3ae60b734670201124b610027612a1b9f41816e5fecb6fa28b923015647d56e0"
+  },
+  "predictions": [
+    {
+      "drug": "phenylephrine hydrochloride",
+      "text": "+TMSB10 -JUN +FTH1 -RRAD +RPL35A -PPFIBP1 +RPS15A -MIDN +RPS21 -CLTC +RPL36A -TLE4 +RPS27A -JUNB +RPL31 -ABL2 +RPS17 -DOCK3 +RPL17 -ZNF704 +RPL9 -UNC13B +RPLP2 -KPNA4 +RPS25 -CTTNBP2NL +RPL38 -NKAIN3 +RPL32 -RASAL2 +UBA52 -PELO +RPL30 -MYO5A +RPLP1 -MAP4K3 +RPL36 -SLC36A4 +RPL23A -LTBP1",
+      "ended": false,
+      "seed": 171030,
+      "prompt_sha256": "0cf7f25ce896be70cec9ca44fa2d52f39f8dc6ce89817021d6c259600ad48c50",
+      "batch_drugs": [
+        "phenylephrine hydrochloride",
+        "desoximetasone",
+        "miltefosine",
+        "pimozide",
+        "teriflunomide",
+        "levonorgestrel"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "desoximetasone",
+      "text": "+PLEC -MT2A +TMSB10 -FOSB +ACTB -MT-ND5 +FN1 -JUN +FTH1 -EZR +PGK1 -CYP4B1 +ACTG1 -MT-CYB +PHLDA1 -ATF4 +HSPA8 -DYRK3 +KRT18 -SEMA4A +PLEC -MT-ATP6 +CGN -MT-ND1 +MARCKSL1 -AIM2 +MYH9 -RTN4 +CTSA -SYT9 +STARD10 -RND3 +VEZF1 -GUCY1A2 +DVL3 -HMGCS1 +SLC4A2 -TMEM231 +RRP1 -LIF",
+      "ended": false,
+      "seed": 171030,
+      "prompt_sha256": "7fad3c3946855ac6ea0055bfcfdc34b7cee4440edc6fa6331ea8d605f7b4c1f2",
+      "batch_drugs": [
+        "phenylephrine hydrochloride",
+        "desoximetasone",
+        "miltefosine",
+        "pimozide",
+        "teriflunomide",
+        "levonorgestrel"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "miltefosine",
+      "text": "+FTH1 -NPC2 +TMSB10 -CXCL2 +PLEC -SFTPB +HNRNPA3 -SFTPA2 +CRABP2 -MT-CYB +HDGF -MT-ATP6 +EGR1 -MT-CO3 +PHLDA1 -SDC4 +PGK1 -ELF3 +PPARD -MT-CO1 +MYL6 -KLF6 +RBM25 -MT2A +SLC4A2 -MT-ND5 +HNRNPH1 -MT-ND1 +PVR -FOSB +SEMA3B -GPRC5A +APOC1 -BTG1 +TRIM8 -KRT7 +MYH9 -C4BPA +CEP170B -CD55",
+      "ended": false,
+      "seed": 171030,
+      "prompt_sha256": "e72635e8865fcc2a7cf35b794cdeaecd27993187ee1f7ed7f13ab8df82325b19",
+      "batch_drugs": [
+        "phenylephrine hydrochloride",
+        "desoximetasone",
+        "miltefosine",
+        "pimozide",
+        "teriflunomide",
+        "levonorgestrel"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "pimozide",
+      "text": "+TMSB10 -MT2A +FN1 -RRAD +FTH1 -ALCAM +PLEC -DOCK3 +PGK1 -AHCYL1 +INF2 -PRRC2C +MED15 -SEMA4A +AGRN -PTP4A1 +UBC -SRSF7 +PPARD -ATF4 +EEF1A2 -KLRC4-KLRK1 +ISYNA1 -DYRK3 +MDH2 -TMEM231 +OGA -NKAIN3 +C15ORF39 -KLRK1 +ST6GALNAC5 -UNC13A +C1ORF226 -BHLHE41 +RETREG3 -ZNF576 +DDX39B -SPRED3 +BCL9L -CDKN2AIPNL",
+      "ended": false,
+      "seed": 171030,
+      "prompt_sha256": "07a1ede1b0ed5d6ab5ff3df57f22faba618b180f6993b7fb44f1cca38258093d",
+      "batch_drugs": [
+        "phenylephrine hydrochloride",
+        "desoximetasone",
+        "miltefosine",
+        "pimozide",
+        "teriflunomide",
+        "levonorgestrel"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "teriflunomide",
+      "text": "+VEGFA -CYP4B1 +PLEC -ARHGAP20 +MED15 -MT-ND1 +PKM -MT-CO3 +MPRIP -CD55 +SF3B1 -MT-ND3 +MYH9 -MT-CYB +FLNA -MT-ATP6 +PSAP -PNRC1 +TNIP1 -CLDN1 +KHSRP -CYB5A +NONO -ZFP36 +LENG8 -FOSB +ARRDC3 -MT-CO2 +HUWE1 -MT-CO1 +BHLHE40 -ETNK1 +COPG1 -ATF4 +CHMP4B -RPS24 +ALDOA -GUCY1A2 +NCOR2 -YBX3",
+      "ended": false,
+      "seed": 171030,
+      "prompt_sha256": "c91691a1ae617e4de466e9bd2afdfa71b0e0e136f1fffc32b3168a641a40671d",
+      "batch_drugs": [
+        "phenylephrine hydrochloride",
+        "desoximetasone",
+        "miltefosine",
+        "pimozide",
+        "teriflunomide",
+        "levonorgestrel"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "levonorgestrel",
+      "text": "+TMSB10 -MT-CYB +ACTB -CXCL2 +ACTG1 -KLF6 +FTH1 -MT2A +FTL -FOSB +KDELR1 -EZR +IFITM1 -MT-ND5 +CSTB -PPP1R15A +PGK1 -PPP2CB +PKM -TOR1AIP2 +PLP2 -LMNA +AREG -MT-CO3 +SMIM26 -ALCAM +UBC -YBX3 +CD151 -ETNK1 +HMGA1 -ANKRD50 +CNIH4 -SEMA4A +MYL6 -ATP6V1D +GPX4 -BHLHE41 +PXN -KLRC4-KLRK1",
+      "ended": false,
+      "seed": 171030,
+      "prompt_sha256": "b3f6cdf2143ab6c65d9d79f25895506228bd1b01827dd744a0fea1f7e6b14f13",
+      "batch_drugs": [
+        "phenylephrine hydrochloride",
+        "desoximetasone",
+        "miltefosine",
+        "pimozide",
+        "teriflunomide",
+        "levonorgestrel"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 12,
+    "prompts_sha256": "7a3d684298071a65b71933f47ab358203ea713872c85587a55ee2d142158e150"
+  },
+  "predictions": [
+    {
+      "drug": "dimenhydrinate",
+      "text": "+FTH1 -SFTPD +TMSB10 -FOSB +MDK -CXCL2 +PGK1 -SEMA4A +PKM -ARHGAP20 +MIF -KRIT1 +PHLDA1 -SYT9 +STARD10 -TMEM231 +HMGA1 -ARHGDIA +PFN1 -ABITRAM +GPX4 -NKAIN3 +ACTG1 -H1-4 +LITAF -KLRC4-KLRK1 +APOBEC3B -MMD +CDCA4 -BHLHE41 +SOX4 -RDH10 +ZMIZ2 -DYRK3 +MYL6 -MTMR2 +GID8 -ZNF576 +LIAS -KLRK1",
+      "ended": false,
+      "seed": 171012,
+      "prompt_sha256": "76aecb06e006787ebd4242cff0d9d41aff274ff6d12842b4a57fcf9fdf0188f7",
+      "batch_drugs": [
+        "dimenhydrinate",
+        "capsaicin",
+        "octisalate",
+        "crizotinib",
+        "bicalutamide",
+        "octreotide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "capsaicin",
+      "text": "+PLEC -NPC2 +SLC4A2 -CXCL2 +DSP -CYP4B1 +PPARD -MORN2 +GLUL -ASPH +CEP170B -DYRK3 +BCL9L -SEMA4A +SIPA1L3 -GUCY1A2 +ZMIZ2 -ZNF576 +RREB1 -HIGD2A +PYGB -TMEM231 +ISYNA1 -AIM2 +NKAIN1 -KLRC4-KLRK1 +INF2 -SURF6 +MYH14 -TIMM9 +IQANK1 -MTMR2 +NBEAL2 -SPX +DRAP1 -GINS3 +RRP1 -MAP9 +MARCKSL1 -ZNF704",
+      "ended": false,
+      "seed": 171012,
+      "prompt_sha256": "c9e2d1ca21baa6656f1f32f6c9beb39ba1f95a387bf12a3a5fc670861e1d1ba6",
+      "batch_drugs": [
+        "dimenhydrinate",
+        "capsaicin",
+        "octisalate",
+        "crizotinib",
+        "bicalutamide",
+        "octreotide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "octisalate",
+      "text": "+TMSB10 -NKAIN3 +PLEC -ZNF365 +PPARD -ZNF576 +SOX13 -UNC13A +PKM -TMEM231 +DRAP1 -SEMA4A +CLIP2 -KLRC4-KLRK1 +KDELR1 -MT-ND1 +MED15 -ZNF704 +GPI -ARHGAP20 +ITPA -SPX +BCL9L -GUCY1A2 +INF2 -TMEM231 +VEZF1 -ZNF346 +HPCAL4 -KLRK1 +FN3K -DHRS7B +TCEAL8 -MID1IP1 +ISYNA1 -ZNF570 +CRTC1 -ZNF268 +RNF187 -SENP3",
+      "ended": false,
+      "seed": 171012,
+      "prompt_sha256": "f22f3fe3a334b5d1714a7a8ed28defbdaa7ca91499f34290aa096a3ca9de27b8",
+      "batch_drugs": [
+        "dimenhydrinate",
+        "capsaicin",
+        "octisalate",
+        "crizotinib",
+        "bicalutamide",
+        "octreotide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "crizotinib",
+      "text": "+TMSB10 -MT-CYB +PLEC -MT2A +FTH1 -MT-ND5 +KDELR1 -CYB5A +PXN -MT-CO3 +PGK1 -ALCAM +INF2 -TMEM231 +BCL9L -SEMA4A +SLC4A2 -KLRC4-KLRK1 +SOX4 -DHRS7B +PRR36 -SPX +VEZF1 -ZNF576 +CORO7 -AIM2 +PHLDA1 -BHLHE41 +DVL3 -UNC13A +C15ORF39 -SURF6 +PLP2 -MED12L +ISYNA1 -MORN2 +CEP170B -FZD7 +TCIRG1 -ATF4",
+      "ended": false,
+      "seed": 171012,
+      "prompt_sha256": "eff1fa5a3d50594fde0ad93b23cc8c12cfc684a82497c59f5adeec59a171d456",
+      "batch_drugs": [
+        "dimenhydrinate",
+        "capsaicin",
+        "octisalate",
+        "crizotinib",
+        "bicalutamide",
+        "octreotide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "bicalutamide",
+      "text": "+FTH1 -SFTPA1 +PLEC -NPC2 +C15ORF39 -CYB5A +KDELR1 -CXCL2 +PKM -MT-CYB +SEMA3B -MT-CO3 +EEF1A2 -ARHGAP20 +CLIP2 -KLRC4-KLRK1 +PRR36 -DYRK3 +HIBADH -SEMA4A +BCL9L -BHLHE41 +DPH2 -DHRS7B +SPDEF -TMEM231 +NKAIN1 -KLRK1 +BAZ2A -ARHGDIA +DDX42 -MT-ND4L +CEP170B -SYT9 +HPCAL4 -TRIM54 +CAPN15 -MMD +CPLX1 -COMMD2",
+      "ended": false,
+      "seed": 171012,
+      "prompt_sha256": "22dec9c155b46b68434d6a680d205b8e327faa13a68d7b8e8f9c1a6a973ad4d4",
+      "batch_drugs": [
+        "dimenhydrinate",
+        "capsaicin",
+        "octisalate",
+        "crizotinib",
+        "bicalutamide",
+        "octreotide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "octreotide",
+      "text": "+TMSB10 -SFTPD +FTH1 -PON3 +RPS27A -ARHGAP20 +MYL6 -AGO3 +RPL36 -KRIT1 +RPL35A -KLRC4-KLRK1 +RPS19 -ATF4 +SKP1 -MID1IP1 +RPS15A -TMEM231 +RPL17 -SEMA4A +GPX4 -MMD +RPLP2 -H1-4 +GPX1 -BHLHE41 +RPS16 -GINS3 +RPS25 -UNC13A +DCDC2C -ZNF576 +RPL13A -ARHGDIA +RPS27 -NKAIN3 +RPL11 -FZD7 +UBA52 -DNAJB12",
+      "ended": false,
+      "seed": 171012,
+      "prompt_sha256": "aee1d7188c6e677fa2818d6981a63e10f268f6c9deb373884e55caa6d2523cde",
+      "batch_drugs": [
+        "dimenhydrinate",
+        "capsaicin",
+        "octisalate",
+        "crizotinib",
+        "bicalutamide",
+        "octreotide"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

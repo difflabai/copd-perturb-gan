@@ -35,11 +35,11 @@ def main():
     ]
     shifts["GSE171541"] = transfer()["GSE171541"]
     shifts = shifts.dropna()
-    for stage in ("screen", "repeat"):
+    for stage in ("screen", "repeat", "gate_repeat"):
         part = (
             panel
             if stage == "screen"
-            else panel[panel.drug.isin(pd.read_csv(ROOT / "repeat_panel.csv").drug)]
+            else panel[panel.drug.isin(pd.read_csv(ROOT / f"{stage}_panel.csv").drug)]
         )
         donors = pd.read_csv(ROOT / f"{stage}_donors.csv").set_index(["drug", "donor"])
         expected = pd.MultiIndex.from_product(

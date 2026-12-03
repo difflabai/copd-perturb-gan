@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 25,
+    "prompts_sha256": "97d63de9a5100d7eda12aeb85b3b42ab1d4eeb7f3795a1477e42fbf76dc1a5e8"
+  },
+  "predictions": [
+    {
+      "drug": "pimecrolimus",
+      "text": "+TMSB10 -SFTPA2 +PLEC -SFTPB +FTH1 -JUN +KRT18 -MT-CYB +ACTG1 -C4BPA +HMGA1 -ALCAM +PGK1 -MT-ND5 +DSP -SEMA4A +AREG -FOSB +RPS17 -ATF4 +MYH9 -HEXA +PPARD -ARHGAP20 +TNNT1 -TMEM231 +RPS15A -SENP3 +RPL36 -DHRS7B +OCIAD2 -KLRC4-KLRK1 +SOX4 -ZNF704 +RPLP2 -ZNF576 +PHLDA1 -RDH10 +RPS27A -AIM2",
+      "ended": false,
+      "seed": 171025,
+      "prompt_sha256": "40ec79e3f1c8a0831db2b5c31b20335afc7b28b5caeba69e1d998f915ec9ebad",
+      "batch_drugs": [
+        "pimecrolimus",
+        "tioconazole",
+        "eugenol",
+        "tasimelteon",
+        "oxybutynin",
+        "ospemifene"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tioconazole",
+      "text": "+TMSB10 -MT-CYB +HMGA1 -MT2A +PHLDA1 -MT-ND5 +PLEC -JUNB +EGR1 -FOSB +MARCKSL1 -CXCL2 +VEZF1 -EPS8 +TMEM30B -RND3 +DRAP1 -AGO3 +INF2 -ZNF576 +NKAIN1 -ARHGAP20 +SLC4A2 -SYT9 +PRR36 -UNC13A +RNF187 -SEMA4A +TCIRG1 -KLRK1 +BCL9L -ZNF268 +PKM -SENP3 +C15ORF39 -MMD +SSNA1 -TMEM231 +LSR -KLRC4-KLRK1",
+      "ended": false,
+      "seed": 171025,
+      "prompt_sha256": "2ac322489e358c97309a86935b41c5951dde3db6662fa4dd7bd4ab88c7195cab",
+      "batch_drugs": [
+        "pimecrolimus",
+        "tioconazole",
+        "eugenol",
+        "tasimelteon",
+        "oxybutynin",
+        "ospemifene"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "eugenol",
+      "text": "+PLEC -MT2A +TMSB10 -FOSB +FTH1 -IFI27 +CTSA -NPC2 +GPI -SEMA4A +ZMIZ2 -ALCAM +DVL3 -TRIM6 +C15ORF39 -DYRK3 +ZFYVE1 -AGO3 +BAZ2A -TMEM231 +NCOR2 -DHRS7B +KDELR1 -BHLHE41 +RNF187 -ZNF576 +PFKFB4 -SURF6 +PPARD -MORN2 +HPCAL4 -FZD7 +ITPA -MMD +INF2 -COQ9 +ISYNA1 -MED12L +SOX13 -MRPS14",
+      "ended": false,
+      "seed": 171025,
+      "prompt_sha256": "cc4717adb9ae0406415f6a085cd18a4904d505163fdea93baaf10e1418c405ea",
+      "batch_drugs": [
+        "pimecrolimus",
+        "tioconazole",
+        "eugenol",
+        "tasimelteon",
+        "oxybutynin",
+        "ospemifene"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tasimelteon",
+      "text": "+PFKFB4 -MT2A +C15ORF39 -IFI27 +C1ORF226 -FOSB +C1ORF226 -NPC2 +KDELR1 -SEMA4A +PLEC -FTL +TPRA1 -RPS24 +LTBP3 -SURF6 +PXN -TXNDC17 +CEP170B -ATF4 +PRRC2A -KRIT1 +DVL3 -MIA2 +PRR36 -ALCAM +TCIRG1 -DYNLL1 +SMYD2 -KLRC4 +VEZF1 -COMMD2 +NTAQ1 -TMEM231 +NKAIN1 -ZNF576 +MGRN1 -MED12L +MEN1 -CDKN2AIPNL",
+      "ended": false,
+      "seed": 171025,
+      "prompt_sha256": "c339497d7c4e4d975523869705a1a78a2c02790f5587d50d97cd69aa162e39b0",
+      "batch_drugs": [
+        "pimecrolimus",
+        "tioconazole",
+        "eugenol",
+        "tasimelteon",
+        "oxybutynin",
+        "ospemifene"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "oxybutynin",
+      "text": "+PLEC -JUN +DDX42 -MT2A +TMSB10 -C4BPA +PSMG3 -ALCAM +VEZF1 -RTN4 +PTCRA -PTP4A1 +RNF187 -SEMA4A +ISYNA1 -RND3 +PRR36 -ZNF365 +CDK16 -AIM2 +KANK2 -ZNF576 +GET4 -ARHGAP20 +NKAIN1 -KLRC4-KLRK1 +MST1R -KLRK1 +CASQ1 -TMEM231 +RPS26 -UNC13A +SEC14L5 -IL1A +RASA4 -ARHGDIA +PGM5 -MTMR2 +STX10 -ATF4",
+      "ended": false,
+      "seed": 171025,
+      "prompt_sha256": "29b0a19d854ed14f7252c2cd6171c7069f180dcd4e46f1e1fa9604b749f3e069",
+      "batch_drugs": [
+        "pimecrolimus",
+        "tioconazole",
+        "eugenol",
+        "tasimelteon",
+        "oxybutynin",
+        "ospemifene"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ospemifene",
+      "text": "+PLEC -MT-CYB +EGR1 -MT-CO3 +PFKFB4 -MT-ND1 +GPI -MT-ND5 +CSF2RA -MT2A +PFKFB4 -MT-ND3 +TMSB10 -MT-ND4 +PPARD -MT-CO1 +SLC4A2 -MT-CO2 +ISYNA1 -MT-ND4L +BHLHE40 -ARHGAP20 +NCOR2 -ATF4 +INF2 -ZNF576 +TMEM30B -SURF6 +LCN2 -TMEM231 +AGRN -UNC13A +PIAS3 -COMMD2 +VEGFA -DHRS7B +LAMA5 -CDKN2AIPNL +PRR36 -FZD7",
+      "ended": false,
+      "seed": 171025,
+      "prompt_sha256": "ae62069fd97abb0f5bf2620eac65d25219000e3523aa8dadc9a173905aee5ab3",
+      "batch_drugs": [
+        "pimecrolimus",
+        "tioconazole",
+        "eugenol",
+        "tasimelteon",
+        "oxybutynin",
+        "ospemifene"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

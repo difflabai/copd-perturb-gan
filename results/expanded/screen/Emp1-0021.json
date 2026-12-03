@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 21,
+    "prompts_sha256": "94aa8158c0ee16f6380c277b37fc54ce45aacf61c2cface72ffac5303da0a047"
+  },
+  "predictions": [
+    {
+      "drug": "flurandrenolide",
+      "text": "+HLA-B -SFTPB +TMSB10 -SFTPA2 +PLEC -ELF3 +S100A16 -HOPX +ACTG1 -CXCL2 +HLA-C -AREG +ZNF185 -SLC34A2 +HLA-A -FOSB +PPP1R18 -CD55 +DBN1 -CXCL8 +MYH9 -TM4SF1 +SLC2A1 -MT-ND5 +PSAP -MT-CYB +APP -CXCL1 +ITGA3 -ALCAM +EPS8L2 -MT-CO3 +ALDOA -MT-CO2 +NAB2 -ATF4 +ACTN1 -MT-ATP6 +CTDSP2 -HMGCS1",
+      "ended": false,
+      "seed": 170021,
+      "prompt_sha256": "be9100476ecaa0ea738d07dd78b5f89835f2ffbc1b07a2f201f845c9f953c372",
+      "batch_drugs": [
+        "flurandrenolide",
+        "octinoxate",
+        "ivacaftor",
+        "ramipril",
+        "elamipretide hydrochloride",
+        "thiothixene"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "octinoxate",
+      "text": "+TMSB10 -MT-CYB +PLEC -RTN4 +PFKFB4 -MT2A +C15ORF39 -MT-ND1 +HPCAL4 -MT-ND5 +PKM -MT-ND3 +GPI -RND3 +KDELR1 -DHRS7B +ISYNA1 -CXCL2 +PLP2 -MTMR2 +LSR -TMEM231 +BHLHE40 -ARHGAP20 +SOX4 -ZNF576 +BCL9L -COQ9 +CRTC1 -UNC13A +SLC4A2 -SOX12 +ITPA -FZD7 +DVL3 -SPX +NKAIN1 -MAP9 +PRR36 -NKAIN3",
+      "ended": false,
+      "seed": 170021,
+      "prompt_sha256": "8ce09830d27db3522f9b081e5333d9a5e15cbf2a6d08f22792bb2ad2e6602f75",
+      "batch_drugs": [
+        "flurandrenolide",
+        "octinoxate",
+        "ivacaftor",
+        "ramipril",
+        "elamipretide hydrochloride",
+        "thiothixene"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ivacaftor",
+      "text": "+TMSB10 -SFTPA2 +HMGA1 -ARHGAP20 +EGR1 -MMD +INF2 -ZNF576 +PLEC -KLRC4-KLRK1 +TMEM30B -KLRK1 +CSF2RA -TMEM231 +PABPC1 -SLC26A2 +NKAIN1 -ZNF346 +SOX4 -UNC13A +RASA4 -TMEM231 +TAC3 -ZNF576 +PRR36 -KRIT1 +RETREG3 -MTMR2 +C15ORF39 -MED12L +CSNK1G2 -SURF6 +NKAIN1 -DESI1 +MBTPS2 -ATF4 +RGS14 -ARHGDIA +HPCAL4 -DHRS7B",
+      "ended": false,
+      "seed": 170021,
+      "prompt_sha256": "1d82e5bbd82304e0f1a1dab92272ee0725b9a90c7e9a017790def46d97098688",
+      "batch_drugs": [
+        "flurandrenolide",
+        "octinoxate",
+        "ivacaftor",
+        "ramipril",
+        "elamipretide hydrochloride",
+        "thiothixene"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ramipril",
+      "text": "+TMSB10 -ZFP36 +PXN -FOSB +HMGA1 -ARHGAP20 +MT-ND4 -HMGCS1 +IGF2 -MID1IP1 +MT-ND4L -ADCK5 +HLA-B -AP1AR +RASA4 -ZNF576 +LTBP3 -EDC3 +PLEC -BDNF +COPG1 -SEMA4A +ESYT2 -OPN3 +SLC25A6 -TMEM231 +PRSS23 -PYGO2 +MT-ND5 -DYRK3 +RFX8 -ARHGDIA +NCALD -KPNA4 +SMARCD3 -SYT9 +MT-CO1 -TRIM54 +RPL17 -PCDHGA8",
+      "ended": false,
+      "seed": 170021,
+      "prompt_sha256": "2dd16536c65c0434ea07febfb1367737dbfdb02125c3101157c68ca1adb6991c",
+      "batch_drugs": [
+        "flurandrenolide",
+        "octinoxate",
+        "ivacaftor",
+        "ramipril",
+        "elamipretide hydrochloride",
+        "thiothixene"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "elamipretide hydrochloride",
+      "text": "+TMSB10 -CYP4B1 +PLEC -ARHGAP20 +HLA-B -ZNF576 +SOX4 -GUCY1A2 +VEGFA -SEMA4A +BHLHE40 -TMEM231 +PPARD -DHRS7B +C15ORF39 -UNC13A +GPI -FIGN +DUSP5 -DYRK3 +JUP -MID1IP1 +STARD10 -BHLHE41 +CLIP2 -MORN2 +ISYNA1 -CCNT1 +LSR -MMD +PLIN3 -ZNF268 +PLP2 -KLRC4-KLRK1 +MGRN1 -ZNF576 +BCL9L -SURF6 +ITPA -KLRC4",
+      "ended": false,
+      "seed": 170021,
+      "prompt_sha256": "23db90e09ac3e9082ee0a72fdc64616d0d31253d75610888681af6d05d4c14ad",
+      "batch_drugs": [
+        "flurandrenolide",
+        "octinoxate",
+        "ivacaftor",
+        "ramipril",
+        "elamipretide hydrochloride",
+        "thiothixene"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "thiothixene",
+      "text": "+TMSB10 -MT-CYB +PLEC -MT-ND5 +PKM -MT-CO3 +INF2 -MT-ND1 +FTH1 -ARHGAP20 +VEGFA -MT-ND4L +TIMP1 -MT-ATP6 +GPI -SEMA4A +ALDOA -CXCL1 +KRT19 -TMEM231 +PLP2 -MMD +ZMIZ2 -KLRC4-KLRK1 +EGR1 -MID1IP1 +CTSD -ZNF576 +LSR -FIGN +PRRC2A -DYRK3 +BCL9L -DHRS7B +CLIP2 -BHLHE41 +PVR -UNC13A +ATN1 -KLRK1",
+      "ended": false,
+      "seed": 170021,
+      "prompt_sha256": "8e58708ecb937df45da00c6464921004fd9adf7bcb31a8a7a61c0b00a610ec3f",
+      "batch_drugs": [
+        "flurandrenolide",
+        "octinoxate",
+        "ivacaftor",
+        "ramipril",
+        "elamipretide hydrochloride",
+        "thiothixene"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

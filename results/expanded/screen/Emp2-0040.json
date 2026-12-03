@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 40,
+    "prompts_sha256": "d5fe17f36722cd60254fd5d8116580556511e31fac39e1f98a4f779a65b96600"
+  },
+  "predictions": [
+    {
+      "drug": "glycopyrrolate",
+      "text": "+FTH1 -MT2A +TMSB10 -PSAP +PHLDA1 -PTP4A1 +PLEC -NKAIN3 +CRABP2 -PON3 +SOX4 -MB +VEZF1 -DOCK3 +C15ORF39 -DHRS7B +STARD10 -BHLHE41 +CTSA -TMEM231 +BCL9L -MORN2 +LTBP3 -UNC13A +DVL3 -ZNF576 +INF2 -CDKN2AIPNL +GSDMD -FZD7 +CLIP2 -SPX +NCOR2 -GUCY1A2 +KDELR1 -TMEM231 +ITPA -KIF5C +RPS15A -SURF6",
+      "ended": false,
+      "seed": 171040,
+      "prompt_sha256": "625f0de5d30e7e513ad24ab25f2a6261fd018870c5bbfecc212701d82be2d7c6",
+      "batch_drugs": [
+        "glycopyrrolate",
+        "pindolol",
+        "cenobamate",
+        "cefadroxil",
+        "aspirin",
+        "piroxicam"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "pindolol",
+      "text": "+FN1 -MT2A +FTH1 -FOSB +PKM -CXCL2 +AGRN -MT-CO3 +NCSTN -MT-ND3 +CLSTN1 -MT-CYB +PLEC -MT-ND1 +TCIRG1 -NPC2 +TMSB10 -ARHGAP20 +TRAF4 -ATF4 +ATN1 -CDKN2AIPNL +NCOR2 -LINS1 +CRTC2 -COMMD2 +GPI -BHLHE41 +LENG8 -DHRS7B +MIDEAS -ZNF576 +C15ORF39 -SURF6 +LTBP3 -TMEM231 +FBRS -MED12L +LAMA5 -KLRC4",
+      "ended": false,
+      "seed": 171040,
+      "prompt_sha256": "8eed8de6aa7eb98c8ef11f2908e39ab3bf1989495e0ef50259b1611811f55848",
+      "batch_drugs": [
+        "glycopyrrolate",
+        "pindolol",
+        "cenobamate",
+        "cefadroxil",
+        "aspirin",
+        "piroxicam"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cenobamate",
+      "text": "+TMSB10 -MT-CYB +FTH1 -MT2A +PGK1 -ALCAM +PKM -ARHGAP20 +ACTG1 -TMEM231 +PLEC -ZNF576 +CDCP1 -KLRC4-KLRK1 +C19ORF33 -DHRS7B +PHLDA1 -UNC13A +EEF1A2 -SEMA4A +PPARD -KLRK1 +STARD10 -MED12L +MIF -P2RY1 +KDELR1 -MMD +CEP170B -MTMR2 +BCL9L -ZNF576 +TCIRG1 -SPRED3 +DLGAP4 -SURF6 +BEST1 -NKAIN3 +CAST -SYT9",
+      "ended": false,
+      "seed": 171040,
+      "prompt_sha256": "aa00dcd83b6a5883788bd46feff0a0882f04f0f6cf40b665bf5f8e3c0ff61bc8",
+      "batch_drugs": [
+        "glycopyrrolate",
+        "pindolol",
+        "cenobamate",
+        "cefadroxil",
+        "aspirin",
+        "piroxicam"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cefadroxil",
+      "text": "+PLEC -SFTPB +INF2 -SFTPA2 +PFKFB4 -JUN +GPI -NPC2 +EPB41L4B -MT2A +RIPOR1 -ELF3 +PTCRA -FOSB +ISYNA1 -CYP4B1 +GMIP -TOP1 +NKAIN1 -ALCAM +SMIM29 -RND3 +PKD1 -ZNF576 +PRR36 -SYT9 +CORO7 -SEMA4A +TCIRG1 -TMEM231 +C15ORF39 -SURF6 +PIAS3 -BHLHE41 +C17ORF100 -SPRED3 +EMC9 -CDKN2AIPNL +A4GALT -PRRC2C",
+      "ended": false,
+      "seed": 171040,
+      "prompt_sha256": "5cfb4f166b3b7bcb0d83bcad7ef691e3fe178131688ccdf562560a34bb59358a",
+      "batch_drugs": [
+        "glycopyrrolate",
+        "pindolol",
+        "cenobamate",
+        "cefadroxil",
+        "aspirin",
+        "piroxicam"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "aspirin",
+      "text": "+PLEC -NPC2 +TMSB10 -SFTPA2 +PFKFB4 -MT2A +EEF2 -ZNF576 +FN1 -KLRC4-KLRK1 +EEF1A2 -SEMA4A +FTH1 -BHLHE41 +LENG8 -DYRK3 +RNF187 -TMEM231 +KDELR1 -KLRK1 +PRR36 -ARHGAP20 +RPS15A -SURF6 +MED15 -COMMD2 +GPI -KLRC4 +RPL18A -MED12L +AGRN -MMD +RPS25 -CCNT1 +MGRN1 -UNC13A +DVL3 -KBTBD6 +ANKLE1 -ZNF576",
+      "ended": false,
+      "seed": 171040,
+      "prompt_sha256": "57e0376b523490fb8c4590273e247b1add8a0a2077c426fba86558067ab23b77",
+      "batch_drugs": [
+        "glycopyrrolate",
+        "pindolol",
+        "cenobamate",
+        "cefadroxil",
+        "aspirin",
+        "piroxicam"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "piroxicam",
+      "text": "+PLEC -NPC2 +TMSB10 -MT2A +ACTB -MT-CYB +FN1 -MT-CO3 +FTH1 -SEMA4A +ACTG1 -TMEM231 +PKM -BHLHE41 +C15ORF39 -SURF6 +CTSD -ZNF704 +COL1A1 -ZNF576 +AGRN -SYT9 +MED15 -DYRK3 +CD276 -PCDHGA8 +VEGFA -MED12L +LSR -KLRC4-KLRK1 +ZBTB7B -ABITRAM +NCOR2 -TRIM6 +PFKFB4 -COMMD2 +CEP170B -KBTBD6 +CAPN15 -TMEM231",
+      "ended": false,
+      "seed": 171040,
+      "prompt_sha256": "4c749619319c956f1a63d4969f015d05a7afa724f728ee6ebdf62816879b3ff3",
+      "batch_drugs": [
+        "glycopyrrolate",
+        "pindolol",
+        "cenobamate",
+        "cefadroxil",
+        "aspirin",
+        "piroxicam"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

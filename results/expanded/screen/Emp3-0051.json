@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 51,
+    "prompts_sha256": "a78bc9bf697a930e1a5203c318651beb494e42dc1b043c919fa16fb05c8ae231"
+  },
+  "predictions": [
+    {
+      "drug": "levodopa",
+      "text": "+TMSB10 -ARHGAP20 +PLEC -ATF4 +RASA4 -ZNF576 +MED15 -MRPS14 +VEZF1 -DHRS7B +GPI -SEMA4A +AGRN -AIM2 +C15ORF39 -TMEM231 +ATPAF2 -BHLHE41 +PPARD -COQ9 +CD276 -COMMD2 +HPCAL4 -UNC13A +NDUFC1 -DYRK3 +ITPA -KLRK1 +NKAIN1 -MMD +GATAD2B -ZNF346 +ISYNA1 -KLRC4-KLRK1 +SELENON -SURF6 +SOX13 -ZNF576 +INF2 -MORN2",
+      "ended": false,
+      "seed": 172051,
+      "prompt_sha256": "cc477ba1f5b46ca739e6c7f1ed487fae21868d8c5704dccfcd16699116af0431",
+      "batch_drugs": [
+        "levodopa",
+        "rufinamide",
+        "perphenazine",
+        "gatifloxacin",
+        "voxelotor",
+        "lovastatin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "rufinamide",
+      "text": "+FTH1 -MT-ND5 +TMSB10 -MT-CYB +PLEC -MT2A +RPS17 -FOSB +ZMIZ2 -TFPI +IL13RA1 -RTN4 +GATD1 -EPS8 +TMEM30B -MIDN +NKAIN1 -RRAD +KDELR1 -ALCAM +SLC4A2 -LIF +CAMKK2 -RO60 +RASA4 -RND3 +CSF2RA -MMD +C15ORF39 -MTMR2 +ISYNA1 -ZNF704 +RNF187 -ZNF576 +HPCAL4 -UNC13A +NKAIN1 -SEMA4A +MRPL23 -KLRC4-KLRK1",
+      "ended": false,
+      "seed": 172051,
+      "prompt_sha256": "a1dbd4bd7900441eabdfe602980cdd4dec6203cff2a365af85f77b324cd0412c",
+      "batch_drugs": [
+        "levodopa",
+        "rufinamide",
+        "perphenazine",
+        "gatifloxacin",
+        "voxelotor",
+        "lovastatin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "perphenazine",
+      "text": "+TMSB10 -SFTPD +PLEC -ARHGAP20 +PGK1 -COQ9 +CSNK1D -MID1IP1 +DCBLD2 -KLRC4-KLRK1 +PKM -MMD +DRAP1 -NCOA6 +QSOX1 -UNC13A +ANXA5 -ATF4 +PHLDA1 -ZNF576 +PVR -ABITRAM +VEZF1 -PON3 +LTBP3 -SPX +UBE2L3 -ZNF346 +INF2 -SIAH1 +STX10 -DHRS7B +ENO1 -ARHGDIA +TMEM63A -KRIT1 +BIN1 -LDB1 +ISYNA1 -TMEM231",
+      "ended": false,
+      "seed": 172051,
+      "prompt_sha256": "c8919583b4616bc0555c6eb4765916527c83c37449711d217af326ded1f88e84",
+      "batch_drugs": [
+        "levodopa",
+        "rufinamide",
+        "perphenazine",
+        "gatifloxacin",
+        "voxelotor",
+        "lovastatin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "gatifloxacin",
+      "text": "+EGR1 -RRAD +TMSB10 -MT2A +HLA-B -SDC4 +PLEC -AKAP13 +RCAN3 -JUN +INF2 -PTP4A1 +MARCKSL1 -PRRC2C +COL6A2 -CSNK1A1 +FN1 -ASPH +ACTG1 -ELF3 +INF2 -SRSF7 +KRT18 -CLINT1 +PHLDA1 -MBNL1 +P2RX4 -ALCAM +PDLIM4 -RDH10 +HLA-A -SAR1A +ACTB -ETNK1 +SCUBE3 -ATF4 +FTH1 -PELO +CGN -RASAL2",
+      "ended": false,
+      "seed": 172051,
+      "prompt_sha256": "bbdae39606dad86f00b4ff2a8c5503264478ecf06a5347347dd14045c960b877",
+      "batch_drugs": [
+        "levodopa",
+        "rufinamide",
+        "perphenazine",
+        "gatifloxacin",
+        "voxelotor",
+        "lovastatin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "voxelotor",
+      "text": "+TMSB10 -MT2A +FN1 -MT-ND5 +ACTB -SRSF7 +PABPC1 -PRRC2C +PLEC -ATF4 +EEF1A2 -MIDN +GPI -TFPI +PKM -ZNF576 +FTH1 -BHLHE41 +C15ORF39 -DHRS7B +ACTG1 -DYRK3 +TGFBI -MMD +PLIN3 -MTMR2 +PXN -NKAIN3 +TCIRG1 -TMEM231 +PRR36 -SEMA4A +ISYNA1 -SOX12 +LSR -SURF6 +PHLDA1 -KLRC4-KLRK1 +DVL3 -MED12L",
+      "ended": false,
+      "seed": 172051,
+      "prompt_sha256": "a3d76a844c63dc1bc39b53c10248677b1009dff0a814cbd2306e55bc68ac3bee",
+      "batch_drugs": [
+        "levodopa",
+        "rufinamide",
+        "perphenazine",
+        "gatifloxacin",
+        "voxelotor",
+        "lovastatin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "lovastatin",
+      "text": "+TMSB10 -NPC2 +PLEC -MT2A +PPARD -RTN4 +PKM -ATF4 +LSR -SEMA4A +VEZF1 -ARHGAP20 +C15ORF39 -IL1A +TCIRG1 -ZNF576 +CEP170B -DYRK3 +LTBP3 -TMEM231 +ISYNA1 -UNC13A +HPCAL4 -H1-4 +SLC4A2 -CDKN2AIPNL +DPH2 -BHLHE41 +BAZ2A -KLRK1 +TRIM71 -KLRC4-KLRK1 +PXN -DHRS7B +RPS26 -MMD +GPI -COQ9 +PFKFB4 -COMMD2",
+      "ended": false,
+      "seed": 172051,
+      "prompt_sha256": "59a81ed42a50ced867d84ef60d37b670ca1cd991102106ba5a03c28326580a50",
+      "batch_drugs": [
+        "levodopa",
+        "rufinamide",
+        "perphenazine",
+        "gatifloxacin",
+        "voxelotor",
+        "lovastatin"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

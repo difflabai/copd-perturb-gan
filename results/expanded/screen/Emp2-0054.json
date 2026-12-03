@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 54,
+    "prompts_sha256": "d16bf3dfc25125462117ea4bf904285d3325fda4585615bbac704e5a93945d20"
+  },
+  "predictions": [
+    {
+      "drug": "plecanatide",
+      "text": "+TMSB10 -MT-CYB +PLEC -MT-ND5 +PGK1 -MT-ND1 +INF2 -MT-CO3 +ZNF532 -MT-ND4 +CSNK1D -ALCAM +BHLHE40 -SEMA4A +PKM -MT-ND4L +PRRC2A -MT-ATP6 +MED15 -MID1IP1 +AHSA1 -ARHGAP20 +RPL17 -MT-CO1 +LAMA5 -MRPS14 +CRTC1 -KLRC4-KLRK1 +RPS15A -MT-CO2 +RASA4 -MT-ND3 +LTBP3 -DHRS7B +PRR36 -AGO3 +HPCAL4 -TMEM231 +PVR -PIP4P1",
+      "ended": false,
+      "seed": 171054,
+      "prompt_sha256": "02b4e31b7dc4bfbbf5ace114617d958014e3a6cdb2679892125521b30ecbed7d",
+      "batch_drugs": [
+        "plecanatide",
+        "bivalirudin",
+        "goserelin acetate",
+        "nafarelin acetate",
+        "leuprolide acetate",
+        "cyanocobalamin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "bivalirudin",
+      "text": "+NDRG1 -SFTPA2 +PKM -SFTPB +PFKFB4 -MT-CYB +RASA4 -MT-ND5 +EEF1A2 -MT2A +TMSB10 -ALCAM +PLEC -MT-CO3 +KDELR1 -TMEM231 +GM2A -KLRC4-KLRK1 +BHLHE40 -ZNF576 +SLC2A1 -SEMA4A +RPS15A -MTMR2 +C15ORF39 -SRSF10 +RPL37 -MED12L +RPS26 -UNC13A +RPS29 -BHLHE41 +UBC -MMD +INF2 -ZNF704 +RPL10 -PCDHGA8 +GPI -KLRK1",
+      "ended": false,
+      "seed": 171054,
+      "prompt_sha256": "b162226a481a33dd2b5c3963313f134acdee0ca25a18ce6c0bd583d1e7265f2d",
+      "batch_drugs": [
+        "plecanatide",
+        "bivalirudin",
+        "goserelin acetate",
+        "nafarelin acetate",
+        "leuprolide acetate",
+        "cyanocobalamin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "goserelin acetate",
+      "text": "+FN1 -NPC2 +CPD -MT2A +SCNN1A -JUND +ACTG1 -CXCL2 +MUC16 -ATF4 +PLEC -SEMA4A +PSAP -CDKN2AIPNL +ST6GALNAC5 -DYNLL1 +INF2 -BHLHE41 +ZNF532 -ZNF576 +CEP170B -SURF6 +ZFYVE1 -SPRED3 +COPG1 -LIN7C +CTDSP2 -COMMD2 +BCL9L -FZD7 +PIK3R2 -PIP4P1 +NCOR2 -LINS1 +MINK1 -TMEM231 +ISYNA1 -KLRC4 +SPDEF -KIF5C",
+      "ended": false,
+      "seed": 171054,
+      "prompt_sha256": "e0112297a82adf477b786a999271e35a96309475a341fbd20c6979209dc686b6",
+      "batch_drugs": [
+        "plecanatide",
+        "bivalirudin",
+        "goserelin acetate",
+        "nafarelin acetate",
+        "leuprolide acetate",
+        "cyanocobalamin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "nafarelin acetate",
+      "text": "+EGR1 -MT2A +PHLDA2 -CXCL2 +FN1 -JUN +TMSB10 -JUND +FOSL1 -C4BPA +QSOX1 -ALCAM +BHLHE40 -NPC2 +PSAP -RTN4 +DUSP5 -SEMA4A +PLEC -TMEM231 +LASP1 -ZNF576 +PXN -UNC13A +VEGFA -ZNF576 +CEP170B -COMMD2 +MED15 -NKAIN3 +PHLDA1 -MED12L +COL6A2 -DYNLL1 +INF2 -KLRC4-KLRK1 +KDELR1 -ARHGDIA +ST6GALNAC5 -ZNF704",
+      "ended": false,
+      "seed": 171054,
+      "prompt_sha256": "6a2acf2cc5a2d6636a92958c744db84c0137bc709ae380c3ec90410f6beb68d5",
+      "batch_drugs": [
+        "plecanatide",
+        "bivalirudin",
+        "goserelin acetate",
+        "nafarelin acetate",
+        "leuprolide acetate",
+        "cyanocobalamin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "leuprolide acetate",
+      "text": "+FN1 -SFTPA2 +ACTB -JUN +TMSB10 -MT2A +ACTG1 -FOSB +ARPC3 -AHR +PLEC -EZR +MYL6 -PPP1R15A +FTH1 -SEMA4A +RPS15A -SYT9 +C15ORF39 -BHLHE41 +C1ORF210 -ALCAM +CDH1 -H1-4 +RPL35A -CTTNBP2NL +EEF1A2 -GUCY1A2 +RPL36 -PRRC2C +KDELR1 -MMD +LSR -SURF6 +RPS26 -MED12L +GSDMA -KLRC4-KLRK1 +RPL17 -DNM1L",
+      "ended": false,
+      "seed": 171054,
+      "prompt_sha256": "573d45770f9ba9f1f6ee1fcc173b1828904fa58114c0cb3b10e2c516a889ebd5",
+      "batch_drugs": [
+        "plecanatide",
+        "bivalirudin",
+        "goserelin acetate",
+        "nafarelin acetate",
+        "leuprolide acetate",
+        "cyanocobalamin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cyanocobalamin",
+      "text": "+FN1 -SFTPA2 +LAT2 -SFTPB +PYCR1 -JUN +TMSB10 -KLF6 +PRRC2A -SDC4 +CSF2RA -MT2A +IBSP -AKAP13 +RPSA -TCIM +NES -JUND +PLEC -FOSB +KRT18 -C4BPA +EPS8L2 -EZR +STRA6 -CCN1 +ACTG1 -PPP1R15A +TGFBI -SRSF7 +ACTB -RTN4 +RCAN3 -CCNL1 +PSMG3 -MED13 +INCENP -CYB5A +CKS1B -DYRK1A",
+      "ended": false,
+      "seed": 171054,
+      "prompt_sha256": "5dc1fe2b7b252b2e59dd869a469d88ae6f395e6ade3b14b8551080a91a38b603",
+      "batch_drugs": [
+        "plecanatide",
+        "bivalirudin",
+        "goserelin acetate",
+        "nafarelin acetate",
+        "leuprolide acetate",
+        "cyanocobalamin"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

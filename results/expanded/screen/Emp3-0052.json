@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 52,
+    "prompts_sha256": "312d20b3c142faa127e0b7c3fa9b0e54fdf26432bf1f06c6ae4f3e8c8c22ea7b"
+  },
+  "predictions": [
+    {
+      "drug": "cefdinir",
+      "text": "+PLEC -MT-CO3 +TMSB10 -MT-CYB +FTH1 -MT-ND5 +PFKFB4 -MT-CO2 +FBRS -MT-ND4L +BAZ2A -MT2A +TCIRG1 -ALCAM +ZFYVE1 -NPC2 +CRTC2 -MT-ND3 +LTBP3 -AREG +GPI -CYSTM1 +KDELR1 -MT-ND1 +BEST1 -TFPI +SLC4A2 -SEMA4A +NCSTN -ARHGAP20 +PKM -ATF4 +LSR -TMEM231 +ISYNA1 -ZNF576 +CEP170B -MMD +MED15 -UBLCP1",
+      "ended": false,
+      "seed": 172052,
+      "prompt_sha256": "2ab2270b05daa5e7827b6ef4b9e7110a85ffec76bad93508b8d363d6790d7794",
+      "batch_drugs": [
+        "cefdinir",
+        "albendazole",
+        "prednisolone acetate",
+        "thiothixene",
+        "ethosuximide",
+        "ganaxolone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "albendazole",
+      "text": "+CACNG2 -SFTPA1 +CSF2RA -NFKBIZ +TMSB10 -CXCL1 +FTH1 -MT2A +TCEANC2 -SDC4 +RPS27A -TIPARP +RPS23 -SRRM2 +RCAN3 -ALCAM +RPLP2 -CCN1 +PABPC1 -HDLBP +RPL31 -ERRFI1 +RPS15A -MMD +RPL23A -KRIT1 +ISYNA1 -JUNB +RPL35A -CTTNBP2NL +ATP5MC2 -PPP1R15A +RPL13A -ARHGDIA +RPL36A -ARHGAP20 +RPL28 -MYEF2 +RPL36 -MTMR2",
+      "ended": false,
+      "seed": 172052,
+      "prompt_sha256": "dfa8b95f12e08e513105acbda5903f39881d57d98e031843362fa236b2d56477",
+      "batch_drugs": [
+        "cefdinir",
+        "albendazole",
+        "prednisolone acetate",
+        "thiothixene",
+        "ethosuximide",
+        "ganaxolone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "prednisolone acetate",
+      "text": "+TMSB10 -SFTPA2 +HLA-B -CYP4B1 +ACTG1 -SEMA4A +FTH1 -KLRC4-KLRK1 +PSAP -DYRK3 +NCOR2 -DYRK3 +RPS15A -BHLHE41 +CTDSP2 -CCNT1 +DDX42 -DHRS7B +KDELR1 -ATF4 +CTDP1 -ZNF12 +PLEC -MORN2 +CD276 -SURF6 +ISYNA1 -FZD7 +DRAP1 -KLRC4 +TCIRG1 -TMEM231 +PKM -ZNF576 +PHLDA1 -MRPS14 +PCSK1N -COMMD2 +ITPA -MED12L",
+      "ended": false,
+      "seed": 172052,
+      "prompt_sha256": "f97dd3d0c19fb887cbfb19049a6f1307788abbaac5e5263e473f163765391264",
+      "batch_drugs": [
+        "cefdinir",
+        "albendazole",
+        "prednisolone acetate",
+        "thiothixene",
+        "ethosuximide",
+        "ganaxolone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "thiothixene",
+      "text": "+FN1 -MT-CO3 +PLEC -SEMA4A +TMSB10 -ARHGAP20 +INF2 -KLRC4-KLRK1 +EGR1 -MID1IP1 +LSR -CXCL1 +CSNK1D -DHRS7B +PKM -COQ9 +KRT19 -ZNF576 +PXN -TMEM231 +FTH1 -KLRK1 +VEGFA -UNC13A +MED15 -ATF4 +ZMIZ2 -BCL3 +SLC4A2 -MED12L +PRR36 -MMD +FLNC -ZNF346 +NKAIN1 -COMMD2 +ANKRD11 -ZNF816 +CLIP2 -MRPS14",
+      "ended": false,
+      "seed": 172052,
+      "prompt_sha256": "bc1136c7061a10985458f1f475cd3b83187c2956454eea69b4e3c37ab903bf09",
+      "batch_drugs": [
+        "cefdinir",
+        "albendazole",
+        "prednisolone acetate",
+        "thiothixene",
+        "ethosuximide",
+        "ganaxolone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ethosuximide",
+      "text": "+TMSB10 -CXCL2 +PLEC -SFTPA2 +PLEC -SFTPA1 +COL6A2 -NPC2 +PFKFB4 -FTL +POGZ -MT-CYB +PRKCZ -MT-ND5 +ISYNA1 -JUND +PRRC2A -MT2A +GPI -MT-ND1 +BAZ2A -NFKBIZ +SEMA3B -TFPI +TCIRG1 -SDC4 +OGA -MT-CO3 +MEF2D -MT-ND4L +CEP170B -ALCAM +MKRN1 -PON3 +SLC4A2 -MT-ND3 +CSNK1D -IL6 +KMT2B -ARHGAP20",
+      "ended": false,
+      "seed": 172052,
+      "prompt_sha256": "5811ba8080b6241c29187538c61c76f25a5830c081182cf51bec8e5455a9a6e6",
+      "batch_drugs": [
+        "cefdinir",
+        "albendazole",
+        "prednisolone acetate",
+        "thiothixene",
+        "ethosuximide",
+        "ganaxolone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ganaxolone",
+      "text": "+PLEC -MT-ND5 +PKM -MT-CYB +FTH1 -MT-CO3 +TMSB10 -RTN4 +HLA-B -ARHGAP20 +PGK1 -DHRS7B +VEZF1 -IL1A +MGRN1 -TMEM231 +GPI -SEMA4A +TCEAL8 -UNC13A +STARD10 -ZNF576 +RPS15A -AIM2 +VEGFA -KLRC4-KLRK1 +C15ORF39 -MMD +DDX42 -BHLHE41 +DPH2 -KLRK1 +HPCAL4 -MT-ND4L +CLIP2 -MT-CO2 +PXN -ZNF268 +TMEM30B -MED12L",
+      "ended": false,
+      "seed": 172052,
+      "prompt_sha256": "7309a4d96aab2ccd7cd342b0bc15a54a2349a921252fb555f256c70c4e8afdaa",
+      "batch_drugs": [
+        "cefdinir",
+        "albendazole",
+        "prednisolone acetate",
+        "thiothixene",
+        "ethosuximide",
+        "ganaxolone"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

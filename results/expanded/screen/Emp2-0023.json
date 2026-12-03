@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 23,
+    "prompts_sha256": "9cbfc342993b66992319aa8dd1ebb09c142aae65d30291d70b425449c7ce356d"
+  },
+  "predictions": [
+    {
+      "drug": "zanamivir",
+      "text": "+TMSB10 -SFTPA2 +FTH1 -MT-ND5 +ARPC1B -MT-CYB +MDK -ALCAM +PLEC -SEMA4A +TALDO1 -HEXA +PGK1 -TMEM231 +ACTG1 -DOCK3 +HLA-A -CTTNBP2NL +MRPL49 -UNC13A +KRT18 -PON3 +SDHAF4 -MMD +MYL6 -SURF6 +EEF1A2 -BHLHE41 +SMIM26 -ARHGAP20 +STARD10 -MTMR2 +MDH2 -KLRC4-KLRK1 +CNIH4 -TMEM231 +PXN -ZNF704 +CFL1 -ZNF576",
+      "ended": false,
+      "seed": 171023,
+      "prompt_sha256": "d823f681a4a591adfc9b77debd0e8efdd91f1b107563319bd29233bbb9a412b3",
+      "batch_drugs": [
+        "zanamivir",
+        "maraviroc",
+        "droxidopa",
+        "venetoclax",
+        "chlorpheniramine maleate",
+        "sulfasalazine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "maraviroc",
+      "text": "+PLEC -MT2A +FTH1 -IFI27 +CAST -SEMA4A +TMSB10 -TMEM231 +PGK1 -ATF4 +PKM -PPP1R15A +STARD10 -DYRK3 +PRR36 -KLRC4-KLRK1 +RAPGEF1 -DHRS7B +MGRN1 -MORN2 +PPARD -CYB5RL +PHLDA1 -MRPS14 +CEP170B -LINS1 +IL13RA1 -BHLHE41 +SLC4A2 -TRIM6 +TMPRSS2 -WDR17 +TCIRG1 -PTER +ISYNA1 -SPX +RPS15A -GUCY1A2 +CD276 -TMEM231",
+      "ended": false,
+      "seed": 171023,
+      "prompt_sha256": "cf0a7d78e3900302acfdd6c6d8c9416f17cfeda36e9ddc82b56e09e018245c46",
+      "batch_drugs": [
+        "zanamivir",
+        "maraviroc",
+        "droxidopa",
+        "venetoclax",
+        "chlorpheniramine maleate",
+        "sulfasalazine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "droxidopa",
+      "text": "+TMSB10 -CYP4B1 +PLEC -SEMA4A +SOX4 -DYRK3 +PHLDA1 -ARHGAP20 +KDELR1 -GUCY1A2 +BCL9L -ZNF576 +CTDSP2 -DHRS7B +INF2 -PIP4P1 +RNF187 -BHLHE41 +C15ORF39 -TMEM231 +ITPA -MED12L +STARD10 -MMD +LSR -MRPS14 +PKM -SURF6 +VEZF1 -UNC13A +NKAIN1 -MTMR2 +RPS15A -MORN2 +PFKFB4 -SPX +RASA4 -FZD7 +HPCAL4 -KLRC4-KLRK1",
+      "ended": false,
+      "seed": 171023,
+      "prompt_sha256": "cfb40a90f26029dfd0114a90c8d341ff4c44daf8e30e370fe7e57b29cc13f6bc",
+      "batch_drugs": [
+        "zanamivir",
+        "maraviroc",
+        "droxidopa",
+        "venetoclax",
+        "chlorpheniramine maleate",
+        "sulfasalazine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "venetoclax",
+      "text": "+RCAN3 -FTL +CSF2RA -JUN +GATD1 -FOSB +RIPPLY3 -PON3 +TMSB10 -CSNK1A1 +PYCR1 -ARHGAP20 +CKS1B -JUNB +ARL6IP1 -MT2A +UBE2S -MMD +COX7B -DTX3 +TUBA1B -KRIT1 +RPS27A -BCAR1 +PTTG1 -MTMR2 +RPLP2 -ETNK1 +UQCRB -SEMA4A +RPL36A -RDH10 +RPS25 -GTF2F1 +C19ORF33 -DCUN1D3 +RPL36 -WASL +RPL35A -NKAIN3",
+      "ended": false,
+      "seed": 171023,
+      "prompt_sha256": "e9fc58eeb000bffee762d8fa78b1af3cf31bed25dbb95863c24cae3444956df8",
+      "batch_drugs": [
+        "zanamivir",
+        "maraviroc",
+        "droxidopa",
+        "venetoclax",
+        "chlorpheniramine maleate",
+        "sulfasalazine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "chlorpheniramine maleate",
+      "text": "+TMSB10 -SEMA4A +FTH1 -ARHGAP20 +PLEC -KLRC4-KLRK1 +VEGFA -TMEM231 +EMP3 -UNC13A +FN1 -ZNF346 +PGK1 -MTMR2 +INF2 -MMD +ZMIZ2 -COQ9 +MEST -ARHGDIA +OR14J1 -ZNF576 +PRR36 -DHRS7B +CLIP2 -TMEM231 +SLC19A1 -KRIT1 +NKAIN1 -KLRK1 +PXN -ZNF816 +STARD10 -DESI1 +C1ORF210 -P2RY1 +A4GALT -ABITRAM +TCIRG1 -TSEN2",
+      "ended": false,
+      "seed": 171023,
+      "prompt_sha256": "2092ab5a678a88ddf4ee682b41c3141c1746880b103a72560066a12f2eb1471d",
+      "batch_drugs": [
+        "zanamivir",
+        "maraviroc",
+        "droxidopa",
+        "venetoclax",
+        "chlorpheniramine maleate",
+        "sulfasalazine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "sulfasalazine",
+      "text": "+FN1 -MT-CYB +RFX1 -MT-ND5 +TMSB10 -MT2A +CSF2RA -FOSB +FTH1 -PRRC2C +ACTB -RTN4 +SFTPA2 -TFPI +EEF1A2 -ASPH +IL32 -RND3 +PLEC -SYT9 +KDELR1 -DHRS7B +C15ORF39 -SEMA4A +SOX4 -DNM1L +TGFBI -PHF6 +LSR -MIDN +GPR55 -MRPS31 +MARCKSL1 -PCDHGA8 +ACTG1 -DOCK3 +ISYNA1 -SENP3 +STARD10 -BHLHE41",
+      "ended": false,
+      "seed": 171023,
+      "prompt_sha256": "304c63843eaf56171d4317c8b3bedc676ff2e5ef9689e4faba13c2a738ab3a99",
+      "batch_drugs": [
+        "zanamivir",
+        "maraviroc",
+        "droxidopa",
+        "venetoclax",
+        "chlorpheniramine maleate",
+        "sulfasalazine"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

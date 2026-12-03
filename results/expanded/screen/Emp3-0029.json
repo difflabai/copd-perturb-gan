@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 29,
+    "prompts_sha256": "713d4091480caae1151a381d9a1852f6f37cda86bbd57bac186a727a2a97f6bc"
+  },
+  "predictions": [
+    {
+      "drug": "avapritinib",
+      "text": "+UBC -NPC2 +EGR1 -CYB5A +CACNG2 -ZNF576 +HPCAL4 -KLRC4-KLRK1 +CSF2RA -MMD +SCUBE3 -ADAM19 +MED15 -SEMA4A +DDX42 -SURF6 +ZNF786 -BHLHE41 +PIDD1 -TMEM231 +H3-7 -KLRK1 +RPS15A -ARHGAP20 +ISYNA1 -MTMR2 +HPCAL4 -MT2A +SMIM26 -UNC13A +PER3 -MED12L +DPH2 -BDNF +RGS14 -ZNF704 +SKP1 -JUNB +RPS27A -ZNF576",
+      "ended": false,
+      "seed": 172029,
+      "prompt_sha256": "74dd2655cd0f27fe992cec776c497f6fdf6953795a7afef1460028fbf58ebe97",
+      "batch_drugs": [
+        "avapritinib",
+        "maribavir",
+        "clofarabine",
+        "duvelisib",
+        "orlistat",
+        "ciclesonide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "maribavir",
+      "text": "+TMSB10 -SEMA4A +PLEC -ARHGAP20 +STARD10 -ATF4 +PKM -UNC13A +HMGA1 -PIP4P1 +HLA-B -ARHGDIA +LSR -ZNF576 +PGK1 -DHRS7B +PHLDA1 -HDX +PPARD -H1-4 +VEZF1 -SIAH1 +TCIRG1 -ATF4 +KDELR1 -KRIT1 +RPS26 -ABITRAM +SLC4A2 -PTPN4 +ISYNA1 -COQ9 +PXN -BHLHE41 +CTDSP2 -MRPS14 +FN3K -ZNF346 +ITPA -TMEM231",
+      "ended": false,
+      "seed": 172029,
+      "prompt_sha256": "d6378a0898620e5c1c633c273d1a3c32f83a15dfe21c6d9fe6d400bd05b1fe0a",
+      "batch_drugs": [
+        "avapritinib",
+        "maribavir",
+        "clofarabine",
+        "duvelisib",
+        "orlistat",
+        "ciclesonide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "clofarabine",
+      "text": "+PFKFB4 -SFTPC +TMSB10 -CXCL2 +GDPD4 -SFTPA2 +FN1 -MT2A +FTH1 -MT-ND5 +ACTB -NFKBIZ +KRT18 -FOSB +PLEC -MT-CYB +ACTG1 -MT-CO3 +PGK1 -SEMA4A +PKM -MMD +LTBP3 -CRIM1 +EEF1A1 -BHLHE41 +CDCP1 +EEF1A2 +SMYD2 +CAST +RPS17 +GMIP +PRR36 +RPS19 +CCDC63 +RPS15A +RPL28 +DXO +NKAIN1 +RPLP2",
+      "ended": false,
+      "seed": 172029,
+      "prompt_sha256": "6e8832284247c55e87b518f9333c582e4034f692104b4b70aea2cc3158bb0ab3",
+      "batch_drugs": [
+        "avapritinib",
+        "maribavir",
+        "clofarabine",
+        "duvelisib",
+        "orlistat",
+        "ciclesonide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "duvelisib",
+      "text": "+PLEC -RTN4 +FTH1 -MT2A +HLA-B -ALCAM +PFKFB4 -NFKBIZ +SLC4A2 -TFPI +TMSB10 -JUNB +SOX4 -CSNK1A1 +RFX1 -CRIM1 +PRR36 -MIDN +GSDMA -PRRC2C +GSDMA -MAP4K3 +BRF1 -ETNK1 +VWA5B2 -RND3 +ISYNA1 -DTX3 +CORO7 -LIF +C15ORF39 -MED12L +ADAP1 -AIM2 +LTBP3 -ATF4 +SMARCA1 -SENP3 +PALM -ZNF704",
+      "ended": false,
+      "seed": 172029,
+      "prompt_sha256": "96d18e7a311a31aeb6cb883eea9473e7ee9d9b1d27f4914d4d58fbcd071adae6",
+      "batch_drugs": [
+        "avapritinib",
+        "maribavir",
+        "clofarabine",
+        "duvelisib",
+        "orlistat",
+        "ciclesonide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "orlistat",
+      "text": "+FTH1 -CXCL2 +TMSB10 -NPC2 +PLEC -SFTPB +FLNA -MT-CYB +HLA-B -MT-ATP6 +HLA-A -MT-ND5 +HDGF -MT-CO1 +PGK1 -MT-CO3 +MYL6 -IL6 +PCBP2 -MT-ND1 +EIF3B -MT-ND4L +HNRNPA3 -MT-ND2 +TMED9 -TPT1 +DBN1 -MT2A +TGFBI -MT-ATP8 +HSPA8 -MT-ND4 +LAMC2 -KLF6 +MYH9 -MT-ND3 +HLA-C -PNRC1 +EIF3D -IER3",
+      "ended": false,
+      "seed": 172029,
+      "prompt_sha256": "15f70957a378bd1a2e5539178dfcf463c70589601f76e5e439a27cb11581e9c7",
+      "batch_drugs": [
+        "avapritinib",
+        "maribavir",
+        "clofarabine",
+        "duvelisib",
+        "orlistat",
+        "ciclesonide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ciclesonide",
+      "text": "+CACNG2 -SFTPA1 +FN1 -NPC2 +PYCR1 -SFTPA2 +PTCRA -FTL +IRAG1 -CYP4B1 +PLEC -MT2A +VEZF1 -CITED2 +LDHAL6A -NFKBIZ +ALAS1 -SDC4 +CSF2RA -ERRFI1 +ST6GALNAC5 -MB +SCUBE3 -TMEM231 +GPR55 -MMD +GMIP -ARHGAP20 +ANKRD11 -JUNB +CLCN7 -MTMR2 +GATD1 -SURF6 +DDX42 -SENP3 +PRR36 -KRIT1 +NKAIN1 -MRPS14",
+      "ended": false,
+      "seed": 172029,
+      "prompt_sha256": "35535afe1ce43e5affd435c5f73287dc26e5d68d1913c9fc3122d06b9ebd3cf1",
+      "batch_drugs": [
+        "avapritinib",
+        "maribavir",
+        "clofarabine",
+        "duvelisib",
+        "orlistat",
+        "ciclesonide"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

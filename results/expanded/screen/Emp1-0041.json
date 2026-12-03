@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 41,
+    "prompts_sha256": "d36209c8f40cd989fa0d4b9ebd73d639c7fe864808c7a2dbc3f0ab43d55df833"
+  },
+  "predictions": [
+    {
+      "drug": "vorinostat",
+      "text": "+TMSB10 -CXCL2 +FTH1 -PON3 +PLEC -SYT9 +CLIP2 -ARHGAP20 +C15ORF39 -SEMA4A +PKM -KLRC4-KLRK1 +BCL9L -ZNF576 +TCIRG1 -DHRS7B +SOX4 -BHLHE41 +BAZ2A -TMEM231 +ISYNA1 -SPX +RNF187 -GUCY1A2 +HPCAL4 -MED12L +CTSD -TRIM54 +SYVN1 -H1-4 +MED15 -CDKN2AIPNL +PFKFB4 -ZNF576 +PRR36 -UNC13A +ITPA -MRPS14 +CEP170B -ABITRAM",
+      "ended": false,
+      "seed": 170041,
+      "prompt_sha256": "6d142ecb468ffa983f8462eb7f4faa5b7829676bfe6397f37ad04eb823f4522a",
+      "batch_drugs": [
+        "vorinostat",
+        "deferiprone",
+        "avapritinib",
+        "epinephrine",
+        "maribavir",
+        "lubiprostone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "deferiprone",
+      "text": "+TMSB10 -SFTPA2 +FTH1 -SFTPA1 +HLA-B -JUN +PLEC -MT2A +HLA-A -MT-CYB +ZMIZ2 -FOSB +KRT7 -TFPI +KRT19 -AKAP13 +EEF1A2 -LTBP1 +KRT18 -SRSF7 +PGK1 -AHCYL1 +PHLDA1 -ATF4 +HMGA1 -PTP4A1 +HLA-C -CLINT1 +CDCP1 -CSNK1A1 +SMYD2 -PRRC2C +SCUBE3 -TOP1 +CLDN4 -ETNK1 +STARD10 -SAR1A +PKM -RASAL2",
+      "ended": false,
+      "seed": 170041,
+      "prompt_sha256": "b242ff56aae0b500d5d9cfe78ee2e263cc7bd5c31b221d2a1b0fab43567a3527",
+      "batch_drugs": [
+        "vorinostat",
+        "deferiprone",
+        "avapritinib",
+        "epinephrine",
+        "maribavir",
+        "lubiprostone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "avapritinib",
+      "text": "+FTH1 -SFTPA1 +TMSB10 -MT-CYB +CACNG2 -CXCL2 +RCAN3 -SFTPC +SQSTM1 -MT-CO3 +CSF2RA -CYB5A +DOP1B -MT-ND5 +PYCR1 -MT2A +RPL35A -MT-ND3 +RPS15A -SFTPA2 +RPL32 -AKAP13 +RPS23 -TFPI +RPS27A -NCOA7 +RPLP2 -TOP1 +RPS14 -FOSB +RPL37 -NFKBIZ +RPL23A -TM4SF1 +RPL31 -ABCA3 +RPL10 -ERRFI1 +RPL18A -PPP1R15A",
+      "ended": false,
+      "seed": 170041,
+      "prompt_sha256": "3aebc9b998dba2da1da518c00c99ad49ad5176ed36190cb814f8113a73239643",
+      "batch_drugs": [
+        "vorinostat",
+        "deferiprone",
+        "avapritinib",
+        "epinephrine",
+        "maribavir",
+        "lubiprostone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "epinephrine",
+      "text": "+TMSB10 -JUN +PLEC -MT2A +CACNG2 -RRAD +RPL17 -NFKB1 +RPS15A -PPP1R15A +SFTPA2 -ASPH +RPS21 -CSNK1A1 +RPLP2 -EZR +PYGB -JUNB +RPS17 -SDC4 +RPS27A -PPFIBP1 +RPLP0 -SRSF7 +RPL37 -FOSB +RPL35A -TLE4 +PFN1 -DOCK3 +RPL31 -PRRC2C +UBA52 -MAP4K3 +RPS19 -KPNA4 +RPS13 -CRIM1 +RPS5 -DUSP14",
+      "ended": false,
+      "seed": 170041,
+      "prompt_sha256": "6f9e6cd8e642a50faff6ab793dbb2f8b1acd5d58dc82d576e8144e3890663a2b",
+      "batch_drugs": [
+        "vorinostat",
+        "deferiprone",
+        "avapritinib",
+        "epinephrine",
+        "maribavir",
+        "lubiprostone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "maribavir",
+      "text": "+TMSB10 -SFTPD +PKM -SEMA4A +PLEC -ARHGAP20 +HMGA1 -ZNF576 +INF2 -UNC13A +SOX4 -PIP4P1 +S100A1 -ATF4 +CLIP2 -ARHGDIA +NKAIN1 -DHRS7B +PFKFB4 -H1-4 +ISYNA1 -KRIT1 +MGRN1 -COQ9 +DPH2 -ABITRAM +STARD10 -MRPS14 +LTBP3 -PICK1 +LSR -FZD7 +PRR36 -TRIM54 +VEZF1 -ZNF346 +RNF187 -TMEM231 +DDX39B -SIAH1",
+      "ended": false,
+      "seed": 170041,
+      "prompt_sha256": "0598c0399884c550ea3e24b6104017fe417b2368537e8c72ffb1f9c7283cea45",
+      "batch_drugs": [
+        "vorinostat",
+        "deferiprone",
+        "avapritinib",
+        "epinephrine",
+        "maribavir",
+        "lubiprostone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "lubiprostone",
+      "text": "+TMSB10 -CXCL2 +FTH1 -MT2A +RCAN3 -TFPI +FN1 -ARHGAP20 +PLEC -ZNF576 +RPS15A -KLRC4-KLRK1 +RPS17 -MMD +KDELR1 -SEMA4A +HMGA1 -GUCY1A2 +EEF2 -ZNF704 +ATP5F1E -BHLHE41 +PHLDA1 -COQ9 +DRAP1 -NKAIN3 +ROMO1 -DHRS7B +RPS19 -RDH10 +EEF1A2 -SYT9 +RASA4 -TMEM231 +SF3A2 -UNC13A +PABPC1 -ARHGDIA +SMIM26 -COL24A1",
+      "ended": false,
+      "seed": 170041,
+      "prompt_sha256": "351cacf34dd138c7c1548d689ac395bea6a1f41bd9eab48fc1b4d6c9509b57dd",
+      "batch_drugs": [
+        "vorinostat",
+        "deferiprone",
+        "avapritinib",
+        "epinephrine",
+        "maribavir",
+        "lubiprostone"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

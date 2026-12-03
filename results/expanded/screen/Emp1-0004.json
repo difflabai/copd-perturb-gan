@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 4,
+    "prompts_sha256": "8e76e3657cfdfc0d32d882acd7d7df986d7217390abe794d9e2973a042d9b72a"
+  },
+  "predictions": [
+    {
+      "drug": "tioconazole",
+      "text": "+TMSB10 -MT-CYB +PLEC -MT2A +RCAN3 -FOSB +FN1 -TFPI +PHLDA1 -ZNF576 +PFKFB4 -SYT9 +RNF187 -KLRK1 +SFTPA2 -UNC13A +INF2 -MMD +ITPA -NKAIN3 +MRPL23 -TMEM231 +MARCKSL1 -ZNF576 +DVL3 -SPRED3 +NKAIN1 -DHRS7B +PRR36 -SENP3 +SLC4A2 -SURF6 +TCEAL8 -ARHGDIA +CSF2RA -SEMA4A +TCIRG1 -ZNF704 +PEX6 -PCDHGA8",
+      "ended": false,
+      "seed": 170004,
+      "prompt_sha256": "e3bc6bcf162d535d63a4427121773c2fe50cc3b9efcd1665aa11a9ba94d48fc2",
+      "batch_drugs": [
+        "tioconazole",
+        "imiquimod",
+        "fexofenadine hydrochloride",
+        "methyldopa",
+        "tretinoin",
+        "droxidopa"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "imiquimod",
+      "text": "+TMSB10 -MT-CYB +FN1 -MT2A +ACTB -MT-ND5 +RCAN3 -NFKB1 +PLEC -SRSF7 +RFX1 -RO60 +TGFBI -SURF6 +SOX4 -ZNF576 +INF2 -LIF +PRR36 -ATF4 +GPI -DHRS7B +STARD10 -BHLHE41 +PRR36 -MED12L +PFKFB4 -SEMA4A +VEZF1 -DPM2 +PXN -H1-4 +ISYNA1 -TMEM231 +C15ORF39 -MMD +CSF2RA -FZD7 +PIAS3 -KLRC4-KLRK1",
+      "ended": false,
+      "seed": 170004,
+      "prompt_sha256": "fc21c9138bf8a5a542c1c728b037fd8f4b11a45661096a11bbc0097bab9823dd",
+      "batch_drugs": [
+        "tioconazole",
+        "imiquimod",
+        "fexofenadine hydrochloride",
+        "methyldopa",
+        "tretinoin",
+        "droxidopa"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "fexofenadine hydrochloride",
+      "text": "+TMSB10 -ALCAM +PKM -ARHGAP20 +BHLHE40 -ELF3 +PHLDA1 -KMO +PLEC -ZNF576 +HMGA1 -TRIM6 +PGK1 -DHRS7B +C15ORF39 -C1ORF56 +PLP2 -SEMA4A +KDELR1 -COQ9 +BCL9L -DPM2 +LSR -ARHGDIA +GPI -UNC13A +TCIRG1 -CDKN2AIPNL +ZFYVE1 -COMMD2 +FERMT1 -ZNF576 +DCAF15 -DHRS7B +AGO2 -TMEM231 +NKAIN1 -MED12L +HPCAL4 -H1-4",
+      "ended": false,
+      "seed": 170004,
+      "prompt_sha256": "01e2bc7c6624679b718cdc0c3409d03f944d51775c6acae9640a61386f86fb7c",
+      "batch_drugs": [
+        "tioconazole",
+        "imiquimod",
+        "fexofenadine hydrochloride",
+        "methyldopa",
+        "tretinoin",
+        "droxidopa"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "methyldopa",
+      "text": "+TMSB10 -CXCL2 +PKM -MT-ND5 +HMGA1 -NPC2 +PHLDA1 -MT-CYB +PLEC -MT-CO3 +PABPC1 -MT2A +EGR1 -ARHGAP20 +SOX4 -SEMA4A +BAZ2A -DHRS7B +EEF2 -BHLHE41 +VEZF1 -TMEM231 +KDELR1 -ZNF576 +GPI -UNC13A +PXN -KLRC4-KLRK1 +PFKFB4 -COMMD2 +CTDSP2 -SURF6 +LSR -KLRC4 +CSNK1D -MTMR2 +PPARD -MORN2 +NKAIN1 -NKAIN3",
+      "ended": false,
+      "seed": 170004,
+      "prompt_sha256": "6bd4b4d85649c4511835c02952bd4d49714cceb37ef0f2aee076c5ac353bb016",
+      "batch_drugs": [
+        "tioconazole",
+        "imiquimod",
+        "fexofenadine hydrochloride",
+        "methyldopa",
+        "tretinoin",
+        "droxidopa"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tretinoin",
+      "text": "+PLEC -SFTPA2 +PFKFB4 -SFTPB +TMSB10 -ELF3 +ACTB -MT-CYB +SLC2A1 -MT-ND5 +HLA-B -CXCL2 +EEF1A2 -MT-CO3 +HLA-A -FOSB +AGRN -CD55 +PHLDA1 -MT-ND1 +QSOX1 -MT-ATP6 +ZMIZ2 -MT-ND3 +PFKFB4 -MT2A +FTH1 -SDC4 +PPARD -YBX3 +VEGFA -ALCAM +SLC4A2 -SEMA4A +CTDSP2 -MT-ND4L +TCIRG1 -MT-CO2 +UBA1 -TFPI2",
+      "ended": false,
+      "seed": 170004,
+      "prompt_sha256": "7097a3a98747333befb6ea874fdff281a22a622d094c0f494de054695e5bd8aa",
+      "batch_drugs": [
+        "tioconazole",
+        "imiquimod",
+        "fexofenadine hydrochloride",
+        "methyldopa",
+        "tretinoin",
+        "droxidopa"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "droxidopa",
+      "text": "+TMSB10 -CXCL2 +PFKFB4 -CYP4B1 +ZFYVE1 -DYRK3 +ZMIZ2 -SEMA4A +RNF187 -SYT9 +GID8 -BHLHE41 +CTDSP2 -PON3 +CD276 -DHRS7B +PLEC -ZNF576 +VEZF1 -CCNT1 +C15ORF39 -MED12L +BAZ2A -TRIM6 +LSR -TMEM231 +GSK3A -SURF6 +MINK1 -KLRC4-KLRK1 +PKM -DPM2 +DVL3 -MORN2 +TCIRG1 -MMD +ITPA -COMMD2 +PXN -NDUFB3",
+      "ended": false,
+      "seed": 170004,
+      "prompt_sha256": "d9b07956c83eb00e8a89673f89ea651df14b5916ae4faa71dfcad15bbfe32ea3",
+      "batch_drugs": [
+        "tioconazole",
+        "imiquimod",
+        "fexofenadine hydrochloride",
+        "methyldopa",
+        "tretinoin",
+        "droxidopa"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 55,
+    "prompts_sha256": "1989295a50959cd4a373dba67a2bb0f004cea1c83ba92a451a1ed9afb70893b4"
+  },
+  "predictions": [
+    {
+      "drug": "linaclotide",
+      "text": "+PLEC -SFTPD +TMSB10 -MT2A +PGK1 -ARHGAP20 +PKM -SEMA4A +CEP170B -IL1A +ZNF532 -ZNF576 +MED15 -SIAH1 +PFKFB4 -NKAIN3 +FKBP9 -KLRK1 +MPND -DHRS7B +CXCR4 -MRPS14 +STX10 -CCDC174 +MSI1 -COQ9 +GJA3 -COMMD2 +DPH2 -SPX +HPCAL4 -MMD +RGS14 -KLRC4-KLRK1 +NKAIN1 -TMEM231 +RASA4 -AIM2 +PRR36 -ZNF283",
+      "ended": false,
+      "seed": 171055,
+      "prompt_sha256": "5740cc9d95a4f4b6ac4da567a397a2dea9a4d8af4c92d91ff0d141fed291d1f6",
+      "batch_drugs": [
+        "linaclotide",
+        "afamelanotide",
+        "cyclosporine",
+        "micafungin",
+        "voclosporin",
+        "dactinomycin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "afamelanotide",
+      "text": "+CSF2RA -JUN +TMSB10 -MT2A +PABPC1 -MT-ND5 +EGR1 -MT-CYB +FTH1 -TPSAB1 +RCAN3 -TPSB2 +CAMKK2 -ZNF576 +PLEC -BHLHE41 +GPI -MED12L +MGRN1 -TMEM231 +PRRC2A -UNC13A +SH3GLB1 -KRIT1 +NCOR2 -ZNF576 +TCIRG1 -SPRED3 +CEP170B -KLRC4-KLRK1 +SRC -KLRK1 +TCEAL8 -SEMA4A +VEZF1 -MTMR2 +BCL9L -SURF6 +ANKRD11 -SYT9",
+      "ended": false,
+      "seed": 171055,
+      "prompt_sha256": "58021317b79b5c36ae368aa82e28940f85f5be72416ab0c6d10a9e4fe6772f06",
+      "batch_drugs": [
+        "linaclotide",
+        "afamelanotide",
+        "cyclosporine",
+        "micafungin",
+        "voclosporin",
+        "dactinomycin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cyclosporine",
+      "text": "+PLEC -NPC2 +TMSB10 -CXCL2 +FN1 -CYP4B1 +FTH1 -KLRK1 +PKM -SEMA4A +PHLDA1 -ARHGAP20 +PRRC2A -DYRK3 +KDELR1 -TMEM231 +GPI -ATF4 +ZMIZ2 -KLRC4-KLRK1 +SOX4 -BHLHE41 +BCL9L -TMEM231 +CLIP2 -SURF6 +C15ORF39 -GUCY1A2 +CTSD -ZNF12 +PRR36 -ZNF576 +STARD10 -MED12L +SLC4A2 -MRPS14 +CAPN15 -UNC13A +HPCAL4 -MORN2",
+      "ended": false,
+      "seed": 171055,
+      "prompt_sha256": "97bcd51d43cdc8898c82a3b77eb8630a85a90f143517d92ea7837504892849b9",
+      "batch_drugs": [
+        "linaclotide",
+        "afamelanotide",
+        "cyclosporine",
+        "micafungin",
+        "voclosporin",
+        "dactinomycin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "micafungin",
+      "text": "+GPI -MT2A +ZNF207 -IFI27 +EGR1 -NPC2 +CRTC2 -RPL28 +MLEC -KRIT1 +HSPA1B -RPS19 +SNRNP70 -RPS27 +SON -TPT1 +EWSR1 -TMSB4X +ZNF394 -RPL37A +BAIAP2 -RPL24 +CSRNP1 -RPS24 +COPZ1 -RPL15 +CHTOP -RPL23A +ACTN4 -RPS8 +NCOR2 -RPL13 +ANKRD11 -HNRNPK +SF1 -TXNDC17 +LARP1 -RPLP1 +BCL7B -POLD4",
+      "ended": false,
+      "seed": 171055,
+      "prompt_sha256": "e6c73d8fcdbb97c705e0c3573434f732206d0082370dec737e326afe5aa2c96c",
+      "batch_drugs": [
+        "linaclotide",
+        "afamelanotide",
+        "cyclosporine",
+        "micafungin",
+        "voclosporin",
+        "dactinomycin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "voclosporin",
+      "text": "+FTH1 -MT-ND5 +TMSB10 -MT2A +FN1 -TOP1 +SFTPA2 -FOSB +EEF1A2 -EPS8 +ACTG1 -CLINT1 +PLEC -RTN4 +C15ORF39 -PRRC2C +RFX1 -EZR +RPS15A -PPP2CB +RPL35A -SYT9 +RPL17 -PPP1R15A +RPL37 -SEMA4A +RPS25 -SRSF7 +RPL30 -ATF4 +MDH2 -SRSF10 +RPS17 -DPM2 +KDELR1 -CTTNBP2NL +RPL18A -BDP1 +RPLP2 -PHF6",
+      "ended": false,
+      "seed": 171055,
+      "prompt_sha256": "470716ec9c664b1d7b42ff08792517385912bcceaec2f9c00c24583d77a3169d",
+      "batch_drugs": [
+        "linaclotide",
+        "afamelanotide",
+        "cyclosporine",
+        "micafungin",
+        "voclosporin",
+        "dactinomycin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "dactinomycin",
+      "text": "+FN1 -SFTPA2 +PLEC -MT-ND4 +TMSB10 -ELF3 +FTH1 -MT-ND5 +RASA4 -MT-CYB +RPS15A -MT2A +RCAN3 -NFKB1 +RPLP2 -CTTNBP2NL +SOX13 -ATF4 +RPL5 -SEMA4A +RPL13A -TMEM231 +RPL9 -PON3 +RPL35A -ARHGDIA +RPL18A -ARHGAP20 +EEF1A2 -MTMR2 +RPL32 -TMEM231 +ISYNA1 -BHLHE41 +RPS27A -UNC13A +RPS25 -ZNF576 +RPL36 -LIN7C",
+      "ended": false,
+      "seed": 171055,
+      "prompt_sha256": "9ec558bad446cc3ce00db8716d224ffc1cc4bbfe2d47d5fd1754b1e2fc98033c",
+      "batch_drugs": [
+        "linaclotide",
+        "afamelanotide",
+        "cyclosporine",
+        "micafungin",
+        "voclosporin",
+        "dactinomycin"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

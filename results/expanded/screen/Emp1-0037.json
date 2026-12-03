@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 37,
+    "prompts_sha256": "671fa21ba52c31667b7f27452985477c89158d4f2636235af2684e4daa9a85c5"
+  },
+  "predictions": [
+    {
+      "drug": "prednisolone",
+      "text": "+TMSB10 -JUN +ACTB -CXCL2 +ACTG1 -CYP4B1 +FTH1 -P2RY1 +KRT7 -SEMA4A +KRT18 -TMEM163 +PLEC -BHLHE41 +HMGA1 -DYRK3 +AREG -CCNT1 +KRT8 -DHRS7B +PKM -NKAIN3 +S100A16 -SURF6 +LHFPL2 -TMEM231 +EREG -AIM2 +CLDN4 -KLRC4-KLRK1 +NIBAN2 -MORN2 +MPRIP -ZNF576 +CLIP2 -MRPS14 +EDN1 -MED12L +MT1E -SYT9",
+      "ended": false,
+      "seed": 170037,
+      "prompt_sha256": "3a9bb018e79f9358aaa1b3e66c29efb34f50df2250ffc8a94d3b13896e7f99fc",
+      "batch_drugs": [
+        "prednisolone",
+        "levocarnitine",
+        "ticagrelor",
+        "rifaximin",
+        "tiratricol",
+        "elafibranor"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "levocarnitine",
+      "text": "+EGR1 -MT-CYB +TMSB10 -MT-CO3 +PLEC -MT-ND2 +ACTN1 -MT-ND1 +BHLHE40 -MT-ATP6 +KMT2D -MT-ND4 +ZFYVE1 -RPS24 +VEGFA -SFTPB +PSAP -TPT1 +SLC2A1 -MT-CO1 +GPI -CXCL2 +HAP1 -NPC2 +MEST -MT-ND3 +NCKIPSD -S100A10 +CEP170B -MT2A +DVL3 -RPS29 +MBD6 -RPS21 +AGRN -TFPI +PKM -RPL38 +CDC42BPG -RPL35A",
+      "ended": false,
+      "seed": 170037,
+      "prompt_sha256": "aacd8f73a7b9c77ff89e3215b5b0761606ca2612e2a453c3f411a62b0234aa22",
+      "batch_drugs": [
+        "prednisolone",
+        "levocarnitine",
+        "ticagrelor",
+        "rifaximin",
+        "tiratricol",
+        "elafibranor"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ticagrelor",
+      "text": "+TMSB10 -SFTPA1 +ACTB -SFTPC +FTH1 -SFTPA2 +C15ORF48 -MT-ND4 +ACTG1 -MT2A +FN1 -AKAP13 +PGK1 -TFPI +CAST -FOSB +SOX4 -TOP1 +IFITM3 -MT-CYB +GPX4 -NAMPT +PKM -RTN4 +CSTB -MT-ND5 +IFITM1 -EPS8 +KDELR1 -CXCL1 +MYL6 -LTBP1 +PLEC -MYEF2 +TIMP1 -RND3 +HLA-B -PHF6 +CNIH4 -DNM1L",
+      "ended": false,
+      "seed": 170037,
+      "prompt_sha256": "7291bcb8bfb52c214d04299ad3e2481087e5ea11067717e99c2d8a876b6755c3",
+      "batch_drugs": [
+        "prednisolone",
+        "levocarnitine",
+        "ticagrelor",
+        "rifaximin",
+        "tiratricol",
+        "elafibranor"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "rifaximin",
+      "text": "+GRK6 -SFTPA1 +ENO1 -NPC2 +ALDOA -SFTPC +TMSB10 -SFTPA2 +PGK1 -SFTPB +ACTB -NAPSA +ACTG1 -MT-CO3 +HSPA8 -MT-CYB +MYH9 -MT-CO2 +CTNNB1 -MT-CO1 +CCNB1 -MT-ATP6 +MKI67 -MT-ND2 +APLP2 -MT-ND1 +BIRC3 -MT-ND4 +DLGAP5 -MT-ND3 +PTP4A2 -MT-ND4L +KTN1 -JUND +TACSTD2 -FOSB +HMGN2 -IFITM3 +DSP -CST3",
+      "ended": false,
+      "seed": 170037,
+      "prompt_sha256": "1e56ab7cf25e8ba5843b09c0979ebea8f7f6a27f98b84feb018fb68ed68c6c32",
+      "batch_drugs": [
+        "prednisolone",
+        "levocarnitine",
+        "ticagrelor",
+        "rifaximin",
+        "tiratricol",
+        "elafibranor"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tiratricol",
+      "text": "+TMSB10 -MT2A +FTH1 -JUN +PLEC -TFPI +SOX4 -FOSB +HLA-B -NFKB1 +TCIRG1 -TOR1AIP2 +BCL9L -PPP1R15A +C15ORF39 -NRG1 +CTSD -ZNF704 +PLIN3 -SYT9 +DVL3 -NKAIN3 +CRTC1 -ZNF365 +KDELR1 -RND3 +STARD10 -ZNF576 +SLC4A2 -MMD +ZMIZ2 -GUCY1A2 +PLP2 -ARRDC4 +BAZ2A -DYRK3 +PFKFB4 -AGO3 +ZFYVE1 -SPOCK1",
+      "ended": false,
+      "seed": 170037,
+      "prompt_sha256": "68849972c80a55781d732b79f6aec4033a97cb0faab6249142ab56aa8fff9f38",
+      "batch_drugs": [
+        "prednisolone",
+        "levocarnitine",
+        "ticagrelor",
+        "rifaximin",
+        "tiratricol",
+        "elafibranor"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "elafibranor",
+      "text": "+TMSB10 -CXCL2 +PKM -MT-CYB +BHLHE40 -ELF3 +PHLDA1 -MT-CO3 +SOX4 -MT-ND5 +HMGA1 -MT-ATP6 +PLEC -MT2A +C15ORF39 -MT-ND1 +PPARD -AREG +CEP170B -CCL4 +HLA-B -TOP1 +INF2 -YBX3 +KDELR1 -IL1A +SLC4A2 -ZNF576 +TCIRG1 -TMEM116 +MED15 -SEMA4A +GPI -ZNF12 +DVL3 -TMEM231 +RETREG3 -SYT9 +PLP2 -PON3",
+      "ended": false,
+      "seed": 170037,
+      "prompt_sha256": "122d2b4cb6b0b39d757afdaf9b5329273470dd08f83e36486abad619f90fc431",
+      "batch_drugs": [
+        "prednisolone",
+        "levocarnitine",
+        "ticagrelor",
+        "rifaximin",
+        "tiratricol",
+        "elafibranor"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

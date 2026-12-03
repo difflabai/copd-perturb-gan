@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 7,
+    "prompts_sha256": "5a2006a29b6268ccd84b85524b6be6816f06641ae23ac19047b32d94ed545b54"
+  },
+  "predictions": [
+    {
+      "drug": "tetrabenazine",
+      "text": "+TMSB10 -MT2A +SFTPA2 -JUNB +FN1 -RRAD +FTH1 -EZR +UBC -ASPH +STARD10 -ALCAM +C15ORF39 -DUSP6 +PLEC -DNM1L +ANKRD11 -NKAIN3 +TMEM30B -DYRK3 +RPLP2 -SEMA4A +RASA4 -DOCK3 +RPL17 -UBL3 +RPS15A -MMD +RPL37 -ZNF704 +RPL36A -GPC6 +KDELR1 -KRIT1 +RPS17 -ARHGAP20 +RPS27A -PHF6 +RPL35A -ARHGDIA",
+      "ended": false,
+      "seed": 171007,
+      "prompt_sha256": "f4e53edd2801b46ece96b574864521548c34bb124039a61ac4c38b3a621dcd2b",
+      "batch_drugs": [
+        "tetrabenazine",
+        "regorafenib",
+        "argatroban",
+        "avapritinib",
+        "olaparib",
+        "flurandrenolide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "regorafenib",
+      "text": "+TMSB10 -RRAD +FTH1 -TOR1AIP2 +BCL9L -DNM1L +TES -H1-4 +SOX4 -RTN4 +KDELR1 -GTF2F1 +CBX3 -ARHGDIA +RPL35A -ZNF576 +RPS15A -CSNK1A1 +RPS25 -MAP4K3 +PGK1 -PRRC2C +RPL36 -RAB8B +RPL17 -TARDBP +RPS14 -NKAIN3 +PYGB -MED12L +VWA5B2 -KLRC4-KLRK1 +HMGA1 -TMEM231 +PXN -SURF6 +UBA52 -SMIM31 +LSR -SYT9",
+      "ended": false,
+      "seed": 171007,
+      "prompt_sha256": "cb4683165bcb3ceb94fe3bf0e4329e3cc292776e9ad15de9e11a1edef39d108d",
+      "batch_drugs": [
+        "tetrabenazine",
+        "regorafenib",
+        "argatroban",
+        "avapritinib",
+        "olaparib",
+        "flurandrenolide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "argatroban",
+      "text": "+UPP1 -JUN +TMSB10 -MT-ND4 +SLC2A1 -ELF3 +PGK1 -CXCL2 +PHLDA1 -MT-ND5 +PKM -MT-CYB +GRB10 -CYP4B1 +VEGFA -FOSB +SLC4A2 -SEMA4A +ST13 -BHLHE41 +BRPF3 -DHRS7B +VEZF1 -ZNF576 +C15ORF39 -SYT9 +MINK1 -TMEM231 +PLP2 -KLRC4-KLRK1 +PIAS3 -ESRRG +DVL3 -KLHL29 +RRP1 -IL1A +PLEC -TRIM54 +SMG5 -NKAIN3",
+      "ended": false,
+      "seed": 171007,
+      "prompt_sha256": "8dbee6bda3062663063240e45f5547a67d1066ebe2f0e191dabc4ba2acd2e920",
+      "batch_drugs": [
+        "tetrabenazine",
+        "regorafenib",
+        "argatroban",
+        "avapritinib",
+        "olaparib",
+        "flurandrenolide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "avapritinib",
+      "text": "+CACNG2 -MT-CYB +FTH1 -MT2A +TMSB10 -ALCAM +PLEC -PPP1R15A +PGK1 -SEMA4A +CAST -CXCL2 +UBC -GDAP2 +PKM -KLRC4-KLRK1 +CTSD -BHLHE41 +KDELR1 -SURF6 +DCBLD2 -TMEM231 +PRR36 -ZNF576 +MIF -ARHGAP20 +CEP170B -MMD +SMIM26 -ARHGDIA +GM2A -UNC13A +GNG12 -MTMR2 +PXN -KLRC4-KLRK1 +RPS15A -DPM2 +GPR55 -RDH10",
+      "ended": false,
+      "seed": 171007,
+      "prompt_sha256": "3cb84b69650c4d66a487dc41644542bac6c22c7c957cb806447136826fc5b6f6",
+      "batch_drugs": [
+        "tetrabenazine",
+        "regorafenib",
+        "argatroban",
+        "avapritinib",
+        "olaparib",
+        "flurandrenolide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "olaparib",
+      "text": "+TMSB10 -MT-ND1 +FTH1 -MT-CYB +FN1 -MT-ND5 +PGK1 -MT-CO3 +PLEC -MT2A +ARPC1A -TOP1 +RCAN3 -RTN4 +RPL17 -SRSF7 +SMYD2 -PPP2CB +EEF1A2 -SAR1A +P4HA1 -PRRC2C +OCIAD2 -SENP3 +SMYD2 -SPX +AGRN -CRIM1 +CIB1 -BDP1 +DVL3 -BHLHE41 +PFKFB4 -ZNF576 +PXN -ATF4 +ISYNA1 -SURF6 +PRR36 -SPRED3",
+      "ended": false,
+      "seed": 171007,
+      "prompt_sha256": "b31a0a73e283223e5298ea493211979346903cf476047966b52a3ab178638021",
+      "batch_drugs": [
+        "tetrabenazine",
+        "regorafenib",
+        "argatroban",
+        "avapritinib",
+        "olaparib",
+        "flurandrenolide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "flurandrenolide",
+      "text": "+PLEC -SFTPA2 +PSAP -SFTPB +MYH9 -CXCL2 +ITGA3 -NPC2 +LRATD2 -JUND +ZNF185 -FOSB +CGN -MT2A +CELSR1 -MT-ND5 +HLA-B -MT-CYB +CTDSP2 -MT-CO3 +HLA-A -ALCAM +HLA-C -MT-ATP6 +TPCN1 -MT-ND4L +MX1 -MT-CO2 +MINK1 -ATF4 +BCL9L -MT-ND4 +NAB2 -MT-ND1 +NFKBIZ -MT-ND2 +ARHGAP8 -S100A10 +DBN1 -CD55",
+      "ended": false,
+      "seed": 171007,
+      "prompt_sha256": "69601df3dfce7fc0991a6854785eb5f847a01addf806c7bf7068485053c6d869",
+      "batch_drugs": [
+        "tetrabenazine",
+        "regorafenib",
+        "argatroban",
+        "avapritinib",
+        "olaparib",
+        "flurandrenolide"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

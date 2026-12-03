@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 57,
+    "prompts_sha256": "523fa820c65269cd7d4239cf929f9c9e66284c7965a3af8679c3cb616f487e21"
+  },
+  "predictions": [
+    {
+      "drug": "exenatide",
+      "text": "+TMSB10 -SFTPA2 +PLEC -NPC2 +PHLDA1 -SFTPB +HLA-B -ELF3 +PKM -CYP4B1 +VEGFA -ARHGAP20 +MIDEAS -ALCAM +PPARD -SEMA4A +PGK1 -ZNF576 +EGR1 -TMEM231 +LENG8 -ATF4 +HMGA1 -TRIM6 +AHNAK -KLRC4-KLRK1 +PXN -MMD +ZFYVE1 -TMEM231 +SOX13 -KRIT1 +NTAQ1 -MTMR2 +MARCKSL1 -DHRS7B +DRAP1 -COMMD2 +PFKFB4 -KLRK1",
+      "ended": false,
+      "seed": 172057,
+      "prompt_sha256": "ab475b6a3a18502d88c0bc2ee5fd3f4eb835a9bcc8e59dc29bf95246c5e52116",
+      "batch_drugs": [
+        "exenatide",
+        "glucagon",
+        "teriparatide",
+        "teduglutide",
+        "calcitonin salmon",
+        "liraglutide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "glucagon",
+      "text": "+TMSB10 -JUN +FTH1 -MT2A +RPS27A -NFKBIZ +HLA-B -TFPI +MDK -PON3 +MYL6 -KLRC4-KLRK1 +RPS26 -TMEM231 +MIF -SEMA4A +COX4I1 -ZNF704 +GM2A -HEXA +PHLDA1 -NKAIN3 +RPS29 -ARHGAP20 +RPS19 -MMD +RPLP2 -ATF4 +RPL13A -ARHGDIA +FTL -RAB11B +ATP5F1E -KRIT1 +RPL10 -RDH10 +RPL9 -ETNK1 +UBA52 -DOCK3",
+      "ended": false,
+      "seed": 172057,
+      "prompt_sha256": "4e4d294b39f017feea91f49cd5a7d40661823dd5f2ddbd749eebb0c24aa24120",
+      "batch_drugs": [
+        "exenatide",
+        "glucagon",
+        "teriparatide",
+        "teduglutide",
+        "calcitonin salmon",
+        "liraglutide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "teriparatide",
+      "text": "+PFKFB4 -PON3 +TMSB10 -ARHGAP20 +EEF1A2 -MMD +RASA4 -TMEM231 +PLCXD1 -MTMR2 +PKM -ATF4 +PLEC -ZNF704 +LENG8 -KLRC4-KLRK1 +MED15 -KLRK1 +MYL6 -BHLHE41 +MINK1 -KRIT1 +INF2 -COMMD2 +DKK3 -ABITRAM +CEP170B -AGO3 +ITPA -NKAIN3 +NKAIN1 -DYRK3 +GM2A -TSEN2 +NKD2 -ZNF346 +ISYNA1 -IL6 +MARCKSL1 -UNC13A",
+      "ended": false,
+      "seed": 172057,
+      "prompt_sha256": "41eb83421ae7611b81686a190bdf29ff30b70ae53685f1a118524ee239b0e3d8",
+      "batch_drugs": [
+        "exenatide",
+        "glucagon",
+        "teriparatide",
+        "teduglutide",
+        "calcitonin salmon",
+        "liraglutide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "teduglutide",
+      "text": "+TMSB10 -CXCL2 +PKM -ZNF576 +PLEC -ARHGAP20 +PPARD -ZNF576 +HMGA1 -KLRC4-KLRK1 +PXN -ATF4 +PHLDA1 -KLRK1 +RBM25 -UNC13A +HLA-B -SEMA4A +RPS26 -COQ9 +GPI -NKAIN3 +SF3B2 -H1-4 +SLC4A2 -KRIT1 +PRRC2A -TMEM116 +PLP2 -COL24A1 +CRTC1 -P2RY1 +NDST1 -CDKN2AIPNL +BEST1 -PON3 +CTDSP2 -TMEM231 +BCL9L -ARHGDIA",
+      "ended": false,
+      "seed": 172057,
+      "prompt_sha256": "88ab5970939b1c518fef5b368e4eeb7fe97017fc95b4af619eb2c7a34a459e7c",
+      "batch_drugs": [
+        "exenatide",
+        "glucagon",
+        "teriparatide",
+        "teduglutide",
+        "calcitonin salmon",
+        "liraglutide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "calcitonin salmon",
+      "text": "+TMSB10 -CYP4B1 +PLEC -ARHGAP20 +PKM -DHRS7B +PHLDA1 -MMD +ZMIZ2 -NKAIN3 +PPARD -KLRC4-KLRK1 +VEGFA -DYRK3 +VEZF1 -ZNF576 +PLP2 -UNC13A +LSR -ARHGDIA +CTSA -ABITRAM +BCL9L -ATF4 +PRR36 -TMEM231 +PXN -SEMA4A +CRTC1 -MRPS14 +HPCAL4 -HDHD3 +SLC4A2 -AIM2 +BAZ2A -BEX3 +STARD10 -DHRS7B +FKBP10 -COQ9",
+      "ended": false,
+      "seed": 172057,
+      "prompt_sha256": "18a0b97d179e981713d0a40d84e77e680c917599109368ae131bcbc33dfadfcd",
+      "batch_drugs": [
+        "exenatide",
+        "glucagon",
+        "teriparatide",
+        "teduglutide",
+        "calcitonin salmon",
+        "liraglutide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "liraglutide",
+      "text": "+TMSB10 -CXCL2 +PLEC -ZNF576 +VEGFA -KRIT1 +RRP1 -SEMA4A +VEZF1 -IL6 +GLUL -ARHGAP20 +PKM -DHRS7B +PXN -CDKN2AIPNL +SOX13 -KLRC4-KLRK1 +ANKRD11 -COMMD2 +PFKFB4 -MORN2 +PLP2 -ABITRAM +INF2 -BHLHE41 +NKAIN1 -TMEM231 +PPARD -P2RY1 +ZMIZ1 -NKAIN3 +MED15 -ZNF576 +CRTC1 -UNC13A +DKK3 -MCM9 +LEMD1 -PON3",
+      "ended": false,
+      "seed": 172057,
+      "prompt_sha256": "3902416f80db0cd2aac847c5bdf316a92a52f34b3ef375b92098dd1796a64981",
+      "batch_drugs": [
+        "exenatide",
+        "glucagon",
+        "teriparatide",
+        "teduglutide",
+        "calcitonin salmon",
+        "liraglutide"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

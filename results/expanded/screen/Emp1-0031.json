@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 31,
+    "prompts_sha256": "540309c83429435c366e4d291c17264b28d80dbb6375e13018091f5a17062c25"
+  },
+  "predictions": [
+    {
+      "drug": "octreotide",
+      "text": "+TMSB10 -CXCL2 +PLEC -AIM2 +GM2A -P2RY1 +CPD -NKAIN3 +CSNK1D -DHRS7B +TKT -PON3 +C15ORF39 -IL1A +ZNF532 -KRIT1 +TMEM248 -ZNF576 +ALAS1 -BHLHE41 +PGK1 -KLRC4-KLRK1 +COPG1 -ARHGAP20 +PLP2 -MMD +AHNAK -CDKN2AIPNL +ZNF71 -MED12L +STX10 -KLRK1 +RGS14 -IL6 +STARD10 -SEMA4A +MAP2K2 -H1-4 +ST3GAL5 -TMEM231",
+      "ended": false,
+      "seed": 170031,
+      "prompt_sha256": "20b7d4defe505bbc68902b69974ca9623816b6a0f3fe71be8880592758f4f05a",
+      "batch_drugs": [
+        "octreotide",
+        "phenol",
+        "cladribine",
+        "amoxicillin",
+        "minoxidil",
+        "capsaicin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "phenol",
+      "text": "+TMSB10 -NPC2 +PLEC -MT2A +GPI -ARHGAP20 +PKM -DYRK3 +BCL9L -SEMA4A +PFKFB4 -KLRK1 +GJA3 -ATF4 +CLIP2 -TMEM231 +MED15 -KLRC4-KLRK1 +PXN -COMMD2 +EPN1 -ZNF12 +C15ORF39 -KBTBD6 +TCIRG1 -UNC13A +PRR36 -KLRC4 +LSR -BHLHE41 +HMGA1 -ZNF576 +CEP170B -MED12L +BAZ2A -MRPS14 +DVL3 -FAN1 +BHLHE40 -DHRS7B",
+      "ended": false,
+      "seed": 170031,
+      "prompt_sha256": "003423f2559537db3d6b242062af59e0dd0c477aebd43f5b8ef1dfb6fa5bc957",
+      "batch_drugs": [
+        "octreotide",
+        "phenol",
+        "cladribine",
+        "amoxicillin",
+        "minoxidil",
+        "capsaicin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cladribine",
+      "text": "+NUDC -SFTPD +TMSB10 -RTN4 +PLEC -RND3 +CSF2RA -ATF4 +PFKFB4 -ANXA1 +RFX1 -MID1IP1 +CLIP2 -MT2A +MARCKSL1 -NKAIN3 +KRT18 -SLIT2 +GATD1 -MAP4K3 +ISYNA1 -ZNF576 +PRR36 -ZNF365 +FAS -SYT9 +CRTC1 -PON3 +C17ORF100 -H1-4 +PRR36 -ZNF268 +TIMM44 -CETN2 +PTPRN2 -DHRS7B +RRP1 -SPX +TMC4 -UNC13A",
+      "ended": false,
+      "seed": 170031,
+      "prompt_sha256": "b49154c1eef5220d6469b22e4848e5c2c68e6a3a5c16977d937d6915c80789b8",
+      "batch_drugs": [
+        "octreotide",
+        "phenol",
+        "cladribine",
+        "amoxicillin",
+        "minoxidil",
+        "capsaicin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "amoxicillin",
+      "text": "+FN1 -MT2A +TMSB10 -TFPI +FTH1 -FOSB +PLEC -CYP4B1 +GPI -ZNF576 +PRRC2A -SPOCK1 +KDELR1 -SEMA4A +LCN2 -DYRK3 +PFKFB4 -MMD +RASA4 -SYT9 +ISYNA1 -GUCY1A2 +PRR36 -DHRS7B +NKAIN1 -TMEM231 +LTBP3 -AIM2 +RPS15A -ZNF12 +CTDSP2 -BHLHE41 +INTS11 -MTMR2 +C15ORF39 -SURF6 +TCIRG1 -MORN2 +SOX4 -ZNF365",
+      "ended": false,
+      "seed": 170031,
+      "prompt_sha256": "23be7b225f5a6c0f17a11b52d6597b16f6c5ec792a9559bbd42b9a51c50b0444",
+      "batch_drugs": [
+        "octreotide",
+        "phenol",
+        "cladribine",
+        "amoxicillin",
+        "minoxidil",
+        "capsaicin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "minoxidil",
+      "text": "+TMSB10 -RGCC +PLEC -KLRK1 +PRR36 -TMEM231 +LSR -MMD +SOX4 -DHRS7B +CLIP2 -DHRS7B +PLP2 -UNC13A +DVL3 -ZNF576 +CSF2RA -MED12L +HDGF -KLRC4-KLRK1 +GPI -ARHGAP20 +PFKFB4 -ZNF576 +NKAIN1 -ZNF816 +SMIM29 -ZNF268 +MED15 -DYRK3 +PKM -SEMA4A +ITPA -ZNF346 +PHLDA1 -P2RY1 +RNF187 -SYT9 +TIMP1 -TRIM54",
+      "ended": false,
+      "seed": 170031,
+      "prompt_sha256": "f7ebda2b6ce9f5fda5fc21bb4525e44a6327d7bccc21b1980e7024d333de9faf",
+      "batch_drugs": [
+        "octreotide",
+        "phenol",
+        "cladribine",
+        "amoxicillin",
+        "minoxidil",
+        "capsaicin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "capsaicin",
+      "text": "+PLEC -CXCL2 +TMSB10 -HOPX +SOX4 -ELF3 +PPARD -ASPH +HLA-B -YBX3 +CLIP2 -NPC2 +SLC4A2 -ATF4 +C15ORF39 -DNAJC3 +CEP170B -NR4A2 +GSDMA -ATP1B3 +BCL9L -RND3 +MARCKSL1 -NPM1 +RRP1 -RPS2 +PLEC -EEF1A1 +PVR -RTN4 +SCUBE3 -RPL10 +RAB15 -ATF4 +ISYNA1 -FOSB +BRPF3 -RPS3 +MYH14 -RPS8",
+      "ended": false,
+      "seed": 170031,
+      "prompt_sha256": "eac5dc6927be20f2b6e58e70cef525392599d95a53220201f3f63d93e6c248ef",
+      "batch_drugs": [
+        "octreotide",
+        "phenol",
+        "cladribine",
+        "amoxicillin",
+        "minoxidil",
+        "capsaicin"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

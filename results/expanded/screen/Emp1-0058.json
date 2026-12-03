@@ -1,0 +1,25 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 58,
+    "prompts_sha256": "c5ba25e250f007de924a69c51d52a52495edfd057244f7b55fdaf5242a823e0f"
+  },
+  "predictions": [
+    {
+      "drug": "teduglutide",
+      "text": "+TMSB10 -SFTPD +EGR1 -CXCL2 +HMGA1 -MT2A +PKM -TPSAB1 +PLEC -ZNF576 +BEST1 -ARHGAP20 +RBM25 -KRIT1 +SF3B2 -PON3 +C15ORF39 -NKAIN3 +KDELR1 -TMEM116 +HLA-B -ZNF268 +DRAP1 -MMD +NOSIP -COQ9 +RNF187 -ARHGDIA +HPCAL4 -SEMA4A +S100A1 -KLRC4-KLRK1 +PXN -AIM2 +DKK3 -DHRS7B +SOX13 -KLRC4 +RPS15A -BHLHE41",
+      "ended": false,
+      "seed": 170058,
+      "prompt_sha256": "cf45913bac40216b1fa5378ffc6f27096958f4514d4b2afbac2f6e390c49ca11",
+      "batch_drugs": [
+        "teduglutide"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

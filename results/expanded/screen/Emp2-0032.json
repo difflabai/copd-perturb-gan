@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 32,
+    "prompts_sha256": "35050104fde2fc4e752bb9eaff41a1cc80af978a5d9a9604ab29cbd7db10e78a"
+  },
+  "predictions": [
+    {
+      "drug": "lomustine",
+      "text": "+FTH1 -SFTPA2 +TMSB10 -MT2A +FN1 -FOSB +KDELR1 -TOR1AIP2 +GPI -SEMA4A +PLEC -TMEM231 +CTSD -BHLHE41 +PHLDA1 -KLRC4-KLRK1 +C15ORF39 -DYRK3 +PKM -ZNF365 +RFX1 -KLRK1 +CNIH4 -H1-4 +SOX4 -DHRS7B +RPS15A -AIM2 +ZMIZ2 -DPM2 +LSR -RNF6 +ISYNA1 -LINS1 +DVL3 -MED12L +ITPA -SURF6 +PRR36 -SPX",
+      "ended": false,
+      "seed": 171032,
+      "prompt_sha256": "3d660b21693b416e2698a9756626032bfa5354588eebc7cbbbc19ca76b377031",
+      "batch_drugs": [
+        "lomustine",
+        "tofacitinib",
+        "mupirocin",
+        "omadacycline",
+        "nateglinide",
+        "valrubicin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tofacitinib",
+      "text": "+PLEC -JUN +TMSB10 -MT2A +FN1 -FOSB +FTH1 -RRAD +PLEC -PRRC2C +PGK1 -SLIT2 +INF2 -SYT9 +SBF2 -ZNF704 +BCL9L -PPP1R15A +RRP1 -H1-10 +DVL3 -PTP4A1 +MTURN -RND3 +SLC4A2 -HAS2 +TCEAL8 -LIF +ISYNA1 -ATF4 +VEZF1 -JUNB +STX10 -NKAIN3 +SMIM26 -PON3 +PVR -PHF23 +NKAIN1 -BHLHE41",
+      "ended": false,
+      "seed": 171032,
+      "prompt_sha256": "3a24b557e6f84f772344ac90b6cf7f1cbc32cf6f673615e602e9bc172d898b32",
+      "batch_drugs": [
+        "lomustine",
+        "tofacitinib",
+        "mupirocin",
+        "omadacycline",
+        "nateglinide",
+        "valrubicin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "mupirocin",
+      "text": "+TMSB10 -SFTPD +FTH1 -SDC4 +PLEC -CYP4B1 +PGK1 -SEMA4A +MRPL49 -KLRC4-KLRK1 +VEZF1 -SYT9 +PCMT1 -PON3 +ZNF532 -ARHGAP20 +STARD10 -DYRK3 +DDX42 -TMEM231 +CEP170B -SURF6 +RRP1 -BHLHE41 +ISYNA1 -ZNF576 +SMIM26 -DHRS7B +C15ORF39 -PIP4P1 +SLC19A1 -IL1A +NKAIN1 -MTMR2 +PRR36 -KLRK1 +LTBP3 -MORN2 +CD276 -UNC13A",
+      "ended": false,
+      "seed": 171032,
+      "prompt_sha256": "1df3696061ebbc162ef655aaa261357418184da5815bda872b4bb7432ef125b6",
+      "batch_drugs": [
+        "lomustine",
+        "tofacitinib",
+        "mupirocin",
+        "omadacycline",
+        "nateglinide",
+        "valrubicin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "omadacycline",
+      "text": "+TMSB10 -MT2A +FTH1 -RRAD +FN1 -PRRC2C +PLEC -EZR +GPI -FOSB +PKM -RTN4 +SOX4 -TOR1AIP2 +PGK1 -SRSF7 +CGN -DYRK3 +S100A1 -SYT9 +SFTPA2 -SEMA4A +INF2 -BHLHE41 +PRR36 -SYT9 +CEP170B -ZNF365 +SSNA1 -AIM2 +C15ORF39 -NKAIN3 +IGSF8 -ZNF576 +ISYNA1 -TMEM231 +KDELR1 -ZNF704 +RPL18A -ATF4",
+      "ended": false,
+      "seed": 171032,
+      "prompt_sha256": "fc8648603fd9929c9c57d015fcb1232f4c072f3cf2e1f0c6c1db5368723afd51",
+      "batch_drugs": [
+        "lomustine",
+        "tofacitinib",
+        "mupirocin",
+        "omadacycline",
+        "nateglinide",
+        "valrubicin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "nateglinide",
+      "text": "+FTH1 -MT2A +TMSB10 -FOSB +ACTB -RTN4 +ACTG1 -EZR +FN1 -ABL2 +PLEC -DOCK3 +EPS8L1 -RND3 +KRT18 -ATF4 +MARCKSL1 -SPX +EEF1A2 -MAP9 +RPS15A -NKAIN3 +KDELR1 -TLE4 +ISYNA1 -MED12L +C15ORF39 -HAS2 +SMYD2 -ZNF576 +CTSD -UNC13A +MYH14 -ZNF568 +PRR36 -BHLHE41 +RPS25 -FIGN +NKAIN1 -SEMA4A",
+      "ended": false,
+      "seed": 171032,
+      "prompt_sha256": "680637f891c0bd7720b165a31409c785cea5b4e330ca8bc18fcc297622d8f96c",
+      "batch_drugs": [
+        "lomustine",
+        "tofacitinib",
+        "mupirocin",
+        "omadacycline",
+        "nateglinide",
+        "valrubicin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "valrubicin",
+      "text": "+FTH1 -NPC2 +TMSB10 -MT2A +FN1 -CYB5A +ZFYVE1 -JUND +PLEC -CXCL2 +PPARD -GUCY1A2 +LENG8 -PON3 +PFKFB4 -KLRC4-KLRK1 +C1ORF226 -CH25H +BAZ2A -BHLHE41 +DVL3 -KLRC4 +NCOR2 -TMEM231 +CEP170B -SEMA4A +TCIRG1 -SYT9 +ANKRD11 -ZNF576 +SOX13 -DHRS7B +BAZ2A -SURF6 +C15ORF39 -BRD3 +GATAD2B -AIM2 +VEZF1 -NDUFB3",
+      "ended": false,
+      "seed": 171032,
+      "prompt_sha256": "db90b2f4dcca88ea12f86a2401c2ed65ac37688284971cb6057bb17b4563e765",
+      "batch_drugs": [
+        "lomustine",
+        "tofacitinib",
+        "mupirocin",
+        "omadacycline",
+        "nateglinide",
+        "valrubicin"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 9,
+    "prompts_sha256": "c021cd1587405c3bd3afd5b32bd71116f075494f6db19c28b43c37cfb714b70b"
+  },
+  "predictions": [
+    {
+      "drug": "tucatinib",
+      "text": "+TMSB10 -SFTPD +ENO1 -MT2A +RCAN3 -ELF3 +PFKFB4 -MT-CYB +CBX3 -EPS8 +RFX1 -FOSB +HMGA1 -LTBP1 +SMS -PTP4A1 +RPS15A -RTN4 +RPL29 -MBNL1 +RPLP2 -ETNK1 +FTH1 -MT-ND5 +EEF1A2 -PELO +ISYNA1 -RDH10 +KDELR1 -NFKBIZ +RPL35A -CRIM1 +UBA52 -RYBP +RPL36 -NKAIN3 +RPL32 -AGO3 +RPS25 -RND3",
+      "ended": false,
+      "seed": 170009,
+      "prompt_sha256": "60ccd38d2d16d6259351afcb71c21d63f2e9f7cc006eb6280f02a6d4f581dd10",
+      "batch_drugs": [
+        "tucatinib",
+        "calcitriol",
+        "ifosfamide",
+        "diphenhydramine hydrochloride",
+        "bumetanide",
+        "zidovudine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "calcitriol",
+      "text": "+TMSB10 -JUN +FTH1 -CXCL2 +PLEC -ARHGAP20 +BCL9L -ATF4 +VEZF1 -DHRS7B +SOX13 -ZNF576 +PLP2 -KLRC4-KLRK1 +MEF2D -SPX +MRPL49 -SEMA4A +BAZ2A -MRPS14 +TCEAL8 -KLRK1 +RNF187 -TMEM231 +CLIP2 -GUCY1A2 +NDST1 -HDX +C15ORF39 -P2RY1 +ITPA -PMFBP1 +ISYNA1 -ZNF576 +CAPN15 -ZNF816 +SLC4A2 -AIM2 +STARD10 -MED12L",
+      "ended": false,
+      "seed": 170009,
+      "prompt_sha256": "f1977dad09cbc91b087b005f7b26f2684a27f01b188b819029b6039a65ebc2f3",
+      "batch_drugs": [
+        "tucatinib",
+        "calcitriol",
+        "ifosfamide",
+        "diphenhydramine hydrochloride",
+        "bumetanide",
+        "zidovudine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ifosfamide",
+      "text": "+TMSB10 -SFTPA2 +PLEC -MT2A +HLA-B -YBX3 +EGR1 -CXCL2 +PHLDA1 -TFPI +PSAP -GUCY1A2 +ALDOA -ITGBL1 +HLA-A -DYRK3 +MYH9 -RGCC +KLC1 -PON3 +HLA-E -BHLHE41 +EHBP1L1 -DYNLL1 +EPS8L2 -TIMM9 +FLNA -TPSB2 +TNIP1 -ATF4 +PSMD4 -SRSF10 +DCAF11 -JUNB +NCOR2 -CYP4B1 +DBN1 -TMEM231 +RRP1 -NPM1",
+      "ended": false,
+      "seed": 170009,
+      "prompt_sha256": "973914963104e9eb8d0482e13dff893de4378c429d10135db58088d1851e34f2",
+      "batch_drugs": [
+        "tucatinib",
+        "calcitriol",
+        "ifosfamide",
+        "diphenhydramine hydrochloride",
+        "bumetanide",
+        "zidovudine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "diphenhydramine hydrochloride",
+      "text": "+FN1 -SFTPA1 +PLEC -NPC2 +TMSB10 -CXCL2 +FTH1 -CYP4B1 +CLIP2 -MT2A +C15ORF39 -NFKBIZ +PKM -MT-ATP6 +EEF1A2 -ZNF576 +ACTB -TMEM231 +SOX4 -MAP9 +LSR -DHRS7B +AGRN -MED12L +PRR36 -KLRC4-KLRK1 +GPI -SURF6 +BCL9L -MORN2 +IFNAR1 -KLRK1 +PFKFB4 -SEMA4A +STARD10 -BHLHE41 +RASA4 -SYT9 +SLC4A2 -SENP3",
+      "ended": false,
+      "seed": 170009,
+      "prompt_sha256": "a8fa0cee88f4a845da6e09c4c91743398f455c80fdbc9957243278c9ffa7a7ab",
+      "batch_drugs": [
+        "tucatinib",
+        "calcitriol",
+        "ifosfamide",
+        "diphenhydramine hydrochloride",
+        "bumetanide",
+        "zidovudine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "bumetanide",
+      "text": "+TMSB10 -CXCL2 +PLEC -CYP4B1 +RPS17 -ALCAM +ARPC1A -SEMA4A +RPL23A -KLRC4-KLRK1 +RPS15A -TMEM231 +RPLP2 -ZNF576 +RPL31 -KRIT1 +RPL36A -SYT9 +RPL35A -KLRK1 +RPL37 -ARHGAP20 +RPS25 -TMEM231 +RPL36 -UNC13A +LSR -TRIM54 +HMGA1 -ZNF576 +RPL17 -AIM2 +RPS27A -DHRS7B +SMIM26 -COMMD2 +UBA52 -BCL3 +RPL32 -BHLHE41",
+      "ended": false,
+      "seed": 170009,
+      "prompt_sha256": "44382ffea341d7161b5a4e1294e4423ef2cf00441606256f391651cd01c790ed",
+      "batch_drugs": [
+        "tucatinib",
+        "calcitriol",
+        "ifosfamide",
+        "diphenhydramine hydrochloride",
+        "bumetanide",
+        "zidovudine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "zidovudine",
+      "text": "+TMSB10 -CYP4B1 +PLEC -MT2A +RPL18A -SEMA4A +RPS15A -ZNF576 +CLSTN1 -P2RY1 +SLC25A6 -SOX12 +FN1 -DHRS7B +RPL36A -TMEM231 +RPLP2 -UNC13A +RPS19 -ZNF704 +RPL31 -MMD +RPL37 -KRIT1 +RPL35A -TMEM163 +RPS17 -LTBP1 +RPL36 -PELO +PHLDA1 -PHF6 +RPL32 -ETNK1 +RPS27A -GUCY1A2 +UBA52 -AIM2 +RPS14 -PCDHGA8",
+      "ended": false,
+      "seed": 170009,
+      "prompt_sha256": "ddd89ae1d26b2912720e4685e22656b0f12797a7a62731ad0e9e79cdec023303",
+      "batch_drugs": [
+        "tucatinib",
+        "calcitriol",
+        "ifosfamide",
+        "diphenhydramine hydrochloride",
+        "bumetanide",
+        "zidovudine"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

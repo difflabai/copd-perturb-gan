@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 43,
+    "prompts_sha256": "47f2a6f59536ff24e4e7694b3e5b21e20be419d5cc993d71e568c51eb81e0330"
+  },
+  "predictions": [
+    {
+      "drug": "sitagliptin",
+      "text": "+FTH1 -MT2A +TMSB10 -FOSB +PLEC -EPS8 +UBC -RRAD +MDK -AKAP13 +TMSB4X -SRSF7 +HLA-B -PRRC2C +HLA-A -ARHGEF12 +FTL -DOCK3 +SOX4 -RND3 +KRT7 -ATF4 +EEF1A2 -SCML1 +CSTB -SYT9 +RPL17 -TLE4 +ACTB -MIDN +KRT18 -UBR3 +GPX4 -KPNA4 +ACTG1 -CSNK1A1 +EPCAM -IWS1 +CDH1 -LIF",
+      "ended": false,
+      "seed": 172043,
+      "prompt_sha256": "8b9393702471e3d0dce7aa08c74f5fc3be385de4f08c4d9b92c05b9b86377755",
+      "batch_drugs": [
+        "sitagliptin",
+        "sincalide",
+        "nicotine",
+        "trofinetide",
+        "sparsentan",
+        "levocarnitine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "sincalide",
+      "text": "+TMSB10 -CXCL2 +PLEC -MT-CYB +PFKFB4 -ELF3 +PPARD -MT-ND5 +MYL6 -CXCL1 +ACTG1 -MT-CO3 +S100A1 -SLC34A2 +AHNAK -MT2A +PGK1 -IL6 +CSNK1D -SEMA4A +SLC4A2 -ARHGAP20 +PRR36 -KLRC4-KLRK1 +GPI -SLC7A11 +PPP1CA -KLRK1 +GID8 -MMD +ISYNA1 -ATF4 +VGLL3 -MT-ND4L +PFKFB3 -TMEM231 +HPCAL4 -MED12L +C15ORF39 -UNC13A",
+      "ended": false,
+      "seed": 172043,
+      "prompt_sha256": "e50055b734b941db5487d5f34e8b52a9038c407e32605125754ad364497b9644",
+      "batch_drugs": [
+        "sitagliptin",
+        "sincalide",
+        "nicotine",
+        "trofinetide",
+        "sparsentan",
+        "levocarnitine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "nicotine",
+      "text": "+FTH1 -FOSB +ACTG1 -APLP2 +HLA-B -JUN +TMSB10 -AKAP13 +FN1 -ELF3 +ACTB -PRRC2C +MDK -CSNK1A1 +VEGFA -MIDN +HLA-A -SRRM2 +HLA-C -AREG +IFITM3 -ALCAM +GAPDH -EZR +TMSB4X -MT-ND5 +B2M -SDC4 +C15ORF39 -ARHGEF12 +ARPC1B -ASH1L +DSG2 -NEDD9 +ATP5MC2 -SIK3 +HLA-E -UBL3 +PKM -DYRK3",
+      "ended": false,
+      "seed": 172043,
+      "prompt_sha256": "6f2e6cf712140e4a8192f2cb4e2e4314beb9b8b373e2b692f67241c07bdbaced",
+      "batch_drugs": [
+        "sitagliptin",
+        "sincalide",
+        "nicotine",
+        "trofinetide",
+        "sparsentan",
+        "levocarnitine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "trofinetide",
+      "text": "+EGR1 -SFTPA2 +FN1 -SFTPA1 +ALDOA -ALCAM +HLA-B -MT2A +TMSB10 -MT-CO3 +ACTG1 -CXCL1 +PLEC -MT-ND5 +QSOX1 -MT-ATP6 +FTH1 -CYB5A +PKM -KMO +COL6A2 -DYRK3 +HLA-A -TMEM231 +NCOR2 -SEMA4A +VEGFA -BHLHE41 +SLC2A1 -MT-ND4L +PFKFB4 -LIF +MIDEAS -MORN2 +KIRREL1 -ZNF576 +CEP170B -UNC13A +UBC -KLRC4",
+      "ended": false,
+      "seed": 172043,
+      "prompt_sha256": "d8020788745620bc71814fa900205530843a8fcddcbcd0d5efe321c8c2893a2b",
+      "batch_drugs": [
+        "sitagliptin",
+        "sincalide",
+        "nicotine",
+        "trofinetide",
+        "sparsentan",
+        "levocarnitine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "sparsentan",
+      "text": "+FN1 -MT2A +TMSB10 -RTN4 +PLEC -MED13 +CAST -AIM2 +ACTB -ZNF576 +JADE2 -DHRS7B +IL13RA1 -SEMA4A +ACTG1 -RND3 +SMYD2 -GDAP2 +MDH2 -PPP1R15B +ST6GALNAC5 -MMD +PYGB -TMEM231 +PRR36 -BHLHE41 +CAMKK2 -SURF6 +LRRC20 -SYT9 +TCIRG1 -ZNF570 +ALS2CL -CDKN2AIPNL +GAS6 -PCDHGA8 +LSR -C9 +CDC42EP1 -MED12L",
+      "ended": false,
+      "seed": 172043,
+      "prompt_sha256": "c0607feb5d9a4c63db0657b08249534aab3836d728fcd13e978226a25983a08a",
+      "batch_drugs": [
+        "sitagliptin",
+        "sincalide",
+        "nicotine",
+        "trofinetide",
+        "sparsentan",
+        "levocarnitine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "levocarnitine",
+      "text": "+PLEC -MT-CO3 +TMSB10 -MT-CYB +ALDOA -MT-CO1 +BHLHE40 -MT-ND2 +HLA-A -MT-ND1 +PKM -MT-ND4 +LAMC2 -MT-ND4L +TNIP1 -MT-ATP6 +PSAP -MT-ND3 +DDIT4 -CXCL2 +ACTB -AREG +HLA-B -TPT1 +SLC2A1 -ANKRD17 +VEGFA -MT-ND5 +PLAU -RPS24 +ASPH -MT-CO2 +LAMB3 -COQ9 +MIDEAS -KMT2A +QSOX1 -KCNQ5 +NDRG1 -ATF4",
+      "ended": false,
+      "seed": 172043,
+      "prompt_sha256": "bfe672d46681d2c75d8775cc200a057d3671bf350275311be0c8d59e244d22e0",
+      "batch_drugs": [
+        "sitagliptin",
+        "sincalide",
+        "nicotine",
+        "trofinetide",
+        "sparsentan",
+        "levocarnitine"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

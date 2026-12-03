@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 2,
+    "prompts_sha256": "c195e17313cd058111f4033652e4cd27d49f32aa794c4357c9fb072220d4dbe2"
+  },
+  "predictions": [
+    {
+      "drug": "amoxicillin",
+      "text": "+FTH1 -MT2A +FN1 -NPC2 +TMSB10 -FOSB +PLEC -TFPI +GPI -CRIM1 +PRRC2A -MMD +PABPC1 -SEMA4A +PHLDA1 -DYRK3 +TCIRG1 -SURF6 +SLC4A2 -ZNF365 +VEGFA -AIM2 +EEF1A2 -DHRS7B +DVL3 -ATF4 +NCOR2 -BHLHE41 +C15ORF39 -TMEM231 +LTBP3 -SYT9 +PIAS3 -ZNF576 +ZNF496 -MORN2 +BAZ2A -SPX +PRR36 -SOWAHC",
+      "ended": false,
+      "seed": 171002,
+      "prompt_sha256": "52a93d9933f530f183af11ac73c5d78fc4c5174519e4492ce759fdd00fde80fb",
+      "batch_drugs": [
+        "amoxicillin",
+        "budesonide",
+        "caffeine",
+        "etravirine",
+        "lanreotide acetate",
+        "secnidazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "budesonide",
+      "text": "+EGR1 -NPC2 +PLEC -MT2A +COPZ1 -IFI27 +MLEC -AREG +POM121 -KRIT1 +CAPN1 -ZNF576 +HYOU1 -ATF4 +EGLN1 -COMMD2 +ANKRD11 -POLD4 +GLRX2 -GSTP1 +TRAF3 -CKAP4 +CD99L2 -NPM1 +TMEM127 -MT-ND4L +RNF187 -HNRNPK +SH3GLB1 -ARPP19 +PEPD -BDNF +ITGA5 -GBP1 +NTAQ1 -PCBP1 +MEN1 -ALCAM +CEP164 -TRIM6",
+      "ended": false,
+      "seed": 171002,
+      "prompt_sha256": "fcb59cc816007f4af028d1546ba591f6fb185672a15e5b3b03f9eefc9bd3904d",
+      "batch_drugs": [
+        "amoxicillin",
+        "budesonide",
+        "caffeine",
+        "etravirine",
+        "lanreotide acetate",
+        "secnidazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "caffeine",
+      "text": "+FTH1 -MT2A +TMSB10 -FOSB +PLEC -SEMA4A +C15ORF39 -SURF6 +MED15 -KLRK1 +STARD10 -ATF4 +MARCKSL1 -TMEM231 +INF2 -ARHGAP20 +PRRC2A -ZNF576 +PRR36 -LINS1 +BCL9L -COMMD2 +CLIP2 -KLRC4-KLRK1 +SMYD2 -KLRC4 +RRP1 -MMD +AGRN -UNC13A +FKBP9 -BHLHE41 +ISYNA1 -COL24A1 +P4HTM -TMEM116 +C1ORF226 -DHRS7B +HPCAL4 -PIP4P1",
+      "ended": false,
+      "seed": 171002,
+      "prompt_sha256": "7d3e572b181b373d017f6fb6242e891043c8aded6b793da60629146688ac17cc",
+      "batch_drugs": [
+        "amoxicillin",
+        "budesonide",
+        "caffeine",
+        "etravirine",
+        "lanreotide acetate",
+        "secnidazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "etravirine",
+      "text": "+FN1 -FOSB +TMSB10 -MT2A +FTH1 -PPP1R15A +PLEC -EPS8 +PFKFB4 -TFPI +PGK1 -RTN4 +C15ORF39 -YBX3 +KDELR1 -ALCAM +SLC4A2 -MIDN +RPS15A -TOR1AIP2 +RIPOR1 -PRRC2C +PHLDA1 -SRSF7 +PRKCZ -CSNK1A1 +MYH14 -PPP2CB +PIAS3 -RND3 +ISYNA1 -EZR +NKAIN1 -CRIM1 +DVL3 -PHF6 +ZNF532 -SEMA4A +GSDMA -ATF4",
+      "ended": false,
+      "seed": 171002,
+      "prompt_sha256": "42cf26d1b37f22501e6ec78421ab778431a6566a2e3b10760a1437cdaffd892e",
+      "batch_drugs": [
+        "amoxicillin",
+        "budesonide",
+        "caffeine",
+        "etravirine",
+        "lanreotide acetate",
+        "secnidazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "lanreotide acetate",
+      "text": "+RIPPLY3 -JUN +TMSB10 -MT2A +FN1 -RRAD +FTH1 -FOSB +PGK1 -PPP1R15A +MDK -EZR +RPL31 -CCN1 +RPL35A -JUNB +RPS27A -SRSF7 +RPLP2 -CXCL2 +TKT -SRRM2 +RPS25 -DUSP1 +RPL17 -NFKBIZ +RPS5 -ERRFI1 +RPL36 -APLP2 +PSMA4 -TOP1 +ORM1 -RTN4 +RPS23 -SPTSSA +RPS15A -RHOB +RPS17 -CD55",
+      "ended": false,
+      "seed": 171002,
+      "prompt_sha256": "2e877bcd21b1f2ad3c9e5bf551011f29ebac3c87b5d57eb1596f4f3f20e1c93b",
+      "batch_drugs": [
+        "amoxicillin",
+        "budesonide",
+        "caffeine",
+        "etravirine",
+        "lanreotide acetate",
+        "secnidazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "secnidazole",
+      "text": "+PLEC -CYP4B1 +TMSB10 -FOSB +FN1 -DHRS7B +FTH1 -BHLHE41 +PSAP -DYRK3 +PLEC -SEMA4A +CLIP2 -SURF6 +PHLDA1 -P2RY1 +SEMA3B -MMD +SOX4 -SYT9 +INF2 -TRIM6 +CIB1 -TMEM231 +TIMP1 -KLRC4-KLRK1 +ISYNA1 -MAP9 +SLC4A2 -EVL +STARD10 -DHRS7B +S100A1 -MTMR2 +CLDN7 -CCNT1 +DNAJC5 -CETN2 +OCIAD2 -MED12L",
+      "ended": false,
+      "seed": 171002,
+      "prompt_sha256": "b4de9a134df54b5a50312b66c518801310ea2aa63be474679be1c20d76765c8c",
+      "batch_drugs": [
+        "amoxicillin",
+        "budesonide",
+        "caffeine",
+        "etravirine",
+        "lanreotide acetate",
+        "secnidazole"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

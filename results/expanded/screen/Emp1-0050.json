@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 50,
+    "prompts_sha256": "4a399bf615bda690f1cc04f9797082a49dc7ab9249c412c8e4fd1ec8728c4758"
+  },
+  "predictions": [
+    {
+      "drug": "ioversol",
+      "text": "+TMSB10 -MT2A +PLEC -MT-ND1 +PSAP -FOSB +MYL6 -MT-CO3 +APLP2 -RND3 +MYH9 -CSNK1A1 +ACTB -RYBP +KRT8 -RTN4 +WFDC2 -DNM1L +KRT18 -MT-CYB +AHNAK -TOP1 +HLA-B -MT-ND5 +PKM -EMP1 +KRT7 -SRSF7 +S100A10 -IWS1 +HLA-A -PPP2CB +ENO1 -SLIT2 +KRT19 -ETNK1 +TAGLN2 -NKAIN3 +C19ORF33 -MMD",
+      "ended": false,
+      "seed": 170050,
+      "prompt_sha256": "8cf22c01da673846da890fba2d6016399a21e29fad6b08675050238a5b144c54",
+      "batch_drugs": [
+        "ioversol",
+        "dextromethorphan",
+        "aztreonam",
+        "isocarboxazid",
+        "riociguat",
+        "clobetasol propionate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "dextromethorphan",
+      "text": "+TMSB10 -CXCL2 +PLEC -MT2A +EGR1 -SDC4 +C15ORF39 -C4BPA +PFKFB4 -ALCAM +BHLHE40 -ARHGAP20 +BAZ2A -AIM2 +SLC4A2 -KRIT1 +INPPL1 -KLRC4-KLRK1 +COL13A1 -ZNF576 +C1ORF226 -DHRS7B +DPH2 -TMEM231 +PRR36 -KLRK1 +ZNF574 -MED12L +ATPAF2 -SEMA4A +RNF123 -SURF6 +CORO7 -MTMR2 +HPCAL4 -UNC13A +CLIP2 -BDNF +NKAIN1 -ZNF704",
+      "ended": false,
+      "seed": 170050,
+      "prompt_sha256": "e84ffa33ac788b675277da75cb213aecab6285f4e6cf279a2a87a043129fcf2d",
+      "batch_drugs": [
+        "ioversol",
+        "dextromethorphan",
+        "aztreonam",
+        "isocarboxazid",
+        "riociguat",
+        "clobetasol propionate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "aztreonam",
+      "text": "+TMSB10 -SFTPA1 +PLEC -SFTPA2 +PFKFB4 -MT-CYB +SOX4 -MT-ND5 +VEGFA -MT-CO3 +BCL9L -CYB5A +C15ORF39 -CXCL2 +ZMIZ2 -SLC34A2 +PRRC2A -ELF3 +CEP170B -YBX3 +ISYNA1 -ZNF576 +BAZ2A -SPOCK1 +CTSD -KLRC4-KLRK1 +STARD10 -BHLHE41 +RNF187 -TMEM231 +HPCAL4 -MAP9 +MRPL23 -DHRS7B +SLC4A2 -MMD +RPS15A -CCNT1 +PKM -PHF6",
+      "ended": false,
+      "seed": 170050,
+      "prompt_sha256": "b76ff599de5d18d909b68ce7756a485d5b80168517d83c223391aeef84d02150",
+      "batch_drugs": [
+        "ioversol",
+        "dextromethorphan",
+        "aztreonam",
+        "isocarboxazid",
+        "riociguat",
+        "clobetasol propionate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "isocarboxazid",
+      "text": "+TMSB10 -SFTPA2 +FN1 -SFTPA1 +PLEC -JUN +SOX4 -CYP4B1 +PKM -SPOCK1 +BCL9L -DYRK3 +PSD3 -DHRS7B +PRR36 -TMEM231 +RNF187 -SEMA4A +RETREG3 -BHLHE41 +STARD10 -SYT9 +DVL3 -PON3 +ISYNA1 -ZNF576 +RASA4 -CCNT1 +MED15 -UNC13A +MBTPS2 -TRIM54 +NKAIN1 -DPM2 +LCN2 -ARHGDIA +CD276 -ZNF12 +C15ORF39 -COMMD2",
+      "ended": false,
+      "seed": 170050,
+      "prompt_sha256": "8a725b2d49353aca297f5f9845a3fc921125fe3cc49a47000b0df8faa0b3cb1b",
+      "batch_drugs": [
+        "ioversol",
+        "dextromethorphan",
+        "aztreonam",
+        "isocarboxazid",
+        "riociguat",
+        "clobetasol propionate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "riociguat",
+      "text": "+TMSB10 -JUN +FN1 -MT2A +PLEC -FOSB +SOX4 -PPP1R15A +FTH1 -RRAD +CTSD -MFSD2A +C15ORF39 -SLC19A2 +ZMIZ2 -HMGCS1 +PFKFB4 -SEMA4A +CLIP2 -AIM2 +STARD10 -RND3 +HLA-B -DYRK3 +SLC4A2 -ATP6V1D +NFATC4 -SYT9 +KDELR1 -BHLHE41 +PRR36 -NKAIN3 +ISYNA1 -ATF4 +GPI -ZNF365 +TCIRG1 -SPX +BCL9L -TMEM231",
+      "ended": false,
+      "seed": 170050,
+      "prompt_sha256": "8b6ea41968aa047e258cfb8be23e2a00d7804bd1dae0245414fdb13ae9f7f533",
+      "batch_drugs": [
+        "ioversol",
+        "dextromethorphan",
+        "aztreonam",
+        "isocarboxazid",
+        "riociguat",
+        "clobetasol propionate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "clobetasol propionate",
+      "text": "+SAA1 -JUN +CPD -GPRC5A +CPD -TM4SF1 +FKBP5 -ASPH +MICAL2 -FOSB +ATP2B4 -BTG1 +SAA2 -NCOA7 +KRT18 -JUNB +MT1E -LMO7 +SAA2-SAA4 -ELF3 +CCDC6 -MT-CO3 +ACSL1 -MT-ND1 +SERPINA1 -RPS2 +BIRC3 -MT-CO1 +AHNAK -SOX4 +EIF4G1 -FNIP2 +BCL2L1 -NR4A1 +FCHO2 -MT-ND2 +XKRX -PPP1R13B +MT1X -MT-CO2",
+      "ended": false,
+      "seed": 170050,
+      "prompt_sha256": "aed77728fba23bf9e86bd68cb38c84f50e46d62f5279a0c96db58fbb7c4ef017",
+      "batch_drugs": [
+        "ioversol",
+        "dextromethorphan",
+        "aztreonam",
+        "isocarboxazid",
+        "riociguat",
+        "clobetasol propionate"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

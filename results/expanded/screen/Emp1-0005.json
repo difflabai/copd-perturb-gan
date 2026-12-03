@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 5,
+    "prompts_sha256": "efcac06e088061de8eeca40727f43a3c6755a92e104a3b782a32bbedf2e68ad0"
+  },
+  "predictions": [
+    {
+      "drug": "amisulpride",
+      "text": "+TMSB10 -SFTPD +PLEC -TFPI +ACTB -CXCL1 +FTH1 -MT2A +PGK1 -CXCL2 +HLA-B -ARHGAP20 +COL6A1 -ZNF576 +ENO1 -TMEM231 +DDX42 -KLRC4-KLRK1 +RASA4 -ATF4 +KAT5 -COQ9 +RAB40C -DHRS7B +TCEAL4 -DPP9 +BEST1 -UNC13A +LGALS3BP -SLC26A2 +RETREG3 -NKAIN3 +SLC4A2 -TMEM231 +INF2 -MED12L +CUL9 -KRIT1 +UBC -KLRK1",
+      "ended": false,
+      "seed": 170005,
+      "prompt_sha256": "739e25126eacefca6192351211b9cbd7785d6e8c8b51dc51f763ed18dc417f19",
+      "batch_drugs": [
+        "amisulpride",
+        "vinblastine sulfate",
+        "dimenhydrinate",
+        "danazol",
+        "glyburide",
+        "lemborexant"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "vinblastine sulfate",
+      "text": "+TRBV29-1 -JUN +FN1 -MT2A +ORM1 -TFPI +IHO1 -NAMPT +SEC14L5 -FOSB +TMSB10 -PPP1R15A +RCAN3 -ASPH +FTH1 -RND3 +HLA-B -CRIM1 +SLC44A4 -JUNB +IER3 -RDH10 +TCEAL4 -PPFIBP1 +PTAFR -AHCYL1 +MARCKSL1 -CDH11 +PLEC -HAS2 +SCUBE3 -ETNK1 +SYT11 -RORA +PDLIM4 -FAM107B +SLC39A14 -DNM1L +LY75 -RASAL2",
+      "ended": false,
+      "seed": 170005,
+      "prompt_sha256": "3ade7b58af540aba1dc5f45f5251d33ae11b91e96d887b509483a9a3bc9062e2",
+      "batch_drugs": [
+        "amisulpride",
+        "vinblastine sulfate",
+        "dimenhydrinate",
+        "danazol",
+        "glyburide",
+        "lemborexant"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "dimenhydrinate",
+      "text": "+TMSB10 -CXCL2 +TCEANC2 -JUN +PKM -MT2A +PABPC1 -NFKBIZ +HMGA1 -ARHGAP20 +PGK1 -KLRC4-KLRK1 +TES -SEMA4A +GRB10 -KLRK1 +AP1M2 -MTMR2 +CSF2RA -ATF4 +BNIP3L -ARHGDIA +PRR36 -MMD +HIBADH -KRIT1 +RETREG3 -H1-4 +PIK3IP1 -ZNF576 +SLC19A1 -DHRS7B +NKAIN1 -TMEM231 +PRR36 -ABITRAM +PXN -TMEM231 +HLA-C -KCTD8",
+      "ended": false,
+      "seed": 170005,
+      "prompt_sha256": "474322919656366356979a9e363c1858c841fa2a88b4fd55e2e3ba4e12d842f9",
+      "batch_drugs": [
+        "amisulpride",
+        "vinblastine sulfate",
+        "dimenhydrinate",
+        "danazol",
+        "glyburide",
+        "lemborexant"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "danazol",
+      "text": "+TMSB10 -SFTPA1 +FTH1 -SLC34A2 +ACTB -CYP4B1 +ACTG1 -MT2A +CSTB -JUN +FTL -RTN4 +IFI27 -RYBP +HLA-B -YBX3 +HLA-A -TFPI +IL32 -CSNK1A1 +PKM -PHF6 +SOX4 -PPP2CB +KRT7 -FOSB +IFITM3 -UBR5 +IFITM1 -ZNF365 +PSME2 -ATP6V1D +IFI6 -SRSF7 +GPX4 -BMP2K +BCL9L -KPNA4 +CFL1 -UBXN4",
+      "ended": false,
+      "seed": 170005,
+      "prompt_sha256": "2553064c6c0e1ca081310cfca01b0b2b673405feb787de4a6285c356933e0620",
+      "batch_drugs": [
+        "amisulpride",
+        "vinblastine sulfate",
+        "dimenhydrinate",
+        "danazol",
+        "glyburide",
+        "lemborexant"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "glyburide",
+      "text": "+TMSB10 -CXCL2 +PLEC -SFTPB +HLA-A -SFTPA2 +HLA-B -MT-CYB +ACTB -PON3 +MYH9 -MT2A +HLA-C -MTMR2 +LTB -DHRS7B +CTSA -LINS1 +PFKFB4 -ATF4 +LTBP3 -PIP4P1 +PHLDA1 -CEP44 +ZMIZ2 -H1-4 +SLC4A2 -NKAIN3 +XAB2 -TMEM231 +SFT2D2 -MED12L +ISYNA1 -ZNF576 +CDH1 -MRPS14 +CLIP2 -FZD7 +CSNK1D -ZNF365",
+      "ended": false,
+      "seed": 170005,
+      "prompt_sha256": "fbedec9d97ba6da944d0a5f7a4b2fb89792eb51cce7097f1420a5b589dc49f93",
+      "batch_drugs": [
+        "amisulpride",
+        "vinblastine sulfate",
+        "dimenhydrinate",
+        "danazol",
+        "glyburide",
+        "lemborexant"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "lemborexant",
+      "text": "+FN1 -MT2A +TMSB10 -AKAP13 +ACTB -FOSB +FTH1 -RND3 +PLEC -SYT9 +ACTG1 -PMP22 +SFTPA2 -SEMA4A +TKT -GUCY1A2 +C15ORF39 -SURF6 +TUBB -DHRS7B +PLS3 -PCDHGA8 +KRT7 -SPRED3 +STARD10 -TMEM231 +TGFBI -BHLHE41 +LITAF -PPP1R15B +PYGB -MED12L +RPL17 -ZNF576 +PFKFB4 -MTMR2 +CGN -KLRC4-KLRK1 +SDC1 -HAS2",
+      "ended": false,
+      "seed": 170005,
+      "prompt_sha256": "f0c7f5dbfd9da07bfd71571fc893713c6b2c7e8e800cf79e2ec6a8fb06620561",
+      "batch_drugs": [
+        "amisulpride",
+        "vinblastine sulfate",
+        "dimenhydrinate",
+        "danazol",
+        "glyburide",
+        "lemborexant"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

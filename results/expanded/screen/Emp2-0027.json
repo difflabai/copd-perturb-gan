@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 27,
+    "prompts_sha256": "abc73721065ff96b8cdadf79af791bf6876cbfdcae1840171f90f2c08bd32922"
+  },
+  "predictions": [
+    {
+      "drug": "carvedilol",
+      "text": "+PLEC -CYB5A +TMSB10 -FOSB +NECTIN4 -MT2A +ACTB -MED13 +BHLHE40 -TOR1AIP2 +NHSL3 -DHRS7B +PKM -FZD7 +PPP1CA -ATF4 +LSR -MMD +MED15 -TMEM231 +KDELR1 -BHLHE41 +FN1 -MED12L +C15ORF39 -KLRC4-KLRK1 +CDH1 -SYT9 +VEGFA -ZNF576 +DVL3 -SPRED3 +RASA4 -GDAP2 +CD276 -FIGN +TGFBI -ZNF365 +RHOG -SURF6",
+      "ended": false,
+      "seed": 171027,
+      "prompt_sha256": "c4bc3ea443d69011d0143ad9bc3cd04535a45d925ede24293daae1b667234af5",
+      "batch_drugs": [
+        "carvedilol",
+        "ticagrelor",
+        "rifabutin",
+        "risperidone",
+        "vincristine sulfate",
+        "plerixafor"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ticagrelor",
+      "text": "+FN1 -MT2A +ACTB -FOSB +FTH1 -RRAD +TMSB10 -RTN4 +ACTG1 -CRIM1 +PLEC -RYBP +EEF1A2 -MMD +CAST -LIF +KRT18 -SURF6 +PATJ -DNM1L +ST6GALNAC5 -BHLHE41 +PRKCZ -SYT9 +PGK1 -PHF6 +CDH1 -SEMA4A +CGN -MIDN +DCAF12 -MTMR2 +SCUBE3 -TMEM231 +TPM4 -ZNF704 +RPS15A -PCDHGA8 +SMYD2 -GUCY1A2",
+      "ended": false,
+      "seed": 171027,
+      "prompt_sha256": "aa0243ebc9aefec743fd94f25a62cd29f12ed1edc7fc9f7d97d41d71311d4117",
+      "batch_drugs": [
+        "carvedilol",
+        "ticagrelor",
+        "rifabutin",
+        "risperidone",
+        "vincristine sulfate",
+        "plerixafor"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "rifabutin",
+      "text": "+FTH1 -NPC2 +PSAP -MT-CO3 +BIRC3 -MT-ND3 +ALDOA -MT-CYB +APLP2 -MT-CO1 +PGK1 -MT-ND1 +MYH9 -MT-ND4 +DSP -MT-ND2 +TNIP1 -MT-ATP6 +CTNNB1 -MT-CO2 +PLEC -MT-ND4L +HSPA8 -SLC34A2 +LAMC2 -CXCL2 +TACSTD2 -MT-ND5 +YWHAZ -FOSB +GPX4 -JUND +APP -SFTPA2 +MYL6 -IFITM3 +CTSS -SFTPB +SERINC1 -NAPSA",
+      "ended": false,
+      "seed": 171027,
+      "prompt_sha256": "9033b35399818343982a2542fd82654808d203a18efea373b25ef9f3fe9945ff",
+      "batch_drugs": [
+        "carvedilol",
+        "ticagrelor",
+        "rifabutin",
+        "risperidone",
+        "vincristine sulfate",
+        "plerixafor"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "risperidone",
+      "text": "+TMSB10 -SDC4 +FTH1 -MT2A +FN1 -CYB5A +CAST -CXCL2 +ACTG1 -MT-ND3 +PGK1 -CCN1 +HLA-B -PPP1R15A +PLEC -YBX3 +C15ORF39 -FOSB +CPD -NPM1 +CDH1 -RTN4 +HLA-A -TOR1AIP2 +KDM5D -PRRC2C +HLA-C -EIF4B +IL13RA1 -JUNB +RPS15A -EIF3A +LSR -DSTN +DHCR24 -EIF4G2 +CDH3 -SAR1A +RPL35A -PLK2",
+      "ended": false,
+      "seed": 171027,
+      "prompt_sha256": "8b4a56f794039eb19b35be7438fb2fa9f3fb8bc61c268a09101de5d576722613",
+      "batch_drugs": [
+        "carvedilol",
+        "ticagrelor",
+        "rifabutin",
+        "risperidone",
+        "vincristine sulfate",
+        "plerixafor"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "vincristine sulfate",
+      "text": "+SCUBE3 -JUN +FN1 -MT2A +SEC14L5 -ELF3 +SEC14L5 -FOSB +FTH1 -YBX3 +SEC14L5 -ASPH +CTSA -EZR +RIPOR2 -CRIM1 +NKAIN1 -JUNB +PLEC -DNM1L +RHCG -CTTNBP2NL +PDLIM4 -NAMPT +SCUBE3 -RDH10 +MCOLN3 -DNAJC1 +NFATC4 -FAM107B +CSF2RA -CSNK1A1 +CLCN7 -RAB8B +SLC39A14 -RND3 +KRT18 -ENAH +ST6GALNAC5 -SREK1",
+      "ended": false,
+      "seed": 171027,
+      "prompt_sha256": "d48524c15e5aa4c04517026e83e6f322a5028d07aa86b0b229cd1987159c68d6",
+      "batch_drugs": [
+        "carvedilol",
+        "ticagrelor",
+        "rifabutin",
+        "risperidone",
+        "vincristine sulfate",
+        "plerixafor"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "plerixafor",
+      "text": "+RCAN3 -MT2A +TMSB10 -RRAD +RPL17 -FOSB +INF2 -PTP4A1 +C15ORF39 -ZNF576 +RPS15A -CTTNBP2NL +RPS27A -ATF4 +RETREG3 -MMD +MARCKSL1 -SPRED3 +PRR36 -BHLHE41 +RPL18A -MED12L +NKAIN1 -MTMR2 +SFTPA2 -UNC13A +PRR36 -KLRC4-KLRK1 +RPS25 -SURF6 +RPL34 -DNM1L +RPL35A -ERGIC2 +SMYD2 -PCDHGA8 +CSF2RA -ZNF576 +ORM1 -ZNF704",
+      "ended": false,
+      "seed": 171027,
+      "prompt_sha256": "89cabcd587f3e262b8c6e83dc63812f05163e03da7fea2adae99130058ce88a7",
+      "batch_drugs": [
+        "carvedilol",
+        "ticagrelor",
+        "rifabutin",
+        "risperidone",
+        "vincristine sulfate",
+        "plerixafor"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

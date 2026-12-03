@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 31,
+    "prompts_sha256": "98477542d2cdf991ea4441112dc035cb2fd6811a189564a3a43305b0201db3a1"
+  },
+  "predictions": [
+    {
+      "drug": "ethosuximide",
+      "text": "+TMSB10 -SFTPD +PLEC -CXCL2 +FTH1 -C4BPA +PSAP -MT2A +FN1 -SDC4 +SLC4A2 -FOSB +ZMIZ2 -MT-CYB +RPS15A -ARHGAP20 +C15ORF39 -SEMA4A +RPS17 -MMD +ISYNA1 -ZNF704 +SNX3 -BHLHE41 +RPL35A -KLRC4-KLRK1 +NKAIN1 -PON3 +PRR36 -ZNF576 +BAZ2A -DTX3 +RPL17 -DHRS7B +PHLDA1 -TMEM231 +CSF2RA -SPX +INTS11 -NKAIN3",
+      "ended": false,
+      "seed": 171031,
+      "prompt_sha256": "f2b3bdc2262368b524487bd6c804aa710843a29d0daaeaa1cca7f9235d3158d9",
+      "batch_drugs": [
+        "ethosuximide",
+        "naproxen sodium",
+        "sincalide",
+        "daprodustat",
+        "tetracaine",
+        "fexofenadine hydrochloride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "naproxen sodium",
+      "text": "+PLEC -MT-CYB +TMSB10 -MT-ND5 +CANX -MT-ND4 +SF3B2 -MT-CO3 +COL6A1 -MT-ND4L +PGK1 -MT-ATP6 +HNRNPH1 -MT-ND3 +CALR -SEMA4A +PSAP -MT-ND1 +FTH1 -ARHGAP20 +CSF2RA -MT-ND2 +HNRNPU -TRIM54 +KRT18 -MMD +MYH9 -UNC13A +MYL6 -ATF4 +SMG5 -KLRC4-KLRK1 +P4HB -KLRK1 +QSOX1 -DHRS7B +TMED9 -NKAIN3 +ST13 -PTER",
+      "ended": false,
+      "seed": 171031,
+      "prompt_sha256": "aec1082e8161921a6df175d3b339126afc2c210f82818bc215bbe5e3bd0deb69",
+      "batch_drugs": [
+        "ethosuximide",
+        "naproxen sodium",
+        "sincalide",
+        "daprodustat",
+        "tetracaine",
+        "fexofenadine hydrochloride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "sincalide",
+      "text": "+TMSB10 -MT2A +ACTG1 -CXCL2 +MYL6 -MT-CYB +PKM -FOSB +PLEC -TXNIP +DIAPH1 -SEMA4A +PHLDA1 -ALCAM +PFKFB4 -TMEM231 +SLC4A2 -MMD +PPP1CA -CFAP210 +RPS15A -BHLHE41 +PRR36 -ATF4 +STARD10 -FIGN +ISYNA1 -DHRS7B +C15ORF39 -SURF6 +LTBP3 -FZD7 +PIAS3 -MED12L +SMYD2 -UNC13A +TCIRG1 -KCNAB3 +CAPN15 -ZNF576",
+      "ended": false,
+      "seed": 171031,
+      "prompt_sha256": "f7555b2014f9c50dcb86193d8f5cb0e0bcfd11e834a2ffd18f5d748210bf8b91",
+      "batch_drugs": [
+        "ethosuximide",
+        "naproxen sodium",
+        "sincalide",
+        "daprodustat",
+        "tetracaine",
+        "fexofenadine hydrochloride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "daprodustat",
+      "text": "+FN1 -MT2A +PLEC -FOSB +ACTB -RND3 +TMSB10 -YBX3 +PKM -DOCK3 +CAST -SEMA4A +FTH1 -MIDN +CDH1 -PPP1R15A +CDCP1 -JUNB +AGRN -BHLHE41 +PRR36 -MED12L +PRR36 -PRRC2C +PGK1 -NPM1 +AHNAK -ATF4 +SLC4A2 -TMEM231 +IL13RA1 -CDC123 +RAPGEF1 -SURF6 +MDH2 -LINS1 +SMYD2 -MORN2 +ST6GALNAC5 -UNC13A",
+      "ended": false,
+      "seed": 171031,
+      "prompt_sha256": "59d26c3b03d3d13da5b53eca228aa9c51292b315e600e318783b8fce0913edf6",
+      "batch_drugs": [
+        "ethosuximide",
+        "naproxen sodium",
+        "sincalide",
+        "daprodustat",
+        "tetracaine",
+        "fexofenadine hydrochloride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tetracaine",
+      "text": "+PLEC -NPC2 +RASA4 -SFTPA2 +RCAN3 -ARHGAP20 +TAC3 -ALCAM +PRRC2A -ATF4 +EWSR1 -CST3 +LENG8 -CYB5A +ISYNA1 -ZNF576 +ANKRD11 -MMD +RPS15A -SEMA4A +BAZ2A -KLRC4-KLRK1 +FN3K -MT2A +DVL3 -GUCY1A2 +FN1 -ZNF704 +RNF187 -MIA2 +VTA1 -SOX12 +SLC4A2 -MED12L +IHO1 -TMEM231 +NKAIN1 -DHRS7B +CEP170B -FZD7",
+      "ended": false,
+      "seed": 171031,
+      "prompt_sha256": "d0d11b727e1a0f3280ea2e8466895488dca423bf73a2d52afd097241f1033b9a",
+      "batch_drugs": [
+        "ethosuximide",
+        "naproxen sodium",
+        "sincalide",
+        "daprodustat",
+        "tetracaine",
+        "fexofenadine hydrochloride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "fexofenadine hydrochloride",
+      "text": "+TMSB10 -NPC2 +FTH1 -CYB5A +PKM -ALCAM +PGK1 -SEMA4A +FTL -BHLHE41 +HMGA1 -DYRK3 +KDELR1 -ZNF576 +ZFYVE1 -DPM2 +MGRN1 -DHRS7B +SLC4A2 -ARHGDIA +C15ORF39 -ZNF12 +ZNF468 -SURF6 +DPH2 -TRIM6 +VEZF1 -KLRC4-KLRK1 +DRAP1 -CFAP300 +TMEM248 -KLRC4 +LSR -TMEM231 +NOSIP -MMD +CEP170B -COMMD2 +IL13RA1 -KBTBD6",
+      "ended": false,
+      "seed": 171031,
+      "prompt_sha256": "5967b0381693ce6268d7d950e3608119d16dc1ef366a51f953d5945c7bcf3b18",
+      "batch_drugs": [
+        "ethosuximide",
+        "naproxen sodium",
+        "sincalide",
+        "daprodustat",
+        "tetracaine",
+        "fexofenadine hydrochloride"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

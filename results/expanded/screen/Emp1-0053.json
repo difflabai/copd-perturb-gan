@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 53,
+    "prompts_sha256": "8809fa4e99979dd3bea9331335da8428c711060ceee741809163f2b1f0278e53"
+  },
+  "predictions": [
+    {
+      "drug": "regorafenib",
+      "text": "+TMSB10 -RRAD +RPL35A -NFKB1 +SFTPA2 -PRRC2C +RPS19 -PPP1R15A +RPS15A -TOR1AIP2 +RPL37 -EEA1 +RPLP2 -CSNK1A1 +RPL18A -ASPH +RPL36 -MTMR2 +RPS27A -CRIM1 +FN1 -SRSF7 +RPS17 -DPM2 +RPL30 -MED12L +UBA52 -CFAP210 +RCAN3 -H1-4 +ATP5F1E -KPNA4 +RPS25 -DOCK3 +RPL9 -DUSP14 +RPS5 -DNM1L +RPS14 -TLE4",
+      "ended": false,
+      "seed": 170053,
+      "prompt_sha256": "51d45adbc045160bcf2d565385096993570bc0ca7b68ffc044370eddf447c4c1",
+      "batch_drugs": [
+        "regorafenib",
+        "nepafenac",
+        "cyclosporine",
+        "voclosporin",
+        "anidulafungin",
+        "nafarelin acetate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "nepafenac",
+      "text": "+TMSB10 -CYP4B1 +PLEC -ZNF576 +DDX42 -SEMA4A +C15ORF39 -SURF6 +MED15 -TMEM231 +PXN -KBTBD6 +PFKFB4 -KLRK1 +RNF187 -COMMD2 +PKM -ZNF12 +BCL9L -TMEM231 +KDELR1 -DHRS7B +DVL3 -DYRK3 +PLP2 -SYT9 +ITPA -UNC13A +CD276 -TRIM54 +LSR -ZNF576 +ISYNA1 -MRPS14 +LTBP3 -FZD7 +GJA3 -BHLHE41 +PRR36 -MED12L",
+      "ended": false,
+      "seed": 170053,
+      "prompt_sha256": "3d27fdf5bf4515d9de321dce67b619f6375fedeb1781f2b3238a4e06d7b6ff8a",
+      "batch_drugs": [
+        "regorafenib",
+        "nepafenac",
+        "cyclosporine",
+        "voclosporin",
+        "anidulafungin",
+        "nafarelin acetate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cyclosporine",
+      "text": "+TMSB10 -SFTPA2 +FN1 -MT-ND5 +FTH1 -MT2A +EEF1A2 -MT-CYB +PLEC -FOSB +ACTG1 -TFPI +PKM -PPP1R15A +ISYNA1 -TOP1 +KDELR1 -NFKB1 +LSR -ATF4 +PFKFB4 -RND3 +NKAIN1 -BHLHE41 +RPS15A -DPM2 +GPI -SEMA4A +C15ORF39 -BDP1 +SOX4 -DHRS7B +NKAIN1 -SURF6 +PRR36 -MMD +SMYD2 -ZNF576 +RPL18A -MTMR2",
+      "ended": false,
+      "seed": 170053,
+      "prompt_sha256": "41292dd7e465326d82ce6825d527b87b4f0dcf9f291280e50fa3e22235043790",
+      "batch_drugs": [
+        "regorafenib",
+        "nepafenac",
+        "cyclosporine",
+        "voclosporin",
+        "anidulafungin",
+        "nafarelin acetate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "voclosporin",
+      "text": "+PLEC -MT-ND5 +TMSB10 -MT2A +SLC2A1 -MT-CYB +ACTG1 -MT-CO3 +FN1 -PPP1R15A +C15ORF39 -FOSB +CTSD -TOP1 +FTH1 -TFPI +ACTB -RTN4 +PFKFB4 -MED13 +TCIRG1 -DHRS7B +PLEC -PRRC2C +ISYNA1 -SYT9 +KDELR1 -MT-ND1 +EEF1A2 -TMEM231 +MGRN1 -ZNF576 +SLC4A2 -UNC13A +MARCKSL1 +LSR +SOX4 +DVL3 +RPL18A +RPS15A",
+      "ended": false,
+      "seed": 170053,
+      "prompt_sha256": "9a36d29b4ed7a3f99880c9566aed846893759ab2ba5a2f10237e2d8ae17fdc69",
+      "batch_drugs": [
+        "regorafenib",
+        "nepafenac",
+        "cyclosporine",
+        "voclosporin",
+        "anidulafungin",
+        "nafarelin acetate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "anidulafungin",
+      "text": "+GPI -NPC2 +EGR1 -MT2A +HSPA1B -KRIT1 +PXN -CDKN2AIPNL +RNF187 -ZNF576 +FLII -ATF4 +MEF2D -LSM5 +NXF1 -CKAP4 +VEZF1 -COMMD2 +SMYD2 -KLF6 +NTAQ1 -CHMP4A +EGLN1 -POLD4 +PLEC -H1-2 +ZSWIM8 -CEP44 +SF1 -PIGP +DOCK6 -BDNF +LRPPRC -MTERF1 +LGALS3BP -ARHGDIA +DVL3 -TXNDC17 +NSD2 -SRI",
+      "ended": false,
+      "seed": 170053,
+      "prompt_sha256": "5282eaa44a69c768bc6a881d93a4b732ca6a383da0ed9f6fcd8dfeea6f887d04",
+      "batch_drugs": [
+        "regorafenib",
+        "nepafenac",
+        "cyclosporine",
+        "voclosporin",
+        "anidulafungin",
+        "nafarelin acetate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "nafarelin acetate",
+      "text": "+TMSB10 -CXCL2 +FN1 -MT2A +DCBLD2 -ELF3 +PHLDA1 -JUN +PKM -KLF6 +COL1A1 -PTP4A1 +SBF2 -YBX3 +COL6A2 -JUND +SPARC -DUSP1 +ARHGAP29 -NFKBIZ +GNG12 -PPP1R15A +AGO2 -JUNB +DUSP5 -FOSB +PXN -H1-10 +PRAG1 -RHOB +AHNAK -RND3 +ELK3 -SEMA4A +MSMO1 -PRRC2C +WNT7A -KIF13B +PYGB -BHLHE41",
+      "ended": false,
+      "seed": 170053,
+      "prompt_sha256": "968c1a70f0f51c8d12ab44acf47da2f53e25d0001d277414240add3353f1eff6",
+      "batch_drugs": [
+        "regorafenib",
+        "nepafenac",
+        "cyclosporine",
+        "voclosporin",
+        "anidulafungin",
+        "nafarelin acetate"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

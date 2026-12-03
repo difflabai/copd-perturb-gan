@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 33,
+    "prompts_sha256": "9f2b027eb698962b7837bc1e05ba4f2f9989fcf997769647ec7447343bf3cd7a"
+  },
+  "predictions": [
+    {
+      "drug": "capecitabine",
+      "text": "+EGR1 -FTL +PLEC -MT2A +NXF1 -RPS8 +ACTN4 -RPS12 +NSD2 -TPT1 +MEF2D -RPL24 +SRRT -RPS27 +BAIAP2 -NPC2 +FLII -RPL37A +CRTC2 -RPL15 +SF3A1 -RPL8 +NIBAN2 -AREG +ANKRD11 -RPS11 +CEP170B -RPS24 +LRPPRC -RPS4X +PRRC2A -RPL7 +EWSR1 -RPL38 +MIDEAS -RPLP1 +MLEC -IFI27 +SFPQ -RPS27A",
+      "ended": false,
+      "seed": 170033,
+      "prompt_sha256": "03b5a3a2ba09cb608f59d6dc11a50dcfb52fb6302066c30afe70ea4301a3b37f",
+      "batch_drugs": [
+        "capecitabine",
+        "rivaroxaban",
+        "difluprednate",
+        "olanzapine",
+        "dasatinib",
+        "iloprost"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "rivaroxaban",
+      "text": "+FTH1 -MT2A +TMSB10 -FOSB +MDK -SRSF7 +HLA-B -TFPI +HLA-A -APLP2 +HLA-DQA1 -PRRC2C +PGK1 -CSNK1A1 +HSPB1 -PPP1R15A +FN1 -EZR +SQSTM1 -JUN +TGFBI -ASPH +CAST -SRRM2 +HLA-C -CCDC88A +IFITM3 -GBF1 +ACTG1 -MIA2 +IFI6 -AFTPH +ACTB -RND3 +KDELR1 -THAP12 +UBC -MYEF2 +CTSD -PPP1R15B",
+      "ended": false,
+      "seed": 170033,
+      "prompt_sha256": "0b30bc2d3160bd31a952642b60b1af2472c6273439fa3121afab01f831305ca4",
+      "batch_drugs": [
+        "capecitabine",
+        "rivaroxaban",
+        "difluprednate",
+        "olanzapine",
+        "dasatinib",
+        "iloprost"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "difluprednate",
+      "text": "+EGR1 -FTL +BAIAP2 -NPC2 +PLEC -MT2A +SON -ATF4 +ANKRD11 -RPS24 +MIDEAS -RPL24 +NCOR2 -RPL7 +EWSR1 -UBB +POM121 -CDKN2AIPNL +GPI -ZNF576 +ZNF394 -HNRNPK +SKI -ZNF576 +CDC42EP1 -COMMD2 +CAMKK2 -KRIT1 +NOM1 -MTERF1 +DOT1L -IL1A +PEPD -CEP44 +BAZ2A -PPIL6 +PXN -COQ9 +VEZF1 -RPL36A-HNRNPH2",
+      "ended": false,
+      "seed": 170033,
+      "prompt_sha256": "be2329f6f8708055cfeab1a83ee140dfb72eebcf857123758ee7ea45cc923576",
+      "batch_drugs": [
+        "capecitabine",
+        "rivaroxaban",
+        "difluprednate",
+        "olanzapine",
+        "dasatinib",
+        "iloprost"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "olanzapine",
+      "text": "+PLEC -MT2A +TMSB10 -MT-ND5 +FN1 -ATF4 +HLA-B -SEMA4A +PKM -JUNB +PGK1 -MT-ND4L +VEZF1 -CRIM1 +IL13RA1 -PTP4A1 +MARCKSL1 -PRRC2C +LTBP3 -ALCAM +NSFL1C -PPP1R15A +SLC4A2 -SAR1A +CNIH4 -ARHGAP20 +SMYD2 -SRSF10 +EXTL3 -SLC25A36 +TMEM130 -MMD +PRR36 -ETNK1 +CEP170B -GUCY1A2 +ISYNA1 -SRSF7 +TCIRG1 -SURF6",
+      "ended": false,
+      "seed": 170033,
+      "prompt_sha256": "af8c683ca9187129a03fe6f118e0bf1c21c0e1e1c0aa53c8a00ae240428941c6",
+      "batch_drugs": [
+        "capecitabine",
+        "rivaroxaban",
+        "difluprednate",
+        "olanzapine",
+        "dasatinib",
+        "iloprost"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "dasatinib",
+      "text": "+TMSB10 -SFTPD +FTH1 -CXCL2 +PGK1 -ARHGAP20 +PKM -MID1IP1 +STARD10 -SEMA4A +SOX4 -BHLHE41 +HLA-B -IL6 +PLEC -P2RY1 +STX10 -KLRC4-KLRK1 +RRP1 -UNC13A +TCEAL8 -COQ9 +BCL9L -ZNF576 +PLP2 -SIAH1 +HDGF -DHRS7B +VEZF1 -ARHGDIA +CSNK1G2 -KLRK1 +PVR -MED12L +TMEM30B -TMEM231 +ZMIZ2 -H1-4 +MGRN1 -PIP4P1",
+      "ended": false,
+      "seed": 170033,
+      "prompt_sha256": "baa2076ab971db9b42e79e02e06389fae66470b4dba57c01e322e3b0dd9dc0c5",
+      "batch_drugs": [
+        "capecitabine",
+        "rivaroxaban",
+        "difluprednate",
+        "olanzapine",
+        "dasatinib",
+        "iloprost"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "iloprost",
+      "text": "+TMSB10 -SFTPB +FTH1 -SFTPA2 +ACTB -MT-CO3 +MYL6 -MT-CO2 +ALDOA -MT-ND1 +ATP5F1E -MT-ND2 +RPS19 -MT-CYB +RPS27A -NFKBIZ +RPL36 -JUND +RPL36A -MT-CO1 +RPLP2 -JUN +RPS3 -CD55 +RPS17 -FOSB +ROMO1 -ELF3 +RPS27 -GADD45B +EEF1A1 -AKAP13 +RPLP0 -ETS2 +RPLP1 -RHOB +UQCRB -AREG +RPS12 -NFKBIA",
+      "ended": false,
+      "seed": 170033,
+      "prompt_sha256": "acae07cb41cfdae70ac955a6da3847200253fbab427e6b02f54ecf054d510ada",
+      "batch_drugs": [
+        "capecitabine",
+        "rivaroxaban",
+        "difluprednate",
+        "olanzapine",
+        "dasatinib",
+        "iloprost"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

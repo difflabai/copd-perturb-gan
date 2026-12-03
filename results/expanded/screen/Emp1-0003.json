@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 3,
+    "prompts_sha256": "c320683b11a9dc009b7c874060724e5f391572c81212c0da15c338fcdad005e1"
+  },
+  "predictions": [
+    {
+      "drug": "caffeine",
+      "text": "+FTH1 -MT-CYB +TMSB10 -MT2A +FN1 -MT-ND5 +ACTB -NFKB1 +ACTG1 -RTN4 +PLEC -SEMA4A +C15ORF39 -MT-CO3 +KRT18 -MT-ATP6 +HLA-B -ATF4 +IFITM3 -MTMR2 +INF2 -SURF6 +OCIAD2 -DPM2 +ZMIZ2 -BHLHE41 +AFAP1 -MMD +PRR36 -ZNF576 +DHCR24 -DHRS7B +EEF1A2 -PCDHGA8 +PFKFB4 -TMEM231 +LIAS -SPX +ISYNA1 -KLRK1",
+      "ended": false,
+      "seed": 170003,
+      "prompt_sha256": "9f95bf56caeb14448a8e45e8b246fefaac7c91283af414546e0b85eae5f50c5b",
+      "batch_drugs": [
+        "caffeine",
+        "daprodustat",
+        "paroxetine hydrochloride",
+        "glipizide",
+        "topiramate",
+        "ropinirole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "daprodustat",
+      "text": "+TMSB10 -MT2A +ACTB -FOSB +PLEC -RND3 +DDX42 -SDC4 +C1R -ROMO1 +LTBP3 -SLC7A2 +AHNAK -MT-CO2 +PFKFB3 -RTN4 +MGRN1 -AIM2 +MARCKSL1 -ATF4 +TMPRSS4 -CSNK1A1 +HLA-B -KLF6 +ATPAF2 -MT-ND1 +PAQR7 -TXNDC17 +FN1 -MT-CO3 +RETREG3 -RSL24D1 +REC8 -SURF6 +SLC4A2 -B4GALNT3 +PLAAT4 -MED12L +RASA4 -ZNF576",
+      "ended": false,
+      "seed": 170003,
+      "prompt_sha256": "1d5507e5c8988b7912bf5a35cba770c8c0a3716d45a6ae8e8be946620be7db02",
+      "batch_drugs": [
+        "caffeine",
+        "daprodustat",
+        "paroxetine hydrochloride",
+        "glipizide",
+        "topiramate",
+        "ropinirole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "paroxetine hydrochloride",
+      "text": "+TMSB10 -SFTPA2 +FN1 -SFTPC +MDK -MT2A +RCAN3 -SFTPD +FTH1 -CYP4B1 +PLEC -PELO +SOX4 -NKAIN3 +HLA-B -ZNF576 +IFI6 -PHF6 +C15ORF39 -HIPK1 +INF2 -ZNF365 +EEF1A2 -FZD7 +PHLDA1 -TMEM231 +HLA-A -MMD +CTSD -SYT9 +ISYNA1 -MORN2 +SLC4A2 -UNC13B +CEP170B -PCDHGA8 +TGFBI -GINS3 +CNIH4 -GUCY1A2",
+      "ended": false,
+      "seed": 170003,
+      "prompt_sha256": "07923074837c45adc424cbef1a463b790a87ec8f73533afd1ff30d91e19aabbf",
+      "batch_drugs": [
+        "caffeine",
+        "daprodustat",
+        "paroxetine hydrochloride",
+        "glipizide",
+        "topiramate",
+        "ropinirole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "glipizide",
+      "text": "+HLA-B -SFTPA2 +TMSB10 -SFTPA1 +HLA-A -KLF6 +PLEC -MT2A +IFI27 -CXCL2 +HLA-C -FOSB +HLA-E -RND3 +C15ORF48 -MTMR2 +PGK1 -ARHGDIA +B2M -MB +LTB -P2RY1 +CTSA -MMD +AHNAK -SPRED3 +MYH9 -ZNF365 +PHLDA1 -SURF6 +ZMIZ2 -MORN2 +FAS -KLRC4-KLRK1 +LGALS3BP -DHRS7B +ARL6IP5 -ETNK1 +SIGIRR -HAS2",
+      "ended": false,
+      "seed": 170003,
+      "prompt_sha256": "490fc6ce94cd870308b390fa5a5aacfac23ef05ddd6317ac8c486d6fc8965c35",
+      "batch_drugs": [
+        "caffeine",
+        "daprodustat",
+        "paroxetine hydrochloride",
+        "glipizide",
+        "topiramate",
+        "ropinirole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "topiramate",
+      "text": "+TMSB10 -CYP4B1 +PLEC -ZNF576 +PKM -RGCC +ALDOA -MMD +PGK1 -P2RY1 +HNRNPH1 -NKAIN3 +ENO1 -DUOXA1 +HLA-B -THAP9 +MT-ND6 -TMEM231 +BHLHE40 -OSBPL6 +KRT18 -AIM2 +MYH9 -COQ9 +LASP1 -CXCL1 +LSR -STEAP4 +TCIRG1 -ZNF568 +ILF2 -ZNF576 +MRPL49 -AGO3 +INF2 -ARHGAP20 +IL27RA -ZNF816 +ISYNA1 -CXCL8",
+      "ended": false,
+      "seed": 170003,
+      "prompt_sha256": "be0ffaa6576a80af9b4a63beb7eed0fe0d78ffd1bea764bec70a6e10db5ec7ee",
+      "batch_drugs": [
+        "caffeine",
+        "daprodustat",
+        "paroxetine hydrochloride",
+        "glipizide",
+        "topiramate",
+        "ropinirole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ropinirole",
+      "text": "+TMSB10 -MT2A +FTH1 -RGCC +PLEC -SDC4 +CSF2RA -SEMA4A +PRR36 -ARHGAP20 +CAMKK2 -KLRC4-KLRK1 +KDELR1 -MMD +C15ORF39 -TMEM116 +NKAIN1 -NCOA6 +RASA4 -TMEM231 +SELENON -KLRK1 +INTS11 -UNC13A +ISYNA1 -ZNF576 +CLIP2 -ZNF268 +NKAIN1 -PICK1 +RNF187 -PYGO2 +LSR -BDP1 +SMIM26 -MED12L +DVL3 -KBTBD6 +PLEKHO1 -SLC26A2",
+      "ended": false,
+      "seed": 170003,
+      "prompt_sha256": "8299f7dada8f22eb06801b110d2d981746e7030aacc1533c8470ff7a98c15614",
+      "batch_drugs": [
+        "caffeine",
+        "daprodustat",
+        "paroxetine hydrochloride",
+        "glipizide",
+        "topiramate",
+        "ropinirole"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 33,
+    "prompts_sha256": "46019610e6cd28803ed523b0da2c3beabdb815981b9aa5c9849f7d645f10bad8"
+  },
+  "predictions": [
+    {
+      "drug": "sirolimus",
+      "text": "+DSP -SFTPB +TACSTD2 -SFTPA2 +ALDOA -MT-ND1 +TMSB10 -MT-CO3 +MYH9 -MT-ND2 +HNRNPH1 -MT-CYB +PLEC -MT-CO1 +EHBP1L1 -MT-CO2 +APLP2 -NPC2 +HSPA8 -MT-ATP6 +HNRNPU -JUND +CTNNB1 -MDK +PACSIN2 -CKB +EIF3A -PPDPF +HADHA -DHFR +HNRNPUL2 -MT-ND4L +INCENP -CITED2 +KTN1 -LY6E +TNIP1 -ASTN2 +NUMA1 -GBP1",
+      "ended": false,
+      "seed": 171033,
+      "prompt_sha256": "d1de3fb7481f923dc9dc2ffe0ca3399f51f0928f59bba7f2218bd14309b85864",
+      "batch_drugs": [
+        "sirolimus",
+        "prednisolone acetate",
+        "amlodipine",
+        "ropinirole",
+        "tigecycline",
+        "zidovudine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "prednisolone acetate",
+      "text": "+ACTB -SFTPA2 +FN1 -SFTPC +FTH1 -CYP4B1 +PLEC -MT2A +TMSB10 -ATF4 +PSAP -FOSB +ACTG1 -DPM2 +NCOR2 -DYRK3 +SOX4 -DYNLL1 +TIMP1 -CCNT1 +PKM -BHLHE41 +STARD10 -SEMA4A +CTDSP2 -TRIM6 +BCL9L -DHRS7B +VEGFA -LINS1 +ELF3 -SURF6 +KDELR1 -SUCO +CTSD -MORN2 +AGRN -AIM2 +RPS15A -MRPS35",
+      "ended": false,
+      "seed": 171033,
+      "prompt_sha256": "9cdc28bd2b08c3724379ca84b98f84b577d76c0b2815e68eda90624fb8e4caec",
+      "batch_drugs": [
+        "sirolimus",
+        "prednisolone acetate",
+        "amlodipine",
+        "ropinirole",
+        "tigecycline",
+        "zidovudine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "amlodipine",
+      "text": "+FTH1 -ARHGAP20 +TMSB10 -ADCK5 +HMGA1 -KCTD8 +PLEC -CNTNAP2 +CSTB -HMGCS1 +RPL17 -BDNF +INF2 -SEMA4A +COL6A3 -ARHGDIA +ZMIZ2 -ZNF576 +CLMN -SYT9 +CAMKK2 -PYGO2 +PXN -PCDHGA8 +STARD10 -SPX +SELENON -KLRC4-KLRK1 +CEP170B -SSB +COL6A1 -ZNF268 +BEST1 -DYRK3 +LTBP3 -TRIM54 +RASA4 -P2RY1 +RPS15A -EDC3",
+      "ended": false,
+      "seed": 171033,
+      "prompt_sha256": "485cb78d69ed40bac9842be9aecde97b0bd86b79acb2b22dd31d65ebcb5f6551",
+      "batch_drugs": [
+        "sirolimus",
+        "prednisolone acetate",
+        "amlodipine",
+        "ropinirole",
+        "tigecycline",
+        "zidovudine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ropinirole",
+      "text": "+TMSB10 -MT2A +FN1 -RRAD +FTH1 -JUNB +PLEC -SEMA4A +C15ORF39 -ARHGDIA +PFKFB4 -NCOA6 +VEZF1 -MMD +LSR -TMEM231 +NKAIN1 -ARHGAP20 +PRR36 -KLRC4-KLRK1 +ISYNA1 -DPP9 +CLIP2 -UNC13A +GM2A -KLRK1 +PRR36 -KBTBD6 +CSF2RA -ZNF576 +C2ORF72 -ZNF816 +RASA4 -ZNF268 +SMIM26 -DTX3 +KDELR1 -MED12L +SMYD2 -CDKN2AIPNL",
+      "ended": false,
+      "seed": 171033,
+      "prompt_sha256": "1d45c68f6d27b8ce5012730ec797ee76f1cbf42cae901cd7401a3b72ea139c14",
+      "batch_drugs": [
+        "sirolimus",
+        "prednisolone acetate",
+        "amlodipine",
+        "ropinirole",
+        "tigecycline",
+        "zidovudine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tigecycline",
+      "text": "+FN1 -NPC2 +PLEC -MT2A +PKM -CXCL2 +C15ORF39 -MT-CO3 +FBRS -S100A10 +CEP170B -S100A6 +CEP170B -FOSB +CRTC2 -MT-CYB +PRRC2A -KLF6 +TCIRG1 -IFI27 +HSPG2 -MT-ND3 +PFKFB4 -TPT1 +ZMIZ1 -IFITM3 +XAB2 -CLU +SYVN1 -DSTN +BAZ2A -JUNB +PRR36 -IER3 +TCIRG1 -ALCAM +TMEM127 -ATP1B1 +GSK3A -MT-ATP6",
+      "ended": false,
+      "seed": 171033,
+      "prompt_sha256": "5b779b9c52179a184e5afd13bac05da8a652952cb96175a2526ae8dba4bc068a",
+      "batch_drugs": [
+        "sirolimus",
+        "prednisolone acetate",
+        "amlodipine",
+        "ropinirole",
+        "tigecycline",
+        "zidovudine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "zidovudine",
+      "text": "+PLEC -MT2A +FN1 -FOSB +INF2 -PPP1R15A +FTH1 -MED13 +TMSB10 -TMEM231 +ZMIZ2 -SEMA4A +C15ORF48 -SYT9 +MARCKSL1 -BHLHE41 +COL6A2 -LIF +SOX4 -ABITRAM +CDH1 -MMD +PGK1 -MTMR2 +RASA4 -DHRS7B +CERCAM -FBLN5 +CGN -ZNF576 +SCUBE3 -UNC13A +C17ORF100 -ARHGDIA +NKAIN1 -PHF6 +CSF2RA -NKAIN3 +KRT18 -SPRED3",
+      "ended": false,
+      "seed": 171033,
+      "prompt_sha256": "aa6f6a65647e726a1507ff8987feebc664b14f48578d1e69fc16964035c0ae35",
+      "batch_drugs": [
+        "sirolimus",
+        "prednisolone acetate",
+        "amlodipine",
+        "ropinirole",
+        "tigecycline",
+        "zidovudine"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

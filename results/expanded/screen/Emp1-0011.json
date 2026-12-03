@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 11,
+    "prompts_sha256": "7dce7afb0b94be34dde603e4ca69de7316fcb784baecac875620b160847a0df6"
+  },
+  "predictions": [
+    {
+      "drug": "opicapone",
+      "text": "+PLEC -SFTPA1 +TMSB10 -CYB5A +BHLHE40 -CXCL2 +PSAP -MT-CO3 +ACTB -MT-CYB +PKM -MT-ND1 +PLAU -MT-ND3 +CSF2RA -ARHGAP20 +PLEC -NPC2 +MYH9 -MT-ND4L +COL6A2 -MT-CO2 +AHNAK -CXCL1 +SLC2A1 -IL6 +FTH1 -TMEM231 +PHLDA1 -DHRS7B +COL6A1 -SMIM14 +VEGFA -COQ9 +QSOX1 -TMEM116 +SEMA3B -SIAH1 +HLA-B -ZNF816",
+      "ended": false,
+      "seed": 170011,
+      "prompt_sha256": "9acb6909ae04f3cf29c8766b698e3139f86318805c4f8b8e2cff44d4b4abfd32",
+      "batch_drugs": [
+        "opicapone",
+        "givinostat",
+        "sincalide",
+        "diphenhydramine",
+        "mesna",
+        "budesonide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "givinostat",
+      "text": "+TMSB10 -CXCL2 +PLEC -MT-CYB +ACTB -TFPI +FTH1 -MT-ND5 +HLA-B -FOSB +ACTG1 -SLC7A11 +EPS8L2 -MMD +MYL6 -NRG1 +RPS15A -ASPH +RPL17 -RGCC +DRAP1 -HAS2 +EEF1A2 -PON3 +RPL23A -GPC6 +KDELR1 -GALNT13 +RPS17 -MTMR2 +RPS19 -MAP9 +EEF1A1 -ETNK1 +ATP5F1E -PAK3 +RPL35A -NKAIN3 +RPLP2 -ZNF704",
+      "ended": false,
+      "seed": 170011,
+      "prompt_sha256": "722b695ace9ff5fbc144709f1ee1c4b8a38067a2899306eb3779183d085f1d44",
+      "batch_drugs": [
+        "opicapone",
+        "givinostat",
+        "sincalide",
+        "diphenhydramine",
+        "mesna",
+        "budesonide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "sincalide",
+      "text": "+TMSB10 -CXCL2 +PLEC -MT-CYB +PGK1 -MT2A +PFKFB4 -RGCC +AZIN1 -KLRK1 +CSNK1D -KLRC4-KLRK1 +INF2 -MMD +ISYNA1 -MID1IP1 +PLP2 -ARHGAP20 +SOX4 -SEMA4A +SLC4A2 -RND3 +EPN1 -ATF4 +PRR36 -ZNF268 +ZMIZ2 -NRG1 +SNX12 -CFAP210 +C15ORF39 -UBB +MRPL23 -MED12L +CAPN15 -UNC13A +NKAIN1 -KLRC4 +HPCAL4 -TMEM231",
+      "ended": false,
+      "seed": 170011,
+      "prompt_sha256": "3139d0f33f8fa2b1d92d066616648e5d109e4033666d53ab71a17b36940f375a",
+      "batch_drugs": [
+        "opicapone",
+        "givinostat",
+        "sincalide",
+        "diphenhydramine",
+        "mesna",
+        "budesonide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "diphenhydramine",
+      "text": "+FN1 -CXCL2 +PLEC -PTP4A1 +CLIP2 -FOSB +TMSB10 -SRSF7 +PKM -CYB5A +EGR1 -ID1 +C15ORF39 -MT2A +LENG8 -ARHGAP20 +PIK3IP1 -AHCYL1 +EEF2 -MT-CO3 +MED15 -MT-ATP6 +PFKFB4 -MT-CYB +GPI -DHRS7B +LSR -BHLHE41 +PXN -MMD +INF2 -DYRK3 +CD276 -KLRC4-KLRK1 +PPARD -MORN2 +BCL9L -PIP4P1 +ZMIZ2 -FZD7",
+      "ended": false,
+      "seed": 170011,
+      "prompt_sha256": "90891107be18d0a318fe3ee012707a216802b7e2f4218a6e439ec15318f9142b",
+      "batch_drugs": [
+        "opicapone",
+        "givinostat",
+        "sincalide",
+        "diphenhydramine",
+        "mesna",
+        "budesonide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "mesna",
+      "text": "+TMSB10 -CXCL2 +FTH1 -NKAIN3 +BEST1 -DHRS7B +PLEC -KLRK1 +PGK1 -ARHGAP20 +SMYD2 -FIGN +HMGA1 -DYRK3 +SOX4 -ATF4 +PKM -BHLHE41 +HLA-B -H1-4 +STARD10 -SPX +S100A1 -TMEM231 +GPI -KLRC4-KLRK1 +INF2 -COQ9 +EEF1A2 -ZNF816 +SMS -KLRC4 +RPS15A -ABITRAM +ISYNA1 -ZNF576 +PHLDA1 -SEMA4A +CLIP2 -SIAH1",
+      "ended": false,
+      "seed": 170011,
+      "prompt_sha256": "f3f06c45b93041c0b2b94b7da616351bffec1f80a4e0fdea2cef413980d90ad4",
+      "batch_drugs": [
+        "opicapone",
+        "givinostat",
+        "sincalide",
+        "diphenhydramine",
+        "mesna",
+        "budesonide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "budesonide",
+      "text": "+EGR1 -NPC2 +GPI -MT2A +PLEC -FTL +CAMKK2 -AREG +ACTN4 -ATF4 +USP36 -ZNF576 +CDCA4 -ZNF576 +HYOU1 -LSM5 +RNF187 -CKAP4 +ANKRD11 -KRIT1 +NOM1 -COMMD2 +HSPA1B -CDKN2AIPNL +MLEC -POLD4 +EGLN1 -MT-ND4L +ZNF574 -TMEM116 +LRPPRC -MORN2 +HPCAL1 -IL1A +GLRX2 -SCN5A +LYSMD2 -TMEM233 +KLF16 -KLRC4",
+      "ended": false,
+      "seed": 170011,
+      "prompt_sha256": "364f0061befb80082071fc6d100a6a0c5f4103e164cd3595a726acd73047cb45",
+      "batch_drugs": [
+        "opicapone",
+        "givinostat",
+        "sincalide",
+        "diphenhydramine",
+        "mesna",
+        "budesonide"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

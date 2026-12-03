@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 16,
+    "prompts_sha256": "e3f3b5bab9e58170c1508ce901c8d118295eeab6186f2c3522e83292c40ff11a"
+  },
+  "predictions": [
+    {
+      "drug": "zanamivir",
+      "text": "+FTH1 -SFTPA2 +TMSB10 -ELF3 +ACTG1 -CYP4B1 +ARPC1B -DYRK3 +PLEC -P2RY1 +ARPC1A -SEMA4A +ARPC3 -TMEM163 +KRT18 -BHLHE41 +PGK1 -MED12L +CNIH4 -KLRC4-KLRK1 +MYL6 -TMEM231 +OCIAD2 -MMD +HLA-B -NKAIN3 +GPX4 -KLRK1 +ACTB -CCNT1 +STARD10 -PHF6 +SOX4 -ZNF12 +MST1R -PON3 +CFL1 -ZNF576 +CTSD -CETN2",
+      "ended": false,
+      "seed": 170016,
+      "prompt_sha256": "c9710ffa8bd0a8594933f455b3537a624b35954baf040e2e86d06bad9f0af786",
+      "batch_drugs": [
+        "zanamivir",
+        "lovastatin",
+        "revefenacin",
+        "dextromethorphan hydrobromide",
+        "daunorubicin hydrochloride",
+        "mometasone furoate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "lovastatin",
+      "text": "+TMSB10 -MT2A +PLEC -CXCL2 +PKM -MT-ND5 +GPI -MT-CYB +HLA-B -ALCAM +PFKFB4 -SEMA4A +RPL17 -ATF4 +CTSD -BHLHE41 +PLP2 -KLRC4-KLRK1 +HMGA1 -DHRS7B +CEP170B -TMEM231 +KDELR1 -ARHGAP20 +CLIP2 -MMD +NKAIN1 -ZNF576 +RPS15A -COMMD2 +CRTC1 -ZNF268 +PXN -SURF6 +BEST1 -MORN2 +INTS11 -COQ9 +VEZF1 -AIM2",
+      "ended": false,
+      "seed": 170016,
+      "prompt_sha256": "55feb19627aa75fb18b721b69f1bbe585331e22f12696d22765617becf9da85a",
+      "batch_drugs": [
+        "zanamivir",
+        "lovastatin",
+        "revefenacin",
+        "dextromethorphan hydrobromide",
+        "daunorubicin hydrochloride",
+        "mometasone furoate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "revefenacin",
+      "text": "+FN1 -CYB5A +ZMIZ2 -ELF3 +PLEC -CXCL2 +COL6A2 -MT2A +FTH1 -PPP1R15A +TGFBI -SDC4 +INF2 -FOSB +TMSB10 -DPM2 +C15ORF39 -SEMA4A +BCL9L -ZNF576 +PXN -TMEM231 +CSNK1D -BHLHE41 +LSR -KLRC4-KLRK1 +PRKCZ -LINS1 +ACTG1 -SYT9 +PKM -PCDHGA8 +CEP170B -SURF6 +LITAF -DYRK3 +AGRN -SPX +CNIH4 -ABITRAM",
+      "ended": false,
+      "seed": 170016,
+      "prompt_sha256": "4226fd94206d3e4070bac6adad143c1161cfb739662dda4d7db7d142a8eb3e19",
+      "batch_drugs": [
+        "zanamivir",
+        "lovastatin",
+        "revefenacin",
+        "dextromethorphan hydrobromide",
+        "daunorubicin hydrochloride",
+        "mometasone furoate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "dextromethorphan hydrobromide",
+      "text": "+TMSB10 -MT2A +FN1 -NFKBIZ +PLEC -CXCL2 +ACTG1 -FOSB +PGK1 -PPP1R15A +AGO2 -SDC4 +C15ORF39 -PTP4A1 +CLIP2 -JUN +PKM -SLC7A11 +VEZF1 -SEMA4A +CD151 -AIM2 +STARD10 -RND3 +PVR -SYT9 +ISYNA1 -ASPH +RRP1 -PON3 +ATPAF2 -IL1A +SLC4A2 -ARHGAP20 +PRR36 -ATF4 +ZNF619 -KLRC4-KLRK1 +C1ORF226 -BHLHE41",
+      "ended": false,
+      "seed": 170016,
+      "prompt_sha256": "60f9dbe1f2c79c92661702dde2cacf00bab1db4a070c41790ef5fd494c3bcfa8",
+      "batch_drugs": [
+        "zanamivir",
+        "lovastatin",
+        "revefenacin",
+        "dextromethorphan hydrobromide",
+        "daunorubicin hydrochloride",
+        "mometasone furoate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "daunorubicin hydrochloride",
+      "text": "+FN1 -MT2A +TMSB10 -TFPI +FTH1 -MT-ND5 +PFKFB4 -FOSB +PLEC -PPP1R15A +C15ORF39 -ASPH +CDH3 -RTN4 +SOX4 -ATF4 +INF2 -RND3 +MYH14 -ETNK1 +GPI -PDZD8 +ISYNA1 -DYRK3 +RASA4 -MYEF2 +GSDMA -DNM1L +EPS8L1 -HMGCS1 +CGN -DYRK3 +EEF1A2 -NKAIN3 +CAPN15 -ZNF704 +NFATC4 -PAK3 +STARD10 -MT-ND1",
+      "ended": false,
+      "seed": 170016,
+      "prompt_sha256": "770b61b23616851f14587953729fcf0b58a70b45bd08088b12e3b6b302662c27",
+      "batch_drugs": [
+        "zanamivir",
+        "lovastatin",
+        "revefenacin",
+        "dextromethorphan hydrobromide",
+        "daunorubicin hydrochloride",
+        "mometasone furoate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "mometasone furoate",
+      "text": "+TMSB10 -JUN +PLEC -MT2A +MDK -FOSB +SOX4 -ELF3 +ZMIZ2 -SLIT2 +SLC4A2 -SPX +VEZF1 -PTP4A1 +INF2 -AIM2 +STARD10 -CTTNBP2NL +ISYNA1 -SYT9 +TCIRG1 -FAM171B +PRR36 -JUNB +SMYD2 -RAB8B +RNF187 -NKAIN3 +MARCKSL1 -ASPH +RPS15A -PHF6 +PAQR7 -SLC7A11 +C15ORF39 -RND3 +NKAIN1 -ATF4 +LSR -H1-10",
+      "ended": false,
+      "seed": 170016,
+      "prompt_sha256": "54998af95ca717ffe6415b8e4eb243d54f4f728eceb7a101e2d4fef9337af6ac",
+      "batch_drugs": [
+        "zanamivir",
+        "lovastatin",
+        "revefenacin",
+        "dextromethorphan hydrobromide",
+        "daunorubicin hydrochloride",
+        "mometasone furoate"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

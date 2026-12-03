@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 37,
+    "prompts_sha256": "604365f75fdcf64725c4b333f68b56bcc3b6fefc0769e9ee619f4da69a83ef86"
+  },
+  "predictions": [
+    {
+      "drug": "tapinarof",
+      "text": "+PLEC -MT-CYB +TMSB10 -NPC2 +SLC2A1 -MT-ND5 +GPI -MT2A +PFKFB4 -CXCL2 +PPARD -MT-CO3 +BHLHE40 -ALCAM +PLEC -MT-ND3 +MED15 -SEMA4A +BCL9L -ARHGAP20 +CTDSP2 -ATF4 +PRRC2A -MT-ND4L +SLC4A2 -ZNF576 +VEZF1 -SENP3 +DVL3 -SURF6 +VEGFA -DHRS7B +RNF187 -TMEM231 +HPCAL4 -BHLHE41 +SELENON -MED12L +CEP170B -CDKN2AIPNL",
+      "ended": false,
+      "seed": 171037,
+      "prompt_sha256": "d62d8c094c1d30475e6b7cce017da2249b2468b9cf6f24679a1bf5119b5fa0ba",
+      "batch_drugs": [
+        "tapinarof",
+        "flibanserin",
+        "levodopa",
+        "palbociclib",
+        "calcitriol",
+        "dasatinib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "flibanserin",
+      "text": "+FTH1 -NPC2 +TMSB10 -CYB5A +BHLHE40 -ARHGAP20 +PLEC -ALCAM +CEP170B -MT2A +VEGFA -DHRS7B +PKM -AHCYL1 +PGK1 -SEMA4A +C15ORF39 -TMEM231 +PHLDA1 -ZNF576 +STARD10 -KLRC4-KLRK1 +DDX42 -SURF6 +VEZF1 -BHLHE41 +PXN -KLRC4 +CSNK1D -AIM2 +DVL3 -KLRK1 +LTBP3 -MED12L +IL13RA1 -SYT9 +DCAF15 -CDKN2AIPNL +DPH2 -MMD",
+      "ended": false,
+      "seed": 171037,
+      "prompt_sha256": "a49e5da71ed4b3a86aacc9d5f2c198f843b8d361a4c907aa4307b4e08a73d860",
+      "batch_drugs": [
+        "tapinarof",
+        "flibanserin",
+        "levodopa",
+        "palbociclib",
+        "calcitriol",
+        "dasatinib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "levodopa",
+      "text": "+TMSB10 -NPC2 +PLEC -CXCL2 +INF2 -ZNF576 +RNF187 -SEMA4A +VEZF1 -ARHGAP20 +C15ORF39 -KLRC4-KLRK1 +RPS15A -UNC13A +MED15 -KLRK1 +BAZ2A -MED12L +PXN -TMEM231 +NKAIN1 -BHLHE41 +PHLDA1 -ZNF576 +PPARD -KLRC4 +GPI -SURF6 +PRR36 -MMD +PKM -TMEM231 +ZMIZ2 -MRPS14 +CRTC1 -DHRS7B +LSR -FZD7 +ITPA -PTER",
+      "ended": false,
+      "seed": 171037,
+      "prompt_sha256": "f62fdea878d817f1414a5af38de81063eac7ea946a92a2d94b74cd1e1e7042bd",
+      "batch_drugs": [
+        "tapinarof",
+        "flibanserin",
+        "levodopa",
+        "palbociclib",
+        "calcitriol",
+        "dasatinib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "palbociclib",
+      "text": "+FTH1 -MT2A +TMSB10 -FOSB +FN1 -ALCAM +PLEC -SEMA4A +HLA-B -AHCYL1 +PSAP -CRIM1 +ACTG1 -SYT9 +HLA-C -HMGCS1 +HLA-A -MT-ND5 +CTSD -CTTNBP2NL +BRPF3 -TMEM231 +ST6GALNAC5 -PRRC2C +IL13RA1 -MMD +SLC4A2 -SAR1A +MARCKSL1 -SURF6 +SMYD2 -MTMR2 +ISYNA1 -BHLHE41 +PRR36 -ZNF576 +CLIP3 -DDHD1 +TCIRG1 -DHRS7B",
+      "ended": false,
+      "seed": 171037,
+      "prompt_sha256": "e7563221edccc22ee951145eed8bfbd69f4ba512ac7c6d1a727cd285f897d659",
+      "batch_drugs": [
+        "tapinarof",
+        "flibanserin",
+        "levodopa",
+        "palbociclib",
+        "calcitriol",
+        "dasatinib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "calcitriol",
+      "text": "+TMSB10 -ARHGAP20 +PLEC -KRIT1 +VEZF1 -DHRS7B +PABPC1 -ZNF576 +CSNK1D -ATF4 +RPS26 -SEMA4A +PXN -CDKN2AIPNL +MINK1 -UNC13A +CLIP2 -KLRC4 +DPH2 -TMEM231 +BAZ2A -COMMD2 +ISYNA1 -SPX +MEF2D -KLRC4-KLRK1 +NKAIN1 -FZD7 +LTBP3 -KLRK1 +SOX13 -PTER +NDST1 -MED12L +SMYD2 -MRPS14 +PCNX3 -SIAH1 +PHLDA1 -H1-4",
+      "ended": false,
+      "seed": 171037,
+      "prompt_sha256": "4b6471662a4259a9ff15067ae42aff17a86e751f6319cdc60c72352ca6bf7de6",
+      "batch_drugs": [
+        "tapinarof",
+        "flibanserin",
+        "levodopa",
+        "palbociclib",
+        "calcitriol",
+        "dasatinib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "dasatinib",
+      "text": "+TMSB10 -SFTPD +FTH1 -NKAIN3 +PGK1 -ARHGAP20 +SLC66A2 -SEMA4A +RRP1 -KLRC4-KLRK1 +STARD10 -MID1IP1 +VEZF1 -NCOA6 +PRR36 -PON3 +TCEAL8 -ARHGDIA +BCL9L -ATF4 +CIB1 -BHLHE41 +ISYNA1 -COQ9 +SMYD2 -H1-4 +INF2 -SIAH1 +CSNK1G2 -UNC13A +C17ORF100 -ZNF576 +VWA5B2 -TMEM231 +FKBP9 -ABITRAM +NKAIN1 -DUOXA1 +PSTK -TMEM115",
+      "ended": false,
+      "seed": 171037,
+      "prompt_sha256": "cf1c6a3b3cf6dee459c87107f4fde4bfa14bde5dc4388e90887794eaec1524e7",
+      "batch_drugs": [
+        "tapinarof",
+        "flibanserin",
+        "levodopa",
+        "palbociclib",
+        "calcitriol",
+        "dasatinib"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

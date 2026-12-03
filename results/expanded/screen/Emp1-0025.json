@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 25,
+    "prompts_sha256": "377980ae9b592c1397c1396bb083f9993cfb73e3b6b4b0bb3e6a2b85ef325897"
+  },
+  "predictions": [
+    {
+      "drug": "lanreotide acetate",
+      "text": "+TMSB10 -MT2A +RCAN3 -JUN +ENO1 -CXCL2 +ACTB -GPRC5A +FTH1 -NFKBIZ +RPLP2 -LTBP1 +MIF -HEXA +RPS27A -KLRC4-KLRK1 +IFI27 -JUNB +RPS19 -DTX3 +GM2A -GDI1 +MYL6 -MB +RPL35A -LIF +RPL31 -TMEM231 +RPS25 -GPC6 +RPS15A -NKAIN3 +RPL10 -ZNF365 +RPS17 -MMD +RPL17 -COQ9 +RPL36 -AIM2",
+      "ended": false,
+      "seed": 170025,
+      "prompt_sha256": "2e3c9241c0ebdfe62f2b8e27e921badac5c011e69b40ee3545818678b740a23d",
+      "batch_drugs": [
+        "lanreotide acetate",
+        "dexamethasone",
+        "ketorolac tromethamine",
+        "histamine",
+        "ganaxolone",
+        "teriflunomide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "dexamethasone",
+      "text": "+TMSB10 -SFTPA2 +PLEC -CYP4B1 +GPI -SEMA4A +FTH1 -MRPS14 +CLIP2 -ZNF576 +HLA-B -DHRS7B +CGN -IL1A +PFKFB3 -MID1IP1 +PABPC1 -P2RY1 +RPS15A -UNC13A +PFKFB4 -ZNF576 +CRTC1 -MMD +L1CAM -NKAIN3 +SMYD2 -LINS1 +ISYNA1 -GUCY1A2 +IL27RA -KLRK1 +VEZF1 -MED12L +MARCKSL1 -MTMR2 +MYH14 -KLRC4-KLRK1 +TCIRG1 -TMEM231",
+      "ended": false,
+      "seed": 170025,
+      "prompt_sha256": "533f3261129489da85bc4c9edeb52d31a3a515bc3c5c8824edda67a42b36e344",
+      "batch_drugs": [
+        "lanreotide acetate",
+        "dexamethasone",
+        "ketorolac tromethamine",
+        "histamine",
+        "ganaxolone",
+        "teriflunomide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ketorolac tromethamine",
+      "text": "+TMSB10 -MT2A +FN1 -FOSB +FTH1 -PTP4A1 +HLA-B -AKAP13 +KRT18 -JUN +PLEC -SRSF7 +UBC -RTN4 +HLA-A -CRIM1 +IL13RA1 -ETNK1 +ARL6IP5 -RND3 +MDK -ATP6V1D +S100A10 -MMD +CSNK1G2 -PRRC2C +EEF1A2 -LIF +RPLP2 -ZNF704 +HLA-C -USP22 +RPL17 -SCML1 +STARD10 -CTTNBP2NL +SFTPA2 -MAP4K3 +MARCKSL1 -CLINT1",
+      "ended": false,
+      "seed": 170025,
+      "prompt_sha256": "7eaa3cd95a20f62ff9a8f00bc88d4fe2d94f336612e748204892eca61e403b4f",
+      "batch_drugs": [
+        "lanreotide acetate",
+        "dexamethasone",
+        "ketorolac tromethamine",
+        "histamine",
+        "ganaxolone",
+        "teriflunomide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "histamine",
+      "text": "+TMSB10 -SFTPA2 +FTH1 -SFTPA1 +PLEC -SLC34A2 +SOX4 -CYP4B1 +HLA-B -SPOCK1 +PHLDA1 -MT2A +C15ORF39 -TMEM231 +CLIP2 -BHLHE41 +PLBD2 -DHRS7B +ZFYVE1 -SEMA4A +CTDSP2 -DPM2 +RPS15A -SYT9 +STARD10 -KLRC4-KLRK1 +RPL18A -PON3 +ISYNA1 -ZNF346 +VEZF1 -MMD +PRR36 -MTMR2 +IL13RA1 -PHF6 +DPH2 -ZNF12 +S100A1 -COMMD2",
+      "ended": false,
+      "seed": 170025,
+      "prompt_sha256": "af18d80e3ec0ab2e1634433aab61ed7eb8c97f0ce2cadd3bc3f46df946e25efa",
+      "batch_drugs": [
+        "lanreotide acetate",
+        "dexamethasone",
+        "ketorolac tromethamine",
+        "histamine",
+        "ganaxolone",
+        "teriflunomide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ganaxolone",
+      "text": "+TMSB10 -SFTPA2 +FTH1 -MT-CYB +PLEC -MT-ND5 +FN1 -MT-CO3 +EGR1 -ARHGAP20 +PGK1 -MT2A +PHLDA1 -ALCAM +PKM -SEMA4A +CTSD -TMEM231 +HLA-B -BHLHE41 +GPI -DHRS7B +CNIH4 -KLRC4-KLRK1 +MMP13 -COQ9 +HLA-C -UNC13A +AGRN -MMD +PFKFB4 -ZNF576 +VEGFA -KLRK1 +SOX4 -MED12L +PLP2 -PON3 +ISYNA1 -TRIM54",
+      "ended": false,
+      "seed": 170025,
+      "prompt_sha256": "0fa3f8c8df49387bb9862517335476497019d2e40d6e2fe5b163caa1935d56ce",
+      "batch_drugs": [
+        "lanreotide acetate",
+        "dexamethasone",
+        "ketorolac tromethamine",
+        "histamine",
+        "ganaxolone",
+        "teriflunomide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "teriflunomide",
+      "text": "+PLEC -SFTPA2 +TMSB10 -MT-ND3 +MED15 -MT-ATP6 +LENG8 -MT-ND1 +BHLHE40 -MT-CO3 +PSAP -MT-CO2 +PKM -MT-CYB +VEGFA -CD55 +NCOR2 -MT-CO1 +NUMA1 -ZFP36 +P4HB -PNRC1 +COPG1 -RPS24 +ZMIZ1 -FOSB +SF3B1 -RPS25 +HLA-B -NPC2 +LRATD2 -STEAP4 +MINK1 -CYP4B1 +MPRIP -ETNK1 +PTPRF -ATF4 +MYH9 -WASL",
+      "ended": false,
+      "seed": 170025,
+      "prompt_sha256": "c93b41c3ea69a3834ab3b75b8f47bf8453a4a9f10e41596372d50d58b8d21cc9",
+      "batch_drugs": [
+        "lanreotide acetate",
+        "dexamethasone",
+        "ketorolac tromethamine",
+        "histamine",
+        "ganaxolone",
+        "teriflunomide"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

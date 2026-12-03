@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 24,
+    "prompts_sha256": "e4e1b78e7841a79269b6728c1651449b78889571087ecc512268ccea17cb01a0"
+  },
+  "predictions": [
+    {
+      "drug": "orlistat",
+      "text": "+TMSB10 -CXCL2 +FTH1 -SFTPB +HLA-B -SFTPA2 +HLA-A -NPC2 +PLEC -MT-CYB +HDGF -MT-ATP6 +SLC4A2 -MT-CO1 +HLA-C -FTL +MYH9 -MT-CO3 +MYL6 -MT-CO2 +HNRNPA3 -MT-ND1 +LAMC2 -MT-ND2 +LTBP3 -MT-ND3 +HLA-E -MT-ND5 +FLNA -MT-ND4 +PVR -MT-ND4L +PGK1 -CD55 +CHMP4B -FOSB +ABCF3 -MT2A +EHBP1L1 -KLF6",
+      "ended": false,
+      "seed": 170024,
+      "prompt_sha256": "a5291333a3baf0fb32b7bed979618af82b64c2b1e7f68a976c57e68bdde6e3d5",
+      "batch_drugs": [
+        "orlistat",
+        "tapinarof",
+        "lansoprazole",
+        "maraviroc",
+        "cefotetan",
+        "bimatoprost"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tapinarof",
+      "text": "+TMSB10 -SFTPB +PLEC -SFTPA2 +PKM -CXCL2 +AGRN -MT-CYB +FTH1 -ELF3 +HLA-B -MT-ND5 +HLA-A -KLF6 +GPI -MT-ND1 +CEP170B -MT2A +PFKFB4 -MT-CO3 +ISYNA1 -ZNF576 +SLC4A2 -DHRS7B +LENG8 -SEMA4A +KDELR1 -BHLHE41 +RNF187 -TMEM231 +PIAS3 -SURF6 +PLP2 -UNC13A +BCL9L -ZNF576 +VEZF1 -SPRED3 +CTSD -TFPI",
+      "ended": false,
+      "seed": 170024,
+      "prompt_sha256": "a51c7ec13e03df9b2087296c6d1bf30d0c1d07e88ae8e53ba204605c8fca3ae2",
+      "batch_drugs": [
+        "orlistat",
+        "tapinarof",
+        "lansoprazole",
+        "maraviroc",
+        "cefotetan",
+        "bimatoprost"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "lansoprazole",
+      "text": "+FN1 -MT2A +PLEC -RRAD +TMSB10 -TOP1 +HLA-B -MFSD2A +RCAN3 -FOSB +FTH1 -UBXN4 +ACTB -SRSF7 +ACTG1 -NAMPT +RFX1 -RTN4 +TMSB4X -PMP22 +TGFBI -DNM1L +SOX4 -ETNK1 +PPP1R14A -RND3 +EEF1A2 -SCML1 +IFI6 -PRRC2C +INF2 -SPRED3 +IL13RA1 -SURF6 +CGN -SOCS5 +NES -HAS2 +AFAP1 -SPRED3",
+      "ended": false,
+      "seed": 170024,
+      "prompt_sha256": "cfeae29cb4a2422a3ad5d61535474cfbd3816717c6bc57436f860b739588b46e",
+      "batch_drugs": [
+        "orlistat",
+        "tapinarof",
+        "lansoprazole",
+        "maraviroc",
+        "cefotetan",
+        "bimatoprost"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "maraviroc",
+      "text": "+TMSB10 -SFTPA1 +PLEC -ALCAM +PKM -SEMA4A +HLA-B -MT2A +PPARD -DYNLL1 +HLA-A -ARHGAP20 +BCL9L -TMEM231 +PXN -SYT9 +LTBP3 -DHRS7B +SMYD2 -GUCY1A2 +ST6GALNAC5 -BHLHE41 +TCIRG1 -DPM2 +STARD10 -ZNF12 +CD276 -DYRK3 +SLC4A2 -UNC13A +ISYNA1 -ZNF576 +MGRN1 -CYB5RL +DVL3 -WDR17 +IL13RA1 -CFAP210 +CEP170B -SPX",
+      "ended": false,
+      "seed": 170024,
+      "prompt_sha256": "76da93064419c9dddd697057316f90185f74cdb001c4168b9e19a9d0860369ae",
+      "batch_drugs": [
+        "orlistat",
+        "tapinarof",
+        "lansoprazole",
+        "maraviroc",
+        "cefotetan",
+        "bimatoprost"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cefotetan",
+      "text": "+FN1 -PPP1R15A +TMSB10 -MT2A +CAST -FOSB +FTH1 -DSTN +HLA-B -YBX3 +ACTG1 -CXCL2 +PLEC -ATF4 +ZMIZ2 -LINS1 +C15ORF39 -TMEM231 +PRR36 -SEMA4A +RFX1 -ZNF12 +PIK3IP1 -DYNLL1 +PFKFB4 -BHLHE41 +RGS14 -ZNF576 +SMIM26 -ABITRAM +PRR36 -SRSF10 +CLIP2 -RND3 +ISYNA1 -NKAIN3 +STARD10 -SURF6 +SOX4 -DYRK3",
+      "ended": false,
+      "seed": 170024,
+      "prompt_sha256": "83dd38cc9bdba17ea08cb62df313977920328b427e3586db1e172d0e5a65eeba",
+      "batch_drugs": [
+        "orlistat",
+        "tapinarof",
+        "lansoprazole",
+        "maraviroc",
+        "cefotetan",
+        "bimatoprost"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "bimatoprost",
+      "text": "+TMSB10 -SFTPA2 +ALDOA -SFTPB +FTH1 -MT-ND1 +PGK1 -MT-CYB +ATP5F1E -MT-CO3 +MYL6 -MT-ND2 +RPS19 -MT-CO2 +PLEC -MT-CO1 +ACTB -NPC2 +UQCRB -ELF3 +S100A13 -JUND +RPLP0 -AREG +ENO1 -MT-ATP8 +HNRNPH1 -NFKBIZ +EEF1D -CD55 +KRT18 -DHFR +S100A11 -GNG12 +RPS27A -MT-ND4L +ARPC1B -NR4A2 +NDUFC1 -PTP4A1",
+      "ended": false,
+      "seed": 170024,
+      "prompt_sha256": "a464a34636092a01ab6715bc39f00a35bdf29565c1ad42fdd34b743dceef1b41",
+      "batch_drugs": [
+        "orlistat",
+        "tapinarof",
+        "lansoprazole",
+        "maraviroc",
+        "cefotetan",
+        "bimatoprost"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

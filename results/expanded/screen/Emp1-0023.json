@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 23,
+    "prompts_sha256": "7d8c139d43619412a780462fe7b8b3ecbad54abdb010554e8b1696b5ecab2502"
+  },
+  "predictions": [
+    {
+      "drug": "hydrocortisone",
+      "text": "+PLEC -NPC2 +HLA-B -SFTPB +NECTIN4 -SFTPA2 +NIBAN2 -CXCL2 +PSAP -ALCAM +MPRIP -S100A10 +TPCN1 -FOSB +ZMIZ2 -MT2A +SLC2A1 -ATF4 +EPS8L2 -TFPI2 +ITGA3 -HMGCS1 +HGS -RPS24 +TCIRG1 -MT-CO3 +PCNX3 -MT-CO2 +LTBP3 -MT-ND5 +NAB2 -MT-ATP6 +SMTN -RPL14 +S100A16 -MT-CYB +ACTN1 -RPL34 +BRPF3 -PNRC1",
+      "ended": false,
+      "seed": 170023,
+      "prompt_sha256": "e3194e90858a3d8c479e85ce1c88a697a57fb8cbe95fedc9338fa97ed3fd3bd4",
+      "batch_drugs": [
+        "hydrocortisone",
+        "floxuridine",
+        "bicalutamide",
+        "acetylcysteine",
+        "glycopyrrolate",
+        "brompheniramine maleate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "floxuridine",
+      "text": "+TMSB10 -MT2A +IFI27 -FOSB +KRT18 -RND3 +PLEC -RTN4 +ACTG1 -LIF +HLA-B -ZNF365 +FTH1 -NKAIN3 +IFITM3 -NRG1 +ACTB -SYT9 +ISG15 -PCDHGA8 +C15ORF48 -ZNF576 +WFDC2 -CCNT1 +TPM4 -CETN2 +HLA-A -ZNF365 +IFI6 -C9 +RPS17 -SURF6 +IFITM1 -SPX +EPS8L2 -ITGA10 +OCIAD2 -GUCY1A2 +CSTB -MAP9",
+      "ended": false,
+      "seed": 170023,
+      "prompt_sha256": "fbf1f88b4f49479a2be7747f5fd24da9b5ac176f5ab9d26e86806e58e8e9fd03",
+      "batch_drugs": [
+        "hydrocortisone",
+        "floxuridine",
+        "bicalutamide",
+        "acetylcysteine",
+        "glycopyrrolate",
+        "brompheniramine maleate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "bicalutamide",
+      "text": "+TMSB10 -SFTPA1 +PGK1 -ARHGAP20 +PLEC -KLRC4-KLRK1 +DDX42 -MMD +EEF1A2 -ZNF576 +PKM -SOX12 +COX20 -DHRS7B +LSR -SEMA4A +C15ORF39 -COMMD2 +ISYNA1 -TMEM231 +PPP1CA -LINS1 +NKAIN1 -KBTBD6 +PRR36 -TRIM54 +RPS15A -KLRK1 +TCEAL8 -DPM2 +TES -ARHGDIA +MED15 -UNC13A +PFKFB4 -DYRK3 +SEC61G -FZD7 +RPL18A -SIAH1",
+      "ended": false,
+      "seed": 170023,
+      "prompt_sha256": "2829e672d683f6193ae59d8cb661424fe9c87061348580cfb07fae7dadef50e0",
+      "batch_drugs": [
+        "hydrocortisone",
+        "floxuridine",
+        "bicalutamide",
+        "acetylcysteine",
+        "glycopyrrolate",
+        "brompheniramine maleate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "acetylcysteine",
+      "text": "+FN1 -MT2A +FTH1 -ELF3 +TMSB10 -CXCL2 +HLA-B -FOSB +PLEC -TFPI +C15ORF39 -TOP1 +ACTB -YBX3 +EEF1A2 -RTN4 +PKM -SDC4 +ACTG1 -EPS8 +KRT18 -SEMA4A +BEST1 -ALCAM +HMGA1 -ATF4 +CEP170B -BHLHE41 +S100A1 -TMEM231 +DPH2 -KLRC4-KLRK1 +TCIRG1 -SENP3 +LSR -MED12L +GM2A -PCDHGA8 +PXN -ZNF576",
+      "ended": false,
+      "seed": 170023,
+      "prompt_sha256": "a09189a8f950b9c8c9791d011774b201067922d3f554bdf82767a6451b75875d",
+      "batch_drugs": [
+        "hydrocortisone",
+        "floxuridine",
+        "bicalutamide",
+        "acetylcysteine",
+        "glycopyrrolate",
+        "brompheniramine maleate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "glycopyrrolate",
+      "text": "+TMSB10 -MT2A +ACTB -PSAP +SFTPA2 -PPP1R15A +ELF3 -TFPI +PLEC -PTP4A1 +SOX4 -SPRING1 +FTH1 -CSNK1A1 +PHLDA1 -MT-CYB +ACTG1 -CXCL2 +C15ORF39 -JUNB +PABPC1 -ETNK1 +PGK1 -YBX3 +RPL35A -DOCK3 +RPLP2 -SUCO +KDELR1 -MT-CO1 +HDGF -ERGIC2 +EEF1A2 -MT-ND5 +MYL6 -NKAIN3 +RPS15A -ARHGEF12 +RPS27A -MT-CO2",
+      "ended": false,
+      "seed": 170023,
+      "prompt_sha256": "f31644215013f246f3e3cb40c7f4aad440424ed945a99247296897ffa1299194",
+      "batch_drugs": [
+        "hydrocortisone",
+        "floxuridine",
+        "bicalutamide",
+        "acetylcysteine",
+        "glycopyrrolate",
+        "brompheniramine maleate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "brompheniramine maleate",
+      "text": "+FN1 -MT2A +TMSB10 -FOSB +PLEC -NFKB1 +FTH1 -TOR1AIP2 +C15ORF39 -PPP1R15A +DVL3 -ETNK1 +BCL9L -SEMA4A +INF2 -MTMR2 +RRP1 -DHRS7B +CLIP2 -MMD +SLC4A2 -BHLHE41 +ZMIZ2 -TMEM231 +NKAIN1 -KLRC4-KLRK1 +LSR -ZNF704 +PRR36 -ZNF576 +GAS6 -MED12L +TCIRG1 -ZNF268 +CTSD -MORN2 +CAPN15 -AIM2 +VEGFA -COQ9",
+      "ended": false,
+      "seed": 170023,
+      "prompt_sha256": "174e76a4539db55a78926d77c620f1900069afab8b08d9aa242f7e4d23c225cb",
+      "batch_drugs": [
+        "hydrocortisone",
+        "floxuridine",
+        "bicalutamide",
+        "acetylcysteine",
+        "glycopyrrolate",
+        "brompheniramine maleate"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 44,
+    "prompts_sha256": "12ae1f986653aba637d2e93f577cbbc3194c7b9ae28211593ea7bb7f165b20a2"
+  },
+  "predictions": [
+    {
+      "drug": "oxybutynin",
+      "text": "+TMSB10 -SFTPA2 +FTH1 -CYP4B1 +UBC -SEMA4A +RPS27A -MT2A +PLEC -ATF4 +RPS17 -ARHGAP20 +ISYNA1 -PON3 +RPS15A -KLRC4-KLRK1 +RPL36 -MTMR2 +RPL23A -TMEM231 +RPLP2 -MMD +TMEM258 -AIM2 +RPL31 -ZNF704 +RPL13A -UNC13A +EEF1A1 -MORN2 +RPL18A -ZNF576 +RPL37 -ARHGDIA +RPL9 -H1-4 +RPL35A -TAF10 +FTL -KLRK1",
+      "ended": false,
+      "seed": 172044,
+      "prompt_sha256": "3e7840c296619942b92c3369dade851ac8a923ed63af05389ea4decacd77fee4",
+      "batch_drugs": [
+        "oxybutynin",
+        "fluorescein",
+        "selumetinib",
+        "fulvestrant",
+        "budesonide",
+        "tretinoin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "fluorescein",
+      "text": "+PLEC -MT2A +C15ORF39 -RTN4 +CDH1 -GUCY1A2 +TMSB10 -SEMA4A +FTH1 -ZNF12 +ACTG1 -TMEM231 +CEP170B -DHRS7B +RASA4 -AIM2 +ANKRD11 -ZNF576 +RAPGEF1 -FZD7 +VGLL3 -MED12L +PRKCZ -KLRC4-KLRK1 +TMEM30B -ABITRAM +KDELR1 -CDKN2AIPNL +RPS15A -TRIM6 +CEP170B -MFSD5 +ISYNA1 -MMD +CD276 -COMMD2 +PIAS3 -BHLHE41 +LSR -MRPS14",
+      "ended": false,
+      "seed": 172044,
+      "prompt_sha256": "72d4d903278a6c68de53f734c74da8ab4def0a0f7138473d0a13f221a7d27d5c",
+      "batch_drugs": [
+        "oxybutynin",
+        "fluorescein",
+        "selumetinib",
+        "fulvestrant",
+        "budesonide",
+        "tretinoin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "selumetinib",
+      "text": "+TMSB10 -CXCL2 +FTH1 -MT-ND5 +PLEC -MT-CYB +FN1 -MT2A +ACTG1 -FOSB +ACTB -TFPI +EEF1A2 -NFKBIZ +RFX1 -ASPH +HLA-B -TOP1 +PGK1 -ALCAM +SOX4 -LIF +TGFBI -FAM107B +TPM4 -EZR +PHLDA1 -ETNK1 +C15ORF39 -RTN4 +COL1A1 -SRSF7 +PRKCZ -CRIM1 +CDC42EP1 -CCDC88A +CEP170B -MTMR2 +BCL9L -ZNF704",
+      "ended": false,
+      "seed": 172044,
+      "prompt_sha256": "a42252c4b8dcc8b433150bd3e439fea01562a61b0aa452347b3cba33109124dd",
+      "batch_drugs": [
+        "oxybutynin",
+        "fluorescein",
+        "selumetinib",
+        "fulvestrant",
+        "budesonide",
+        "tretinoin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "fulvestrant",
+      "text": "+TMSB10 -CXCL2 +HMGA1 -MT-ND5 +PHLDA1 -MT-CYB +PKM -NFKBIZ +ACTG1 -TFPI +EGR1 -NKAIN3 +PXN -DHRS7B +PLEC -TMEM231 +PLP2 -BHLHE41 +LSR -COQ9 +TCIRG1 -ZNF576 +KDELR1 -KLRC4-KLRK1 +PPARD -DYRK3 +DRAP1 -KLRK1 +CSNK1D -ZNF365 +BCL9L -SEMA4A +GPI -ARHGAP20 +INF2 -SYT9 +SLC4A2 -HDAC9 +C15ORF39 -GINS3",
+      "ended": false,
+      "seed": 172044,
+      "prompt_sha256": "106e145565f733ddccd80bc3c55edec97c9e60e83eaf9ca0683f9c8ca5479692",
+      "batch_drugs": [
+        "oxybutynin",
+        "fluorescein",
+        "selumetinib",
+        "fulvestrant",
+        "budesonide",
+        "tretinoin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "budesonide",
+      "text": "+EWSR1 -NPC2 +PRRC2A -MT2A +MLEC -ATF4 +TMEM63B -ZNF576 +LRPPRC -COMMD2 +GLRX2 -POLD4 +SOX13 -CDKN2AIPNL +HYOU1 -KRIT1 +RNF187 -TMEM116 +CAPN1 -PTER +CUL9 -ITGBL1 +SH3GLB1 -TFPI2 +TOP3B -BDNF +SMYD2 -ZNF576 +MPI -MORN2 +ELP2 -IL1A +AKIRIN2 -PMFBP1 +PEPD -KLRC4 +PITPNA -POLD4 +NTAQ1 -SEMA4A",
+      "ended": false,
+      "seed": 172044,
+      "prompt_sha256": "9db9d29a76a5b9c5d45115c3368f4c401f4729faf4660d51141aac4179f0848f",
+      "batch_drugs": [
+        "oxybutynin",
+        "fluorescein",
+        "selumetinib",
+        "fulvestrant",
+        "budesonide",
+        "tretinoin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tretinoin",
+      "text": "+PLEC -SFTPA1 +TMSB10 -SFTPA2 +HLA-B -SFTPB +PFKFB4 -CXCL2 +SLC2A1 -MT-CYB +PGK1 -STEAP4 +PFKFB4 -MT-ND5 +VEGFA -ALCAM +MED15 -MT-CO3 +GPI -MT-ND4L +PSAP -SDC4 +HLA-A -MT-ATP6 +PKM -NPC2 +FTH1 -SEMA4A +PLEC -MT-CO2 +FLNC -ARHGAP20 +ITGA3 -MT-ND1 +AGRN -ATF4 +TRIP10 -CXCL1 +NBEAL2 -RBM25",
+      "ended": false,
+      "seed": 172044,
+      "prompt_sha256": "8596fa83cd2383034aea9f340dbddb4ed74ad87d6b412c9bafb9e027c7106330",
+      "batch_drugs": [
+        "oxybutynin",
+        "fluorescein",
+        "selumetinib",
+        "fulvestrant",
+        "budesonide",
+        "tretinoin"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

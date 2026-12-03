@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 35,
+    "prompts_sha256": "0d937b9f2f9de58945efdcf580e765204669b17a1ec2059fee2a12a3b1816304"
+  },
+  "predictions": [
+    {
+      "drug": "pimecrolimus",
+      "text": "+PLEC -CXCL2 +TMSB10 -SFTPA2 +PPARD -SFTPA1 +FN1 -CYP4B1 +SOX4 -MB +PKM -DHRS7B +SLC4A2 -TMEM231 +FTH1 -CDKN2AIPNL +VEGFA -ATF4 +EEF1A2 -SEMA4A +PFKFB4 -TAF10 +PGK1 -ZNF576 +S100A1 -SURF6 +RRP1 -IL1A +CLIP2 -ARHGAP20 +NKAIN1 -BHLHE41 +ISYNA1 -IL6 +CAPN15 -UNC13A +CLCN7 -PIP4P1 +GTPBP2 -KLRC4-KLRK1",
+      "ended": false,
+      "seed": 172035,
+      "prompt_sha256": "7e188d9be2f8e65d9a6b0030d217504f3ab950eb568244c982894c6d84fe9fc5",
+      "batch_drugs": [
+        "pimecrolimus",
+        "cenobamate",
+        "aspirin",
+        "riociguat",
+        "phenylephrine hydrochloride",
+        "ifosfamide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cenobamate",
+      "text": "+TMSB10 -ZNF576 +PKM -KLRC4-KLRK1 +PLEC -TMEM231 +FTH1 -BHLHE41 +PGK1 -KLRK1 +PHLDA1 -SEMA4A +VEZF1 -ARHGAP20 +RASA4 -PYGO2 +PRR36 -COMMD2 +BCL9L -UNC13A +MED15 -KRIT1 +PABPC1 -DHRS7B +DVL3 -ABITRAM +DPH2 -KBTBD6 +PXN -TMEM231 +NKAIN1 -ZNF576 +CEP170B -ZNF816 +FN3K -PTER +STARD10 -DYRK3 +SOX13 -ARHGDIA",
+      "ended": false,
+      "seed": 172035,
+      "prompt_sha256": "89c79f6a07ad9628679128c543bdd10dd470f640f5d063706e581b563d2ae907",
+      "batch_drugs": [
+        "pimecrolimus",
+        "cenobamate",
+        "aspirin",
+        "riociguat",
+        "phenylephrine hydrochloride",
+        "ifosfamide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "aspirin",
+      "text": "+FTH1 -SFTPA2 +TMSB10 -ELF3 +FN1 -SDC4 +PLEC -CYP4B1 +EEF1A2 -SEMA4A +PSD3 -ARHGAP20 +PSAP -TMEM231 +PRR36 -KLRC4-KLRK1 +CAST -ATF4 +TCEAL8 -ZNF576 +CTSD -DYRK3 +PKM -ZNF704 +AGRN -BHLHE41 +ZMIZ2 -COMMD2 +C15ORF39 -ABITRAM +SYVN1 -MED12L +TCIRG1 -KBTBD6 +TIMP1 -KLRK1 +PXN -TMEM231 +ISYNA1 -MTMR2",
+      "ended": false,
+      "seed": 172035,
+      "prompt_sha256": "17774ecb87fbf51700c3c0f5f9d63e6ab5773f16c5dadab655303444d4ca3b79",
+      "batch_drugs": [
+        "pimecrolimus",
+        "cenobamate",
+        "aspirin",
+        "riociguat",
+        "phenylephrine hydrochloride",
+        "ifosfamide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "riociguat",
+      "text": "+TMSB10 -CXCL2 +FN1 -CYP4B1 +SOX4 -MT2A +FTH1 -CCN1 +PLEC -PON3 +ACTG1 -BHLHE41 +HLA-B -SEMA4A +VEGFA -DYRK3 +CLIP2 -DYNLL1 +PHLDA1 -FIGN +SLC4A2 -DHRS7B +C15ORF39 -SRSF10 +PRR36 -ATF4 +S100A1 -SYT9 +EEF1A2 -MMD +KDELR1 -ZNF576 +LITAF -NKAIN3 +PFKFB4 -SURF6 +ZFYVE1 -KLRC4 +ISYNA1 -MAP9",
+      "ended": false,
+      "seed": 172035,
+      "prompt_sha256": "cea9fba537f9b48d1be085064eb6f598fe79ac77aa7b0b585c9cbd24503b8efc",
+      "batch_drugs": [
+        "pimecrolimus",
+        "cenobamate",
+        "aspirin",
+        "riociguat",
+        "phenylephrine hydrochloride",
+        "ifosfamide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "phenylephrine hydrochloride",
+      "text": "+TMSB10 -RRAD +RPL35A -FOSB +CCDC63 -ASPH +RPS27A -EZR +RPL17 -TOP1 +RPL31 -ABL2 +UBA52 -SLC36A4 +FTH1 -CRIM1 +RPS15A -DOCK3 +RPL37 -TLE4 +RPL36A -MYEF2 +RPS17 -ARHGDIA +RPS21 -MYO5A +RPLP2 -MAP4K3 +RPL27 -NKAIN3 +RPS25 -PRRC2C +RPL34 -UBL3 +RPS23 -PPFIBP1 +RPL36 -ZNF704 +RPL9 -HAS2",
+      "ended": false,
+      "seed": 172035,
+      "prompt_sha256": "cfb485fd11f9e208ecad0e8a5e490898d390d3486c10c3de1a9f1f5e0a81741f",
+      "batch_drugs": [
+        "pimecrolimus",
+        "cenobamate",
+        "aspirin",
+        "riociguat",
+        "phenylephrine hydrochloride",
+        "ifosfamide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ifosfamide",
+      "text": "+PLEC -NPC2 +KLC1 -CXCL2 +NBEAL2 -CYP4B1 +SOX13 -MT2A +UBE2G2 -SDC4 +MAP2K2 -TFPI +NCOR2 -GUCY1A2 +CEP170B -S100A10 +INTS3 -YBX3 +PRRC2A -ATF4 +CEP170B -ROMO1 +SBF1 -DYNLL1 +HMG20B -JUNB +EPN1 -MT-CO3 +PPP1R12C -MT-ND3 +SOX13 -MT-CYB +C15ORF39 -TFPI2 +MIDEAS -PON3 +MADD -TPSB2 +MTA1 -NPM1",
+      "ended": false,
+      "seed": 172035,
+      "prompt_sha256": "84630ed27d883a4e2e1df7ab91daf842be18b8620de92308c9a66fa2ec6cd48c",
+      "batch_drugs": [
+        "pimecrolimus",
+        "cenobamate",
+        "aspirin",
+        "riociguat",
+        "phenylephrine hydrochloride",
+        "ifosfamide"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

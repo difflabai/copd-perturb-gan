@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 47,
+    "prompts_sha256": "cd6b8cf3f9a8ed7b66bbe295f0aebfa6ee295bbe9f9a249935cbe53f27c0e003"
+  },
+  "predictions": [
+    {
+      "drug": "exemestane",
+      "text": "+MT-ND4 -NPC2 +MT-CO1 -PPP1R15A +MT-ND1 -FOSB +TMSB10 -ASPH +PKM -MTUS1 +FTL -SMARCA5 +MT-CO2 -ALCAM +MYADM -CYB5A +MT-ATP6 -TOR1AIP2 +ACTG1 -GOLGB1 +PHLDA1 -SEMA4A +FTH1 -DYRK3 +MT-ATP8 -RNF6 +MT-ND4L -GTF2F1 +TGFBI -CXCL2 +HMGA1 -PTER +CSNK1D -PIP5K1B +PRRC2A -LIN7C +PLP2 -TDRKH +KDELR1 -MRM3",
+      "ended": false,
+      "seed": 171047,
+      "prompt_sha256": "8ed39a0bdcde204f5ba246bc9c860a1658bc3281581f3eeed2217563b646dbfa",
+      "batch_drugs": [
+        "exemestane",
+        "cefdinir",
+        "etonogestrel",
+        "cefotetan",
+        "larotrectinib",
+        "adapalene"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cefdinir",
+      "text": "+TMSB10 -SFTPB +FTH1 -SFTPA2 +PLEC -NPC2 +GPI -MT-CYB +PKM -MT-CO3 +VEGFA -MT-ND5 +ALDOA -ALCAM +PFKFB4 -MT2A +AGRN -MT-CO2 +MED15 -MT-ATP6 +LTBP3 -SEMA4A +TCIRG1 -MT-ND3 +C15ORF39 -CXCL2 +PRR36 -ARHGAP20 +ISYNA1 -MT-ND1 +BAZ2A -MT-ND4L +PRRC2A -ZNF576 +CD276 -KLRC4 +NCSTN -TMEM231 +PLP2 -SURF6",
+      "ended": false,
+      "seed": 171047,
+      "prompt_sha256": "800645764ea0be0a64e6342bb0376f6a95a4b2e17ae872089ea5d7f3c4d19a2c",
+      "batch_drugs": [
+        "exemestane",
+        "cefdinir",
+        "etonogestrel",
+        "cefotetan",
+        "larotrectinib",
+        "adapalene"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "etonogestrel",
+      "text": "+TMSB10 -JUN +FTH1 -EZR +FTL -MT2A +FN1 -AKAP13 +ACTB -FOSB +ACTG1 -KLF6 +APOA2 -PPP1R15A +ORM1 -RRAD +CAST -SRSF7 +KDELR1 -ASPH +CSTB -YBX3 +PXN -ALCAM +SEC61G -JUNB +PGK1 -TOR1AIP2 +CNIH4 -ELF3 +PKM -SEMA4A +CD151 -GOLGB1 +RPL36A -NFKBIZ +SMIM26 -RND3 +ATP5MC2 -ATP6V1D",
+      "ended": false,
+      "seed": 171047,
+      "prompt_sha256": "e31fb5e74c6de7805526773aa4c9ab8a0e6436223f56cec5e432a43eb75061ea",
+      "batch_drugs": [
+        "exemestane",
+        "cefdinir",
+        "etonogestrel",
+        "cefotetan",
+        "larotrectinib",
+        "adapalene"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cefotetan",
+      "text": "+FTH1 -MT2A +PLEC -FOSB +RFX1 -PPP1R15A +PSAP -NPC2 +ZMIZ2 -CCN1 +PFKFB4 -CYP4B1 +PRR36 -TMEM231 +C15ORF39 -DYRK3 +CLIP2 -SEMA4A +C1ORF226 -MTMR2 +DPH2 -RND3 +BCL9L -GUCY1A2 +TCIRG1 -ARHGAP20 +BAZ2A -MMD +ISYNA1 -ATF4 +PHLDA1 -LINS1 +ITPA -IL1A +STARD10 -ZNF576 +KDELR1 -UNC13A +LITAF -DHRS7B",
+      "ended": false,
+      "seed": 171047,
+      "prompt_sha256": "5b014aee3aea731ef0541df708d9dce4f503037b5981752cad7db9ecf5b6bec3",
+      "batch_drugs": [
+        "exemestane",
+        "cefdinir",
+        "etonogestrel",
+        "cefotetan",
+        "larotrectinib",
+        "adapalene"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "larotrectinib",
+      "text": "+TMSB10 -MT2A +FN1 -FOSB +FTH1 -ETNK1 +PLEC -HEXA +GPI -ZNF576 +SOX4 -CCNT1 +SLC4A2 -TMEM231 +PFKFB4 -MORN2 +EEF1A2 -DHRS7B +OCIAD2 -DYRK3 +CLIP2 -BHLHE41 +ISYNA1 -MMD +PRR36 -UNC13A +RPS15A -SEMA4A +RPS25 -KLRK1 +KDELR1 -SURF6 +RPL36A -ZNF365 +SPDEF -SPX +INF2 -KLRC4-KLRK1 +PLPP2 -NKAIN3",
+      "ended": false,
+      "seed": 171047,
+      "prompt_sha256": "6f5e3cc7b907efcd5aa8ea456eb25e83d08559e667c79a723f1bd0f061622b64",
+      "batch_drugs": [
+        "exemestane",
+        "cefdinir",
+        "etonogestrel",
+        "cefotetan",
+        "larotrectinib",
+        "adapalene"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "adapalene",
+      "text": "+PFKFB4 -MT2A +TMSB10 -CXCL2 +HSPB1 -ALCAM +PLEC -CRIM1 +UBC -SPX +ACTB -ZNF576 +ZMIZ2 -MED12L +FTH1 -SYT9 +OSBPL2 -MTMR2 +PKM -ZNF365 +GPI -TMEM231 +RPS15A -GUCY1A2 +RPS27A -MMD +EEF1A2 -SEMA4A +CTSA -PCDHGA8 +PRR36 -SURF6 +KDELR1 -DOCK10 +SPDEF -DHRS7B +PIAS3 -KLRC4-KLRK1 +ISYNA1 -ZNF576",
+      "ended": false,
+      "seed": 171047,
+      "prompt_sha256": "87325140d9fba91ce7d07e6f4135baf4cdf0019f806d7c88449b42fe6e9e21a3",
+      "batch_drugs": [
+        "exemestane",
+        "cefdinir",
+        "etonogestrel",
+        "cefotetan",
+        "larotrectinib",
+        "adapalene"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 17,
+    "prompts_sha256": "3ea10ace6c15e0e3f052030248ea008ab08c8cd7e7f3d6d9fae1d43aa5722188"
+  },
+  "predictions": [
+    {
+      "drug": "misoprostol",
+      "text": "+TMSB10 -SFTPB +ALDOA -SFTPA2 +PGK1 -SFTPA1 +HSPA8 -SFTPC +PFKFB3 -MT-CO3 +ENO1 -MT-CYB +CCNB1 -MT-ND1 +PKM -MT-CO1 +MYH9 -MT-CO2 +AHNAK -MT-ND4L +DSP -MT-ATP6 +MYL6 -MT-ND2 +HNRNPH1 -SLC34A2 +HNRNPU -AREG +HSP90AB1 -FOSB +INCENP -ZFP36 +PPIA -JUND +HMGB2 -ELF3 +CTNNB1 -CD55 +EEF1A1 -PNRC1",
+      "ended": false,
+      "seed": 172017,
+      "prompt_sha256": "5ebbcead587621c7d31d614570d62ab7ffa1dfbacbf6239a05e3ecc593f98a55",
+      "batch_drugs": [
+        "misoprostol",
+        "lusutrombopag",
+        "valrubicin",
+        "capsaicin",
+        "octinoxate",
+        "rivaroxaban"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "lusutrombopag",
+      "text": "+PLEC -MT-CO3 +CDH1 -ZNF576 +PPARD -ARHGAP20 +CLIP2 -DHRS7B +VEZF1 -MT-ND4L +BCL9L -CDKN2AIPNL +TMSB10 -MMD +INF2 -BHLHE41 +PLEC -ATF4 +CEP170B -SURF6 +MYH14 -COMMD2 +RNF187 -KLRC4-KLRK1 +MED15 -MORN2 +DVL3 -UNC13A +LTBP3 -KLRC4 +ISYNA1 -MED12L +CTDSP2 -TFPI +MINK1 -TMEM231 +VEGFA -LINS1 +EPN1 -SEMA4A",
+      "ended": false,
+      "seed": 172017,
+      "prompt_sha256": "9f2c66d9cfef635b3c539f2f547af3dafe58468d4e3dd2dacb983c78180205d3",
+      "batch_drugs": [
+        "misoprostol",
+        "lusutrombopag",
+        "valrubicin",
+        "capsaicin",
+        "octinoxate",
+        "rivaroxaban"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "valrubicin",
+      "text": "+TMSB10 -NPC2 +FTH1 -STEAP4 +LENG8 -CYB5A +PKM -MT2A +ACTG1 -TFPI +ALDOA -YBX3 +GPI -ALCAM +PHLDA1 -ITGBL1 +PLEC -DYRK3 +CSNK1D -BHLHE41 +BAZ2A -KLRC4-KLRK1 +TCIRG1 -ARHGAP20 +PXN -GUCY1A2 +HMGA1 -ZNF576 +KDELR1 -SEMA4A +PRRC2A -DHRS7B +SLC2A1 -MMD +CTSA -ZNF19 +GATAD2B -TMEM231 +PFKFB4 -KLRC4",
+      "ended": false,
+      "seed": 172017,
+      "prompt_sha256": "975ac0a7e0fea6c135c153831c88db26dde67a1789a797ead043c696271824a3",
+      "batch_drugs": [
+        "misoprostol",
+        "lusutrombopag",
+        "valrubicin",
+        "capsaicin",
+        "octinoxate",
+        "rivaroxaban"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "capsaicin",
+      "text": "+PLEC -MT-ND5 +ZMIZ2 -MT-CYB +CEP170B -MT-ND4 +INF2 -MT-CO3 +CLIP2 -ATF4 +HLA-B -NPC2 +PPARD -MORN2 +PVR -NR4A2 +NBEAL2 -SURF6 +DRAP1 -KLRC4 +SLC4A2 -ZNF576 +GLUL -HIGD2A +FLII -KLRK1 +LEMD1 -MT-ND4L +SCUBE3 -RPL41 +KLHDC8A -H1-10 +ZGPAT -NPM1 +SYVN1 -YBX3 +ST6GALNAC5 -DNAJC3 +CSNK1G2 -ASPH",
+      "ended": false,
+      "seed": 172017,
+      "prompt_sha256": "0ccec6196e5d2deb9e524985ac55e8e9c95a2207eedf1aa486f6c509fa2a51ad",
+      "batch_drugs": [
+        "misoprostol",
+        "lusutrombopag",
+        "valrubicin",
+        "capsaicin",
+        "octinoxate",
+        "rivaroxaban"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "octinoxate",
+      "text": "+TMSB10 -MT-CYB +PLEC -MT-ND5 +FTH1 -CXCL2 +SOX4 -FOSB +PHLDA1 -MT2A +PPARD -TFPI +PFKFB4 -RTN4 +SLC4A2 -PRRC2C +PRKCZ -MFSD2A +DRAP1 -MIDN +CSF2RA -MT-ND1 +ITPA -MMD +ISYNA1 -NRBF2 +KDELR1 -ZNF704 +TCEAL8 -MTMR2 +HPCAL4 -NKAIN3 +PLIN3 -TMEM231 +RNF187 -DHRS7B +DVL3 -SPX +NKAIN1 -PAK3",
+      "ended": false,
+      "seed": 172017,
+      "prompt_sha256": "4e94014165f72e70a5451934476945a0c91e8298ac999369c2e16d1404581b0d",
+      "batch_drugs": [
+        "misoprostol",
+        "lusutrombopag",
+        "valrubicin",
+        "capsaicin",
+        "octinoxate",
+        "rivaroxaban"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "rivaroxaban",
+      "text": "+PKM -MT2A +FTH1 -FOSB +PGK1 -AHCYL1 +TMSB10 -SAR1A +ACTG1 -PRRC2C +P4HA1 -MMD +TGFBI -TMEM231 +HLA-A -DNM1L +MIF -MIA2 +HLA-B -ARHGDIA +ACTB -DYRK3 +CAST -SYT9 +GPI -SPRED3 +PLEC -ZNF365 +GPX4 -ZNF576 +SFXN1 -PCDHGA8 +SMYD2 -SPX +HLA-C -KLRC4 +KXD1 -KLRC4-KLRK1 +RETREG3 -MED12L",
+      "ended": false,
+      "seed": 172017,
+      "prompt_sha256": "bf3ed84fcd9e0824d36ad808557aa518cc3dfbf21f546da4f12947cedfd95b89",
+      "batch_drugs": [
+        "misoprostol",
+        "lusutrombopag",
+        "valrubicin",
+        "capsaicin",
+        "octinoxate",
+        "rivaroxaban"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

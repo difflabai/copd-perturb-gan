@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 3,
+    "prompts_sha256": "b16a35ea493ce26949e602550996ac2a963041bc2a4efc37852c9d9f47826cb1"
+  },
+  "predictions": [
+    {
+      "drug": "diflorasone diacetate",
+      "text": "+FTH1 -MT-CYB +TMSB10 -MT2A +ACTB -FOSB +PLEC -RRAD +ACTG1 -JUNB +PKM -RTN4 +KRT18 -TOR1AIP2 +STIP1 -ASPH +FTL -CXCL2 +AREG -PPP2CB +GPX4 -ANKRD50 +PGK1 -FAM107B +KDELR1 -MT-ND5 +IFITM1 -MTMR2 +CTSA -ZNF704 +PHLDA1 -SPX +INF2 -BHLHE41 +CEP170B -AIM2 +CAST -NRBF2 +PXN -DHRS7B",
+      "ended": false,
+      "seed": 171003,
+      "prompt_sha256": "b1181a15a1261c3f1f67454d8a0bd5a2bb33f1208031609101a4375cc8521b91",
+      "batch_drugs": [
+        "diflorasone diacetate",
+        "norgestrel",
+        "simvastatin",
+        "revefenacin",
+        "misoprostol",
+        "asenapine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "norgestrel",
+      "text": "+TMSB10 -JUN +PLEC -CXCL2 +FTH1 -KLF6 +PYGB -MT2A +PVR -FOSB +LPP -C4BPA +TMEM30B -SDC4 +COL1A1 -NFKBIZ +NFATC4 -PPP1R15A +SFTPA2 -RRAD +PRKCZ -IFI27 +KIFC3 -RTN4 +NDST1 -EZR +IGSF8 -RND3 +PRR36 -JUNB +CAPN15 -PCBP1 +TSPAN8 -PTP4A1 +C1ORF226 -YBX3 +SLC4A2 -ALCAM +OPLAH -ROMO1",
+      "ended": false,
+      "seed": 171003,
+      "prompt_sha256": "6095564c644169d29fced6ca320127e5ff7f36acc269fde275a380c7dfd74b80",
+      "batch_drugs": [
+        "diflorasone diacetate",
+        "norgestrel",
+        "simvastatin",
+        "revefenacin",
+        "misoprostol",
+        "asenapine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "simvastatin",
+      "text": "+TMSB10 -MT-CYB +PLEC -MT-ND5 +PHLDA1 -MT2A +PGK1 -MT-ND4 +SLC4A2 -SDC4 +SEMA3B -IFI27 +RPL17 -ALCAM +CSF2RA -SMIM14 +BAZ2A -ATF4 +PFKFB4 -PON3 +ISYNA1 -SEMA4A +EWSR1 -ARHGAP20 +MKRN1 -KLRC4-KLRK1 +VEZF1 -MT-CO3 +CTDSP2 -AIM2 +DVL3 -SURF6 +TCIRG1 -MTMR2 +FN3K -FZD7 +NTAQ1 -ZNF576 +RRP1 -MMD",
+      "ended": false,
+      "seed": 171003,
+      "prompt_sha256": "3d01a167980e7746491a26db1301591d1f31b9ffad5ea63a07b293bae055f2e0",
+      "batch_drugs": [
+        "diflorasone diacetate",
+        "norgestrel",
+        "simvastatin",
+        "revefenacin",
+        "misoprostol",
+        "asenapine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "revefenacin",
+      "text": "+PYCR1 -CYB5A +FN1 -CXCL2 +RCAN3 -SDC4 +TMSB10 -PPP1R15A +ARPC1A -SEMA4A +FTH1 -BHLHE41 +ACTG1 -ARHGDIA +PTTG1IP -MB +PXN -LINS1 +PLEC -SYT9 +CNIH4 -TMEM231 +CAST -KLRC4-KLRK1 +C15ORF39 -DPM2 +LITAF -ZNF576 +LSR -SPX +DNAJC5 -COMMD2 +CIB1 -DHRS7B +PGK1 -DYRK3 +PKM -ABITRAM +BEST1 -FZD7",
+      "ended": false,
+      "seed": 171003,
+      "prompt_sha256": "82a6e80c85f42415330d13d93fd0cfe1392fa438b67db2e65bd9f0c1a494a4f6",
+      "batch_drugs": [
+        "diflorasone diacetate",
+        "norgestrel",
+        "simvastatin",
+        "revefenacin",
+        "misoprostol",
+        "asenapine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "misoprostol",
+      "text": "+TMSB10 -SFTPB +ALDOA -SFTPA2 +PGK1 -MT-ND1 +HNRNPH1 -MT-CYB +RPS19 -MT-CO3 +RPL36A -MT-CO1 +HSPA8 -NPC2 +IK -MT-ND2 +RPS27A -SLC34A2 +RPL37 -MT-CO2 +DSP -MT-ATP6 +EEF1D -NFKBIA +ATP5F1E -JUND +UQCRB -KRT7 +RPS3 -ZFP36 +RPL31 -AREG +RPS17 -C4BPA +RPL4 -H1-0 +RPL14 -DHFR +RPLP2 -DPP4",
+      "ended": false,
+      "seed": 171003,
+      "prompt_sha256": "3522b2114ed5a76ccd385dd4d54e6e72ee6905a2bd23190c4b288f82ab2c8f14",
+      "batch_drugs": [
+        "diflorasone diacetate",
+        "norgestrel",
+        "simvastatin",
+        "revefenacin",
+        "misoprostol",
+        "asenapine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "asenapine",
+      "text": "+PLEC -NPC2 +C15ORF39 -ARHGAP20 +CPD -SEMA4A +VEZF1 -KLRC4-KLRK1 +ATF6B -PON3 +RRP1 -DHRS7B +PRR36 -ATF4 +STARD10 -ARHGDIA +PRRC2A -ZNF576 +CLIP2 -MRPS14 +EPN1 -FZD7 +ISYNA1 -PIP4P1 +BCL9L -BHLHE41 +CTDSP2 -TMEM231 +CEP170B -SPX +HPCAL4 -TRIM54 +C17ORF100 -ZNF283 +NKAIN1 -H1-4 +SLC4A2 -ZNF346 +PCNX3 -HDX",
+      "ended": false,
+      "seed": 171003,
+      "prompt_sha256": "a67abc66d6ff35326c57f1b00054e8d8e4f350fc03ed0875f81029dfdf6d4394",
+      "batch_drugs": [
+        "diflorasone diacetate",
+        "norgestrel",
+        "simvastatin",
+        "revefenacin",
+        "misoprostol",
+        "asenapine"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

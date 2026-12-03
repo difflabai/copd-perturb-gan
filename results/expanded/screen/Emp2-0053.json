@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 53,
+    "prompts_sha256": "8cdf50bcb50953f32ed10b949b1cb773cea4cfcc5c8ed725d274d0cd6d5d4a8d"
+  },
+  "predictions": [
+    {
+      "drug": "minoxidil",
+      "text": "+FTH1 -NPC2 +TMSB10 -MT2A +PLEC -KLRK1 +CLIP2 -TMEM231 +MED15 -KLRC4-KLRK1 +C15ORF39 -SEMA4A +KDELR1 -MED12L +LSR -KBTBD6 +PXN -BHLHE41 +BAZ2A -ARHGAP20 +TIMP1 -MMD +GPI -DYRK3 +DVL3 -KLRC4-KLRK1 +VEZF1 -ZNF576 +PFKFB4 -UNC13A +ZFYVE1 -COMMD2 +PRR36 -TMEM231 +PLP2 -NKAIN3 +NKAIN1 -ZNF346 +HPCAL4 -KLRC4",
+      "ended": false,
+      "seed": 171053,
+      "prompt_sha256": "8b389ae8e9680f06631c3a806a1a088554d82c54713f0d260bbe3afecc38a031",
+      "batch_drugs": [
+        "minoxidil",
+        "terlipressin",
+        "anidulafungin",
+        "daptomycin",
+        "hydroxocobalamin",
+        "oritavancin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "terlipressin",
+      "text": "+TMSB10 -MT-CYB +FTH1 -ARHGAP20 +PLEC -ZNF576 +PGK1 -SEMA4A +PFKFB3 -KLRC4-KLRK1 +DDX42 -DHRS7B +VEZF1 -TMEM231 +CLCF1 -COQ9 +CEP170B -UNC13A +HPCAL4 -ZNF816 +STARD10 -KRIT1 +DPH2 -MRPS14 +CXCR4 -KLRK1 +STX10 -TMEM231 +NKAIN1 -KBTBD6 +SOX13 -COMMD2 +HPCAL4 -PTER +PVR -ZNF346 +RASA4 -FZD7 +C15ORF39 -CDKN2AIPNL",
+      "ended": false,
+      "seed": 171053,
+      "prompt_sha256": "162777160d84563a58be0bbe8f2196a1a99e02fb1c1e980e98faeda198440330",
+      "batch_drugs": [
+        "minoxidil",
+        "terlipressin",
+        "anidulafungin",
+        "daptomycin",
+        "hydroxocobalamin",
+        "oritavancin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "anidulafungin",
+      "text": "+ACTN4 -NPC2 +EGR1 -MT2A +HSPA1B -RPS27 +PLEC -TPT1 +NSD2 -RPS9 +GPI -RPL24 +NCOR2 -FTL +TNK2 -RPS24 +HYOU1 -RPL28 +INF2 -RPS29 +SLC2A1 -RPS12 +MEF2D -RPS4X +TNK2 -RPS8 +ANKRD11 -RPS19 +CRTC2 -RPL15 +PRRC2A -RPS18 +ATN1 -RPLP2 +CRTC2 -RPLP1 +MLEC -RPL13 +CAPN1 -RPL37A",
+      "ended": false,
+      "seed": 171053,
+      "prompt_sha256": "4e5157438550ed9ff3c6d08d083b72e9ecbc6d5205695e9c1a14208b26f6ffa2",
+      "batch_drugs": [
+        "minoxidil",
+        "terlipressin",
+        "anidulafungin",
+        "daptomycin",
+        "hydroxocobalamin",
+        "oritavancin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "daptomycin",
+      "text": "+TPM4 -NPC2 +PLEC -HOPX +MYH9 -ELF3 +KCNQ5 -ASPH +PAM -EEF1A1 +TM4SF1 -NAMPT +CD151 -YBX3 +NHS -POLR2A +DBN1 -MAP3K8 +BMAL2 -RPS8 +NR3C2 -MT-CO3 +DST -NDUFA4 +CCDC50 -RPS2 +ELK3 -MBNL1 +CDC42BPA -NPM1 +MGLL -RPL6 +MAP1B -BHLHE40 +AFAP1 -MT-CO1 +RALA -TUBB4B +SERPINE2 -STIM2",
+      "ended": false,
+      "seed": 171053,
+      "prompt_sha256": "f5875ef2f420d179ce27fccd0f2fe6467b808e9ef7af9fa33d21f89b651da8c7",
+      "batch_drugs": [
+        "minoxidil",
+        "terlipressin",
+        "anidulafungin",
+        "daptomycin",
+        "hydroxocobalamin",
+        "oritavancin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "hydroxocobalamin",
+      "text": "+FTH1 -MT2A +TMSB10 -JUN +PLEC -CCN1 +SQSTM1 -FOSB +PYCR1 -JUNB +ZMIZ2 -YBX3 +SLC4A2 -TOR1AIP2 +CEP170B -CITED2 +CSF2RA -EZR +KRT18 -SRSF7 +HPCAL4 -RND3 +ANXA13 -PTP4A1 +FAAH -MED13 +SMARCD3 -CLINT1 +MARCKSL1 -PRRC2C +NKAIN1 -ATF4 +MRPL23 -CSNK1A1 +PRR36 -KIF5B +MST1R -CRY1 +TNNT1 -MMD",
+      "ended": false,
+      "seed": 171053,
+      "prompt_sha256": "74e568982138c7f98f6936b88b2dbb2875020d84459e4ccc83f89a8fe27415ef",
+      "batch_drugs": [
+        "minoxidil",
+        "terlipressin",
+        "anidulafungin",
+        "daptomycin",
+        "hydroxocobalamin",
+        "oritavancin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "oritavancin",
+      "text": "+TMSB10 -JUN +RPS27A -CYP4B1 +RBM25 -ZNF576 +UBC -SEMA4A +PLEC -ZNF346 +FTL -ATF4 +DRAP1 -CDKN2AIPNL +SFT2D2 -ARHGAP20 +PRKCZ -GUCY1A2 +CD276 -MMD +LTBP3 -MTMR2 +HPCAL4 -ZNF576 +LRRC20 -COMMD2 +ZNF460 -DHRS7B +ATP5F1E -ABITRAM +MED15 -UNC13A +ISYNA1 -MCM9 +HPCAL4 -MRPS14 +GATAD2B -LINS1 +SOX13 -PYGO2",
+      "ended": false,
+      "seed": 171053,
+      "prompt_sha256": "f71193ef26a581ed1e141c0e6f5b0d55bea419ef7ef86a3b180367713ec14c6a",
+      "batch_drugs": [
+        "minoxidil",
+        "terlipressin",
+        "anidulafungin",
+        "daptomycin",
+        "hydroxocobalamin",
+        "oritavancin"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

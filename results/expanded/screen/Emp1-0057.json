@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 57,
+    "prompts_sha256": "6e1d45aab5858bb2c8195c901d67247f2f254b6b57595cd5aae6d29d6f9268fe"
+  },
+  "predictions": [
+    {
+      "drug": "calcitonin salmon",
+      "text": "+TMSB10 -JUN +FN1 -MT2A +PKM -CYP4B1 +PLEC -ALCAM +PGK1 -SEMA4A +VEGFA -ATF4 +PHLDA1 -ARHGAP20 +INF2 -DHRS7B +HLA-B -KLRC4-KLRK1 +PPARD -MMD +CTSD -P2RY1 +CTSA -AIM2 +PPP1CA -ZNF576 +PLP2 -BHLHE41 +LSR -COQ9 +PXN -PIP4P1 +BCL9L -MRPS14 +PAFAH1B2 -DHRS7B +DVL3 -UNC13A +HPCAL4 -MTMR2",
+      "ended": false,
+      "seed": 170057,
+      "prompt_sha256": "15ae83a1d1c5e00bbd2325f76fc0e5b2f237168640c6c158ee7728014dd2ebed",
+      "batch_drugs": [
+        "calcitonin salmon",
+        "exenatide",
+        "pramlintide acetate",
+        "abaloparatide",
+        "dasiglucagon",
+        "semaglutide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "exenatide",
+      "text": "+TMSB10 -SFTPA2 +PHLDA1 -MT-ND5 +HMGA1 -MT-CYB +EGR1 -MT-ATP6 +PKM -ARHGAP20 +EEF1A2 -KRIT1 +PLEC -ATF4 +EMP3 -MT-ND4L +GPI -MT-CO3 +HLA-B -TMEM116 +UBC -TMEM231 +HSPA8 -NCOA6 +SLC2A3 -KLRC4-KLRK1 +HLA-E -MTMR2 +PGK1 -KLRC4 +HLA-A -BHLHE41 +PPARD -ZNF576 +HLA-C -MMD +ENO1 -FIGN +VEGFA -UNC13A",
+      "ended": false,
+      "seed": 170057,
+      "prompt_sha256": "925d9caaa23e2960f5c1ec364b83e1737f86bef4e60f206ab4df296f18cede49",
+      "batch_drugs": [
+        "calcitonin salmon",
+        "exenatide",
+        "pramlintide acetate",
+        "abaloparatide",
+        "dasiglucagon",
+        "semaglutide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "pramlintide acetate",
+      "text": "+TMSB10 -CYP4B1 +HMGA1 -ZNF576 +UBC -KLRC4-KLRK1 +UBA52 -UNC13A +MYL6 -SEMA4A +ATP5F1E -MB +KDELR1 -TMEM231 +ST13 -KRIT1 +C1ORF210 -RGCC +HPCAL4 -MTMR2 +SPDYE21 -ATF4 +SPDEF -COMMD2 +SOX4 -MORN2 +DRAP1 -AIM2 +RPS27A -TMEM231 +RPL9 -DHRS7B +PKM -NKAIN3 +GM2A -SPX +TIMP1 -MMD +RPL37 -CEP44",
+      "ended": false,
+      "seed": 170057,
+      "prompt_sha256": "f92369176a265e8ebe03d29546b52b825b0e9c4e0c619be6c6911296102b9f4a",
+      "batch_drugs": [
+        "calcitonin salmon",
+        "exenatide",
+        "pramlintide acetate",
+        "abaloparatide",
+        "dasiglucagon",
+        "semaglutide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "abaloparatide",
+      "text": "+TMSB10 -SFTPA2 +PKM -SFTPB +PLEC -NPC2 +EGR1 -CXCL2 +SLC2A1 -C4BPA +PLP2 -ZNF576 +HMGA1 -KLRC4-KLRK1 +PHLDA1 -ARHGAP20 +ZMIZ2 -ZNF576 +VEGFA -UNC13A +GPI -KRIT1 +INF2 -FIGN +BAZ2A -MMD +SOX13 -COQ9 +PXN -ATF4 +C15ORF39 -COMMD2 +CTSA -SEMA4A +PPARD -KLRK1 +BCL9L -DYRK3 +CRTC1 -MED12L",
+      "ended": false,
+      "seed": 170057,
+      "prompt_sha256": "4ed77133f3a7213bc38432b38b4555d6fc0592fb2ebb5ae2d4fc58e422fbcec3",
+      "batch_drugs": [
+        "calcitonin salmon",
+        "exenatide",
+        "pramlintide acetate",
+        "abaloparatide",
+        "dasiglucagon",
+        "semaglutide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "dasiglucagon",
+      "text": "+TMSB10 -SFTPA2 +HLA-B -SFTPB +PHLDA1 -MT2A +MDK -JUN +FTH1 -ELF3 +HLA-A -MT-ND5 +PSME2 -MT-CYB +TAGLN2 -CXCL2 +MIF -KLF6 +RPLP2 -CD55 +RPS19 -ERRFI1 +HMGA1 -PPP1R15A +GPX4 -FOSB +RPS17 -NFKBIZ +SMIM26 -SRRM2 +RPS29 -APLP2 +RPL31 -H1-10 +MYL6 -AKAP13 +PFN1 -JUNB +RPS27A -EPS8",
+      "ended": false,
+      "seed": 170057,
+      "prompt_sha256": "c2c7bcd73263efeaa490d6fdfb8cda9dc09cc1b22e04c3846b6d4aafa216a172",
+      "batch_drugs": [
+        "calcitonin salmon",
+        "exenatide",
+        "pramlintide acetate",
+        "abaloparatide",
+        "dasiglucagon",
+        "semaglutide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "semaglutide",
+      "text": "+TMSB10 -CXCL2 +PHLDA1 -SFTPB +PKM -SFTPA2 +HMGA1 -SFTPA1 +HLA-B -NPC2 +MIF -JUN +ENO1 -ELF3 +IL27RA -KLF6 +S100A1 -MT-CYB +PGK1 -DUSP1 +PLEC -MT-CO3 +TAGLN2 -MT2A +DRAP1 -MT-ATP6 +DCBLD2 -CD55 +AHNAK -ARHGAP20 +KIFC3 -ZNF576 +PXN -IL6 +CEP170B -UNC13A +VEZF1 -KRIT1 +C15ORF39 -KLRC4-KLRK1",
+      "ended": false,
+      "seed": 170057,
+      "prompt_sha256": "c80a02baf34f3402665eabf565c5a526f9fa4cfa1c31a966f067eae920a674ac",
+      "batch_drugs": [
+        "calcitonin salmon",
+        "exenatide",
+        "pramlintide acetate",
+        "abaloparatide",
+        "dasiglucagon",
+        "semaglutide"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

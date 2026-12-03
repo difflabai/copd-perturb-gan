@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 27,
+    "prompts_sha256": "18e0f15b777acc872e150ab588df7d784646519fdfdfbb361f1d84db13d2cbd0"
+  },
+  "predictions": [
+    {
+      "drug": "azacitidine",
+      "text": "+FN1 -SFTPA2 +TMSB10 -MT2A +EEF1A2 -FOSB +FTH1 -PMP22 +PLEC -TMEM163 +PABPC1 -MMD +SFTPA2 -GUCY1A2 +PYGB -KIF5B +PGK1 -DHRS7B +PHLDA1 -ZNF576 +MDH2 -KLRK1 +C15ORF39 -MTMR2 +VEZF1 -TMEM231 +STARD10 -KLRC4-KLRK1 +MT1E -UNC13A +PXN -FBLN5 +MEST -ZNF704 +IL13RA1 -SPRED3 +ISYNA1 -PCDHGA8 +INF2 -DNM1L",
+      "ended": false,
+      "seed": 170027,
+      "prompt_sha256": "c3165206efac26e34414fed44dc4f0e6f97e525e07a73e92260e9dd50231a733",
+      "batch_drugs": [
+        "azacitidine",
+        "tetracaine",
+        "repotrectinib",
+        "levomenthol",
+        "telmisartan",
+        "octisalate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tetracaine",
+      "text": "+PLEC -MT2A +TMSB10 -RGCC +DDX42 -SPOCK1 +ENOPH1 -ARHGAP20 +FAS -AIM2 +LSR -SENP3 +AGRN -ZNF576 +IHO1 -KLRC4-KLRK1 +BCL9L -TMEM231 +TCIRG1 -MMD +PKM -ATF4 +PYGB -IL2RB +PRR36 -ABITRAM +NKAIN1 -BHLHE41 +DCAF15 -SEMA4A +ISYNA1 -DHRS7B +CEP170B -ZNF704 +CSF2RA -GUCY1A2 +PXN -MED12L +CLIP2 -CES4A",
+      "ended": false,
+      "seed": 170027,
+      "prompt_sha256": "d3cbaa87aa16dcebf9bbe4c348260b24ecceffc1080505f84b40c4332041a579",
+      "batch_drugs": [
+        "azacitidine",
+        "tetracaine",
+        "repotrectinib",
+        "levomenthol",
+        "telmisartan",
+        "octisalate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "repotrectinib",
+      "text": "+TMSB10 -SFTPA2 +FN1 -MT-CYB +CRABP2 -SFTPC +PLEC -MT2A +FTH1 -MT-ND5 +PGK1 -TFPI +PKM -MT-CO3 +HLA-B -FOSB +ACTG1 -NFKB1 +CDCP1 -SEMA4A +HLA-A -MMD +GPI -MT-ATP6 +PHLDA1 -KLRC4-KLRK1 +INF2 -MED12L +BRPF3 -ZNF576 +PRR36 -KRIT1 +C15ORF39 -SURF6 +SMYD2 -KLRK1 +AGRN -TMEM231 +HLA-C -UNC13A",
+      "ended": false,
+      "seed": 170027,
+      "prompt_sha256": "fabf680d6c169762d8a4ac79b16e1c670b7918e3976c00fbc28f2634c8eff48d",
+      "batch_drugs": [
+        "azacitidine",
+        "tetracaine",
+        "repotrectinib",
+        "levomenthol",
+        "telmisartan",
+        "octisalate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "levomenthol",
+      "text": "+PLEC -MT2A +TMSB10 -ALCAM +FN1 -ELF3 +TMEM30B -ATF4 +FTH1 -FAM107B +INF2 -MT-ND5 +PGK1 -SEMA4A +KDELR1 -PRRC2C +STARD10 -RND3 +CAMKK2 -ZNF704 +TMEM130 -AIM2 +C15ORF39 -RTN4 +PDLIM4 -LIF +TCEAL8 -MTMR2 +SLC4A2 -SENP3 +CAPN15 -NKAIN3 +SRPX2 -PELO +TCIRG1 -UTP25 +AGRN -RIC8B +NKAIN1 -SURF6",
+      "ended": false,
+      "seed": 170027,
+      "prompt_sha256": "3b9e1416121814cf7c6c383be460756c2affa242f749052219ca8ee58b5d8818",
+      "batch_drugs": [
+        "azacitidine",
+        "tetracaine",
+        "repotrectinib",
+        "levomenthol",
+        "telmisartan",
+        "octisalate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "telmisartan",
+      "text": "+TMSB10 -CXCL2 +ANKRD11 -NPC2 +CSNK1D -FTL +EGR1 -MT2A +PRRC2A -KLF6 +PLEC -CYB5A +NCOR2 -GSTP1 +AKIRIN2 -ELF3 +KLF10 -TFPI +SKI -TPT1 +CAMKK2 -RPL24 +NIBAN2 -RPS8 +SON -RPS24 +TRAF3 -RPS18 +SYVN1 -RPS3 +CDK19 -RPL15 +HPCAL1 -RPS9 +PKD1 -RPL28 +TRAF3 -RPS27 +CACNA1H -RPL13",
+      "ended": false,
+      "seed": 170027,
+      "prompt_sha256": "5970ed4da90c2bd537f73dee8ae966f9f4f69ba225fa8ea381e85fbbd1f34a37",
+      "batch_drugs": [
+        "azacitidine",
+        "tetracaine",
+        "repotrectinib",
+        "levomenthol",
+        "telmisartan",
+        "octisalate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "octisalate",
+      "text": "+TMSB10 -MT2A +FN1 -TFPI +PLEC -FOSB +SOX4 -RTN4 +PFKFB4 -ETNK1 +KDELR1 -NRBF2 +ISYNA1 -GTF2F1 +CLIP2 -MTMR2 +DRAP1 -DHRS7B +PHLDA1 -MMD +PLIN3 -DYRK3 +SLC4A2 -AIM2 +C15ORF39 -NKAIN3 +RASA4 -SPX +TIMP1 -TMEM231 +NKAIN1 -ZNF365 +CTSD -ZNF704 +PRR36 -ABITRAM +CRTC1 -AGO3 +RNF187 -MAP4K3",
+      "ended": false,
+      "seed": 170027,
+      "prompt_sha256": "e9a3f0b7fc750393635a3ffcffe585f69b08c844bfad6d4e65cfa88e6e9c7839",
+      "batch_drugs": [
+        "azacitidine",
+        "tetracaine",
+        "repotrectinib",
+        "levomenthol",
+        "telmisartan",
+        "octisalate"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

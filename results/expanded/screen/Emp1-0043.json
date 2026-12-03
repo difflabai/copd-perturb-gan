@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 43,
+    "prompts_sha256": "6ca4ba88f26886e1553d819f8b42fec0faa19d2407a82a4a96452f0af17166a4"
+  },
+  "predictions": [
+    {
+      "drug": "zanubrutinib",
+      "text": "+TMSB10 -CXCL2 +PLEC -MT2A +CAST -PPP1R15A +KDELR1 -ALCAM +PKM -NKAIN3 +ENO1 -SEMA4A +ACTG1 -DYRK3 +SMYD2 -BHLHE41 +CGN -KLRC4-KLRK1 +CEP170B -DHRS7B +CSNK1D -MORN2 +PXN -SYT9 +ISYNA1 -DYRK3 +RPS25 -TMEM231 +PFKFB4 -MRPS14 +ANXA5 -SPX +RPS15A -ARRDC4 +TOMM40 -FZD7 +ZMIZ2 -TRIM54 +LSR -ZNF12",
+      "ended": false,
+      "seed": 170043,
+      "prompt_sha256": "bb01f728c2e85f8d8fee7cd0f1ed5cf52b212bc54418bef2d8e2a45e11c9f7a5",
+      "batch_drugs": [
+        "zanubrutinib",
+        "clocortolone pivalate",
+        "iloperidone",
+        "zuranolone",
+        "triamcinolone acetonide",
+        "dronedarone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "clocortolone pivalate",
+      "text": "+TMSB10 -CXCL2 +PLEC -MT-CYB +KRT18 -MT2A +PYGB -MT-ND1 +ACTB -TFPI +CGN -MT-CO3 +PKM -MT-ND5 +PRKCZ -MT-CO1 +VEZF1 -SENP3 +PGK1 -ARHGDIA +VEZF1 -SEMA4A +SPDEF -LIF +CSNK1D -ARHGAP20 +EWSR1 -MID1IP1 +CNIH4 -KLRC4-KLRK1 +ISYNA1 -NKAIN3 +DPH2 -ATF4 +SMYD2 -MOB3B +TPD52L2 -ZNF576 +PVR -H1-4",
+      "ended": false,
+      "seed": 170043,
+      "prompt_sha256": "e0b8ae5aad0c9371923ff2c99eb695d06dce35c9b12d57d70b885479f0401d93",
+      "batch_drugs": [
+        "zanubrutinib",
+        "clocortolone pivalate",
+        "iloperidone",
+        "zuranolone",
+        "triamcinolone acetonide",
+        "dronedarone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "iloperidone",
+      "text": "+PLEC -MT2A +FN1 -TFPI +TMSB10 -NFKB1 +SOX4 -SEMA4A +FTH1 -ZNF12 +HLA-B -ARHGAP20 +PHLDA1 -ZNF576 +CLIP2 -ATF4 +NRCAM -MTMR2 +ACTG1 -TMEM231 +PGK1 -SURF6 +ZMIZ2 -BHLHE41 +C15ORF39 -DHRS7B +EEF1A2 -ARHGDIA +GPI -KLRK1 +ISYNA1 -MMD +SMYD2 -UNC13A +PRR36 -KLRC4-KLRK1 +HMGA1 -DPM2 +FBRS -KLRC4",
+      "ended": false,
+      "seed": 170043,
+      "prompt_sha256": "aad4160b6dea46847e007071c4fba230dddedf6fc76a6d2c5897dd3130da14b9",
+      "batch_drugs": [
+        "zanubrutinib",
+        "clocortolone pivalate",
+        "iloperidone",
+        "zuranolone",
+        "triamcinolone acetonide",
+        "dronedarone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "zuranolone",
+      "text": "+TMSB10 -CXCL2 +HMGA1 -SFTPA2 +FTH1 -SFTPB +HLA-B -C4BPA +PHLDA1 -P2RY1 +SOX4 -ZNF576 +PKM -KLRC4-KLRK1 +PLEC -DHRS7B +BCL9L -BHLHE41 +S100A1 -DNAJB12 +PFKFB4 -ARHGAP20 +PLP2 -MMD +RPS15A -SEMA4A +ITPA -MED12L +VEZF1 -KRIT1 +DDX42 -ZNF576 +ISYNA1 -MTMR2 +KDELR1 -AIM2 +HPCAL4 -SURF6 +DKK3 -SOX12",
+      "ended": false,
+      "seed": 170043,
+      "prompt_sha256": "7d0a93089487acd9abd90b365b8822bcdff8dcadc1da4435d18562dcb103a2f5",
+      "batch_drugs": [
+        "zanubrutinib",
+        "clocortolone pivalate",
+        "iloperidone",
+        "zuranolone",
+        "triamcinolone acetonide",
+        "dronedarone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "triamcinolone acetonide",
+      "text": "+TMSB10 -MT2A +FN1 -EZR +ACTB -TOP1 +COL1A1 -FOSB +FTH1 -TFPI +KRT18 -PPP1R15A +ACTG1 -SRSF7 +EEF1A2 -RTN4 +KRT7 -PPP2CB +PRKCZ -HMGCS1 +SFTPA2 -RND3 +ABCC3 -LIF +C15ORF39 -MT-ND5 +KDELR1 -PRRC2C +PLEC -ALCAM +EPS8L2 -SRSF10 +TGFBI -DNM1L +PFKFB4 -ETNK1 +OCIAD2 -PHF6 +AP1M2 -MAP4K3",
+      "ended": false,
+      "seed": 170043,
+      "prompt_sha256": "84d5d77852d1e70d77a489c7848e8e8f1cc4de2d6e142c1dfbb0e2baec672539",
+      "batch_drugs": [
+        "zanubrutinib",
+        "clocortolone pivalate",
+        "iloperidone",
+        "zuranolone",
+        "triamcinolone acetonide",
+        "dronedarone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "dronedarone",
+      "text": "+FN1 -MT2A +ACTB -FOSB +TMSB10 -KMT2E +PABPC1 -PMP22 +PLEC -CRIM1 +FTH1 -ZNF704 +ACTG1 -MTMR2 +CSTB -MRPS31 +INF2 -CDH11 +C15ORF39 -SPRED3 +PYGB -SURF6 +SOX4 -ZNF576 +TCEANC2 -SPRED3 +EEF1A2 -TMEM231 +AFAP1 -SYT9 +NES -MMD +MYH14 -SPX +ST6GALNAC5 -GUCY1A2 +GMIP -AQP1 +PRR36 -UTP25",
+      "ended": false,
+      "seed": 170043,
+      "prompt_sha256": "4528792be196b964929a185ea9835d9ac7004b24dd98ac9256700193700d798a",
+      "batch_drugs": [
+        "zanubrutinib",
+        "clocortolone pivalate",
+        "iloperidone",
+        "zuranolone",
+        "triamcinolone acetonide",
+        "dronedarone"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

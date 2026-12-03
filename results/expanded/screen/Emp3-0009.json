@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 9,
+    "prompts_sha256": "63367dc815a67f2e086826c2404c054aa96ace0e22f0ded35ffae113d7d5be0e"
+  },
+  "predictions": [
+    {
+      "drug": "phenol",
+      "text": "+TMSB10 -NPC2 +FTH1 -ARHGAP20 +MED15 -SEMA4A +TPD52L2 -KLRC4-KLRK1 +PXN -TMEM231 +PLEC -BHLHE41 +C15ORF39 -ATF4 +VEGFA -KLRC4 +CAMKK2 -KBTBD6 +SLC4A2 -DHRS7B +RRP1 -ZNF576 +BAZ2A -DYRK3 +PLP2 -KLRK1 +RETREG3 -COMMD2 +RNF187 -FZD7 +MGRN1 -UNC13A +LSR -MED12L +DVL3 -TRIM54 +ITPA -CCDC106 +DCAF15 -MMD",
+      "ended": false,
+      "seed": 172009,
+      "prompt_sha256": "ea206b6511d4342a7cc810f3879bf648ec2fb743d48585bb86209fca5d4233a4",
+      "batch_drugs": [
+        "phenol",
+        "cefadroxil",
+        "nimodipine",
+        "nisoldipine",
+        "mometasone furoate",
+        "dasatinib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cefadroxil",
+      "text": "+FN1 -ELF3 +TMSB10 -SFTPB +FTH1 -SFTPA2 +HLA-B -MT-ND5 +SOX4 -MT2A +COL1A1 -ASPH +PLEC -FOSB +RCAN3 -EPS8 +PFKFB4 -MT-CYB +EEF1A2 -RND3 +SLC4A2 -ALCAM +C15ORF39 -CRIM1 +PRRC2A -ETNK1 +ISYNA1 -SYT9 +INF2 -SEMA4A +NCOR2 -MED21 +TGFBI -TFPI +GMIP -AIM2 +CORO7 -ZNF576 +KDELR1 -MYEF2",
+      "ended": false,
+      "seed": 172009,
+      "prompt_sha256": "a0586b9298153004e8fb47cdbe6baac433fdcb89feaeba03868a8e187f5501f9",
+      "batch_drugs": [
+        "phenol",
+        "cefadroxil",
+        "nimodipine",
+        "nisoldipine",
+        "mometasone furoate",
+        "dasatinib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "nimodipine",
+      "text": "+TMSB10 -MT-CYB +FTH1 -MT-ND5 +PLEC -MT2A +PKM -MT-CO3 +FN1 -ZNF576 +SOX4 -SEMA4A +PHLDA1 -DHRS7B +HLA-B -SURF6 +ZMIZ2 -TMEM231 +PGK1 -SPX +GPI -TMEM231 +PXN -KLRC4-KLRK1 +CTSA -DYRK3 +SLC4A2 -ARHGAP20 +HMGA1 -ZNF576 +ISYNA1 -UNC13A +INF2 -TRIM54 +KDELR1 -KLRC4 +TCIRG1 -KLRK1 +CLIP2 -BHLHE41",
+      "ended": false,
+      "seed": 172009,
+      "prompt_sha256": "19a4ffcd72e4d9f7fcc2bb6930a33195ad9f53ba98898885172dbfbef6ecceff",
+      "batch_drugs": [
+        "phenol",
+        "cefadroxil",
+        "nimodipine",
+        "nisoldipine",
+        "mometasone furoate",
+        "dasatinib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "nisoldipine",
+      "text": "+TMSB10 -RTN4 +FTH1 -FOSB +PLEC -MFSD2A +HLA-B -PPP1R15A +PGK1 -RND3 +HMGA1 -GBF1 +IL13RA1 -ZNF365 +SOX4 -LIF +PATJ -TOR1AIP2 +EEF1A2 -MED21 +CHI3L1 -CTTNBP2NL +HLA-A -NCOA4 +WFDC2 -SLIT2 +ZMIZ2 -UNC13B +C15ORF39 -PHF6 +HPCAL4 -GUCY1A2 +RPS15A -SCML1 +CLIP2 -PCDHGA8 +NKAIN1 -SURF6 +ISYNA1 -SOWAHC",
+      "ended": false,
+      "seed": 172009,
+      "prompt_sha256": "e2d43166e27b8b14903d2e4f7bbc9f241c146ee5ff1b03c96ff5be299058b896",
+      "batch_drugs": [
+        "phenol",
+        "cefadroxil",
+        "nimodipine",
+        "nisoldipine",
+        "mometasone furoate",
+        "dasatinib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "mometasone furoate",
+      "text": "+TMSB10 -JUN +FTH1 -ELF3 +PLEC -CYP4B1 +PGK1 -FOSB +SOX4 -ADGRF5 +STARD10 -PRRC2C +KDELR1 -RDH10 +ACTG1 -PTP4A1 +VEZF1 -CCNL1 +JADE2 -SLIT2 +TNNT1 -MT2A +INF2 -SLC7A11 +TCIRG1 -AIM2 +RFX1 -PDZD8 +LTBP3 -DOCK3 +ZMIZ2 -NKAIN3 +ISYNA1 -DNM1L +SMYD2 -ASPH +SLC4A2 -RND3 +IQANK1 -RASEF",
+      "ended": false,
+      "seed": 172009,
+      "prompt_sha256": "f905a0b56d50b813b73e8bd906ddcc70c6d00f14e27a8b1b0c925ec76f0c8e8f",
+      "batch_drugs": [
+        "phenol",
+        "cefadroxil",
+        "nimodipine",
+        "nisoldipine",
+        "mometasone furoate",
+        "dasatinib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "dasatinib",
+      "text": "+TMSB10 -SFTPD +FTH1 -CXCL1 +PGK1 -ARHGAP20 +ENO1 -KLRC4-KLRK1 +HLA-B -SEMA4A +HMGA1 -MID1IP1 +SOX4 -TMEM231 +STARD10 -NKAIN3 +SMYD2 -ITGBL1 +HLA-A -ATF4 +MIF -UNC13A +PLEC -H1-4 +INF2 -ARHGDIA +PKM -ZNF576 +PHLDA1 -ZNF570 +SEC61G -SIAH1 +VEZF1 -ABITRAM +BCL9L -PON3 +LTBP3 -COQ9 +FKBP9 -SPX",
+      "ended": false,
+      "seed": 172009,
+      "prompt_sha256": "2f9688bc2d59e1a71a3df8949992d2be64d9361276e32ac8d3e723f1f362c1f8",
+      "batch_drugs": [
+        "phenol",
+        "cefadroxil",
+        "nimodipine",
+        "nisoldipine",
+        "mometasone furoate",
+        "dasatinib"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

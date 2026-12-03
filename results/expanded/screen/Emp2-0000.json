@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 0,
+    "prompts_sha256": "0700be022e39d0e473fdcdb278953589b7fcaf5a5bdb75e2059284f05c56d5a9"
+  },
+  "predictions": [
+    {
+      "drug": "methylene blue",
+      "text": "+TMSB10 -SEMA4A +CSTB -ARHGAP20 +FTH1 -MMD +PLEC -KRIT1 +ACTB -COQ9 +PFKFB4 -DHRS7B +DRAP1 -NCOA6 +VEGFA -FZD7 +TIMP1 -KLRC4-KLRK1 +AGRN -MID1IP1 +PLP2 -PTPN4 +INF2 -ARHGDIA +PXN -ATF4 +PHLDA1 -ZNF346 +KDELR1 -TMEM231 +HPCAL4 -ZNF576 +ITPA -TRIM54 +MARCKSL1 -UNC13A +PKM -ABITRAM +PGK1 -HDX",
+      "ended": false,
+      "seed": 171000,
+      "prompt_sha256": "1682d977fc005b092967f2f48b108efffcd46cfd73da2a22be17fb6bc8751223",
+      "batch_drugs": [
+        "methylene blue",
+        "acetazolamide",
+        "vinblastine sulfate",
+        "hydrocortisone valerate",
+        "fomepizole",
+        "voxelotor"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "acetazolamide",
+      "text": "+PLEC -MT2A +CLDN4 -NPC2 +TMSB10 -ALCAM +FTH1 -SEMA4A +ACTG1 -GUCY1A2 +CAST -AIM2 +SOX4 -DYRK3 +PKM -CCNT1 +ACTB -BHLHE41 +CGN -DYNLL1 +KDELR1 -DHRS7B +CTSD -MORN2 +STARD10 -ZNF576 +CEP170B -TMEM231 +PHLDA1 -SPX +CD276 -GINS3 +CDH1 -ABHD10 +BCL9L -FZD7 +SCUBE3 -MAP9 +C15ORF39 -CETN2",
+      "ended": false,
+      "seed": 171000,
+      "prompt_sha256": "1043986d23f183115c076b070b0c21496bcb353d3ef7ec80db2ac7f9d7398b41",
+      "batch_drugs": [
+        "methylene blue",
+        "acetazolamide",
+        "vinblastine sulfate",
+        "hydrocortisone valerate",
+        "fomepizole",
+        "voxelotor"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "vinblastine sulfate",
+      "text": "+SEC14L5 -SFTPD +CACNG2 -MT2A +SEC14L5 -JUN +TMEM179B -ASPH +PASD1 -IFI27 +CSF2RA -NFKBIZ +PTCRA -FOSB +NCAN -NAMPT +RIPOR2 -RND3 +IHO1 -SDC4 +SMIM31 -YBX3 +HPD -CITED2 +MAP1LC3C -JUNB +NUDC -CHD2 +SLC39A14 -ALDOA +NCALD -PCBP1 +KRT18 -TXNIP +PTCRA -ERRFI1 +MAP3K13 -PPP1R12A +ANXA13 -BOD1L1",
+      "ended": false,
+      "seed": 171000,
+      "prompt_sha256": "ef47efdfe3437a1abe77c0661af9352fe8dce60047534d8fcb9a3ec1ee563278",
+      "batch_drugs": [
+        "methylene blue",
+        "acetazolamide",
+        "vinblastine sulfate",
+        "hydrocortisone valerate",
+        "fomepizole",
+        "voxelotor"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "hydrocortisone valerate",
+      "text": "+PLEC -MT2A +VEGFA -FOSB +TMSB10 -YBX3 +PKM -MT-ND5 +PPARD -JUND +MIDEAS -NPC2 +NCOR2 -CYP4B1 +MYH9 -ATF4 +INF2 -DYNLL1 +BRPF3 -DSTN +PRR36 -SEMA4A +NBEAL2 -AIM2 +CEP170B -ALCAM +C1ORF226 -MRPS14 +LTBP3 -DYRK3 +C15ORF39 -ZNF576 +ISYNA1 -MORN2 +LAMA5 -LINS1 +STARD10 -TMEM231 +SMYD2 -SURF6",
+      "ended": false,
+      "seed": 171000,
+      "prompt_sha256": "156479659522c0a8172c0ee4e73f072bbac72d3c8e8213b197c1fa87fa3d4ad6",
+      "batch_drugs": [
+        "methylene blue",
+        "acetazolamide",
+        "vinblastine sulfate",
+        "hydrocortisone valerate",
+        "fomepizole",
+        "voxelotor"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "fomepizole",
+      "text": "+FTH1 -MT2A +TMSB10 -CCN1 +IFI27 -JUNB +HLA-A -FOSB +MDK -PPP1R15A +HLA-B -JUN +ZMIZ2 -EZR +PPARD -TOR1AIP2 +BRPF3 -ALCAM +CLIP2 -SEMA4A +S100A8 -WDR36 +STARD10 -YWHAG +NDUFC1 -H1-4 +PLEC -EIF4B +MGRN1 -NPM1 +SCUBE3 -COMMD2 +MEST -PON3 +EEF1A2 -UNC13B +PXN -APLP2 +HLA-C -DYNLL1",
+      "ended": false,
+      "seed": 171000,
+      "prompt_sha256": "07a245d4050f468b1fafc9507ab7178d3d5e2753ebb2ad166630bb7453a17bff",
+      "batch_drugs": [
+        "methylene blue",
+        "acetazolamide",
+        "vinblastine sulfate",
+        "hydrocortisone valerate",
+        "fomepizole",
+        "voxelotor"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "voxelotor",
+      "text": "+TMSB10 -MT2A +FN1 -CYB5A +PLEC -JUNB +EEF1A2 -SRSF7 +FTH1 -ATF4 +KDELR1 -SLC25A36 +GPI -AHCYL1 +MDH2 -TOR1AIP2 +PKM -RTN4 +C15ORF39 -DYRK3 +ISYNA1 -SEMA4A +CTSD -DPM2 +PRR36 -ARHGDIA +DPH2 -MMD +PIAS3 -PRRC2C +PTOV1 -ARHGAP20 +GSDMA -HMGCS1 +MGRN1 -BHLHE41 +CAPN15 -NKAIN3 +INF2 -MTMR2",
+      "ended": false,
+      "seed": 171000,
+      "prompt_sha256": "e74618daa076d57bbdd198ce27e9949f84963a60350b0bbb7f399bb0bebac96d",
+      "batch_drugs": [
+        "methylene blue",
+        "acetazolamide",
+        "vinblastine sulfate",
+        "hydrocortisone valerate",
+        "fomepizole",
+        "voxelotor"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

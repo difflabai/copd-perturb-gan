@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 5,
+    "prompts_sha256": "2f1f210bd501ae2315538d8e9bee66e00173154f503d882d53b92d1229608b94"
+  },
+  "predictions": [
+    {
+      "drug": "efinaconazole",
+      "text": "+CACNG2 -MT2A +FTH1 -TFPI +TMSB10 -PMP22 +HLA-B -PTP4A1 +FN1 -SEMA4A +PLEC -CRIM1 +PHLDA1 -TMEM231 +CTSD -KLRC4-KLRK1 +PPARD -KLRK1 +HLA-A -AHCYL1 +FGF14 -ARHGAP20 +SOX4 -SESTD1 +C15ORF39 -PRRC2C +HLA-C -ATF4 +ZMIZ2 -ZNF576 +DKK3 -MMD +ANKS3 -SURF6 +PGK1 -LIF +PRR36 -TMEM231 +PSMF1 -SPRED3",
+      "ended": false,
+      "seed": 172005,
+      "prompt_sha256": "43f279fb1283fe30054456fffa0f1f8739c150d47e1cc51661a54be5a179e951",
+      "batch_drugs": [
+        "efinaconazole",
+        "ropinirole",
+        "esomeprazole",
+        "venetoclax",
+        "naproxen sodium",
+        "cetirizine hydrochloride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ropinirole",
+      "text": "+TMSB10 -SDC4 +FTH1 -MT2A +PLEC -MT-ND5 +C15ORF39 -NFKBIZ +GPX3 -PPP1R15A +CSF2RA -RTN4 +ISYNA1 -PRRC2C +SMIM26 -TFPI +PRR36 -TOP1 +LSR -SEMA4A +RPS25 -TMEM231 +GM2A -LIF +NKAIN1 -MMD +RPL36A -KLRC4-KLRK1 +RPS27A -ZNF704 +VWA5B2 -SENP3 +RPL18A -MTMR2 +RPS23 -ZNF576 +RASA4 -CTTNBP2NL +RPL17 -MED12L",
+      "ended": false,
+      "seed": 172005,
+      "prompt_sha256": "269246ae089cf7284fa4654e5fa2d7d38e9506746044b5658ca4568f9360cb0d",
+      "batch_drugs": [
+        "efinaconazole",
+        "ropinirole",
+        "esomeprazole",
+        "venetoclax",
+        "naproxen sodium",
+        "cetirizine hydrochloride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "esomeprazole",
+      "text": "+FTH1 -SFTPD +TMSB10 -RRAD +HLA-B -ALCAM +C15ORF48 -PTP4A1 +HLA-A -SRSF7 +PLEC -ATF4 +PGK1 -ZNF704 +ZMIZ2 -ARHGAP20 +HLA-C -GBF1 +NSFL1C -TMEM163 +UPP1 -NCOA6 +STARD10 -ETNK1 +EGR1 -MMD +CEP170B -KLRC4-KLRK1 +IFI44L -AIM2 +SELENOS -ZNF365 +EIF4EBP1 -AGO3 +SCUBE3 -SPRED3 +DXO -TMEM231 +UBE2L3 -MT2A",
+      "ended": false,
+      "seed": 172005,
+      "prompt_sha256": "949ba19f1fe32e9444dbd22a1eddb614adf60dfde83cf2f286665442195abb05",
+      "batch_drugs": [
+        "efinaconazole",
+        "ropinirole",
+        "esomeprazole",
+        "venetoclax",
+        "naproxen sodium",
+        "cetirizine hydrochloride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "venetoclax",
+      "text": "+RCAN3 -SFTPD +CSF2RA -ELF3 +TMSB10 -JUN +RIPPLY3 -FOSB +RCAN3 -NFKBIZ +HMGA1 -AKAP13 +PSMG3 -EZR +ATP13A2 -APLP2 +PYCR1 -RRAD +IL27RA -ERRFI1 +CDA -MT2A +GDPD4 -EPS8 +TUBA4B -PTPN13 +CCDC63 -TXNIP +RIPPLY3 -C4BPA +C19ORF33 -AHR +IRAG1 -CSNK1A1 +POLE2 -NAMPT +SQSTM1 -CHD2 +VSIG10 -SRRM2",
+      "ended": false,
+      "seed": 172005,
+      "prompt_sha256": "ea88c193d9f59c90bf9ab821f5e0e895ebab2f43a2db26f6dc6b7bd285ae6933",
+      "batch_drugs": [
+        "efinaconazole",
+        "ropinirole",
+        "esomeprazole",
+        "venetoclax",
+        "naproxen sodium",
+        "cetirizine hydrochloride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "naproxen sodium",
+      "text": "+PLEC -MT-ND5 +TMSB10 -CXCL2 +CANX -MT-CYB +FTH1 -CXCL1 +HLA-B -MT-CO3 +QSOX1 -MT-ND4L +GPI -SEMA4A +HNRNPM -MT-ATP6 +MYH9 -MT-ND1 +SF3B2 -KLRK1 +MYL6 -PIP4P1 +FLNA -ARHGAP20 +PGK1 -ZNF576 +BRPF3 -DHRS7B +HNRNPU -KLRC4-KLRK1 +HNRNPH1 -MMD +FAS -MID1IP1 +SMG5 -SIAH1 +BIN1 -UNC13A +HYOU1 -MT-CO2",
+      "ended": false,
+      "seed": 172005,
+      "prompt_sha256": "3f51ea13755cc940c936c6b5d42e257eea38ad5bcc34d0ed66ed074f4a1dd879",
+      "batch_drugs": [
+        "efinaconazole",
+        "ropinirole",
+        "esomeprazole",
+        "venetoclax",
+        "naproxen sodium",
+        "cetirizine hydrochloride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cetirizine hydrochloride",
+      "text": "+TMSB10 -MT2A +EGR1 -JUN +HES1 -CXCL2 +FTH1 -RRAD +FOS -MED12L +MEST -JUNB +FN1 -PON3 +PLEC -NKAIN3 +PHLDA1 -H1-4 +CSF2RA -TMEM231 +TIMP1 -ZNF576 +COL6A2 -DHRS7B +HLA-B -ATF4 +TMEM30B -MTMR2 +GPX3 -COQ9 +DCBLD2 -UNC13A +LSR -DPP9 +PKM -SURF6 +VEGFA -ARHGAP20 +STARD10 -BHLHE41",
+      "ended": false,
+      "seed": 172005,
+      "prompt_sha256": "39bbb58de2ec838f91b8a59bd5cc62c0863d29860ac4b2c2aef56e23310758f0",
+      "batch_drugs": [
+        "efinaconazole",
+        "ropinirole",
+        "esomeprazole",
+        "venetoclax",
+        "naproxen sodium",
+        "cetirizine hydrochloride"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

@@ -215,12 +215,14 @@ def summary(panel, donors, measure):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--stage", choices=["screen", "repeat"], default="screen")
+    parser.add_argument(
+        "--stage", choices=["screen", "repeat", "gate_repeat"], default="screen"
+    )
     args = parser.parse_args()
     torch.set_num_threads(1)
     panel = pd.read_csv(PANEL, index_col="drug")
-    if args.stage == "repeat":
-        panel = panel.loc[pd.read_csv(ROOT / "repeat_panel.csv").drug]
+    if args.stage != "screen":
+        panel = panel.loc[pd.read_csv(ROOT / f"{args.stage}_panel.csv").drug]
     vectors = runs(panel, args.stage)
     donors, target = direction_scores(vectors)
     gan = gan_scores(vectors)
@@ -271,10 +273,16 @@ def main():
         pd.DataFrame(candidates, columns=["drug", "selection"]).to_csv(
             ROOT / "repeat_panel.csv", index=False
         )
+        extra = result.index[
+            result.direction_gate & ~result.index.isin(dict(candidates))
+        ]
+        pd.DataFrame({"drug": extra, "selection": "other_screen_gate"}).to_csv(
+            ROOT / "gate_repeat_panel.csv", index=False
+        )
     else:
         before = pd.read_csv(ROOT / "screen_ranks.csv", index_col="drug")
         check = (
-            pd.read_csv(ROOT / "repeat_panel.csv", index_col="drug")
+            pd.read_csv(ROOT / f"{args.stage}_panel.csv", index_col="drug")
             .join(before.add_prefix("screen_"))
             .join(result.add_prefix("repeat_"))
         )
@@ -285,16 +293,16 @@ def main():
         check["measured_both_lines_positive"] = check[cols].gt(0).all(axis=1)
         check["agrees_with_available_measurements"] = ~check[cols].le(0).any(axis=1)
         check["exploratory_rna_followup"] = (
-            check.selection.eq("top")
+            check.selection.isin(["top", "other_screen_gate"])
             & check.passes_both_model_runs
             & check.agrees_with_available_measurements
         )
         check["supported_by_both_runs_and_measured"] = (
-            check.selection.eq("top")
+            check.selection.isin(["top", "other_screen_gate"])
             & check.passes_both_model_runs
             & check.measured_both_lines_positive
         )
-        check.to_csv(ROOT / "repeat_decisions.csv")
+        check.to_csv(ROOT / f"{args.stage}_decisions.csv")
     print(
         f"{args.stage}: {len(result)} drugs, {len(donors)} profiles, {len(gan)} GAN and {len(lung)} lung-function network scores"
     )

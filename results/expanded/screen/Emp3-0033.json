@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 33,
+    "prompts_sha256": "f7698816e08147829a462aa5c4edac15d6c39f3a5aec1a5639c33baf85cbf520"
+  },
+  "predictions": [
+    {
+      "drug": "cimetidine",
+      "text": "+FTH1 -RRAD +PLEC -PTP4A1 +TMSB10 -RTN4 +HLA-B -MT2A +HLA-A -ALCAM +PGK1 -MS4A4A +ZMIZ2 -MMD +CEP170B -PON3 +NSFL1C -ATF4 +CLCN7 -TMEM163 +CGN -LIF +RPS15A -UNC13A +ZNF282 -TMEM231 +SCUBE3 -ZNF704 +PDLIM4 -KLRC4-KLRK1 +ST6GALNAC5 -SEMA4A +DPH2 -SPRED3 +ISYNA1 -MTMR2 +RPS27A -AIM2 +SCUBE3 -FZD7",
+      "ended": false,
+      "seed": 172033,
+      "prompt_sha256": "dac4f79b123fd1509fd109b226c83759f222f31094566d2106b785d5e6e31cf2",
+      "batch_drugs": [
+        "cimetidine",
+        "secnidazole",
+        "lamotrigine",
+        "tigecycline",
+        "dacarbazine",
+        "tiratricol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "secnidazole",
+      "text": "+PLEC -CYP4B1 +TMSB10 -PON3 +ZMIZ2 -COMMD2 +PHLDA1 -ARHGAP20 +BHLHE40 -DYRK3 +DRAP1 -KLRC4-KLRK1 +KDELR1 -LZTFL1 +FKBP10 -DHRS7B +APOA2 -ABITRAM +INF2 -BHLHE41 +RASA4 -PIP4P1 +DNAJC5 +CLIP2 +S100A1 +MARCKSL1 +RTL8C +ISYNA1 +RHOG +SEMA3B +SOX4 +GGA1 +LTBP3 +PCSK1N +TIMP1 +CCDC68 +PXN +HMGA1 +HLA-A +MYD88",
+      "ended": false,
+      "seed": 172033,
+      "prompt_sha256": "884307924f9eb1b0975caaedfca1177130f89502a94414ad2fbd7d1ec5e90cc6",
+      "batch_drugs": [
+        "cimetidine",
+        "secnidazole",
+        "lamotrigine",
+        "tigecycline",
+        "dacarbazine",
+        "tiratricol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "lamotrigine",
+      "text": "+TMSB10 -CXCL2 +FTH1 -NKAIN3 +PLEC -FIGN +CSNK1D -ARHGAP20 +PGK1 -ZNF576 +VEZF1 -SEMA4A +BCL9L -DYRK3 +HDGF -KLRC4-KLRK1 +KDELR1 -TMEM231 +CTDSP2 -BHLHE41 +RNF187 -MID1IP1 +PKM -UNC13A +STARD10 -SIAH1 +CTSD -H1-4 +PHLDA1 -ZNF346 +C15ORF39 -MED12L +GPI -KLRK1 +ITPA -ATF4 +TMEM30B -ARHGDIA +ISYNA1 -DHRS7B",
+      "ended": false,
+      "seed": 172033,
+      "prompt_sha256": "9a100c81efe07c3f9e62e44086bdd0fca259497fe48cfd0fff190f23683e6f85",
+      "batch_drugs": [
+        "cimetidine",
+        "secnidazole",
+        "lamotrigine",
+        "tigecycline",
+        "dacarbazine",
+        "tiratricol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tigecycline",
+      "text": "+FN1 -CXCL2 +FTH1 -NPC2 +TMSB10 -SLC34A2 +PLEC -STEAP4 +AHNAK -MT2A +PRRC2A -FOSB +PLEC -KLF6 +LAMA5 -MT-CO3 +BAZ2A -ELF3 +COL1A1 -CYP4B1 +PKM -ICAM4 +NCOR2 -TXNDC17 +HMGA1 -F11R +ITGA3 -CYSTM1 +PHLDA1 -YBX3 +LENG8 -ATF4 +AGRN -ALCAM +TCIRG1 -TFPI2 +MED15 -DSTN +RPS26 -ZNF576",
+      "ended": false,
+      "seed": 172033,
+      "prompt_sha256": "80d5b9e20b1065dcf620edebf756543ed9eb91df0091691256f7cdaaac60e45f",
+      "batch_drugs": [
+        "cimetidine",
+        "secnidazole",
+        "lamotrigine",
+        "tigecycline",
+        "dacarbazine",
+        "tiratricol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "dacarbazine",
+      "text": "+PLEC -MT-ND5 +FTH1 -MT-CYB +VEGFA -MT-CO3 +TMSB10 -MT-ND4 +HLA-B -CXCL2 +ALDOA -SFTPA2 +PKM -MT-ND1 +HLA-A -MT-ND3 +IFI27 -SEMA4A +PSAP -MT-ND4L +KIRREL1 -ARHGAP20 +HLA-C -ATF4 +ZMIZ2 -BHLHE41 +AGRN -SURF6 +CTSD -TMEM231 +GPI -MORN2 +TCIRG1 -DHRS7B +PFKFB4 -PIP4P1 +CLIP2 -MTMR2 +DRAP1 -KLRC4",
+      "ended": false,
+      "seed": 172033,
+      "prompt_sha256": "db7462369d733f43ef6324cc1bdf76b2d97a10a2761945732587b98855f2c739",
+      "batch_drugs": [
+        "cimetidine",
+        "secnidazole",
+        "lamotrigine",
+        "tigecycline",
+        "dacarbazine",
+        "tiratricol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tiratricol",
+      "text": "+TMSB10 -MT2A +FN1 -EZR +FTH1 -FOSB +PLEC -MT-ND5 +CTSD -TFPI +C15ORF39 -TOP1 +EEF1A2 -RTN4 +SFTPA2 -EPS8 +HLA-B -MIDN +TCIRG1 -SECISBP2L +RPS15A -ALCAM +RPL35A -SRSF7 +RPLP2 -LIF +RPL23A -TOR1AIP2 +RPL36A -DOCK3 +RPL18A -CRIM1 +ISYNA1 -ZNF704 +RPS17 -TLE4 +HPCAL4 -NKAIN3 +NKAIN1 -ETNK1",
+      "ended": false,
+      "seed": 172033,
+      "prompt_sha256": "bd0a4046d180766b1b861246372259d8e7fcfd5b862d15a65b4f28e07748c59d",
+      "batch_drugs": [
+        "cimetidine",
+        "secnidazole",
+        "lamotrigine",
+        "tigecycline",
+        "dacarbazine",
+        "tiratricol"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 7,
+    "prompts_sha256": "c58811386c1a230ab68a74681a30ea5459e5635a4c6d4dbfc8b0490c173a8fa1"
+  },
+  "predictions": [
+    {
+      "drug": "levetiracetam",
+      "text": "+TMSB10 -PPP1R15A +FTH1 -MT2A +RPLP2 -SDC4 +RPL31 -CXCL2 +RPS17 -NFKBIZ +RPL35A -FOSB +RPS15A -JUN +RPS27A -TFPI +RPS21 -LTBP1 +RPLP1 -NKAIN3 +RPL9 -HEXA +RPL36 -TDRKH +RPS25 -ADCK5 +RPL36A -TMEM231 +RPS19 -KLRC4-KLRK1 +RPL37 -BGN +RPL23A -MMD +RPL32 -DPP9 +RPS29 -MYEF2 +RPL12 -CTTNBP2NL",
+      "ended": false,
+      "seed": 170007,
+      "prompt_sha256": "58912528eeaca81cddf83769c3dafc286364b80454f4a3fa7e1bbe7ec758a783",
+      "batch_drugs": [
+        "levetiracetam",
+        "miltefosine",
+        "benzocaine",
+        "irbesartan",
+        "roflumilast",
+        "pimecrolimus"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "miltefosine",
+      "text": "+TMSB10 -CXCL2 +FTH1 -SDC4 +HLA-B -SFTPB +HLA-A -MT-CYB +PLEC -NPC2 +HLA-E -MT2A +PHLDA1 -CD55 +SOX4 -FOSB +HLA-C -CCL4 +PGK1 -ELF3 +RBM25 -MT-ND5 +MYH9 -MT-ATP6 +HDGF -IL6 +LTBP3 -MT-ND4L +YWHAZ -MT-CO1 +BEST1 -ARHGAP20 +TRIM8 -MT-CO2 +MYL6 -MT-ND2 +PPP1CA -MT-CO3 +CTDSP2 -MT-ND1",
+      "ended": false,
+      "seed": 170007,
+      "prompt_sha256": "d057489801a92b4be414cc9eb3f57f7ecf1eaf044fb6c3e9ebcafb4982a4b8c7",
+      "batch_drugs": [
+        "levetiracetam",
+        "miltefosine",
+        "benzocaine",
+        "irbesartan",
+        "roflumilast",
+        "pimecrolimus"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "benzocaine",
+      "text": "+TMSB10 -ARHGAP20 +PKM -HDAC9 +HMGA1 -ADCK5 +PXN -KCTD8 +ZMIZ2 -SPX +PHLDA1 -DYRK3 +SNX3 -DTX3 +COPG1 -SEMA4A +DRAP1 -SYT9 +DOT1L -TRIM54 +CYC1 -PYGO2 +IGF2 -ARHGDIA +SMYD2 -DDX49 +INF2 -ANKRD50 +PCBP1 -BDNF +ACSL5 -P2RY1 +SELENON -MRM3 +FBL -ZNF546 +YWHAE -PCDHGA8 +LTBP3 -PON1",
+      "ended": false,
+      "seed": 170007,
+      "prompt_sha256": "1f2be5d8f992a002046a228e96ba2393251887d8e12b1964e9b50de29a8b2b2d",
+      "batch_drugs": [
+        "levetiracetam",
+        "miltefosine",
+        "benzocaine",
+        "irbesartan",
+        "roflumilast",
+        "pimecrolimus"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "irbesartan",
+      "text": "+TMSB10 -SFTPA2 +PLEC -CXCL2 +HLA-B -C4BPA +FTH1 -MT2A +SOX4 -PPP1R15A +LRP10 -SRSF7 +BCL9L -FOSB +SLC2A1 -RTN4 +PHLDA1 -CYB5A +SMYD2 -ATF4 +TMEM248 -SEMA4A +ACTG1 -BHLHE41 +RPS15A -TMEM231 +KRT18 -CFAP210 +STARD10 -GUCY1A2 +EEF1A2 -RND3 +CGN -DPM2 +ST6GALNAC5 -LINS1 +C15ORF39 -DHRS7B +RPL18A -SPRED3",
+      "ended": false,
+      "seed": 170007,
+      "prompt_sha256": "63e170875df08ea12ccd6165d563b185fde077dedc648b7774cd767d41f9915e",
+      "batch_drugs": [
+        "levetiracetam",
+        "miltefosine",
+        "benzocaine",
+        "irbesartan",
+        "roflumilast",
+        "pimecrolimus"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "roflumilast",
+      "text": "+TMSB10 -MT2A +ACTB -FOSB +FN1 -CYP4B1 +FTH1 -ZNF576 +PLEC -SYT9 +KDELR1 -SEMA4A +PHLDA1 -DHRS7B +TIMP1 -DYRK3 +C15ORF39 -CCDC88A +PLP2 -TMEM231 +CTSD -GUCY1A2 +RPS15A -GINS3 +ITPA -PYGO2 +RPL23A -UNC13A +RPS25 -ZNF576 +PFKFB4 -CETN2 +HPCAL4 -SPOCK1 +NKAIN1 -IL1A +SPMIP10 -MTMR2 +SFTPA2 -MORN2",
+      "ended": false,
+      "seed": 170007,
+      "prompt_sha256": "b6141d0971c150944cac6f388c8e5d66554a56acf2660f43f250dd7524682188",
+      "batch_drugs": [
+        "levetiracetam",
+        "miltefosine",
+        "benzocaine",
+        "irbesartan",
+        "roflumilast",
+        "pimecrolimus"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "pimecrolimus",
+      "text": "+PLEC -SFTPA2 +PFKFB4 -CXCL2 +TMSB10 -JUN +PYCR1 -CYP4B1 +MYH9 -SENP3 +ZNF786 -ARHGAP20 +IQANK1 -SEMA4A +STARD10 -DHRS7B +RPS15A -ATF4 +NKAIN1 -ZNF576 +GID8 -P2RY1 +CAPN15 -PIP4P1 +ISYNA1 -TMEM231 +PRR36 -CDKN2AIPNL +ANKS3 -SPX +MST1R -KLRC4-KLRK1 +MARCKSL1 -GUCY1A2 +UBE2L3 -ZNF576 +RRP1 -AIM2 +TCEAL8 -UNC13A",
+      "ended": false,
+      "seed": 170007,
+      "prompt_sha256": "c8cb774726a73a279bf9f1f8978bdde09566d19ce5d51daac151567c30bdcb09",
+      "batch_drugs": [
+        "levetiracetam",
+        "miltefosine",
+        "benzocaine",
+        "irbesartan",
+        "roflumilast",
+        "pimecrolimus"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 37,
+    "prompts_sha256": "8456de4feb2c017e0b8a3fb83ffe65ce7b64e39b01951b76dad22c4672e1ebcf"
+  },
+  "predictions": [
+    {
+      "drug": "iopromide",
+      "text": "+PLEC -MT2A +TMSB10 -TFPI +HNRNPA2B1 -FOSB +AHNAK -RND3 +ACTB -NKAIN3 +SFT2D2 -LIF +MYH9 -MMD +EEF1A1 -MTMR2 +SYNCRIP -CFAP210 +PFKFB4 -ZNF365 +RRP1 -PCBP1 +HSPA8 -DHRS7B +SLC4A2 -PMP22 +GLRX2 -AIM2 +MPND -UNC13A +GATD1 -ZNF576 +MLEC -ZNF568 +MRPL23 -SYT9 +PCBP2 -ZNF576 +ARF6 -PIP4P1",
+      "ended": false,
+      "seed": 172037,
+      "prompt_sha256": "c0624f3e93ec50506d216ab1c1c3e9c58a4714ce7deb90af5e03205e49584168",
+      "batch_drugs": [
+        "iopromide",
+        "methyldopa",
+        "ramelteon",
+        "selexipag",
+        "felodipine",
+        "revefenacin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "methyldopa",
+      "text": "+TMSB10 -CXCL2 +PLEC -MT-ND5 +PKM -MT-CYB +HMGA1 -ALCAM +PHLDA1 -MT2A +TCIRG1 -MT-CO3 +RPS26 -ARHGAP20 +PXN -KLRC4 +BAZ2A -ATF4 +CSNK1D -ZNF576 +KDELR1 -MED12L +CEP170B -DHRS7B +NKAIN1 -ITGBL1 +SLC4A2 -TMEM231 +CTDSP2 -UNC13A +C15ORF39 -DYRK3 +ZFYVE1 -BHLHE41 +CLIP2 -CDKN2AIPNL +GPI -SEMA4A +ISYNA1 -SURF6",
+      "ended": false,
+      "seed": 172037,
+      "prompt_sha256": "20ae932f5e2c382c6c7dfdbe27f7fe5e6c0b09bb6101e5a182c26c48fe3c680b",
+      "batch_drugs": [
+        "iopromide",
+        "methyldopa",
+        "ramelteon",
+        "selexipag",
+        "felodipine",
+        "revefenacin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ramelteon",
+      "text": "+MDM2 -FTL +MKRN1 -MT2A +PCBP2 -MT-ND1 +CDC42BPA -NPC2 +CRTC2 -FOSB +PLEC -TPT1 +CTDSP2 -MT-ND2 +CDC42BPG -BTG1 +SIGIRR -IFI27 +NDST1 -DSTN +SRRT -TXNDC17 +EPN1 -KLF6 +TUFT1 -RPS27 +ACVR1 -RPL15 +EDC4 -RPLP1 +NADK2 -RPS29 +SLC4A2 -CST3 +CLSTN1 -RPS8 +ISYNA1 -RPL36AL +TRIP6 -WDR83OS",
+      "ended": false,
+      "seed": 172037,
+      "prompt_sha256": "1915d40d9a0b39714ea8388a56ff1980605d43a0cc4ca922e97529cbe3af640d",
+      "batch_drugs": [
+        "iopromide",
+        "methyldopa",
+        "ramelteon",
+        "selexipag",
+        "felodipine",
+        "revefenacin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "selexipag",
+      "text": "+TMSB10 -SFTPD +FN1 -RTN4 +FTH1 -PRRC2C +HLA-B -SRSF7 +PGK1 -TOR1AIP2 +MDK -ABL2 +C15ORF48 -APLP2 +ACTG1 -LCOR +HLA-A -ATF4 +PHLDA1 -LIF +ADIRF -DNAJC1 +EEF1A2 -SURF6 +PLEC -PHF6 +CAST -HEXA +ARPC1B -MMD +GPX4 -ZNF704 +LITAF -TMEM231 +INF2 -ETNK1 +KDELR1 -BHLHE41 +SOX4 -DPM2",
+      "ended": false,
+      "seed": 172037,
+      "prompt_sha256": "883cdfb22e8d8943a7cbb83eba5ce7d413982075283633143ae5f1442d877131",
+      "batch_drugs": [
+        "iopromide",
+        "methyldopa",
+        "ramelteon",
+        "selexipag",
+        "felodipine",
+        "revefenacin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "felodipine",
+      "text": "+TMSB10 -FOSB +HMGA1 -ARHGAP20 +HLA-B -SEMA4A +PXN -OPN3 +PSD3 -HPS5 +MT-ND4 -IL1A +SLC25A6 -DYRK3 +MT-ND4L -H1-10 +MT-CO1 -MID1IP1 +P4HB -ARHGDIA +IGF2 -ZNF576 +PCBP1 -ADCK5 +OS9 -PIP4P1 +PTTG1IP -SRSF10 +DRAP1 -GTF2F1 +PFN1 -H1-4 +COPG1 -KCTD8 +SNX3 -PICK1 +ZMIZ2 -PYGO2 +COL6A3 -DTX3",
+      "ended": false,
+      "seed": 172037,
+      "prompt_sha256": "82520a4859e13dfef3c3603e48b8ffcb215b9e659eea61ef9a00b1ba2c062066",
+      "batch_drugs": [
+        "iopromide",
+        "methyldopa",
+        "ramelteon",
+        "selexipag",
+        "felodipine",
+        "revefenacin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "revefenacin",
+      "text": "+FN1 -CYB5A +TMSB10 -CXCL2 +FTH1 -ELF3 +PSD3 -FOSB +PLEC -APLP2 +PPARD -PPP1R15A +ACTG1 -JUN +AHNAK -SEMA4A +PXN -BHLHE41 +CAST -DPM2 +PKM -TMEM231 +CDH1 -KLRC4-KLRK1 +DSP -DYRK3 +PGK1 -TMEM231 +ATP2B4 -P2RY1 +SBF2 -NKAIN3 +BNIP3 -LINS1 +ITGA3 -SYT9 +VEGFA -SEMA4A +LSR -KLRK1",
+      "ended": false,
+      "seed": 172037,
+      "prompt_sha256": "d1e3740bb2c46e0c0c27b5330a00c7731c68cee0d4e6c1fb34c2c9ea3f507648",
+      "batch_drugs": [
+        "iopromide",
+        "methyldopa",
+        "ramelteon",
+        "selexipag",
+        "felodipine",
+        "revefenacin"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

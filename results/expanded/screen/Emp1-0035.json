@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 35,
+    "prompts_sha256": "c9b808c685d2e2aab50c1ccf2b365b7ce629ee54753728bbeb390572f4d30004"
+  },
+  "predictions": [
+    {
+      "drug": "clotrimazole",
+      "text": "+TMSB10 -MT-CYB +FN1 -MT2A +RCAN3 -MT-ND5 +CRTC2 -CXCL2 +PYCR1 -ZNF576 +RPS15A -SPRED3 +RPL31 -SYT9 +RPL36A -ARHGAP20 +RPS17 -TMEM231 +RPLP2 -KLRC4-KLRK1 +RPL35A -PCDHGA8 +PABPC1 -MMD +SFTPA2 -HAS2 +RPL23A -ZNF576 +NKAIN1 -CFAP210 +RPL18A -ZNF704 +EEF2 -GUCY1A2 +DVL3 -SEMA4A +RPS25 -MED12L +PXN -ERGIC2",
+      "ended": false,
+      "seed": 170035,
+      "prompt_sha256": "800caccd9d98383913cf92eceaf67175289e8322d441c33a6b3105079910c4c2",
+      "batch_drugs": [
+        "clotrimazole",
+        "podofilox",
+        "ceftazidime",
+        "ciclesonide",
+        "fomepizole",
+        "mebendazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "podofilox",
+      "text": "+EGR1 -MT2A +TMSB10 -TFPI +ACTB -TOP1 +SNAI1 -PSAP +PLEC -SECISBP2L +PKM -MT-CYB +UBC -ALCAM +MYL6 -AHCYL1 +CEP170B -SRSF10 +C15ORF39 -RTN4 +HPCAL4 -PPP2CB +GSDMA -ETNK1 +RASA4 -PRRC2C +PRR36 -PPP2CB +PHLDA1 -GBF1 +MDH2 -CSNK1A1 +FOXJ1 -MT-CO3 +CAMKK2 -PPIG +GM2A -KLHDC10 +CSF2RA -MED12L",
+      "ended": false,
+      "seed": 170035,
+      "prompt_sha256": "909571e875835af849e1facafc2542f7186c7116aae4935f3ad886dce61269cc",
+      "batch_drugs": [
+        "clotrimazole",
+        "podofilox",
+        "ceftazidime",
+        "ciclesonide",
+        "fomepizole",
+        "mebendazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ceftazidime",
+      "text": "+TMSB10 -SFTPA1 +PLEC -SFTPA2 +GPI -MT-CYB +INF2 -MT-CO3 +PIAS3 -JUN +CEP170B -MT2A +ISYNA1 -MT-ND5 +TMPRSS9 -MT-CO1 +UPP1 -CYB5A +EEF1A2 -MT-ND3 +CSF2RA -MT-ND2 +SEMA3B -CXCL2 +TCIRG1 -WSB1 +PGK1 -FOSB +PRR36 -NFKBIZ +FN1 -YBX3 +FTH1 -GPRC5A +L1CAM -TM4SF1 +PALM -NFKB1 +GMIP -PPP2CB",
+      "ended": false,
+      "seed": 170035,
+      "prompt_sha256": "daabeb38be3f4c15209572cee4592a1742532032d2bdaeb4a4734d0f728ea9ee",
+      "batch_drugs": [
+        "clotrimazole",
+        "podofilox",
+        "ceftazidime",
+        "ciclesonide",
+        "fomepizole",
+        "mebendazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ciclesonide",
+      "text": "+ACTB -FTL +TMSB10 -MT-CYB +ACTG1 -JUN +RCAN3 -MT2A +FTH1 -MT-ND5 +PSMG3 -TFPI +PCLAF -TOP1 +FN1 -FOSB +FN1 -PPP1R15A +NUDC -EZR +PLEC -NFKBIZ +KRT18 -YBX3 +KRT7 -GPRC5A +CACNG2 -RRAD +CSF2RA -AKAP13 +PHLDA1 -SRSF7 +DCBLD2 -GOLGA4 +TUBB -RTN4 +COL1A1 -PPP2CB +RANBP1 -ERRFI1",
+      "ended": false,
+      "seed": 170035,
+      "prompt_sha256": "1613d83779ff5014b2b6764e11d6af4478b74166faec8693194984e9d46f7705",
+      "batch_drugs": [
+        "clotrimazole",
+        "podofilox",
+        "ceftazidime",
+        "ciclesonide",
+        "fomepizole",
+        "mebendazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "fomepizole",
+      "text": "+FN1 -MT2A +TMSB10 -RGCC +FTH1 -JUNB +HLA-B -ARHGAP20 +HLA-A -ALCAM +PLEC -P2RY1 +PKM -PPP1R15A +PSAP -PON3 +ACTG1 -SEMA4A +CTSD -BHLHE41 +MDK -ATF4 +SOX4 -ID1 +ZMIZ2 -MTMR2 +PRR36 -SURF6 +C15ORF39 -ZNF12 +GPI -COMMD2 +STARD10 -TMEM231 +ISYNA1 -GUCY1A2 +CEP170B -KLRC4-KLRK1 +EEF1A2 -MMD",
+      "ended": false,
+      "seed": 170035,
+      "prompt_sha256": "01dc75a0a0cb05526af4d98b301ab4e25ad93c5799147bddc35027a871c0a714",
+      "batch_drugs": [
+        "clotrimazole",
+        "podofilox",
+        "ceftazidime",
+        "ciclesonide",
+        "fomepizole",
+        "mebendazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "mebendazole",
+      "text": "+TMSB10 -MT2A +GPI -ARHGAP20 +PLEC -ATF4 +BAZ2A -ZNF576 +PKM -DHRS7B +PPP1CA -FZD7 +EEF1A2 -CDKN2AIPNL +PHLDA1 -SPX +ISYNA1 -TMEM231 +TAC3 -AIM2 +PFKFB4 -ZNF346 +DVL3 -PTGER3 +STARD10 -COMMD2 +LAMA5 -COQ9 +INF2 -KRIT1 +LTBP3 -AGO3 +RNF187 -MORN2 +NCOR2 -ABITRAM +CTDSP2 -BHLHE41 +CTSA -MED12L",
+      "ended": false,
+      "seed": 170035,
+      "prompt_sha256": "18d6e0d2e0601b07a82527a36d25b87fa61a418b4596983e6bb07ad93b5c1b97",
+      "batch_drugs": [
+        "clotrimazole",
+        "podofilox",
+        "ceftazidime",
+        "ciclesonide",
+        "fomepizole",
+        "mebendazole"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 11,
+    "prompts_sha256": "4b0910a6e79dcbc4b06ade7042664e08379fcae43e8db1d058937e0119c4e35f"
+  },
+  "predictions": [
+    {
+      "drug": "loratadine",
+      "text": "+FN1 -CXCL2 +TMSB10 -NFKBIZ +MT-ND4 -ARHGAP20 +MT-CO1 -CXCL1 +ZMIZ2 -SEMA4A +PCBP1 -HDAC9 +MT-ND1 -MID1IP1 +MT-ND4L -OPN3 +DDX3Y -HPS5 +SLC25A6 -NBPF20 +DRAP1 -H1-0 +PXN -DYRK3 +MT-ND5 -H1-10 +HMGA1 -PCDHGA8 +ATP5F1E -PYGO2 +MT-ND2 -PTPN4 +HLA-B -ARHGDIA +CDC42EP1 -PPP1R18 +SELENON -MRM3 +COPG1 -ADCK5",
+      "ended": false,
+      "seed": 172011,
+      "prompt_sha256": "fa09cffd2c590f31edfc0353402c8b223cdb00c500a858a0b19604dd8ab45d6b",
+      "batch_drugs": [
+        "loratadine",
+        "irbesartan",
+        "tapinarof",
+        "naloxone hydrochloride",
+        "clotrimazole",
+        "amisulpride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "irbesartan",
+      "text": "+FN1 -RTN4 +FTH1 -MT2A +EEF1A2 -MED13 +TMSB10 -KIF5B +ACTG1 -HNRNPU +PLEC -GUCY1A2 +SMYD2 -PRRC2C +SOX4 -SRSF10 +IL13RA1 -ZNF576 +CGN -CTTNBP2NL +CLMN -TMEM231 +CTSD -SEMA4A +ST6GALNAC5 -ZNF12 +PRR36 -SURF6 +INF2 -DHRS7B +ISYNA1 -BDP1 +C15ORF39 -FZD7 +LSR -ATF4 +MYH14 -BHLHE41 +C1ORF226 -ABITRAM",
+      "ended": false,
+      "seed": 172011,
+      "prompt_sha256": "a417094ab55d0f7e855ad483753544440dc17f2e255c25606ed31c5e34e9430b",
+      "batch_drugs": [
+        "loratadine",
+        "irbesartan",
+        "tapinarof",
+        "naloxone hydrochloride",
+        "clotrimazole",
+        "amisulpride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tapinarof",
+      "text": "+PLEC -MT-ND5 +FN1 -MT2A +TMSB10 -MT-CO3 +FTH1 -TFPI +PRRC2A -MT-CYB +PLEC -RTN4 +ZMIZ2 -EPS8 +MARCKSL1 -SEMA4A +CTSD -ATF4 +BHLHE40 -SURF6 +SLC2A1 -ARHGAP20 +AGRN -ZNF576 +EPN1 -DHRS7B +C15ORF39 -TMEM231 +BCL9L -BHLHE41 +SLC4A2 -UNC13A +CTDSP2 -KLRC4 +ISYNA1 -DYRK3 +HLA-B -ZNF365 +CEP170B -FZD7",
+      "ended": false,
+      "seed": 172011,
+      "prompt_sha256": "1ec68d753001401f7332db76682d963eba1a6b0ac92c349fec9d1d2c6e304a18",
+      "batch_drugs": [
+        "loratadine",
+        "irbesartan",
+        "tapinarof",
+        "naloxone hydrochloride",
+        "clotrimazole",
+        "amisulpride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "naloxone hydrochloride",
+      "text": "+PFKFB4 -MT-ND5 +TTLL9 -MT2A +FN1 -TFPI +ZMIZ2 -MT-CYB +COL1A1 -RTN4 +PLEC -PRRC2C +CDH1 -MED13 +MUC1 -RO60 +LSR -SLC7A11 +ACTB -CRIM1 +TMSB10 -UTP25 +TUBB -ZNF576 +GSDMA -RND3 +CDH3 -BHLHE41 +TGFBI -DYRK3 +PRKCZ -ZNF568 +APOB -NRBF2 +TCIRG1 -SURF6 +SFTPA2 -MAP9 +ACTG1 -SYT9",
+      "ended": false,
+      "seed": 172011,
+      "prompt_sha256": "0b678eb3dc8061ba86534131981d3fa6c91e6fc149b5c17ef64c7586e39cc057",
+      "batch_drugs": [
+        "loratadine",
+        "irbesartan",
+        "tapinarof",
+        "naloxone hydrochloride",
+        "clotrimazole",
+        "amisulpride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "clotrimazole",
+      "text": "+FN1 -MT2A +TMSB10 -SEMA4A +PLEC -DHRS7B +VEGFA -ZNF576 +CTSD -KLRC4-KLRK1 +EEF1A2 -SYT9 +FTH1 -TMEM231 +PKM -ARHGAP20 +LSR -PCDHGA8 +C15ORF39 -SURF6 +AGRN -BHLHE41 +TCIRG1 -DPM2 +BCL9L -SPRED3 +MED15 -CCDC88A +SLC4A2 -LINS1 +ITPA -MMD +PRR36 -COQ9 +NCOR2 -KLRC4 +HPCAL4 -MED12L +DVL3 -SPX",
+      "ended": false,
+      "seed": 172011,
+      "prompt_sha256": "46d126b9109dde23b07f399b967099c19bec79068beb31e982bc91f210ff87de",
+      "batch_drugs": [
+        "loratadine",
+        "irbesartan",
+        "tapinarof",
+        "naloxone hydrochloride",
+        "clotrimazole",
+        "amisulpride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "amisulpride",
+      "text": "+TMSB10 -SFTPA1 +FTH1 -SFTPA2 +PLEC -ARHGAP20 +PGK1 -ALCAM +SLC2A1 -TFPI +PFKFB3 -MT-ND5 +VEGFA -CXCL2 +NECTIN4 -MT-CO3 +UBC -MT-ND3 +PKM -PDLIM5 +MIDEAS -MIA2 +ALDOA -COQ9 +HLA-B -ARHGDIA +DDX42 -DPP9 +EGR1 -DYRK3 +PFKFB4 -DHRS7B +CLIP2 -TMEM231 +SLC4A2 -UNC13A +STX1A -SLC26A2 +KAT5 -MMD",
+      "ended": false,
+      "seed": 172011,
+      "prompt_sha256": "30c324145fb92e7dcfc1d3d9b6081e4fe48fb9e50ef840292c14779059ba76a2",
+      "batch_drugs": [
+        "loratadine",
+        "irbesartan",
+        "tapinarof",
+        "naloxone hydrochloride",
+        "clotrimazole",
+        "amisulpride"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

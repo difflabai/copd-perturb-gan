@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 26,
+    "prompts_sha256": "179c58e46aea9ab179c57b169553ddb138502f44a3dfcad04b3069757edfea50"
+  },
+  "predictions": [
+    {
+      "drug": "letrozole",
+      "text": "+PLEC -ARHGAP20 +PKM -ATF4 +VEZF1 -MT2A +HIBADH -TMEM231 +DDX42 -SEMA4A +ISYNA1 -KLRC4-KLRK1 +CBL -KLRK1 +PRR36 -MED12L +CAMKK2 -ZNF576 +GJA3 -UNC13A +NKAIN1 -KBTBD6 +TMSB10 -MMD +PXN -COMMD2 +FN3K -ARHGDIA +BCL9L -LINS1 +TMEM30B -PICK1 +HPCAL4 -FZD7 +PFKFB4 -ABITRAM +RNF187 -P2RY1 +BRICD5 -ZNF816",
+      "ended": false,
+      "seed": 170026,
+      "prompt_sha256": "cf3b20603ca6457ee5083d947c0ab31ac68121341c1b59b334470bd276a7d9d2",
+      "batch_drugs": [
+        "letrozole",
+        "olaparib",
+        "plerixafor",
+        "penciclovir",
+        "sirolimus",
+        "triamterene"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "olaparib",
+      "text": "+FN1 -CXCL2 +TMSB10 -MT-CYB +PLEC -MT2A +ABCC3 -MT-ND5 +SLC4A2 -MT-ND1 +FTH1 -MT-CO3 +EEF1A2 -TFPI +GSDMA -TOP1 +PKM -FOSB +PGK1 -SRSF7 +VEGFA -PPP2CB +EEF2 -ATF4 +CDH1 -GBF1 +SMYD2 -BHLHE41 +CDH3 -TMEM231 +FBRSL1 -MED12L +FOXP4 -PHF6 +DVL3 -ZNF576 +BCL9L -SEMA4A +RPS15A -SURF6",
+      "ended": false,
+      "seed": 170026,
+      "prompt_sha256": "b7e5c4fc9b5d7b9c60e4e6a89d85a614b4d112fdce1cef270db58c406e03eee0",
+      "batch_drugs": [
+        "letrozole",
+        "olaparib",
+        "plerixafor",
+        "penciclovir",
+        "sirolimus",
+        "triamterene"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "plerixafor",
+      "text": "+TMSB10 -MT2A +RCAN3 -RRAD +FN1 -ZNF576 +FTH1 -SYT9 +SFTPA2 -ADAM19 +SOX4 -AIM2 +PLEC -CTTNBP2NL +PRR36 -MMD +RPL18A -PTP4A1 +C15ORF39 -MED12L +RPS27A -AHCYL1 +RPS15A -CSNK1A1 +RPL17 -C1D +HMGA1 -UNC13A +ARPC1A -SEMA4A +CSNK1D -SPRED3 +RPL37 -DNM1L +RPL36A -KRIT1 +PGK1 -ZNF704 +PABPC1 -TMEM231",
+      "ended": false,
+      "seed": 170026,
+      "prompt_sha256": "3f2450ceed63e9c42f7daf4fbf5ef7112727aaea5f2e300adb5b6332882f82c8",
+      "batch_drugs": [
+        "letrozole",
+        "olaparib",
+        "plerixafor",
+        "penciclovir",
+        "sirolimus",
+        "triamterene"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "penciclovir",
+      "text": "+FN1 -MT2A +TMSB10 -JUN +FTH1 -FOSB +CAST -MED13 +HLA-B -CRIM1 +PLEC -SEMA4A +HLA-C -PTP4A1 +HLA-A -KIF5B +IL13RA1 -PRRC2C +ACTG1 -SAR1A +CDH1 -ATF4 +COL6A2 -SRSF7 +ACTB -RBM25 +PGK1 -CTTNBP2NL +ST6GALNAC5 -MMD +PKM -SRSF10 +KRT18 -CRY1 +RASA4 -DYRK3 +INF2 -PLAA +C15ORF39 -FZD7",
+      "ended": false,
+      "seed": 170026,
+      "prompt_sha256": "9c441bb0e0877cf957530df24ca583e62895206097035c30d2b22d69312aa39c",
+      "batch_drugs": [
+        "letrozole",
+        "olaparib",
+        "plerixafor",
+        "penciclovir",
+        "sirolimus",
+        "triamterene"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "sirolimus",
+      "text": "+TMSB10 -SFTPA2 +DSP -SFTPA1 +ALDOA -SFTPB +MYH9 -MT-CO3 +APLP2 -MT-CYB +MYL6 -MT-ND1 +ENO1 -MT-CO2 +KRT18 -MT-CO1 +HMGN2 -MT-ATP6 +HNRNPH1 -MT-ND2 +KTN1 -MT-ND4L +HSP90AB1 -NPC2 +EIF3A -JUND +HSPA8 -JUN +CALR -FOSB +HNRNPU -MT-ND3 +MSN -ZFP36 +EIF4H -AREG +TACSTD2 -NFKBIA +PCBP2 -CD55",
+      "ended": false,
+      "seed": 170026,
+      "prompt_sha256": "4558e1d4e77f3b29ef21f312f7aea36b6bf165deda6c614f3837c21ca2ce2d62",
+      "batch_drugs": [
+        "letrozole",
+        "olaparib",
+        "plerixafor",
+        "penciclovir",
+        "sirolimus",
+        "triamterene"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "triamterene",
+      "text": "+TMSB10 -CXCL2 +PLEC -MT2A +KDELR1 -ZNF576 +C15ORF39 -SOX12 +PFKFB4 -SEMA4A +PKM -TMEM231 +SOX4 -SURF6 +LSR -BHLHE41 +PRR36 -DHRS7B +RETREG3 -MED12L +CAPN15 -CDKN2AIPNL +ZFYVE1 -KBTBD6 +ITPA -KLRC4 +CD276 -ABHD10 +ISYNA1 -LINS1 +CLIP2 -SPRED3 +STARD10 -ZNF576 +TCIRG1 -MRPS14 +PXN -DHRS7B +CEP170B -COMMD2",
+      "ended": false,
+      "seed": 170026,
+      "prompt_sha256": "be2094065a25da18138e61ffa207149fd71e15492903b8ddf2451c54e2c4b311",
+      "batch_drugs": [
+        "letrozole",
+        "olaparib",
+        "plerixafor",
+        "penciclovir",
+        "sirolimus",
+        "triamterene"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

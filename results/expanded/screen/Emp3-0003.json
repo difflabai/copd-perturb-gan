@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 3,
+    "prompts_sha256": "fc2d84ebaec8bd0edee2405ea4fb7c03c1ea109a4f759c595fa971e37040bd40"
+  },
+  "predictions": [
+    {
+      "drug": "ceftazidime",
+      "text": "+FN1 -NFKBIZ +TMSB10 -ALCAM +PLEC -ARHGAP20 +FTH1 -KLRC4-KLRK1 +PSD3 -DHRS7B +PGK1 -PIP4P1 +ACTG1 -TMEM231 +BHLHE40 -ZNF576 +SEMA3B -MED12L +ANKRD11 -SURF6 +PHLDA1 -SEMA4A +GPI -IL1A +EEF1A2 -PCDHGA8 +TAC3 -BHLHE41 +ISYNA1 -ABITRAM +PPP1CA -COMMD2 +INF2 -KLRK1 +STARD10 -UNC13A +EIF3D -DPM2 +RRP1 -KBTBD6",
+      "ended": false,
+      "seed": 172003,
+      "prompt_sha256": "21f735f33f8d47f4a64eb1820c7418c765254cc0e62915afe7ba2ee621d48a3a",
+      "batch_drugs": [
+        "ceftazidime",
+        "cobicistat",
+        "pirfenidone",
+        "cladribine",
+        "bimatoprost",
+        "diphenhydramine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cobicistat",
+      "text": "+CACNG2 -RRAD +PFKFB4 -RTN4 +RFX1 -MT2A +SLC8B1 -RND3 +ALAS1 -LIF +EEF1A2 -PRRC2C +TMSB10 -PELO +FN1 -DNM1L +CSF2RA -MMD +TGFBI -UBXN4 +GSDMA -EIF5B +RCAN3 -HAS2 +TTLL9 -ERGIC2 +PLS3 -SURF6 +PTCRA -UTP25 +POGLUT1 -SPRED3 +NKAIN1 -SENP3 +RASA4 -GCC2 +NKAIN1 -EEA1 +PYGB -MED13",
+      "ended": false,
+      "seed": 172003,
+      "prompt_sha256": "ec3e3e7d201577f04cbeeba1b67616d97b09be065c9485f415993b94f136331e",
+      "batch_drugs": [
+        "ceftazidime",
+        "cobicistat",
+        "pirfenidone",
+        "cladribine",
+        "bimatoprost",
+        "diphenhydramine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "pirfenidone",
+      "text": "+TMSB10 -RRAD +FTH1 -FOSB +PLEC -RTN4 +HLA-B -PRRC2C +PGK1 -PTP4A1 +INF2 -MED13 +MARCKSL1 -CSNK1A1 +FN1 -MIDN +LSR -SECISBP2L +GPI -SRSF7 +PKM -PHF6 +GM2A -MT2A +KRT18 -AHCYL1 +PYGB -MAP4K3 +PXN -SRSF10 +PFKFB4 -MMD +EEF1A2 -LIF +ZMIZ2 -CRIM1 +CEP170B -RAB8B +CDC42EP1 -CUL3",
+      "ended": false,
+      "seed": 172003,
+      "prompt_sha256": "2240e723af5ce39e42eef74daefa44fa4bb68d81814da8aa03e1f55e56d2d504",
+      "batch_drugs": [
+        "ceftazidime",
+        "cobicistat",
+        "pirfenidone",
+        "cladribine",
+        "bimatoprost",
+        "diphenhydramine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cladribine",
+      "text": "+TMSB10 -MT2A +PLEC -FOSB +FTH1 -TFPI +ACTG1 -EZR +HLA-B -JUN +FN1 -RTN4 +KRT7 -PRRC2C +KRT18 -SLIT2 +IFITM3 -DOCK3 +C15ORF48 -MAP4K3 +ACTB -RYBP +RPLP2 -ZNF704 +EPS8L2 -NKAIN3 +RPL36 -RAB8B +CDH3 -SYT9 +OCIAD2 -DNM1L +CGN -AUTS2 +RPS25 -SMARCA5 +RPL35A -KPNA4 +SFTPA2 -HAS2",
+      "ended": false,
+      "seed": 172003,
+      "prompt_sha256": "b9194e60d294fb6883ebb771c5ec1459235469fa9d0312899d4db3f836cdc6e3",
+      "batch_drugs": [
+        "ceftazidime",
+        "cobicistat",
+        "pirfenidone",
+        "cladribine",
+        "bimatoprost",
+        "diphenhydramine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "bimatoprost",
+      "text": "+TMSB10 -SFTPA2 +ALDOA -MT-ND1 +ENO1 -MT-CO3 +HNRNPH1 -AKAP13 +DSP -NFKBIZ +PGK1 -MT-CO1 +RPS27A -ELF3 +RPS3 -MT-CYB +EEF1A1 -MT-CO2 +RPL36A -CD55 +KRT18 -FOSB +MYH9 -AREG +HSPA8 -JUND +MYL6 -MT-ND2 +RPL36 -DPP4 +EEF1D -PTP4A1 +KTN1 -KDM5B +RPL37 -DHFR +PLEC -MT-ND4L +HNRNPUL2 -MDK",
+      "ended": false,
+      "seed": 172003,
+      "prompt_sha256": "72a6d98efd1c21a215784a50ade00531b28c1c370f878699266e91696eb46b6d",
+      "batch_drugs": [
+        "ceftazidime",
+        "cobicistat",
+        "pirfenidone",
+        "cladribine",
+        "bimatoprost",
+        "diphenhydramine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "diphenhydramine",
+      "text": "+TMSB10 -SDC4 +FTH1 -FOSB +FN1 -MT2A +PLEC -RTN4 +CLIP2 -DSTN +HLA-B -EPS8 +CTSD -MIDN +EEF1A2 -SEMA4A +C1R -SENP3 +LSR -NKAIN3 +C15ORF39 -MED12L +VEGFA -ZNF576 +PKM -DHRS7B +PLP2 -PCDHGA8 +BCL9L -KLRC4-KLRK1 +PFKFB4 -BHLHE41 +RRP1 -ABITRAM +HPCAL4 -MAP9 +GPI -SURF6 +BEST1 -UNC13A",
+      "ended": false,
+      "seed": 172003,
+      "prompt_sha256": "bfdcd5c39561c8ad68808b45cf0d089d26383354f35dfbfd4ed8ffabc3265c64",
+      "batch_drugs": [
+        "ceftazidime",
+        "cobicistat",
+        "pirfenidone",
+        "cladribine",
+        "bimatoprost",
+        "diphenhydramine"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

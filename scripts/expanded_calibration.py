@@ -75,16 +75,11 @@ def main():
     )
     ax.set_yticks(
         y,
-        [
-            f"{drug}  ({'peptide' if row.screen_stratum == 'peptide' else row.screen_stratum})"
-            for drug, row in shown.iterrows()
-        ],
+        [f"{drug}  ({row.screen_stratum})" for drug, row in shown.iterrows()],
     )
     ax.invert_yaxis()
     ax.set_xlabel("Lower of the two human cohort RNA reversal scores")
-    ax.set_title(
-        "The three leading drugs in each group, before and after repeat inference"
-    )
+    ax.set_title("RNA scores on repeat inference")
     ax.legend(loc="best", frameon=False, fontsize=9)
     ax.spines[["right", "top"]].set_visible(False)
     fig.savefig(ROOT / "replication.png", dpi=160)

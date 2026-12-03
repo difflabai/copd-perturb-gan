@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 11,
+    "prompts_sha256": "53af7c93f4ecf09713a265021506f4cce3f61cd5af072a742aa3016b66d19e7a"
+  },
+  "predictions": [
+    {
+      "drug": "famotidine",
+      "text": "+TMSB10 -MT-ND5 +FTH1 -SEMA4A +PLEC -TMEM231 +CLIP2 -ARHGAP20 +INF2 -MMD +VEGFA -KLRC4-KLRK1 +C15ORF39 -KLRK1 +DVL3 -MED12L +BEST1 -ALCAM +PFKFB4 -BHLHE41 +ISYNA1 -SURF6 +CAPN15 -UNC13A +LSR -ZNF576 +RNF187 -COL24A1 +STARD10 -COMMD2 +LTBP3 -KLRC4 +NTAQ1 -FZD7 +COIL -SPX +PLP2 -ZNF346 +BCL9L -MTMR2",
+      "ended": false,
+      "seed": 171011,
+      "prompt_sha256": "2f3cbc230991e102da820e3896ffd062c8b431bc4935e200f15c819ec053c09e",
+      "batch_drugs": [
+        "famotidine",
+        "ketorolac tromethamine",
+        "diphenhydramine",
+        "omeprazole magnesium",
+        "cladribine",
+        "metronidazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ketorolac tromethamine",
+      "text": "+FTH1 -MT2A +TMSB10 -RRAD +PLEC -PRRC2C +FN1 -FOSB +MDK -CRIM1 +FTL -CTTNBP2NL +UBC -MMD +RPL17 -JUNB +EEF1A2 -ETNK1 +MARCKSL1 -SRSF7 +ALDOA -ATF4 +TALDO1 -ZNF365 +KRT18 -SYT9 +MYL6 -SURF6 +MDH2 -HAS2 +PGK1 -BHLHE41 +SFTPA2 -ZNF576 +KRT7 -SPRED3 +ISYNA1 -LIF +RPL36 -ZNF281",
+      "ended": false,
+      "seed": 171011,
+      "prompt_sha256": "1a0ad56ee5ba023cc7e47d23ceef8648443626e8f97ddbe2e0e174d4a7a32e93",
+      "batch_drugs": [
+        "famotidine",
+        "ketorolac tromethamine",
+        "diphenhydramine",
+        "omeprazole magnesium",
+        "cladribine",
+        "metronidazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "diphenhydramine",
+      "text": "+PLEC -MT-CYB +BCL9L -MT-CO3 +CLIP2 -MT-ND4 +CDH1 -MT-ND3 +FN1 -MT-ND1 +PKM -MT-ND5 +LENG8 -MT-ATP6 +MED15 -MT2A +CSRP1 -CYB5A +TMSB10 -FOSB +LSR -CXCL2 +GPI -SDC4 +C15ORF39 -NFKB1 +CIB1 -SEMA4A +VEGFA -MMD +PLP2 -SURF6 +PHLDA1 -DHRS7B +INF2 -ABITRAM +PRR36 -PIP4P1 +PRRC2A -MED12L",
+      "ended": false,
+      "seed": 171011,
+      "prompt_sha256": "1337546ca3ddf0432c9340afe3b485a9d4708a2d44dac8536f6b31ca2b4ff977",
+      "batch_drugs": [
+        "famotidine",
+        "ketorolac tromethamine",
+        "diphenhydramine",
+        "omeprazole magnesium",
+        "cladribine",
+        "metronidazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "omeprazole magnesium",
+      "text": "+PLEC -SFTPA2 +MYH9 -SFTPA1 +INF2 -NPC2 +NCOR2 -SFTPB +SLC39A14 -MT-CYB +FN1 -MT-CO3 +COL6A2 -MT-ND2 +ZMIZ2 -CXCL2 +GGA1 -MT-ATP6 +ARHGAP23 -MT-ND5 +PRRC2A -MT-ND1 +DDX39B -MT-ND3 +FLNC -SLC34A2 +AGRN -MT2A +PKM -JUND +CEP170B -FOSB +CORO7 -AKAP13 +NES -TCIM +RIPOR1 -IFITM3 +ISYNA1 -GPRC5A",
+      "ended": false,
+      "seed": 171011,
+      "prompt_sha256": "9a040cbdb0efef16f39976f9aa5662ec75f93fa98f4a0952286c4f0f28da6a73",
+      "batch_drugs": [
+        "famotidine",
+        "ketorolac tromethamine",
+        "diphenhydramine",
+        "omeprazole magnesium",
+        "cladribine",
+        "metronidazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cladribine",
+      "text": "+PLEC -MT2A +TMSB10 -EZR +NUDC -RND3 +FTH1 -NKAIN3 +FAS -DNM1L +MYL6 -ARHGDIA +STARD10 -SUCO +SLC4A2 -HDAC9 +ISYNA1 -SYT9 +TCEAL8 -SEMA4A +TMEM30B -H1-4 +HPCAL4 -CFAP210 +VWA5B2 -AIM2 +BEST1 -MAP4K3 +BRF1 -C9 +ISYNA1 -PON3 +FN1 -DOCK3 +EEF1A2 -B4GALNT3 +NDUFC1 -TMEM231 +HSBP1 -ZNF704",
+      "ended": false,
+      "seed": 171011,
+      "prompt_sha256": "96f1d307f1e567ef593d1ddf162fda90b67e3d122698db552e7160b08818ceb5",
+      "batch_drugs": [
+        "famotidine",
+        "ketorolac tromethamine",
+        "diphenhydramine",
+        "omeprazole magnesium",
+        "cladribine",
+        "metronidazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "metronidazole",
+      "text": "+PLEC -C4BPA +FN1 -MT2A +FTH1 -FOSB +PSAP -MED13 +TMSB10 -MMD +INF2 -SYT9 +EEF1A2 -CRIM1 +ACTG1 -PMP22 +LSR -KLRC4-KLRK1 +C15ORF39 -DHRS7B +SLC39A14 -MIDN +ZMIZ2 -MAP9 +NKAIN1 -SURF6 +CLIP2 -AHCYL1 +COL6A2 -KCMF1 +LENG8 -ARHGAP20 +PRRC2A -EVL +PYGB -FOXA2 +NKAIN1 -GDAP2 +TGFBI -ZNF704",
+      "ended": false,
+      "seed": 171011,
+      "prompt_sha256": "98b113ce51f36a23d27c90c3cd2959aef51a415c6b68b2307d8212f15b6cc12b",
+      "batch_drugs": [
+        "famotidine",
+        "ketorolac tromethamine",
+        "diphenhydramine",
+        "omeprazole magnesium",
+        "cladribine",
+        "metronidazole"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

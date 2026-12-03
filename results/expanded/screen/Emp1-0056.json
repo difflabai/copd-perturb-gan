@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 56,
+    "prompts_sha256": "c25cc069404488837f99bdceafa8908afd74fdf99495507b091b05deac161c22"
+  },
+  "predictions": [
+    {
+      "drug": "hydroxocobalamin",
+      "text": "+TMSB10 -SFTPA2 +RPLP2 -JUN +PLEC -MT2A +RPS17 -CCN1 +RPS27A -JUNB +RPL13A -NFKBIZ +RPL31 -CXCL2 +RPS21 -CD55 +ATP5F1E -FOSB +RPS19 -ELF3 +RPS29 -CYB5A +RPL36A -SEMA4A +RPL17 -PTP4A1 +RPL35A -RND3 +RPL23A -RHOB +RPL36 -YBX3 +RPS23 -MMD +RPS15A -ZNF365 +RPL29 -TOR1AIP2 +RPS27 -AIM2",
+      "ended": false,
+      "seed": 170056,
+      "prompt_sha256": "b7e6191d9952904357c65018c06d210a34e0773d673a4cc2b0e60b38042a85a6",
+      "batch_drugs": [
+        "hydroxocobalamin",
+        "daptomycin",
+        "cosyntropin",
+        "glucagon",
+        "teriparatide",
+        "liraglutide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "daptomycin",
+      "text": "+IGFBP3 -HOPX +PLEC -ELF3 +NR3C2 -NR4A1 +CLMN -ASPH +DST -COX8A +ELK3 -MT-CO3 +TNIP2 -MT-CO1 +PVR -DNAJC3 +NHS -MLEC +GOLM1 -HAT1 +FGD6 -NDUFA4 +CD151 -RSRP1 +TUBA1A -RPS18 +HTT -RPL37A +AFAP1 -POLR2L +KCNQ5 -RPL24 +IL32 -ATP1B3 +SREBF2 -LRRC1 +PLEKHG3 -FUCA1 +MCAM -SRSF5",
+      "ended": false,
+      "seed": 170056,
+      "prompt_sha256": "1e08c98fa0a0a379687b1df59968a20e46fd435bc13b9dd0a8d6ffe76e2d6947",
+      "batch_drugs": [
+        "hydroxocobalamin",
+        "daptomycin",
+        "cosyntropin",
+        "glucagon",
+        "teriparatide",
+        "liraglutide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cosyntropin",
+      "text": "+TMSB10 -MT2A +RCAN3 -JUN +PAM16 -NFKBIZ +PTCRA -CXCL2 +ATPAF2 -JUNB +GATD1 -ERRFI1 +CSF2RA -SDC4 +TDP1 -PPP1R15A +RIPOR2 -FOSB +PYCR1 -RRAD +MYL6 -PTP4A1 +ATP5F1E -AKAP13 +TUBA4B -DUSP1 +CSF2RA -WSB1 +NUDC -RND3 +H3-7 -RHOB +RPS17 -RTN4 +SKA1 -NR4A2 +RPL29 -CLINT1 +GSDMA -CSNK1A1",
+      "ended": false,
+      "seed": 170056,
+      "prompt_sha256": "517c136da630301685530628b7df2cc43d2d6d1d332325a8c8d0073d652b90f2",
+      "batch_drugs": [
+        "hydroxocobalamin",
+        "daptomycin",
+        "cosyntropin",
+        "glucagon",
+        "teriparatide",
+        "liraglutide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "glucagon",
+      "text": "+TMSB10 -JUN +GAPDH -CXCL2 +PKM -MT2A +FN1 -ELF3 +FTH1 -KLF6 +HLA-B -CD55 +ENO1 -NFKBIZ +MDK -AKAP13 +PLEC -FOSB +EEF1A2 -PPP1R15A +STARD10 -TFPI +KDELR1 -SEMA4A +PHLDA1 -NKAIN3 +GM2A -TMEM231 +PGK1 -KRIT1 +ACTG1 -ZNF576 +MIF -KLRC4-KLRK1 +FTL -BHLHE41 +PPARD -SENP3 +HMGA1 -P2RY1",
+      "ended": false,
+      "seed": 170056,
+      "prompt_sha256": "49cc2f479f06b96371fed55f8ae3d1baf6d2926ca729aa5c3574f628a497cdb7",
+      "batch_drugs": [
+        "hydroxocobalamin",
+        "daptomycin",
+        "cosyntropin",
+        "glucagon",
+        "teriparatide",
+        "liraglutide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "teriparatide",
+      "text": "+TMSB10 -MT2A +MYL6 -CXCL2 +PKM -ARHGAP20 +INF2 -ATF4 +PLEC -DHRS7B +PLP2 -MMD +NOSIP -TMEM231 +BAZ2A -ATF4 +MINK1 -ARHGDIA +EEF1A2 -JUNB +GID8 -FZD7 +CTDSP2 -KRIT1 +SFTPA2 -BHLHE41 +ST13 -KLRC4-KLRK1 +PPARD -KLRK1 +RBM25 -ZNF576 +KDELR1 -NKAIN3 +VEZF1 -MRPS14 +HPCAL4 -MTMR2 +FOXJ1 -UNC13A",
+      "ended": false,
+      "seed": 170056,
+      "prompt_sha256": "1ddb2b3f887cbf623c5b1f6a9339f2f464c31c6466a04da821c239af2e7e1d2d",
+      "batch_drugs": [
+        "hydroxocobalamin",
+        "daptomycin",
+        "cosyntropin",
+        "glucagon",
+        "teriparatide",
+        "liraglutide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "liraglutide",
+      "text": "+TMSB10 -CXCL2 +HLA-B -SFTPB +FTH1 -SFTPA2 +RCAN3 -SFTPC +MDK -SFTPD +HLA-C -MT2A +ACTB -LTBP1 +PLEC -PON3 +CLCN7 -ZNF576 +C15ORF39 -KLRC4-KLRK1 +PTTG1IP -SEMA4A +VEGFA -SENP3 +PGK1 -BHLHE41 +CEP170B -DHRS7B +MEST -ZNF576 +EEF1A2 -UNC13A +STARD10 -KRIT1 +MOSPD3 -MED12L +GSDMD -EML6 +ATPAF2 -SPX",
+      "ended": false,
+      "seed": 170056,
+      "prompt_sha256": "33f44fc34dfd5815db3ec0aee64e84e5603aab0ffce18fcbc913e9fec7e34c6f",
+      "batch_drugs": [
+        "hydroxocobalamin",
+        "daptomycin",
+        "cosyntropin",
+        "glucagon",
+        "teriparatide",
+        "liraglutide"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

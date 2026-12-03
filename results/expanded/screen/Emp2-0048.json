@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 48,
+    "prompts_sha256": "fc39c15bb94d23d2cf46bd909e58cfde5776f34e3b4ad26219b9d889855e9191"
+  },
+  "predictions": [
+    {
+      "drug": "tradipitant",
+      "text": "+TMSB10 -MT-CYB +FTH1 -CXCL2 +PGK1 -MT-ND5 +RPL36 -MT-CO3 +RPS15A -FOSB +RPL35A -TOP1 +RPL17 -PPP1R15A +RPS21 -SRSF7 +RPL12 -APLP2 +RPL28 -PPP2CB +RPL18A -HNRNPU +RPL37 -SAR1A +RPS17 -RTN4 +RPL34 -SEMA4A +RPLP0 -SRSF10 +RPS27A -PHF6 +ACTG1 -PRRC2C +RPS19 -GBF1 +RPL31 -HEXA +RPLP2 -CRIM1",
+      "ended": false,
+      "seed": 171048,
+      "prompt_sha256": "275e69eebead74ac74c9d9a007bc01a93214762ad42ccecb468adff647de02ff",
+      "batch_drugs": [
+        "tradipitant",
+        "meloxicam",
+        "malathion",
+        "lubiprostone",
+        "indomethacin",
+        "calcifediol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "meloxicam",
+      "text": "+CHRNB4 -SFTPD +RIPOR2 -MT2A +CSF2RA -RRAD +FN1 -MED13 +TMSB10 -CTTNBP2NL +PLEC -PELO +ODAD4 -MMD +PABPC1 -TMEM231 +RASA4 -ETNK1 +ARPC3 -ATF4 +MARCKSL1 -MTMR2 +SQSTM1 -ZNF704 +ACTG1 -CRIM1 +ACTB -SENP3 +INF2 -SRSF7 +EEF1A2 -SYT9 +NES -PCDHGA8 +SOX4 -SPRED3 +SDHAF4 -ZNF576 +IQANK1 -ZNF365",
+      "ended": false,
+      "seed": 171048,
+      "prompt_sha256": "dea0d0da06b85f8e526a37da43577bedbb1bfc019ecee0622b70f616a3bc684c",
+      "batch_drugs": [
+        "tradipitant",
+        "meloxicam",
+        "malathion",
+        "lubiprostone",
+        "indomethacin",
+        "calcifediol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "malathion",
+      "text": "+FN1 -ADCK5 +TMSB10 -ARHGAP20 +HMGA1 -KCTD8 +IGF2 -DUSP14 +COL6A3 -SEMA4A +P4HB -MID1IP1 +SNX3 -KPNA4 +COPG1 -MT-CYB +PFN1 -FXYD3 +ZMIZ2 -FOSB +MLX -H1-0 +INF2 -NBPF20 +GATD1 -PYGO2 +SLC25A6 -ZNF576 +ARPC1B -LINS1 +PCBP1 -PPP1R18 +RPL17 -BDNF +FTH1 -ADCK5 +YWHAE -RTKN +MDH2 -ARHGDIA",
+      "ended": false,
+      "seed": 171048,
+      "prompt_sha256": "c42de5091fcbb46dff060319dbdf78f8c9b1b2238b4c3a59caeca0c2cf65489b",
+      "batch_drugs": [
+        "tradipitant",
+        "meloxicam",
+        "malathion",
+        "lubiprostone",
+        "indomethacin",
+        "calcifediol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "lubiprostone",
+      "text": "+FTH1 -CYP4B1 +PLEC -SEMA4A +VEGFA -P2RY1 +HMGA1 -KLRC4-KLRK1 +TMSB10 -MMD +KDELR1 -ARHGAP20 +PHLDA1 -ZNF576 +BCL9L -UNC13A +GPI -DHRS7B +DRAP1 -CCNT1 +PRRC2A -COMMD2 +PKM -TMEM231 +SOX4 -AIM2 +C15ORF39 -BDNF +RASA4 -DYRK3 +CLIP2 -KIAA0753 +RPS15A -GUCY1A2 +LTBP3 -BHLHE41 +HPCAL4 -MTMR2 +CTSD -GINS3",
+      "ended": false,
+      "seed": 171048,
+      "prompt_sha256": "1f32006a8218e7768e09cc16ca7345f1c9252c688f99f68e41ef0be81872837b",
+      "batch_drugs": [
+        "tradipitant",
+        "meloxicam",
+        "malathion",
+        "lubiprostone",
+        "indomethacin",
+        "calcifediol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "indomethacin",
+      "text": "+TMSB10 -NKAIN3 +PLEC -TMEM231 +PGK1 -SEMA4A +ACTG1 -BHLHE41 +FTH1 -KLRC4-KLRK1 +PKM -ZNF576 +PHLDA1 -UNC13A +STARD10 -H1-4 +CAST -ARHGAP20 +SMYD2 -MMD +LTBP3 -ATF4 +ISYNA1 -ARHGDIA +CEP170B -PIP4P1 +NKAIN1 -PON3 +PRR36 -KLRK1 +CSF2RA -MED12L +CNIH4 -NPFFR1 +VEZF1 -LINS1 +C15ORF39 -KLRC4 +MTURN -KIF5C",
+      "ended": false,
+      "seed": 171048,
+      "prompt_sha256": "4c1e88e802599fee236d118be42611c0bf5e66c944f4836b1ee6d14396815030",
+      "batch_drugs": [
+        "tradipitant",
+        "meloxicam",
+        "malathion",
+        "lubiprostone",
+        "indomethacin",
+        "calcifediol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "calcifediol",
+      "text": "+TMSB10 -CXCL2 +FTH1 -MT2A +PLEC -ALCAM +PHLDA1 -SEMA4A +RPL17 -DHRS7B +PPARD -SPX +HMGA1 -ATF4 +BCL9L -KLRC4-KLRK1 +CRTC2 -ZNF576 +VEZF1 -FZD7 +PLBD2 -P2RY1 +PLP2 -ARHGAP20 +C15ORF39 -DYRK3 +MINK1 -BHLHE41 +RHOC -GUCY1A2 +DPH2 -TMEM231 +LTBP3 -NKAIN3 +ISYNA1 -KLRK1 +SLC4A2 -HDX +ITPA -UNC13A",
+      "ended": false,
+      "seed": 171048,
+      "prompt_sha256": "d2a058af044108b0406b0f2e75bb5b0efb9dbd453e5301bccedf915c6226ecd9",
+      "batch_drugs": [
+        "tradipitant",
+        "meloxicam",
+        "malathion",
+        "lubiprostone",
+        "indomethacin",
+        "calcifediol"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

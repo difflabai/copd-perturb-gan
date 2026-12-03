@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 39,
+    "prompts_sha256": "341838dff66fe0f12f3611f9f84e9a162b26ba18e4ce3f49bf0709d3fc946215"
+  },
+  "predictions": [
+    {
+      "drug": "gatifloxacin",
+      "text": "+ACTG1 -MT2A +TMSB10 -RRAD +PLEC -SRSF7 +FN1 -PTP4A1 +FTH1 -FOSB +VGLL3 -TOP1 +PGK1 -MED13 +AFAP1 -MFSD2A +F11R -TOR1AIP2 +CDCP1 -SAR1A +KRT7 -PRRC2C +KRT19 -HEXA +CGN -ATF4 +SBF2 -CSNK1A1 +STARD10 -SCML1 +SCUBE3 -SYT9 +ST6GALNAC5 -ABL2 +CEP170B -SURF6 +BTBD8 -RND3 +MARCKSL1 -GUCY1A2",
+      "ended": false,
+      "seed": 171039,
+      "prompt_sha256": "a6520ba67d5050f9ff70fcca4bb33009aa58ff5aab84ed5908280943a03ec514",
+      "batch_drugs": [
+        "gatifloxacin",
+        "lidocaine",
+        "finafloxacin",
+        "cetirizine hydrochloride",
+        "repotrectinib",
+        "delgocitinib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "lidocaine",
+      "text": "+PLEC -NPC2 +PHLDA1 -MT2A +TMSB10 -CXCL2 +HSPA8 -IFI27 +EEF2 -SEMA4A +RPS15A -ARHGAP20 +PKM -GUCY1A2 +ISYNA1 -AIM2 +BAZ2A -ATF4 +EEF1A1 -SURF6 +MYH9 -BHLHE41 +BCL9L -MORN2 +CTDSP2 -DYRK3 +RPL36A -TMEM231 +RPS25 -KLRC4-KLRK1 +RPL18A -KLRK1 +VEZF1 -MMD +RPL29 -KLRC4 +RRP1 -ZNF576 +CEP170B -MED12L",
+      "ended": false,
+      "seed": 171039,
+      "prompt_sha256": "081c3fdee6fe999926b70cf64fe0ab222fbed0b5e0fcc0460b7dfcb4a93f7b94",
+      "batch_drugs": [
+        "gatifloxacin",
+        "lidocaine",
+        "finafloxacin",
+        "cetirizine hydrochloride",
+        "repotrectinib",
+        "delgocitinib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "finafloxacin",
+      "text": "+TMSB10 -CYP4B1 +FTH1 -SYT9 +PLEC -MT2A +GATAD2B -CXCL2 +RNF187 -SEMA4A +PFKFB4 -PON3 +PRR36 -SURF6 +DRAP1 -ZNF12 +DDX42 -ZNF576 +VEZF1 -MAP9 +CLIP2 -TMEM231 +BCL9L -LINS1 +CRTC1 -DHRS7B +ZFYVE1 -BHLHE41 +TCIRG1 -ATF4 +HPCAL4 -COMMD2 +ISYNA1 -CDKN2AIPNL +PHLDA1 -UNC13A +SLC4A2 -KLRC4 +RIPOR1 -ABITRAM",
+      "ended": false,
+      "seed": 171039,
+      "prompt_sha256": "fa6c1f315e02b97a8755e29d350c5917970a4464f16dfe95af9a65d65598e174",
+      "batch_drugs": [
+        "gatifloxacin",
+        "lidocaine",
+        "finafloxacin",
+        "cetirizine hydrochloride",
+        "repotrectinib",
+        "delgocitinib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cetirizine hydrochloride",
+      "text": "+EGR1 -MT2A +TMSB10 -CXCL2 +PHLDA1 -RRAD +HES1 -ASPH +CSF2RA -ALCAM +FOS -PPP2CB +PLEC -NUP58 +PHLDA2 -AHCYL1 +NCOR2 -DNAJA1 +KDELR1 -BHLHE41 +MARCKSL1 -SLC36A4 +NR4A2 -EYA4 +PKM -DYRK3 +VEGFA -ZNF576 +ISYNA1 -MTMR2 +TIMP1 -MMD +LSR -DYRK3 +INF2 -ZNF365 +PPARD -TMEM231 +STARD10 -UNC13A",
+      "ended": false,
+      "seed": 171039,
+      "prompt_sha256": "dfe08507a88fa3bc0ed7fc1126629e4648b26db0886aec8fc0f3d987c9cbc85a",
+      "batch_drugs": [
+        "gatifloxacin",
+        "lidocaine",
+        "finafloxacin",
+        "cetirizine hydrochloride",
+        "repotrectinib",
+        "delgocitinib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "repotrectinib",
+      "text": "+NECTIN4 -MT2A +CACNG2 -RRAD +TMSB10 -TOP1 +FTH1 -PRRC2C +HSPB1 -SDC4 +CRABP2 -SRSF7 +RCAN3 -FOSB +UBC -SLC36A4 +TGFBI -DYRK3 +FN1 -ATF4 +ACTG1 -C1D +EEF1A2 -DNAJA1 +IFITM3 -ERGIC2 +SMARCD3 -BHLHE41 +PLEC -MMD +PRR36 -ZNF704 +RPS15A -ZNF576 +MARCKSL1 -SPRED3 +INF2 -DNM1L +CAST -TMEM231",
+      "ended": false,
+      "seed": 171039,
+      "prompt_sha256": "e189bbeba09f908f5cabb0b2582b38b866e04e58d3962de4f8617c0d4fc84cb8",
+      "batch_drugs": [
+        "gatifloxacin",
+        "lidocaine",
+        "finafloxacin",
+        "cetirizine hydrochloride",
+        "repotrectinib",
+        "delgocitinib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "delgocitinib",
+      "text": "+FN1 -MT2A +TMSB10 -SRSF7 +FTH1 -PRRC2C +PLEC -FOSB +PGK1 -RAB8B +FTL -CTTNBP2NL +HLA-A -GBF1 +RPL36 -SCML1 +CDCP1 -TMEM231 +RPL17 -MMD +RPL31 -ATF4 +HLA-B -NKAIN3 +RPS15A -DYRK3 +RPL13A -SYT9 +UBC -KLRK1 +RPLP2 -ZNF365 +RPL18A -UNC13A +RPS19 -MTMR2 +RPS27A -KLRC4-KLRK1 +RPL35A -HOXD3",
+      "ended": false,
+      "seed": 171039,
+      "prompt_sha256": "3487f7311e934644f1c6910336b5aa81d8ca5ca41d001be58ca318e12c3cf5fc",
+      "batch_drugs": [
+        "gatifloxacin",
+        "lidocaine",
+        "finafloxacin",
+        "cetirizine hydrochloride",
+        "repotrectinib",
+        "delgocitinib"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

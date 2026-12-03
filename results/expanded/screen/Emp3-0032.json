@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 32,
+    "prompts_sha256": "45bf49297bdfe54707853757000991809e5a361c763c83e51b7909514181a853"
+  },
+  "predictions": [
+    {
+      "drug": "nadolol",
+      "text": "+TMSB10 -CXCL2 +FN1 -NPC2 +PLEC -MT-CO3 +PRRC2A -MT-CYB +PFKFB4 -MT-ND4 +PFKFB4 -MT-ND3 +LTBP3 -MT-ND1 +GATAD2B -TPT1 +SLC4A2 -MT-ND4L +MIDEAS -MT2A +PRR36 -RPL15 +LAMA5 -IER3 +RIPOR1 -MT-CO2 +MINK1 -S100A10 +PIAS3 -RPS19 +PRR36 -ROMO1 +EPN1 -ZNF576 +ZFYVE1 -ATF4 +CRTC2 -LINS1 +CDC42EP1 -IL1A",
+      "ended": false,
+      "seed": 172032,
+      "prompt_sha256": "da8aad17b0e257ba9f8f0dc518ffedb1c817477bc64afa762d3b15818e628905",
+      "batch_drugs": [
+        "nadolol",
+        "amlodipine",
+        "digoxin",
+        "pseudoephedrine hydrochloride",
+        "acetylcysteine",
+        "ergocalciferol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "amlodipine",
+      "text": "+FN1 -ADCK5 +TMSB10 -ARHGAP20 +FTH1 -IL1A +HMGA1 -ZNF576 +SNX3 -SEMA4A +INF2 -KCTD8 +COL6A3 -BDNF +PXN -SYT9 +OS9 -PYGO2 +PLEC -MID1IP1 +LSR -EDC3 +SLC25A6 -DHRS7B +IGF2 -PCDHGA8 +RASA4 -ARHGDIA +DKK3 -DYRK3 +BMERB1 -FXYD3 +RPL17 -MAP9 +RPS15A -SPX +ARF1 -TRIM54 +MT-ND4L -KPNA4",
+      "ended": false,
+      "seed": 172032,
+      "prompt_sha256": "f736040bb7bd3cc076bc2b7bfb54e99c2ef63bdb722fc854ce0fcfdaf73f8fef",
+      "batch_drugs": [
+        "nadolol",
+        "amlodipine",
+        "digoxin",
+        "pseudoephedrine hydrochloride",
+        "acetylcysteine",
+        "ergocalciferol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "digoxin",
+      "text": "+TMSB10 -CYP4B1 +PLEC -SEMA4A +SLC2A1 -CXCL1 +VEZF1 -MMD +GPI -ARHGAP20 +KRT18 -KLRC4-KLRK1 +JADE2 -PON3 +CSNK1D -BHLHE41 +CEP170B -TMEM231 +RPS15A -ZNF576 +RRP1 -AIM2 +ISYNA1 -MRPS14 +ACTN4 -DHRS7B +ASL -MID1IP1 +PGK1 -COL24A1 +AGRN -GUCY1A2 +SLC4A2 -AGO3 +DPH2 -SIAH1 +CLIP2 -ZNF346 +ATP11B -GINS3",
+      "ended": false,
+      "seed": 172032,
+      "prompt_sha256": "fa7024f909d9970925cf378eb9e057cb0e6ed115005f0354cbd53c48c89c1d1f",
+      "batch_drugs": [
+        "nadolol",
+        "amlodipine",
+        "digoxin",
+        "pseudoephedrine hydrochloride",
+        "acetylcysteine",
+        "ergocalciferol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "pseudoephedrine hydrochloride",
+      "text": "+PLEC -RTN4 +TMSB10 -FOSB +LSR -MT2A +PRR36 -MT-ND5 +GPI -TFPI +INF2 -RND3 +RNF187 -AIM2 +SOX4 -CRIM1 +CTSA -NKAIN3 +FN1 -MMD +PIAS3 -SYT9 +TMC4 -DYRK3 +CDH3 -DHRS7B +ISYNA1 -ZNF576 +PALM -UNC13A +MARCKSL1 -ZNF365 +SLC4A2 -PHF6 +PLPP2 -TMEM231 +TCIRG1 -MAP9 +AGRN -SEMA4A",
+      "ended": false,
+      "seed": 172032,
+      "prompt_sha256": "1171cf4a355a8ff1d5f8e2e1f9219619fd2ca733bd1e0e9f995319e59be7e677",
+      "batch_drugs": [
+        "nadolol",
+        "amlodipine",
+        "digoxin",
+        "pseudoephedrine hydrochloride",
+        "acetylcysteine",
+        "ergocalciferol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "acetylcysteine",
+      "text": "+TMSB10 -SFTPA2 +PLEC -ELF3 +FN1 -MT-ND5 +HLA-B -MT-CYB +FTH1 -MT-CO3 +EPS8L2 -MT2A +C15ORF39 -FOSB +PRR36 -TFPI +ACTG1 -TOP1 +INF2 -RTN4 +KRT18 -EPS8 +PLEC -MFSD2A +ACTB -SEMA4A +GPI -RND3 +PXN -AIM2 +MARCKSL1 -PRRC2C +PHLDA1 -BHLHE41 +SLC4A2 -SYT9 +BEST1 -LIF +IL27RA -MED12L",
+      "ended": false,
+      "seed": 172032,
+      "prompt_sha256": "3aa2cc222ba3c8d526ad3f29647bf3deb962b47419dc80f3bc76a2883f2dc4a9",
+      "batch_drugs": [
+        "nadolol",
+        "amlodipine",
+        "digoxin",
+        "pseudoephedrine hydrochloride",
+        "acetylcysteine",
+        "ergocalciferol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ergocalciferol",
+      "text": "+TMSB10 -SFTPA2 +ALDOA -SFTPB +KRT18 -MT-ND1 +ACTB -MT-CO3 +MYL6 -MT-CYB +PLEC -MT-CO1 +APLP2 -MT-CO2 +HSPA8 -MT-ND4L +MYH9 -NFKBIZ +PGK1 -JUND +HSP90AB1 -SLC34A2 +TACSTD2 -MT-ND2 +DSP -NPC2 +HMGN2 -RNASE1 +DSP -ZFP36 +ENO1 -MGLL +MSN -BTG2 +KRT19 -MT-ATP6 +CCNB1 -MDK +INCENP -LITAF",
+      "ended": false,
+      "seed": 172032,
+      "prompt_sha256": "30442851e897d1242770f94ae8604eec520bbf94882e49b43d17889a8b35bf8e",
+      "batch_drugs": [
+        "nadolol",
+        "amlodipine",
+        "digoxin",
+        "pseudoephedrine hydrochloride",
+        "acetylcysteine",
+        "ergocalciferol"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

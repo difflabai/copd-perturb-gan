@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 52,
+    "prompts_sha256": "d08280f28980a9614884235d4a824f042835c142805023ab295d75192c9cdceb"
+  },
+  "predictions": [
+    {
+      "drug": "flunisolide",
+      "text": "+FTH1 -JUN +TMSB10 -MT2A +ACTB -RRAD +ACTG1 -EZR +PLEC -RTN4 +FN1 -FOSB +EEF1A2 -RND3 +C15ORF39 -SLIT2 +INF2 -NKAIN3 +C1R -CTTNBP2NL +PFKFB4 -HMGCS1 +RPS15A -TLE4 +KDELR1 -PPP2CB +CTSA -DNM1L +ISYNA1 -USP22 +PKM -PPFIBP1 +HPCAL4 -CRIM1 +CD276 -CETN2 +PRR36 -GUCY1A2 +NKAIN1 -ATP6V1D",
+      "ended": false,
+      "seed": 171052,
+      "prompt_sha256": "0ef9dc30a90a953b27f820fac8dabad3596c053e4131aea19525370a734064ba",
+      "batch_drugs": [
+        "flunisolide",
+        "ergocalciferol",
+        "trimethoprim",
+        "rivaroxaban",
+        "ivacaftor",
+        "mavacamten"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ergocalciferol",
+      "text": "+TMSB10 -SFTPB +ACTB -SFTPA2 +ALDOA -SLC34A2 +KRT18 -MT-ND1 +MYH9 -MT-CO3 +MYL6 -MT-CYB +PLEC -MT-CO1 +DSP -MT-CO2 +MSN -NPC2 +PGK1 -JUND +ENO1 -BTG2 +APLP2 -DHFR +LAMC1 -MT-ND4L +KTN1 -FASN +NFE2L1 -MDK +NUMA1 -AMIGO2 +HMGN2 -LITAF +HNRNPUL2 -LY6E +RBBP7 -PPP2R5C +TACSTD2 -LAMTOR3",
+      "ended": false,
+      "seed": 171052,
+      "prompt_sha256": "4fa6e9713cc20366670df3a328f73941ab8524d6a689e5a4ce35d43b59ebcf6e",
+      "batch_drugs": [
+        "flunisolide",
+        "ergocalciferol",
+        "trimethoprim",
+        "rivaroxaban",
+        "ivacaftor",
+        "mavacamten"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "trimethoprim",
+      "text": "+FN1 -MT2A +PLEC -FOSB +TMSB10 -MT-CYB +GPI -MT-ND5 +PRRC2A -NFKB1 +VEZF1 -SYT9 +DHCR24 -DHRS7B +PRR36 -MMD +BCL9L -AIM2 +PFKFB4 -ZNF576 +ISYNA1 -MTMR2 +DVL3 -SEMA4A +PKM -BHLHE41 +CAMKK2 -TMEM231 +SLC4A2 -IL1A +KDELR1 -SURF6 +INF2 -MED12L +TCIRG1 -PCDHGA8 +STARD10 -CFAP210 +ZMIZ2 -SPX",
+      "ended": false,
+      "seed": 171052,
+      "prompt_sha256": "8f0538931b17ac4f11843a027706c5cdb7bb2814ae34e8c1b9f5dce7b68d968d",
+      "batch_drugs": [
+        "flunisolide",
+        "ergocalciferol",
+        "trimethoprim",
+        "rivaroxaban",
+        "ivacaftor",
+        "mavacamten"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "rivaroxaban",
+      "text": "+FTH1 -FOSB +TMSB10 -MT2A +PGK1 -PRRC2C +MDK -ALCAM +HSPB1 -SEMA4A +MIF -TOR1AIP2 +LITAF -SAR1A +CAST -HEXA +ACTG1 -ARHGDIA +ACTB -EIF4B +PKM -AHCYL1 +RPL23A -DNAJA1 +CNIH4 -CSNK1A1 +KXD1 -DHRS7B +HLA-A -PPP1R15B +TGFBI -BHLHE41 +RPL36 -SPRED3 +RPS15A -NKAIN3 +RPL35A -TMEM231 +GPX4 -MED12L",
+      "ended": false,
+      "seed": 171052,
+      "prompt_sha256": "72622ec8efe3ccb21c3f9b9184455bceab014e0cea19aef3d82d446cd3becb38",
+      "batch_drugs": [
+        "flunisolide",
+        "ergocalciferol",
+        "trimethoprim",
+        "rivaroxaban",
+        "ivacaftor",
+        "mavacamten"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ivacaftor",
+      "text": "+TMSB10 -MT-CYB +CSF2RA -CYB5A +FN1 -MT2A +PABPC1 -RRAD +RCAN3 -SDC4 +FTH1 -ALCAM +TIMP1 -MT-ND5 +CUX2 -JUNB +RPL17 -PRRC2C +PLEC -TOR1AIP2 +EEF1A2 -MIDN +C15ORF39 -CSNK1A1 +MARCKSL1 -SRSF7 +PGK1 -EZR +ISYNA1 -SEMA4A +NKAIN1 -TOP1 +GATD1 -RTN4 +NES -ETNK1 +KDELR1 -ZNF704 +PRR36 -DOCK3",
+      "ended": false,
+      "seed": 171052,
+      "prompt_sha256": "8085301bcd2e836dfc2b998405012bc692d93e3bf75166faa78fa055b52bb2c1",
+      "batch_drugs": [
+        "flunisolide",
+        "ergocalciferol",
+        "trimethoprim",
+        "rivaroxaban",
+        "ivacaftor",
+        "mavacamten"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "mavacamten",
+      "text": "+TMSB10 -SFTPD +PLEC -MT-ND5 +KDELR1 -MT-CYB +PKM -FOSB +PGK1 -MT2A +KRT18 -MT-ND1 +KRT19 -NFKB1 +ACTB -SEMA4A +BCL9L -SENP3 +ASL -NRG1 +FTH1 -MMD +CIB1 -ARHGAP20 +MYL6 -KLRC4-KLRK1 +HMGA1 -KRIT1 +INF2 -ARRDC4 +CEP170B -ZNF576 +STARD10 -ZNF268 +VEZF1 -TMEM231 +SMIM26 -UNC13A +PRR36 -SURF6",
+      "ended": false,
+      "seed": 171052,
+      "prompt_sha256": "3f5d54b8b96e5af4f47f84b4a68074388c78a7c896f1668516f83f5a541165ed",
+      "batch_drugs": [
+        "flunisolide",
+        "ergocalciferol",
+        "trimethoprim",
+        "rivaroxaban",
+        "ivacaftor",
+        "mavacamten"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

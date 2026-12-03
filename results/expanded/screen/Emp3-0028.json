@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 28,
+    "prompts_sha256": "d9949032f5805a57f2c3f48c4d3d3b4105834ce0ad8b3073000f55220dbdb31a"
+  },
+  "predictions": [
+    {
+      "drug": "vinblastine sulfate",
+      "text": "+COL1A1 -JUN +SCUBE3 -ELF3 +FN1 -CYP4B1 +ORM1 -MT2A +FTH1 -ASPH +SEC14L5 -FOSB +TMSB10 -NFKBIZ +SFTPA2 -CRIM1 +IQANK1 -RDH10 +SCUBE3 -TFPI +CUX2 -RND3 +ANXA13 -CTTNBP2NL +PTCRA -NR4A2 +APOA2 -MIDN +NES -JUNB +NKAIN1 -DOCK3 +VEZF1 -RORA +NKAIN1 -RAB8B +SPARC -CSNK1A1 +PYGB -HAS2",
+      "ended": false,
+      "seed": 172028,
+      "prompt_sha256": "e453c1504c8f6c2c68c982e5e6c75038d66281db71a7eb9241724f4e77e611fb",
+      "batch_drugs": [
+        "vinblastine sulfate",
+        "dronedarone",
+        "hydrocortisone",
+        "meloxicam",
+        "istradefylline",
+        "iloperidone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "dronedarone",
+      "text": "+FN1 -MT2A +RFX1 -PRRC2C +TMSB10 -MMD +FTH1 -KCMF1 +PLEC -HAS2 +PRR36 -MTMR2 +P4HA1 -SURF6 +PABPC1 -RND3 +PFKFB4 -TMEM231 +NKAIN1 -RAB8B +IL13RA1 -SENP3 +PTCRA -UTP25 +BTBD8 -LIF +FOXJ1 -TENM4 +RASA4 -ZNF704 +CTHRC1 -ZNF576 +PYGB -SPRED3 +GMIP -CACNB2 +NES -ZNF365 +CSF2RA -MED13",
+      "ended": false,
+      "seed": 172028,
+      "prompt_sha256": "7fd47f9d117ba792d3ee818d78fdefaad747f82c820f8a4ad616beef8e2b59ab",
+      "batch_drugs": [
+        "vinblastine sulfate",
+        "dronedarone",
+        "hydrocortisone",
+        "meloxicam",
+        "istradefylline",
+        "iloperidone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "hydrocortisone",
+      "text": "+PLEC -NPC2 +TMSB10 -ALCAM +HLA-B -FOSB +PSAP -SEMA4A +PPP1R18 -ATF4 +HLA-C -MT-ND5 +ITGA3 -HMGCS1 +NCOR2 -MT-CO3 +HLA-A -MT-ND4L +LRATD2 -PNRC1 +ACTG1 -MT-CYB +MYH9 -BHLHE41 +BCL9L -MT-CO2 +DBN1 -AIM2 +UBA1 -ARHGAP20 +EIF4H -ATF4 +NAB2 -ATF6 +MPRIP -MT-ATP6 +ITPR3 -SRSF10 +TCIRG1 -SRP72",
+      "ended": false,
+      "seed": 172028,
+      "prompt_sha256": "ae97cad01114807c405cea4966fa81df13eb0f8f77c1ade5362dd793e89f78ad",
+      "batch_drugs": [
+        "vinblastine sulfate",
+        "dronedarone",
+        "hydrocortisone",
+        "meloxicam",
+        "istradefylline",
+        "iloperidone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "meloxicam",
+      "text": "+HES1 -MT2A +FN1 -RRAD +PYCR1 -RTN4 +PTCRA -PRRC2C +TMSB10 -CSNK1A1 +ACTG1 -MIDN +KRT7 -CRIM1 +TGFBI -ETNK1 +SOX4 -DNM1L +NKAIN1 -SRSF7 +CSF2RA -TLE4 +OCIAD2 -CTTNBP2NL +TMSB4X -CUL3 +P2RX4 -FAM107B +MARCKSL1 -RND3 +CSNK1G2 -RAB8B +GSDMA -SCML1 +ATP8B1 -MMD +INF2 -CDH11 +NUDC -RASSF8",
+      "ended": false,
+      "seed": 172028,
+      "prompt_sha256": "e80dc59ada149351ca4746bf370c83c04487b16a080aaf9ae5ec11f63f07cc8c",
+      "batch_drugs": [
+        "vinblastine sulfate",
+        "dronedarone",
+        "hydrocortisone",
+        "meloxicam",
+        "istradefylline",
+        "iloperidone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "istradefylline",
+      "text": "+FTH1 -MT-ND5 +TMSB10 -ALCAM +HLA-B -PRRC2C +HLA-A -SEMA4A +C15ORF39 -MT2A +PLEC -CRIM1 +FN1 -PPP1R15A +RPS15A -ZNF576 +RPL36A -SENP3 +RPS27A -MTMR2 +ACTG1 -TMEM231 +FBRS -KLRC4-KLRK1 +RPL28 -ZNF704 +PRR36 -BHLHE41 +RPS25 -MED12L +RPL35A -UNC13A +SLC4A2 -SURF6 +SOX4 -MMD +RPL18A -PHF6 +RPL31 -SPRED3",
+      "ended": false,
+      "seed": 172028,
+      "prompt_sha256": "5ce828ace17bf1a6c73f886b08fc84814057720f8064f3266e1bcd39c377bf1b",
+      "batch_drugs": [
+        "vinblastine sulfate",
+        "dronedarone",
+        "hydrocortisone",
+        "meloxicam",
+        "istradefylline",
+        "iloperidone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "iloperidone",
+      "text": "+TMSB10 -NFKB1 +FTH1 -MT2A +ACTG1 -SDC4 +SOX4 -MT-ND5 +RPL35A -ALCAM +RPS27A -SLC36A4 +RPS15A -SRSF10 +RPS25 -PRRC2C +RPL28 -DHRS7B +RPL36 -SEMA4A +RPL17 -ZNF576 +RPS17 -TMEM231 +RPS19 -MMD +RPL36A -SURF6 +KDELR1 -H1-4 +RPLP2 -MED12L +RPL38 -UNC13A +RPL31 -ZNF576 +RPL18A -KLRK1 +RPL37 -KLRC4-KLRK1",
+      "ended": false,
+      "seed": 172028,
+      "prompt_sha256": "18b8a546826ac31ed602987cd0cc6bbbdf228b3ae9c1e0a1af2757961d81c01f",
+      "batch_drugs": [
+        "vinblastine sulfate",
+        "dronedarone",
+        "hydrocortisone",
+        "meloxicam",
+        "istradefylline",
+        "iloperidone"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

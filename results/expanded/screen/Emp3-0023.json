@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 23,
+    "prompts_sha256": "fcaaeed9c92b5aee0d3a61493dcf9d6e50dd3f523e9a6f7ef03fd36fe4f8873a"
+  },
+  "predictions": [
+    {
+      "drug": "oxytocin",
+      "text": "+TMSB10 -MT-CYB +PKM -MT-ND5 +PLEC -MT-CO3 +PGK1 -MT-ND4 +HSPA8 -MT-ND1 +ENO1 -CXCL1 +IFI27 -NFKBIZ +AHNAK -CXCL2 +SLC2A1 -FOSB +DSP -CD55 +HMGA1 -ARHGAP20 +ACTG1 -ZNF576 +INF2 -FIGN +GPI -IL6 +KDELR1 -ATF4 +PXN -DHRS7B +PPP1CA -KLRC4-KLRK1 +SLC4A2 -KLRK1 +DRAP1 -SEMA4A +C15ORF39 -MT-ND4L",
+      "ended": false,
+      "seed": 172023,
+      "prompt_sha256": "6d62ba4da4f601b8a526164c3bd200112f4c55568288f416f4a9df3443e255b5",
+      "batch_drugs": [
+        "oxytocin",
+        "cefprozil",
+        "glipizide",
+        "deferiprone",
+        "pitavastatin",
+        "flumazenil"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cefprozil",
+      "text": "+TMSB10 -ELF3 +FTH1 -SFTPA2 +FN1 -SFTPB +PLEC -CYP4B1 +HLA-B -SEMA4A +TIMP1 -ZNF576 +PHLDA1 -TMEM231 +EGR1 -MT2A +KDELR1 -DYNLL1 +PKM -ARHGAP20 +SOX4 -SURF6 +GM2A -ABITRAM +C15ORF39 -DYRK3 +PLIN3 -PON3 +CSNK1D -ATF4 +CLCF1 -SYT9 +GPI -TMEM231 +ISYNA1 -TRIM54 +ZMIZ2 -BHLHE41 +PFKFB4 -LIN7C",
+      "ended": false,
+      "seed": 172023,
+      "prompt_sha256": "12da4118234dd671f24e90bf2375cf5f334c841d37a9fcbcf9af065b8dde4119",
+      "batch_drugs": [
+        "oxytocin",
+        "cefprozil",
+        "glipizide",
+        "deferiprone",
+        "pitavastatin",
+        "flumazenil"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "glipizide",
+      "text": "+TMSB10 -CXCL2 +AHNAK -PELO +PLEC -ZNF576 +HLA-B -MMD +HLA-A -ATF4 +PGK1 -DHRS7B +MYH9 -SOX12 +DSP -KLRK1 +PHLDA1 -MED12L +PFKFB3 -TMEM231 +LDHA -KLRC4-KLRK1 +PKM -ARHGAP20 +RGS10 -MTMR2 +ARL6IP5 -SEMA4A +ACTB -UNC13A +HSPA8 -ZNF576 +LAMC2 -ZNF570 +MYADM -FIGN +HLA-E -KLRC4 +QSOX1 -FZD7",
+      "ended": false,
+      "seed": 172023,
+      "prompt_sha256": "7e00a9b6e525ff3e921ecfa72c7a74b32c4dff669685395b23dd78183188aa6b",
+      "batch_drugs": [
+        "oxytocin",
+        "cefprozil",
+        "glipizide",
+        "deferiprone",
+        "pitavastatin",
+        "flumazenil"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "deferiprone",
+      "text": "+FTH1 -RTN4 +TMSB10 -ALCAM +HLA-B -CTTNBP2NL +PLEC -NCOA6 +EGR1 -ARHGAP20 +SOX4 -MMD +HLA-A -ETNK1 +PGK1 -ZNF704 +GPX4 -ATF4 +ACTG1 -CRIM1 +INF2 -RAB8B +CSTB -MTMR2 +CDC42EP1 -KLRC4-KLRK1 +PHLDA1 -TMEM231 +HMGA1 -ZNF576 +UBC -UNC13A +ZMIZ2 -FIGN +HPCAL4 -SURF6 +CEP170B -MT2A +RPS15A -FZD7",
+      "ended": false,
+      "seed": 172023,
+      "prompt_sha256": "670d440cbb8880a55135042e12e9b9b7f10bfff8ddadd0c048589b56e5b9b7f3",
+      "batch_drugs": [
+        "oxytocin",
+        "cefprozil",
+        "glipizide",
+        "deferiprone",
+        "pitavastatin",
+        "flumazenil"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "pitavastatin",
+      "text": "+TMSB10 -CXCL2 +ACTB -NFKBIZ +FN1 -FOSB +FTH1 -NFKB1 +SMYD2 -MT2A +PLEC -TFPI +PHLDA1 -PTP4A1 +PGK1 -RND3 +PKM -GUCY1A2 +P4HA1 -SEMA4A +ACTG1 -SURF6 +MYL6 -ARHGAP20 +ALDOA -ATF4 +CLMN -BHLHE41 +ENO1 -MMD +COL1A2 -TMEM231 +ARPC1B -KLRC4 +APOA2 -ZNF576 +PPP1CA -SEC22B +TPM4 -MORN2",
+      "ended": false,
+      "seed": 172023,
+      "prompt_sha256": "cc36578bfad6974736f57d5959dcfe78ffae0e174012086ba07f42843c16f6bf",
+      "batch_drugs": [
+        "oxytocin",
+        "cefprozil",
+        "glipizide",
+        "deferiprone",
+        "pitavastatin",
+        "flumazenil"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "flumazenil",
+      "text": "+CACNG2 -ARHGAP20 +CSF2RA -ADCK5 +TMSB10 -IL1A +HLA-B -ZNF576 +MT-ND4 -KCTD8 +MT-ND5 -MID1IP1 +MT-ND1 -EDC3 +PXN -ARHGDIA +MT-ND4L -SEMA4A +MT-ND2 -DTX3 +MT-CO1 -PYGO2 +SLC25A6 -KLRC4-KLRK1 +COPG1 -KLRK1 +PCBP1 -PPP1R18 +OS9 -BDNF +PBX2 -PCDHGA8 +ZMIZ2 -DYRK3 +HLA-A -TRIM54 +MT-ATP8 -VAT1L +ATP5F1E -PRKCG",
+      "ended": false,
+      "seed": 172023,
+      "prompt_sha256": "51b011349dcd8e33bf12fea0da5d1d425e1e5ba9cbfc120eb588b53213da100b",
+      "batch_drugs": [
+        "oxytocin",
+        "cefprozil",
+        "glipizide",
+        "deferiprone",
+        "pitavastatin",
+        "flumazenil"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

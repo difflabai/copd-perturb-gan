@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 4,
+    "prompts_sha256": "631c1370e309fa0d2ec26385d24978b4bd1d80ad7f9d9cd5c3252bcce21ba821"
+  },
+  "predictions": [
+    {
+      "drug": "roflumilast",
+      "text": "+TMSB10 -MT2A +FN1 -FOSB +PLEC -RTN4 +FTH1 -PRRC2C +KDELR1 -MIDN +ACTB -CRIM1 +HLA-B -RND3 +PFKFB4 -GUCY1A2 +RPS15A -MMD +RPS25 -AGO3 +RPS27A -LIF +RPLP2 -DHRS7B +EEF2 -ZNF576 +RPL17 -CETN2 +LSR -ZNF704 +RPL35A -MTMR2 +RPL36A -SURF6 +RPL34 -SYT9 +RPL37 -SOX12 +RPLP0 -SEMA4A",
+      "ended": false,
+      "seed": 172004,
+      "prompt_sha256": "f1037d339304f477d4d2e40420d2e51818454f16d1cbf5294734c083a4bb24b8",
+      "batch_drugs": [
+        "roflumilast",
+        "vandetanib",
+        "clobetasol propionate",
+        "iloprost",
+        "tasimelteon",
+        "exemestane"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "vandetanib",
+      "text": "+FN1 -ELF3 +FTH1 -MT2A +ADIRF -FOSB +TMSB10 -AKAP13 +ACTB -NFKBIZ +MDK -EZR +ACTG1 -EPS8 +PKM -MT-ND5 +HLA-B -SRSF7 +ZMIZ2 -JUN +TGFBI -APLP2 +HLA-A -PPP1R15A +ARPC1B -FAM107B +DSG2 -PRRC2C +CHI3L1 -SREK1 +APOBEC3B -ATF4 +PLEC -CSNK1A1 +GPX4 -SRSF10 +STARD10 -UNC13B +HLA-C -DNM1L",
+      "ended": false,
+      "seed": 172004,
+      "prompt_sha256": "b00ace7909d02b04df9b3d86b3b37b33d2fc53ea42b47ebdccc9609662e254b0",
+      "batch_drugs": [
+        "roflumilast",
+        "vandetanib",
+        "clobetasol propionate",
+        "iloprost",
+        "tasimelteon",
+        "exemestane"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "clobetasol propionate",
+      "text": "+CPD -JUN +AHNAK -ELF3 +FKBP5 -NPC2 +BIRC3 -CXCL2 +ATP2B4 -ASPH +PLEC -BMP2 +FCHO2 -RAB11FIP1 +HOPX -SOX4 +SCNN1A -GPRC5A +NEBL -ARHGAP42 +ELOVL6 -NCOA7 +NEDD4L -RND3 +MT1E -FOSB +ITPK1 -ATF3 +SIPA1L1 -HES1 +RAPH1 -IER2 +CCDC6 -RPS2 +MPRIP -RIPK2 +SERPINA1 -WEE1 +PLXNA1 -IER3",
+      "ended": false,
+      "seed": 172004,
+      "prompt_sha256": "03debd8a97496b4fc72dd07138c76067d8c1eb1cea8405f510f754b40469459e",
+      "batch_drugs": [
+        "roflumilast",
+        "vandetanib",
+        "clobetasol propionate",
+        "iloprost",
+        "tasimelteon",
+        "exemestane"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "iloprost",
+      "text": "+FTH1 -SFTPA2 +TMSB10 -MT-ND1 +ACTB -MT-CO3 +ALDOA -NFKBIZ +RPS27A -AKAP13 +HSPA8 -FOSB +RPS3 -MT-CYB +EEF1A1 -JUND +RPL36A -ELF3 +RPS19 -AREG +RPS17 -CD55 +PGK1 -MT-CO1 +KRT18 -LDLR +MYL6 -GADD45B +ENO1 -ZFP36 +RPLP0 -MT-ND2 +RPL13A -MT-CO2 +RPL4 -JUN +GPX4 -KDM5B +ATP5F1E -IER3",
+      "ended": false,
+      "seed": 172004,
+      "prompt_sha256": "9af3c54c2ca1d1bb8385220879d263e292517bbac563643c92498926ea4cfa71",
+      "batch_drugs": [
+        "roflumilast",
+        "vandetanib",
+        "clobetasol propionate",
+        "iloprost",
+        "tasimelteon",
+        "exemestane"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tasimelteon",
+      "text": "+FTH1 -FTL +FN1 -FOSB +TMSB10 -MT2A +DVL3 -ASPH +EEF1A2 -IFI27 +PLEC -SEMA4A +PFKFB4 -SURF6 +LTBP3 -ATF4 +BAZ2A -ALCAM +SLC4A2 -TXNDC17 +PXN -DNAJA1 +C1ORF226 -KLRC4-KLRK1 +TCIRG1 -MORN2 +ISYNA1 -KRIT1 +C1ORF226 -IL1A +PRR36 -ZNF576 +ZFYVE1 -LINS1 +RETREG3 -MMD +C15ORF39 -COMMD2 +SMYD2 -TMEM231",
+      "ended": false,
+      "seed": 172004,
+      "prompt_sha256": "22e2ee53c60f2a8d16b5359ba71c131fbf1b87d3905fe161a1dec817ad34b802",
+      "batch_drugs": [
+        "roflumilast",
+        "vandetanib",
+        "clobetasol propionate",
+        "iloprost",
+        "tasimelteon",
+        "exemestane"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "exemestane",
+      "text": "+ACTG1 -CXCL2 +TMSB10 -NPC2 +GAPDH -STEAP4 +ACTB -PPP1R15A +PKM -ASPH +CPD -ALCAM +ATP2B4 -GOLGB1 +FTH1 -TFPI +KCMF1 -SEMA4A +TGFBI -PON3 +EEF1G -BHLHE41 +PLEC -KLRC4-KLRK1 +DVL3 -ARHGAP20 +TCIRG1 -ZNF576 +PXN -DPM2 +CSNK1D -NKAIN3 +KXD1 -KLRC4 +PRRC2A -MRM3 +PRKCZ -DHRS7B +BAZ2A -TMEM231",
+      "ended": false,
+      "seed": 172004,
+      "prompt_sha256": "d5437af82f116fdfad890f600a10fec4fe4b21c9d27f11b39ff3d1a03644b656",
+      "batch_drugs": [
+        "roflumilast",
+        "vandetanib",
+        "clobetasol propionate",
+        "iloprost",
+        "tasimelteon",
+        "exemestane"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

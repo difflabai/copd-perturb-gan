@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 6,
+    "prompts_sha256": "c206e02038f342375a86cffb5fb1b0be984463512ac317a652d74500f5f71aab"
+  },
+  "predictions": [
+    {
+      "drug": "nifedipine",
+      "text": "+TMSB10 -RTN4 +FTH1 -SRSF7 +FTL -PPP2CB +PLEC -ATF4 +HMGA1 -APLP2 +SOX4 -SEMA4A +PHLDA1 -SLIT2 +PKM -RND3 +INF2 -SPX +RPS15A -ZNF576 +S100A1 -DHRS7B +RPL36 -AIM2 +BCL9L -UNC13A +STARD10 -ZNF365 +RPL36A -MAP9 +RPL35A -KLRC4-KLRK1 +ZMIZ2 -TRIM54 +DVL3 -TMEM231 +CLIP2 -TMEM231 +RPLP2 -ZNF704",
+      "ended": false,
+      "seed": 171006,
+      "prompt_sha256": "49b5e928fc32defbaa87ad9e4f3276263cd4ef76f2cb95e38dccb6890c9eb358",
+      "batch_drugs": [
+        "nifedipine",
+        "nicotine",
+        "loratadine",
+        "ganaxolone",
+        "clobetasol propionate",
+        "desmopressin acetate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "nicotine",
+      "text": "+FTH1 -FOSB +FN1 -APLP2 +PABPC1 -AKAP13 +TMSB10 -EZR +ACTB -JUN +ATP5MC2 -SRRM2 +SQSTM1 -NFKBIZ +MDK -PPP1R15A +RPL35A -PRRC2C +RPS21 -ASPH +RPL36 -SDC4 +ACTG1 -AMD1 +RPS27A -ATF3 +RPL6 -PLK2 +CDKN2A -SAFB2 +RPS13 -CTTNBP2NL +TPT1 -UBL3 +RPS27 -SEMA4A +RPS25 -SNX1 +VEGFA -TMEM231",
+      "ended": false,
+      "seed": 171006,
+      "prompt_sha256": "d352a3bbab3e36dc355efcfb14dc32cab835d07ed32b3a29346fb4d407999c60",
+      "batch_drugs": [
+        "nifedipine",
+        "nicotine",
+        "loratadine",
+        "ganaxolone",
+        "clobetasol propionate",
+        "desmopressin acetate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "loratadine",
+      "text": "+IGF2 -ARHGAP20 +TMSB10 -MT-CYB +PXN -ADCK5 +ACSL5 -KCTD8 +LTBP3 -SPX +HMGA1 -MID1IP1 +CSNK1D -KLRC4-KLRK1 +INF2 -ZNF576 +DOT1L -SEMA4A +SELENON -DTX3 +COPG1 -DYRK3 +SLC25A6 -ARHGDIA +PLEC -TMEM231 +FTH1 -PYGO2 +DRAP1 -PPP1R18 +SNX3 -BHLHE41 +DKK3 -PTPN4 +COL6A3 -PICK1 +MDH2 -PCDHGA8 +ST6GALNAC5 -KPNA4",
+      "ended": false,
+      "seed": 171006,
+      "prompt_sha256": "db2d6e27fee1624f98ca384bb3dc1554c4fedbfe038375bcf7b71d63d9742225",
+      "batch_drugs": [
+        "nifedipine",
+        "nicotine",
+        "loratadine",
+        "ganaxolone",
+        "clobetasol propionate",
+        "desmopressin acetate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ganaxolone",
+      "text": "+PLEC -NPC2 +PHLDA1 -CXCL2 +FTH1 -MT2A +TMSB10 -ARHGAP20 +VEGFA -SEMA4A +C15ORF39 -TMEM231 +PKM -AIM2 +VEZF1 -DYRK3 +CTSD -MMD +KDELR1 -UNC13A +MGRN1 -KLRK1 +C1ORF226 -KLRC4-KLRK1 +PRR36 -ZNF576 +DVL3 -DHRS7B +ISYNA1 -MED12L +HPCAL4 -MRPS14 +STARD10 -ATF4 +TMEM30B -FZD7 +BCL9L -BHLHE41 +RNF187 -TMEM231",
+      "ended": false,
+      "seed": 171006,
+      "prompt_sha256": "fafcf402fda91a0eaabf71f04fd6d6e9f1aa31da17ff997a4ef00e7a226d029c",
+      "batch_drugs": [
+        "nifedipine",
+        "nicotine",
+        "loratadine",
+        "ganaxolone",
+        "clobetasol propionate",
+        "desmopressin acetate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "clobetasol propionate",
+      "text": "+CPD -JUN +FKBP5 -GPRC5A +HOPX -ATP1B1 +BIRC3 -NPC2 +PLEC -FOSB +FCHO2 -RPS2 +SGPP2 -TM4SF1 +KRT18 -BMP2 +ACSL1 -AQP4 +SAA2 -ASPH +NEDD4L -IFI27 +EREG -IER2 +SIPA1L1 -MTUS1 +ATP2B4 -PCBP1 +CCBE1 -ELF3 +RAP1GDS1 -SOX4 +ELOVL6 -MT-CO3 +SAA1 -JAG1 +BIN1 -RIPK2 +COL6A1 -JUNB",
+      "ended": false,
+      "seed": 171006,
+      "prompt_sha256": "33c8587d308f55a38c2c54ecc83f18ef660b55b0c4912321051f270d4d74c9d1",
+      "batch_drugs": [
+        "nifedipine",
+        "nicotine",
+        "loratadine",
+        "ganaxolone",
+        "clobetasol propionate",
+        "desmopressin acetate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "desmopressin acetate",
+      "text": "+TMSB10 -NPC2 +ACTG1 -MT-CYB +PLEC -MT2A +FTH1 -CXCL2 +PSAP -MT-CO3 +FN1 -ARHGAP20 +SLC4A2 -ZNF576 +TIMP1 -ATF4 +BHLHE40 -PIP4P1 +EEF1A2 -CDKN2AIPNL +ISYNA1 -DHRS7B +INF2 -SEMA4A +MGRN1 -ABITRAM +CTDSP2 -RPUSD2 +ZFYVE1 -NKAIN3 +KDELR1 -BHLHE41 +GPI -SURF6 +TCIRG1 -AIM2 +CEP170B -CYB5RL +CLIP2 -TMEM231",
+      "ended": false,
+      "seed": 171006,
+      "prompt_sha256": "03506c833ef57b302277d63e178fd25e890412ab23125cb369b2626a83761c5b",
+      "batch_drugs": [
+        "nifedipine",
+        "nicotine",
+        "loratadine",
+        "ganaxolone",
+        "clobetasol propionate",
+        "desmopressin acetate"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

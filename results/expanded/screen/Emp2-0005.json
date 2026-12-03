@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 5,
+    "prompts_sha256": "9302e1aa779453de74874b3b1f19860700c82d5bd0e570ea27ee48865e3c7882"
+  },
+  "predictions": [
+    {
+      "drug": "tucatinib",
+      "text": "+PFKFB4 -MT2A +ACTB -AKAP13 +FN1 -FOSB +CBX3 -RRAD +FTH1 -SRSF7 +EEF1A2 -PPP1R15A +RFX1 -DSTN +PATJ -EZR +ZMIZ2 -EPS8 +RPS15A -RTN4 +TMSB10 -RND3 +RASA4 -JUNB +IHO1 -TOR1AIP2 +RPL35A -FAM107B +VWA5B2 -RYBP +CGN -ETNK1 +RPL31 -TLE4 +RPS25 -SLIT2 +RPS27A -PHF6 +RPL37 -PAPSS1",
+      "ended": false,
+      "seed": 171005,
+      "prompt_sha256": "2c22eb3420cbfba802236896f682a1e0694360430f899a9a78cdd4954484e94d",
+      "batch_drugs": [
+        "tucatinib",
+        "selumetinib",
+        "opicapone",
+        "amisulpride",
+        "spironolactone",
+        "miconazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "selumetinib",
+      "text": "+GSDMA -PON3 +FTH1 -ARHGAP20 +TMSB10 -ALCAM +PLEC -BHLHE41 +ACTG1 -SEMA4A +INF2 -MT2A +KRT18 -NKAIN3 +STARD10 -SYT9 +C15ORF39 -MAP9 +KDELR1 -MTMR2 +BCL9L -TMEM231 +RFX1 -KLRC4-KLRK1 +PRR36 -PCDHGA8 +TCIRG1 -GUCY1A2 +LTBP3 -COQ9 +LAMA5 -ZNF576 +ISYNA1 -DHRS7B +PFKFB4 -ZNF568 +CORO7 -WDR17 +SMYD2 -DESI1",
+      "ended": false,
+      "seed": 171005,
+      "prompt_sha256": "f22e895c1c0ffee955c3a4d2791ab4b19d2634ce5e1867bafce3dfebe1ec752f",
+      "batch_drugs": [
+        "tucatinib",
+        "selumetinib",
+        "opicapone",
+        "amisulpride",
+        "spironolactone",
+        "miconazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "opicapone",
+      "text": "+PLEC -ARHGAP20 +TMSB10 -NPC2 +ALDOA -MT-CO3 +PSAP -IL6 +MYH9 -ALCAM +SLC2A1 -MT-CYB +BHLHE40 -COQ9 +VEGFA -MT-CO2 +GPI -SEMA4A +FTH1 -MT-ND4L +PKM -CXCL1 +PFKFB3 -DHRS7B +PHLDA1 -MT-ND1 +COL6A2 -HDX +AHNAK -AGO3 +SEMA3B -TMEM231 +ACTB -SIAH1 +HLA-A -SURF6 +PGK1 -ZNF268 +ARF6 -UNC13A",
+      "ended": false,
+      "seed": 171005,
+      "prompt_sha256": "42feb669676861d33ebe91c4f8ed5432a0101d7f3f0656bad93842b87a67760d",
+      "batch_drugs": [
+        "tucatinib",
+        "selumetinib",
+        "opicapone",
+        "amisulpride",
+        "spironolactone",
+        "miconazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "amisulpride",
+      "text": "+PLEC -MT-CYB +COL6A1 -MT-CO3 +NECTIN4 -MT-ND3 +RASA4 -MT-ND1 +TMSB10 -MT-ND5 +CUL9 -MT2A +DOP1B -CXCL2 +ACTB -MT-ATP6 +SLC2A1 -MT-ND4 +INF2 -MT-CO1 +SLC4A2 -IFI27 +RETREG3 -ARHGAP20 +UBC -MT-ND4L +RPS27A -MMD +DDX42 -FIGN +UPP1 -ATF4 +MRPL49 -UNC13A +KAT5 -KRIT1 +SMYD2 -COQ9 +DCAF15 -ZNF576",
+      "ended": false,
+      "seed": 171005,
+      "prompt_sha256": "3f2d0cf9657528e443df8f088b1029bc00a25d89022ae353ff09ab901fca93d2",
+      "batch_drugs": [
+        "tucatinib",
+        "selumetinib",
+        "opicapone",
+        "amisulpride",
+        "spironolactone",
+        "miconazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "spironolactone",
+      "text": "+FTH1 -CXCL2 +PLEC -MT2A +TMSB10 -FOSB +ACTB -MT-CYB +MMP13 -EZR +CSF2RA -ALCAM +FN1 -MT-ND5 +PRRC2A -CRIM1 +CTSA -TOR1AIP2 +KRT18 -PRRC2C +PKM -CHD2 +PYGB -DYNLL1 +KDELR1 -ATF4 +SMYD2 -DNAJA1 +EEF1A2 -RND3 +C15ORF39 -BHLHE41 +INF2 -SYT9 +GM2A -DYRK3 +CEP170B -SEMA4A +ARPC1A -CFAP210",
+      "ended": false,
+      "seed": 171005,
+      "prompt_sha256": "ee83a41d0cbaad836ce93698069a124aad89efe4714e318653319f176f03fa64",
+      "batch_drugs": [
+        "tucatinib",
+        "selumetinib",
+        "opicapone",
+        "amisulpride",
+        "spironolactone",
+        "miconazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "miconazole",
+      "text": "+TMSB10 -SFTPD +PLEC -SEMA4A +CAPN1 -ALCAM +BAZ2A -ZNF576 +VEZF1 -KRIT1 +MED15 -ARHGDIA +INF2 -ARHGAP20 +RNF187 -ATF4 +CTDSP2 -CDKN2AIPNL +ZFAND2B -TMEM231 +PPP1R12C -COMMD2 +CSNK1D -AGO3 +TRAF3 -ZNF346 +HPCAL1 -BHLHE41 +GPI -KLRC4-KLRK1 +NCOR2 -GINS3 +TCIRG1 -ZNF576 +MGRN1 -COL24A1 +CEP170B -H1-4 +ZFYVE1 -UNC13A",
+      "ended": false,
+      "seed": 171005,
+      "prompt_sha256": "540b69af22c463b808d382c146b4531c23f37599b62063f6ea1d8e8cd3fdfd94",
+      "batch_drugs": [
+        "tucatinib",
+        "selumetinib",
+        "opicapone",
+        "amisulpride",
+        "spironolactone",
+        "miconazole"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

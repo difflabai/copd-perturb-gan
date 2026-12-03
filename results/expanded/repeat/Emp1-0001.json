@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "repeat",
+    "batch": 1,
+    "prompts_sha256": "55f227eba063578cf6d809d32362a8bb92195213ec9f759d89ef30ee00fef909"
+  },
+  "predictions": [
+    {
+      "drug": "allantoin",
+      "text": "+TMSB10 -SFTPA2 +FTH1 -SFTPA1 +HLA-B -RGCC +PLEC -SPOCK1 +KRT18 -MT2A +HLA-A -CXCL2 +EEF1A2 -AIM2 +LSR -DHRS7B +S100A1 -BHLHE41 +ACTG1 -SEMA4A +SOX4 -DPM2 +C15ORF39 -GUCY1A2 +PFKFB4 -MAP9 +TCIRG1 -MMD +RPS15A -TMEM116 +DPH2 -MED12L +ISYNA1 -DHRS7B +RPS17 -TMEM231 +CLIP2 -PCDHGA8 +RPS25 -UNC13A",
+      "ended": false,
+      "seed": 430001,
+      "prompt_sha256": "61d71325e4ea68f9ac5ba56c332be7bff01ed6c47714861b4ab2c2cb7a802a4e",
+      "batch_drugs": [
+        "allantoin",
+        "oxytocin",
+        "capecitabine",
+        "sildenafil",
+        "anidulafungin",
+        "micafungin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "oxytocin",
+      "text": "+TMSB10 -SFTPD +PKM -CD55 +PLEC -ARHGAP20 +ENO1 -PON3 +PGK1 -KRIT1 +DRAP1 -KLRC4-KLRK1 +AHNAK -DHRS7B +HMGA1 -MID1IP1 +PTTG1IP -IL6 +PPP1CA -ATF4 +INF2 -P2RY1 +HDGF -NKAIN3 +C15ORF39 -KLRK1 +SLC4A2 -ZNF816 +GID8 -AIM2 +PRSS23 -SIAH1 +SLC35F6 -GINS3 +INPPL1 -SEMA4A +RGS14 -MRPS14 +CDCA4 -MT-ND5",
+      "ended": false,
+      "seed": 430001,
+      "prompt_sha256": "bca744ae70f906925fe583c03cd193d7068ec8c98fb3a0fef24ff6155d1279c1",
+      "batch_drugs": [
+        "allantoin",
+        "oxytocin",
+        "capecitabine",
+        "sildenafil",
+        "anidulafungin",
+        "micafungin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "capecitabine",
+      "text": "+GPI -NPC2 +FGF14 -MT2A +ZSWIM8 -RPL24 +EGR1 -RPL7 +MEF2D -RPS8 +BAIAP2 -ATF4 +SRCAP -HINT1 +EIF5A -RPL31 +SH3GLB1 -FTL +PRRC2A -MT-ND4L +FOSL2 -RPS24 +DDX39B -CKAP4 +NXF1 -LSM5 +ELP2 -RPLP1 +EWSR1 -RPL26 +AKIRIN2 -RPL14 +SON -TPT1 +CSNK1D -SERF2 +TBC1D9B -RPL15 +DOT1L -RPS27",
+      "ended": false,
+      "seed": 430001,
+      "prompt_sha256": "03b5a3a2ba09cb608f59d6dc11a50dcfb52fb6302066c30afe70ea4301a3b37f",
+      "batch_drugs": [
+        "allantoin",
+        "oxytocin",
+        "capecitabine",
+        "sildenafil",
+        "anidulafungin",
+        "micafungin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "sildenafil",
+      "text": "+TMSB10 -MT2A +PFKFB4 -RPL24 +PLEC -FTL +GPI -ATF4 +HPCAL1 -HNRNPK +SMYD2 -RPS27 +MLEC -RPS8 +HLA-B -NPC2 +FLII -TPT1 +CSNK1D -ZNF576 +EGR1 -MT-ND4L +PXN -UBB +PRRC2A -CKAP4 +TMEM43 -H1-0 +SLC4A2 -RPL28 +ST6GALNAC5 -RPS18 +NBEAL2 -RPS9 +MKRN1 -RPS21 +NOM1 -RPL38 +LGALS3BP -NPM1",
+      "ended": false,
+      "seed": 430001,
+      "prompt_sha256": "e418ab521c0614a28a164b60ceb572d4d18dabe67be32a8252722b7c39df55d4",
+      "batch_drugs": [
+        "allantoin",
+        "oxytocin",
+        "capecitabine",
+        "sildenafil",
+        "anidulafungin",
+        "micafungin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "anidulafungin",
+      "text": "+PLEC -MT2A +GPI -NPC2 +ACTN4 -TPT1 +HYOU1 -RPL24 +ANKRD11 -FTL +EGR1 -RPS27 +HPCAL1 -AREG +VEZF1 -RPS4X +NCOR2 -RPS24 +CAMKK2 -RPS12 +EWSR1 -RPS8 +INF2 -RPL28 +LTBP3 -RPL26 +FLII -RPL15 +NBEAL2 -NPM1 +POM121 -RPS18 +GAK -RPS19 +NSD2 -ATF4 +CD99L2 -RPL31 +LRPPRC -UBB",
+      "ended": false,
+      "seed": 430001,
+      "prompt_sha256": "5282eaa44a69c768bc6a881d93a4b732ca6a383da0ed9f6fcd8dfeea6f887d04",
+      "batch_drugs": [
+        "allantoin",
+        "oxytocin",
+        "capecitabine",
+        "sildenafil",
+        "anidulafungin",
+        "micafungin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "micafungin",
+      "text": "+HSPA1B -MT2A +EGR1 -TPT1 +PABPC1 -MT-ND3 +HSPA6 -RPS4X +NXF1 -RPL28 +BRD2 -RPS27 +MEF2D -RPL24 +CSRP2 -RPL15 +BAIAP2 -RPS18 +BCL7B -RPL37A +POM121 -RPS8 +VEZF1 -RPS24 +SF1 -RPL26 +MLEC -NPC2 +SF3A1 -RPL13 +CAMKK2 -KLF6 +EWSR1 -RPS12 +AKT1S1 -GSTP1 +ZNF394 -NPM1 +FLII -RPS19",
+      "ended": false,
+      "seed": 430001,
+      "prompt_sha256": "b2c025850668179b3d4604bd7c03025647f244b4692157517aff8e96003ab98e",
+      "batch_drugs": [
+        "allantoin",
+        "oxytocin",
+        "capecitabine",
+        "sildenafil",
+        "anidulafungin",
+        "micafungin"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

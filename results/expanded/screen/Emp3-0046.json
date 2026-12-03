@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 46,
+    "prompts_sha256": "f055cf8bc3af9a130df859287ae820ce413427cc6af4fab109ffafbdee1aa6a1"
+  },
+  "predictions": [
+    {
+      "drug": "fluoxetine",
+      "text": "+PYCR1 -MT-ND5 +TMSB10 -NFKB1 +VEGFA -ARHGAP20 +FTH1 -SEMA4A +BRPF3 -DYRK3 +CIB1 -ARHGDIA +PLEC -DHRS7B +PKM -BHLHE41 +TCEAL8 -TMEM231 +ZMIZ2 -KLRC4-KLRK1 +FN1 -MED12L +FXYD5 -ZNF576 +TGFBI -MMD +MED15 -AIM2 +PLP2 -DHRS7B +DKK3 -CCNT1 +PRR36 -KBTBD6 +RRP1 -TMEM231 +INF2 -KLRK1 +PPP1CA -DPM2",
+      "ended": false,
+      "seed": 172046,
+      "prompt_sha256": "1e30d55fc1bc644b061589a8ccee1943a23ae9b2b78d403ca149497d6d30cdce",
+      "batch_drugs": [
+        "fluoxetine",
+        "epinephrine",
+        "isocarboxazid",
+        "mavacamten",
+        "hydrocortisone valerate",
+        "levocetirizine dihydrochloride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "epinephrine",
+      "text": "+TMSB10 -JUN +CCDC63 -NFKB1 +CACNG2 -FOSB +SFTPA2 -SRRM2 +RPL35A -DOCK3 +RPS27A -EZR +RPS21 -CSNK1A1 +RPS15A -PEBP1 +UBA52 -ASPH +RPL31 -NFKBIZ +RPL37 -JUNB +RPS17 -SLC36A4 +RPL17 -PRRC2C +RPLP2 -MIDN +RPL36A -DDX5 +UQCRQ -CLTC +RPLP1 -UBR5 +RPL27 -MTMR2 +RPS25 -TLE4 +RPS23 -PDLIM5",
+      "ended": false,
+      "seed": 172046,
+      "prompt_sha256": "99e4897bb6ce6905d6c9b4b31c18669b9d23a36ae68c6a2efeb34a052c8adfcb",
+      "batch_drugs": [
+        "fluoxetine",
+        "epinephrine",
+        "isocarboxazid",
+        "mavacamten",
+        "hydrocortisone valerate",
+        "levocetirizine dihydrochloride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "isocarboxazid",
+      "text": "+TMSB10 -CXCL2 +FN1 -RTN4 +PLEC -GUCY1A2 +PKM -ARHGAP20 +HMGA1 -ZNF576 +FTH1 -TMEM231 +PRR36 -DHRS7B +LSR -SEMA4A +SOX4 -BHLHE41 +PHLDA1 -UNC13A +SLC4A2 -SURF6 +CTSA -FZD7 +DVL3 -COMMD2 +PRRC2A -KLRC4 +ISYNA1 -PIP4P1 +NKAIN1 -NKAIN3 +CLIP2 -DYRK3 +CSF2RA -SPX +TCIRG1 -ZNF365 +LTBP3 -TRIM54",
+      "ended": false,
+      "seed": 172046,
+      "prompt_sha256": "c2053317dfd73018ca7861e3f87966f89692c31fde1b1c1b511035bc1b083239",
+      "batch_drugs": [
+        "fluoxetine",
+        "epinephrine",
+        "isocarboxazid",
+        "mavacamten",
+        "hydrocortisone valerate",
+        "levocetirizine dihydrochloride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "mavacamten",
+      "text": "+TMSB10 -EPS8 +FTH1 -FOSB +MDK -MT-ND5 +FN1 -LTBP1 +PLEC -SEMA4A +FTL -PRRC2C +SOX4 -RND3 +CSTB -ZNF704 +GPX4 -LIF +VEZF1 -SECISBP2L +SMIM26 -SYT9 +KDELR1 -TMEM231 +OCIAD2 -PHF6 +SFTPA2 -MED12L +ISYNA1 -DNM1L +INF2 -PCDHGA8 +ZMIZ2 -MMD +PRR36 -SURF6 +NKAIN1 -SENP3 +VWA5B2 -SPX",
+      "ended": false,
+      "seed": 172046,
+      "prompt_sha256": "15e78eda7ad241591e4995d03e1e254a4a6a31af1875b84d33754dc9d3a9dd00",
+      "batch_drugs": [
+        "fluoxetine",
+        "epinephrine",
+        "isocarboxazid",
+        "mavacamten",
+        "hydrocortisone valerate",
+        "levocetirizine dihydrochloride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "hydrocortisone valerate",
+      "text": "+PLEC -MT2A +HLA-B -RTN4 +FTH1 -FOSB +TMSB10 -ATF4 +HLA-A -SEMA4A +KRT18 -RND3 +ACTG1 -BHLHE41 +BCL9L -GUCY1A2 +PGK1 -AIM2 +MYH14 -SYT9 +SCUBE3 -DYRK3 +DCAF12 -MT-ND5 +PSME2 -MT-ND4L +RPS15A -PCDHGA8 +VEZF1 -TRIM6 +HLA-C -TRIM54 +BRPF3 -MAP9 +TCIRG1 -C9 +CFL1 -PRRC2C +SMYD2 -CKAP4",
+      "ended": false,
+      "seed": 172046,
+      "prompt_sha256": "c6cec89ee0d3ebe010f328a81bd148b6d903112dd815467c749de0a5cb860197",
+      "batch_drugs": [
+        "fluoxetine",
+        "epinephrine",
+        "isocarboxazid",
+        "mavacamten",
+        "hydrocortisone valerate",
+        "levocetirizine dihydrochloride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "levocetirizine dihydrochloride",
+      "text": "+FN1 -MT2A +FTH1 -MT-ND5 +TMSB10 -RRAD +COL6A2 -RTN4 +ALDOA -CXCL2 +EGR1 -MMD +ISYNA1 -MED12L +HLA-B -BHLHE41 +IFITM1 -ZNF576 +GPI -TMEM231 +TIMP1 -UNC13A +LSR -ARHGAP20 +VEGFA -KLRC4-KLRK1 +NCOR2 -COMMD2 +PXN -MTMR2 +CSF2RA -DHRS7B +MEST -ZNF704 +CLIP2 -ABITRAM +NKAIN1 -COQ9 +PLEC -NKAIN3",
+      "ended": false,
+      "seed": 172046,
+      "prompt_sha256": "64ce62ca4cd8d1d9b77401dd0b6e45edb9b39d51e1e211c78f9d3fed31dea94c",
+      "batch_drugs": [
+        "fluoxetine",
+        "epinephrine",
+        "isocarboxazid",
+        "mavacamten",
+        "hydrocortisone valerate",
+        "levocetirizine dihydrochloride"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

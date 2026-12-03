@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 40,
+    "prompts_sha256": "d9fc4074a4796bdfdd2108c99ff1c7ed16a9dfc3fe739548a6fa8c68008355e6"
+  },
+  "predictions": [
+    {
+      "drug": "nevirapine",
+      "text": "+FN1 -MT2A +TMSB10 -RND3 +PLEC -KIF5B +FTH1 -SEMA4A +PKM -SYT9 +HLA-B -GUCY1A2 +C15ORF39 -MMD +SOX4 -ZNF570 +HLA-A -ZNF576 +SLC4A2 -UNC13A +ISYNA1 -PTER +ST6GALNAC5 -CDH11 +EEF1A2 -MRPS14 +IL13RA1 -NKAIN3 +CAMKK2 -KLRK1 +PFKFB4 -C9 +PRR36 -TMEM231 +CRTC1 -KCMF1 +NKAIN1 -ARHGAP20 +CORO7 -KLRC4-KLRK1",
+      "ended": false,
+      "seed": 170040,
+      "prompt_sha256": "8fa964a5528a7e537b593a96bd1771cb5b2334178acde905a4416d840f8a1bdd",
+      "batch_drugs": [
+        "nevirapine",
+        "pirfenidone",
+        "desmopressin acetate",
+        "pemetrexed",
+        "sulfasalazine",
+        "cobicistat"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "pirfenidone",
+      "text": "+TMSB10 -SFTPD +HLA-B -MT2A +FTH1 -RGCC +SOX4 -SENP3 +PLEC -ZNF576 +ZMIZ2 -P2RY1 +STARD10 -ZNF704 +IER3 -MMD +TMEM63A -ZNF365 +BCL9L -AIM2 +CTDSP2 -SEMA4A +ISYNA1 -MTMR2 +MARCKSL1 -UTP25 +PHLDA1 -GUCY1A2 +GM2A -TMEM231 +INF2 -UNC13A +ITPA -KLRC4-KLRK1 +NSFL1C -SURF6 +SSNA1 -GINS3 +RASA4 -C9",
+      "ended": false,
+      "seed": 170040,
+      "prompt_sha256": "d550375cf8660ac97869f2eac116d9e919be7fe10a58aa03d64816fb48ad725e",
+      "batch_drugs": [
+        "nevirapine",
+        "pirfenidone",
+        "desmopressin acetate",
+        "pemetrexed",
+        "sulfasalazine",
+        "cobicistat"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "desmopressin acetate",
+      "text": "+TMSB10 -NPC2 +EGR1 -SFTPB +BHLHE40 -SFTPA2 +PLEC -CYP4B1 +SEMA3B -ZNF576 +SOX4 -ARHGAP20 +PKM -KLRC4-KLRK1 +ZFYVE1 -TMEM231 +CTDSP2 -TRIM54 +VEGFA -DHRS7B +DDX42 -MID1IP1 +PABPC1 -CDKN2AIPNL +ISYNA1 -PIP4P1 +C15ORF39 -DHRS7B +DVL3 -ABITRAM +PFKFB4 -BHLHE41 +GPI -MED12L +PPARD -ZNF576 +BCL9L -UNC13A +HPCAL4 -DYRK3",
+      "ended": false,
+      "seed": 170040,
+      "prompt_sha256": "f1e9f2dba40e1b5f5c061e97716f3c4299cc7c38af7134a49067510d540b6e52",
+      "batch_drugs": [
+        "nevirapine",
+        "pirfenidone",
+        "desmopressin acetate",
+        "pemetrexed",
+        "sulfasalazine",
+        "cobicistat"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "pemetrexed",
+      "text": "+PLEC -MT-CYB +TMSB10 -MT-ND5 +FN1 -MT2A +HLA-B -TFPI +FTH1 -TOP1 +RFX1 -FOSB +RASA4 -RTN4 +INF2 -CSNK1A1 +C15ORF39 -CRIM1 +HLA-C -MT-ND1 +CNIH4 -PTP4A1 +NBEAL2 -RAB8B +DKK3 -ZNF576 +IL13RA1 -SURF6 +PHLDA1 -AHCYL1 +ZMIZ2 -SENP3 +CAPN15 -TMEM231 +TCIRG1 -ZNF365 +TGFBI -SEMA4A +SOX4 -ZNF704",
+      "ended": false,
+      "seed": 170040,
+      "prompt_sha256": "af5b617cdfa6ce840b76f9e6ab45f1ffc22e09dcee6ccdb09d39520361655b43",
+      "batch_drugs": [
+        "nevirapine",
+        "pirfenidone",
+        "desmopressin acetate",
+        "pemetrexed",
+        "sulfasalazine",
+        "cobicistat"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "sulfasalazine",
+      "text": "+TMSB10 -MT2A +PLEC -TFPI +ACTG1 -NFKB1 +PHLDA1 -SEMA4A +C15ORF39 -BHLHE41 +HMGA1 -TMEM231 +VEZF1 -ZNF576 +LTBP3 -DHRS7B +PKM -DPM2 +HIBADH -SYT9 +BCL9L -MED12L +DVL3 -GINS3 +TCIRG1 -TMEM231 +SLC4A2 -KLRC4-KLRK1 +ISYNA1 -CES4A +LSR -SURF6 +VWA5B2 -CDKN2AIPNL +NKAIN1 -UNC13A +PPARD -ZNF576 +CDC42EP1 -PCDHGA8",
+      "ended": false,
+      "seed": 170040,
+      "prompt_sha256": "ed9847cd0380995dc768c29a4190033ee26896b1cb1849fed103bbb259d0a4c7",
+      "batch_drugs": [
+        "nevirapine",
+        "pirfenidone",
+        "desmopressin acetate",
+        "pemetrexed",
+        "sulfasalazine",
+        "cobicistat"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cobicistat",
+      "text": "+FN1 -MT2A +TMSB10 -FOSB +RCAN3 -PRRC2C +ACTB -RTN4 +ACTG1 -ASPH +TGFBI -UBXN4 +SFTPA2 -HNRNPU +NUDC -RND3 +RFX1 -DNM1L +ENO1 -PPP1R15A +TAGLN2 -PPP2CB +EEF1A2 -ARIH1 +OCIAD2 -LTBP1 +MDK -RO60 +PGK1 -NAMPT +UBC -DNAJC1 +PFKFB4 -CRIM1 +MARCKSL1 -MMD +RPL17 -UTP25 +RFX1 -ZFYVE16",
+      "ended": false,
+      "seed": 170040,
+      "prompt_sha256": "5701be01e99037dc8261b60c9097ed40bc8d3e7d8ba328e61592c212016993fe",
+      "batch_drugs": [
+        "nevirapine",
+        "pirfenidone",
+        "desmopressin acetate",
+        "pemetrexed",
+        "sulfasalazine",
+        "cobicistat"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

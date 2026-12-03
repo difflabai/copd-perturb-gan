@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 47,
+    "prompts_sha256": "f3e3467c0859b1536a20d25402b82be641f14ee047aedb1955294415663a0929"
+  },
+  "predictions": [
+    {
+      "drug": "podofilox",
+      "text": "+LTB -MT2A +ELAVL3 -TFPI +CSF2RA -ALCAM +PLEC -ETNK1 +TMSB10 -CRIM1 +CLDN4 -SRSF10 +RASA4 -MTMR2 +KDELR1 -PRRC2C +ACTB -DHRS7B +TMEM130 -AHCYL1 +ACTG1 -TMEM161B +RASA4 -FZD7 +ARPC3 -MED12L +LSR -HAS2 +C15ORF39 -MMD +NKAIN1 -ZNF576 +TMEM30B -ZNF365 +SMIM26 -ZNF704 +DXO -NKAIN3 +IL27RA -INTS13",
+      "ended": false,
+      "seed": 172047,
+      "prompt_sha256": "324ec4ba3603282b60b5b888fed05f9884a90d0b1ed5db5c530fd57d765772da",
+      "batch_drugs": [
+        "podofilox",
+        "enalaprilat",
+        "paroxetine hydrochloride",
+        "asenapine",
+        "ivacaftor",
+        "elamipretide hydrochloride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "enalaprilat",
+      "text": "+FN1 -MT2A +TMSB10 -NFKBIZ +FTH1 -ALCAM +PLEC -MT-ND5 +CDCP1 -CRIM1 +HLA-B -PPP1R15A +PKM -H1-10 +GPI -SRSF10 +PPARD -PON3 +PXN -ATF4 +PGK1 -SDC4 +DVL3 -CD55 +SLC4A2 -SEMA4A +ISYNA1 -NPM1 +TCIRG1 -ETNK1 +SMYD2 -UNC13B +INF2 -ZNF704 +ZMIZ2 -TMEM231 +RPS15A -AIM2 +KXD1 -RDH10",
+      "ended": false,
+      "seed": 172047,
+      "prompt_sha256": "90bfeffb281daf696facedef247a5b99f834b936fae8c98869bb6d5303bdf499",
+      "batch_drugs": [
+        "podofilox",
+        "enalaprilat",
+        "paroxetine hydrochloride",
+        "asenapine",
+        "ivacaftor",
+        "elamipretide hydrochloride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "paroxetine hydrochloride",
+      "text": "+HES1 -MT2A +CSF2RA -RND3 +TMSB10 -DOCK3 +PLEC -ZNF576 +SPDEF -NKAIN3 +INF2 -CRIM1 +GSDMA -NRG1 +PRR36 -MMD +INF2 -LTBP1 +RASA4 -ZNF365 +KDELR1 -CDH11 +ISYNA1 -ITGA10 +NKAIN1 -ZNF704 +GATD1 -KLRC4-KLRK1 +RETREG3 -SPRED3 +TTLL9 -SYT9 +PTCRA -MORN2 +HPCAL4 -CCDC88A +RNF187 -AUTS2 +SMYD2 -HAS2",
+      "ended": false,
+      "seed": 172047,
+      "prompt_sha256": "ee04a68574beb2e4bf6482a1808b2629475184fd7b7d13df920971633206ec4a",
+      "batch_drugs": [
+        "podofilox",
+        "enalaprilat",
+        "paroxetine hydrochloride",
+        "asenapine",
+        "ivacaftor",
+        "elamipretide hydrochloride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "asenapine",
+      "text": "+TMSB10 -PON3 +FTH1 -SEMA4A +PLEC -TMEM231 +HSPA8 -KLRC4-KLRK1 +HLA-B -BHLHE41 +CLIP2 -ARHGAP20 +ZMIZ2 -ATF4 +CTSD -H1-4 +RRP1 -COQ9 +PXN -DHRS7B +PGK1 -ZNF576 +PHLDA1 -SIAH1 +BEST1 -ZNF346 +DKK3 -ARHGDIA +NKAIN1 -ABITRAM +VEZF1 -ATF4 +STARD10 -NKAIN3 +PKM -TSEN2 +PRR36 -KLRK1 +SELENOM -PIP4P1",
+      "ended": false,
+      "seed": 172047,
+      "prompt_sha256": "dce3e8571af1ff3c0dea89f0bce9e4e9b0f3b4a9e4780fa40d0bfe739255cd55",
+      "batch_drugs": [
+        "podofilox",
+        "enalaprilat",
+        "paroxetine hydrochloride",
+        "asenapine",
+        "ivacaftor",
+        "elamipretide hydrochloride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ivacaftor",
+      "text": "+TMSB10 -KLRK1 +CSF2RA -ARHGAP20 +TIMP1 -KLRC4-KLRK1 +HMGA1 -SEMA4A +PLEC -TMEM231 +PKM -MMD +HLA-B -ATF4 +PGK1 -NCOA6 +KRT18 -ZNF576 +GPI -SENP3 +PHLDA1 -MED12L +FERMT1 -UNC13A +PXN -ZNF576 +VEZF1 -ZNF570 +ZMIZ2 -KRIT1 +BCL9L -AIM2 +IL27RA -BHLHE41 +FKBP10 -COL24A1 +NKAIN1 -COQ9 +SSNA1 -COMMD2",
+      "ended": false,
+      "seed": 172047,
+      "prompt_sha256": "808bb998614350c85691d0cc3454e20a956b17c9a2736303849fea331f78b7ea",
+      "batch_drugs": [
+        "podofilox",
+        "enalaprilat",
+        "paroxetine hydrochloride",
+        "asenapine",
+        "ivacaftor",
+        "elamipretide hydrochloride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "elamipretide hydrochloride",
+      "text": "+FN1 -CYP4B1 +TMSB10 -ARHGAP20 +PLEC -SEMA4A +PPARD -KLRC4-KLRK1 +GPI -DYRK3 +SLC2A1 -ZNF576 +C15ORF39 -DHRS7B +VEGFA -TMEM231 +MGRN1 -HDAC9 +ISYNA1 -AIM2 +PFKFB4 -MID1IP1 +RNF187 -GUCY1A2 +INF2 -DHRS7B +CLIP2 -UNC13A +SLC4A2 -KLRK1 +MTA1 -ATF4 +MINK1 -ABITRAM +BCL9L -ZNF268 +DVL3 -MRPS14 +SOX4 -MORN2",
+      "ended": false,
+      "seed": 172047,
+      "prompt_sha256": "33941641cefd12cd226e2697487cf113bf6c3e71672d18fdcbfda7a924b8e8a0",
+      "batch_drugs": [
+        "podofilox",
+        "enalaprilat",
+        "paroxetine hydrochloride",
+        "asenapine",
+        "ivacaftor",
+        "elamipretide hydrochloride"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

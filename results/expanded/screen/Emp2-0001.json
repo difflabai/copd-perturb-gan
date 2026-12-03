@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 1,
+    "prompts_sha256": "649bb18c57c45b1bec0b2b306e2c4c710e3d3d19742022b3b9b0a21a599c3515"
+  },
+  "predictions": [
+    {
+      "drug": "hexylresorcinol",
+      "text": "+PLEC -MT-CYB +LAMC2 -FOSB +DTNA -MT-ATP6 +HNRNPA3 -MT-CO3 +ANXA3 -NPC2 +FLNA -MT-ND3 +FTH1 -MT-ND1 +RRP1 -MT-ND2 +CDH1 -KLF6 +MYL6 -MT2A +PPARD -TFPI2 +ANO1 -RPS29 +MYH9 -H1-0 +CHMP4B -MT-ND4 +DBN1 -MT-ATP8 +ACTR3 -FTL +MAL2 -TPT1 +CLTB -MYL12A +LINC02210-CRHR1 -EIF1 +NUMA1 -IER3",
+      "ended": false,
+      "seed": 171001,
+      "prompt_sha256": "f99e1447c33f706f6e1279409ec01fc15496a5b49c03efaa00b7b9b646a562a4",
+      "batch_drugs": [
+        "hexylresorcinol",
+        "futibatinib",
+        "regadenoson",
+        "nisoldipine",
+        "eptifibatide",
+        "levetiracetam"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "futibatinib",
+      "text": "+PLEC -MT2A +GPI -FOSB +PFKFB4 -RTN4 +KDELR1 -ATF4 +SLC4A2 -SEMA4A +PRRC2A -AIM2 +C15ORF39 -DHRS7B +PIAS3 -MAP9 +PKM -BHLHE41 +CSNK1D -SURF6 +VEZF1 -ZNF576 +MED15 -TMEM231 +ISYNA1 -MTMR2 +CEP170B -MED12L +NKAIN1 -LINS1 +PPP1CA -SYT9 +LSR -CFAP210 +FN3K -PCDHGA8 +GAS6 -SPX +TCIRG1 -FZD7",
+      "ended": false,
+      "seed": 171001,
+      "prompt_sha256": "7c5b3589630c6f185ac88adef3efb7d164ca5b2cfdf84540412e31f08864539d",
+      "batch_drugs": [
+        "hexylresorcinol",
+        "futibatinib",
+        "regadenoson",
+        "nisoldipine",
+        "eptifibatide",
+        "levetiracetam"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "regadenoson",
+      "text": "+FTH1 -RRAD +TMSB10 -CSNK1A1 +C15ORF48 -ASPH +FN1 -SRSF7 +RCAN3 -PRRC2C +ACTG1 -EZR +IL32 -TOP1 +PLEC -FOSB +TPM4 -MT2A +PGK1 -JUNB +CSTB -TOR1AIP2 +INF2 -TLE4 +UPP1 -ABL2 +ACTB -DNAJC1 +LGALS3 -DUSP14 +OCIAD2 -DOCK3 +NSFL1C -CLTC +STARD10 -SLIT2 +MDH2 -RND3 +KDELR1 -RPRD1B",
+      "ended": false,
+      "seed": 171001,
+      "prompt_sha256": "f59e3f53aa0800344edc310912b283c744256bf457ffe35da524a50eda234cb9",
+      "batch_drugs": [
+        "hexylresorcinol",
+        "futibatinib",
+        "regadenoson",
+        "nisoldipine",
+        "eptifibatide",
+        "levetiracetam"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "nisoldipine",
+      "text": "+PLEC -MT2A +FN1 -TOP1 +TMSB10 -FOSB +FTH1 -EZR +CSF2RA -AHR +PATJ -CRIM1 +RFX1 -DNM1L +OR14J1 -RND3 +KRT18 -UTP25 +SFTPA2 -LIF +ACTG1 -MMD +SOX4 -ETNK1 +ELF3 -PHF6 +S100A10 -OSBPL8 +ESRP1 -RTN4 +RPL31 -INTS13 +PLS3 -TSHZ2 +NUDC -SUCO +ACTB -ERGIC2 +BTBD8 -ARRDC4",
+      "ended": false,
+      "seed": 171001,
+      "prompt_sha256": "00360ba9bc1da089843597c570d3e25d39024ec38830fa9bd200a4015e0e6809",
+      "batch_drugs": [
+        "hexylresorcinol",
+        "futibatinib",
+        "regadenoson",
+        "nisoldipine",
+        "eptifibatide",
+        "levetiracetam"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "eptifibatide",
+      "text": "+PLEC -SFTPB +MYH9 -SFTPA2 +ACTB -MT-CYB +TMSB10 -MT-CO3 +MYL6 -MT-ND5 +AHNAK -CXCL2 +PLEC -MT2A +PKM -MT-ND1 +FLNA -FOSB +QSOX1 -MT-ATP6 +KRT18 -MT-ND2 +PFKFB3 -CD55 +DIAPH1 -C4BPA +PGK1 -ALCAM +PFKFB4 -PDK4 +GPI -NRG1 +EEF1A2 -ATF4 +CEP170B -PPIG +NBEAL2 -MT-ND4L +EHBP1L1 -FIGN",
+      "ended": false,
+      "seed": 171001,
+      "prompt_sha256": "b2b2237c4a14c43e9522f8cfa84b92e7b584f27e4964a59f3047f0e36e92ca10",
+      "batch_drugs": [
+        "hexylresorcinol",
+        "futibatinib",
+        "regadenoson",
+        "nisoldipine",
+        "eptifibatide",
+        "levetiracetam"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "levetiracetam",
+      "text": "+FTH1 -PPP1R15A +TMSB10 -SEMA4A +RPS26 -SYT9 +RPL35A -NKAIN3 +RPL36 -KLRC4-KLRK1 +RPS15A -MMD +RPS21 -ARHGAP20 +RPL31 -ALCAM +RPLP2 -NCOA6 +RPL9 -TMEM231 +RPS27A -TMEM231 +RPS25 +RPS17 +RPS29 +RPL37 +RPL36A +RPS14 +RPS27 +RPLP1 +RPS16 +RPL12 +RPL23A +UBA52 +RPS12 +RPS19 +RPL38 +FAU +RPS23 +RPL19",
+      "ended": false,
+      "seed": 171001,
+      "prompt_sha256": "1f2505df12190d3241ebb98486a0fabc1858745d803b25a488c37335c3a0e1c1",
+      "batch_drugs": [
+        "hexylresorcinol",
+        "futibatinib",
+        "regadenoson",
+        "nisoldipine",
+        "eptifibatide",
+        "levetiracetam"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

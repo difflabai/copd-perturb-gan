@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 49,
+    "prompts_sha256": "dbd4bf8aae018464729643a2f103bc9d05f422c2f2bdb1e30205a164911d750d"
+  },
+  "predictions": [
+    {
+      "drug": "clocortolone pivalate",
+      "text": "+TMSB10 -MT-CYB +PLEC -CXCL2 +ACTG1 -MT-ND4 +FTH1 -MT-ND5 +ACTB -MT-CO3 +KRT18 -MT-ND1 +KRT7 -FOSB +PGK1 -MT2A +CGN -NKAIN3 +VEZF1 -SPX +EEF1G -KLRC4-KLRK1 +MYL6 -MID1IP1 +S100A10 -MTMR2 +RPS15A -NRBF2 +PKM -TMEM231 +SMYD2 -COQ9 +KDELR1 -ANKRD50 +BCL9L -GDI1 +TGFBI -HDAC9 +IL13RA1 -FZD7",
+      "ended": false,
+      "seed": 171049,
+      "prompt_sha256": "0ab0f18f0fd725fba22f79560da89bf38626bb2c707e29ecbd651f6b8d748dfd",
+      "batch_drugs": [
+        "clocortolone pivalate",
+        "imiquimod",
+        "ritonavir",
+        "zuranolone",
+        "capecitabine",
+        "ketoconazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "imiquimod",
+      "text": "+FN1 -SFTPA2 +TMSB10 -MT-CYB +PLEC -MT-ND5 +FTH1 -MT2A +PGK1 -CYB5A +CDCP1 -MT-CO3 +GPI -CXCL2 +PKM -MT-ND3 +PHLDA1 -FOSB +SLC2A1 -ALCAM +ALDOA -SEMA4A +HMGA1 -BHLHE41 +BCL9L -DYRK3 +KDELR1 -TMEM231 +CLCF1 -DHRS7B +EEF1A2 -ARHGDIA +PXN -GUCY1A2 +SMYD2 -KLRC4 +PRR36 -KLRK1 +SLC4A2 -SURF6",
+      "ended": false,
+      "seed": 171049,
+      "prompt_sha256": "0971f5f92763695f44efa222efbf01d2aa907e7b758e66478e8a90563a2e3807",
+      "batch_drugs": [
+        "clocortolone pivalate",
+        "imiquimod",
+        "ritonavir",
+        "zuranolone",
+        "capecitabine",
+        "ketoconazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ritonavir",
+      "text": "+FN1 -MT2A +TMSB10 -FOSB +FTH1 -RND3 +ACTG1 -HAS2 +RFX1 -ETNK1 +RPS25 -TOR1AIP2 +RPL35A -CRIM1 +RPS15A -SENP3 +DVL3 -SYT9 +KDELR1 -PRRC2C +NKAIN1 -SURF6 +RPLP2 -MTA2 +RPL18A -MTMR2 +RPL17 -MMD +RPL31 -UTP25 +TES -LTBP1 +RPL36 -ZNF365 +RPS19 -DHRS7B +RPL34 -KCMF1 +RPL36A -DPM2",
+      "ended": false,
+      "seed": 171049,
+      "prompt_sha256": "cc5041f576f7202c95152b2da00221d44e90f01ef84e2e8d06d15a6a148536e9",
+      "batch_drugs": [
+        "clocortolone pivalate",
+        "imiquimod",
+        "ritonavir",
+        "zuranolone",
+        "capecitabine",
+        "ketoconazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "zuranolone",
+      "text": "+FTH1 -MT2A +TMSB10 -EZR +ACTB -RRAD +PHLDA1 -SPTSSA +FTL -ALCAM +HMGA1 -JUNB +KDELR1 -CTTNBP2NL +SOX4 -DYRK3 +PKM -SURF6 +STARD10 -BHLHE41 +BCL9L -SEMA4A +ARPC1A -DNAJB12 +VEZF1 -ZNF576 +GM2A -P2RY1 +DVL3 -CCNT1 +RPS15A -KLRC4-KLRK1 +DDX42 -TMEM231 +DRAP1 -NKAIN3 +C15ORF39 -MMD +ZBED6 -KLRK1",
+      "ended": false,
+      "seed": 171049,
+      "prompt_sha256": "b3c1d9686a374bae381f9c7d492f65f4f3a2249fd6da574fbc9c7a1cf1587e9c",
+      "batch_drugs": [
+        "clocortolone pivalate",
+        "imiquimod",
+        "ritonavir",
+        "zuranolone",
+        "capecitabine",
+        "ketoconazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "capecitabine",
+      "text": "+PLEC -NPC2 +EGR1 -MT2A +SON -RPS27 +STXBP2 -TPT1 +NCOR2 -RPL24 +NSD2 -RPS4X +KLF10 -RPLP1 +NXF1 -RPL28 +EWSR1 -RPS24 +ACTN4 -RPL38 +ANKRD11 -RPS8 +SNRNP70 -RPS9 +MEF2D -RPS12 +MLEC -RPS27A +GPI -RPL37A +FLII -RPLP2 +NOM1 -RPL15 +PXN -RPL13 +ZSWIM8 -RPS11 +LRPPRC -IFI27",
+      "ended": false,
+      "seed": 171049,
+      "prompt_sha256": "98b56028bdf4cf8c28f63fd9bb5199dfbc30a37f45971c662e4cdfea8e1bee77",
+      "batch_drugs": [
+        "clocortolone pivalate",
+        "imiquimod",
+        "ritonavir",
+        "zuranolone",
+        "capecitabine",
+        "ketoconazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ketoconazole",
+      "text": "+FTH1 -SFTPD +TMSB10 -JUN +RCAN3 -MT2A +FN1 -FOSB +CSF2RA -RRAD +SQSTM1 -SRSF7 +HMGA1 -JUNB +GM2A -SDC4 +PYGB -PRRC2C +OCIAD2 -TUBB4B +BEST1 -EZR +PGK1 -DNM1L +TCEAL8 -RYBP +SFTPA2 -RAB8B +DVL3 -MMD +PLEC -ZNF576 +RPS25 -SPRED3 +RPL31 -SYT9 +SMIM26 -CRIM1 +HIBADH -DTX3",
+      "ended": false,
+      "seed": 171049,
+      "prompt_sha256": "3af080a044c7c83cb01238f5b8f89e1b059ec16630b3de7cafba203f2c364e6f",
+      "batch_drugs": [
+        "clocortolone pivalate",
+        "imiquimod",
+        "ritonavir",
+        "zuranolone",
+        "capecitabine",
+        "ketoconazole"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 31,
+    "prompts_sha256": "1804895e850bdbeb9d8baf3a458a0e40ee6b8878e095500c6ba6748ba253787d"
+  },
+  "predictions": [
+    {
+      "drug": "miltefosine",
+      "text": "+FTH1 -CXCL2 +TMSB10 -SFTPB +PLEC -SFTPA2 +PGK1 -ELF3 +HLA-B -SDC4 +HLA-A -MT-CYB +HLA-E -FOSB +BNIP3L -MT-ND5 +VEGFA -MT-CO1 +HLA-C -MT-CO3 +RBM25 -CD55 +HDGF -NFKBIZ +SEC23A -CXCL1 +SLC4A2 -MT-ATP6 +EHBP1L1 -ALCAM +EIF3D -MT-ND4L +AGPAT1 -MT-ND2 +PPP1CA -NPC2 +TF -APLP2 +TRIM8 -MT-ND4",
+      "ended": false,
+      "seed": 172031,
+      "prompt_sha256": "c2163763eb5ab905a52b472e0b2d3405200a556f5c292cc245a259196b766abe",
+      "batch_drugs": [
+        "miltefosine",
+        "omadacycline",
+        "desonide",
+        "nateglinide",
+        "regorafenib",
+        "lemborexant"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "omadacycline",
+      "text": "+TMSB10 -MT2A +PLEC -ALCAM +FTH1 -SEMA4A +HLA-B -CRIM1 +SOX4 -GUCY1A2 +HLA-A -ARHGAP20 +PHLDA1 -TMEM231 +HMGA1 -ZNF576 +CLIP2 -AIM2 +IL27RA -ATF4 +PKM -BHLHE41 +CEP170B -KLRC4-KLRK1 +INF2 -KLRC4 +NBEAL2 -UNC13A +STARD10 -MED12L +KDELR1 -SURF6 +VEZF1 -KBTBD6 +P4HA3 -MTMR2 +RASA4 -MMD +SLC4A2 -KLRK1",
+      "ended": false,
+      "seed": 172031,
+      "prompt_sha256": "d2a0229edc8a569671bffc88cf0cd28f3388171ec958fd0b6e99b4684da10294",
+      "batch_drugs": [
+        "miltefosine",
+        "omadacycline",
+        "desonide",
+        "nateglinide",
+        "regorafenib",
+        "lemborexant"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "desonide",
+      "text": "+TMSB10 -MT2A +ACTB -RTN4 +FTH1 -EZR +C1R -AKAP13 +ACTG1 -SLIT2 +KRT18 -RND3 +TMSB4X -PPP1R15A +KRT7 -ETNK1 +FN1 -PRRC2C +EEF1A2 -RYBP +PKM -FOSB +IL32 -SRSF7 +SOX4 -PPP2CB +CGN -EPS8 +CSTB -CDH11 +KDELR1 -DNM1L +IFITM3 -UBR5 +GPX4 -UBR3 +OCIAD2 -H1-10 +PLEC -RBM39",
+      "ended": false,
+      "seed": 172031,
+      "prompt_sha256": "888f47b195b2c0ca6a8a368e0c0015c325cc377f658514ed7884d921ee2eff02",
+      "batch_drugs": [
+        "miltefosine",
+        "omadacycline",
+        "desonide",
+        "nateglinide",
+        "regorafenib",
+        "lemborexant"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "nateglinide",
+      "text": "+TMSB10 -ALCAM +PLEC -MT2A +FTH1 -DOCK3 +ACTG1 -CRIM1 +HLA-B -MMD +FN1 -CTTNBP2NL +CTSD -ATF4 +PFKFB4 -NKAIN3 +INF2 -NRG1 +SLC4A2 -UNC13A +PIAS3 -ZNF576 +ISYNA1 -ZNF365 +GMIP -KLRK1 +CNIH4 -SEMA4A +HPCAL4 -KLRC4-KLRK1 +LRFN4 -SYT9 +DPH2 -SURF6 +CSF2RA -MED12L +NKAIN1 -CDKN2AIPNL +ASIC3 -BHLHE41",
+      "ended": false,
+      "seed": 172031,
+      "prompt_sha256": "8defa8b3a4fb0897fb7045240d5fdf3d4a1a2bb34f4e64ca296147c3113ddd18",
+      "batch_drugs": [
+        "miltefosine",
+        "omadacycline",
+        "desonide",
+        "nateglinide",
+        "regorafenib",
+        "lemborexant"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "regorafenib",
+      "text": "+PLEC -NFKB1 +TMSB10 -ABL2 +KDELR1 -ARHGDIA +FTH1 -DNAJC1 +ACTG1 -RO60 +CDCP1 -MTMR2 +PRKCZ -ATF4 +PHLDA1 -PRRC2C +PGK1 -MTA2 +CEP170B -ZNF576 +BCL9L -SURF6 +INF2 -SPRED3 +VEZF1 -ZNF576 +CYB5R3 -KLRC4-KLRK1 +CIB1 -MRM3 +RPS15A -TMEM231 +LSR -PCDHGA8 +DVL3 -DNM1L +TCIRG1 -MED12L +IRS1 -H1-4",
+      "ended": false,
+      "seed": 172031,
+      "prompt_sha256": "b5bb1717c8efb5d89acad3456630ff20fe3371a9578807df718ab6ea28d6f9da",
+      "batch_drugs": [
+        "miltefosine",
+        "omadacycline",
+        "desonide",
+        "nateglinide",
+        "regorafenib",
+        "lemborexant"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "lemborexant",
+      "text": "+FTH1 -MT2A +TMSB10 -FOSB +PLEC -EPS8 +KRT7 -MED13 +ACTG1 -CSNK1A1 +CGN -SYT9 +CLMN -PRRC2C +NHSL3 -HAS2 +PYGB -DHRS7B +KDELR1 -MAP4K3 +SCUBE3 -RYBP +C15ORF39 -CRIM1 +LITAF -ATF4 +CAMKK2 -MTMR2 +INF2 -MED12L +DXO -RND3 +MYH14 -UTP25 +CEP170B -UNC13A +SDC1 -SPRED3 +SLC4A2 -CDH11",
+      "ended": false,
+      "seed": 172031,
+      "prompt_sha256": "c63dd93260dcda22c6e2c378bafa08c7b9ecccee0b0aa58238d34f5a971f3269",
+      "batch_drugs": [
+        "miltefosine",
+        "omadacycline",
+        "desonide",
+        "nateglinide",
+        "regorafenib",
+        "lemborexant"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

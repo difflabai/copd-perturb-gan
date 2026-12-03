@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 6,
+    "prompts_sha256": "cbeb9cc6674736aa38c3310cd89d2c0b9f8852a891de676a084a87c905874a9d"
+  },
+  "predictions": [
+    {
+      "drug": "paricalcitol",
+      "text": "+TMSB10 -SFTPA2 +ALDOA -SLC34A2 +HSPA8 -MT-CO3 +ACTB -MT-ND1 +ENO1 -MT-CYB +MYH9 -MT-CO1 +CCNB1 -MT-CO2 +HNRNPH1 -JUND +HNRNPA2B1 -MT-ATP6 +KTN1 -MT-ND2 +KPNA2 -NFKBIA +EIF5 -MGLL +HMGN2 -FASN +NUMA1 -DHFR +PTMS -MT-ND4L +CTNNB1 -IGFBP4 +DSP -DPP4 +HMGB2 -LITAF +HSP90AB1 -MT-ATP8 +HNRNPU -AMIGO2",
+      "ended": false,
+      "seed": 170006,
+      "prompt_sha256": "1f272a37ce979f4f04f6eace9e3ffa8865dafa9b6842aba36e154b2d0b774f7c",
+      "batch_drugs": [
+        "paricalcitol",
+        "albendazole",
+        "chloroxylenol",
+        "cenobamate",
+        "pitavastatin",
+        "enalaprilat"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "albendazole",
+      "text": "+CACNG2 -SFTPD +TMSB10 -MT2A +ACTB -ELF3 +FN1 -TIPARP +TCEANC2 -FOSB +CSF2RA -MMD +NKAIN1 -RND3 +SSNA1 -SDC4 +PEX6 -ARHGDIA +PDLIM4 -ARHGAP20 +ASGR2 -ETNK1 +PCLAF -CTTNBP2NL +FOXJ1 -GDAP2 +POGLUT1 -KRIT1 +LDHAL6A -TMEM116 +ISYNA1 -DNM1L +VWA5B2 -FAM204A +A1CF -KIF5B +GDPD3 -TDRKH +MARCKSL1 -MYEF2",
+      "ended": false,
+      "seed": 170006,
+      "prompt_sha256": "0c48be2fef447a4c6a314d317901f476e18a5e696de63cf9572329f82c85aa63",
+      "batch_drugs": [
+        "paricalcitol",
+        "albendazole",
+        "chloroxylenol",
+        "cenobamate",
+        "pitavastatin",
+        "enalaprilat"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "chloroxylenol",
+      "text": "+TMSB10 -CXCL2 +FTH1 -MT-ND5 +PLEC -MT-CYB +PKM -ARHGAP20 +PHLDA1 -ZNF576 +ZMIZ2 -FIGN +C15ORF39 -TMEM231 +RASA4 -DHRS7B +RPS15A -UNC13A +LSR -SEMA4A +TIMP1 -ARHGDIA +PRR36 -BHLHE41 +ITPA -COQ9 +PFKFB4 -KLRC4-KLRK1 +NKAIN1 -KLRC4 +VEZF1 -MED12L +MED15 -MMD +KDELR1 -ZNF576 +GM2A -DHRS7B +GPI -ZNF268",
+      "ended": false,
+      "seed": 170006,
+      "prompt_sha256": "50217c3c6c9e7855c1cad7f52901af7a2199caa01f1d6d2db3844e380fa34e5e",
+      "batch_drugs": [
+        "paricalcitol",
+        "albendazole",
+        "chloroxylenol",
+        "cenobamate",
+        "pitavastatin",
+        "enalaprilat"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cenobamate",
+      "text": "+TMSB10 -CXCL2 +FN1 -MT2A +FTH1 -CYB5A +PKM -MT-CYB +PLEC -ARHGAP20 +PGK1 -ZNF576 +EEF1A2 -KLRC4-KLRK1 +C15ORF39 -DHRS7B +PRR36 -KRIT1 +VEZF1 -AIM2 +CEP170B -TMEM231 +MED15 -UNC13A +SLC19A1 -KLRK1 +RPL18A -COMMD2 +LSR -SEMA4A +SOX13 -BHLHE41 +NKAIN1 -MED12L +PXN -SENP3 +RETREG3 -ZNF576 +DPH2 -MFSD5",
+      "ended": false,
+      "seed": 170006,
+      "prompt_sha256": "33d6fdb9d28f6acf635e221bfc076301d91d92a1ed16a864d7b2a3f0bd69a16a",
+      "batch_drugs": [
+        "paricalcitol",
+        "albendazole",
+        "chloroxylenol",
+        "cenobamate",
+        "pitavastatin",
+        "enalaprilat"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "pitavastatin",
+      "text": "+TMSB10 -CXCL2 +ACTB -MT-CYB +FN1 -CYP4B1 +FTH1 -ARHGAP20 +PLEC -ZNF576 +CAST -CDKN2AIPNL +PKM -IL6 +PGK1 -KLRC4-KLRK1 +PHLDA1 -SEMA4A +IL13RA1 -ATF4 +ALDOA -TMEM231 +PFKFB4 -BHLHE41 +NRCAM -SURF6 +TNIP1 -ZNF816 +CLMN -ZBTB5 +CNIH4 -MRPS14 +PFKFB3 -SMIM31 +LTBP3 -KIF17 +UBE2L3 -RPUSD2 +PTPRN2 -MED12L",
+      "ended": false,
+      "seed": 170006,
+      "prompt_sha256": "a3fdcd9862ea52362c0272280fdfea40a4ce37f9ba5584162a96160edaf1b345",
+      "batch_drugs": [
+        "paricalcitol",
+        "albendazole",
+        "chloroxylenol",
+        "cenobamate",
+        "pitavastatin",
+        "enalaprilat"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "enalaprilat",
+      "text": "+PLEC -SFTPA2 +FN1 -ELF3 +TMSB10 -MT-ND5 +FTH1 -MT-CYB +S100A1 -NFKBIZ +HLA-B -ALCAM +SOX4 -SEMA4A +PRR36 -PPP1R15A +RPS15A -CRIM1 +RPLP2 -SAR1A +PLIN3 -BHLHE41 +ISYNA1 -NKAIN3 +HMGA1 -PON3 +RFX1 -MMD +GM2A -HEXA +RPL35A -ZNF576 +BEST1 -ZNF704 +NKAIN1 -KLRC4-KLRK1 +SMYD2 -DOCK3 +LSR -ARHGAP20",
+      "ended": false,
+      "seed": 170006,
+      "prompt_sha256": "64af5da596a2c131e6992be0d3d36c9232c90d0f4636239417c321dc7d04c71e",
+      "batch_drugs": [
+        "paricalcitol",
+        "albendazole",
+        "chloroxylenol",
+        "cenobamate",
+        "pitavastatin",
+        "enalaprilat"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

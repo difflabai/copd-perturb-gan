@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 10,
+    "prompts_sha256": "45fa07ef1f322b8afe5e7aaaa2dcdc0195f4b05c38036ec7d548f6c1e9ca898d"
+  },
+  "predictions": [
+    {
+      "drug": "naproxen sodium",
+      "text": "+TMSB10 -CXCL2 +PLEC -MT-CYB +VEGFA -MT-ATP6 +HLA-B -MT-ND4 +PGK1 -MT-CO3 +GPI -MT-ND5 +PKM -MT-ND3 +PFKFB3 -MT-ND4L +BHLHE40 -MT-ND2 +QSOX1 -MT-ND1 +SLC2A1 -SEMA4A +ALDOA -MT-CO2 +HLA-A -TMEM116 +COL6A1 -SIAH1 +HNRNPH1 -KLRC4-KLRK1 +SMG5 -DHRS7B +SUPT5H -ARHGAP20 +SLC4A2 -PIP4P1 +ISYNA1 -ATF4 +UTP23 -ZNF576",
+      "ended": false,
+      "seed": 170010,
+      "prompt_sha256": "f024535dd33676f03efc2f25b785ddb63c438006d998d61583796c2527cadac3",
+      "batch_drugs": [
+        "naproxen sodium",
+        "simvastatin",
+        "guaifenesin",
+        "clofarabine",
+        "etonogestrel",
+        "ramelteon"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "simvastatin",
+      "text": "+TMSB10 -C4BPA +PLEC -MT2A +SLC4A2 -IFI27 +GLRX2 -ATF4 +RRP1 -ZNF576 +HYOU1 -KRIT1 +VEZF1 -DHRS7B +MKRN1 -AIM2 +NCOR2 -TMEM116 +PRR36 -COMMD2 +ANKRD11 -ARHGAP20 +ISYNA1 -KLRC4-KLRK1 +BAZ2A -CCDC106 +CTDSP2 -MMD +MED15 -COQ9 +TMEM30B -CKAP4 +NKAIN1 -SEMA4A +NTAQ1 -UNC13A +SEC16A -KLRC4 +TCEAL8 -FZD7",
+      "ended": false,
+      "seed": 170010,
+      "prompt_sha256": "14c8cfd270277390b0506cd5a20e0d665c9c847ef75c7d1fe4ff0a0b0bb46a35",
+      "batch_drugs": [
+        "naproxen sodium",
+        "simvastatin",
+        "guaifenesin",
+        "clofarabine",
+        "etonogestrel",
+        "ramelteon"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "guaifenesin",
+      "text": "+PLEC -RTN4 +TMSB10 -PTP4A1 +HLA-B -CYB5A +MYL6 -MT2A +PKM -SLC25A36 +GPI -HMGCS1 +COPG1 -ARHGAP20 +DHCR24 -MMD +SEMA3B -ZNF365 +ACTB -SYT9 +ISYNA1 -TMEM231 +EEF1A2 -KLRC4-KLRK1 +C15ORF39 -DHRS7B +PPP1CA -AIM2 +LSR -AHCYL1 +ARPC3 -MED12L +CDH1 -FZD7 +BCL9L -SEMA4A +FN1 -PCDHGA8 +LENG8 -PHF6",
+      "ended": false,
+      "seed": 170010,
+      "prompt_sha256": "70d9d8c1a7dd3a2dd1f74e7ec1de52ed223073776212f734ef59b3a6731f10e7",
+      "batch_drugs": [
+        "naproxen sodium",
+        "simvastatin",
+        "guaifenesin",
+        "clofarabine",
+        "etonogestrel",
+        "ramelteon"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "clofarabine",
+      "text": "+FN1 -MT2A +TMSB10 -JUN +PGK1 -ARHGAP20 +PLEC -ATF4 +QSOX1 -SEMA4A +BHLHE40 -MMD +CDCP1 -BHLHE41 +PKM -ARHGDIA +HLA-B -PIK3R4 +LTBP3 -ZNF576 +DDX42 -TMEM231 +HLA-C -KLRC4-KLRK1 +FTH1 -H1-4 +HLA-A -PIP4P1 +TALDO1 -DHRS7B +BRPF3 -KCTD8 +CEP170B -UNC13A +PRR36 -MTMR2 +ISYNA1 -FZD7 +TMEM30B -AIM2",
+      "ended": false,
+      "seed": 170010,
+      "prompt_sha256": "7a452463bd2ff3aa0cfd9c3776ec2c779cf711902e721b4d1d0e104152099994",
+      "batch_drugs": [
+        "naproxen sodium",
+        "simvastatin",
+        "guaifenesin",
+        "clofarabine",
+        "etonogestrel",
+        "ramelteon"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "etonogestrel",
+      "text": "+TMSB10 -SFTPA2 +PKM -C4BPA +FTH1 -MT2A +PFKFB4 -ALCAM +KDELR1 -PPP1R15A +PLEC -P2RY1 +RPS15A -PON3 +ISYNA1 -ZNF576 +SEC61G -MMD +PRR36 -SEMA4A +SMIM26 -DHRS7B +CSTB -ARHGAP20 +PIAS3 -KLRC4-KLRK1 +ARPC1A -UNC13A +SMYD2 -KLRC4 +DDX42 -ZNF704 +C15ORF39 -TMEM231 +DXO -BHLHE41 +HMGA1 -MTMR2 +RPS25 -DPM2",
+      "ended": false,
+      "seed": 170010,
+      "prompt_sha256": "fe5f9f857e6ac9e2e1ae8815a7c3b1245c2958b6d59d2c75b026fc4335b5b296",
+      "batch_drugs": [
+        "naproxen sodium",
+        "simvastatin",
+        "guaifenesin",
+        "clofarabine",
+        "etonogestrel",
+        "ramelteon"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ramelteon",
+      "text": "+FN1 -FTL +PLEC -MT2A +MYH9 -MT-ND1 +AHNAK -FOSB +PSAP -MT-CYB +LPP -KLF6 +CDH1 -MT-ND3 +CLSTN1 -MT-ND2 +EDEM1 -CXCL2 +MKRN1 -MT-CO3 +PICALM -TPT1 +ALS2CL -BTG1 +TUFT1 -POLR2L +NDST1 -RPS27 +EWSR1 -RPL15 +APP -PNRC1 +TRIP6 -RPS29 +CDC42BPG -CALM1 +RRP1 -RPL18 +MYO18A -OST4",
+      "ended": false,
+      "seed": 170010,
+      "prompt_sha256": "59eac25ad1416a4c9fb064066ee71875549396b8d58ca72c98c58ded7db86fa8",
+      "batch_drugs": [
+        "naproxen sodium",
+        "simvastatin",
+        "guaifenesin",
+        "clofarabine",
+        "etonogestrel",
+        "ramelteon"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 35,
+    "prompts_sha256": "ce7fc4296f374ca403337188cf2cca5385a8f2dffece07bbb24b9516f3a8caf8"
+  },
+  "predictions": [
+    {
+      "drug": "mercaptopurine",
+      "text": "+FTH1 -SFTPA2 +TMSB10 -MT-ND5 +PLEC -MT-CYB +PGK1 -ARHGAP20 +C15ORF39 -MT-ATP6 +PKM -TMEM231 +BHLHE40 -MMD +AGRN -MT-CO3 +TCIRG1 -KLRC4-KLRK1 +CEP170B -SEMA4A +ISYNA1 -BHLHE41 +STARD10 -MTMR2 +SOX4 -BCL3 +DKK3 -ZNF576 +SLC39A14 -LIF +ST6GALNAC5 -KLRC4 +GMIP -SURF6 +PRR36 -AIM2 +DXO -TMEM231 +NAA80 -ZNF704",
+      "ended": false,
+      "seed": 171035,
+      "prompt_sha256": "0966c4c526c4f66baba762161b364a8d795a9bcc82cb0282d74c0186597f408a",
+      "batch_drugs": [
+        "mercaptopurine",
+        "ofloxacin",
+        "decitabine",
+        "clotrimazole",
+        "iloprost",
+        "nitisinone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ofloxacin",
+      "text": "+TMSB10 -MT2A +FTH1 -FOSB +PLEC -RRAD +PGK1 -TOR1AIP2 +ACTG1 -RND3 +S100A1 -JUNB +FN1 -SYT9 +CEP170B -NKAIN3 +PPARD -ATF4 +CLCF1 -SEMA4A +C15ORF39 -DYRK3 +APOA2 -BHLHE41 +KRT18 -GUCY1A2 +RPS15A -SPX +DPH2 -TMEM231 +DVL3 -UNC13A +VEZF1 -TRIM54 +SMYD2 -ZNF576 +SLC4A2 -CCDC88A +CAPN15 -MRPS14",
+      "ended": false,
+      "seed": 171035,
+      "prompt_sha256": "ed03dd52713ea0c57502988ab2f2ecc9164a271301120f9a5429577966954249",
+      "batch_drugs": [
+        "mercaptopurine",
+        "ofloxacin",
+        "decitabine",
+        "clotrimazole",
+        "iloprost",
+        "nitisinone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "decitabine",
+      "text": "+TMSB10 -FOSB +FTH1 -MT2A +PLEC -RND3 +C15ORF39 -SYT9 +HPD -MMD +CSF2RA -DOCK3 +FN1 -LIF +NFATC4 -NKAIN3 +ISYNA1 -ASPH +VWA5B2 -LTBP1 +PRR36 -CRIM1 +NKAIN1 -DYRK3 +PALM -CCDC88A +KDELR1 -HAS2 +EPS8L1 -ZNF576 +MYH14 -SPRED3 +SMIM26 -MAP9 +TMC4 -MYEF2 +CDH3 -MTMR2 +VWA5B2 -ZNF704",
+      "ended": false,
+      "seed": 171035,
+      "prompt_sha256": "eedfc86c7c3346b769eed5c67e020308501ea94be72795566c34af5ab221088e",
+      "batch_drugs": [
+        "mercaptopurine",
+        "ofloxacin",
+        "decitabine",
+        "clotrimazole",
+        "iloprost",
+        "nitisinone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "clotrimazole",
+      "text": "+TMSB10 -MT-CYB +FN1 -MT2A +PLEC -SEMA4A +FTH1 -SAR1A +INF2 -ARHGDIA +PYGB -BHLHE41 +SOX4 -SYT9 +C15ORF39 -TMEM231 +BCL9L -DHRS7B +CAPN15 -ZNF576 +DVL3 -SPX +C17ORF100 -SPRED3 +SLC4A2 -MORN2 +PRR36 -CCDC88A +TCIRG1 -CDKN2AIPNL +NCOR2 -KLRC4-KLRK1 +CEP170B -GUCY1A2 +ZFYVE1 -SURF6 +CTSD -ZNF12 +ISYNA1 -FZD7",
+      "ended": false,
+      "seed": 171035,
+      "prompt_sha256": "7cdb806d3d4a27fe99efb06cf5060b9c62e4b9fb01edc74faedfc2e622c5b4ae",
+      "batch_drugs": [
+        "mercaptopurine",
+        "ofloxacin",
+        "decitabine",
+        "clotrimazole",
+        "iloprost",
+        "nitisinone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "iloprost",
+      "text": "+ACTB -SFTPA2 +FTH1 -MT-ND1 +TMSB10 -MT-CO3 +ALDOA -MT-CYB +MYL6 -FOSB +HNRNPH1 -MT-CO2 +ATP5F1E -NFKBIZ +RPS27A -MT-CO1 +CTNNB1 -JUND +RPL36A -CD55 +RPS3 -MT-ND2 +RPL36 -ZFP36 +UQCRB -DUSP1 +PCBP2 -KDM5B +RPL37 -DHFR +NDUFC1 -NR4A2 +RPS19 -PTP4A1 +EEF1A1 -FASN +GPX4 -AKAP13 +RPS17 -KDM6B",
+      "ended": false,
+      "seed": 171035,
+      "prompt_sha256": "0ffb5906de531590a6738200a1252e3c2db5a634c6d0aed2f54662a7c573e0e2",
+      "batch_drugs": [
+        "mercaptopurine",
+        "ofloxacin",
+        "decitabine",
+        "clotrimazole",
+        "iloprost",
+        "nitisinone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "nitisinone",
+      "text": "+TMSB10 -NPC2 +PLEC -ARHGAP20 +SEMA3B -BHLHE41 +BHLHE40 -CYB5A +PHLDA1 -CXCL2 +FTH1 -SEMA4A +PLP2 -DHRS7B +DRAP1 -DYRK3 +PLIN3 -ARHGDIA +CSTB -KLRC4-KLRK1 +KDELR1 -MID1IP1 +SOX4 -KLRK1 +CLCF1 -PIP4P1 +ZMIZ2 -TMEM231 +SCYL1 -SYT9 +PKM -SURF6 +CIB1 -ZNF12 +GPI -CNTNAP2 +DNAJC5 -TRIM54 +PGK1 -PYGO2",
+      "ended": false,
+      "seed": 171035,
+      "prompt_sha256": "5dea64f07d53b8cc1bdc6fc54cb32772ef47161837a39759e54c337e93d6e69d",
+      "batch_drugs": [
+        "mercaptopurine",
+        "ofloxacin",
+        "decitabine",
+        "clotrimazole",
+        "iloprost",
+        "nitisinone"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

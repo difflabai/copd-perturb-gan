@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 54,
+    "prompts_sha256": "2e3bbad390a0bac8736d467a45b7b50491fb865f3b8be73c05ab9855f3178bfa"
+  },
+  "predictions": [
+    {
+      "drug": "micafungin",
+      "text": "+EGR1 -NPC2 +NXF1 -CXCL2 +NSD2 -MT2A +MLEC -TPT1 +COPZ1 -RPS27 +EWSR1 -RPL28 +SON -RPL24 +KMT2B -RPS4X +GPI -RPS9 +HSPA1B -RPS24 +LARP1 -RPS29 +CRTC2 -RPS18 +ANKRD11 -ATF4 +ACTN4 -RPS8 +SNRNP70 -RPL37A +NCOR2 -RPS19 +PLEC -RPLP1 +GAK -HNRNPK +TNK2 -RPL26 +CSRNP3 -H1-0",
+      "ended": false,
+      "seed": 172054,
+      "prompt_sha256": "baadfe3a8a2de8ef3188134ac688f8ff8af12db445d302652181fc88d2bba048",
+      "batch_drugs": [
+        "micafungin",
+        "vancomycin",
+        "cyclosporine",
+        "afamelanotide",
+        "plecanatide",
+        "bivalirudin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "vancomycin",
+      "text": "+TMEM40 -SFTPD +CCDC63 -MT2A +CACNG2 -TFPI +HSPA6 -PON3 +CSF2RA -ATF4 +TMSB10 -ARHGAP20 +RPS27A -MMD +RPLP2 -KRIT1 +RPL19 -SLC7A11 +RPL10 -ADAM19 +RPL9 -COQ9 +RPL23A -PYGO2 +SLC1A7 -NKAIN3 +RPL35A -ZNF346 +RPL32 -CCDC174 +RPS15A -ARHGDIA +RPL26 -MTMR2 +HMGA1 -DTX3 +RPS25 -RDH10 +RPL13A -USP54",
+      "ended": false,
+      "seed": 172054,
+      "prompt_sha256": "bba2102416671accf87ab4117fab92a6ef59a242d1f77e01dbed4c9ef123f292",
+      "batch_drugs": [
+        "micafungin",
+        "vancomycin",
+        "cyclosporine",
+        "afamelanotide",
+        "plecanatide",
+        "bivalirudin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cyclosporine",
+      "text": "+PLEC -MT2A +FN1 -ALCAM +TMSB10 -LIF +FTH1 -MT-ND5 +PKM -SEMA4A +GPI -TMEM231 +PHLDA1 -ZNF704 +CTSD -SURF6 +HLA-B -DYRK3 +VEGFA -KLRC4-KLRK1 +SOX4 -MMD +SLC2A1 -AIM2 +PPARD -DHRS7B +C15ORF39 -NKAIN3 +PLP2 -SENP3 +PFKFB4 -ZNF365 +SLC4A2 -UNC13A +HPCAL4 -ZNF576 +CLIP2 -MED12L +ITPA -KLRK1",
+      "ended": false,
+      "seed": 172054,
+      "prompt_sha256": "e2009a6cdd954c1d87d9f8ce1ba8eda77e51370f870389b296cbac7961c94632",
+      "batch_drugs": [
+        "micafungin",
+        "vancomycin",
+        "cyclosporine",
+        "afamelanotide",
+        "plecanatide",
+        "bivalirudin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "afamelanotide",
+      "text": "+EEF1A2 -NPC2 +PLEC -CXCL2 +EGR1 -MT2A +CEP170B -FTL +NCOR2 -MT-ND5 +GPI -PON3 +ANKRD11 -ZNF576 +TRAF3 -MTMR2 +SOX13 -UBB +SYVN1 -ARHGAP20 +VEZF1 -ZNF576 +ELP2 -KLRC4 +NSD2 -KRIT1 +ZNF394 -ATF4 +RNF187 -COMMD2 +ITGA5 -CDKN2AIPNL +MPI -KLRC4-KLRK1 +EPN1 -DYNLL1 +AKIRIN2 -PIP4P1 +LTBP3 -CALB2",
+      "ended": false,
+      "seed": 172054,
+      "prompt_sha256": "52c992983f2477966986e216204c7d14528368bb6cc5ad458d833803115fd7ae",
+      "batch_drugs": [
+        "micafungin",
+        "vancomycin",
+        "cyclosporine",
+        "afamelanotide",
+        "plecanatide",
+        "bivalirudin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "plecanatide",
+      "text": "+TMSB10 -ZFP36 +PKM -NFKBIZ +PGK1 -CD55 +ENO1 -ARHGAP20 +PLEC -SEMA4A +RPL17 -MT-CO3 +LAMC2 -MT-ND1 +AHNAK -MT-CYB +PPARD -KLRC4-KLRK1 +LASP1 -MID1IP1 +KRT19 -MT-ATP6 +SLC2A1 -MT-ND5 +INF2 -MT-ND4 +MYL6 -TMEM231 +ACTG1 -KRIT1 +KRT18 -DHRS7B +IRF6 -AIM2 +CFL1 -NKAIN3 +PPP1CA -FZD7 +PRSS23 -ATF4",
+      "ended": false,
+      "seed": 172054,
+      "prompt_sha256": "68c9ec0e903047d07b17b5c82fdd18b864b6dbbd9c66597d5ac73360292ec79a",
+      "batch_drugs": [
+        "micafungin",
+        "vancomycin",
+        "cyclosporine",
+        "afamelanotide",
+        "plecanatide",
+        "bivalirudin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "bivalirudin",
+      "text": "+PTCRA -ALCAM +TMSB10 -MT2A +MT-ND4 -TFPI +MT-ND5 -MTMR2 +RPL23A -SEMA4A +RPL36A -KLRC4-KLRK1 +RPS27A -TMEM231 +RPS29 -NKAIN3 +RPLP2 -ZNF576 +ATP5F1E -TMEM231 +RPS15A -ARHGAP20 +MT-ND1 -DYRK3 +MIF -ARHGDIA +RPS13 -BHLHE41 +RPL9 -ZNF704 +PKM -UNC13A +RPL35A -DNAJB12 +RPL37 -MMD +PABPC1 -NKAIN3 +RPL10 -PON3",
+      "ended": false,
+      "seed": 172054,
+      "prompt_sha256": "adc6617e633bae25cd4c2a0d0bdc0c33989c617d85555000520b5694dec73304",
+      "batch_drugs": [
+        "micafungin",
+        "vancomycin",
+        "cyclosporine",
+        "afamelanotide",
+        "plecanatide",
+        "bivalirudin"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

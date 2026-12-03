@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 12,
+    "prompts_sha256": "8f6e5ba18977ea87ff286a186820a4a7574705b66b3eca0a13058517ab82c150"
+  },
+  "predictions": [
+    {
+      "drug": "selexipag",
+      "text": "+TMSB10 -SFTPA2 +PLEC -SFTPA1 +RCAN3 -JUN +FN1 -CXCL2 +PKM -MT2A +EEF1A2 -AKAP13 +RCAN3 -TFPI +PSMG3 -FOSB +PHLDA1 -SRSF7 +ACTG1 -RRAD +HMGA1 -ELF3 +HLA-B -ETNK1 +INF2 -PTP4A1 +PGK1 -RND3 +S100A1 -ATF4 +ACTB -TPR +PXN -MYEF2 +LSR -CRIM1 +EGR1 -C1D +MARCKSL1 -SEMA4A",
+      "ended": false,
+      "seed": 170012,
+      "prompt_sha256": "8db1592a1310667631c36c826fbfb5e4eff6fac9a94e0f53915a5a7fdddeeacf",
+      "batch_drugs": [
+        "selexipag",
+        "tetrabenazine",
+        "levocetirizine dihydrochloride",
+        "esomeprazole",
+        "gefitinib",
+        "digoxin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tetrabenazine",
+      "text": "+TMSB10 -MT2A +FTH1 -ELF3 +RPLP2 -PELO +RPS17 -NKAIN3 +CSF2RA -ZNF576 +GAMT -SEMA4A +BEST1 -ZNF704 +KDELR1 -MMD +RASA4 -ARHGDIA +GATD1 -KLRC4-KLRK1 +UBA52 -UNC13A +SLC4A2 -PON3 +RPL17 -ZNF576 +NKAIN1 -DTX3 +VWA5B2 -KLRK1 +TCEAL8 -ARHGAP20 +SMYD2 -TMEM231 +PRR36 -MED12L +SFTPA2 -TMEM231 +MIB1 -TTC12",
+      "ended": false,
+      "seed": 170012,
+      "prompt_sha256": "ca9e065df70b2ac0cb72e1bc053352872dfa8af9d86b29a31414029aa9164e9c",
+      "batch_drugs": [
+        "selexipag",
+        "tetrabenazine",
+        "levocetirizine dihydrochloride",
+        "esomeprazole",
+        "gefitinib",
+        "digoxin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "levocetirizine dihydrochloride",
+      "text": "+EGR1 -MT2A +TMSB10 -CXCL2 +FN1 -MT-CYB +MAP1B -MT-ND5 +FTH1 -PTP4A1 +PHLDA1 -ELF3 +PHLDA2 -MT-ATP6 +PLEC -MT-ND3 +COL6A2 -MT-CO3 +VEGFA -MT-ND1 +FOS -ARHGAP20 +UBC -MMD +GPI -DHRS7B +SMS -ETNK1 +PKM -TMEM231 +HLA-B -COMMD2 +LSR -ZNF576 +ISYNA1 -ATF4 +EEF1A2 -SESTD1 +MARCKSL1 -BHLHE41",
+      "ended": false,
+      "seed": 170012,
+      "prompt_sha256": "a1aded12b9655b9d45931e51808e4772bdcd3e6c3a7af633bf6bffc4a209dbc3",
+      "batch_drugs": [
+        "selexipag",
+        "tetrabenazine",
+        "levocetirizine dihydrochloride",
+        "esomeprazole",
+        "gefitinib",
+        "digoxin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "esomeprazole",
+      "text": "+TMSB10 -SFTPA1 +EGR1 -SFTPA2 +HES1 -SLC34A2 +HLA-B -MT2A +FN1 -MT-CYB +FTH1 -MT-CO3 +KRT18 -MT-ATP6 +CRABP2 -SFTPD +MARCKSL1 -MT-ND5 +MDK -SFTPC +HLA-A -GPC6 +PLEC -ALCAM +SLC2A1 -IL6 +RCAN3 -CYB5A +PHLDA1 -MT-ND4L +ZMIZ2 -MT-ND2 +PGK1 -PTP4A1 +PKM -AGO3 +SOX4 -MT-ND3 +MYH9 -MT-CO2",
+      "ended": false,
+      "seed": 170012,
+      "prompt_sha256": "1aee4e33066844caf5d61d1b206b2d4952f3749597287d52d45c642767eb5ca1",
+      "batch_drugs": [
+        "selexipag",
+        "tetrabenazine",
+        "levocetirizine dihydrochloride",
+        "esomeprazole",
+        "gefitinib",
+        "digoxin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "gefitinib",
+      "text": "+TMSB10 -MT2A +RCAN3 -JUN +RPL17 -FOSB +FN1 -RRAD +EGR1 -SRSF7 +CSF2RA -SRRM2 +PLEC -PPP1R15A +PKM -EZR +RPL36 -CSNK1A1 +RPL37 -MED13 +RPLP2 -ETNK1 +ATP5F1E -PHF6 +RPL35A -CRIM1 +UBA52 -OSER1 +RPS29 -H1-10 +RPL36A -KRIT1 +RPS17 -NKAIN3 +RPS19 -SECISBP2L +RPS15A -PRRC2C +RPS27A -GTF2F1",
+      "ended": false,
+      "seed": 170012,
+      "prompt_sha256": "86096c171913cfc63eba863d35a5900abc87ecc4ec28c8471975b1b29900d439",
+      "batch_drugs": [
+        "selexipag",
+        "tetrabenazine",
+        "levocetirizine dihydrochloride",
+        "esomeprazole",
+        "gefitinib",
+        "digoxin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "digoxin",
+      "text": "+TMSB10 -SFTPA2 +PLEC -MT-ND4 +EGR1 -MT-CYB +ACTB -MT-ND5 +HLA-B -CYP4B1 +VEGFA -MT-CO3 +PKM -IGF2 +SLC2A1 -ARHGAP20 +KRT18 -MT-ATP6 +DUSP5 -BHLHE41 +ALDOA -MT-ND4L +PSAP -TMEM231 +MYH9 -ZNF576 +GPI -KLRK1 +IFI27 -MMD +TNIP1 -MT-CO2 +IFITM1 -KLRC4-KLRK1 +INF2 -SEMA4A +EEF1A2 -FIGN +FTH1 -UNC13A",
+      "ended": false,
+      "seed": 170012,
+      "prompt_sha256": "236867bc1f951d2abb36d955020b246b5370a4e258ad0b46a4a5132731cfbcb6",
+      "batch_drugs": [
+        "selexipag",
+        "tetrabenazine",
+        "levocetirizine dihydrochloride",
+        "esomeprazole",
+        "gefitinib",
+        "digoxin"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

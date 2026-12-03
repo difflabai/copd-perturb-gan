@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 38,
+    "prompts_sha256": "3a042ae2c12de3a1c2a752f87350ee44349cfd1189decdda24231c5c6c2fdc71"
+  },
+  "predictions": [
+    {
+      "drug": "tasimelteon",
+      "text": "+FN1 -MT2A +TMSB10 -FTL +FTH1 -FOSB +C15ORF39 -IFI27 +TGFBI -RPS24 +PLEC -PPP1R15A +DVL3 -DYNLL1 +SMYD2 -MIA2 +C1ORF226 -SURF6 +PPARD -SEMA4A +TPRA1 -ATF4 +FKBP10 -ALCAM +LTBP3 -TXNDC17 +MPI -DNAJA1 +PRR36 -KRIT1 +SLC4A2 -ZNF576 +ISYNA1 -SYT9 +TCIRG1 -CFAP210 +BCL9L -TMEM231 +EPB41L4B -MED12L",
+      "ended": false,
+      "seed": 170038,
+      "prompt_sha256": "4a3bac2c943edab42b05303747397287b310c9f108babbb86f64d50d3b6cf8ae",
+      "batch_drugs": [
+        "tasimelteon",
+        "istradefylline",
+        "vincristine sulfate",
+        "nilotinib",
+        "spironolactone",
+        "ethosuximide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "istradefylline",
+      "text": "+PLEC -MT2A +TMSB10 -TFPI +FTH1 -MT-ND5 +HLA-B -NFKB1 +C15ORF39 -ATF4 +PGK1 -ALCAM +FN1 -MT-CO3 +PRR36 -GUCY1A2 +FBRS -DHRS7B +MED15 -BHLHE41 +ISYNA1 -SEMA4A +RPS15A -ZNF576 +SMYD2 -SPRED3 +CEP170B -MMD +DPH2 -PCDHGA8 +CDH1 -MED12L +SLC4A2 -ZNF576 +TCIRG1 -SURF6 +BAZ2A -ZNF704 +EEF1A2 -SENP3",
+      "ended": false,
+      "seed": 170038,
+      "prompt_sha256": "347deb3c5d081b5fb44a7f5911312f7ff79a170117626eca7922d67fc4346ef7",
+      "batch_drugs": [
+        "tasimelteon",
+        "istradefylline",
+        "vincristine sulfate",
+        "nilotinib",
+        "spironolactone",
+        "ethosuximide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "vincristine sulfate",
+      "text": "+ORM1 -JUN +TMSB10 -MT2A +FTH1 -NFKBIZ +FN1 -FOSB +PLEC -CYP4B1 +SLC39A14 -GUCY1A2 +VEZF1 -SEMA4A +POLR2F -ZNF576 +LSM7 -UBXN1 +APOA2 -TMEM231 +DDX42 -MTMR2 +GCNT3 -ZNF704 +CDC42EP1 -ATF3 +PLEKHO1 -SPX +DPH2 -SPRED3 +MARCKSL1 -SURF6 +MRPL49 -BHLHE41 +NKAIN1 -MORN2 +RRP1 -SYT9 +ANKRD11 -TMEM231",
+      "ended": false,
+      "seed": 170038,
+      "prompt_sha256": "b52161d5bddb44e09d6d0be3fa75e7184800d915d6967c888578d57aaa85f930",
+      "batch_drugs": [
+        "tasimelteon",
+        "istradefylline",
+        "vincristine sulfate",
+        "nilotinib",
+        "spironolactone",
+        "ethosuximide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "nilotinib",
+      "text": "+FN1 -SFTPD +TMSB10 -MT2A +RFX1 -NFKB1 +ENO1 -DNM1L +PLEC -RYBP +C15ORF39 -RAB8B +PLS3 -MMD +PFKFB4 -CTTNBP2NL +NES -ZNF704 +IHO1 -SOCS5 +INF2 -KCMF1 +RASA4 -INTS13 +NKAIN1 -NRF1 +SLC19A1 -CUL3 +PRR36 -DNAJC1 +CSF2RA -PPFIBP1 +GSDMA -SPRED3 +STARD10 -SENP3 +TCIRG1 -CRIM1 +CDH3 -HAS2",
+      "ended": false,
+      "seed": 170038,
+      "prompt_sha256": "5b3e333e2d0b4feb1e50e4d79f637fa5dc8da0deea0cda666b0589e29861e81e",
+      "batch_drugs": [
+        "tasimelteon",
+        "istradefylline",
+        "vincristine sulfate",
+        "nilotinib",
+        "spironolactone",
+        "ethosuximide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "spironolactone",
+      "text": "+TMSB10 -SFTPA2 +FN1 -CXCL2 +ACTB -MT2A +PLEC -JUN +FTH1 -FOSB +EEF1A2 -CYP4B1 +PLEC -SEMA4A +VEZF1 -ELF3 +HLA-B -ATF4 +HMGA1 -MORN2 +CEP170B -P2RY1 +PPARD -TMEM231 +C15ORF39 -ZNF576 +GATAD2B -SYT9 +NACC2 -SURF6 +GPI -YBX3 +ITPA -AIM2 +KDELR1 -BHLHE41 +RPS15A -KLRC4-KLRK1 +MYH14 -MMD",
+      "ended": false,
+      "seed": 170038,
+      "prompt_sha256": "3c6bdc5e3143187eec69116f13bf96d20ebea29282a655d5e650b772df0cd449",
+      "batch_drugs": [
+        "tasimelteon",
+        "istradefylline",
+        "vincristine sulfate",
+        "nilotinib",
+        "spironolactone",
+        "ethosuximide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ethosuximide",
+      "text": "+TMSB10 -CXCL2 +PLEC -MT2A +ZMIZ2 -TFPI +PVR -FTL +RPS15A -SDC4 +MARCKSL1 -ASPH +RPS27A -ATF4 +PFKFB4 -ZNF576 +BAZ2A -AIM2 +GLRX2 -ARHGAP20 +ISYNA1 -MMD +PCNX3 -SPX +NKAIN1 -TMEM231 +SMYD2 -KRIT1 +SLC4A2 -KLRC4-KLRK1 +RPS17 -GUCY1A2 +MKRN1 -KLRK1 +SOX13 -SEMA4A +PRR36 -DHRS7B +CRTC1 -LINS1",
+      "ended": false,
+      "seed": 170038,
+      "prompt_sha256": "ae48064c879537a16c5a9e73754d71eb2105186f40bfd0926c9996ddcdcf62ae",
+      "batch_drugs": [
+        "tasimelteon",
+        "istradefylline",
+        "vincristine sulfate",
+        "nilotinib",
+        "spironolactone",
+        "ethosuximide"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

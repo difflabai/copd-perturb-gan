@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 42,
+    "prompts_sha256": "8005daeb8c04b9db89ea6b9f50e2050755e77a607117048b3fa9870e79e73987"
+  },
+  "predictions": [
+    {
+      "drug": "levocetirizine dihydrochloride",
+      "text": "+FTH1 -MT2A +TMSB10 -CYB5A +EGR1 -CXCL2 +ALDOA -ARHGAP20 +SQSTM1 -MMD +TIMP1 -DYRK3 +GPI -TMEM231 +SLC39A14 -MTMR2 +MEST -CTTNBP2NL +PLEC -ZNF576 +FTL -UNC13A +ISYNA1 -COMMD2 +CTSA -KLRC4-KLRK1 +PGK1 -KLRK1 +PHLDA1 -ARHGDIA +CSF2RA -KIF5B +VEGFA -TMEM231 +KDELR1 -DESI1 +COL6A2 -MRPS14 +MARCKSL1 -FZD7",
+      "ended": false,
+      "seed": 171042,
+      "prompt_sha256": "62b9a02636225669c38a4005edd98607716be9841364db3e0dab77ce50af90db",
+      "batch_drugs": [
+        "levocetirizine dihydrochloride",
+        "elamipretide hydrochloride",
+        "epinephrine",
+        "cimetidine",
+        "orlistat",
+        "fluorescein"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "elamipretide hydrochloride",
+      "text": "+TMSB10 -CYP4B1 +SLC2A1 -SEMA4A +PLEC -TMEM231 +PPARD -ARHGAP20 +VEGFA -NPC2 +GPI -ZNF576 +BHLHE40 -DHRS7B +SOX4 -KLRC4-KLRK1 +INF2 -PIP4P1 +MED15 -SRSF10 +DVL3 -ZNF12 +CLIP2 -DYRK3 +ISYNA1 -GUCY1A2 +C15ORF39 -FIGN +LSR -UNC13A +MGRN1 -KLRC4 +RNF187 -ATF4 +SRC -BHLHE41 +MTA1 -FZD7 +CRTC1 -SPX",
+      "ended": false,
+      "seed": 171042,
+      "prompt_sha256": "28839f34bf5616efec9e1f1eb85382840ab3dd43f0a423d64521a39744b5aef6",
+      "batch_drugs": [
+        "levocetirizine dihydrochloride",
+        "elamipretide hydrochloride",
+        "epinephrine",
+        "cimetidine",
+        "orlistat",
+        "fluorescein"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "epinephrine",
+      "text": "+TMSB10 -FOSB +MDK -C4BPA +FN1 -EZR +FTH1 -JUN +RPS21 -JUNB +RPL35A -RRAD +RPL31 -ASPH +RPS27A -SDC4 +RPL17 -EPS8 +UBA52 -SRRM2 +RPL37 -NFKBIZ +RPS15A -DOCK3 +RPLP2 -TLE4 +RPS19 -MAP4K3 +RPS25 -KRIT1 +RPS13 -CRIM1 +RPL23A -PPP1R15A +RPS17 -ARHGDIA +RPL36 -MYEF2 +RPL27 -ZNF576",
+      "ended": false,
+      "seed": 171042,
+      "prompt_sha256": "7157fd8540d4ccb09e79e0b70234544a24aacd5853ffdad9414ed28e616abe80",
+      "batch_drugs": [
+        "levocetirizine dihydrochloride",
+        "elamipretide hydrochloride",
+        "epinephrine",
+        "cimetidine",
+        "orlistat",
+        "fluorescein"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cimetidine",
+      "text": "+FTH1 -RTN4 +TMSB10 -MT2A +HLA-A -SRSF7 +HLA-B -ATF4 +C15ORF48 -CTTNBP2NL +PGK1 -GBF1 +CXCL13 -SLIT2 +SOX4 -WDR36 +PLEC -SPX +CCKBR -ZNF365 +NSFL1C -PPP2CB +RPL36 -PLAA +RPS15A -ZNF12 +INF2 -MED21 +SCUBE3 -MAP4K3 +RPL35A -TGM2 +IL13RA1 -ZNF704 +CORO7 -CETN2 +POGLUT1 -UNC13B +CKLF -LIF",
+      "ended": false,
+      "seed": 171042,
+      "prompt_sha256": "abfd9515029c7a5e101902cdce18fc7c7d6ae70751a065703477227d7019a661",
+      "batch_drugs": [
+        "levocetirizine dihydrochloride",
+        "elamipretide hydrochloride",
+        "epinephrine",
+        "cimetidine",
+        "orlistat",
+        "fluorescein"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "orlistat",
+      "text": "+FTH1 -SFTPB +TMSB10 -MT-CYB +PLEC -NPC2 +PPARD -MT-ATP6 +CRABP2 -CXCL2 +MYL6 -MT-CO3 +HNRNPA3 -MT-CO1 +LAMC2 -MT-ND1 +SEMA3B -MT-ND3 +YWHAZ -MT-ND4 +DBN1 -MT-ND5 +HLA-A -MT-ND2 +PGK1 -FTL +HDGF -MT-ND4L +MYH9 -H1-0 +FLNA -MT2A +CHMP4B -MT-ATP8 +RRP1 -CD55 +HSPA8 -MT-CO2 +SLC4A2 -UBC",
+      "ended": false,
+      "seed": 171042,
+      "prompt_sha256": "26a2936c455ed94ecd0723609f6b485e5e7013ec42ef62466292482c8c8cf2a9",
+      "batch_drugs": [
+        "levocetirizine dihydrochloride",
+        "elamipretide hydrochloride",
+        "epinephrine",
+        "cimetidine",
+        "orlistat",
+        "fluorescein"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "fluorescein",
+      "text": "+PYCR1 -MT2A +FN1 -FOSB +TMSB10 -RTN4 +PKM -PRRC2C +C15ORF39 -CRIM1 +PLEC -SYT9 +RPS15A -SEMA4A +FTH1 -BHLHE41 +DDX42 -TMEM231 +KDELR1 -DHRS7B +CEP170B -ZNF576 +RPL18A -SURF6 +RPS25 -KLRC4-KLRK1 +RPS27A -MED12L +RPL17 -ZNF268 +PRR36 -CDKN2AIPNL +LSR -PCDHGA8 +RPS26 -MMD +RPL28 -ABITRAM +PIAS3 -MRPS14",
+      "ended": false,
+      "seed": 171042,
+      "prompt_sha256": "107e32f3c6100b02cca6102bd81e5f703809244e451e8c25e4fe3d0453f99f6f",
+      "batch_drugs": [
+        "levocetirizine dihydrochloride",
+        "elamipretide hydrochloride",
+        "epinephrine",
+        "cimetidine",
+        "orlistat",
+        "fluorescein"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 19,
+    "prompts_sha256": "d25edfc5986062351a136b58138da8ce97cf2a4f35e54783cd4fc87386410e73"
+  },
+  "predictions": [
+    {
+      "drug": "repotrectinib",
+      "text": "+FN1 -SFTPA2 +TMSB10 -SFTPA1 +FTH1 -SFTPC +HLA-B -MT2A +PGK1 -TFPI +PLEC -CXCL1 +MAP1B -CYB5A +PHLDA1 -RRAD +COL6A2 -NFKB1 +PKM -LIF +GPI -PRRC2C +HLA-A -ATF4 +TGFBI -ARHGAP20 +ACTG1 -MMD +CDCP1 -MIA2 +HLA-C -ZNF576 +ZMIZ2 -UNC13A +SLC2A1 -KLRC4-KLRK1 +AGRN -TMEM231 +BRPF3 -SEMA4A",
+      "ended": false,
+      "seed": 172019,
+      "prompt_sha256": "b03738a022f951a8369ac643e0097c7d3a6fd6a0774177d5d9669554726fadd2",
+      "batch_drugs": [
+        "repotrectinib",
+        "chlorothiazide",
+        "imiquimod",
+        "opicapone",
+        "mirtazapine",
+        "dimenhydrinate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "chlorothiazide",
+      "text": "+FN1 -MT2A +FTH1 -NFKB1 +TMSB10 -CSNK1A1 +RCAN3 -ALCAM +PLEC -PTP4A1 +HLA-B -DOCK3 +INF2 -CTTNBP2NL +RPS27A -SENP3 +RPS15A -PRRC2C +SEC61G -CRIM1 +RPS17 -ZNF576 +TCEANC2 -SPRED3 +DPH2 -MMD +PRR36 -MTMR2 +CAMKK2 -TMEM231 +NKAIN1 -RAB8B +MST1R -KLRC4-KLRK1 +CSF2RA -ARHGAP20 +ISYNA1 -SURF6 +RPLP2 -MED12L",
+      "ended": false,
+      "seed": 172019,
+      "prompt_sha256": "7379cd7085a81e5b6cb3024ebd79cca8b27dc0d468f5e40f648520384ccfdd2d",
+      "batch_drugs": [
+        "repotrectinib",
+        "chlorothiazide",
+        "imiquimod",
+        "opicapone",
+        "mirtazapine",
+        "dimenhydrinate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "imiquimod",
+      "text": "+TMSB10 -CXCL2 +FTH1 -CYP4B1 +PKM -SYT9 +PLEC -TMEM231 +HMGA1 -KLRC4-KLRK1 +EEF1A2 -DYRK3 +PHLDA1 -BHLHE41 +CEP170B -ZNF576 +LSR -SEMA4A +PXN -ZNF12 +PRR36 -ARHGAP20 +CNIH4 -COMMD2 +BEST1 -ATF4 +VEZF1 -GUCY1A2 +INF2 -MMD +NKAIN1 -SURF6 +TCIRG1 -ZNF576 +STARD10 -SPRED3 +BCL9L -MRPS14 +ISYNA1 -FZD7",
+      "ended": false,
+      "seed": 172019,
+      "prompt_sha256": "9691792519265d75610b665ccc37c69a3c929ac05cfa3cfdaa1db8764476e501",
+      "batch_drugs": [
+        "repotrectinib",
+        "chlorothiazide",
+        "imiquimod",
+        "opicapone",
+        "mirtazapine",
+        "dimenhydrinate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "opicapone",
+      "text": "+PLEC -MT-CO3 +BHLHE40 -ARHGAP20 +SLC2A1 -MT-CYB +TMSB10 -MT-ND4L +PKM -CXCL1 +VEGFA -DHRS7B +GPI -MT-ND1 +PSAP -SEMA4A +ALDOA -BHLHE41 +SEMA3B -MT-CO2 +PFKFB3 -COQ9 +QSOX1 -SIAH1 +INF2 -MT-ND5 +ACTB -TMEM231 +PFKFB4 -ZNF576 +COL6A2 -MMD +BEST1 -TMEM116 +GPI -PLEKHM3 +RTL8C -UNC13A +DRAP1 -ZNF268",
+      "ended": false,
+      "seed": 172019,
+      "prompt_sha256": "7e31f48bcef637577f68b0f43921910ff31f3886d5ca29590d78568a1af83d2d",
+      "batch_drugs": [
+        "repotrectinib",
+        "chlorothiazide",
+        "imiquimod",
+        "opicapone",
+        "mirtazapine",
+        "dimenhydrinate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "mirtazapine",
+      "text": "+FTH1 -MT-CO3 +TMSB10 -MT-ND4L +PLEC -HDLBP +ACTG1 -MT-ND5 +ACTB -ALCAM +PKM -SEMA4A +PSAP -SURF6 +CTSB -ITGBL1 +TNIP1 -TMEM231 +HLA-A -SEC62 +CHI3L1 -BMP4 +ALDOA -BHLHE41 +HLA-B -ZNF576 +WFDC2 -CCDC106 +APLP2 -TRIM54 +MYH9 -ZNF12 +STAT1 -COMMD2 +HSPA8 -UNC13A +AP2M1 -CFAP300 +ATP2B4 -KLRC4-KLRK1",
+      "ended": false,
+      "seed": 172019,
+      "prompt_sha256": "b51c621c74e0254f00600f41d2e0922761f92695522f621249497d1abb3c3716",
+      "batch_drugs": [
+        "repotrectinib",
+        "chlorothiazide",
+        "imiquimod",
+        "opicapone",
+        "mirtazapine",
+        "dimenhydrinate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "dimenhydrinate",
+      "text": "+FTH1 -CXCL2 +TMSB10 -MT-CYB +FN1 -MT-CO3 +APOBEC3B -MT-ND5 +HLA-B -CXCL1 +SOX4 -PON3 +VEGFA -ARHGAP20 +PKM -KRIT1 +PGK1 -KLRC4-KLRK1 +IFITM1 -TMEM231 +SLC2A3 -ARHGDIA +ACTG1 -BHLHE41 +IL13RA1 -SYT9 +DKK3 -ATF4 +HLA-C -COQ9 +BNIP3L -SEMA4A +ZMIZ2 -DHRS7B +PRR36 -MID1IP1 +ST6GALNAC5 -MTMR2 +PHLDA1 -ZNF576",
+      "ended": false,
+      "seed": 172019,
+      "prompt_sha256": "f370997911036684c2f78be42def81e54fb510aa1e91ba00b70f361958a2da83",
+      "batch_drugs": [
+        "repotrectinib",
+        "chlorothiazide",
+        "imiquimod",
+        "opicapone",
+        "mirtazapine",
+        "dimenhydrinate"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 52,
+    "prompts_sha256": "0d967ab481bd7d2257255634ed94f79d221fe00f7bc14d9ae4c0d258a051fea5"
+  },
+  "predictions": [
+    {
+      "drug": "voxelotor",
+      "text": "+ACTB -CYB5A +FN1 -MT2A +TMSB10 -CYP4B1 +PLEC -ZNF576 +PKM -COQ9 +GPI -DYRK3 +C15ORF39 -FZD7 +INF2 -MMD +PXN -SPX +PHLDA1 -NKAIN3 +LSR -SEMA4A +PRRC2A -DHRS7B +PFKFB4 -MRPS14 +DVL3 -CETN2 +EEF1A2 -ATF4 +LENG8 -NDUFB3 +ISYNA1 -DHRS7B +CTDSP2 -BHLHE41 +BAZ2A -ARHGDIA +MED15 -MORN2",
+      "ended": false,
+      "seed": 170052,
+      "prompt_sha256": "92c6afab2fc834ba989f3d64d82de92a08ffbbe60da82c9f3b6b4c69c8fca0fa",
+      "batch_drugs": [
+        "voxelotor",
+        "chlorzoxazone",
+        "lidocaine",
+        "ofloxacin",
+        "methylene blue",
+        "diflorasone diacetate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "chlorzoxazone",
+      "text": "+FN1 -MT2A +TMSB10 -FOSB +PLEC -CRIM1 +PFKFB4 -MMD +CSF2RA -KIF5B +FTH1 -PTP4A1 +KRT18 -ETNK1 +COL6A2 -RAB8B +HLA-B -PRRC2C +HLA-C -JUNB +HLA-A -SERTAD2 +IL13RA1 -ZRANB1 +TGFBI -MIDN +ACTB -XRN2 +BEST1 -SLC25A36 +INF2 -SRSF7 +DKK3 -SYT9 +TCEANC2 -TMEM161B +EPS8L2 -RAP1A +ISYNA1 -CTTNBP2NL",
+      "ended": false,
+      "seed": 170052,
+      "prompt_sha256": "9a37eaf3089c57c6ee798d1106281e3e7cbffffbbcc2536d621eb39ae12a33bd",
+      "batch_drugs": [
+        "voxelotor",
+        "chlorzoxazone",
+        "lidocaine",
+        "ofloxacin",
+        "methylene blue",
+        "diflorasone diacetate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "lidocaine",
+      "text": "+PLEC -NPC2 +PKM -MT2A +TMSB10 -CXCL2 +RASA4 -ZNF576 +HSPA8 -SEMA4A +DRAP1 -ARHGAP20 +GPI -SURF6 +SMYD2 -ATF4 +ISYNA1 -KLRK1 +RNF187 -TMEM231 +NKAIN1 -GUCY1A2 +CEP170B -AIM2 +GAS6 -BDP1 +CLIP2 -COMMD2 +PIAS3 -BHLHE41 +INF2 -KLRC4 +SLC4A2 -MORN2 +MGRN1 -UNC13A +MPND -DYRK3 +PPP1CA -DHRS7B",
+      "ended": false,
+      "seed": 170052,
+      "prompt_sha256": "1209953641053be52d60c93b9e8572b26d3c5dcd686c37c0a6da8043dea4e4ac",
+      "batch_drugs": [
+        "voxelotor",
+        "chlorzoxazone",
+        "lidocaine",
+        "ofloxacin",
+        "methylene blue",
+        "diflorasone diacetate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ofloxacin",
+      "text": "+TMSB10 -SFTPA2 +FN1 -ELF3 +FTH1 -MT2A +PLEC -JUN +HLA-B -FOSB +PKM -YBX3 +SOX4 -RND3 +PGK1 -AIM2 +PHLDA1 -SEMA4A +ACTG1 -BHLHE41 +BCL9L -ATF4 +S100A1 -ZNF12 +C15ORF39 -PRRC2C +APOA2 -ZNF576 +MARCKSL1 -DYRK3 +CEP170B -MED12L +RPS15A -SYT9 +PRR36 -MMD +ISYNA1 -SURF6 +ZMIZ2 -GUCY1A2",
+      "ended": false,
+      "seed": 170052,
+      "prompt_sha256": "fe15863ae9c4b590887d74f76219c5037430b71acbc34a2fff055b9999aba2ac",
+      "batch_drugs": [
+        "voxelotor",
+        "chlorzoxazone",
+        "lidocaine",
+        "ofloxacin",
+        "methylene blue",
+        "diflorasone diacetate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "methylene blue",
+      "text": "+FTH1 -ARHGAP20 +TMSB10 -MMD +CSTB -DHRS7B +ACTB -COQ9 +PLP2 -ARHGDIA +PLEC -ATF4 +INF2 -PIK3R4 +DRAP1 -KRIT1 +ZMIZ2 -NCOA6 +PHLDA1 -PTPN4 +CLIP2 -KLRK1 +ISYNA1 -P2RY1 +C15ORF39 -ZNF576 +HPCAL4 -ZNF346 +PGK1 -ZNF268 +LAMA5 -TRIM54 +CEP170B -MID1IP1 +TCIRG1 -ABITRAM +GMIP -KLRC4-KLRK1 +ITPA -SEMA4A",
+      "ended": false,
+      "seed": 170052,
+      "prompt_sha256": "352734f15b2d3e6f611f6c0cdc76f47d4c51d2267440c5d4e080da3f66e2d0ba",
+      "batch_drugs": [
+        "voxelotor",
+        "chlorzoxazone",
+        "lidocaine",
+        "ofloxacin",
+        "methylene blue",
+        "diflorasone diacetate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "diflorasone diacetate",
+      "text": "+TMSB10 -MT-CYB +FN1 -MT2A +PLEC -MT-ND5 +KRT18 -RTN4 +TGFBI -TFPI +CPD -MT-ND1 +FTH1 -CCN1 +CLDN4 -PPP1R15A +PKM -SRSF7 +ACTG1 -HNRNPU +ACTB -UBXN4 +HLA-B -CLINT1 +PGK1 -ETNK1 +CSTB -SRSF10 +PRKCZ -PHF6 +EEF1A2 -SECISBP2L +SLC2A1 -NRBF2 +PFKFB4 -THAP12 +UBE2L3 -PRRC2C +CGN -RND3",
+      "ended": false,
+      "seed": 170052,
+      "prompt_sha256": "fdb61c0ef6bdb6d7458e4d130ec2e095749e1f5b15585839aacbfb286b068300",
+      "batch_drugs": [
+        "voxelotor",
+        "chlorzoxazone",
+        "lidocaine",
+        "ofloxacin",
+        "methylene blue",
+        "diflorasone diacetate"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

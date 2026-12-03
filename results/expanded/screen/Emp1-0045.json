@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 45,
+    "prompts_sha256": "7b61d79c09571146b9d068256b0cf8efd0658cb1b28366c6cdde870a0dd96251"
+  },
+  "predictions": [
+    {
+      "drug": "amlodipine besylate",
+      "text": "+FN1 -ADCK5 +FTH1 -ARHGAP20 +TMSB10 -KCTD8 +PLEC -SPX +CSTB -ZNF576 +HMGA1 -PIP4P1 +PXN -PYGO2 +LAMB3 -ARHGDIA +COL6A3 -GTF2F1 +CLMN -PICK1 +HLA-A -ADCK5 +ZMIZ2 -STK11 +IGF2 -PCDHGA8 +HLA-B -ZNF671 +SLC25A6 -MAP9 +PHLDA1 -KLRC4-KLRK1 +RPL17 -DTX3 +COL6A2 -B9D2 +RASA4 -DYRK3 +PCBP1 -KLRC4",
+      "ended": false,
+      "seed": 170045,
+      "prompt_sha256": "50090f86a498dc26abe61e666898af59e249833286b457eaf379b10f9bf58125",
+      "batch_drugs": [
+        "amlodipine besylate",
+        "cefdinir",
+        "everolimus",
+        "estriol",
+        "pasireotide",
+        "nifedipine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cefdinir",
+      "text": "+TMSB10 -SFTPA2 +PLEC -SFTPB +PFKFB4 -NPC2 +ABCC3 -MT-CYB +FN1 -MT-CO3 +SLC2A1 -MT-CO2 +SOX4 -MT-ND5 +HLA-B -ELF3 +EGR1 -CXCL2 +FTH1 -CYP4B1 +BHLHE40 -ZNF576 +LSR -DYRK3 +VEGFA -TMEM231 +LTBP3 -SEMA4A +CTSD -ARHGAP20 +PKM -SPOCK1 +C15ORF39 -MT-ND1 +PLIN3 -ZNF12 +BCL9L -GUCY1A2 +TCIRG1 -BHLHE41",
+      "ended": false,
+      "seed": 170045,
+      "prompt_sha256": "b7687cbf61f46bf92558468d89f842b6e6dba892cf3e582b7e32f8347d676f6f",
+      "batch_drugs": [
+        "amlodipine besylate",
+        "cefdinir",
+        "everolimus",
+        "estriol",
+        "pasireotide",
+        "nifedipine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "everolimus",
+      "text": "+DSP -SFTPB +TMSB10 -SFTPA2 +MYH9 -SFTPA1 +ALDOA -SLC34A2 +KTN1 -MT-ND1 +HNRNPH1 -MT-CO3 +KRT18 -MT-CYB +HSPA8 -MT-CO1 +MYL6 -MT-CO2 +PLEC -MT-ND2 +MSN -MT-ATP6 +ACTB -NPC2 +CTNNB1 -JUND +ENO1 -SFTPC +APLP2 -ZFP36 +HNRNPU -FOSB +TACSTD2 -MT-ND4L +EIF3A -RNASE1 +HNRNPUL2 -JUN +ATP5F1E -AREG",
+      "ended": false,
+      "seed": 170045,
+      "prompt_sha256": "3c0422cba8ce8c072c31d88d656c339334229337f08daf3fcb6503a5a6e4a09d",
+      "batch_drugs": [
+        "amlodipine besylate",
+        "cefdinir",
+        "everolimus",
+        "estriol",
+        "pasireotide",
+        "nifedipine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "estriol",
+      "text": "+TMSB10 -CXCL2 +ACTB -KLF6 +ACTG1 -MT-ND4 +PLEC -MT-CYB +CPD -CD55 +PSAP -FOSB +KRT18 -TFPI2 +BCL2L1 -PTP4A1 +LHFPL2 -YBX3 +KRT8 -GBF1 +AHNAK -AHCYL1 +CDH1 -TFPI +MPRIP -RND3 +MYL6 -PPP2CB +ATP2B4 -DNAJC1 +MICAL2 -GUCY1A2 +PKM -SURF6 +GPX4 -KLRC4-KLRK1 +CSNK1D -NR4A2 +PXN -ZNF365",
+      "ended": false,
+      "seed": 170045,
+      "prompt_sha256": "75ddf0dbc549d1298f1e6840f640538a255b4ac25d8ba897714756221515dd4d",
+      "batch_drugs": [
+        "amlodipine besylate",
+        "cefdinir",
+        "everolimus",
+        "estriol",
+        "pasireotide",
+        "nifedipine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "pasireotide",
+      "text": "+TMSB10 -MT-CYB +CACNG2 -MT2A +RCAN3 -MT-ND5 +CSF2RA -PON3 +CDA -ATF4 +ITGA5 -JUNB +PLEC -PTP4A1 +STARD10 -ARHGAP20 +PGK1 -MT-CO3 +PHLDA1 -KRIT1 +MARCKSL1 -TMEM231 +EGR1 -ATF4 +PKM -AGO3 +HMGA1 -BHLHE41 +HLA-B -MTMR2 +ABCC3 -KLRC4-KLRK1 +UBC -MMD +PPARD -SESTD1 +VEZF1 -UNC13A +PSG5 -ZNF704",
+      "ended": false,
+      "seed": 170045,
+      "prompt_sha256": "d39b8bd4bc15769f19ee2c5467c1f0d30d24c55870987ab8360adb591c307213",
+      "batch_drugs": [
+        "amlodipine besylate",
+        "cefdinir",
+        "everolimus",
+        "estriol",
+        "pasireotide",
+        "nifedipine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "nifedipine",
+      "text": "+TMSB10 -SFTPA2 +FTH1 -SFTPA1 +RCAN3 -JUN +KRT19 -MT2A +MDK -AKAP13 +PLEC -FOSB +FN1 -TFPI +ACTB -TOP1 +IFI27 -PRRC2C +TMSB4X -PPP2CB +HLA-B -SRSF7 +HMGA1 -UNC13B +PKM -PPP1R15A +OCIAD2 -CLINT1 +IFITM3 -PHF6 +SOX4 -TMEM231 +GPX1 -ZNF704 +HLA-A -DOCK3 +C15ORF39 -SYT9 +RPLP2 -MAP4K3",
+      "ended": false,
+      "seed": 170045,
+      "prompt_sha256": "345b4f20b2e2c3ca961a68ec1f1c3306a1c38ca7b6d61479a8b5c65c3e5f2eb5",
+      "batch_drugs": [
+        "amlodipine besylate",
+        "cefdinir",
+        "everolimus",
+        "estriol",
+        "pasireotide",
+        "nifedipine"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

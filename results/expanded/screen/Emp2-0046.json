@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 46,
+    "prompts_sha256": "97d13b632a256b048e01866c299be505e9b6fbe71550456fb6a3d1c05ebec92d"
+  },
+  "predictions": [
+    {
+      "drug": "zanubrutinib",
+      "text": "+PLEC -MT2A +PPARD -NPC2 +TMSB10 -CXCL2 +CAST -DNAJA1 +ACTG1 -TOR1AIP2 +PKM -SEMA4A +CSNK1D -DYRK3 +RPS15A -ARHGAP20 +RPS25 -BHLHE41 +MED15 -TMEM231 +KDELR1 -NKAIN3 +ZMIZ2 -SYT9 +PGK1 -GUCY1A2 +VEZF1 -DHRS7B +C15ORF39 -ZNF576 +MGRN1 -UNC13A +PRR36 -KLRC4-KLRK1 +LSR -KLRC4 +PFKFB4 -SPX +PRKCZ -TMEM231",
+      "ended": false,
+      "seed": 171046,
+      "prompt_sha256": "490e3a9be44f8e486400f21ddb8c1012d1bca73531b4abb0c487c8c0a6e42ebc",
+      "batch_drugs": [
+        "zanubrutinib",
+        "ramipril",
+        "felbamate",
+        "sparsentan",
+        "cariprazine",
+        "mitapivat"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ramipril",
+      "text": "+FN1 -ADCK5 +INCENP -KCTD8 +COL6A3 -ARHGAP20 +TMSB10 -PIP4P1 +IGF2 -EDC3 +HMGA1 -PYGO2 +SLC25A6 -DYRK3 +PSD3 -PICK1 +COL6A2 -ZNF576 +P4HB -SPX +HMGB2 -ADCK5 +OS9 -ANKRD50 +MT-ND4L -TRIM54 +COPG1 -ZNF671 +PRRC2A -ARHGDIA +PXN -SYT9 +RAVER1 -FXYD3 +YWHAE -KPNA4 +CDCA4 -SRSF10 +ST6GALNAC5 -ZNF268",
+      "ended": false,
+      "seed": 171046,
+      "prompt_sha256": "337ada08211d5c4b4ef9a989f84f1b7e8f0c7b710669dd30f663b9e24e4a1788",
+      "batch_drugs": [
+        "zanubrutinib",
+        "ramipril",
+        "felbamate",
+        "sparsentan",
+        "cariprazine",
+        "mitapivat"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "felbamate",
+      "text": "+PLEC -MT2A +IHO1 -FOSB +FN1 -MT-CYB +FTH1 -MT-ND5 +TMSB10 -RTN4 +VEGFA -RND3 +PPARD -NRG1 +EEF1A2 -MT-ND1 +ACTG1 -MMD +VGLL3 -MAP4K3 +C1R -PHF6 +C15ORF39 -MTMR2 +PKM -DHRS7B +KDELR1 -ZNF268 +ISYNA1 -SPX +PGK1 -DYRK3 +HPCAL4 -ARRDC4 +STARD10 -ZNF576 +GPR55 -ZNF570 +LSR -SPRED3",
+      "ended": false,
+      "seed": 171046,
+      "prompt_sha256": "ebc2eaaaaf248e94d5e4a2998831a9592e9d3104411d804c787eac9f134fa8a8",
+      "batch_drugs": [
+        "zanubrutinib",
+        "ramipril",
+        "felbamate",
+        "sparsentan",
+        "cariprazine",
+        "mitapivat"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "sparsentan",
+      "text": "+TMSB10 -CYP4B1 +FTH1 -SEMA4A +PLEC -ZNF576 +IL13RA1 -TMEM231 +RPS15A -SURF6 +DDX42 -KLRC4-KLRK1 +ISYNA1 -BHLHE41 +NKAIN1 -COMMD2 +SPDEF -ZNF576 +HPCAL4 -DHRS7B +CLIP3 -MTMR2 +ANKLE1 -LINS1 +PRR36 -ZNF570 +LAMA5 -MT2A +SOX13 -CDKN2AIPNL +CLIP2 -MFSD5 +CDC42EP1 -SLC6A3 +HPCAL4 -ZNF12 +NKAIN1 -ABITRAM +LSR -MRPS14",
+      "ended": false,
+      "seed": 171046,
+      "prompt_sha256": "bebcf0e007f2fc9142f8846fb9a7ebeb37b96233695d6e505beab00227f209da",
+      "batch_drugs": [
+        "zanubrutinib",
+        "ramipril",
+        "felbamate",
+        "sparsentan",
+        "cariprazine",
+        "mitapivat"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cariprazine",
+      "text": "+FTH1 -SFTPA2 +TMSB10 -SFTPD +ACTB -CXCL2 +FN1 -ELF3 +IFI27 -FOSB +PLEC -MT-ND5 +ACTG1 -MT-CYB +INF2 -MT2A +IFITM3 -JUN +PHLDA1 -PRRC2C +PSAP -MED13 +KDELR1 -SEMA4A +MDK -PTP4A1 +ZMIZ2 -SRSF10 +KRT18 -ATF4 +GPX4 -SAR1A +IFI6 -RND3 +PKM -BHLHE41 +CIB1 -MT-CO3 +IFITM1 -H1-4",
+      "ended": false,
+      "seed": 171046,
+      "prompt_sha256": "a6218ec33456518b79ea1f61fd522d16d1db9592e650913d41d9b703d204c36a",
+      "batch_drugs": [
+        "zanubrutinib",
+        "ramipril",
+        "felbamate",
+        "sparsentan",
+        "cariprazine",
+        "mitapivat"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "mitapivat",
+      "text": "+FTH1 -MT2A +TMSB10 -ALCAM +PLEC -TFPI +PGK1 -TMEM231 +PKM -TMEM231 +PHLDA1 -BHLHE41 +ACTG1 -SEMA4A +STARD10 -KLRC4-KLRK1 +PRR36 -ZNF576 +KDELR1 -MED12L +BCL9L -SURF6 +VEZF1 -PCDHGA8 +IL13RA1 -DPM2 +CAST -ARHGDIA +TCEAL8 -MORN2 +PXN -UNC13A +CEP170B -KLRK1 +TCIRG1 -ZNF576 +SCUBE3 -KLRC4 +C1ORF210 -MTMR2",
+      "ended": false,
+      "seed": 171046,
+      "prompt_sha256": "d25870485631c00e9dbdbe76b0ba7a4fc428ece69f7ba57e34ca940b93016a0a",
+      "batch_drugs": [
+        "zanubrutinib",
+        "ramipril",
+        "felbamate",
+        "sparsentan",
+        "cariprazine",
+        "mitapivat"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

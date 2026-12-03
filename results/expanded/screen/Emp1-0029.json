@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 29,
+    "prompts_sha256": "27236810870bcb53910fba5f9dd07852e6c31dffcc2f2b8f74c2761afc9e1128"
+  },
+  "predictions": [
+    {
+      "drug": "acetazolamide",
+      "text": "+ACTB -SFTPA2 +TMSB10 -SFTPA1 +FTH1 -ALCAM +HLA-B -SEMA4A +ACTG1 -BHLHE41 +PLEC -DYRK3 +CRABP2 -DPM2 +ZMIZ2 -DHRS7B +DDX42 -ZNF12 +CEP170B -SYT9 +IL13RA1 -TMEM231 +BCL9L -CCNT1 +STARD10 -PCDHGA8 +RPS15A -ZNF576 +CLIP2 -UNC13A +SLC4A2 -TRIM54 +FOXP4 -MAP9 +PRR36 -SPRED3 +LTBP3 -PON1 +HPCAL4 -PTER",
+      "ended": false,
+      "seed": 170029,
+      "prompt_sha256": "ddee20fe91eee1437d52ddc9110eecf2bcc5cd1bca0b2ca4351fe979821b9ea8",
+      "batch_drugs": [
+        "acetazolamide",
+        "omadacycline",
+        "fenbendazole",
+        "meloxicam",
+        "loratadine",
+        "mercaptopurine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "omadacycline",
+      "text": "+TMSB10 -SFTPA2 +PLEC -C4BPA +HLA-B -MT2A +FTH1 -ALCAM +HLA-A -ATF4 +PHLDA1 -ZNF576 +C15ORF39 -CTTNBP2NL +S100A1 -ARHGAP20 +RASA4 -MMD +SMYD2 -KLRC4-KLRK1 +HLA-C -AIM2 +SOX4 -GUCY1A2 +EEF1A2 -KLRK1 +HMGA1 -TMEM231 +MDH2 -ZNF704 +STARD10 -SEMA4A +INF2 -UNC13A +SCUBE3 -MTMR2 +ISYNA1 -MED12L +KDELR1 -MORN2",
+      "ended": false,
+      "seed": 170029,
+      "prompt_sha256": "3b357f3a66dd0d25adaf7112c111a56c0b04e06ae7c27d8caf1e40a5f1ff65fc",
+      "batch_drugs": [
+        "acetazolamide",
+        "omadacycline",
+        "fenbendazole",
+        "meloxicam",
+        "loratadine",
+        "mercaptopurine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "fenbendazole",
+      "text": "+FN1 -FTL +PFKFB4 -MT2A +GSDMA -PTP4A1 +NUDC -RPL24 +TMSB10 -JUNB +RASA4 -ATF4 +GPI -RPS24 +PLEC -DYNLL1 +COL6A2 -AGO3 +CTSA -FZD7 +ISYNA1 -DHRS7B +BHLHE40 -PIP4P1 +PHLDA1 -SPX +EPN1 -TMEM231 +PKM -GADD45A +DVL3 -KLRC4 +NKAIN1 -ARHGAP20 +TAC3 -ZNF576 +PEG3 -AIM2 +MARCKSL1 -PTGER3",
+      "ended": false,
+      "seed": 170029,
+      "prompt_sha256": "27e03d446ad41e1dffc4627a36806d159cec8603ae012a6c84be6612a57b7cb5",
+      "batch_drugs": [
+        "acetazolamide",
+        "omadacycline",
+        "fenbendazole",
+        "meloxicam",
+        "loratadine",
+        "mercaptopurine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "meloxicam",
+      "text": "+TMSB10 -RRAD +RFX1 -PTP4A1 +PLEC -MT2A +INF2 -JUNB +MARCKSL1 -ALCAM +FN1 -PON3 +NKAIN1 -AHCYL1 +RASA4 -PRRC2C +PRR36 -FAM107B +AFAP1 -NRBF2 +GJA3 -HAS2 +NES -MTMR2 +C1ORF210 -RND3 +NKAIN1 -SPRED3 +ATP13A2 -ETNK1 +GSDMA -MMD +ALAS1 -RAB8B +TCIRG1 -SRSF7 +CSF2RA -MED12L +SFTPA2 -PELO",
+      "ended": false,
+      "seed": 170029,
+      "prompt_sha256": "43c22b2f5a28304039a1ccaff7c0c596e800cedb1d1bbf8cd8884b36a3cc73cc",
+      "batch_drugs": [
+        "acetazolamide",
+        "omadacycline",
+        "fenbendazole",
+        "meloxicam",
+        "loratadine",
+        "mercaptopurine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "loratadine",
+      "text": "+TMSB10 -ARHGAP20 +NDRG1 -HDAC9 +CSTB -PCDHGA8 +FTH1 -ADCK5 +ZMIZ2 -ARHGDIA +PXN -ZNF576 +COL6A3 -HPS5 +BEST1 -DYRK3 +COL6A2 -PTPN4 +HMGA1 -ANKRD50 +PKM -PYGO2 +PLEC -SEMA4A +ACSL5 -H1-0 +FGFRL1 -DTX3 +KDELR1 -PPP1R18 +INF2 -SPX +BRPF3 -KPNA4 +TNFSF13B -TMEM231 +SNX3 -KLRC4-KLRK1 +SLC25A6 -MID1IP1",
+      "ended": false,
+      "seed": 170029,
+      "prompt_sha256": "ac4b1bcb82eb30af99bc5e0f34f1d559ae353e1e81a50e4ab527088242a2cdc3",
+      "batch_drugs": [
+        "acetazolamide",
+        "omadacycline",
+        "fenbendazole",
+        "meloxicam",
+        "loratadine",
+        "mercaptopurine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "mercaptopurine",
+      "text": "+FN1 -SFTPA2 +TMSB10 -CYP4B1 +PLEC -SEMA4A +FTH1 -KIF5B +PKM -MT2A +CDCP1 -SDC4 +HLA-B -TMEM231 +HLA-A -ARHGAP20 +PGK1 -ATF4 +KRT18 -BHLHE41 +PHLDA1 -SENP3 +DUSP5 -MMD +HLA-C -TAF10 +ISYNA1 -ZNF704 +ELK3 -KLRC4-KLRK1 +CDC42EP1 -PIP4P1 +LTBP3 -TMEM116 +SOX4 -COMMD2 +DKK3 -KLRK1 +PSG5 -UNC13A",
+      "ended": false,
+      "seed": 170029,
+      "prompt_sha256": "21ee6d19d2d1720a2fc29c0de5b2f726502c10a36ce5e6161c4bc144a062fbf6",
+      "batch_drugs": [
+        "acetazolamide",
+        "omadacycline",
+        "fenbendazole",
+        "meloxicam",
+        "loratadine",
+        "mercaptopurine"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

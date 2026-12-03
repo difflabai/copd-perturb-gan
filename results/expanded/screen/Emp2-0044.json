@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 44,
+    "prompts_sha256": "52b4a6f2d807f3baef26c06152c4e9f571c3fededa42c78366bf06a17eb4c73c"
+  },
+  "predictions": [
+    {
+      "drug": "dronedarone",
+      "text": "+FN1 -MT2A +ACTB -ASPH +ACTG1 -FOSB +TMSB10 -MED13 +FTH1 -PMP22 +PLEC -PRRC2C +CSTB -CTTNBP2NL +KRT7 -CRIM1 +RPL36 -SPRED3 +RPL17 -RRAD +RPL35A -PHF6 +RPS19 -MMD +RPLP2 -UTP25 +EEF1A2 -RTN4 +RPS25 -SYT9 +KRT18 -SCML1 +RPL31 -HAS2 +SFTPA2 -RAB8B +PABPC1 -EYA4 +RPL30 -PAK3",
+      "ended": false,
+      "seed": 171044,
+      "prompt_sha256": "3a287ab9743ef5383e35176667f72949ea969a869ff57c15eb97c00c44977ab8",
+      "batch_drugs": [
+        "dronedarone",
+        "lenalidomide",
+        "glyburide",
+        "acarbose",
+        "amlodipine besylate",
+        "cobicistat"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "lenalidomide",
+      "text": "+TMSB10 -MT2A +PLEC -CXCL2 +FTH1 -JUND +FN1 -FOSB +PFKFB4 -IFI27 +PRR36 -TOR1AIP2 +EEF1A2 -SEMA4A +BCL9L -SYT9 +NCOR2 -DHRS7B +CEP170B -DYRK3 +TCIRG1 -MORN2 +RNF187 -CCNT1 +ISYNA1 -BHLHE41 +SLC4A2 -GUCY1A2 +LTBP3 -SPX +KDELR1 -MAP9 +C15ORF39 -ZNF576 +INF2 -CETN2 +RIPOR1 -AIM2 +LAMA5 -DHRS7B",
+      "ended": false,
+      "seed": 171044,
+      "prompt_sha256": "16cf580c6dea5f32f6d27cfd8353b6d294b04f2a951677bea218eb3596bf8ed5",
+      "batch_drugs": [
+        "dronedarone",
+        "lenalidomide",
+        "glyburide",
+        "acarbose",
+        "amlodipine besylate",
+        "cobicistat"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "glyburide",
+      "text": "+TMSB10 -SFTPD +PLEC -MT-CYB +AHNAK -CXCL2 +ACTB -FOSB +MYH9 -MT-CO3 +PLEC -MT2A +PKM -MT-ND5 +HSPA8 -AHR +MYL6 -TFPI +PGK1 -IFI27 +CLDN4 -KLF6 +KRT18 -FIGN +ALDOA -ATF4 +LAMC2 -MT-ND1 +OCLN -SEMA4A +FLNA -RND3 +PPARD -JUNB +COL6A2 -MED12L +ENO1 -SENP3 +DSP -MTMR2",
+      "ended": false,
+      "seed": 171044,
+      "prompt_sha256": "04dcc2d0f8f284c1c4ee835cd9e511f5e5ef3cad4da52804fcfbd1f52274bb2c",
+      "batch_drugs": [
+        "dronedarone",
+        "lenalidomide",
+        "glyburide",
+        "acarbose",
+        "amlodipine besylate",
+        "cobicistat"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "acarbose",
+      "text": "+PLEC -SFTPA2 +FTH1 -SFTPB +TMSB10 -C4BPA +GPI -MT2A +FN1 -FOSB +ACTG1 -MT-ND5 +PFKFB4 -ALCAM +EPS8L1 -APLP2 +KRT18 -NFKBIZ +TMEM130 -TOR1AIP2 +ISYNA1 -PPP1R15A +CSF2RA -AIM2 +NDUFC1 -NKAIN3 +C15ORF39 -MMD +OCIAD2 -CTTNBP2NL +SFTPA2 -DYRK3 +SMIM26 -LIF +MYL6 -ZNF576 +RCAN3 -PON3 +NES -CETN2",
+      "ended": false,
+      "seed": 171044,
+      "prompt_sha256": "d8d3c00b8caae8fa4dc168deabdd3ad9a95b53f375464f5a7e3fd110dd7b3bf6",
+      "batch_drugs": [
+        "dronedarone",
+        "lenalidomide",
+        "glyburide",
+        "acarbose",
+        "amlodipine besylate",
+        "cobicistat"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "amlodipine besylate",
+      "text": "+TMSB10 -ZFP36 +FN1 -FOSB +FTH1 -ARHGAP20 +PLEC -SEMA4A +ESYT2 -KLHL15 +PCBP1 -PIP4P1 +PGK1 -MID1IP1 +IGF2 -ARHGDIA +P4HB -HMGCS1 +COPG1 -GTF2F1 +BNIP3 -DYRK3 +SLC25A6 -SYT9 +HMGA1 -BDNF +PXN -ADCK5 +CLMN -PYGO2 +SELENON -ZNF576 +LTBP3 -DHRS7B +DRAP1 -MRM3 +ZMIZ2 -FXYD3 +MDH2 -BHLHE41",
+      "ended": false,
+      "seed": 171044,
+      "prompt_sha256": "f3e6b3a6decdd5f3aee72894a4299f5ee766a2a8a62a62af4308a82b0beef9ca",
+      "batch_drugs": [
+        "dronedarone",
+        "lenalidomide",
+        "glyburide",
+        "acarbose",
+        "amlodipine besylate",
+        "cobicistat"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cobicistat",
+      "text": "+FN1 -MT2A +GSDMA -PRRC2C +TMSB10 -MFSD2A +TGFBI -RTN4 +NUDC -FOSB +RFX1 -TOP1 +GALC -MET +EEF1A2 -CLTC +TMPRSS9 -UBXN4 +RCAN3 -NAMPT +ACTB -HNRNPU +TTLL9 -PPP2CB +IRAG1 -AFF4 +RIPOR2 -SAR1A +PFKFB4 -FAM107B +KDELR1 -TFPI +PTCRA -RND3 +PEX6 -LTBP1 +DOP1B -OSBPL8 +PIK3IP1 -MIDN",
+      "ended": false,
+      "seed": 171044,
+      "prompt_sha256": "2ee26e4040a32dc1dd14502af312ff2c956125e8882f1f62a650dedea342e3c5",
+      "batch_drugs": [
+        "dronedarone",
+        "lenalidomide",
+        "glyburide",
+        "acarbose",
+        "amlodipine besylate",
+        "cobicistat"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

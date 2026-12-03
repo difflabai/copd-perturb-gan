@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 15,
+    "prompts_sha256": "d672f22c212e8c8de83585f360d6f4a7b6b4a04377de070fdc34f5ed4e3bf60f"
+  },
+  "predictions": [
+    {
+      "drug": "palbociclib",
+      "text": "+FN1 -MT2A +FTH1 -TFPI +HLA-B -RTN4 +TMSB10 -ATF4 +CAST -AHCYL1 +TGFBI -SEMA4A +C15ORF39 -CRIM1 +PLEC -DYRK3 +ACTG1 -BHLHE41 +HLA-A -PRRC2C +HLA-C -SURF6 +RAPGEF1 -SYT9 +CLMN -DPM2 +PXN -TMEM231 +NSFL1C -ZNF576 +IL13RA1 -ZNF365 +ST6GALNAC5 -KBTBD6 +ST6GALNAC5 -GINS3 +MRPL49 -PCDHGA8 +HPCAL4 -SPX",
+      "ended": false,
+      "seed": 172015,
+      "prompt_sha256": "e2bbe7f35325df8645e2ea1eb2cf95704ff319557857a20c970a0bc1479abc92",
+      "batch_drugs": [
+        "palbociclib",
+        "everolimus",
+        "propylthiouracil",
+        "miglitol",
+        "triamterene",
+        "letrozole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "everolimus",
+      "text": "+DSP -SFTPA1 +ALDOA -MT-CO3 +HSPA8 -MT-ND1 +TMSB10 -MT-CYB +PGK1 -MT-CO1 +MYH9 -SFTPA2 +PLEC -MT-CO2 +HSP90AB1 -MT-ND2 +HNRNPH1 -MT-ND4L +APLP2 -MT-ATP6 +ENO1 -RNASE1 +TACSTD2 -JUND +BCAP31 -NPC2 +CCNB1 -MDK +CTNNB1 -UGP2 +MYL6 -MX2 +HNRNPA2B1 -PPDPF +HNRNPU -LITAF +MSN -MT-ATP8 +HMGN2 -PERP",
+      "ended": false,
+      "seed": 172015,
+      "prompt_sha256": "d79702a91ce4e57cf9fe9dc37b44832f41cb3c5248491c63948e19dda65c5130",
+      "batch_drugs": [
+        "palbociclib",
+        "everolimus",
+        "propylthiouracil",
+        "miglitol",
+        "triamterene",
+        "letrozole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "propylthiouracil",
+      "text": "+EGR1 -NPC2 +PLEC -CXCL2 +SOX13 -AREG +TMSB10 -H1-0 +SHC1 -COMMD2 +MLEC -KRIT1 +MAPK8IP3 -ZNF576 +PXN -ATF4 +ANKRD11 -TRIM6 +SYVN1 -CDKN2AIPNL +NOM1 -POLD4 +ZNF394 -CEP44 +ARNT -RPL36A-HNRNPH2 +SRCAP -CNBD2 +MEF2D -MTERF1 +HPCAL1 -KLRC4 +TRAPPC10 -IARS2 +HYOU1 -BDNF +NTAQ1 -MMUT +NKD2 -TMEM116",
+      "ended": false,
+      "seed": 172015,
+      "prompt_sha256": "0441fd24b0e14b02ac39fc807e845655aa00b206f9e571115f38692b49bea1b0",
+      "batch_drugs": [
+        "palbociclib",
+        "everolimus",
+        "propylthiouracil",
+        "miglitol",
+        "triamterene",
+        "letrozole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "miglitol",
+      "text": "+FTH1 -MT2A +TMSB10 -NFKBIZ +RCAN3 -TFPI +FN1 -ALCAM +TGFBI -FOSB +PLEC -SEMA4A +LSR -AHCYL1 +C15ORF39 -KLRC4-KLRK1 +SMYD2 -NKAIN3 +EPB41L4B -TMEM231 +VEGFA -ZNF704 +DVL3 -SURF6 +PFKFB4 -MORN2 +CLIP2 -AIM2 +RPL28 -DDHD1 +TCIRG1 -ZNF576 +INF2 -MED12L +ISYNA1 -SYT9 +PER3 -MMD +DNASE2 -KRIT1",
+      "ended": false,
+      "seed": 172015,
+      "prompt_sha256": "a86107eae9b1c17b698340a7d8b46a470b2b7b6a21eb889e046b1fa7ad57d121",
+      "batch_drugs": [
+        "palbociclib",
+        "everolimus",
+        "propylthiouracil",
+        "miglitol",
+        "triamterene",
+        "letrozole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "triamterene",
+      "text": "+FN1 -MT2A +TMSB10 -RTN4 +FTH1 -ALCAM +PLEC -GUCY1A2 +ACTG1 -SEMA4A +SLC4A2 -PCDHGA8 +VEZF1 -SURF6 +C15ORF39 -BHLHE41 +LTBP3 -TMEM231 +BCL9L -MED12L +LSR -ZNF576 +PRR36 -UNC13A +ZFYVE1 -KLRC4-KLRK1 +CEP170B -ZNF576 +HPCAL4 -SPRED3 +TCIRG1 -CCDC88A +MED15 -KLRC4 +CTSD -ZNF704 +ISYNA1 -SPOCK1 +CAMKK2 -SPX",
+      "ended": false,
+      "seed": 172015,
+      "prompt_sha256": "0d3cf04b06219e024a69c6acf98d0f47451452c75386cab5644308c8540cabe8",
+      "batch_drugs": [
+        "palbociclib",
+        "everolimus",
+        "propylthiouracil",
+        "miglitol",
+        "triamterene",
+        "letrozole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "letrozole",
+      "text": "+PLEC -ARHGAP20 +PFKFB4 -ATF4 +VEZF1 -KLRC4-KLRK1 +DDX42 -SEMA4A +ARHGDIA -BHLHE41 +EWSR1 -TMEM231 +TMSB10 -KLRK1 +PXN -ZNF346 +PGK1 -MMD +MED15 -MED12L +HPCAL1 -ZNF576 +INF2 -DHRS7B +RETREG3 -UNC13A +ISYNA1 -ZNF576 +MGRN1 -MRPS14 +HPCAL4 -SOX12 +NKAIN1 -CDKN2AIPNL +PRR36 -COMMD2 +FN3K -BEX3 +SPDEF -KBTBD6",
+      "ended": false,
+      "seed": 172015,
+      "prompt_sha256": "949226883de0d19c57194fd6e995e0029a6cb176340f551b7ce13ddfc2debcf7",
+      "batch_drugs": [
+        "palbociclib",
+        "everolimus",
+        "propylthiouracil",
+        "miglitol",
+        "triamterene",
+        "letrozole"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

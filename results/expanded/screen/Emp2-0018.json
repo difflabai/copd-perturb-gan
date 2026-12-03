@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 18,
+    "prompts_sha256": "4c981772c574d9ec5ca3865b7c1badff11a72ebbbc69d1ec52fe6ac8e0a19e03"
+  },
+  "predictions": [
+    {
+      "drug": "carfilzomib",
+      "text": "+FN1 -SFTPD +TMSB10 -MT-CYB +PFKFB4 -MT2A +TGFBI -MT-ND5 +DOP1B -FOSB +COL1A1 -CYP4B1 +LSR -PON3 +CORO7 -BHLHE41 +ALAS1 -CRIM1 +C15ORF39 -ARHGDIA +PLEC -MMD +SOX13 -ARHGAP20 +ITPA -DHRS7B +PXN -MTMR2 +HPCAL4 -ZNF576 +NKAIN1 -NKAIN3 +PPARD -KLRC4-KLRK1 +ISYNA1 -SURF6 +FOXJ1 -ATF4 +NKAIN1 -DYRK3",
+      "ended": false,
+      "seed": 171018,
+      "prompt_sha256": "6588c5bb1f792c798ca1901480d6706de26abb05524cd560201c29144985fe81",
+      "batch_drugs": [
+        "carfilzomib",
+        "mebendazole",
+        "mirtazapine",
+        "belinostat",
+        "zileuton",
+        "enalaprilat"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "mebendazole",
+      "text": "+TMSB10 -NPC2 +PHLDA1 -MT2A +PLEC -CYB5A +BHLHE40 -ARHGAP20 +DUSP5 -AGO3 +PKM -FZD7 +ALDOA -TMEM231 +GPI -ATF4 +PPARD -DYNLL1 +SLC2A1 -PTGER3 +CTSA -SPX +PFKFB4 -MED12L +HMGA1 -ZNF576 +KDELR1 -TRIM6 +DOT1L -IL1A +SF3A1 -DHRS7B +BAZ2A -SEMA4A +ISYNA1 -BHLHE41 +PGK1 -CDKN2AIPNL +PLIN3 -IL6",
+      "ended": false,
+      "seed": 171018,
+      "prompt_sha256": "701d3bd916eb2ab9039c08e3b4078802e7d16d0ddb764ef3fe6ad0a90a4b7fd3",
+      "batch_drugs": [
+        "carfilzomib",
+        "mebendazole",
+        "mirtazapine",
+        "belinostat",
+        "zileuton",
+        "enalaprilat"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "mirtazapine",
+      "text": "+FTH1 -NPC2 +PSAP -ALCAM +NFE2L1 -SEMA4A +MRPL49 -SURF6 +CDC42EP1 -ZNF12 +CHMP4B -BHLHE41 +DPH2 -MT-ND4L +CLIP2 -ITGBL1 +TCEAL4 -BMP4 +STARD10 -ZNF576 +CEP170B -KLRC4-KLRK1 +PTGES -COMMD2 +POPDC2 -TMEM231 +BEST1 -CFAP300 +PLEC -TRIM54 +ISYNA1 -KIF17 +C17ORF100 -OSBPL6 +NAXE -CD80 +XAB2 -PPEF2 +SNX12 -FOXD1",
+      "ended": false,
+      "seed": 171018,
+      "prompt_sha256": "3e5058fc637c47ae4a433106241866d96a6ff493e62ffe8d4fd98202b5871111",
+      "batch_drugs": [
+        "carfilzomib",
+        "mebendazole",
+        "mirtazapine",
+        "belinostat",
+        "zileuton",
+        "enalaprilat"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "belinostat",
+      "text": "+PLEC -JUN +CEP170B -FOSB +CLIP2 -JUND +PPARD -EZR +LAMA5 -KLF6 +PIAS3 -CXCL2 +C15ORF39 -MT-CYB +TMSB10 -MT-ND5 +ZFYVE1 -ASPH +GM2A -ALCAM +STARD10 -ERRFI1 +CEP170B -TOP1 +DRAP1 -DNAJA1 +TCIRG1 -SEMA4A +KDELR1 -SRSF7 +MED15 -PPP1R15A +HIBADH -MT-CO3 +FBRS -SURF6 +VEZF1 -SEMA4A +C1ORF226 -HAS2",
+      "ended": false,
+      "seed": 171018,
+      "prompt_sha256": "ea4baa7083635c48a1ba0e8e6030fbf5f2876acbcfc724f84bdafee52875505d",
+      "batch_drugs": [
+        "carfilzomib",
+        "mebendazole",
+        "mirtazapine",
+        "belinostat",
+        "zileuton",
+        "enalaprilat"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "zileuton",
+      "text": "+PLEC -SEMA4A +FTH1 -TMEM116 +VEZF1 -TMEM231 +IL13RA1 -KLRC4-KLRK1 +PRRC2A -SOX12 +TMEM30B -IL2RB +SC5D -BHLHE41 +QSOX1 -ZNF576 +TMSB10 -KLRK1 +ISYNA1 -GUCY1A2 +FN1 -MMD +PRR36 -ARHGAP20 +LTBP3 -MED12L +EEF1A2 -ZNF576 +NKAIN1 -MRPS14 +PGK1 -DHRS7B +TCIRG1 -FZD7 +C15ORF39 -UNC13A +C1ORF226 -PTER +DCAF15 -TMEM231",
+      "ended": false,
+      "seed": 171018,
+      "prompt_sha256": "ccca431ed4fecda0fa88b4af07e8a3ccecc9258da3a6202bd4384b6ed638ac20",
+      "batch_drugs": [
+        "carfilzomib",
+        "mebendazole",
+        "mirtazapine",
+        "belinostat",
+        "zileuton",
+        "enalaprilat"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "enalaprilat",
+      "text": "+FN1 -MT-ND5 +TMSB10 -MT-CYB +FTH1 -MT2A +PLEC -ALCAM +VEGFA -SEMA4A +PPARD -ARHGAP20 +CDCP1 -KLRC4-KLRK1 +INF2 -TMEM231 +CTSD -ATF4 +PRR36 -UNC13A +ZMIZ2 -ZNF576 +ST6GALNAC5 -DYRK3 +KDELR1 -NKAIN3 +STARD10 -PON3 +DVL3 -BHLHE41 +TCIRG1 -KLRK1 +TMEM30B -MRPS14 +ISYNA1 -KLRC4 +HPCAL4 -MID1IP1 +ANKS3 -AIM2",
+      "ended": false,
+      "seed": 171018,
+      "prompt_sha256": "9dda24a659e8a1665f82eaf44ec00829c9b50b33ada3a9e85f3324489c73b200",
+      "batch_drugs": [
+        "carfilzomib",
+        "mebendazole",
+        "mirtazapine",
+        "belinostat",
+        "zileuton",
+        "enalaprilat"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

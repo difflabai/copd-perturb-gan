@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 42,
+    "prompts_sha256": "b72940f2f86641998a880e9bc8c98128ad96b3160089d7475b5f062b1e2997f1"
+  },
+  "predictions": [
+    {
+      "drug": "futibatinib",
+      "text": "+TMSB10 -MT2A +PLEC -CYP4B1 +PKM -MED12L +VEZF1 -ZNF576 +C15ORF39 -P2RY1 +PPP1CA -SOX12 +RPS15A -SYT9 +KDELR1 -SEMA4A +PXN -SURF6 +LSR -MTMR2 +RPL18A -TMEM231 +RPS25 -DHRS7B +PFKFB4 -BHLHE41 +DDX42 -DYRK3 +ISYNA1 -ZNF268 +ITPA -MRPS14 +LTBP3 -MORN2 +PHLDA1 -GUCY1A2 +NKAIN1 -MMD +HMGA1 -KLRC4-KLRK1",
+      "ended": false,
+      "seed": 170042,
+      "prompt_sha256": "03d702bbd3bb53aa8275658a43d8596dda16ba6573f6fea112e2f17608376f67",
+      "batch_drugs": [
+        "futibatinib",
+        "romidepsin",
+        "mupirocin",
+        "nicardipine",
+        "setmelanotide",
+        "allantoin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "romidepsin",
+      "text": "+PLEC -CYP4B1 +TMSB10 -SPX +VEGFA -ARHGAP20 +PKM -BHLHE41 +BHLHE40 -MRPS14 +PSAP -CD55 +LENG8 -SYT9 +ZMIZ2 -ZNF576 +MINK1 -SEMA4A +PLAU -DHRS7B +BCL9L -IL6 +EEF2 -TRIM6 +TNIP1 -TMEM231 +MIDEAS -ATF4 +PRRC2A -DHRS7B +INF2 -PTPN4 +MED15 -C9 +PHLDA1 -SURF6 +CARS1 -HDX +ACTN1 -PLEKHM3",
+      "ended": false,
+      "seed": 170042,
+      "prompt_sha256": "71080f48cde3647da587c64fd9c01d39506ddb17e5d072e739aeea9d40b17159",
+      "batch_drugs": [
+        "futibatinib",
+        "romidepsin",
+        "mupirocin",
+        "nicardipine",
+        "setmelanotide",
+        "allantoin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "mupirocin",
+      "text": "+TMSB10 -CXCL2 +FTH1 -CYP4B1 +PLEC -KLRC4-KLRK1 +SOX4 -SEMA4A +VEZF1 -BHLHE41 +MRPL49 -SURF6 +STARD10 -DYRK3 +DDX42 -P2RY1 +MRPL49 -LZTFL1 +C15ORF39 -DNAJB12 +CGN -TMEM231 +RPS15A -SYT9 +DKK3 -PON3 +PRR36 -ZNF576 +METRN -UNC13A +PSTK -MTMR2 +RRP1 -ARHGAP20 +CEP170B -MED12L +SLC19A1 -ZNF576 +CD276 -DHRS7B",
+      "ended": false,
+      "seed": 170042,
+      "prompt_sha256": "99ffd3be4c56d4bad47dd4c5d71a9ce3cdf348b0fdd7b171032b2b61629f5fc2",
+      "batch_drugs": [
+        "futibatinib",
+        "romidepsin",
+        "mupirocin",
+        "nicardipine",
+        "setmelanotide",
+        "allantoin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "nicardipine",
+      "text": "+TMSB10 -SFTPA2 +FN1 -C4BPA +RCAN3 -MT2A +TGFBI -FOSB +HMGA1 -ALCAM +PLEC -AGO3 +SOX4 -MMD +HLA-B -DHRS7B +PHLDA1 -DYRK3 +ZMIZ2 -ZNF576 +GPI -DHRS7B +KDELR1 -MORN2 +LSR -SEMA4A +PLP2 -THAP12 +EEF1A2 -MAP9 +PFKFB4 -ZNF704 +GSDMA -NKAIN3 +INF2 -ARRDC4 +PKM -PCDHGA8 +ISYNA1 -BHLHE41",
+      "ended": false,
+      "seed": 170042,
+      "prompt_sha256": "e5182912e19700b1271d895fb5d438f61e5ad7880d34e66bb9d390370d4f017e",
+      "batch_drugs": [
+        "futibatinib",
+        "romidepsin",
+        "mupirocin",
+        "nicardipine",
+        "setmelanotide",
+        "allantoin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "setmelanotide",
+      "text": "+TMSB10 -SFTPD +PLEC -ARHGAP20 +PGK1 -SEMA4A +PKM -MID1IP1 +SEMA3B -IL1A +ITGA3 -AGO3 +SLC2A1 -CLDN1 +SOX4 -SIAH1 +HDGF -MRPS14 +VEGFA -DHRS7B +TGFBI -MMD +AHNAK -P2RY1 +INF2 -AIM2 +LTBP3 -ZNF576 +BRPF3 -H1-4 +PRKCZ -DHRS7B +SLC4A2 -ABITRAM +PPP1CA -PIP4P1 +SNX12 -WDR17 +PXN -H1-1",
+      "ended": false,
+      "seed": 170042,
+      "prompt_sha256": "a7e16758292f73d3b3f234954ee4033148c4d2df9917bc348d46de6b883444ed",
+      "batch_drugs": [
+        "futibatinib",
+        "romidepsin",
+        "mupirocin",
+        "nicardipine",
+        "setmelanotide",
+        "allantoin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "allantoin",
+      "text": "+TMSB10 -SFTPA2 +PLEC -MT2A +EGR1 -TFPI +FTH1 -CXCL2 +C15ORF39 -GUCY1A2 +SOX4 -TMEM116 +INF2 -BHLHE41 +GPI -DHRS7B +CLIP2 -MMD +PFKFB4 -KLRK1 +ISYNA1 -ARHGAP20 +HPCAL4 -UNC13A +MED15 -SEMA4A +PLBD2 -ZNF576 +KDELR1 -TMEM231 +CEP170B -KLRC4 +RPS15A -MED12L +HPCAL4 -COMMD2 +PRR36 -LINS1 +NKAIN1 -KLRC4-KLRK1",
+      "ended": false,
+      "seed": 170042,
+      "prompt_sha256": "61d71325e4ea68f9ac5ba56c332be7bff01ed6c47714861b4ab2c2cb7a802a4e",
+      "batch_drugs": [
+        "futibatinib",
+        "romidepsin",
+        "mupirocin",
+        "nicardipine",
+        "setmelanotide",
+        "allantoin"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

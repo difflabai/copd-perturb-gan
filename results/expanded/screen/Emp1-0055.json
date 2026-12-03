@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 55,
+    "prompts_sha256": "88c6aaaca788c5006b2d532ec25faecb943bd5190788b4e0d91bf406442c42dd"
+  },
+  "predictions": [
+    {
+      "drug": "goserelin acetate",
+      "text": "+FN1 -NPC2 +TMSB10 -SFTPA2 +RASA4 -SFTPA1 +GSDMA -CXCL2 +TGFBI -JUN +EIF3D -KLF6 +IHO1 -MT2A +TPCN1 -JUND +IHO1 -CYB5A +IHO1 -AREG +CTH -CYP4B1 +DUSP5 -SEMA4A +MEST -BHLHE41 +PLEC -ZNF576 +HLA-B -SURF6 +TCIRG1 -CDKN2AIPNL +CTDSP2 -ATF4 +PTDSS1 -TMEM231 +LTBP3 -KLRC4-KLRK1 +INF2 -KIF5C",
+      "ended": false,
+      "seed": 170055,
+      "prompt_sha256": "6cfa1e185071292e0b011c3027536ad5b16ac44c018675f77cd34df35159ecab",
+      "batch_drugs": [
+        "goserelin acetate",
+        "leuprolide acetate",
+        "icatibant acetate",
+        "vancomycin",
+        "dactinomycin",
+        "cyanocobalamin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "leuprolide acetate",
+      "text": "+TMSB10 -SFTPA2 +FN1 -SFTPB +ACTG1 -JUN +ACTB -ELF3 +RCAN3 -CYP4B1 +MARCKSL1 -SRSF10 +FTH1 -MT2A +TGFBI -SEMA4A +PKM -FOSB +RASA4 -SYT9 +PLEC -MED12L +CAMKK2 -DYRK3 +C15ORF39 -TMEM231 +AFAP1 -BHLHE41 +CSRP1 -AIM2 +ALAS1 -TRMT6 +IHO1 -DNM1L +SMARCD3 -SPRED3 +PRR36 -ZNF576 +STARD10 -AQP1",
+      "ended": false,
+      "seed": 170055,
+      "prompt_sha256": "72788894c14765c72b9b0383df424547121b41ff52aa5a216fc31dc687ccd3a6",
+      "batch_drugs": [
+        "goserelin acetate",
+        "leuprolide acetate",
+        "icatibant acetate",
+        "vancomycin",
+        "dactinomycin",
+        "cyanocobalamin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "icatibant acetate",
+      "text": "+ACTB -MT2A +FN1 -RRAD +TMSB10 -PTP4A1 +ACTG1 -LRRFIP1 +FTH1 -MFSD2A +MDK -RTN4 +TGFBI -JUNB +OCIAD2 -FOSB +ARPC3 -RND3 +CFL1 -MMD +MYL6 -ETNK1 +MYL12A -GBF1 +RCAN3 -CTTNBP2NL +EEF1A2 -MTMR2 +TPM4 -SRSF10 +RPL17 -PHF6 +C15ORF39 -SUCO +PYGB -UTP25 +PPP1CA -HOXD3 +PGK1 -DNM1L",
+      "ended": false,
+      "seed": 170055,
+      "prompt_sha256": "cdfdb71f86d95ddba3bf4e1b16a16a86a1c2c659ac4ef496c8857d7163dc7067",
+      "batch_drugs": [
+        "goserelin acetate",
+        "leuprolide acetate",
+        "icatibant acetate",
+        "vancomycin",
+        "dactinomycin",
+        "cyanocobalamin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "vancomycin",
+      "text": "+TMSB10 -SFTPA1 +DCBLD2 -CXCL2 +PLEC -SFTPA2 +GNG12 -JUN +GBE1 -KLF6 +AGO2 -MT2A +CLIP2 -JUND +CTSS -CYB5A +RCAN3 -ELF3 +CUEDC1 -SLC34A2 +PIK3CD -SOD2 +GATD1 -SFTPB +TCIRG1 -RPS26 +GATAD2B -RPS2 +IL27RA -RPS4X +GPATCH2L -RPS18 +ITGA5 -RPS27 +PSD3 -RPL37A +PXN -TFPI +SBF2 -FTL",
+      "ended": false,
+      "seed": 170055,
+      "prompt_sha256": "c88d1b507165742ddc35e11e3d16e1164810f57580c14a1d3d52ee77de6678ac",
+      "batch_drugs": [
+        "goserelin acetate",
+        "leuprolide acetate",
+        "icatibant acetate",
+        "vancomycin",
+        "dactinomycin",
+        "cyanocobalamin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "dactinomycin",
+      "text": "+TMSB10 -SFTPA2 +FN1 -ELF3 +FTH1 -JUN +SBF2 -MT2A +EEF1A2 -KLF6 +PLEC -NFKBIZ +PATJ -PPP1R15A +C1R -FOSB +RASA4 -DPM2 +RPS15A -RND3 +SOX13 -ATF4 +RPL35A -SEMA4A +RPS27A -SDC4 +RPL28 -ETNK1 +NKAIN1 -CTTNBP2NL +AFAP1 -TMEM231 +VCF2 -KLRC4-KLRK1 +ISYNA1 -MMD +IHO1 -PEBP1 +IGDCC4 -CETN2",
+      "ended": false,
+      "seed": 170055,
+      "prompt_sha256": "733832166aea62a8307acdd7d339faaf014e6c6de45749a78f50d4d600a7a40e",
+      "batch_drugs": [
+        "goserelin acetate",
+        "leuprolide acetate",
+        "icatibant acetate",
+        "vancomycin",
+        "dactinomycin",
+        "cyanocobalamin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cyanocobalamin",
+      "text": "+PYCR1 -SFTPD +TMSB10 -C4BPA +KRT18 -CYB5A +RPLP2 -NPC2 +RPS27A -MT2A +MDK -SDC4 +PLEC -WSB1 +RPL36A -JUN +RPL13A -RGCC +RPL36 -DYRK1A +RPS23 -HMGCS1 +RPS19 -RTN4 +ANXA13 -PPP1R15B +RPSA -SAR1A +RPS17 -CCNL1 +RPS6 -PTGER4 +RPL37 -KMT2E +RPS3 -SRSF7 +OCIAD2 -] +MARCKSL1 -SLC25A36",
+      "ended": false,
+      "seed": 170055,
+      "prompt_sha256": "2758d36c646e18cd06602b704656252d86ddf0267521574a6decf16e1431e5f5",
+      "batch_drugs": [
+        "goserelin acetate",
+        "leuprolide acetate",
+        "icatibant acetate",
+        "vancomycin",
+        "dactinomycin",
+        "cyanocobalamin"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

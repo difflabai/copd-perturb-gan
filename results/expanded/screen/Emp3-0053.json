@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 53,
+    "prompts_sha256": "bc7a21102896e4737e243006561a45799299bb4f5ffb4cfbd0e108b7233da59f"
+  },
+  "predictions": [
+    {
+      "drug": "glyburide",
+      "text": "+TMSB10 -CXCL2 +PLEC -PELO +AHNAK -MT2A +HLA-B -PTP4A1 +ACTB -ATF4 +MYH9 -MT-CYB +HLA-A -SEMA4A +COL6A2 -DHRS7B +PPP1CA -H1-4 +FLNA -PIP4P1 +PLEC -FZD7 +ENO1 -MED12L +PFKFB3 -TMEM231 +PGK1 -TIMM9 +PKM -COMMD2 +MYL6 -ABITRAM +HLA-C -SPX +SEMA3B -SLC7A11 +LTB -UNC13A +ZMIZ2 -ZNF576",
+      "ended": false,
+      "seed": 172053,
+      "prompt_sha256": "cb07ef589579ed471c24c22a350143a0924eb5b41d673abaa782209ef24e5ace",
+      "batch_drugs": [
+        "glyburide",
+        "guaifenesin",
+        "icatibant acetate",
+        "anidulafungin",
+        "leuprolide acetate",
+        "hydroxocobalamin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "guaifenesin",
+      "text": "+PLEC -RTN4 +TMSB10 -MT2A +GPI -DHRS7B +LSR -ZNF576 +PKM -NKAIN3 +HLA-B -SYT9 +PPP1CA -TMEM231 +KDELR1 -SPX +MYL6 -AIM2 +ACTG1 -TMEM231 +RPS15A -SEMA4A +BHLHE40 -BHLHE41 +DVL3 -SURF6 +HPCAL4 -MED12L +C15ORF39 -SENP3 +AGRN -FZD7 +C1R -ZNF365 +STARD10 -PCDHGA8 +CORO7 -KLRC4-KLRK1 +RPL28 -MAP9",
+      "ended": false,
+      "seed": 172053,
+      "prompt_sha256": "3b8967aeb54708e8f8d413addf255ea5229d123c9310601c7fd073f5a42c4dc8",
+      "batch_drugs": [
+        "glyburide",
+        "guaifenesin",
+        "icatibant acetate",
+        "anidulafungin",
+        "leuprolide acetate",
+        "hydroxocobalamin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "icatibant acetate",
+      "text": "+TMSB10 -SFTPA2 +FTH1 -NFKBIZ +ACTB -MT2A +ACTG1 -RTN4 +RCAN3 -NFKB1 +MDK -ASPH +FN1 -DNM1L +TMSB4X -CSNK1A1 +CFL1 -CTTNBP2NL +RPL17 -RND3 +TGFBI -ETNK1 +C15ORF39 -UNC13A +OCIAD2 -JUNB +ARPC3 -MMD +NARS1 -MTMR2 +C19ORF33 -ARHGAP20 +UQCRQ -RAB8B +MYL6 -AIM2 +RPL27 -KIF5B +RPL31 -SECISBP2L",
+      "ended": false,
+      "seed": 172053,
+      "prompt_sha256": "59f8c29521b39904c5d2a3cf88f006ee47c3885398c9e01acba37ba367948f4e",
+      "batch_drugs": [
+        "glyburide",
+        "guaifenesin",
+        "icatibant acetate",
+        "anidulafungin",
+        "leuprolide acetate",
+        "hydroxocobalamin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "anidulafungin",
+      "text": "+EGR1 -NPC2 +GPI -ZNF576 +LRPPRC -KRIT1 +HPCAL1 -POLD4 +MEF2D -ZNF576 +DOCK6 -CDKN2AIPNL +EWSR1 -ATF4 +ELP2 -COMMD2 +PLEC -CEP44 +POM121 -DHRS7B +NSD2 -MRPS14 +RPRD1B -GBP1 +NXF1 -MT2A +SF1 -H1-2 +DVL3 -RPS24 +GLUL -TXNDC17 +PRRC2A -CKAP4 +GAK -RPS9 +PEPD -CHMP5 +FLII -LSM5",
+      "ended": false,
+      "seed": 172053,
+      "prompt_sha256": "eb5a7b17976399ce71f7f0c0067923b104b25cccf9f52ce073afab07f0a9d018",
+      "batch_drugs": [
+        "glyburide",
+        "guaifenesin",
+        "icatibant acetate",
+        "anidulafungin",
+        "leuprolide acetate",
+        "hydroxocobalamin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "leuprolide acetate",
+      "text": "+TMSB10 -MT2A +ACTB -RRAD +ACTG1 -RTN4 +FN1 -EPS8 +FTH1 -CSNK1A1 +OCIAD2 -MIDN +SFTPA2 -EZR +PLEC -ALCAM +COL1A1 -FOSB +C15ORF39 -NFKB1 +SOX4 -DNM1L +ARPC3 -RND3 +MYL6 -MAP4K3 +TAB1 -PHF6 +MARCKSL1 -TLE4 +IHO1 -UTP25 +SSNA1 -SRSF10 +TMSB4X -SEMA4A +EEF1A2 -ZNF704 +ISYNA1 -MMD",
+      "ended": false,
+      "seed": 172053,
+      "prompt_sha256": "5dbbae1e8b0840bd6aacfa7798a77072ff1b1266f3c8c7fc2463515930e79d48",
+      "batch_drugs": [
+        "glyburide",
+        "guaifenesin",
+        "icatibant acetate",
+        "anidulafungin",
+        "leuprolide acetate",
+        "hydroxocobalamin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "hydroxocobalamin",
+      "text": "+TMSB10 -SFTPD +PLEC -CYP4B1 +FTH1 -SEMA4A +PGK1 -SDC4 +SQSTM1 -ARHGAP20 +KRT18 -MMD +CSNK1D -TMEM231 +RPS27A -MT2A +RPL13A -TMEM163 +CEP170B -ZNF576 +RPL17 -MTMR2 +RPLP2 -DHRS7B +MRPL49 -AIM2 +KDELR1 -MRPS14 +RPS23 -SOX12 +CLCN7 -AQP1 +RPS15A -SPRED3 +CSF2RA -IL1A +RPL31 -ZNF704 +NKAIN1 -KLRC4-KLRK1",
+      "ended": false,
+      "seed": 172053,
+      "prompt_sha256": "23d2d75a95943d26c74e976caa84059f26bba6a1b04c41e200b9c926c9aae1e8",
+      "batch_drugs": [
+        "glyburide",
+        "guaifenesin",
+        "icatibant acetate",
+        "anidulafungin",
+        "leuprolide acetate",
+        "hydroxocobalamin"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

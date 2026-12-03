@@ -1,0 +1,70 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "repeat",
+    "batch": 2,
+    "prompts_sha256": "93252242e44876a6987755a73f74d8a6ebf8cfd97215bbe02aaa0e4ebd129cca"
+  },
+  "predictions": [
+    {
+      "drug": "daptomycin",
+      "text": "+OCIAD2 -NFKBIA +IL32 -CXCL2 +SMS -HOPX +PLEC -ELF3 +TNIP2 -MT-CO3 +ELK3 -MT-CO1 +PLEC -MT-CYB +TPM4 -NPC2 +CFAP20DC -ASPH +CD151 -MT-ND5 +DST -FUCA1 +HGS -EREG +TRIM8 -EEF1A1 +SREBF2 -ISOC1 +PLEKHO1 -MAP3K8 +TUBA1A -PTP4A1 +ADAMTS6 -NR4A1 +ATP2B4 -ID1 +MROH1 -USP15 +GAK -POLR2L",
+      "ended": false,
+      "seed": 430002,
+      "prompt_sha256": "1e08c98fa0a0a379687b1df59968a20e46fd435bc13b9dd0a8d6ffe76e2d6947",
+      "batch_drugs": [
+        "daptomycin",
+        "semaglutide",
+        "liraglutide",
+        "tirzepatide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "semaglutide",
+      "text": "+TMSB10 -CXCL2 +HLA-B -SFTPB +PKM -SFTPA1 +PLEC -SFTPA2 +SLC2A1 -SLC34A2 +PHLDA1 -MT2A +ENO1 -MT-CYB +MIF -MT-ND5 +HMGA1 -MT-CO3 +PGK1 -KLF6 +AHNAK -MT-ND1 +QSOX1 -MT-ATP6 +PXN -ARHGAP20 +DRAP1 -IL6 +PFKFB4 -PON3 +S100A1 -KRIT1 +HSPA8 -KLRC4-KLRK1 +PLP2 -ZNF576 +RPL10 -COQ9 +UBA52 -TMEM231",
+      "ended": false,
+      "seed": 430002,
+      "prompt_sha256": "c80a02baf34f3402665eabf565c5a526f9fa4cfa1c31a966f067eae920a674ac",
+      "batch_drugs": [
+        "daptomycin",
+        "semaglutide",
+        "liraglutide",
+        "tirzepatide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "liraglutide",
+      "text": "+TMSB10 -SFTPA1 +PLEC -SFTPA2 +HLA-B -SFTPB +PKM -CXCL2 +FTH1 -NPC2 +GPI -JUN +SLC2A1 -NFKBIZ +LENG8 -MT2A +PXN -ARHGAP20 +PPARD -PON3 +PGK1 -KLRC4-KLRK1 +VEGFA -KRIT1 +EEF1A2 -DHRS7B +PFKFB4 -DYRK3 +GM2A -NKAIN3 +IL27RA -MORN2 +LTBP3 -BHLHE41 +STARD10 -TMEM231 +DRAP1 -ZNF576 +BCL9L -UNC13A",
+      "ended": false,
+      "seed": 430002,
+      "prompt_sha256": "33f44fc34dfd5815db3ec0aee64e84e5603aab0ffce18fcbc913e9fec7e34c6f",
+      "batch_drugs": [
+        "daptomycin",
+        "semaglutide",
+        "liraglutide",
+        "tirzepatide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tirzepatide",
+      "text": "+TMSB10 -SFTPB +VEGFA -SFTPA2 +PKM -CXCL2 +PLEC -NPC2 +CTSD -ARHGAP20 +HMGA1 -ZNF576 +PLP2 -KLRC4-KLRK1 +HLA-B -CDKN2AIPNL +S100A1 -PON3 +PHLDA1 -DYRK3 +HLA-C -IL6 +CTSA -COMMD2 +SLC2A1 -SIAH1 +SOX4 -SEMA4A +EGR1 -KRIT1 +ZFP36L1 -DHRS7B +BHLHE40 -ABITRAM +MED15 -NKAIN3 +PXN -COQ9 +INF2 -ZNF346",
+      "ended": false,
+      "seed": 430002,
+      "prompt_sha256": "a212ead1cbad03274a60d3db13425607f7c26c049b9d8e61710c4b513883d6f3",
+      "batch_drugs": [
+        "daptomycin",
+        "semaglutide",
+        "liraglutide",
+        "tirzepatide"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

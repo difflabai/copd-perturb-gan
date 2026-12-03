@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 46,
+    "prompts_sha256": "7db913b9a041451467f10522d574001e700ac1fc6c12643f5f46e5ae7fd5ae5f"
+  },
+  "predictions": [
+    {
+      "drug": "sparsentan",
+      "text": "+TMSB10 -CYP4B1 +PLEC -ZNF576 +PFKFB4 -FRMD3 +NOP9 -ARHGAP20 +NOSIP -MT2A +TAC3 -ZNF576 +PRR36 -ATF4 +ISYNA1 -SLC14A1 +C15ORF39 -CDKN2AIPNL +C1ORF226 -GDAP2 +RPS15A -SEMA4A +TCIRG1 -DHRS7B +DDX42 -MMD +NKAIN1 -SMIM31 +HPCAL4 -COMMD2 +VWA5B2 -TMEM231 +ASGR2 -MED12L +FN3K -SLC6A3 +NKAIN1 -SURF6 +CDC42EP1 -ARHGDIA",
+      "ended": false,
+      "seed": 170046,
+      "prompt_sha256": "2f63901a35223811aae9a0da4a5dfad1967ab5a42434a49dbc1a45ed327e6bec",
+      "batch_drugs": [
+        "sparsentan",
+        "regadenoson",
+        "felodipine",
+        "tigecycline",
+        "naltrexone hydrochloride",
+        "trimethoprim"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "regadenoson",
+      "text": "+TMSB10 -RRAD +FTH1 -MT2A +FN1 -AKAP13 +OCIAD2 -FOSB +ENO1 -SRSF7 +GAPDH -EPS8 +ACTG1 -CRIM1 +PGK1 -PRRC2C +UBC -FAM107B +KRT18 -CSNK1A1 +PLEC -EEA1 +PKM -MIDN +HLA-B -PPP1R15A +RCAN3 -ETNK1 +PSMF1 -SAR1A +PHLDA1 -MED12L +STARD10 -PHF6 +INF2 -DNAJC1 +LGALS3 -MTA2 +IFITM3 -TIA1",
+      "ended": false,
+      "seed": 170046,
+      "prompt_sha256": "cb972972ec2d4e5c9bcdecea365d627899903a6589a704bdf2700fad70fcd392",
+      "batch_drugs": [
+        "sparsentan",
+        "regadenoson",
+        "felodipine",
+        "tigecycline",
+        "naltrexone hydrochloride",
+        "trimethoprim"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "felodipine",
+      "text": "+TMSB10 -ARHGAP20 +SOX4 -SEMA4A +HMGA1 -MT-CYB +SNX3 -MT-ND5 +CSTB -ZNF576 +CSNK1D -PON3 +PXN -ADCK5 +SMYD2 -KCTD8 +ACSL5 -PYGO2 +PTPRH -HPS5 +INF2 -PICK1 +MT-ND4L -SRSF10 +BIN1 -ARHGDIA +RPL17 -PPP1R18 +COPG1 -DTX3 +DRAP1 -NDUFAF3 +SLC25A6 -FXYD3 +MXI1 -ZNF268 +SLC4A3 -ADCK5 +BMERB1 -KIF5C",
+      "ended": false,
+      "seed": 170046,
+      "prompt_sha256": "20c22f47d7d9e5f7816c71eddc453511fe438aafae83843e1bf58a206d6cfcd6",
+      "batch_drugs": [
+        "sparsentan",
+        "regadenoson",
+        "felodipine",
+        "tigecycline",
+        "naltrexone hydrochloride",
+        "trimethoprim"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tigecycline",
+      "text": "+TMSB10 -CXCL2 +PKM -NPC2 +PLEC -MT2A +EGR1 -ELF3 +GPI -JUND +HMGA1 -SLC34A2 +PHLDA1 -APOE +ZMIZ1 -ABCA3 +PRRC2A -MED12L +PFKFB4 -ZNF576 +DUSP5 -TMEM231 +HSPG2 -CDKN2AIPNL +BCL9L -POLD4 +EPN1 -SLC25A20 +SLC4A2 -KLRK1 +C15ORF39 -KMO +FBRS -KLHL29 +PRR36 -ATF4 +LTBP3 -LINS1 +DVL3 -EID2B",
+      "ended": false,
+      "seed": 170046,
+      "prompt_sha256": "5dca42586255bacbfc721456d9cfb32555c11816c115158272582a608b1e0cb9",
+      "batch_drugs": [
+        "sparsentan",
+        "regadenoson",
+        "felodipine",
+        "tigecycline",
+        "naltrexone hydrochloride",
+        "trimethoprim"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "naltrexone hydrochloride",
+      "text": "+TMSB10 -MT2A +RCAN3 -JUNB +C15ORF39 -JUN +PKM -HERPUD1 +FTH1 -SDC4 +GM2A -NEDD9 +PHLDA1 -MT1X +BHLHE40 -PPP1R15A +STARD10 -CLINT1 +MIF -ERRFI1 +ARPC1B -RASAL2 +RPL10 -ARHGAP20 +KDELR1 -ALCAM +PLEC -ELF3 +GNG12 -MIA2 +ISYNA1 -GRAMD2B +MRPL23 -CRIM1 +CEP170B -RDH10 +NKAIN1 -MMD +PFKFB4 -MIER1",
+      "ended": false,
+      "seed": 170046,
+      "prompt_sha256": "2ba4ff85c1b4f783018ea12474dbe84fb0a5b987a1975127026567e17b5eefde",
+      "batch_drugs": [
+        "sparsentan",
+        "regadenoson",
+        "felodipine",
+        "tigecycline",
+        "naltrexone hydrochloride",
+        "trimethoprim"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "trimethoprim",
+      "text": "+PLEC -MT2A +FN1 -FOSB +TMSB10 -NFKB1 +PKM -SEMA4A +HLA-B -ATF4 +CTSD -MTMR2 +PRRC2A -CFAP210 +PRR36 -DHRS7B +PPP1CA -SURF6 +PFKFB4 -BHLHE41 +LTBP3 -ZNF576 +MARCKSL1 -TMEM231 +SLC4A2 -SPX +C15ORF39 -MED12L +TCIRG1 -SYT9 +STARD10 -MMD +INF2 -AGO3 +EEF1A2 -AIM2 +ISYNA1 -FZD7 +PXN -SPRED3",
+      "ended": false,
+      "seed": 170046,
+      "prompt_sha256": "7b402a93469230c4dbc06878d5d21878b871d0bd4fc5de36f4791a6005ebc35f",
+      "batch_drugs": [
+        "sparsentan",
+        "regadenoson",
+        "felodipine",
+        "tigecycline",
+        "naltrexone hydrochloride",
+        "trimethoprim"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 30,
+    "prompts_sha256": "77234289e0eb1c6e4dedecdcc98d8d9b51875be60a1f6283a9616b2e364ff937"
+  },
+  "predictions": [
+    {
+      "drug": "canagliflozin",
+      "text": "+TMSB10 -SFTPD +FTH1 -MT2A +FN1 -MT-ND5 +PLEC -CYP4B1 +GPI -ZNF576 +PGK1 -SEMA4A +ACTG1 -DHRS7B +VEGFA -UNC13A +PPARD -ARHGAP20 +PKM -PIP4P1 +VEZF1 -IL1A +PHLDA1 -TMEM231 +C15ORF39 -ATF4 +CIB1 -MMD +DVL3 -DHRS7B +CLCF1 -SIAH1 +DPH2 -COQ9 +SLC4A2 -H1-4 +BEST1 -AGO3 +SMIM26 -BHLHE41",
+      "ended": false,
+      "seed": 172030,
+      "prompt_sha256": "436c69cfc0285fcba02d99a67f9f09fc09e6db9307ae00bd5196e750ccf15efe",
+      "batch_drugs": [
+        "canagliflozin",
+        "clocortolone pivalate",
+        "bumetanide",
+        "aripiprazole",
+        "amoxicillin",
+        "ramipril"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "clocortolone pivalate",
+      "text": "+FTH1 -SFTPC +TMSB10 -CXCL2 +PLEC -TFPI +KRT18 -MT-CYB +IFITM3 -CXCL1 +ACTG1 -MT-ND1 +IFITM1 -MT-ND5 +ACTB -NFKBIZ +PGK1 -NKAIN3 +PKM -KLRC4-KLRK1 +HLA-B -ARHGAP20 +CSTB -ZNF576 +GPX4 -SEMA4A +C15ORF48 -MAP4K3 +UBC -MTMR2 +SOX4 -HEXA +MYL6 -ARRDC4 +CTSD -MMD +CD63 -GTF2F1 +TMSB4X -PHF6",
+      "ended": false,
+      "seed": 172030,
+      "prompt_sha256": "2621cd1c637701b57471e95f245c0445ee84d1c9d721fd801aee7672e468bfaa",
+      "batch_drugs": [
+        "canagliflozin",
+        "clocortolone pivalate",
+        "bumetanide",
+        "aripiprazole",
+        "amoxicillin",
+        "ramipril"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "bumetanide",
+      "text": "+TMSB10 -SFTPA2 +FTH1 -RRAD +PLEC -FOSB +ACTG1 -ALCAM +PKM -SEMA4A +HMGA1 -KLRC4-KLRK1 +PHLDA1 -MMD +KDELR1 -DYRK3 +PXN -BHLHE41 +HLA-B -MB +ZMIZ2 -ZNF704 +BCL9L -ARHGAP20 +C15ORF39 -SYT9 +APOA2 -PON3 +BEST1 -ZNF576 +LENG8 -SPRED3 +SOX4 -TMEM231 +VEZF1 -KLRC4 +NKAIN1 -TRIM54 +HPCAL4 -AGO3",
+      "ended": false,
+      "seed": 172030,
+      "prompt_sha256": "ea10436f5c2c6e239edc62da348728470088bcabf17dae756e6191106290ff45",
+      "batch_drugs": [
+        "canagliflozin",
+        "clocortolone pivalate",
+        "bumetanide",
+        "aripiprazole",
+        "amoxicillin",
+        "ramipril"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "aripiprazole",
+      "text": "+FTH1 -PPP1R15A +TMSB10 -FOSB +ACTG1 -ALCAM +PLEC -TFPI +SOX4 -PRRC2C +CAST -MT2A +GPX4 -NAMPT +KDELR1 -PHF6 +CSTB -CTTNBP2NL +UPP1 -DNM1L +ARF1 -SRSF7 +FTL -SPRED3 +RPL23A -SYT9 +TMSB4X -ZNF365 +LITAF -GUCY1A2 +C15ORF48 -TMEM231 +ACTB -ZNF704 +TGFBI -SURF6 +CIB1 -LINS1 +RPL18A -CCDC88A",
+      "ended": false,
+      "seed": 172030,
+      "prompt_sha256": "6fa25607044dda8e2fd413df471777e7f2ab799e72a7c184442969e309c32fa5",
+      "batch_drugs": [
+        "canagliflozin",
+        "clocortolone pivalate",
+        "bumetanide",
+        "aripiprazole",
+        "amoxicillin",
+        "ramipril"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "amoxicillin",
+      "text": "+PLEC -MT2A +FTH1 -TFPI +SLC2A1 -ALCAM +FN1 -SEMA4A +PRRC2A -MMD +C15ORF39 -ARHGAP20 +BHLHE40 -ZNF704 +GPI -GUCY1A2 +PFKFB4 -ZNF576 +HPCAL4 -DYRK3 +EEF1A2 -AIM2 +PHLDA1 -DHRS7B +LTBP3 -SPOCK1 +BEST1 -NKAIN3 +ZFYVE1 -MAP9 +TCIRG1 -KLRC4-KLRK1 +ISYNA1 -MORN2 +LCN2 -MTMR2 +SOX4 -ARRDC4 +TMSB10 -ZNF365",
+      "ended": false,
+      "seed": 172030,
+      "prompt_sha256": "85fd5aaba0d0395ede1f72bdf7912f4a24e6bb2e95eb12ffe8479a5e4992c478",
+      "batch_drugs": [
+        "canagliflozin",
+        "clocortolone pivalate",
+        "bumetanide",
+        "aripiprazole",
+        "amoxicillin",
+        "ramipril"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ramipril",
+      "text": "+PLEC -FOSB +HMGA1 -ARHGAP20 +MT-ND4 -ATF3 +ZMIZ2 -LMNA +TMSB10 -H1-0 +OS9 -ZFP36 +IGF2 -H1-10 +SLC25A6 -ADCK5 +MT-ND4L -OPN3 +PHLDA1 -ARHGDIA +LTBP3 -ATF4 +PXN -UBB +INF2 -SEMA4A +RASA4 -EDC3 +PRSS23 -IL1A +IL32 -DYRK3 +MT-CO1 -PYGO2 +DRAP1 -MAP9 +DENR -ZNF576 +TCIRG1 -TRIM54",
+      "ended": false,
+      "seed": 172030,
+      "prompt_sha256": "c4f374f2b29f495b981a846db33c579a8c49b7cbb76f3e3fe9854346f803d2b8",
+      "batch_drugs": [
+        "canagliflozin",
+        "clocortolone pivalate",
+        "bumetanide",
+        "aripiprazole",
+        "amoxicillin",
+        "ramipril"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

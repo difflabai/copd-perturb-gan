@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 13,
+    "prompts_sha256": "18e5cd7586aa3dc5fbe526f9069f5e8dbff5adff789f159c326991ba759feb59"
+  },
+  "predictions": [
+    {
+      "drug": "paricalcitol",
+      "text": "+DSP -SFTPA2 +ALDOA -SFTPB +TMSB10 -SFTPC +MYH9 -MT-ND1 +PLEC -MT-CO3 +TACSTD2 -MT-CYB +ACTB -MT-CO1 +CCNB1 -MT-ND2 +APLP2 -NPC2 +LAMC2 -MT-CO2 +MYL6 -ZFP36 +HNRNPH1 -CYB5A +ENO1 -JUND +S100A13 -SLC34A2 +PGK1 -RNASE1 +LAMC1 -FOSB +APLP2 -NFKBIA +CTNNB1 -MT-ATP6 +NUMA1 -MDK +SYAP1 -LITAF",
+      "ended": false,
+      "seed": 171013,
+      "prompt_sha256": "5b9ee437ba63a73ffec26f6652208dda75199f4cc484c95b54828cbe218c8f14",
+      "batch_drugs": [
+        "paricalcitol",
+        "pirfenidone",
+        "nepafenac",
+        "octinoxate",
+        "natamycin",
+        "topiramate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "pirfenidone",
+      "text": "+TMSB10 -MT2A +FTH1 -RRAD +PLEC -SRSF7 +RPL36 -JUNB +RPS21 -FOSB +RPL17 -TOR1AIP2 +RPL35A -PTP4A1 +RPL34 -DYRK3 +RPLP2 -MMD +RPS15A -SEMA4A +RPS19 -CFAP210 +ATP5F1E -ZNF704 +RPL36A -DTX3 +KDELR1 -LIF +RPL31 -ZNF576 +RPS25 -UNC13A +RPS27A -ZNF365 +RPL9 -KLRC4-KLRK1 +RPL11 -NKAIN3 +RPS27 -TMEM231",
+      "ended": false,
+      "seed": 171013,
+      "prompt_sha256": "3852895dc5b2673bdb37f38810f3f31e4609934cf197bae0cbcef51263b453bb",
+      "batch_drugs": [
+        "paricalcitol",
+        "pirfenidone",
+        "nepafenac",
+        "octinoxate",
+        "natamycin",
+        "topiramate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "nepafenac",
+      "text": "+TMSB10 -SEMA4A +FTH1 -ARHGAP20 +PLEC -ZNF576 +DDX42 -SYT9 +MGRN1 -TMEM231 +MED15 -KLRC4-KLRK1 +C15ORF39 -BHLHE41 +STARD10 -MED12L +ZFYVE1 -CDKN2AIPNL +KDELR1 -UNC13A +RPS15A -ZNF576 +BAZ2A -KBTBD6 +LSR -DHRS7B +HPCAL4 -PCDHGA8 +VEZF1 -SURF6 +C1ORF210 -COMMD2 +ITPA -DPM2 +LTBP3 -SIAH1 +PRR36 -MRPS14 +ISYNA1 -DYRK3",
+      "ended": false,
+      "seed": 171013,
+      "prompt_sha256": "f1f32b9f307b43eebc3e9cde860ceef5635a963d8c31ac26ad51f11969a2040e",
+      "batch_drugs": [
+        "paricalcitol",
+        "pirfenidone",
+        "nepafenac",
+        "octinoxate",
+        "natamycin",
+        "topiramate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "octinoxate",
+      "text": "+TMSB10 -CXCL2 +PLEC -MT-CYB +FN1 -FOSB +FTH1 -MT-ND5 +PPARD -MT-ND1 +PKM -MT-CO3 +VEGFA -MT2A +PGK1 -MT-ND3 +PFKFB4 -MT-CO1 +DVL3 -CXCL1 +SOX4 -JUNB +PSAP -TOP1 +SLC4A2 -PRRC2C +EEF1A2 -TOR1AIP2 +TKT -MIDN +C15ORF39 -RND3 +GPI -BHLHE41 +CIB1 -SENP3 +TIMP1 -MTMR2 +RPL17 -NRBF2",
+      "ended": false,
+      "seed": 171013,
+      "prompt_sha256": "b0bdf6f8e75376cb94e1ac04df83e36a2358776b0d16397e47d621afb7c987de",
+      "batch_drugs": [
+        "paricalcitol",
+        "pirfenidone",
+        "nepafenac",
+        "octinoxate",
+        "natamycin",
+        "topiramate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "natamycin",
+      "text": "+ACTB -SFTPA2 +KRT18 -SFTPA1 +TMSB10 -JUN +FTH1 -FOSB +MYH9 -MT-CYB +PLEC -NPC2 +ALDOA -MT-ND1 +ACTG1 -MT-CO3 +EEF1A2 -MT-ND2 +DSP -JUND +KRT19 -ZFP36 +TACSTD2 -MT-CO1 +MYL6 -MT-CO2 +KRT8 -FOS +ENO1 -GADD45B +PGK1 -MT-ND3 +FLNA -MT-ND4 +HMGN2 -DUSP1 +APLP2 -NFKBIA +MSN -MT-ATP6",
+      "ended": false,
+      "seed": 171013,
+      "prompt_sha256": "7fd4215d9a1c0b911436a0f90fb4b52cf9d09269699c4b746d2f88dfe2f533e0",
+      "batch_drugs": [
+        "paricalcitol",
+        "pirfenidone",
+        "nepafenac",
+        "octinoxate",
+        "natamycin",
+        "topiramate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "topiramate",
+      "text": "+TMSB10 -SFTPA2 +FTH1 -C4BPA +HMGB2 -EMP2 +HES1 -FOSB +KRT18 -CCN1 +HNRNPH1 -CYB5A +RPS19 -CYP4B1 +MYL6 -PTGER4 +GPX4 -TOR1AIP2 +NEDD8 -CTTNBP2NL +RPS27A -ARRDC4 +SMS -MMD +PLEC -AGO3 +RPS15A -NKAIN3 +FAS -ARHGAP20 +RPL35A -ZNF576 +RPLP2 -AIM2 +RPL36 -H1-4 +IFI27 -MTMR2 +EEF1D -TMEM231",
+      "ended": false,
+      "seed": 171013,
+      "prompt_sha256": "66c3bdf95707a2e67fbd246dd62fc488ea623056d5e52429da08180c574867e9",
+      "batch_drugs": [
+        "paricalcitol",
+        "pirfenidone",
+        "nepafenac",
+        "octinoxate",
+        "natamycin",
+        "topiramate"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 58,
+    "prompts_sha256": "7aecd1f717f1ee739c7ebfc3f91f9221437986e3e1b3da9e113dd7d56cb1b964"
+  },
+  "predictions": [
+    {
+      "drug": "abaloparatide",
+      "text": "+TMSB10 -SFTPB +PLEC -SFTPA2 +PKM -MT-ND5 +SOX4 -MT-CYB +BCL9L -PON3 +RPS26 -ARHGAP20 +PPARD -MT-CO3 +HMGA1 -IL6 +RPS15A -ZNF576 +PHLDA1 -KRIT1 +VEGFA -FIGN +ZFP36L1 -KLRC4-KLRK1 +PLP2 -TMEM231 +GPI -DYRK3 +MED15 -SEMA4A +KDELR1 -KLRK1 +PXN -BHLHE41 +CTSA -COQ9 +CSNK1D -ZNF268 +DVL3 -MRPS14",
+      "ended": false,
+      "seed": 172058,
+      "prompt_sha256": "84e0ed1fcbd2e7615cbb463f341b94e0dee5ee49c18fba4c664aef511c112db6",
+      "batch_drugs": [
+        "abaloparatide"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

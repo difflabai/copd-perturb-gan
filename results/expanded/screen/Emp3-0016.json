@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 16,
+    "prompts_sha256": "3454cfa1c4b3ebba39a343eb9bfb7b34a9b252a5756a14b278297875a1f38a13"
+  },
+  "predictions": [
+    {
+      "drug": "clindamycin",
+      "text": "+FN1 -MT2A +PLEC -JUN +FTH1 -FOSB +TMSB10 -MT-ND5 +RCAN3 -JUNB +UPP1 -MT-CYB +NCOR2 -ELF3 +NGFR -ALCAM +SLC4A2 -CXCL2 +ISYNA1 -TPT1 +PRRC2A -RPS24 +CEP170B -ASPH +PRR36 -DSTN +ZMIZ2 -MT-ATP6 +DVL3 -SDC4 +TPRA1 -MT-ND3 +HFM1 -MT-CO3 +TCIRG1 -ATF4 +FOXP4 -RPS9 +PFKFB4 -SURF6",
+      "ended": false,
+      "seed": 172016,
+      "prompt_sha256": "92a17f25bb20b5007779ed60202ab7db3c488f5fb75ab389077280a6af0fd958",
+      "batch_drugs": [
+        "clindamycin",
+        "dextromethorphan",
+        "ospemifene",
+        "regadenoson",
+        "lanreotide acetate",
+        "decitabine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "dextromethorphan",
+      "text": "+FN1 -MT2A +PLEC -SDC4 +TGFBI -ARHGAP20 +CTSD -ATF4 +FTH1 -SEMA4A +TMSB10 -DHRS7B +ACTG1 -KLRC4-KLRK1 +C15ORF39 -AIM2 +ZMIZ2 -SURF6 +VEZF1 -KLRK1 +CLIP2 -UNC13A +DPH2 -TMEM231 +AFAP1 -ZNF576 +TCIRG1 -KRIT1 +LSR -PIP4P1 +BCL9L -TMEM231 +PPARD -LIN7C +SLC4A2 -KLRC4 +ISYNA1 -MED12L +STARD10 -P2RY1",
+      "ended": false,
+      "seed": 172016,
+      "prompt_sha256": "2cc176f99dcd06871158f7867b5431ffdee6b3603b935c48f89c4eec43481060",
+      "batch_drugs": [
+        "clindamycin",
+        "dextromethorphan",
+        "ospemifene",
+        "regadenoson",
+        "lanreotide acetate",
+        "decitabine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ospemifene",
+      "text": "+FTH1 -MT-ND5 +TMSB10 -MT2A +FN1 -ARHGAP20 +PLEC -TMEM231 +MED15 -ZNF576 +PSAP -DHRS7B +BHLHE40 -CDKN2AIPNL +GPI -ATF4 +SLC4A2 -FZD7 +CTSD -SURF6 +CEP170B -KLRC4-KLRK1 +BEST1 -MMD +VEZF1 -SEMA4A +VEGFA -BHLHE41 +MINK1 -UNC13A +PRRC2A -MTMR2 +ZMIZ2 -MED12L +TCIRG1 -ZNF576 +DPH2 -KLRC4 +ISYNA1 -PCDHGA8",
+      "ended": false,
+      "seed": 172016,
+      "prompt_sha256": "4d59bc4ecba8f1a2fd5b6717042286d99a63df5e00d87cbd6263264f0eff51e3",
+      "batch_drugs": [
+        "clindamycin",
+        "dextromethorphan",
+        "ospemifene",
+        "regadenoson",
+        "lanreotide acetate",
+        "decitabine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "regadenoson",
+      "text": "+TMSB10 -RRAD +FTH1 -MT2A +ACTG1 -PRRC2C +PGK1 -MIDN +C15ORF48 -SECISBP2L +HLA-B -ASPH +FN1 -EZR +RCAN3 -RTN4 +IL13RA1 -FOSB +EDIL3 -CSNK1A1 +ACTB -CRIM1 +PLEC -DNAJC1 +CBX3 -FAM107B +LGALS3 -TLE4 +MDK -PTP4A1 +TMSB4X -SRSF7 +CAST -H1-10 +CDH3 -DNM1L +OCIAD2 -UBR5 +EEF1A2 -CRY1",
+      "ended": false,
+      "seed": 172016,
+      "prompt_sha256": "02c7abc06735755fdd8554eab82a0a3b8578201d5da65ddbb04f39dcc470e662",
+      "batch_drugs": [
+        "clindamycin",
+        "dextromethorphan",
+        "ospemifene",
+        "regadenoson",
+        "lanreotide acetate",
+        "decitabine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "lanreotide acetate",
+      "text": "+TMSB10 -JUN +CCDC63 -MT2A +FTH1 -NFKBIZ +RPS27A -APLP2 +RPL23A -CXCL2 +RPLP2 -FOSB +MDK -EZR +RPL35A -PPP1R15A +RPL31 -DUSP1 +RPS17 -RRAD +RPS15A -JUNB +RPS25 -RTN4 +RPL17 -NFKB1 +RPL36A -MT-ND5 +RPS23 -DOCK3 +RPL36 -SEMA4A +RPS19 -MTMR2 +RPS13 -PAK3 +RPL13A -MMD +RPL32 -DNAJB12",
+      "ended": false,
+      "seed": 172016,
+      "prompt_sha256": "b8c36597ffc486dcd9e43894995c0c8e82d80be2fa3cb56302ef073c33c36824",
+      "batch_drugs": [
+        "clindamycin",
+        "dextromethorphan",
+        "ospemifene",
+        "regadenoson",
+        "lanreotide acetate",
+        "decitabine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "decitabine",
+      "text": "+PLEC -MT2A +TMSB10 -FOSB +FTH1 -SLIT2 +KRT18 -PRRC2C +HLA-B -RYBP +ACTG1 -TFPI +ACTB -UTP25 +KRT7 -RND3 +FN1 -SYT9 +HLA-A -CRIM1 +CCND1 -DOCK3 +MDK -GALNT13 +OCIAD2 -ITGA10 +TPM4 -ZNF704 +KRT19 -NKAIN3 +DSP -MAP4K3 +EEF1A2 -TLE4 +FAS -ASPH +IFI27 -ZNF365 +EPCAM -UBR3",
+      "ended": false,
+      "seed": 172016,
+      "prompt_sha256": "1b40db9af2f1a42c768d10e4c02c77a4f1a37ac578353e1169131052536267ce",
+      "batch_drugs": [
+        "clindamycin",
+        "dextromethorphan",
+        "ospemifene",
+        "regadenoson",
+        "lanreotide acetate",
+        "decitabine"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

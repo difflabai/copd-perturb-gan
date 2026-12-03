@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 51,
+    "prompts_sha256": "569da3d24b66ee08b7e7b4a48ccbe256cc5039eabe62180af7e84083f177e5cb"
+  },
+  "predictions": [
+    {
+      "drug": "albendazole",
+      "text": "+ACTB -SFTPA1 +FTH1 -SFTPD +TMSB10 -JUN +ACTG1 -CYB5A +CDCP1 -MT-CYB +PGK1 -MT2A +PLEC -TCIM +CAST -ETNK1 +PSAP -SEMA4A +CNIH4 -MT-ATP6 +CEP170B -ARHGDIA +PRR36 -KIF5B +DCAF12 -TMEM116 +ISYNA1 -TMEM231 +KDELR1 -TDRKH +ASL -SLC12A8 +DKK3 -MMD +MRPL49 -TRIM72 +ST6GALNAC5 -SPX +UBE2J1 -KLRC4-KLRK1",
+      "ended": false,
+      "seed": 171051,
+      "prompt_sha256": "840f8551c09be391ae6042ec7e1db529fee7c98ba29f46720ebdc25002c79d14",
+      "batch_drugs": [
+        "albendazole",
+        "pitavastatin",
+        "isocarboxazid",
+        "fluoxetine",
+        "bexagliflozin",
+        "penciclovir"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "pitavastatin",
+      "text": "+ACTB -MT-CYB +TMSB10 -CXCL2 +FN1 -CYB5A +FTH1 -MT2A +PLEC -FOSB +CLMN -JUND +PGK1 -CALB2 +COL6A1 -NFKBIZ +RPL36A -SPX +ACTG1 -TMEM231 +MYH9 -SEMA4A +PKM -BHLHE41 +EEF1A2 -CRIM1 +SMYD2 -ZNF576 +PPP1CA -SURF6 +COL1A2 -CFAP210 +LTBP3 -RND3 +HIBADH -SENP3 +MYL6 -MED12L +APOA2 -MRPS14",
+      "ended": false,
+      "seed": 171051,
+      "prompt_sha256": "401596ea0ba5a3705a5a0254871123dde71914438625930e0cb6724d3cab3814",
+      "batch_drugs": [
+        "albendazole",
+        "pitavastatin",
+        "isocarboxazid",
+        "fluoxetine",
+        "bexagliflozin",
+        "penciclovir"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "isocarboxazid",
+      "text": "+PLEC -MT-CYB +TMSB10 -MT-ND5 +FTH1 -RTN4 +RPS17 -ZNF576 +PHLDA1 -TMEM231 +TIMP1 -UNC13A +BCL9L -SEMA4A +HMGA1 -ARHGAP20 +KDELR1 -DHRS7B +CTSA -BHLHE41 +DVL3 -SURF6 +SOX4 -KLRC4-KLRK1 +CSF2RA -DYRK3 +PRRC2A -NKAIN3 +STARD10 -SPX +PKM -TRIM54 +LSR -ZNF576 +SPDEF -FZD7 +PRR36 -MED12L +ITPA -TMEM231",
+      "ended": false,
+      "seed": 171051,
+      "prompt_sha256": "b44908329193dbfd215c5cbc0b8f0a85d2e805f5a4ca9ac9effc883463c26075",
+      "batch_drugs": [
+        "albendazole",
+        "pitavastatin",
+        "isocarboxazid",
+        "fluoxetine",
+        "bexagliflozin",
+        "penciclovir"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "fluoxetine",
+      "text": "+FTH1 -FOSB +TMSB10 -MT2A +FN1 -EZR +PLEC -PPP1R15A +VEGFA -SEMA4A +CIB1 -ARHGAP20 +TGFBI -ALCAM +PKM -DYRK3 +TIMP1 -KLRC4-KLRK1 +ITGA3 -TMEM231 +MED15 -BHLHE41 +PGK1 -ZNF704 +C15ORF39 -DPM2 +CTSD -ZNF576 +CDKN2A -SYT9 +PLP2 -SEMA4A +CPD -TMEM231 +CNIH4 -AGO3 +DNAJC5 -PCDHGA8 +AGRN -DHRS7B",
+      "ended": false,
+      "seed": 171051,
+      "prompt_sha256": "bd1757854c6aff81f5ffe0d0452911e5513a47db459d9acb2c17b9bf5d75951c",
+      "batch_drugs": [
+        "albendazole",
+        "pitavastatin",
+        "isocarboxazid",
+        "fluoxetine",
+        "bexagliflozin",
+        "penciclovir"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "bexagliflozin",
+      "text": "+TMSB10 -SEMA4A +HMGA1 -ARHGDIA +FTH1 -ATF4 +KDELR1 -CCN1 +PGK1 -NCOA6 +EIF2S3 -DYRK3 +DPH2 -TRIM54 +CEP170B -ARHGAP20 +C15ORF39 -ZNF576 +ZMIZ2 -ABITRAM +NKAIN1 -MRM3 +CSF2RA -H1-4 +BEST1 -PIP4P1 +VEZF1 -SIAH1 +CHCHD5 -RDH10 +SMYD2 -HDX +HPCAL4 -MID1IP1 +VCF2 -DHRS7B +TTLL9 -SPX +SEC61G -ZNF346",
+      "ended": false,
+      "seed": 171051,
+      "prompt_sha256": "0f925b5930a39c7b52c742ff4384e8111de344fe870ee2895eebeab7ae997daa",
+      "batch_drugs": [
+        "albendazole",
+        "pitavastatin",
+        "isocarboxazid",
+        "fluoxetine",
+        "bexagliflozin",
+        "penciclovir"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "penciclovir",
+      "text": "+TMSB10 -MT2A +FTH1 -ABL2 +FN1 -KIF5B +PGK1 -MMD +PKM -CRIM1 +BHLHE40 -CTTNBP2NL +HLA-A -PRRC2C +SQSTM1 -ZNF576 +CAST -UBXN1 +HLA-B -MTMR2 +TIMP1 -ATF4 +HLA-C -ARHGDIA +ACTG1 -THAP12 +PLEC -SAR1A +KRT18 -TMEM231 +PHLDA1 -BHLHE41 +IL13RA1 -SESTD1 +ST6GALNAC5 -SYT9 +DSG2 -SRSF7 +SMYD2 -SEMA4A",
+      "ended": false,
+      "seed": 171051,
+      "prompt_sha256": "a7ad9c05e819caf51796a8cce2cbd252ea7917189fffc0c95b926b4166335cbf",
+      "batch_drugs": [
+        "albendazole",
+        "pitavastatin",
+        "isocarboxazid",
+        "fluoxetine",
+        "bexagliflozin",
+        "penciclovir"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

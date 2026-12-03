@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 14,
+    "prompts_sha256": "9621665db9b570175add7ee5dc10679b1c386990d304a50dd94d973873d6476b"
+  },
+  "predictions": [
+    {
+      "drug": "omeprazole",
+      "text": "+FN1 -MT2A +TMSB10 -RRAD +FTH1 -JUNB +HLA-B -PTP4A1 +PLEC -FOSB +INF2 -PRRC2C +HLA-A -SRSF7 +TGFBI -PLAA +KRT7 -LIF +KRT18 -MMD +ARPC3 -ZNF704 +C15ORF39 -ETNK1 +HLA-C -SCML1 +MARCKSL1 -AIM2 +SCUBE3 -MTMR2 +CSF2RA -RAB8B +CSNK1G2 -MAP4K3 +ISYNA1 -RND3 +ST6GALNAC5 -SPRED3 +PIK3IP1 -PHF6",
+      "ended": false,
+      "seed": 170014,
+      "prompt_sha256": "4d35afb55a849f4952f4e2f906d14552f16551120d895f63902d2bb507562ece",
+      "batch_drugs": [
+        "omeprazole",
+        "finasteride",
+        "eugenol",
+        "alcaftadine",
+        "metronidazole",
+        "aripiprazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "finasteride",
+      "text": "+TMSB10 -SFTPA2 +FTH1 -SFTPA1 +SOX4 -JUN +KDELR1 -CYP4B1 +FTL -P2RY1 +C15ORF39 -SPOCK1 +SMIM26 -DHRS7B +DPH2 -MMD +RPS15A -ZNF576 +PABPC1 -KLRC4-KLRK1 +PLP2 -TMEM231 +HMGA1 -SEMA4A +RPL36A -DYRK3 +GM2A -UNC13A +ISYNA1 -ARHGDIA +NKAIN1 -DNAJB12 +UBE2B -BHLHE41 +CSNK1D -SYT9 +RASA4 -ARHGAP20 +RPL37 -MRM3",
+      "ended": false,
+      "seed": 170014,
+      "prompt_sha256": "a3b6c9e5c8c49e777d2569c87c8b84d7c1879d761ad654154e8560602e9df44d",
+      "batch_drugs": [
+        "omeprazole",
+        "finasteride",
+        "eugenol",
+        "alcaftadine",
+        "metronidazole",
+        "aripiprazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "eugenol",
+      "text": "+TMSB10 -SFTPA2 +PLEC -SFTPB +GPI -C4BPA +PKM -MT2A +PGK1 -ZNF576 +EEF1A2 -P2RY1 +PFKFB4 -DHRS7B +KDELR1 -COQ9 +PHLDA1 -DHRS7B +ISYNA1 -FZD7 +HMGA1 -SPX +CSNK1D -MED12L +CTSA -NKAIN3 +TIMP1 -MORN2 +BAZ2A -SPX +DVL3 -TMEM231 +INF2 -MRPS14 +MED15 -AIM2 +CTSD -MAP9 +SLC4A2 -DYRK3",
+      "ended": false,
+      "seed": 170014,
+      "prompt_sha256": "8d0ee667f918f2a65a7b2f37dcfdd00bc1e632cf4af9ec3be3b996c88277c723",
+      "batch_drugs": [
+        "omeprazole",
+        "finasteride",
+        "eugenol",
+        "alcaftadine",
+        "metronidazole",
+        "aripiprazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "alcaftadine",
+      "text": "+FN1 -CXCL2 +TMSB10 -FOSB +FTH1 -ASPH +PLEC -SEMA4A +HLA-B -S100A16 +HLA-A -PEBP1 +SOX4 -RPS24 +INF2 -DYRK3 +HLA-C -DHRS7B +CLIP2 -ZNF704 +CAST -DPM2 +BEST1 -NKAIN3 +VEGFA -SPX +L1CAM -SYT9 +ZMIZ2 -LINS1 +SCYL1 -BHLHE41 +BCL9L -KLRC4-KLRK1 +EMP3 -ABITRAM +TGFBI -TRIM6 +EIF4H -IL1A",
+      "ended": false,
+      "seed": 170014,
+      "prompt_sha256": "866b1526dfe97de281e9c3e917ddaec2417c9e88188b9ed9c134579b27f29d21",
+      "batch_drugs": [
+        "omeprazole",
+        "finasteride",
+        "eugenol",
+        "alcaftadine",
+        "metronidazole",
+        "aripiprazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "metronidazole",
+      "text": "+FN1 -SFTPA2 +PLEC -C4BPA +FTH1 -DHRS7B +TMSB10 -MT2A +EEF1A2 -ELF3 +TGFBI -PON3 +PSAP -MT-ND3 +COL6A2 -CYB5A +LSR -GDAP2 +ACTG1 -BHLHE41 +ACTB -ARHGAP20 +PRRC2A -FBLN5 +PABPC1 -ZNF576 +DVL3 -P2RY1 +RTL8C -MED12L +AGRN -SYT9 +ISYNA1 -MMD +LENG8 -C8ORF44-SGK3 +RASA4 -TMEM231 +LTBP3 -SURF6",
+      "ended": false,
+      "seed": 170014,
+      "prompt_sha256": "db9aba7ca28cd840ab039feb31484bd22eec890b3eedd6c9620c894bf346e5f4",
+      "batch_drugs": [
+        "omeprazole",
+        "finasteride",
+        "eugenol",
+        "alcaftadine",
+        "metronidazole",
+        "aripiprazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "aripiprazole",
+      "text": "+TMSB10 -MT2A +FTH1 -FOSB +KDELR1 -PPP1R15A +TGFBI -TFPI +ACTG1 -MFSD2A +CSTB -LTBP1 +CAST -DPM2 +SOX4 -LINS1 +PLEC -SURF6 +RPS15A -KCMF1 +C15ORF39 -BHLHE41 +RPL36A -SPRED3 +CDH1 -ZNF576 +RPLP0 -ZNF365 +IL13RA1 -SPX +PRKCZ -PCDHGA8 +CEP170B -TMEM231 +RPL18A -PPIL6 +RPS25 -KLRC4-KLRK1 +LSR -CCDC88A",
+      "ended": false,
+      "seed": 170014,
+      "prompt_sha256": "c3d61060e6ba66b89b2d137c9c1d8f86a21845d2915b67496fd503578363336c",
+      "batch_drugs": [
+        "omeprazole",
+        "finasteride",
+        "eugenol",
+        "alcaftadine",
+        "metronidazole",
+        "aripiprazole"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

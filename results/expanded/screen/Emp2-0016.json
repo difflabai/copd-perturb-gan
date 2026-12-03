@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 16,
+    "prompts_sha256": "29c244a5396bf448abdb6314443d6c2ca9c0914df519c19b15dd9802598cd0f9"
+  },
+  "predictions": [
+    {
+      "drug": "lovastatin",
+      "text": "+TMSB10 -MT-ND5 +EGR1 -MT2A +GPI -MT-CYB +BHLHE40 -ALCAM +PKM -SEMA4A +SOX4 -ARHGAP20 +PLEC -TMEM231 +PHLDA1 -MTMR2 +KDELR1 -MMD +HMGA1 -KLRC4-KLRK1 +PFKFB4 -ZNF576 +PIAS3 -KLRK1 +ZMIZ2 -ATF4 +ZFYVE1 -DHRS7B +INF2 -AIM2 +SLC4A2 -TMEM116 +C15ORF39 -MRPS14 +NTAQ1 -KLRC4 +ISYNA1 -MED12L +NKAIN1 -BHLHE41",
+      "ended": false,
+      "seed": 171016,
+      "prompt_sha256": "9203ebea5547963ae6cd3aa7290ef52fd64db5b90563fc4de3fe9a1d6c1c89dc",
+      "batch_drugs": [
+        "lovastatin",
+        "histamine",
+        "tolnaftate",
+        "lamotrigine",
+        "thiothixene",
+        "ramelteon"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "histamine",
+      "text": "+FTH1 -MT2A +TMSB10 -CXCL2 +CTSD -RRAD +HLA-A -ALCAM +PLEC -SYT9 +UBC -SEMA4A +FTL -MMD +HLA-B -BHLHE41 +KDELR1 -TMEM231 +C15ORF39 -ZNF704 +PFKFB4 -DHRS7B +CLIP2 -MED12L +TCIRG1 -ARHGAP20 +CLCF1 -ZNF576 +ISYNA1 -UNC13A +CEP170B -GUCY1A2 +HPCAL4 -MTMR2 +DPH2 -KLRC4-KLRK1 +HPCAL4 -DNAJB12 +GJA3 -SURF6",
+      "ended": false,
+      "seed": 171016,
+      "prompt_sha256": "c0f4f60b57dff14c949f25977e5a32b640799d447f7e289e8ff40b1155378f11",
+      "batch_drugs": [
+        "lovastatin",
+        "histamine",
+        "tolnaftate",
+        "lamotrigine",
+        "thiothixene",
+        "ramelteon"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tolnaftate",
+      "text": "+TMSB10 -ZNF576 +PLEC -KLRC4-KLRK1 +BCL9L -ARHGAP20 +LSR -TMEM231 +ZMIZ2 -SEMA4A +CEP170B -DHRS7B +GSDMA -ZNF346 +SLC4A2 -KLRK1 +HPCAL4 -SURF6 +PHLDA1 -BHLHE41 +PLP2 -KLRC4 +ITPA -TMEM231 +UBE2L3 -GUCY1A2 +VEZF1 -COL24A1 +LTBP3 -MED12L +PKM -UNC13A +ISYNA1 -ZNF576 +CSNK1D -FZD7 +INF2 -ATF4 +PPARD -ZNF12",
+      "ended": false,
+      "seed": 171016,
+      "prompt_sha256": "74d5ac30717bb8179f23fa4770bbd9f65feb7950657d3d1cae0b68e32d58f496",
+      "batch_drugs": [
+        "lovastatin",
+        "histamine",
+        "tolnaftate",
+        "lamotrigine",
+        "thiothixene",
+        "ramelteon"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "lamotrigine",
+      "text": "+TMSB10 -SEMA4A +FTH1 -UNC13A +PLEC -TMEM231 +BCL9L -ARHGAP20 +VEZF1 -KRIT1 +MED15 -KLRC4-KLRK1 +CTDSP2 -ZNF576 +PRR36 -ZNF346 +TMEM30B -KLRC4-KLRK1 +SLC4A2 -KIF5C +RPS15A -MID1IP1 +LRFN4 -KLRK1 +MGRN1 -ARHGDIA +ITPA -ATF4 +INF2 -COMMD2 +SPDEF -MED12L +A4GALT -PICK1 +C17ORF100 -ZNF576 +HPCAL4 -UNC13A +ISYNA1 -ABITRAM",
+      "ended": false,
+      "seed": 171016,
+      "prompt_sha256": "86469c76aed4e61a4ce85fa53adf760b4b5bd3f1511cc4a92022c8ff257332ae",
+      "batch_drugs": [
+        "lovastatin",
+        "histamine",
+        "tolnaftate",
+        "lamotrigine",
+        "thiothixene",
+        "ramelteon"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "thiothixene",
+      "text": "+PLEC -MT-CYB +INF2 -MT-ND1 +FN1 -MT-CO3 +LSR -MT-ND5 +VEGFA -ARHGAP20 +PXN -TMEM231 +FTH1 -SEMA4A +PLP2 -MT-ND4L +SEMA3B -DHRS7B +TMSB10 -MMD +UPP1 -COMMD2 +TIMP1 -ZNF576 +PFKFB4 -UNC13A +DLGAP4 -KLRC4-KLRK1 +CLIP2 -BHLHE41 +NKAIN1 -TMEM231 +CSF2RA -MTMR2 +ZMIZ2 -NKAIN3 +MGRN1 -DESI1 +MED15 -KLRK1",
+      "ended": false,
+      "seed": 171016,
+      "prompt_sha256": "dc3377d2aa531fbf1ed7ec3ea08fe3e34c69a3c50c112ac94f26fbc08641d02f",
+      "batch_drugs": [
+        "lovastatin",
+        "histamine",
+        "tolnaftate",
+        "lamotrigine",
+        "thiothixene",
+        "ramelteon"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ramelteon",
+      "text": "+PLEC -MT-CYB +FN1 -CXCL2 +AHNAK -MT2A +MYH9 -FOSB +SLC2A1 -FTL +MKRN1 -MT-ND1 +SRRT -MT-ND3 +ARF6 -MT-CO3 +KLC1 -RPS27 +EWSR1 -TPT1 +NDST1 -RPS29 +CORO1C -MT-ND2 +RRP1 -NPC2 +SLC4A2 -KLF6 +TUFT1 -IFI27 +LEMD1 -RPS8 +SREBF1 -RPL36AL +CDC42BPG -RPLP1 +CLSTN1 -RPL28 +PCGF2 -BTG1",
+      "ended": false,
+      "seed": 171016,
+      "prompt_sha256": "2de08a72c99be9944cd68fc8979c163a92ae8e036e19e3c88a7ead5a23cb9fa3",
+      "batch_drugs": [
+        "lovastatin",
+        "histamine",
+        "tolnaftate",
+        "lamotrigine",
+        "thiothixene",
+        "ramelteon"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

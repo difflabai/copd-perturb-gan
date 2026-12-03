@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 32,
+    "prompts_sha256": "276ca484422e3efd9c6c38a191413c7fe901eaa9fb4352d2b28b8e12e8c5cfb6"
+  },
+  "predictions": [
+    {
+      "drug": "atovaquone",
+      "text": "+FN1 -CXCL2 +TMSB10 -MT2A +CAST -TFPI +PLEC -FOSB +PKM -RND3 +FTH1 -PPP1R15A +SOX4 -PTP4A1 +TGFBI -SRSF7 +ISYNA1 -BHLHE41 +PGK1 -SEMA4A +BCL9L -SPRED3 +CAPN15 -ATF4 +TCIRG1 -LINS1 +PRR36 -SYT9 +VEZF1 -SURF6 +CIB1 -ZNF576 +CEP170B -MED12L +IL13RA1 -CCDC88A +DPH2 -PCDHGA8 +STARD10 -ZNF365",
+      "ended": false,
+      "seed": 170032,
+      "prompt_sha256": "7bbe2c153c43a5b46fbb777051cd3a349afbe533dc605891fdabaed6c69a3e8d",
+      "batch_drugs": [
+        "atovaquone",
+        "hexylresorcinol",
+        "rufinamide",
+        "flunisolide",
+        "carvedilol",
+        "eptifibatide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "hexylresorcinol",
+      "text": "+PLEC -SFTPB +PPARD -NPC2 +FLNA -FTL +HNRNPA3 -MT-CYB +LINC02210-CRHR1 -MT-ATP6 +MYH9 -CXCL2 +RRP1 -MT-ND3 +SRRT -MT-ND1 +MYL6 -MT-CO3 +DBN1 -SFTPA2 +PRRC2A -MT-CO1 +CHMP4B -MT-ND2 +ABCF3 -AREG +COG4 -MT-CO2 +ANP32A -MT-ND5 +GTF3C6 -RPL32 +ANO9 -MT-ND4 +SLC4A2 -CD55 +EIF3D -MT2A +MAEA -MT-ND4L",
+      "ended": false,
+      "seed": 170032,
+      "prompt_sha256": "b848508c472f248e16267650584ea1b974a9e5bd7d879d03c57b572a7527f6b1",
+      "batch_drugs": [
+        "atovaquone",
+        "hexylresorcinol",
+        "rufinamide",
+        "flunisolide",
+        "carvedilol",
+        "eptifibatide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "rufinamide",
+      "text": "+PLEC -MT2A +TMSB10 -TFPI +BHLHE40 -MT-ND5 +FN1 -MT-CYB +FTH1 -MT-ND1 +EGR1 -ARHGAP20 +PFKFB4 -TMEM231 +ZMIZ2 -ZNF576 +C15ORF39 -SEMA4A +RASA4 -UNC13A +PRR36 -KLRC4-KLRK1 +PIK3IP1 -KLRK1 +RNF187 -MTMR2 +DVL3 -COMMD2 +GPI -MMD +TCIRG1 -MED12L +NKAIN1 -DYRK3 +LSR -TMEM231 +SOX4 -ZNF704 +AGRN -PCDHGA8",
+      "ended": false,
+      "seed": 170032,
+      "prompt_sha256": "aa67f07a59f1951e5b5f30a89a932cb500acf12c752e09e010c448fb315f2538",
+      "batch_drugs": [
+        "atovaquone",
+        "hexylresorcinol",
+        "rufinamide",
+        "flunisolide",
+        "carvedilol",
+        "eptifibatide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "flunisolide",
+      "text": "+PLEC -MT2A +TMSB10 -JUN +ACTB -RRAD +EEF1A2 -RND3 +CD276 -PPP1R15A +VEZF1 -FOSB +KANK2 -NFKBIZ +PRR36 -ZNF576 +C1ORF226 -CTTNBP2NL +C1ORF226 -CETN2 +PODXL2 -SURF6 +ISYNA1 -ATF4 +TCIRG1 -MRPS14 +PRKCZ -ZNF410 +MYH14 -SPX +C15ORF39 -UTP25 +CAPN15 -DYNLL1 +GSDMA -AIM2 +LAMA5 -SEMA4A +KDELR1 -BHLHE41",
+      "ended": false,
+      "seed": 170032,
+      "prompt_sha256": "33ef5806f74ea24c7cd7957fdce65b169533d2f71a87c2562c3550f47d45a6c8",
+      "batch_drugs": [
+        "atovaquone",
+        "hexylresorcinol",
+        "rufinamide",
+        "flunisolide",
+        "carvedilol",
+        "eptifibatide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "carvedilol",
+      "text": "+FN1 -MT2A +TMSB10 -FOSB +PLEC -CD69 +C15ORF39 -TMEM163 +TMPRSS2 -SEMA4A +PPP1CA -SYT9 +BHLHE40 -CFAP210 +PKM -FZD7 +ACTB -AIM2 +LSR -MED12L +CNN3 -MMD +NHSL3 -DHRS7B +RASA4 -ZNF704 +LTBP3 -TMEM231 +MED15 -PCDHGA8 +HLA-B -ZNF576 +PXN -SPRED3 +TGFBI -ZNF365 +DVL3 -SURF6 +TCIRG1 -BHLHE41",
+      "ended": false,
+      "seed": 170032,
+      "prompt_sha256": "11f31dd123e96fc120aa8a4511511fd4fadb1b5799dff498bb7e5ed2dc2526f1",
+      "batch_drugs": [
+        "atovaquone",
+        "hexylresorcinol",
+        "rufinamide",
+        "flunisolide",
+        "carvedilol",
+        "eptifibatide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "eptifibatide",
+      "text": "+PLEC -SFTPB +TMSB10 -SFTPA2 +MYH9 -KLF6 +ACTB -MT-CYB +PLEC -MT2A +PFKFB4 -MT-ND5 +INF2 -CD55 +PFKFB3 -TFPI +HLA-B -MT-CO3 +CRABP2 -FTL +AHNAK -MT-ND4 +PGK1 -RGCC +SART1 -MT-ND1 +DDX42 -MT-ND4L +KRT18 -MT-CO2 +HLA-A -ALCAM +SLC2A1 -RPL36AL +LASP1 -YBX3 +MINK1 -MT-ND2 +GPI -ATF4",
+      "ended": false,
+      "seed": 170032,
+      "prompt_sha256": "316997d0526adf017752de39b95d3b875ed04dfc1e2b759ddd46465deed52b68",
+      "batch_drugs": [
+        "atovaquone",
+        "hexylresorcinol",
+        "rufinamide",
+        "flunisolide",
+        "carvedilol",
+        "eptifibatide"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

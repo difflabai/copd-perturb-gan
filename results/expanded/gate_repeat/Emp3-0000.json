@@ -1,0 +1,38 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "gate_repeat",
+    "batch": 0,
+    "prompts_sha256": "49ef865d4034d6272e6d8e7acf52953c6db0594a33278bb1c6f6f384860e87ec"
+  },
+  "predictions": [
+    {
+      "drug": "nadolol",
+      "text": "+PLEC -NPC2 +AHNAK -CXCL2 +CAPN1 -S100A10 +PKM -MED12L +PRRC2A -CDKN2AIPNL +C15ORF39 -ZNF576 +PHLDA1 -ATF4 +LAMA5 -FAN1 +CEP170B -CCNT1 +ISYNA1 -SLC25A20 +DUSP5 -LINS1 +CDC42EP1 -DHRS7B +LENG8 -COMMD2 +HMGA1 -TMEM231 +TCIRG1 -SURF6 +CDC25B -KLRC4 +BAZ2A -TMEM116 +AGRN -BHLHE41 +CD276 -H1-4 +LTBP3 -KLRK1",
+      "ended": false,
+      "seed": 572000,
+      "prompt_sha256": "da8aad17b0e257ba9f8f0dc518ffedb1c817477bc64afa762d3b15818e628905",
+      "batch_drugs": [
+        "nadolol",
+        "difluprednate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "difluprednate",
+      "text": "+PLEC -ATF4 +SON -MT2A +ANKRD11 -FTL +SMYD2 -RPS24 +VEZF1 -ZNF576 +POM121 -GPX4 +ELP2 -KRIT1 +SKI -COMMD2 +AKIRIN2 -CEP44 +LRPPRC -POLD4 +ZNF394 -TMEM116 +NSD2 -PIP4P1 +PXN -CDKN2AIPNL +GPI -RPS9 +SYVN1 -PTER +CEP164 -IL1A +ACTN4 -GSTP1 +HPCAL1 -PPM1N +PDLIM4 -ZNF576 +SOX13 -PPIL6",
+      "ended": false,
+      "seed": 572000,
+      "prompt_sha256": "d07894b769dacafaa55d5fd6377a7aeaa6b6e08785dacde93f312b28b8f8c8f6",
+      "batch_drugs": [
+        "nadolol",
+        "difluprednate"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

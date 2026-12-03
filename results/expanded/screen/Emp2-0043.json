@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 43,
+    "prompts_sha256": "653cbc458427e89167b85e5a697aea018a3836d0a5733b975dffffccf4cd5c87"
+  },
+  "predictions": [
+    {
+      "drug": "sitagliptin",
+      "text": "+FTH1 -MT2A +TMSB10 -FOSB +RCAN3 -EPS8 +RPL17 -ETNK1 +PLEC -SEMA4A +PHLDA1 -CTTNBP2NL +SOX4 -PRRC2C +STARD10 -DNM1L +UBC -MMD +CSTB -SYT9 +CGN -DYRK3 +RPS17 -PHF6 +PABPC1 -BHLHE41 +FTL -TMEM231 +P2RX4 -GUCY1A2 +RPL36 -PCDHGA8 +RPS27A -UNC13A +RASA4 -SURF6 +RPS15A -SUCO +RPS25 -ZNF704",
+      "ended": false,
+      "seed": 171043,
+      "prompt_sha256": "4c9e6bda1ca664778fd2083c9b15f782f3f861ee08e6770b6812956bec2e9c5b",
+      "batch_drugs": [
+        "sitagliptin",
+        "resmetirom",
+        "perphenazine",
+        "captopril",
+        "omeprazole",
+        "mesna"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "resmetirom",
+      "text": "+FN1 -MT2A +FTH1 -RRAD +TMSB10 -TOR1AIP2 +PLEC -FOSB +CSF2RA -PPP1R15A +GPI -JUNB +PGK1 -RTN4 +KDELR1 -PRRC2C +RPL36 -JUN +RPS17 -ASPH +RPL23A -EZR +RPL31 -DOCK3 +SFTPA2 -DNM1L +RPS15A -ZNF704 +RPL35A -CRIM1 +RPL30 -SEMA4A +RPS27A -SURF6 +RPS25 -SPRED3 +RPS27 -SLC36A4 +RPLP2 -SYT9",
+      "ended": false,
+      "seed": 171043,
+      "prompt_sha256": "ef09f3157ae19ff645e522fbb4931c61f9019903d8196ca2e8d367fc71d10aa0",
+      "batch_drugs": [
+        "sitagliptin",
+        "resmetirom",
+        "perphenazine",
+        "captopril",
+        "omeprazole",
+        "mesna"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "perphenazine",
+      "text": "+TMSB10 -SFTPD +FN1 -MT-CYB +FTH1 -CXCL2 +PGK1 -PON3 +VEGFA -ARHGAP20 +PKM -MMD +TALDO1 -DHRS7B +SOX4 -MID1IP1 +PLEC -KLRC4-KLRK1 +RPL36 -SEMA4A +PHLDA1 -TMEM231 +HMGA1 -ZNF576 +PPP1CA -COQ9 +MIF -ABITRAM +DCBLD2 -DYRK3 +FTL -ZNF346 +RPL17 -SPX +CANX -UNC13A +SLC39A14 -TMEM231 +TYK2 -TRIM54",
+      "ended": false,
+      "seed": 171043,
+      "prompt_sha256": "79546c63ffc330d9bb24ba87e9d409d2be23f18e5242a8a656747b96dc860a30",
+      "batch_drugs": [
+        "sitagliptin",
+        "resmetirom",
+        "perphenazine",
+        "captopril",
+        "omeprazole",
+        "mesna"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "captopril",
+      "text": "+FTH1 -CXCL2 +GAPDH -SDC4 +TMSB10 -ALCAM +CLDN3 -ADGRA3 +PGK1 -H1-4 +CSTB -KLRC4-KLRK1 +PKM -DNAJB12 +ACTG1 -MMD +SMIM26 -DYRK3 +MIF -GTF2F1 +HMGA1 -TMEM231 +RPS15A -SEMA4A +RPL36A -KLRC4-KLRK1 +ATP5MC2 -LIF +UBA52 -KIAA0753 +RPL37 -TFPT +RPL36 -LIN7C +RPS21 -RNF20 +COX7C -ANKRD50 +RPL31 -ARHGDIA",
+      "ended": false,
+      "seed": 171043,
+      "prompt_sha256": "5751cb1ad3907681f81917862e36130151ceb26ba2f36cd317cbd370e196c34d",
+      "batch_drugs": [
+        "sitagliptin",
+        "resmetirom",
+        "perphenazine",
+        "captopril",
+        "omeprazole",
+        "mesna"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "omeprazole",
+      "text": "+CACNG2 -MT2A +FN1 -FOSB +TMSB10 -SRSF7 +PEG3 -JUNB +ACTB -EZR +FTH1 -RRAD +ACTG1 -CSNK1A1 +KRT18 -PTP4A1 +RCAN3 -PRRC2C +PLEC -SF3B1 +SQSTM1 -CRIM1 +PHLDA1 -MBNL1 +COL1A1 -ETNK1 +EEF1A2 -AP3S1 +KRT7 -SLC25A36 +KRT19 -MED13 +HMGA1 -DOCK3 +MDK -POU2F1 +PGK1 -TLE4 +MARCKSL1 -PPP2CB",
+      "ended": false,
+      "seed": 171043,
+      "prompt_sha256": "3010862ce7ade260d478e8a251bcf9b17e172fce8d2c5e79166f9a51648c06f7",
+      "batch_drugs": [
+        "sitagliptin",
+        "resmetirom",
+        "perphenazine",
+        "captopril",
+        "omeprazole",
+        "mesna"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "mesna",
+      "text": "+TMSB10 -MT-ND5 +FTH1 -MT-CYB +PLEC -MT-CO3 +BHLHE40 -ARHGAP20 +BEST1 -DHRS7B +CLIP2 -SEMA4A +STARD10 -PIK3R4 +SOX4 -KLRK1 +DVL3 -MT-ND4L +RPS15A -PON3 +S100A1 -TMEM231 +HMGA1 -ZNF346 +VEGFA -ZNF12 +NKAIN1 -ZNF576 +POGLUT1 -FIGN +PHLDA1 -KLRC4 +INF2 -ZNF816 +ISYNA1 -KRIT1 +GPI -TMEM116 +ZMIZ2 -KLRC4-KLRK1",
+      "ended": false,
+      "seed": 171043,
+      "prompt_sha256": "cb348bdd294b0209ed66f858747063e3c9556d992c9697136d16c11c16212544",
+      "batch_drugs": [
+        "sitagliptin",
+        "resmetirom",
+        "perphenazine",
+        "captopril",
+        "omeprazole",
+        "mesna"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

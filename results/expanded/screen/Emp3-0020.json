@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 20,
+    "prompts_sha256": "620a4733babfed3efb9275f28fcbc32e0d19fa8b48f66deb155a087ed308ec14"
+  },
+  "predictions": [
+    {
+      "drug": "metronidazole",
+      "text": "+FN1 -CXCL2 +PLEC -SFTPA2 +COL1A1 -ELF3 +FTH1 -MT-ND5 +ACTB -MT-CYB +EEF1A2 -FOSB +ACTG1 -NFKBIZ +TMSB10 -TFPI +COL6A2 -PMP22 +PYCR1 -PON3 +COL6A1 -MT-ATP6 +ISYNA1 -MT-CO3 +PSAP -DHRS7B +PKM -BHLHE41 +INF2 -SYT9 +NKAIN1 -SEMA4A +DVL3 -MED12L +AHNAK -SURF6 +TCIRG1 -RAP1A +TGFBI -PCDHGA8",
+      "ended": false,
+      "seed": 172020,
+      "prompt_sha256": "ff50592627419dd0107b4a191dbecc3c9e9f23900103f5a19da9e2eb0549881d",
+      "batch_drugs": [
+        "metronidazole",
+        "tucatinib",
+        "paricalcitol",
+        "carbidopa",
+        "chloroxylenol",
+        "eugenol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tucatinib",
+      "text": "+CACNG2 -SFTPD +FN1 -FOSB +COG4 -RTN4 +ENO1 -PPP1R15A +IRAG1 -MT2A +PTCRA -PSAP +TMSB10 -RND3 +PFKFB4 -NKAIN3 +PEG3 -LIF +CSF2RA -JUNB +FTH1 -TOR1AIP2 +GSDMA -SRSF7 +ZMIZ2 -ARHGDIA +RPS25 -DNM1L +SLC4A2 -DNAJC1 +MYH14 -UTP25 +RPS27A -SPRED3 +SCUBE3 -UNC13B +IHO1 -PELO +KLHL36 -CUL3",
+      "ended": false,
+      "seed": 172020,
+      "prompt_sha256": "5a8c214780e3e6d78211c9d43c8ea64ca5343f3b98ed0c02111f0371316afe43",
+      "batch_drugs": [
+        "metronidazole",
+        "tucatinib",
+        "paricalcitol",
+        "carbidopa",
+        "chloroxylenol",
+        "eugenol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "paricalcitol",
+      "text": "+HNRNPH1 -SFTPA2 +RPL36A -SFTPB +RPS3 -MT-ND1 +RPS27A -MT-CO3 +RPLP0 -MT-CO1 +RPS19 -MT-CO2 +RPL37 -AREG +TMSB10 -MT-CYB +RPLP2 -SLC34A2 +RPL13A -ELF3 +NAP1L1 -RNASE1 +RPS17 -MDK +RPL37A -DHFR +RPS12 -MT-ND4L +RPL36 -LY6E +RPL31 -MX2 +EEF1A1 -AMIGO2 +UQCRB -INPPL1 +RPS27 -GRINA +RPL14 -MGLL",
+      "ended": false,
+      "seed": 172020,
+      "prompt_sha256": "d53a7b7b919501efe5ae8b2b5c517bea0aa54e3952532bd98c6067e0577f386a",
+      "batch_drugs": [
+        "metronidazole",
+        "tucatinib",
+        "paricalcitol",
+        "carbidopa",
+        "chloroxylenol",
+        "eugenol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "carbidopa",
+      "text": "+TMSB10 -CXCL2 +PKM -CYP4B1 +SOX4 -SEMA4A +PLEC -ARHGAP20 +PHLDA1 -ALCAM +HMGA1 -DYRK3 +KDELR1 -BHLHE41 +CSNK1D -ZNF576 +VEZF1 -SURF6 +DRAP1 -TMEM231 +LSR -DHRS7B +C15ORF39 -H1-4 +CTSA -SIAH1 +INF2 -ATF4 +SLC4A2 -KLRC4-KLRK1 +PLP2 -MMD +PIAS3 -KLRC4 +CLIP2 -MED12L +ITPA -ZNF576 +BAZ2A -UNC13A",
+      "ended": false,
+      "seed": 172020,
+      "prompt_sha256": "6bf4aba308203a2c09636e1a80067d8b2bef0b6026cf7f3a3897e9bd9e83ffee",
+      "batch_drugs": [
+        "metronidazole",
+        "tucatinib",
+        "paricalcitol",
+        "carbidopa",
+        "chloroxylenol",
+        "eugenol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "chloroxylenol",
+      "text": "+TMSB10 -ZNF576 +PLEC -SEMA4A +PFKFB4 -KLRC4-KLRK1 +PPARD -TMEM231 +PXN -ATF4 +KDELR1 -ZNF268 +CSNK1D -ARHGAP20 +VEZF1 -COMMD2 +MED15 -DHRS7B +GPI -BHLHE41 +C15ORF39 -FZD7 +TCIRG1 -ZNF346 +INF2 -KLRK1 +PKM -UNC13A +PHLDA1 -MED12L +ITPA -ZNF576 +CEP170B -ZNF816 +DVL3 -MRPS14 +LSR -TRIM54 +PLP2 -DESI1",
+      "ended": false,
+      "seed": 172020,
+      "prompt_sha256": "e8bf6e098254d03bb2408fda1ad434628582727f334478c723f9abebbee7601d",
+      "batch_drugs": [
+        "metronidazole",
+        "tucatinib",
+        "paricalcitol",
+        "carbidopa",
+        "chloroxylenol",
+        "eugenol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "eugenol",
+      "text": "+PLEC -NPC2 +EGR1 -CXCL2 +PFKFB4 -MT2A +TMSB10 -TFPI +FN1 -CXCL1 +BHLHE40 -ARHGAP20 +MED15 -ZNF576 +NCOR2 -ATF4 +PKM -DYRK3 +GAS6 -TMEM231 +DVL3 -SEMA4A +LSR -FZD7 +ZMIZ2 -MED12L +C15ORF39 -DYNLL1 +VEGFA -MORN2 +CLIP2 -MAP9 +GPI -SPX +COL6A2 -AIM2 +CTSA -BHLHE41 +CTDSP2 -DHRS7B",
+      "ended": false,
+      "seed": 172020,
+      "prompt_sha256": "23998af5c488b5e405ae61322963ae497c816f13968a64fd36ee2e1dc651b852",
+      "batch_drugs": [
+        "metronidazole",
+        "tucatinib",
+        "paricalcitol",
+        "carbidopa",
+        "chloroxylenol",
+        "eugenol"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

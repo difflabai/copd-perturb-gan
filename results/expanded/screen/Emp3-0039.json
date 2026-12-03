@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 39,
+    "prompts_sha256": "a3c097e5062a48503cb5d22cc52a75dc418f9dde0f1063bc3194f1a7cf553d34"
+  },
+  "predictions": [
+    {
+      "drug": "sirolimus",
+      "text": "+APLP2 -SFTPA1 +KTN1 -SFTPA2 +DSP -SFTPB +TACSTD2 -MT-CO3 +MYH9 -MT-CO1 +ALDOA -MT-ND1 +HNRNPH1 -MT-CO2 +RPL36A -MT-CYB +MYL6 -MT-ND4L +HMGN2 -MT-ATP6 +RPL4 -FOSB +RPS27A -ZFP36 +HNRNPUL2 -MDK +BCAP31 -JUND +GPX4 -NFKBIZ +EHBP1L1 -DHFR +HSPA8 -JUN +RPS3 -IER3 +RPS18 -CXCL1 +ENO1 -KDM5B",
+      "ended": false,
+      "seed": 172039,
+      "prompt_sha256": "29c392d4356004199b86545ee53d0f0f6fe29bf96fded1307f73682e80a67996",
+      "batch_drugs": [
+        "sirolimus",
+        "captopril",
+        "mebendazole",
+        "diphenhydramine hydrochloride",
+        "delgocitinib",
+        "miconazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "captopril",
+      "text": "+TMSB10 -CXCL2 +FTH1 -SDC4 +HMGA1 -NFKBIZ +PKM -ALCAM +SMIM26 -APLP2 +PFN1 -CXCL1 +CLDN3 -PPP1R15A +ATP5MC2 -EIF4A2 +MIF -SRSF7 +RPL35A -H1-2 +RPS15A -DNAJB12 +RPS27A -KLRC4-KLRK1 +RPL31 -H1-10 +RPS25 -ADGRA3 +RPL36A -UNC13B +NKAIN1 -H1-4 +RPS21 -MORN2 +RPL37 -DYRK3 +RPLP0 -TMEM231 +RPL36 -MMD",
+      "ended": false,
+      "seed": 172039,
+      "prompt_sha256": "fd1f99e4e452a6cac1941bf953c441e019d928989ec74a676c6dddeecc03bc49",
+      "batch_drugs": [
+        "sirolimus",
+        "captopril",
+        "mebendazole",
+        "diphenhydramine hydrochloride",
+        "delgocitinib",
+        "miconazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "mebendazole",
+      "text": "+FN1 -ATF4 +TMSB10 -FZD7 +PLEC -MT2A +SLC2A1 -AGO3 +GPI -DHRS7B +DUSP5 -ARHGAP20 +PGK1 -ZNF576 +BHLHE40 -TMEM231 +HLA-B -SPX +HLA-C -BHLHE41 +MED15 -MED12L +RAPGEF1 -CDKN2AIPNL +PXN -PIP4P1 +PKM -COQ9 +HLA-A -MORN2 +DVL3 -AIM2 +ITGA5 -SEMA4A +AHNAK -NDUFB3 +PRRC2A -LINS1 +PHLDA1 -MRPS14",
+      "ended": false,
+      "seed": 172039,
+      "prompt_sha256": "b9a5e48fca80864751a43f423f7690348bfaf214555fb614c866b78a50f8ae6c",
+      "batch_drugs": [
+        "sirolimus",
+        "captopril",
+        "mebendazole",
+        "diphenhydramine hydrochloride",
+        "delgocitinib",
+        "miconazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "diphenhydramine hydrochloride",
+      "text": "+TMSB10 -CXCL2 +PLEC -CYP4B1 +PKM -SEMA4A +TIMP1 -ARHGAP20 +FTH1 -SENP3 +VEGFA -DHRS7B +CLIP2 -DYRK3 +PGK1 -ABITRAM +P4HA1 -KLRC4-KLRK1 +HMGA1 -BHLHE41 +PPARD -TMEM231 +LSR -MID1IP1 +EMP3 -MED12L +CIB1 -ZNF576 +SEMA3B -CCNT1 +PXN -KBTBD6 +PHLDA1 -KLRK1 +C15ORF39 -MMD +GPI -PLEKHM3 +LENG8 -ELMOD1",
+      "ended": false,
+      "seed": 172039,
+      "prompt_sha256": "518df1a91c9c9c7671ff6178a8a1ef8ce9ffbc5555e6a9b886340e19e9c62df3",
+      "batch_drugs": [
+        "sirolimus",
+        "captopril",
+        "mebendazole",
+        "diphenhydramine hydrochloride",
+        "delgocitinib",
+        "miconazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "delgocitinib",
+      "text": "+FTH1 -MT2A +TMSB10 -EPS8 +PLEC -RASAL2 +RPL17 -TMEM163 +HLA-B -PTP4A1 +PHLDA1 -KLRC4-KLRK1 +TMEM63A -MMD +DDX42 -KLRK1 +RPS15A -DOCK3 +PGK1 -CTTNBP2NL +RPS27A -HAPLN3 +RPLP2 -MED12L +UBC -TMEM231 +UBE2L3 -UNC13A +RPL36 -GBF1 +GSDMD -ZNF704 +TMSB4X -NUAK1 +HLA-A -MTMR2 +HLA-C -RAB8B +RPL13A -MORN2",
+      "ended": false,
+      "seed": 172039,
+      "prompt_sha256": "f71fc7af4003beaa111f4c15a0c0e1796bbeaaacef68dceae71d26911c193d15",
+      "batch_drugs": [
+        "sirolimus",
+        "captopril",
+        "mebendazole",
+        "diphenhydramine hydrochloride",
+        "delgocitinib",
+        "miconazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "miconazole",
+      "text": "+PLEC -NPC2 +INF2 -CXCL2 +TCIRG1 -FTL +CRTC2 -ZNF576 +C15ORF39 -UBB +VEZF1 -ATF4 +BAZ2A -SEMA4A +TRAF3 -ARHGAP20 +ITPR3 -KRIT1 +SLC4A2 -MT2A +NCOR2 -DHRS7B +CEP170B -ZNF576 +EPB41L4B -CDKN2AIPNL +TPRA1 -PIP4P1 +DPH2 -COMMD2 +BCL9L -MRPS14 +DVL3 -ARHGDIA +TMEM127 -TMEM231 +SMYD2 -KLRC4 +ELP2 -AVIL",
+      "ended": false,
+      "seed": 172039,
+      "prompt_sha256": "78e3ce9950f9470e17daa9e25983cb348c21e3f6acae252b06ba42753d543356",
+      "batch_drugs": [
+        "sirolimus",
+        "captopril",
+        "mebendazole",
+        "diphenhydramine hydrochloride",
+        "delgocitinib",
+        "miconazole"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

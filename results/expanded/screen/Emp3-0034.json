@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 34,
+    "prompts_sha256": "a13b83e73fb5bf0ab803ac61a8f24177ca29f7aca38e7423e1f233bfc17f597c"
+  },
+  "predictions": [
+    {
+      "drug": "octisalate",
+      "text": "+TMSB10 -MT-CYB +PLEC -MT-ND5 +FTH1 -CXCL2 +PKM -MT2A +PHLDA1 -MT-CO1 +VEGFA -TFPI +PGK1 -CXCL1 +TIMP1 -PON3 +CLIP2 -ZNF704 +SOX4 -MT-ND1 +HLA-B -SENP3 +SLC4A2 -MTMR2 +HPCAL4 -NRBF2 +PPARD -FIGN +GPI -UNC13A +VEZF1 -KLRC4-KLRK1 +ZFYVE1 -TMEM231 +MEST -ZNF576 +STARD10 -COQ9 +ATN1 -SLC35B4",
+      "ended": false,
+      "seed": 172034,
+      "prompt_sha256": "6376f4a7a2eea81f6d784e4c2eb129cf7251b263c1f354e6efb5a5222be21752",
+      "batch_drugs": [
+        "octisalate",
+        "acarbose",
+        "lamivudine",
+        "nilotinib",
+        "zuranolone",
+        "gefitinib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "acarbose",
+      "text": "+TMSB10 -SFTPA2 +PLEC -SFTPA1 +FTH1 -MT2A +GPI -NFKBIZ +EPS8L2 -FOSB +ACTB -TFPI +ACTG1 -RTN4 +IGDCC4 -EPS8 +FN1 -MIDN +KRT18 -CRIM1 +EPS8L1 -MMD +ARPC1B -LIF +CGN -RYBP +NFATC4 -RND3 +MYH14 -MTMR2 +TMEM130 -ARHGDIA +RASA4 -DYRK3 +RPS15A -NKAIN3 +ISYNA1 -TLE4 +IL27RA -ZNF365",
+      "ended": false,
+      "seed": 172034,
+      "prompt_sha256": "a15c3553f3e2fbb516f097f7290116a7e78301d240097a130859f3996d3cdac7",
+      "batch_drugs": [
+        "octisalate",
+        "acarbose",
+        "lamivudine",
+        "nilotinib",
+        "zuranolone",
+        "gefitinib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "lamivudine",
+      "text": "+TMSB10 -CXCL2 +FTH1 -CYP4B1 +PLEC -GUCY1A2 +FTL -TMEM231 +CLIP2 -ZNF576 +HMGA1 -SEMA4A +SOX4 -BHLHE41 +PHLDA1 -MED12L +CTSD -KLRC4-KLRK1 +HLA-B -DYRK3 +SEMA3B -ARRDC4 +CSTB -ZNF704 +ACTG1 -ZNF12 +CTSA -MORN2 +KDELR1 -MT2A +PKM -SPX +HLA-A -UNC13A +INF2 -TMEM231 +HPCAL4 -AIM2 +TLR9 -MTMR2",
+      "ended": false,
+      "seed": 172034,
+      "prompt_sha256": "697001a574938f4c5a2acb6830f1e65f05a7a037f3d422de5a48db8e689f2f31",
+      "batch_drugs": [
+        "octisalate",
+        "acarbose",
+        "lamivudine",
+        "nilotinib",
+        "zuranolone",
+        "gefitinib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "nilotinib",
+      "text": "+TMSB10 -SFTPD +FTH1 -MT2A +ACTB -RRAD +ACTG1 -EPS8 +SOX4 -MT-ND5 +PLEC -FOSB +KRT7 -RTN4 +FN1 -MED13 +EDIL3 -SECISBP2L +KDELR1 -CRIM1 +TUBB -FAM107B +RFX1 -DNM1L +HLA-B -SRSF7 +CGN -PPFIBP1 +TMSB4X -KPNA4 +TGFBI -SUCO +TPM4 -TFPI +C15ORF39 -SCML1 +RPS25 -PRRC2C +RPL31 -DUSP14",
+      "ended": false,
+      "seed": 172034,
+      "prompt_sha256": "2f24b5930f292eccbd8eb71ef36cca7ee263f69cc5368967be0aaa4112e12ddc",
+      "batch_drugs": [
+        "octisalate",
+        "acarbose",
+        "lamivudine",
+        "nilotinib",
+        "zuranolone",
+        "gefitinib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "zuranolone",
+      "text": "+TMSB10 -STEAP4 +FTH1 -ZNF576 +SOX4 -CTTNBP2NL +PKM -DHRS7B +PHLDA1 -MMD +PLEC -ARHGAP20 +HMGA1 -KLRC4-KLRK1 +VEGFA -SEMA4A +EGR1 -TMEM231 +PRRC2A -UNC13A +TCIRG1 -PON3 +PLP2 -PTER +HLA-B -KLRC4 +GPI -SURF6 +HPCAL4 -COMMD2 +ISYNA1 -BHLHE41 +CLIP2 -COL24A1 +MIDEAS -MRPS14 +PLBD2 -SIAH1 +RIPOR1 -MED12L",
+      "ended": false,
+      "seed": 172034,
+      "prompt_sha256": "2c41a357cfb52ce46bc43c559090d1d1c9b34622070bf24d2c95b4ffc5cacafb",
+      "batch_drugs": [
+        "octisalate",
+        "acarbose",
+        "lamivudine",
+        "nilotinib",
+        "zuranolone",
+        "gefitinib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "gefitinib",
+      "text": "+TMSB10 -CXCL2 +CSF2RA -MT-ND5 +FN1 -TFPI +FTH1 -MT2A +MDK -CXCL1 +PLEC -MT-CYB +PYCR1 -ASPH +RCAN3 -RRAD +PKM -FOSB +TMSB4X -PRRC2C +MYL6 -EPS8 +TGFBI -EZR +ACTG1 -SECISBP2L +RPL35A -SRSF7 +RAN -LIF +NES -NFKB1 +RPL36 -ARHGEF12 +ARPC3 -SRRM2 +RPS27A -DOCK3 +RPL27 -RASAL2",
+      "ended": false,
+      "seed": 172034,
+      "prompt_sha256": "b8f8603c757f77baf68f944e4bee5ef4759fcdaee6dfc4f8986cbfaf139216f3",
+      "batch_drugs": [
+        "octisalate",
+        "acarbose",
+        "lamivudine",
+        "nilotinib",
+        "zuranolone",
+        "gefitinib"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

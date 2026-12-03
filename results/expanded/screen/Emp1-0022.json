@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 22,
+    "prompts_sha256": "51706b92c760143db151c6eac500b18da0cb91285dd241c94ac31c33af8866d3"
+  },
+  "predictions": [
+    {
+      "drug": "resmetirom",
+      "text": "+TMSB10 -MT2A +FN1 -TFPI +PLEC -FOSB +FTH1 -PPP1R15A +EEF1A2 -JUN +TMEM130 -RND3 +SFTPA2 -SYT9 +RPS15A -SEMA4A +PRR36 -SURF6 +RPL35A -CCDC88A +RPS17 -SRSF7 +RPL31 -DPP9 +LSR -BHLHE41 +RPS25 -BDP1 +RPS27A -ZNF576 +RPLP2 -GUCY1A2 +RPL18A -MMD +SOX4 -KLRC4-KLRK1 +RPL28 -HAS2 +C15ORF39 -SPRED3",
+      "ended": false,
+      "seed": 170022,
+      "prompt_sha256": "ed2c5bff4ea5ed40a1999dad55b6b45beddc653fcf61ca411f3bfe7aa4077e80",
+      "batch_drugs": [
+        "resmetirom",
+        "decitabine",
+        "levodopa",
+        "cephalexin",
+        "miconazole",
+        "sitagliptin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "decitabine",
+      "text": "+TMSB10 -MT2A +PLEC -FOSB +FN1 -RND3 +FTH1 -SYT9 +KRT18 -PON3 +CSF2RA -NKAIN3 +ISYNA1 -CXCL2 +PRR36 -ZNF880 +OCIAD2 -RO60 +STARD10 -KLRK1 +TALDO1 -RYBP +LITAF -LIF +RPS17 -GUCY1A2 +PSMA4 -PHF6 +RPS15A -MAP9 +TMC4 -HAS2 +EPS8L2 -EML6 +NFATC4 -TMEM116 +DVL3 -ZNF576 +RIPOR2 -SPRED3",
+      "ended": false,
+      "seed": 170022,
+      "prompt_sha256": "7bf63cc5bb4b30ed54aca7a3afb12055ab06f59e2776528772cdef2882532e94",
+      "batch_drugs": [
+        "resmetirom",
+        "decitabine",
+        "levodopa",
+        "cephalexin",
+        "miconazole",
+        "sitagliptin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "levodopa",
+      "text": "+TMSB10 -MT-ND5 +EGR1 -MT-CYB +PKM -MT-CO3 +GPI -MT-ND4 +PLEC -MT2A +PFKFB4 -ARHGAP20 +INF2 -ZNF576 +MED15 -DHRS7B +EEF2 -UNC13A +C15ORF39 -SEMA4A +PRR36 -TMEM231 +GATAD2B -KLRC4-KLRK1 +LSR -KLRK1 +HPCAL4 -MT-ND4L +SLC4A2 -ZNF12 +VEZF1 -KLRC4 +HPCAL4 -MED12L +PXN -TMEM116 +SOX13 -ZNF576 +SF3B4 -MRPS14",
+      "ended": false,
+      "seed": 170022,
+      "prompt_sha256": "d23e779165612392e0d9a7824294eeaff4bcc4030303df372a355b7f537e684c",
+      "batch_drugs": [
+        "resmetirom",
+        "decitabine",
+        "levodopa",
+        "cephalexin",
+        "miconazole",
+        "sitagliptin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cephalexin",
+      "text": "+FN1 -MT2A +TMSB10 -ELF3 +PLEC -ALCAM +HLA-B -YBX3 +PRRC2A -JUNB +C15ORF39 -ATF4 +ISYNA1 -ZNF576 +CEP170B -MMD +RPS15A -MED12L +CORO7 -SEMA4A +C17ORF100 -CTTNBP2NL +HPCAL4 -TMEM231 +GSK3A -DYNLL1 +NKAIN1 -SURF6 +RETREG3 -BHLHE41 +PRR36 -SYT9 +CLIP3 -ARHGAP20 +PKD1 -ZNF576 +PLEKHO1 -UNC13A +SOX13 -CDKN2AIPNL",
+      "ended": false,
+      "seed": 170022,
+      "prompt_sha256": "12df6964cc2d8ec15a075282165b6348244042215807e69d55b894a052105caa",
+      "batch_drugs": [
+        "resmetirom",
+        "decitabine",
+        "levodopa",
+        "cephalexin",
+        "miconazole",
+        "sitagliptin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "miconazole",
+      "text": "+PLEC -MT2A +BAZ2A -MT-CYB +NSD2 -MT-CO3 +NCOR2 -NPC2 +ZFYVE1 -UBB +SMYD2 -ARHGAP20 +VEZF1 -ATF4 +GPI -ZNF576 +GAK -SEMA4A +SMYD2 -DHRS7B +ST6GALNAC5 -KRIT1 +TRAF3 -CDKN2AIPNL +CHTOP -COMMD2 +AGRN -SPX +PXN -BHLHE41 +CTDSP2 -PIP4P1 +MGRN1 -ZNF576 +MED15 -KLRC4 +CEP170B -TMEM116 +PRR36 -COL24A1",
+      "ended": false,
+      "seed": 170022,
+      "prompt_sha256": "6a4b8f8515c8197b5fbfcd0afb2156d69c69de7c7e2153ddb6bd52a7ba58564e",
+      "batch_drugs": [
+        "resmetirom",
+        "decitabine",
+        "levodopa",
+        "cephalexin",
+        "miconazole",
+        "sitagliptin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "sitagliptin",
+      "text": "+TMSB10 -MT2A +RCAN3 -EPS8 +S100A1 -RRAD +PLEC -PTP4A1 +SOX4 -JUNB +PFKFB4 -PRRC2C +RPL17 -ETNK1 +RASA4 -ATF4 +CSF2RA -RND3 +ST3GAL5 -SCML1 +CLIP2 -ZNF704 +PHLDA1 -ZNF576 +C15ORF39 -AGO3 +TMEM63A -NKAIN3 +SMYD2 -PON3 +PRR36 -MMD +STARD10 -ARHGAP20 +CGN -CCDC88A +INF2 -CETN2 +MST1R -TMEM231",
+      "ended": false,
+      "seed": 170022,
+      "prompt_sha256": "5927dc887a6622bf50ee7b461188b8e9aba724d4efe79566b701e47107b3efa7",
+      "batch_drugs": [
+        "resmetirom",
+        "decitabine",
+        "levodopa",
+        "cephalexin",
+        "miconazole",
+        "sitagliptin"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

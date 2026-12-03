@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 49,
+    "prompts_sha256": "d7acaa8704bcc5676c84ae5c1a7e4f6b5e00372c5ddf616ebb72d4f9f79f3b2d"
+  },
+  "predictions": [
+    {
+      "drug": "cefprozil",
+      "text": "+FN1 -MT2A +TMSB10 -ELF3 +PLEC -JUN +PFKFB4 -CYP4B1 +C15ORF39 -SYT9 +FTH1 -SEMA4A +RNF187 -ALCAM +LAMA5 -ZNF576 +MED15 -ZNF12 +PKM -DYNLL1 +TGFBI -TMEM231 +KDELR1 -SURF6 +RPL36A -SPRED3 +ITPA -CDKN2AIPNL +RPS15A -ABITRAM +DVL3 -BHLHE41 +PRR36 -DYRK3 +NKAIN1 -CCNT1 +PHLDA1 -UNC13A +TCIRG1 -CCDC88A",
+      "ended": false,
+      "seed": 170049,
+      "prompt_sha256": "d88e83a3d42e5fef12e55fd4c3bc3a7cc13f16868013bd69784a00c08b3fff4d",
+      "batch_drugs": [
+        "cefprozil",
+        "silodosin",
+        "nimodipine",
+        "cefadroxil",
+        "tofacitinib",
+        "nateglinide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "silodosin",
+      "text": "+TMSB10 -CXCL2 +PKM -CYP4B1 +PFKFB4 -P2RY1 +HMGA1 -BHLHE41 +PLEC -DHRS7B +PXN -ZNF576 +C15ORF39 -DYRK3 +PHLDA1 -SEMA4A +CTDSP2 -NKAIN3 +KDELR1 -ITGBL1 +BAZ2A -GUCY1A2 +GPI -TMEM231 +SOX4 -MMD +MEF2D -AGO3 +BCL9L -KLRC4-KLRK1 +CSNK1D -DHRS7B +PPARD -FZD7 +SEMA3B -SURF6 +CEP170B -COMMD2 +SLC4A2 -MRPS14",
+      "ended": false,
+      "seed": 170049,
+      "prompt_sha256": "cac8c217af91b9798a68694ed9ae1fe8e6d8bfecb75c53cdef20c8b8f1a012bc",
+      "batch_drugs": [
+        "cefprozil",
+        "silodosin",
+        "nimodipine",
+        "cefadroxil",
+        "tofacitinib",
+        "nateglinide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "nimodipine",
+      "text": "+FN1 -MT2A +TMSB10 -CXCL2 +PLEC -MT-CYB +PKM -MT-ND5 +PHLDA1 -CYB5A +PGK1 -MT-CO3 +HLA-B -MT-ND1 +SOX4 -RTN4 +EEF1A2 -SPX +SLC2A1 -BHLHE41 +DRAP1 -SEMA4A +ISYNA1 -ARHGAP20 +STARD10 -ZNF576 +INF2 -DYRK3 +GPI -TMEM231 +SLC4A2 -DHRS7B +CLIP2 -KLRC4-KLRK1 +TCIRG1 -UNC13A +MDH2 -MAP9 +LTBP3 -KLRK1",
+      "ended": false,
+      "seed": 170049,
+      "prompt_sha256": "3dae8587800d7a48d84eafd64ecf26c84beac5378afd5bc292a9f270516b667d",
+      "batch_drugs": [
+        "cefprozil",
+        "silodosin",
+        "nimodipine",
+        "cefadroxil",
+        "tofacitinib",
+        "nateglinide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cefadroxil",
+      "text": "+PFKFB4 -ELF3 +FN1 -ASPH +PLEC -JUNB +C15ORF39 -MT2A +TMSB10 -SYT9 +GPI -PRRC2C +KDELR1 -ALCAM +ISYNA1 -SEMA4A +VEZF1 -HMGCS1 +PLIN3 -ZNF576 +ZFAND2B -SPOCK1 +ORM1 -CTTNBP2NL +NKAIN1 -TFPI +SMYD2 -MTMR2 +PABPC1 -RND3 +HPCAL4 -TLE4 +GMIP -DYRK3 +PKD1 -UTP25 +ITPA -PHF6 +CLIP3 -SENP3",
+      "ended": false,
+      "seed": 170049,
+      "prompt_sha256": "5be732bb60b0eb3f2c86c0b88eebff4157bd2f1d73c85716aa01e2009076eb39",
+      "batch_drugs": [
+        "cefprozil",
+        "silodosin",
+        "nimodipine",
+        "cefadroxil",
+        "tofacitinib",
+        "nateglinide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tofacitinib",
+      "text": "+TMSB10 -MT2A +RCAN3 -FOSB +PLEC -EZR +CSF2RA -PPP1R15A +FTH1 -TOP1 +HLA-B -SRSF7 +INF2 -PRRC2C +ZMIZ2 -CRIM1 +DDR1 -MT-ND5 +FN1 -SYT9 +MARCKSL1 -SLIT2 +AFAP1 -TLE4 +SOX4 -H1-10 +SFT2D2 -MAP4K3 +ISYNA1 -ZNF704 +RPLP2 -PTP4A1 +POGLUT1 -LIF +NKAIN1 -DNM1L +VWA5B2 -KPNA4 +PRR36 -NKAIN3",
+      "ended": false,
+      "seed": 170049,
+      "prompt_sha256": "67abfddae1e014a602ffb7396490ab8adcc10257d782170c53d27398dba99a24",
+      "batch_drugs": [
+        "cefprozil",
+        "silodosin",
+        "nimodipine",
+        "cefadroxil",
+        "tofacitinib",
+        "nateglinide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "nateglinide",
+      "text": "+TMSB10 -MT2A +FN1 -RND3 +PLEC -SEMA4A +GSDMA -GUCY1A2 +PRR36 -SDC4 +C15ORF39 -AIM2 +DPH2 -KLRK1 +ISYNA1 -ZNF576 +GMIP -PTER +PIAS3 -MORN2 +TCIRG1 -TMEM231 +RPS15A -ARHGAP20 +LAMA5 -KLRC4-KLRK1 +RNF187 -SPX +HPCAL4 -MED12L +NKAIN1 -UNC13A +SPDEF -MMD +VCF2 -LINS1 +HFM1 -ZNF365 +CRTC1 -FZD7",
+      "ended": false,
+      "seed": 170049,
+      "prompt_sha256": "2b9d405e06156332647b7785662288d7a3962b4af68a3585c9ad16e9b021293e",
+      "batch_drugs": [
+        "cefprozil",
+        "silodosin",
+        "nimodipine",
+        "cefadroxil",
+        "tofacitinib",
+        "nateglinide"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

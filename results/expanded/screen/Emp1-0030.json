@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 30,
+    "prompts_sha256": "89def35e0b21babd69fd7cc1cfb33a32ae32a3d1546a169cf65c8ad2e37618b3"
+  },
+  "predictions": [
+    {
+      "drug": "donepezil hydrochloride",
+      "text": "+PLEC -MT2A +FN1 -CXCL2 +TMSB10 -TFPI +ACTB -MT-CYB +FTH1 -PTP4A1 +C15ORF39 -FOSB +CTSD -MED13 +ISYNA1 -DHRS7B +CGN -C1D +HLA-B -AHCYL1 +SFTPA2 -MED12L +CDH3 -ZNF576 +GPI -LIF +EEF1A2 -PCDHGA8 +PHLDA1 -TMEM231 +TGFBI -PRRC2C +HLA-C -SRSF10 +AGRN -SYT9 +SOX4 -BHLHE41 +PRR36 -SRSF7",
+      "ended": false,
+      "seed": 170030,
+      "prompt_sha256": "6ba6bb185c3020608411cd47273e1736af0c4e16aba9981d30b635199e0db857",
+      "batch_drugs": [
+        "donepezil hydrochloride",
+        "glimepiride",
+        "oxytocin",
+        "carbidopa",
+        "belinostat",
+        "ritonavir"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "glimepiride",
+      "text": "+TMSB10 -MT2A +PLEC -CXCL2 +HLA-B -FTL +LPP -JUNB +FN1 -FOSB +ZMIZ2 -KLF6 +CLSTN1 -RPS24 +RRP1 -NPC2 +CEP170B -ATF4 +PYGB -RPL24 +LEMD1 -IFI27 +EWSR1 -TPT1 +HLA-C -RPS29 +NUDCD3 -TXNDC17 +ZNF471 -RPL18 +EPS8L1 -RPL15 +KIFC3 -DSTN +MINK1 -PNRC1 +C1ORF226 -PEBP1 +SNAP47 -PCBP1",
+      "ended": false,
+      "seed": 170030,
+      "prompt_sha256": "e0f3fd6b0319444b2a8abd6fc14fb1166dfd2b0a3d590d3ac1c1f6f730a4e51a",
+      "batch_drugs": [
+        "donepezil hydrochloride",
+        "glimepiride",
+        "oxytocin",
+        "carbidopa",
+        "belinostat",
+        "ritonavir"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "oxytocin",
+      "text": "+TMSB10 -MT-ND4 +PKM -MT-ND1 +ENO1 -MT-CYB +PGK1 -MT-ND5 +PLEC -MT-CO3 +PFKFB4 -NPC2 +AHNAK -CD55 +VEGFA -FOSB +HMGA1 -ARHGAP20 +INF2 -IL6 +SLC2A1 -MT-ND4L +CLCF1 -MT-ND2 +KDELR1 -KRIT1 +PPP1CA -MT-CO1 +ITGA3 -ATF4 +SLC4A2 -MT-ATP6 +PLP2 -ATF3 +C15ORF39 -DHRS7B +INPPL1 -SIAH1 +DRAP1 -PIP4P1",
+      "ended": false,
+      "seed": 170030,
+      "prompt_sha256": "bca744ae70f906925fe583c03cd193d7068ec8c98fb3a0fef24ff6155d1279c1",
+      "batch_drugs": [
+        "donepezil hydrochloride",
+        "glimepiride",
+        "oxytocin",
+        "carbidopa",
+        "belinostat",
+        "ritonavir"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "carbidopa",
+      "text": "+TMSB10 -SFTPA2 +PFKFB4 -MT2A +FTH1 -CXCL2 +C15ORF39 -PPP1R15A +PKM -C4BPA +HMGA1 -ALCAM +PLP2 -SEMA4A +PHLDA1 -DHRS7B +SOX4 -DHRS7B +GPI -PTER +CSNK1D -DYRK3 +PRR36 -MAP9 +LSR -ARHGAP20 +NKAIN1 -ZNF576 +GSDMA -UNC13A +RASA4 -TRIM54 +TCIRG1 -DPM2 +LTBP3 -MMD +CLIP2 -KLRC4 +TPRA1 -ABITRAM",
+      "ended": false,
+      "seed": 170030,
+      "prompt_sha256": "3b1dfadc31a3f437d88c0f01737cd27bd5d78e293f639778ce5f0efa56adf366",
+      "batch_drugs": [
+        "donepezil hydrochloride",
+        "glimepiride",
+        "oxytocin",
+        "carbidopa",
+        "belinostat",
+        "ritonavir"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "belinostat",
+      "text": "+TMSB10 -CXCL2 +PLEC -JUN +PKM -MT-CYB +PFKFB4 -MT-ND5 +HLA-B -SLC34A2 +FTH1 -MT-ND4 +TCIRG1 -KLF6 +ZMIZ2 -FOSB +PGK1 -LMO7 +C15ORF39 -ERRFI1 +PRR36 -TM4SF1 +PLIN3 -ANXA1 +KDELR1 -RRAD +LTBP3 -TFPI +CTSA -ALCAM +PRKCZ -SEMA4A +GPI -MT-CO2 +PPARD -CRIM1 +CEP170B -PON3 +PHLDA1 -DNAJA1",
+      "ended": false,
+      "seed": 170030,
+      "prompt_sha256": "64d6a895ea599db02516f0b4f0185282c15314d64446d2e792bf019634be2629",
+      "batch_drugs": [
+        "donepezil hydrochloride",
+        "glimepiride",
+        "oxytocin",
+        "carbidopa",
+        "belinostat",
+        "ritonavir"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ritonavir",
+      "text": "+TMSB10 -MT2A +ACTB -MT-CYB +FN1 -FOSB +ACTG1 -PMP22 +PLEC -RND3 +TPM4 -SURF6 +PRR36 -UTP25 +PYGB -SYT9 +PXN -SPRED3 +LSR -MMD +C15ORF39 -ZNF576 +RASA4 -SENP3 +SDHAF4 -DHRS7B +GSDMA -KCMF1 +PFKFB4 -ZNF365 +DPH2 -SPX +NKAIN1 -TFPI +TCIRG1 -PLEKHF2 +KDELR1 -HAS2 +CORO7 -BHLHE41",
+      "ended": false,
+      "seed": 170030,
+      "prompt_sha256": "26423a1c05abd7b1d55d7b59cb1c040732889d52bdb84e4974c31964a24bc154",
+      "batch_drugs": [
+        "donepezil hydrochloride",
+        "glimepiride",
+        "oxytocin",
+        "carbidopa",
+        "belinostat",
+        "ritonavir"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

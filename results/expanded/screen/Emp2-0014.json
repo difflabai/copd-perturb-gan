@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 14,
+    "prompts_sha256": "0009444b44cbbc343adf12f6ce89cf7efc757e0fb0fc13da662145d94f02ae77"
+  },
+  "predictions": [
+    {
+      "drug": "bisacodyl",
+      "text": "+TMSB10 -SEMA4A +PLEC -ZNF576 +PKM -MED12L +PHLDA1 -TMEM231 +HMGA1 -BHLHE41 +INF2 -SURF6 +BCL9L -SPX +KDELR1 -TMEM231 +LSR -KLRC4-KLRK1 +SPDEF -UNC13A +DPH2 -ZNF576 +C15ORF39 -DHRS7B +GPI -ZNF570 +VEZF1 -PCDHGA8 +PXN -KBTBD6 +RNF187 -FZD7 +MED15 -ZNF704 +TCIRG1 -COMMD2 +ISYNA1 -KLRK1 +ZFYVE1 -ATF4",
+      "ended": false,
+      "seed": 171014,
+      "prompt_sha256": "9f7a1c453ef945ac88d71c57577db662202c4097730096940e11d6bee3eea37f",
+      "batch_drugs": [
+        "bisacodyl",
+        "romidepsin",
+        "rufinamide",
+        "cephalexin",
+        "felodipine",
+        "letrozole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "romidepsin",
+      "text": "+PLEC -FOSB +VEGFA -ALCAM +UPP1 -ANKRD50 +BHLHE40 -DYRK3 +HNRNPH1 -ARHGAP20 +PLAU -ATF4 +PKM -SEMA4A +PHLDA1 -BHLHE41 +PSAP -NKAIN3 +TMSB10 -SRSF10 +MYH9 -PLSCR4 +LENG8 -HDX +MIDEAS -TMEM231 +NCOR2 -GUCY1A2 +PXN -SPX +ZMIZ1 -MRPS14 +INF2 -FZD7 +BCL9L -ZNF576 +JADE2 -AIM2 +MED15 -DHRS7B",
+      "ended": false,
+      "seed": 171014,
+      "prompt_sha256": "da55e8c45fd88b49b237aaf5e2fd772d352e69043e7844db831f52d34c97ae3b",
+      "batch_drugs": [
+        "bisacodyl",
+        "romidepsin",
+        "rufinamide",
+        "cephalexin",
+        "felodipine",
+        "letrozole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "rufinamide",
+      "text": "+PLEC -MT2A +PFKFB4 -MT-ND5 +FN1 -MT-CYB +TMSB10 -MT-ND1 +FTH1 -FOSB +EEF1A2 -CYB5A +GPI -CXCL2 +SLC4A2 -ALCAM +BCL9L -SEMA4A +INF2 -TMEM231 +C15ORF39 -PON3 +VEZF1 -MTMR2 +CTSD -KLRK1 +PRR36 -KLRC4-KLRK1 +HPCAL4 -SURF6 +ISYNA1 -ZNF268 +SELENON -MMD +TCIRG1 -ARHGAP20 +ZMIZ2 -MED12L +ITPA -PHF6",
+      "ended": false,
+      "seed": 171014,
+      "prompt_sha256": "c155a15857d45f821d3addb3e47272d5f22a9ae987e523dd7e47c4c04e25b1e2",
+      "batch_drugs": [
+        "bisacodyl",
+        "romidepsin",
+        "rufinamide",
+        "cephalexin",
+        "felodipine",
+        "letrozole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cephalexin",
+      "text": "+FN1 -MT2A +PLEC -FOSB +TMSB10 -YBX3 +PFKFB4 -TOP1 +GSDMA -MT-ND5 +FTH1 -ASPH +ACTG1 -PPP1R15A +C15ORF39 -JUNB +INF2 -EZR +MARCKSL1 -PRRC2C +CBX3 -RND3 +KDELR1 -ETNK1 +CEP170B -SPRED3 +PRR36 -AHCYL1 +PRR36 -SYT9 +NKAIN1 -SEMA4A +SOX4 -MMD +BCL9L -SRSF7 +TGFBI -SURF6 +RASA4 -ATF4",
+      "ended": false,
+      "seed": 171014,
+      "prompt_sha256": "2c9cc3204f0d7f66ff9c7304eef72b51cb02913e868c03e26b7909dc943e1463",
+      "batch_drugs": [
+        "bisacodyl",
+        "romidepsin",
+        "rufinamide",
+        "cephalexin",
+        "felodipine",
+        "letrozole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "felodipine",
+      "text": "+IGF2 -FOSB +TMSB10 -MT-CYB +FTH1 -ARHGAP20 +HMGA1 -SEMA4A +CSTB -MT-ND5 +ESYT2 -ADCK5 +COL6A3 -HPS5 +STC1 -IL1A +PXN -SRSF10 +P4HB -ARHGDIA +COPG1 -KCTD8 +ACSL5 -ANKRD50 +CLMN -DYRK3 +RPL17 -DTX3 +PLEC -PPP1R18 +CSNK1D -MID1IP1 +CCDC85B -PICK1 +DRAP1 -PYGO2 +SLC25A6 -ZNF576 +PRSS23 -ZNF268",
+      "ended": false,
+      "seed": 171014,
+      "prompt_sha256": "2a5bbe25b3f069c22bc22a9de0ffba58c18b3e7ba7dd8fd5dec4bd0a6bafce18",
+      "batch_drugs": [
+        "bisacodyl",
+        "romidepsin",
+        "rufinamide",
+        "cephalexin",
+        "felodipine",
+        "letrozole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "letrozole",
+      "text": "+TMSB10 -SFTPD +FTH1 -SEMA4A +PLEC -TMEM231 +SLC18B1 -KLRC4-KLRK1 +PXN -ARHGAP20 +RNF187 -ZNF576 +DDX42 -UNC13A +STARD10 -KLRK1 +VEZF1 -BHLHE41 +PRR36 -PYGO2 +RETREG3 -ARHGDIA +HIBADH -TMEM163 +BCL9L -MED12L +ISYNA1 -KBTBD6 +MGRN1 -SOX12 +HPCAL4 -COMMD2 +TAC3 -LINS1 +NKAIN1 -MMD +C1ORF226 -CDKN2AIPNL +CSF2RA -ABITRAM",
+      "ended": false,
+      "seed": 171014,
+      "prompt_sha256": "cfa628fdea223f21dc2706dca76164670bff6924a4a5988df178cb71480af1b9",
+      "batch_drugs": [
+        "bisacodyl",
+        "romidepsin",
+        "rufinamide",
+        "cephalexin",
+        "felodipine",
+        "letrozole"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

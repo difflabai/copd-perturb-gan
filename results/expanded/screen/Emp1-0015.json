@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 15,
+    "prompts_sha256": "05e544152d00745feefe5a5c9e726532a2b4155c607dcd767c165e9461e7ae65"
+  },
+  "predictions": [
+    {
+      "drug": "bisacodyl",
+      "text": "+TMSB10 -SFTPA2 +PLEC -ELF3 +CLIP2 -MT-CYB +FN1 -MT-ND5 +FTH1 -MT2A +EEF1A2 -FOSB +EEF2 -CD55 +CTSD -RTN4 +HLA-B -MT-ATP6 +ISYNA1 -ZNF576 +GPI -TMEM231 +PFKFB4 -UNC13A +HPCAL4 -BHLHE41 +SLC4A2 -SEMA4A +ITPA -DHRS7B +MBD6 -MT-CO2 +KDELR1 -MED12L +C15ORF39 -IL1A +RPS15A -SURF6 +RPS25 -BDP1",
+      "ended": false,
+      "seed": 170015,
+      "prompt_sha256": "9c6372c46b985bb51852e6a973e352d353fcccf1a51d57f411521cdcc8c612dd",
+      "batch_drugs": [
+        "bisacodyl",
+        "malathion",
+        "fluticasone propionate",
+        "famotidine",
+        "cariprazine",
+        "ospemifene"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "malathion",
+      "text": "+TMSB10 -ADCK5 +P4HB -ARHGAP20 +PCBP1 -PIP4P1 +CSTB -KCTD8 +SNX3 -SRSF10 +PXN -ARHGDIA +SLC25A6 -DDX49 +PLEC -EDC3 +DRAP1 -ZNF576 +CLMN -PICK1 +COPG1 -ADCK5 +HMGA1 -PYGO2 +FLNC -DTX3 +CSNK1D -KBTBD6 +COL6A3 -SEMA4A +INF2 -ZNF577 +DKK3 -PCDHGA8 +CDC42EP1 -BDNF +ZMIZ2 -KLRC4 +PRSS23 -VARS1",
+      "ended": false,
+      "seed": 170015,
+      "prompt_sha256": "4f483033a80f9e0557de540dcda96b3d4515485bc348a50f217459560e31551f",
+      "batch_drugs": [
+        "bisacodyl",
+        "malathion",
+        "fluticasone propionate",
+        "famotidine",
+        "cariprazine",
+        "ospemifene"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "fluticasone propionate",
+      "text": "+SAA1 -JUN +CPD -CXCL2 +CPD -NPC2 +FKBP5 -MT-CYB +DPP4 -GPRC5A +SAA2 -ATP1B1 +SERPINA1 -FOSB +ATP2B4 -ASPH +BCL2L1 -H3-3B +BIRC3 -SDC4 +RAP1GDS1 -JUND +MICAL2 -ETS2 +RAPH1 -MT-ATP6 +MT1E -MT-ND2 +CLMP -JUNB +EREG -MT-ND1 +RYR1 -SAR1A +LHFPL2 -RND3 +SLC16A3 -MT-CO1 +COL6A1 -MT-ND4",
+      "ended": false,
+      "seed": 170015,
+      "prompt_sha256": "35b49611da382347c4e78d54a7f2e2b9096100080a21452300e5ff5a2072daac",
+      "batch_drugs": [
+        "bisacodyl",
+        "malathion",
+        "fluticasone propionate",
+        "famotidine",
+        "cariprazine",
+        "ospemifene"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "famotidine",
+      "text": "+TMSB10 -MT-ND5 +FTH1 -ALCAM +SOX4 -SEMA4A +PLEC -ARHGAP20 +C15ORF39 -KRIT1 +STARD10 -KLRC4-KLRK1 +BEST1 -DYRK3 +BCL9L -TMEM231 +DDX42 -MMD +INF2 -DHRS7B +DVL3 -ZNF576 +RNF187 -MED12L +RPS15A -SURF6 +ISYNA1 -UNC13A +PIAS3 -BHLHE41 +PLP2 -KLRC4 +LTBP3 -COL24A1 +CEP170B -GUCY1A2 +HPCAL4 -TRIM54 +RETREG3 -ZNF704",
+      "ended": false,
+      "seed": 170015,
+      "prompt_sha256": "1fe03a5dbdffbe4f47ac9433abd8962694b8a88dbd7dcf4e27fc6649921ce132",
+      "batch_drugs": [
+        "bisacodyl",
+        "malathion",
+        "fluticasone propionate",
+        "famotidine",
+        "cariprazine",
+        "ospemifene"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cariprazine",
+      "text": "+TMSB10 -CXCL2 +FN1 -MT-CYB +FTH1 -ELF3 +HLA-B -MT-ND5 +IFI27 -MT-CO3 +PLEC -MT-ND1 +IFITM1 -MT2A +HLA-A -CD55 +PGK1 -FOSB +MDK -PPP1R15A +ZMIZ2 -PRRC2C +IFITM3 -CSNK1A1 +CSTB -EPS8 +ARPC1A -APLP2 +AFAP1 -ATF4 +SOX4 -SRSF10 +TIMP1 -SEMA4A +VEGFA -H1-4 +EIF4H -PON3 +PKM -YARS1",
+      "ended": false,
+      "seed": 170015,
+      "prompt_sha256": "e641b91f9f709d7c860f0d79e69e9c775f88f7b1b2a30d70446af907d3d2f838",
+      "batch_drugs": [
+        "bisacodyl",
+        "malathion",
+        "fluticasone propionate",
+        "famotidine",
+        "cariprazine",
+        "ospemifene"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ospemifene",
+      "text": "+PFKFB4 -MT-CO2 +PLEC -MT-CYB +GPI -MT2A +TMSB10 -MT-ND5 +FN1 -TFPI +PSAP -MT-CO3 +NCOR2 -MT-CO1 +CDH1 -MT-ND3 +PRKCZ -MT-ND1 +EEF1A2 -MT-ND4 +ANKRD11 -MED12L +VEGFA -ARHGAP20 +INF2 -ZNF576 +DVL3 -ATF4 +AGRN -MT-ND4L +PRRC2A -DHRS7B +PKM -CDKN2AIPNL +VEZF1 -COQ9 +SLC4A2 -UNC13A +CCDC137 -FZD7",
+      "ended": false,
+      "seed": 170015,
+      "prompt_sha256": "59b38b311e4030be9e58291fac0387dd109be8cac64d4722b34960633dffb38d",
+      "batch_drugs": [
+        "bisacodyl",
+        "malathion",
+        "fluticasone propionate",
+        "famotidine",
+        "cariprazine",
+        "ospemifene"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

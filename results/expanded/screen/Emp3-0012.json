@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 12,
+    "prompts_sha256": "13836fadc4bfcf460e0f2d565b0f90f10872659f712fcc3ef15b8688b2fdb355"
+  },
+  "predictions": [
+    {
+      "drug": "diflorasone diacetate",
+      "text": "+TMSB10 -MT-CYB +FTH1 -MT2A +ACTG1 -MT-ND5 +ACTB -TFPI +FN1 -ASPH +PLEC -RTN4 +S100A10 -CRIM1 +CLIP2 -MAP4K3 +CLDN4 -NRBF2 +KRT18 -MTMR2 +PGK1 -DHRS7B +UBC -ETNK1 +RPL17 -SRSF10 +CAST -MMD +PKM -SENP3 +KDELR1 -NKAIN3 +GPX4 -ZNF704 +CSTB -SURF6 +PRKCZ -SPX +CDH1 -TMEM231",
+      "ended": false,
+      "seed": 172012,
+      "prompt_sha256": "c3e88b0bac089111c64dee940e1242aff8f1d2cccd354f4d9fe4116a20fff4df",
+      "batch_drugs": [
+        "diflorasone diacetate",
+        "fenbendazole",
+        "triamcinolone acetonide",
+        "amlodipine besylate",
+        "finafloxacin",
+        "meropenem"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "fenbendazole",
+      "text": "+PLEC -ATF4 +TMSB10 -ZNF576 +PHLDA1 -DYNLL1 +ACTG1 -DHRS7B +PKM -LINS1 +DUSP5 -FZD7 +HLA-B -TMEM231 +EGR1 -ARHGAP20 +COL6A2 -SPX +MARCKSL1 -COMMD2 +CTSA -FAN1 +PLEC -CFAP210 +PPARD -COQ9 +SEMA3B -BHLHE41 +LENG8 -SSBP4 +ISYNA1 -MED12L +CEP170B -AGO3 +LAMA5 -SEMA4A +DVL3 -CDKN2AIPNL +CTSD -AIM2",
+      "ended": false,
+      "seed": 172012,
+      "prompt_sha256": "eb9dd4b56557f4939d6a385ea28c7d1c4a6ee464c7b25aba8c76ade009d6b735",
+      "batch_drugs": [
+        "diflorasone diacetate",
+        "fenbendazole",
+        "triamcinolone acetonide",
+        "amlodipine besylate",
+        "finafloxacin",
+        "meropenem"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "triamcinolone acetonide",
+      "text": "+FTH1 -MT2A +TMSB10 -MT-ND5 +ACTB -NFKBIZ +EEF1A2 -TFPI +FN1 -RTN4 +PLEC -ALCAM +ACTG1 -LIF +PHLDA1 -TOP1 +C15ORF39 -FOSB +COL1A1 -PPP1R15A +PKM -PRRC2C +TGFBI -EZR +KDELR1 -AHCYL1 +KRT7 -NUP58 +C1R -PDZD8 +SOX4 -PHF6 +KRT18 -RND3 +BCL9L -HMGCS1 +EPS8L2 -MMD +CD151 -ATF4",
+      "ended": false,
+      "seed": 172012,
+      "prompt_sha256": "c247b43635da93643b994c2a40f88ef3c0a4e6f9b0bfa466bb110c6c5fe87ea0",
+      "batch_drugs": [
+        "diflorasone diacetate",
+        "fenbendazole",
+        "triamcinolone acetonide",
+        "amlodipine besylate",
+        "finafloxacin",
+        "meropenem"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "amlodipine besylate",
+      "text": "+FN1 -ZFP36 +ACTB -FOSB +TMSB10 -NFKBIZ +RASA4 -ELF3 +ACTG1 -ARHGAP20 +HMGA1 -HMGCS1 +IGF2 -ATF3 +COL6A3 -MRPL14 +PLEC -SEMA4A +RPL17 -ADCK5 +PFN1 -PIP4P1 +PXN -ARHGDIA +FTH1 -GTF2F1 +LAMB3 -SYT9 +SLC25A6 -ZNF576 +COL6A2 -MMD +SNX3 -ZNF568 +PCBP1 -DYRK3 +SELENON -MAP9 +INF2 -PYGO2",
+      "ended": false,
+      "seed": 172012,
+      "prompt_sha256": "5dd290ad63403088e5bc27b4fe3a0281f3b083af4a3fd068b862a71c50ab1427",
+      "batch_drugs": [
+        "diflorasone diacetate",
+        "fenbendazole",
+        "triamcinolone acetonide",
+        "amlodipine besylate",
+        "finafloxacin",
+        "meropenem"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "finafloxacin",
+      "text": "+TMSB10 -RTN4 +PLEC -MT-ND5 +FN1 -MT2A +FTH1 -TFPI +PKM -FOSB +ACTB -RND3 +RPS26 -SYT9 +TIMP1 -NKAIN3 +PPARD -SEMA4A +RNF187 -ATF4 +CTSA -SURF6 +KDELR1 -DHRS7B +PHLDA1 -CFAP210 +CLIP2 -TMEM231 +HMGA1 -GUCY1A2 +C15ORF39 -UNC13A +SLC4A2 -ZNF576 +RIPOR1 -DYRK3 +CEP170B -ZNF268 +ITPA -MRPS14",
+      "ended": false,
+      "seed": 172012,
+      "prompt_sha256": "f95b5a8c4054bd83d353deebb141dda47b526fb63cf33465cec737e7f6fc2f09",
+      "batch_drugs": [
+        "diflorasone diacetate",
+        "fenbendazole",
+        "triamcinolone acetonide",
+        "amlodipine besylate",
+        "finafloxacin",
+        "meropenem"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "meropenem",
+      "text": "+TMSB10 -MT2A +FN1 -FOSB +FTH1 -TFPI +PLEC -NFKB1 +PFKFB4 -NFKBIZ +VEZF1 -RND3 +GPI -CTTNBP2NL +SLC4A2 -MIDN +C15ORF39 -ATF4 +EEF1A2 -MMD +TCIRG1 -JUNB +ISYNA1 -RTN4 +MARCKSL1 -PELO +VWA5B2 -SYT9 +LAMA5 -NKAIN3 +PRR36 -DYRK3 +INF2 -TMEM231 +RRP1 -PHF6 +RNF187 -DOCK3 +SRPX2 -SEMA4A",
+      "ended": false,
+      "seed": 172012,
+      "prompt_sha256": "93189c4b46939f98c8ba6e92c3b3e9ffb6c64a160ba3386755295da80ebe4197",
+      "batch_drugs": [
+        "diflorasone diacetate",
+        "fenbendazole",
+        "triamcinolone acetonide",
+        "amlodipine besylate",
+        "finafloxacin",
+        "meropenem"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

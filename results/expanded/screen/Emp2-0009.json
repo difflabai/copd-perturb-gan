@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 9,
+    "prompts_sha256": "b0f858a2acdf3c16c0f07a6538acff968874a058f5462f4abb284bf90b34d540"
+  },
+  "predictions": [
+    {
+      "drug": "hydrocortisone",
+      "text": "+PSAP -FOSB +PLEC -ALCAM +MPRIP -MT-CO3 +BHLHE40 -MT-ND5 +ZMIZ2 -MT-CO2 +PPP1R18 -PNRC1 +ZNF185 -ATF4 +DBN1 -MT-ATP6 +ITGA3 -MT-ND3 +PRRC2A -MT-CYB +NCOR2 -SEMA4A +ACTN1 -MT-ND1 +HLA-B -HMGCS1 +TCIRG1 -MT2A +HLA-A -MT-ND4 +UBA1 -AIM2 +HSPA8 -MT-ND4L +MIDEAS -RTN3 +IMPDH1 -MT-ATP8 +CTDSP2 -RBM25",
+      "ended": false,
+      "seed": 171009,
+      "prompt_sha256": "ebd616320e657fe069c0dd57062d6eccf32201f14451a646818d3c4dca0efaef",
+      "batch_drugs": [
+        "hydrocortisone",
+        "allantoin",
+        "nevirapine",
+        "estriol",
+        "daunorubicin hydrochloride",
+        "oxytocin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "allantoin",
+      "text": "+FTH1 -MT2A +TMSB10 -CCN1 +PLEC -SEMA4A +SOX4 -ARHGAP20 +C15ORF39 -TMEM231 +CTSD -DYRK3 +PRR36 -SPX +STARD10 -TRIM54 +KDELR1 -TMEM231 +BCL9L -AIM2 +PKM -DHRS7B +HPCAL4 -BHLHE41 +ISYNA1 -ZNF576 +EEF1A2 -UNC13A +LTBP3 -MAP9 +CLIP2 -KLRC4-KLRK1 +TCIRG1 -CCNT1 +INF2 -ZNF16 +BAZ2A -ARMC3 +DVL3 -KLRC4",
+      "ended": false,
+      "seed": 171009,
+      "prompt_sha256": "76c2f003a464eb5f9c327755bccc6e8045d3e5b27f935494488e6af6d32d16ee",
+      "batch_drugs": [
+        "hydrocortisone",
+        "allantoin",
+        "nevirapine",
+        "estriol",
+        "daunorubicin hydrochloride",
+        "oxytocin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "nevirapine",
+      "text": "+TMSB10 -MT2A +FN1 -FOSB +FTH1 -EZR +PLEC -RND3 +COL6A2 -PPP1R15A +SFTPA2 -SYT9 +MGRN1 -SEMA4A +SLC4A2 -ALCAM +ISYNA1 -GUCY1A2 +ST6GALNAC5 -ZNF576 +IL13RA1 -CRIM1 +NKAIN1 -PRRC2C +C1ORF226 -UTP25 +SDHAF4 -SPRED3 +TCIRG1 -MTMR2 +C15ORF39 -SURF6 +CAPN15 -ZNF570 +PRR36 -MAP9 +KDELR1 -UNC13A +FOXJ1 -TMEM231",
+      "ended": false,
+      "seed": 171009,
+      "prompt_sha256": "ec3accf4c966b3a4386323bf442e1354c48f41656a46972712a9eda1b5010516",
+      "batch_drugs": [
+        "hydrocortisone",
+        "allantoin",
+        "nevirapine",
+        "estriol",
+        "daunorubicin hydrochloride",
+        "oxytocin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "estriol",
+      "text": "+CPD -GPRC5A +ACTB -MT-CYB +TMSB10 -CXCL2 +ACTG1 -MT-ND4 +BCL2L1 -KLF6 +FKBP1B -FOSB +AREG -YBX3 +PLEC -CD55 +KRT18 -ATP1B1 +MT1E -GBF1 +KRT8 -MLF1 +EDN1 -RND3 +CGN -SURF6 +MICAL2 -BHLHE41 +CDH1 -RDH10 +MPRIP -SRSF10 +SDC4 -AHCYL1 +LHFPL2 -MT-ND4L +CYB5R3 -NR4A2 +AHNAK -PTP4A1",
+      "ended": false,
+      "seed": 171009,
+      "prompt_sha256": "f04973541aa97574ecd1d82545708d1f908d0ade1ca1c58465a3da8d53586d71",
+      "batch_drugs": [
+        "hydrocortisone",
+        "allantoin",
+        "nevirapine",
+        "estriol",
+        "daunorubicin hydrochloride",
+        "oxytocin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "daunorubicin hydrochloride",
+      "text": "+FN1 -MT2A +TMSB10 -FOSB +FTH1 -EZR +ORM1 -AKAP13 +SFTPA2 -KMT2E +ACTB -RORA +RCAN3 -MIDN +RFX1 -RND3 +PLEC -ABL2 +EEF1A2 -PRRC2C +OCIAD2 -SERTAD2 +ACTG1 -DOCK3 +INF2 -TLE4 +KDELR1 -SRSF7 +RPL36A -CDH11 +RPL31 -ERGIC2 +RPS27A -UBL3 +RPLP2 -ZNF704 +PRR36 -ETNK1 +STARD10 -ZNF281",
+      "ended": false,
+      "seed": 171009,
+      "prompt_sha256": "d5d8730bb57e5f57a987dcac5ed92331f3b8fe46df4f465b9d271b12ddb5f16d",
+      "batch_drugs": [
+        "hydrocortisone",
+        "allantoin",
+        "nevirapine",
+        "estriol",
+        "daunorubicin hydrochloride",
+        "oxytocin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "oxytocin",
+      "text": "+TMSB10 -SFTPD +PKM -MT-ND5 +PGK1 -MT-CYB +ENO1 -FOSB +PLEC -MT-CO3 +KDELR1 -MT-ND1 +INF2 -MT-ND4 +LASP1 -NPC2 +PLP2 -CD55 +PPP1CA -NFKBIZ +CLCF1 -SDC4 +C15ORF39 -ARHGAP20 +SLC4A2 -IL6 +INPPL1 -PMP22 +DRAP1 -ATF4 +PXN -PON3 +LSR -SEMA4A +VARS2 -KRIT1 +SLC35F6 -MRPS14 +STARD10 -TMEM231",
+      "ended": false,
+      "seed": 171009,
+      "prompt_sha256": "da6a67ba1675a8984d3b4e6b056306a496fc961005259fd08b642f88ce14ea0d",
+      "batch_drugs": [
+        "hydrocortisone",
+        "allantoin",
+        "nevirapine",
+        "estriol",
+        "daunorubicin hydrochloride",
+        "oxytocin"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

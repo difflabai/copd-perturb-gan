@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 0,
+    "prompts_sha256": "874b6ab310f5e8481be2780b80e2c18764b24c0939833bc87004e7e881e2dbc7"
+  },
+  "predictions": [
+    {
+      "drug": "dextromethorphan hydrobromide",
+      "text": "+FN1 -MT2A +PLEC -NFKBIZ +PKM -FOSB +C15ORF39 -PPP1R15A +PHLDA1 -PRRC2C +PPARD -CYB5A +AFAP1 -DSTN +CTSD -SDC4 +TGFBI -ALCAM +TMSB10 -ASPH +MIDEAS -APLP2 +PGK1 -TOR1AIP2 +CLIP2 -ATF4 +CTSA -SEMA4A +RRP1 -SURF6 +LSR -ARHGAP20 +PFKFB4 -LINS1 +BCL9L -KLRC4-KLRK1 +NKAIN1 -DPM2 +INPPL1 -DHRS7B",
+      "ended": false,
+      "seed": 172000,
+      "prompt_sha256": "65c55b80a351c8f7dd325d894809b50126a285f218a13c12a27cfda5d0291aec",
+      "batch_drugs": [
+        "dextromethorphan hydrobromide",
+        "ketorolac tromethamine",
+        "tradipitant",
+        "ketoconazole",
+        "romidepsin",
+        "pasireotide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ketorolac tromethamine",
+      "text": "+TMSB10 -MT2A +PLEC -TFPI +FTH1 -RTN4 +CACNG2 -RAB8B +PATJ -CSNK1A1 +EEF1A2 -ATF4 +TMEM30B -CTTNBP2NL +PRR36 -MMD +CAMKK2 -MTMR2 +MYH14 -SPX +RPL17 -GUCY1A2 +TCEAL4 -ARHGDIA +MAG -PHF6 +TCEAL8 -UTP25 +UBE2L3 -UNC13A +CGN -TMEM231 +RASA4 -ZNF576 +FAM167A -CETN2 +RPS15A -CUL3 +ISYNA1 -ZNF365",
+      "ended": false,
+      "seed": 172000,
+      "prompt_sha256": "49eb1d53305162f0c5c5d9c3c906f93cafbe308f76f3f69dc40897b269ebf59d",
+      "batch_drugs": [
+        "dextromethorphan hydrobromide",
+        "ketorolac tromethamine",
+        "tradipitant",
+        "ketoconazole",
+        "romidepsin",
+        "pasireotide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tradipitant",
+      "text": "+TMSB10 -CXCL2 +FTH1 -MT-CYB +ACTG1 -MT-ND5 +PGK1 -CXCL1 +C15ORF48 -MT-CO3 +VEGFA -MT-ND1 +PKM -FOSB +PLEC -RTN4 +C15ORF39 -APLP2 +AHNAK -ALCAM +UPP1 -PPP1R15A +CIB1 -SRSF7 +CAST -PRRC2C +SOX4 -ATF4 +CTSD -SAR1A +CDH1 -PHF6 +HLA-B -MED21 +CDH3 -SRSF10 +IL13RA1 -TMEM231 +SCUBE3 -SYT9",
+      "ended": false,
+      "seed": 172000,
+      "prompt_sha256": "430d09ccb658954becb327b01e5a3af65eb09275360400f6123063a404e655f5",
+      "batch_drugs": [
+        "dextromethorphan hydrobromide",
+        "ketorolac tromethamine",
+        "tradipitant",
+        "ketoconazole",
+        "romidepsin",
+        "pasireotide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ketoconazole",
+      "text": "+TMSB10 -SFTPD +CSF2RA -AKAP13 +RCAN3 -MT2A +FTH1 -RRAD +FN1 -SRSF7 +KRT19 -CLINT1 +PLEC -PRRC2C +PHLDA1 -FOSB +PGK1 -EPS8 +HMGA1 -ZNF704 +RPL17 -CSNK1A1 +IL27RA -DYRK3 +TTLL9 -MMD +CLDN4 -RDH10 +RPL31 -TOR1AIP2 +SFTPA2 -KIAA0753 +MARCKSL1 -CRIM1 +RPL36A -GTF2F1 +RPL35A -ZNF576 +SOX4 -PHF6",
+      "ended": false,
+      "seed": 172000,
+      "prompt_sha256": "b18bdcf35b9be688299b6303d5186bee5da7c0b30ca6bf33f118002ffe78e002",
+      "batch_drugs": [
+        "dextromethorphan hydrobromide",
+        "ketorolac tromethamine",
+        "tradipitant",
+        "ketoconazole",
+        "romidepsin",
+        "pasireotide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "romidepsin",
+      "text": "+VEGFA -CYP4B1 +TMSB10 -ETNK1 +PLEC -DYRK3 +BHLHE40 -ARHGAP20 +PKM -SEMA4A +PSAP -PON3 +UPP1 -BHLHE41 +LENG8 -ALCAM +KHSRP -PHF6 +ALDOA -HDX +MED15 -CLDN1 +FEM1C -KLRC4-KLRK1 +ZMIZ1 -GUCY1A2 +NCOR2 -ZNF576 +TCIRG1 -MRPS14 +KCMF1 -UNC13A +EIF4G1 -PTPN4 +PLEC -DHRS7B +PRRC2A -MORN2 +PLP2 -PLSCR4",
+      "ended": false,
+      "seed": 172000,
+      "prompt_sha256": "e9ed7736f13ee0628d9d42570b287669d5adbd4222f64adfb0dae4b37074805e",
+      "batch_drugs": [
+        "dextromethorphan hydrobromide",
+        "ketorolac tromethamine",
+        "tradipitant",
+        "ketoconazole",
+        "romidepsin",
+        "pasireotide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "pasireotide",
+      "text": "+CSF2RA -SFTPA2 +TMSB10 -MT-ND5 +RCAN3 -MT-CYB +CACNG2 -MT-ND4 +RPS27A -PON3 +RPL13A -MT-ND3 +HMGA1 -MT-ATP6 +RPLP2 -ARHGAP20 +RPS17 -MT2A +RPL23A -JUNB +RPL17 -ALCAM +RPS19 -CRIM1 +RPS23 -ZNF576 +RPS29 -AOPEP +ATP5F1E -KLRC4-KLRK1 +RPS15A -ATF4 +RPL35A -DCUN1D3 +RPS25 -TMEM231 +RPL31 -MTMR2 +RPL32 -PHF23",
+      "ended": false,
+      "seed": 172000,
+      "prompt_sha256": "cd9f87c5b548855f63090d035758f3015e8d791a204d3ce67fa6d5718b5ce1f2",
+      "batch_drugs": [
+        "dextromethorphan hydrobromide",
+        "ketorolac tromethamine",
+        "tradipitant",
+        "ketoconazole",
+        "romidepsin",
+        "pasireotide"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

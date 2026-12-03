@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "repeat",
+    "batch": 1,
+    "prompts_sha256": "92b9c0a490f0c6d1429e8f441d249072407f036cea8108dbecee096e7f85a7af"
+  },
+  "predictions": [
+    {
+      "drug": "budesonide",
+      "text": "+MLEC -NPC2 +EWSR1 -MT2A +SLC1A5 -ATF4 +GPI -IFI27 +TRAF3 -DSTN +RNF187 -MT-ND4L +USP36 -MT-CYB +PTPRS -ALCAM +MCM5 -MT-CO3 +FLII -MT-ND3 +HYOU1 -GBP1 +TNK2 -MT-ND5 +PLEC -MT-ND1 +NTAQ1 -HNRNPK +MEN1 -RPS9 +CUL9 -H1-2 +GLRX2 -ZNF576 +PCNX3 -KLRC4 +CAPN1 -COMMD2 +NBEAL2 -TMEM116",
+      "ended": false,
+      "seed": 431001,
+      "prompt_sha256": "fcb59cc816007f4af028d1546ba591f6fb185672a15e5b3b03f9eefc9bd3904d",
+      "batch_drugs": [
+        "budesonide",
+        "levocetirizine dihydrochloride",
+        "capecitabine",
+        "allantoin",
+        "anidulafungin",
+        "micafungin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "levocetirizine dihydrochloride",
+      "text": "+CSF2RA -MT2A +NUDC -MT-ND5 +FN1 -C4BPA +TMSB10 -CYB5A +COL1A1 -MT-CYB +FTH1 -MT-ND1 +RCAN3 -RASAL2 +TGFBI -ARHGAP20 +MARCKSL1 -MMD +RASA4 -IL1A +PGK1 -DYRK3 +COL6A2 -JUNB +NKAIN1 -MTMR2 +PLEC -TMEM231 +ISYNA1 -ZNF576 +KDELR1 -KLRC4-KLRK1 +LSR -UNC13A +PKM -AHCYL1 +PHLDA1 -SURF6 +TLR9 -BHLHE41",
+      "ended": false,
+      "seed": 431001,
+      "prompt_sha256": "62b9a02636225669c38a4005edd98607716be9841364db3e0dab77ce50af90db",
+      "batch_drugs": [
+        "budesonide",
+        "levocetirizine dihydrochloride",
+        "capecitabine",
+        "allantoin",
+        "anidulafungin",
+        "micafungin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "capecitabine",
+      "text": "+GPI -NPC2 +ACTN4 -RPS27 +PLEC -FTL +ITGA3 -RPS12 +PRRC2A -RPL24 +SLC2A1 -RPS9 +EGR1 -RPL15 +HYOU1 -MT2A +NCOR2 -RPS8 +MLEC -IFI27 +NBEAL2 -RPL13 +SRCAP -RPL12 +MIDEAS -TPT1 +MEF2D -RPL8 +BAIAP2 -RPS24 +CEP170B -RPLP1 +EWSR1 -RPL14 +BCL9L -RPS11 +KMT2D -RPLP2 +LRPPRC -RPS27A",
+      "ended": false,
+      "seed": 431001,
+      "prompt_sha256": "98b56028bdf4cf8c28f63fd9bb5199dfbc30a37f45971c662e4cdfea8e1bee77",
+      "batch_drugs": [
+        "budesonide",
+        "levocetirizine dihydrochloride",
+        "capecitabine",
+        "allantoin",
+        "anidulafungin",
+        "micafungin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "allantoin",
+      "text": "+TMSB10 -SFTPA2 +FTH1 -SFTPA1 +PLEC -MT2A +INF2 -TOP1 +CLIP2 -TFPI +FN1 -RTN4 +DRAP1 -DYRK3 +SOX4 -SEMA4A +CTSA -DPM2 +IFITM3 -DHRS7B +LSR -TMEM231 +KDELR1 -BHLHE41 +CTSD -ZNF365 +C15ORF39 -SYT9 +ISYNA1 -KLRK1 +EEF1A2 -CCNT1 +NKAIN1 -ZNF12 +PRR36 -UNC13A +HPCAL4 -CAPN10 +CSNK1G2 -CETN2",
+      "ended": false,
+      "seed": 431001,
+      "prompt_sha256": "76c2f003a464eb5f9c327755bccc6e8045d3e5b27f935494488e6af6d32d16ee",
+      "batch_drugs": [
+        "budesonide",
+        "levocetirizine dihydrochloride",
+        "capecitabine",
+        "allantoin",
+        "anidulafungin",
+        "micafungin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "anidulafungin",
+      "text": "+GPI -NPC2 +EGR1 -MT2A +SLC2A1 -IFI27 +SRRT -RPS27 +SMYD2 -HNRNPK +BCL9L -RPL28 +POM121 -ATF4 +PXN -TXNDC17 +MEF2D -ID1 +SLC4A2 -RPS9 +PRRC2A -KRIT1 +NCOR2 -RPS18 +CRTC2 -RPS4X +ZSWIM8 -RPS12 +SON -ALCAM +INF2 -RPS23 +ACTN4 -TPT1 +FLII -RPL24 +LGALS3BP -RPS24 +HYOU1 -RPS8",
+      "ended": false,
+      "seed": 431001,
+      "prompt_sha256": "4e5157438550ed9ff3c6d08d083b72e9ecbc6d5205695e9c1a14208b26f6ffa2",
+      "batch_drugs": [
+        "budesonide",
+        "levocetirizine dihydrochloride",
+        "capecitabine",
+        "allantoin",
+        "anidulafungin",
+        "micafungin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "micafungin",
+      "text": "+EGR1 -NPC2 +MLEC -MT2A +BAIAP2 -FTL +SON -IFI27 +KMT2B -RPS27 +HSPA1B -RPL28 +NCOR2 -H1-0 +NXF1 -TPT1 +BAZ2A -H1-10 +AKT1S1 -ALCAM +ACTN4 -HNRNPK +GPI -KLF6 +PEPD -RPS9 +PIAS3 -NPM1 +HYOU1 -RPL24 +SLC2A1 -DSTN +ANKRD11 -RPS24 +SRRT -RPLP1 +AKIRIN2 -HINT1 +NSD2 -MT-ND4L",
+      "ended": false,
+      "seed": 431001,
+      "prompt_sha256": "e6c73d8fcdbb97c705e0c3573434f732206d0082370dec737e326afe5aa2c96c",
+      "batch_drugs": [
+        "budesonide",
+        "levocetirizine dihydrochloride",
+        "capecitabine",
+        "allantoin",
+        "anidulafungin",
+        "micafungin"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

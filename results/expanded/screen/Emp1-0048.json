@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 48,
+    "prompts_sha256": "375337c0c26391b6a0a54496b228c9fada702ad786951b3d29b33ff1dfffc944"
+  },
+  "predictions": [
+    {
+      "drug": "acetaminophen",
+      "text": "+FN1 -NPC2 +TMSB10 -ARHGAP20 +FTH1 -ZNF576 +PLEC -BHLHE41 +RPS15A -SEMA4A +C15ORF39 -KLRC4-KLRK1 +RPL18A -ZNF704 +STARD10 -TMEM231 +ITPA -SURF6 +GPI -DYRK3 +MED15 -KLRK1 +RPS25 -UNC13A +PXN -ZNF576 +PKM -SPRED3 +SLC4A2 -ATF4 +ISYNA1 -MORN2 +CTSD -DPM2 +EEF2 -KLRC4 +PRR36 -KBTBD6 +SELENON -DHRS7B",
+      "ended": false,
+      "seed": 170048,
+      "prompt_sha256": "efac8c7582f32f8e833c40166a16d049642f4bcb3dd912c90060c0cd298425d0",
+      "batch_drugs": [
+        "acetaminophen",
+        "captopril",
+        "nisoldipine",
+        "tradipitant",
+        "duvelisib",
+        "gatifloxacin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "captopril",
+      "text": "+TMSB10 -CXCL2 +HMGA1 -ELF3 +RPL35A -PPP1R15A +RPL31 -APLP2 +RPLP0 -SDC4 +ATP5MC2 -CD55 +RPL17 -NFKBIZ +RPL36A -FOSB +COX7C -SRRM2 +RPS21 -ALCAM +RPS15A -ADGRA3 +RPS25 -H1-10 +RPL36 -H1-2 +RPLP2 -DYRK3 +RPL37 -SEMA4A +RPL9 -H1-4 +RPS29 -DNM1L +RPS27A -OPN3 +RPL5 -DNAJB12 +RPL27 -KLRC4-KLRK1",
+      "ended": false,
+      "seed": 170048,
+      "prompt_sha256": "b8f94ca9dc03875e4830c650603fd5dec59e6e3e59921f88b6f9c8e54233a646",
+      "batch_drugs": [
+        "acetaminophen",
+        "captopril",
+        "nisoldipine",
+        "tradipitant",
+        "duvelisib",
+        "gatifloxacin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "nisoldipine",
+      "text": "+TMSB10 -MT-CYB +FN1 -MT2A +PLEC -MT-ND5 +FTH1 -MT-ND4 +ACTB -TOP1 +RCAN3 -FOSB +ACTG1 -RND3 +EPS8L2 -LIF +TPM4 -TFPI +LY6K -PMP22 +KRT18 -MT-ND3 +INF2 -MTMR2 +CDH3 -ZNF704 +CSF2RA -EML6 +PRR36 -UTP25 +RASA4 -SPRED3 +PRKCZ -MAP9 +SFTPA2 -PRRC2C +CDC42EP1 -DHRS7B +PRR36 -MT-ND1",
+      "ended": false,
+      "seed": 170048,
+      "prompt_sha256": "0c2b71e781db355bcbd4b9cd7814d2976ae7b5f775274d78ea824a0bea70be06",
+      "batch_drugs": [
+        "acetaminophen",
+        "captopril",
+        "nisoldipine",
+        "tradipitant",
+        "duvelisib",
+        "gatifloxacin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tradipitant",
+      "text": "+PFKFB4 -CXCL2 +PLEC -NPC2 +TMSB10 -C4BPA +C15ORF39 -RTN4 +CPD -MT2A +DDX42 -ALCAM +RPL18A -SEMA4A +P4HA1 -ARHGAP20 +RPS15A -DNAJC3 +ISYNA1 -PCDHGA8 +SMYD2 -DPM2 +CEP170B -KLRC4-KLRK1 +PRR36 -TMEM231 +ANKLE1 -ZNF576 +VWA5B2 -ZNF570 +NTAQ1 -BHLHE41 +XAB2 -CCNT1 +LSR -DYRK3 +DCAF15 -SPX +CAMKK2 -TRIM54",
+      "ended": false,
+      "seed": 170048,
+      "prompt_sha256": "f2666eb4cd084a14152781147ea0091d050dc56ec4db90ce054ca1538ae8436d",
+      "batch_drugs": [
+        "acetaminophen",
+        "captopril",
+        "nisoldipine",
+        "tradipitant",
+        "duvelisib",
+        "gatifloxacin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "duvelisib",
+      "text": "+TMSB10 -MT-CYB +PLEC -MT-ND5 +PFKFB4 -MT2A +GPI -MT-ND1 +ISYNA1 -TFPI +FN1 -TOP1 +SOX4 -FOSB +GATD1 -MT-ND4 +SLC4A2 -NFKBIZ +NUDC -SRSF7 +GSDMA -RTN4 +TGFBI -PPP2CB +OCIAD2 -RND3 +ADAP1 -MMD +VEZF1 -PHF6 +STARD10 -ZNF365 +BRF1 -CTTNBP2NL +ST6GALNAC5 -MED12L +VWA5B2 -PON3 +PALM -DNM1L",
+      "ended": false,
+      "seed": 170048,
+      "prompt_sha256": "bd2517337dd75f7df31a07e3e107bf4a952bb6acbfec04f7c80193247f839571",
+      "batch_drugs": [
+        "acetaminophen",
+        "captopril",
+        "nisoldipine",
+        "tradipitant",
+        "duvelisib",
+        "gatifloxacin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "gatifloxacin",
+      "text": "+FN1 -MT2A +TMSB10 -JUN +RCAN3 -FOSB +PLEC -RRAD +DCBLD2 -SRSF7 +SOX4 -PTP4A1 +INF2 -PPP1R15A +PHLDA1 -RND3 +PRR36 -ATF4 +VEZF1 -JUNB +MARCKSL1 -PRRC2C +STARD10 -SYT9 +AFAP1 -MMD +C15ORF39 -TMEM161B +SSNA1 -ZNF365 +ISYNA1 -ZNF576 +NKAIN1 -ETNK1 +BTBD8 -UNC13A +DVL3 -CTTNBP2NL +RASA4 -PCDHGA8",
+      "ended": false,
+      "seed": 170048,
+      "prompt_sha256": "114dedaf754bd595b7d68bf17ee1f2b4551018948335c5297489c2dd7a5aa8ef",
+      "batch_drugs": [
+        "acetaminophen",
+        "captopril",
+        "nisoldipine",
+        "tradipitant",
+        "duvelisib",
+        "gatifloxacin"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

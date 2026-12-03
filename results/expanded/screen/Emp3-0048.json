@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 48,
+    "prompts_sha256": "d70ed5823fc37f9cdf44bd1398ce61383d6c43f852473ff4ccd21f59211ddd71"
+  },
+  "predictions": [
+    {
+      "drug": "maraviroc",
+      "text": "+PLEC -NPC2 +PKM -MT2A +TMSB10 -CXCL2 +HLA-B -ARHGAP20 +GPI -ALCAM +FTH1 -SEMA4A +ACTG1 -TMEM231 +PHLDA1 -DYRK3 +PPARD -KLRC4-KLRK1 +PGK1 -BHLHE41 +CAST -KLRC4 +HLA-A -TMEM231 +IL13RA1 -ZNF704 +BCL9L -GUCY1A2 +NCOR2 -ZNF576 +CEP170B -AGO3 +PFKFB4 -ZNF12 +STARD10 -DHRS7B +SLC4A2 -NKAIN3 +LTBP3 -MRPS14",
+      "ended": false,
+      "seed": 172048,
+      "prompt_sha256": "741f60e458b55fdf79b061b862432cefb1f440831825afe69fa9c86d285253c3",
+      "batch_drugs": [
+        "maraviroc",
+        "cefotetan",
+        "setmelanotide",
+        "indomethacin",
+        "octreotide",
+        "vemurafenib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cefotetan",
+      "text": "+TMSB10 -SFTPD +FTH1 -CYP4B1 +IFI27 -SEMA4A +HLA-B -DYRK3 +PLEC -NKAIN3 +HLA-A -TMEM231 +SOX4 -CCNT1 +ACTG1 -GUCY1A2 +IFITM3 -ZNF12 +EPS8L2 -BHLHE41 +CTSD -SURF6 +MDK -H1-4 +CDH3 -PON3 +PKM -PYGO2 +CHI3L1 -ABITRAM +KDELR1 -DHRS7B +GPX4 -IL1A +OCIAD2 -ZNF576 +CLIP2 -MRPS14 +ZMIZ2 -ATF4",
+      "ended": false,
+      "seed": 172048,
+      "prompt_sha256": "946b3489ada445e0e0796ac6350e0805f969f69430769fe38c0342171f5e43cb",
+      "batch_drugs": [
+        "maraviroc",
+        "cefotetan",
+        "setmelanotide",
+        "indomethacin",
+        "octreotide",
+        "vemurafenib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "setmelanotide",
+      "text": "+TMSB10 -SFTPD +EGR1 -SEMA4A +IFI6 -ARHGAP20 +SOX4 -MMD +IFI27 -MTMR2 +HLA-B -P2RY1 +IFI44L -AIM2 +ISG15 -DHRS7B +IFIT1 -MID1IP1 +MX1 -NKAIN3 +STAT1 -TMEM231 +PLEC -ZNF576 +RBM25 -UNC13A +IRF7 -SIAH1 +LRCH2 -KLRC4-KLRK1 +SLC4A2 -ZNF576 +INF2 -ZNF816 +GSDMD -MRAS +MKRN1 -ABITRAM +HERC6 -IL1A",
+      "ended": false,
+      "seed": 172048,
+      "prompt_sha256": "bfb04d5c541db10ab32dbdd32ec20f5fd38010540fca621b62ff792f13c83ce8",
+      "batch_drugs": [
+        "maraviroc",
+        "cefotetan",
+        "setmelanotide",
+        "indomethacin",
+        "octreotide",
+        "vemurafenib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "indomethacin",
+      "text": "+PLEC -MT-ND5 +TMSB10 -MT-CYB +PGK1 -CXCL1 +FTH1 -PON3 +HLA-B -KLRC4-KLRK1 +PKM -TMEM231 +ZMIZ2 -ARHGAP20 +PFKFB4 -ATF4 +CAST -BHLHE41 +SOX4 -MMD +IL13RA1 -NKAIN3 +KXD1 -SEMA4A +SLC4A2 -ARHGDIA +NKAIN1 -DHRS7B +PRR36 -ZNF576 +LTBP3 -ZNF268 +GMIP -SURF6 +ISYNA1 -H1-4 +SEC61G -UNC13A +STARD10 -KLRC4",
+      "ended": false,
+      "seed": 172048,
+      "prompt_sha256": "9913eb6d9a8a93241bee5c7c504821fd80b1a57d1e961e516c704cfa9b442ed7",
+      "batch_drugs": [
+        "maraviroc",
+        "cefotetan",
+        "setmelanotide",
+        "indomethacin",
+        "octreotide",
+        "vemurafenib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "octreotide",
+      "text": "+TMSB10 -SFTPD +FTH1 -CXCL1 +GPX4 -NFKBIZ +ENO1 -PON3 +CSTB -ARHGAP20 +PGK1 -KLRC4-KLRK1 +RPS27A -SEMA4A +AHNAK -MID1IP1 +MYL6 -PMP22 +RPL36 -DNAJB12 +RPS17 -TMEM231 +RPL17 -ATF4 +RPS19 -UNC13A +SKP1 -KRIT1 +GPX1 -KLRK1 +RPL31 -SLC7A11 +RPS25 -NKAIN3 +RPLP2 -H1-4 +RPL35A -MMD +RPL36A -KCTD8",
+      "ended": false,
+      "seed": 172048,
+      "prompt_sha256": "a7d6ebab89f162508bb786c589a9bd80d52870cb6079aa609e91c77cdc31ba88",
+      "batch_drugs": [
+        "maraviroc",
+        "cefotetan",
+        "setmelanotide",
+        "indomethacin",
+        "octreotide",
+        "vemurafenib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "vemurafenib",
+      "text": "+HES1 -SFTPA1 +CACNG2 -JUN +CSF2RA -ELF3 +CDA -CXCL2 +TMSB10 -STEAP4 +ACTB -NFKB1 +FN1 -MT2A +RFX1 -FOSB +ACTG1 -SRRM2 +PABPC1 -CXCL1 +RCAN3 -RRAD +FTH1 -ARHGAP20 +ELF3 -ARHGDIA +POLE2 -PPFIBP1 +RCAN3 -TPR +GPR55 -DNM1L +TTLL9 -DNAJC1 +COMT -PCDHGA8 +PTCRA -KRIT1 +IL13RA1 -ETNK1",
+      "ended": false,
+      "seed": 172048,
+      "prompt_sha256": "631664288c49810337422cb96e4fe6bf4c7187e0a01c304b35420f63eb81db6c",
+      "batch_drugs": [
+        "maraviroc",
+        "cefotetan",
+        "setmelanotide",
+        "indomethacin",
+        "octreotide",
+        "vemurafenib"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

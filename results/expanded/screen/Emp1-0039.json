@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 39,
+    "prompts_sha256": "5f3c4b1aad12b566ff3f98c19bf1431aff2afa0ddd454dfea4847c97c1587793"
+  },
+  "predictions": [
+    {
+      "drug": "binimetinib",
+      "text": "+TMSB10 -SFTPC +ACTB -MT2A +FTH1 -MT-CYB +FN1 -CXCL2 +ACTG1 -FOSB +PLEC -MT-ND5 +HLA-B -TFPI +SLC2A1 -FTL +PHLDA1 -YBX3 +C15ORF39 -MT-ND1 +TGFBI -NFKB1 +CDC42EP1 -ALCAM +CTSD -PON3 +PKM -ETNK1 +COL1A1 -SRSF10 +INF2 -MT-ND3 +SLC4A2 -NRBF2 +MEST -HAS2 +PRR36 -BHLHE41 +HLA-C -TMEM231",
+      "ended": false,
+      "seed": 170039,
+      "prompt_sha256": "ae3671b5a46c03a0f93fd60d41578d50e77b4c81b02fe8b3b0437f96fc06360c",
+      "batch_drugs": [
+        "binimetinib",
+        "argatroban",
+        "amcinonide",
+        "calcifediol",
+        "desonide",
+        "clozapine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "argatroban",
+      "text": "+TMSB10 -SFTPA1 +FTH1 -JUN +FN1 -ELF3 +ISYNA1 -FOSB +PLEC -PPP1R15A +PSAP -RND3 +C15ORF39 -MT2A +TGFBI -SYT9 +COL6A2 -SEMA4A +PKM -ARHGAP20 +HLA-B -ANKRD30BL +LASP1 -PON3 +TCIRG1 -BHLHE41 +ZFYVE1 -DHRS7B +OCIAD2 -WNT4 +SLC4A2 -GALNT13 +BCL9L -ATF4 +TIMP1 -TRIM54 +PCSK1N -CCDC88A +BRPF3 -RNF6",
+      "ended": false,
+      "seed": 170039,
+      "prompt_sha256": "f275e7d0bd2ab5aeec9be16c277d6e878a9a1c3ecc06474e93bdb0384a83d408",
+      "batch_drugs": [
+        "binimetinib",
+        "argatroban",
+        "amcinonide",
+        "calcifediol",
+        "desonide",
+        "clozapine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "amcinonide",
+      "text": "+CACNG2 -SFTPD +CSF2RA -ELF3 +RIPOR2 -MT2A +ACTB -FTL +PSMG3 -KLF6 +PYCR1 -GPRC5A +GDPD4 -ASPH +RCAN3 -ERRFI1 +SULT2B1 -NFKBIZ +CPED1 -ARRDC3 +CIB3 -SDC4 +P2RX1 -JUNB +GDPD4 -CSNK1A1 +KIF9 -CLINT1 +USP2 -RHOB +GRXCR2 -CRIM1 +GATD1 -DCUN1D3 +CIB3 -RDH10 +SEC14L5 -ARHGAP20 +NES -ETNK1",
+      "ended": false,
+      "seed": 170039,
+      "prompt_sha256": "366424c024c571a7d237988a55f8b91ec81fc1ea2bfe21ffce529fbece46bba0",
+      "batch_drugs": [
+        "binimetinib",
+        "argatroban",
+        "amcinonide",
+        "calcifediol",
+        "desonide",
+        "clozapine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "calcifediol",
+      "text": "+TMSB10 -MT2A +FTH1 -CXCL2 +PLEC -JUN +CRTC2 -NFKBIZ +HLA-B -TFPI +ATP5F1E -RND3 +VEZF1 -ALCAM +FN1 -ARHGAP20 +C15ORF39 -SYT9 +FAS -SEMA4A +TCEAL8 -KLRC4-KLRK1 +CAMKK2 -DHRS7B +LTBP3 -SPX +SLC4A2 -MMD +ITPA -ARRDC4 +MRPL49 -ZNF576 +ISYNA1 -ATF4 +INTS11 -PCDHGA8 +PRR36 -MAP9 +BCL9L -SURF6",
+      "ended": false,
+      "seed": 170039,
+      "prompt_sha256": "17240962a9b9396e54ce7650a53762546bc2c54988aa25e7cf465237ab3bbedc",
+      "batch_drugs": [
+        "binimetinib",
+        "argatroban",
+        "amcinonide",
+        "calcifediol",
+        "desonide",
+        "clozapine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "desonide",
+      "text": "+TMSB10 -MT2A +ACTB -FOSB +PLEC -NFKB1 +PRKCZ -SEMA4A +KRT7 -DSTN +NECTIN4 -RND3 +FTH1 -JUNB +KRT18 -RTN4 +ACTG1 -SREK1 +SDC1 -MTMR2 +KDELR1 -FAM107B +PFKFB4 -PPP1R15A +CSF2RA -SURF6 +CGN -PRRC2C +TPCN1 -RAB8B +C15ORF39 -ATF4 +RPS15A -MMD +IGSF8 -UTP25 +GMIP -CTTNBP2NL +DPH2 -LIF",
+      "ended": false,
+      "seed": 170039,
+      "prompt_sha256": "801b4f5e727c19beefd714beea5337ffc981f1f6328e59db98fad857f9ea2c43",
+      "batch_drugs": [
+        "binimetinib",
+        "argatroban",
+        "amcinonide",
+        "calcifediol",
+        "desonide",
+        "clozapine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "clozapine",
+      "text": "+FTH1 -ARHGAP20 +TMSB10 -KLRC4-KLRK1 +PLEC -NCOA6 +VEGFA -ZNF346 +HDGF -TMEM231 +PLP2 -KLRK1 +CLIP2 -MMD +TIMP1 -ARHGDIA +LSR -BHLHE41 +INF2 -FIGN +SMYD2 -DYRK3 +PVR -ZNF576 +PKM -UNC13A +VEZF1 -SEMA4A +PXN -COQ9 +MGRN1 -ZNF268 +NKAIN1 -DESI1 +PRR36 -H1-4 +SLC19A1 -ATF4 +CSF2RA -KCTD8",
+      "ended": false,
+      "seed": 170039,
+      "prompt_sha256": "6c7f34a004c9a04dd00f119ee75d22073251e32600c95afecc1e34343b6e3ad0",
+      "batch_drugs": [
+        "binimetinib",
+        "argatroban",
+        "amcinonide",
+        "calcifediol",
+        "desonide",
+        "clozapine"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 56,
+    "prompts_sha256": "a09a9e78c17465141fee98914a2951c9ef9e206daebf5fc0d665b5b4049d43d0"
+  },
+  "predictions": [
+    {
+      "drug": "vancomycin",
+      "text": "+TMSB10 -SFTPD +FTH1 -CXCL2 +GNG12 -MT2A +CLIP2 -MTMR2 +POM121 -EDC3 +GATD1 -ZNF576 +DDX42 -COQ9 +PLEC -DHRS7B +VEZF1 -MMD +INO80B -CDKN2AIPNL +ELP2 -ARHGAP20 +ISYNA1 -ATF4 +MED15 -UNC13A +DPH2 -PIK3R4 +SLC22A14 -PMFBP1 +GDNF -TSEN2 +ZNF517 -P2RY1 +HPCAL4 -ZNF576 +NKAIN1 -ZNF346 +GATAD2B -KRIT1",
+      "ended": false,
+      "seed": 171056,
+      "prompt_sha256": "72105f963fefd41b7d3f3a47e28832ddee75aea51499f2b119eae9ffa2c7941e",
+      "batch_drugs": [
+        "vancomycin",
+        "icatibant acetate",
+        "cosyntropin",
+        "calcitonin salmon",
+        "exenatide",
+        "semaglutide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "icatibant acetate",
+      "text": "+ACTB -MT2A +FN1 -EPS8 +TMSB10 -RND3 +RHAG -SEMA4A +ACTG1 -NFKBIZ +FTH1 -SYT9 +INF2 -CTTNBP2NL +MYL6 -PON3 +ARPC3 -SYT9 +PGK1 -MMD +HDGF -ZNF576 +C15ORF39 -UNC13A +IHO1 -KLRC4-KLRK1 +S100A8 -ARHGAP20 +SSNA1 -TMEM231 +GSDMD -CDKN2AIPNL +CFL1 -ABITRAM +SYCP2 -BHLHE41 +ISYNA1 -NKAIN3 +SDHAF4 -MED12L",
+      "ended": false,
+      "seed": 171056,
+      "prompt_sha256": "a077f0d6433e2242904cef30697ae8b991f4bc982a6f0cbcdd812f52333f4e2e",
+      "batch_drugs": [
+        "vancomycin",
+        "icatibant acetate",
+        "cosyntropin",
+        "calcitonin salmon",
+        "exenatide",
+        "semaglutide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cosyntropin",
+      "text": "+TMSB10 -SFTPA2 +FTH1 -CYP4B1 +CSF2RA -CCN1 +ARPC1B -MT2A +PLEC -NFKBIZ +KIFC3 -SDC4 +PPIF -ARHGAP20 +ATPAF2 -TMEM231 +DRAP1 -ATF4 +RPS27A -JUNB +RPL17 -MB +PGK1 -KRIT1 +CUL9 -SEMA4A +MRPL49 -KLRC4-KLRK1 +PFKFB4 -BCL3 +ZNF517 -ARHGDIA +MROH6 -QTRT1 +TRMT10A -MAOA +NKAIN1 -DPP9 +ST3GAL5 -UNC13A",
+      "ended": false,
+      "seed": 171056,
+      "prompt_sha256": "945da07f71646cf23f20ae1f2ad0307f6fc36e82abe3496363bc490462ab5756",
+      "batch_drugs": [
+        "vancomycin",
+        "icatibant acetate",
+        "cosyntropin",
+        "calcitonin salmon",
+        "exenatide",
+        "semaglutide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "calcitonin salmon",
+      "text": "+TMSB10 -MT2A +FN1 -CYP4B1 +FTH1 -SEMA4A +PLEC -MTMR2 +SOX4 -TMEM231 +PKM -UNC13A +PXN -ZNF468 +PGK1 -NKAIN3 +INF2 -MMD +KDELR1 -DYRK3 +RPL17 -ZNF704 +BCL9L -ZNF576 +PHLDA1 -DHRS7B +DVL3 -ARHGDIA +GPI -KLRC4-KLRK1 +RASA4 -AGO3 +PRR36 -ARRDC4 +RPS15A -AIM2 +C15ORF39 -ZNF570 +LTBP3 -MRPS14",
+      "ended": false,
+      "seed": 171056,
+      "prompt_sha256": "fa07b20c0ed85f577da0b601bde581897b3b5855c3acad53aeb4d279ade3398b",
+      "batch_drugs": [
+        "vancomycin",
+        "icatibant acetate",
+        "cosyntropin",
+        "calcitonin salmon",
+        "exenatide",
+        "semaglutide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "exenatide",
+      "text": "+TMSB10 -SFTPD +RCAN3 -MT-ND5 +DOP1B -MT-CYB +PLEC -MT2A +RPS26 -SENP3 +RPS27A -MT-CO3 +UBA52 -ATF4 +RPS15A -DHRS7B +RPL29 -SEMA4A +EEF1A1 -KRIT1 +RPL36A -ARHGAP20 +MYL6 -BHLHE41 +RPL36 -TMEM231 +RPL17 -CDKN2AIPNL +DDX42 -MTMR2 +ATP5F1E -LIN7C +MINK1 -IL1A +MIF -ZNF576 +DRAP1 -AIM2 +PKM -UNC13A",
+      "ended": false,
+      "seed": 171056,
+      "prompt_sha256": "11f2c55360053c6e1299f634054ad7dc13dc0362ed1aee0b599cf784fecd39aa",
+      "batch_drugs": [
+        "vancomycin",
+        "icatibant acetate",
+        "cosyntropin",
+        "calcitonin salmon",
+        "exenatide",
+        "semaglutide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "semaglutide",
+      "text": "+TMSB10 -CXCL2 +HMGA1 -MT-ND5 +PKM -MT-CYB +PHLDA1 -MT2A +MIF -FOSB +BHLHE40 -ALCAM +PLEC -NKAIN3 +ENO1 -KRIT1 +PGK1 -SEMA4A +C15ORF39 -BHLHE41 +KDELR1 -IL6 +PXN -ARHGAP20 +DRAP1 -TMEM231 +SLC2A1 -TMEM231 +AHNAK -KLRC4-KLRK1 +PLP2 -ZNF576 +UBC -AGO3 +PKM -UNC13A +INF2 -DYRK3 +PFKFB4 -MTMR2",
+      "ended": false,
+      "seed": 171056,
+      "prompt_sha256": "3d665ba790adf6b1797526496d9572342a67e581ccf365e6e08f7e52e73b00be",
+      "batch_drugs": [
+        "vancomycin",
+        "icatibant acetate",
+        "cosyntropin",
+        "calcitonin salmon",
+        "exenatide",
+        "semaglutide"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 22,
+    "prompts_sha256": "d0bf3671cb9de2a10f4ab13924e068d6f3becc629587ca6fe4eb3a3ff076e31e"
+  },
+  "predictions": [
+    {
+      "drug": "iopromide",
+      "text": "+TMSB10 -FOSB +PLEC -MT2A +ACTB -RND3 +CRIP1 -JUNB +AHNAK -NKAIN3 +DSP -MTMR2 +MYH9 -ARRDC4 +PKM -UTP25 +PFKFB4 -DHRS7B +S100A1 -MMD +SFT2D2 -SUCO +RPL17 -AIM2 +MYL6 -TRMT6 +PGK1 -ETNK1 +OCIAD2 -SLIT2 +TPM4 -HAS2 +PCBP2 -DNM1L +KLC1 -ZNF365 +GPI -ZNF704 +MPND -FZD7",
+      "ended": false,
+      "seed": 171022,
+      "prompt_sha256": "19190e4264c9e8e37ed61bcf6de50dfd5781233cfc07eecef541163e485ad564",
+      "batch_drugs": [
+        "iopromide",
+        "propylthiouracil",
+        "silodosin",
+        "nimodipine",
+        "carbidopa",
+        "rifaximin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "propylthiouracil",
+      "text": "+EGR1 -NPC2 +GPI -IFI27 +PLEC -MT2A +NCOR2 -H1-0 +PRRC2A -HNRNPK +SLC2A1 -CEP44 +CDK19 -MT-ND4L +EGLN1 -RPL24 +SOX13 -GBP1 +NTAQ1 -TRIM6 +PARP6 -ATF4 +SMYD2 -CKAP4 +RNF187 -ZNF576 +TCIRG1 -COMMD2 +CAPN1 -TMEM116 +NOL4L -CDKN2AIPNL +SHC1 -MTERF1 +ARNT -MMUT +ITGA5 -RPL36A-HNRNPH2 +TPRA1 -KLRC4",
+      "ended": false,
+      "seed": 171022,
+      "prompt_sha256": "3d96bab641dbb56ae3fc90670aff37d75102de97d32a70d0bbcde757e1dfece0",
+      "batch_drugs": [
+        "iopromide",
+        "propylthiouracil",
+        "silodosin",
+        "nimodipine",
+        "carbidopa",
+        "rifaximin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "silodosin",
+      "text": "+PLEC -NPC2 +PKM -CXCL2 +PHLDA1 -MT-CYB +TMSB10 -MT-ND1 +CSNK1D -MT-ND5 +KDELR1 -MT-CO3 +HMGA1 -ARHGAP20 +C15ORF39 -DYRK3 +VEZF1 -BHLHE41 +CTSA -SEMA4A +LSR -DHRS7B +BAZ2A -KLRC4-KLRK1 +DLGAP4 -SIAH1 +CLIP2 -UNC13A +HPCAL4 -ZNF576 +PLP2 -KLRC4 +CEP170B -ITGBL1 +STARD10 -TMEM116 +PFKFB4 -COQ9 +PXN -DHRS7B",
+      "ended": false,
+      "seed": 171022,
+      "prompt_sha256": "3d537e372a3e9a91500afb2c03568e7c7447bb386d7160849a24f74fced74017",
+      "batch_drugs": [
+        "iopromide",
+        "propylthiouracil",
+        "silodosin",
+        "nimodipine",
+        "carbidopa",
+        "rifaximin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "nimodipine",
+      "text": "+TMSB10 -MT-CYB +FTH1 -MT-ND5 +FN1 -MT2A +PLEC -MT-ND3 +PKM -MT-CO3 +PGK1 -CXCL2 +KDELR1 -MT-ND1 +GPI -TOP1 +PFKFB4 -ARHGAP20 +EEF1A2 -TMEM231 +SMYD2 -ZNF576 +SLC2A1 -SEMA4A +DVL3 -SYT9 +PXN -DHRS7B +ISYNA1 -PIP4P1 +CEP170B -COQ9 +MED15 -ZNF268 +C15ORF39 -UNC13A +ZMIZ2 -KLRC4-KLRK1 +PLP2 -KLRC4",
+      "ended": false,
+      "seed": 171022,
+      "prompt_sha256": "e4b35ec99b17574e1a0fa5c5e448a6b8f1c2b1514d6560d0014643016eb3a852",
+      "batch_drugs": [
+        "iopromide",
+        "propylthiouracil",
+        "silodosin",
+        "nimodipine",
+        "carbidopa",
+        "rifaximin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "carbidopa",
+      "text": "+TMSB10 -NPC2 +PHLDA1 -CXCL2 +SOX4 -CYP4B1 +EGR1 -DYRK3 +HMGA1 -ARHGAP20 +PKM -SEMA4A +PLEC -BHLHE41 +LSR -ZNF576 +TCIRG1 -DHRS7B +LTBP3 -ATF4 +GPI -KLRK1 +CSNK1D -TMEM231 +PPARD -GUCY1A2 +C15ORF39 -PTER +RPS26 -MMD +INF2 -MARCHF1 +KDELR1 -MRPS14 +FOXP4 -MORN2 +ITPA -UNC13A +DRAP1 -TRIM54",
+      "ended": false,
+      "seed": 171022,
+      "prompt_sha256": "067b04cd43164c428d4925a196c4e3aa177ec3c1259afc085e0af185d214accd",
+      "batch_drugs": [
+        "iopromide",
+        "propylthiouracil",
+        "silodosin",
+        "nimodipine",
+        "carbidopa",
+        "rifaximin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "rifaximin",
+      "text": "+FTH1 -MT-CO3 +BIRC3 -MT-ND1 +SAA1 -MT-CYB +ALDOA -MT-ND3 +MYH9 -NPC2 +PSAP -MT-ND2 +DSP -MT-CO1 +PGK1 -MT-ND4 +BASP1 -MT-ATP6 +CTNNB1 -FOSB +CPD -MT-CO2 +TACSTD2 -MT-ND4L +SGPP2 -CITED2 +PLEC -MT-ND5 +HOPX -JUN +EHBP1L1 -JUND +CCDC6 -SFTPA2 +COL6A1 -IFITM3 +TNIP1 -SFTPB +CTSS -CST3",
+      "ended": false,
+      "seed": 171022,
+      "prompt_sha256": "0fd98479228603365c32c1d824c99b9e25ea410c9946fc29c4e8d2dfdaf01697",
+      "batch_drugs": [
+        "iopromide",
+        "propylthiouracil",
+        "silodosin",
+        "nimodipine",
+        "carbidopa",
+        "rifaximin"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

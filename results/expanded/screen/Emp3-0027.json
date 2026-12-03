@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 27,
+    "prompts_sha256": "d0e694b7b0b706fe29d137376cffb8a716cbed7e3b5cd67e025f38cc84bf4c6a"
+  },
+  "predictions": [
+    {
+      "drug": "bisacodyl",
+      "text": "+TMSB10 -MT-ND5 +PLEC -RTN4 +PKM -SEMA4A +HLA-B -TMEM231 +FTH1 -ZNF576 +GPI -KLRC4-KLRK1 +MED15 -DHRS7B +PFKFB4 -AIM2 +PXN -MED12L +LSR -BHLHE41 +ISYNA1 -UNC13A +HPCAL4 -CDKN2AIPNL +SLC4A2 -COMMD2 +ITPA -MT-ND4L +RNF187 -ZNF576 +MGRN1 -MRPS14 +PHLDA1 -MMD +LENG8 -SURF6 +SOX4 -FZD7 +TCIRG1 -COQ9",
+      "ended": false,
+      "seed": 172027,
+      "prompt_sha256": "6e9cdd7706d43cbbf04e5580b6a7f8e8661916cf4f35686d545858ed313e94f9",
+      "batch_drugs": [
+        "bisacodyl",
+        "pindolol",
+        "lansoprazole",
+        "nifedipine",
+        "lenalidomide",
+        "desmopressin acetate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "pindolol",
+      "text": "+PLEC -CXCL2 +AHNAK -NPC2 +ITGA3 -MT-CO3 +AGRN -MT-CYB +CEP170B -MT-ND4 +PFKFB4 -MT-ND3 +GAS6 -TPT1 +C1ORF226 -MT2A +TCIRG1 -FOSB +NCOR2 -MT-ND1 +PKM -RPS19 +FBRS -DSTN +KDELR1 -BTG1 +PHLDA1 -ROMO1 +PXN -RPL15 +DUSP5 -TFPI2 +ATN1 -LINS1 +MED15 -ATF4 +LSR -ZNF576 +PRR36 -CDKN2AIPNL",
+      "ended": false,
+      "seed": 172027,
+      "prompt_sha256": "3a1b1d9b7e4b5f943c56508cba36c52cb2c967743f9f8c707697ddce09abc249",
+      "batch_drugs": [
+        "bisacodyl",
+        "pindolol",
+        "lansoprazole",
+        "nifedipine",
+        "lenalidomide",
+        "desmopressin acetate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "lansoprazole",
+      "text": "+FN1 -MT-CYB +FTH1 -RRAD +TMSB10 -TFPI +HLA-B -MT-ND5 +MDK -TOP1 +CDH3 -MT2A +ACTG1 -MFSD2A +KRT7 -FOSB +ACTB -HAS2 +PLEC -PRRC2C +IL13RA1 -SECISBP2L +EEF1A2 -PPIG +TGFBI -SPRED3 +ST6GALNAC5 -LIF +KRT18 -UTP25 +PPP1R14A -SENP3 +TMSB4X -SPRED3 +DDR1 -SURF6 +RCAN3 -SCML1 +CGN -LTBP1",
+      "ended": false,
+      "seed": 172027,
+      "prompt_sha256": "dad80ba3a97859389a6e0adeed418b28e3b28da6bffebc2d407808db43d57681",
+      "batch_drugs": [
+        "bisacodyl",
+        "pindolol",
+        "lansoprazole",
+        "nifedipine",
+        "lenalidomide",
+        "desmopressin acetate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "nifedipine",
+      "text": "+TMSB10 -SFTPD +FTH1 -RTN4 +PLEC -NFKBIZ +PHLDA1 -MT-ND5 +ACTG1 -MT2A +CLIP2 -FOSB +ACTB -CXCL1 +SOX4 -APLP2 +HMGA1 -EZR +HLA-B -SRSF7 +TMSB4X -TOR1AIP2 +PKM -SMARCA5 +FTL -UNC13B +GPI -ARHGAP20 +INF2 -BHLHE41 +ZMIZ2 -TMEM231 +LSR -TMEM231 +DRAP1 -DDHD1 +BEST1 -ZNF576 +OCIAD2 -AIM2",
+      "ended": false,
+      "seed": 172027,
+      "prompt_sha256": "64d26219326897deac203b199b579cc4a8487e911e3519248cce384780d7c4ec",
+      "batch_drugs": [
+        "bisacodyl",
+        "pindolol",
+        "lansoprazole",
+        "nifedipine",
+        "lenalidomide",
+        "desmopressin acetate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "lenalidomide",
+      "text": "+FTH1 -MT-ND5 +TMSB10 -RTN4 +PLEC -MT2A +PLEC -CYP4B1 +PKM -SEMA4A +GPI -DYRK3 +PHLDA1 -TFPI2 +CLIP2 -SYT9 +FN1 -MT-CO2 +SLC4A2 -CCNT1 +VEZF1 -DHRS7B +ZFYVE1 -ARHGAP20 +PRR36 -MAP9 +TCIRG1 -GUCY1A2 +ISYNA1 -AGO3 +C15ORF39 -TMEM231 +ITPA -AIM2 +LSR -SPX +CDH1 -ZNF576 +CEP170B -CETN2",
+      "ended": false,
+      "seed": 172027,
+      "prompt_sha256": "9b9bb1282a2559650ea6fab5feab69ff12fd0ff5af966b0855268625cff5fcfc",
+      "batch_drugs": [
+        "bisacodyl",
+        "pindolol",
+        "lansoprazole",
+        "nifedipine",
+        "lenalidomide",
+        "desmopressin acetate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "desmopressin acetate",
+      "text": "+TMSB10 -NPC2 +BHLHE40 -ZNF576 +EGR1 -ARHGAP20 +HMGA1 -TMEM231 +PLEC -KLRC4-KLRK1 +ZFYVE1 -KBTBD6 +DVL3 -IL1A +C15ORF39 -IL6 +GPI -DHRS7B +CTDSP2 -ZNF576 +SLC4A2 -AIM2 +PFKFB4 -UNC13A +ISYNA1 -TRIM54 +TCIRG1 -CCDC106 +GAS6 -ARHGDIA +FBRS -SEMA4A +MED15 -COMMD2 +HPCAL4 -BHLHE41 +MINK1 -ABITRAM +SELENON -CDKN2AIPNL",
+      "ended": false,
+      "seed": 172027,
+      "prompt_sha256": "06fcbb090956233e5733dd11eb7a8a25adf9a7b39f13add698845073134f86fa",
+      "batch_drugs": [
+        "bisacodyl",
+        "pindolol",
+        "lansoprazole",
+        "nifedipine",
+        "lenalidomide",
+        "desmopressin acetate"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

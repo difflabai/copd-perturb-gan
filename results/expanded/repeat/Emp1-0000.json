@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "repeat",
+    "batch": 0,
+    "prompts_sha256": "e585fabd6c8dd9363c2068ab0bbb0bdaa44a3e1dfe2728647cd9a13b1e2ab956"
+  },
+  "predictions": [
+    {
+      "drug": "hydrocortisone",
+      "text": "+PLEC -SFTPA2 +PSAP -SFTPB +ZNF185 -MT2A +COPG1 -MT-ND5 +HLA-B -FOSB +PPP1R18 -MT-CO3 +HLA-C -MT-CO2 +NCOR2 -MT-CYB +S100A16 -MT-ATP6 +VEGFA -ALCAM +ITGA3 -IER3 +NECTIN4 -MT-ND1 +TMSB10 -HMGCS1 +NAB2 -SRSF10 +ZMIZ1 -RBM25 +HLA-A -MT-ND4L +BCL9L -ATF4 +DBN1 -MT-ND4 +MYH14 -RPL14 +HNRNPUL1 -RPS24",
+      "ended": false,
+      "seed": 430000,
+      "prompt_sha256": "e3194e90858a3d8c479e85ce1c88a697a57fb8cbe95fedc9338fa97ed3fd3bd4",
+      "batch_drugs": [
+        "hydrocortisone",
+        "ospemifene",
+        "omeprazole magnesium",
+        "telmisartan",
+        "budesonide",
+        "levocetirizine dihydrochloride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ospemifene",
+      "text": "+TMSB10 -MT2A +FN1 -TFPI +PLEC -MT-ND5 +PFKFB4 -MT-CYB +BHLHE40 -MT-ND1 +LENG8 -ZNF576 +VEZF1 -TMEM231 +C15ORF39 -DHRS7B +GPI -CDKN2AIPNL +PRR36 -COQ9 +ISYNA1 -SURF6 +SEMA3B -SEMA4A +PPARD -KLRC4-KLRK1 +DVL3 -IL1A +CTDSP2 -MT-ND4L +GAS6 -ATF4 +SLC4A2 -ARHGAP20 +HPCAL4 -BHLHE41 +MED15 -ZNF576 +BAZ2A -UNC13A",
+      "ended": false,
+      "seed": 430000,
+      "prompt_sha256": "59b38b311e4030be9e58291fac0387dd109be8cac64d4722b34960633dffb38d",
+      "batch_drugs": [
+        "hydrocortisone",
+        "ospemifene",
+        "omeprazole magnesium",
+        "telmisartan",
+        "budesonide",
+        "levocetirizine dihydrochloride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "omeprazole magnesium",
+      "text": "+TMSB10 -SFTPA2 +FN1 -SFTPA1 +FTH1 -SLC34A2 +PLEC -CYB5A +COL6A2 -ELF3 +HLA-B -CD55 +PSAP -MT2A +ACTB -CYP4B1 +MAP1B -ARHGAP20 +C15ORF48 -BBOF1 +PGK1 -TMEM231 +SOX4 -P2RY1 +HLA-A -ETNK1 +CDH1 -PHF6 +PKM -PON3 +EEF1A2 -SEMA4A +APOA2 -WNT4 +AHSG -RAI2 +IL13RA1 -WDR36 +CSTB -SMIM31",
+      "ended": false,
+      "seed": 430000,
+      "prompt_sha256": "1c8b7dbc07e20fdfa6bc438b408115466aacdc83a93b01316312b95890fca0c9",
+      "batch_drugs": [
+        "hydrocortisone",
+        "ospemifene",
+        "omeprazole magnesium",
+        "telmisartan",
+        "budesonide",
+        "levocetirizine dihydrochloride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "telmisartan",
+      "text": "+PLEC -NPC2 +EGR1 -CXCL2 +NXF1 -CYB5A +PRRC2A -MT2A +GPI -GSTP1 +ANKRD11 -ELF3 +PRRC2A -RPS24 +NCOR2 -RPL15 +PXN -TPT1 +EWSR1 -KLF6 +SNRNP70 -RPL24 +KLF10 -RPS8 +SON -RPL14 +SRCAP -AREG +CEP170B -RPS18 +ZNF587B -RPS3 +KDM6B -RPS12 +ELP2 -RPL37A +TENT4A -RPS27 +PEPD -FTL",
+      "ended": false,
+      "seed": 430000,
+      "prompt_sha256": "5970ed4da90c2bd537f73dee8ae966f9f4f69ba225fa8ea381e85fbbd1f34a37",
+      "batch_drugs": [
+        "hydrocortisone",
+        "ospemifene",
+        "omeprazole magnesium",
+        "telmisartan",
+        "budesonide",
+        "levocetirizine dihydrochloride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "budesonide",
+      "text": "+PLEC -NPC2 +EGR1 -FTL +GATAD2B -MT2A +BAZ2A -ATF4 +RNF187 -COMMD2 +NCOR2 -HNRNPK +ANKRD11 -ZNF576 +LRPPRC -LSM5 +MLEC -POLD4 +PITPNA -KRIT1 +ELP2 -TFPI2 +CSNK1D -MT-ND4L +AKIRIN2 -TMEM116 +STX1A -KLRC4 +CDC42EP1 -ARPP19 +C1ORF226 -H1-0 +MPI -BDNF +MEN1 -GBP1 +GLUL -CKAP4 +CEP164 -TRIM6",
+      "ended": false,
+      "seed": 430000,
+      "prompt_sha256": "364f0061befb80082071fc6d100a6a0c5f4103e164cd3595a726acd73047cb45",
+      "batch_drugs": [
+        "hydrocortisone",
+        "ospemifene",
+        "omeprazole magnesium",
+        "telmisartan",
+        "budesonide",
+        "levocetirizine dihydrochloride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "levocetirizine dihydrochloride",
+      "text": "+FN1 -MT2A +TMSB10 -MT-ND5 +MARCKSL1 -MT-CYB +FTH1 -CXCL2 +PLEC -FOSB +COL6A2 -MT-CO3 +PHLDA1 -MT-ATP6 +AFAP1 -C4BPA +TIMP1 -TOP1 +GPI -MED13 +HLA-B -MTMR2 +PKM -DHRS7B +TGFBI -BHLHE41 +EGR1 -MMD +ISYNA1 -ZNF576 +RPS15A -ARHGAP20 +EEF1A2 -TMEM231 +VEGFA -ZNF704 +CKB -AGO3 +MEST -COMMD2",
+      "ended": false,
+      "seed": 430000,
+      "prompt_sha256": "a1aded12b9655b9d45931e51808e4772bdcd3e6c3a7af633bf6bffc4a209dbc3",
+      "batch_drugs": [
+        "hydrocortisone",
+        "ospemifene",
+        "omeprazole magnesium",
+        "telmisartan",
+        "budesonide",
+        "levocetirizine dihydrochloride"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

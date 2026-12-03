@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 26,
+    "prompts_sha256": "67420bc056c835818446567aec87a23ef42d555b7f3a6d4519d976a5a28752dd"
+  },
+  "predictions": [
+    {
+      "drug": "nepafenac",
+      "text": "+PLEC -MT2A +BCL9L -SEMA4A +CBL -TMEM231 +IHO1 -SURF6 +DDX42 -ZNF576 +CHTOP -KBTBD6 +C15ORF39 -ARHGAP20 +ZFYVE1 -KLRC4-KLRK1 +ISYNA1 -COMMD2 +TCIRG1 -BHLHE41 +RNF187 -MMD +CD276 -DHRS7B +VEZF1 -UNC13A +PXN -KLRC4 +RETREG3 -ATF4 +PRR36 -NDUFB3 +MGRN1 -FZD7 +SPTB -MED12L +INF2 -CDKN2AIPNL +HPCAL4 -ZNF704",
+      "ended": false,
+      "seed": 172026,
+      "prompt_sha256": "843859c3818545a9532451a6fee9aa2ac9e883dc7d4342ec28f65922862288e6",
+      "batch_drugs": [
+        "nepafenac",
+        "hexylresorcinol",
+        "pimozide",
+        "olanzapine",
+        "aztreonam",
+        "zileuton"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "hexylresorcinol",
+      "text": "+HNRNPA1 -MT-CYB +PLEC -MT-ND4 +MAL2 -MT-ATP6 +PCBP2 -MT-CO3 +LINC02210-CRHR1 -FOSB +FLNA -MT-ND2 +RRP1 -MT2A +CTDSP2 -FTL +ANP32A -MT-ND5 +CCAR2 -CD55 +DBN1 -PHLDA2 +CEP250 -MT-ATP8 +SF3B1 -TPT1 +MYH9 -MT-ND3 +TSPAN15 -IER3 +ANO1 -NPC2 +PRRC2A -UBC +PCMTD1 -S100A11 +YJEFN3 -MYL12A +ZNF211 -OST4",
+      "ended": false,
+      "seed": 172026,
+      "prompt_sha256": "6461b5c138e28aac651064be28b7b134820a932ebcdd9c65bf8d9db359f7d826",
+      "batch_drugs": [
+        "nepafenac",
+        "hexylresorcinol",
+        "pimozide",
+        "olanzapine",
+        "aztreonam",
+        "zileuton"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "pimozide",
+      "text": "+FN1 -NFKB1 +FTH1 -MT2A +TMSB10 -JUNB +PLEC -CSNK1A1 +DCBLD2 -PRRC2C +HLA-B -PTP4A1 +ACTG1 -ALCAM +IL13RA1 -SECISBP2L +RAPGEF1 -MIDN +SOX4 -TOP1 +RCAN3 -SRSF7 +HLA-A -RRAD +TGFBI -RTN4 +CDCP1 -FOSB +KRT18 -CRIM1 +SCNN1A -GBF1 +PRKCZ -RND3 +ZMIZ2 -RAB8B +SLC4A2 -RASAL2 +MTURN -ETNK1",
+      "ended": false,
+      "seed": 172026,
+      "prompt_sha256": "10b88dfa8cf06e64e46626ca3c59c961c9598f9710d440e20dcd53dfc0aed96c",
+      "batch_drugs": [
+        "nepafenac",
+        "hexylresorcinol",
+        "pimozide",
+        "olanzapine",
+        "aztreonam",
+        "zileuton"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "olanzapine",
+      "text": "+TMSB10 -MT-ND5 +FN1 -MT2A +PLEC -CRIM1 +PFKFB4 -MMD +PRRC2A -ZNF576 +NKAIN1 -TFPI +ISYNA1 -ZNF268 +PRR36 -SEMA4A +SMYD2 -UNC13A +PRR36 -ATF4 +NKAIN1 -TMEM231 +CSF2RA -SENP3 +SFTPA2 -KLRC4-KLRK1 +COL4A6 -MED12L +NBEAL2 -KLRK1 +TMEM130 -DTX3 +ZNF532 -KBTBD6 +TCIRG1 -ARHGAP20 +CORO7 -ZNF346 +MST1R -GINS3",
+      "ended": false,
+      "seed": 172026,
+      "prompt_sha256": "5ed66ffc7fdec7cc9df7a63c287daa6d98457d6f2e56fa1bea9d78c33bb78386",
+      "batch_drugs": [
+        "nepafenac",
+        "hexylresorcinol",
+        "pimozide",
+        "olanzapine",
+        "aztreonam",
+        "zileuton"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "aztreonam",
+      "text": "+FTH1 -RTN4 +TMSB10 -ALCAM +C15ORF39 -SEMA4A +PLEC -BHLHE41 +RPS15A -TMEM231 +RPS26 -ZNF576 +CEP170B -KLRC4-KLRK1 +SOX4 -GUCY1A2 +HPCAL4 -UNC13A +RPS27A -MMD +KDELR1 -MED12L +DRAP1 -SURF6 +CLIP2 -MTMR2 +RPL35A -ZNF704 +RPL9 -ARHGDIA +RPL36A -PCDHGA8 +RPL28 -DHRS7B +RPS25 -ZNF576 +RPS17 -KLRC4 +RPL31 -SPRED3",
+      "ended": false,
+      "seed": 172026,
+      "prompt_sha256": "d6ea35179797bed12d495d3446c40302ac52a595ca89321dd9b4ab9bccc3b059",
+      "batch_drugs": [
+        "nepafenac",
+        "hexylresorcinol",
+        "pimozide",
+        "olanzapine",
+        "aztreonam",
+        "zileuton"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "zileuton",
+      "text": "+PLEC -CXCL2 +FN1 -CYP4B1 +FTH1 -SEMA4A +TMSB10 -KLRC4-KLRK1 +EEF1A2 -BHLHE41 +HLA-B -TMEM231 +LENG8 -GUCY1A2 +PKM -MMD +BCL9L -ARHGAP20 +PHLDA1 -ZNF576 +PRRC2A -MED12L +CEP170B -TMEM231 +TCIRG1 -CDKN2AIPNL +ISYNA1 -MRPS14 +BEST1 -ABITRAM +FN3K -SURF6 +LTBP3 -COMMD2 +PPARD -UNC13A +VEZF1 -ZNF576 +HPCAL4 -DYRK3",
+      "ended": false,
+      "seed": 172026,
+      "prompt_sha256": "5d5094475561bc2fcecb2e56fa843b952420c52946cdc2358305cde72109c504",
+      "batch_drugs": [
+        "nepafenac",
+        "hexylresorcinol",
+        "pimozide",
+        "olanzapine",
+        "aztreonam",
+        "zileuton"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

@@ -25,7 +25,7 @@ def digest(text):
 def batches(panel, donor, stage):
     # Similar SMILES lengths limit padding, with a reproducible shuffle per donor within groups.
     groups = (
-        [panel] if stage == "repeat" else [g for _, g in panel.groupby("catalog_batch")]
+        [panel] if stage != "screen" else [g for _, g in panel.groupby("catalog_batch")]
     )
     idx = 0
     for group in groups:
@@ -41,7 +41,9 @@ def batches(panel, donor, stage):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--device", default="cuda:0")
-    parser.add_argument("--stage", choices=["screen", "repeat"], default="screen")
+    parser.add_argument(
+        "--stage", choices=["screen", "repeat", "gate_repeat"], default="screen"
+    )
     parser.add_argument("--shard", type=int, default=0)
     parser.add_argument("--shards", type=int, default=1)
     parser.add_argument("--batch-limit", type=int, default=6)
@@ -49,8 +51,8 @@ def main():
     args = parser.parse_args()
     assert 0 <= args.shard < args.shards and args.batch_limit > 0
     panel = pd.read_csv("data/expanded_compounds.csv")
-    if args.stage == "repeat":
-        names = pd.read_csv(ROOT / "repeat_panel.csv").drug
+    if args.stage != "screen":
+        names = pd.read_csv(ROOT / f"{args.stage}_panel.csv").drug
         assert set(names).issubset(panel.drug)
         panel = panel[panel.drug.isin(names)]
     snapshot = snapshot_download(
@@ -158,7 +160,11 @@ def main():
                 if json.loads(path.read_text())["config"] != cfg:
                     raise ValueError(f"Changed input for {path}")
                 continue
-            seed = (170000 if args.stage == "screen" else 430000) + di * 1000 + idx
+            seed = (
+                {"screen": 170000, "repeat": 430000, "gate_repeat": 570000}[args.stage]
+                + di * 1000
+                + idx
+            )
             records = fit_batch(rows, prompts, seed)
             temp = path.with_suffix(".part")
             temp.write_text(

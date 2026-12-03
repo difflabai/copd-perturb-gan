@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 57,
+    "prompts_sha256": "fd486522c8bb015ab893e2cb0b15f867196d455ad9a48ca7e69d5875f9517e38"
+  },
+  "predictions": [
+    {
+      "drug": "abaloparatide",
+      "text": "+TMSB10 -NPC2 +HMGA1 -MT-CYB +PPARD -MT2A +MED15 -MT-ND5 +PLEC -IFI27 +PLP2 -ZNF576 +PKM -ARHGAP20 +C15ORF39 -KLRC4-KLRK1 +GPI -TMEM231 +INF2 -SEMA4A +PXN -KRIT1 +PHLDA1 -UNC13A +BAZ2A -NKAIN3 +ZMIZ2 -KLRC4 +BCL9L -ITGBL1 +SLC2A1 -IL1A +SOX13 -CDKN2AIPNL +EPN1 -KLRK1 +STARD10 -DHRS7B +SLC4A2 -MT-CO3",
+      "ended": false,
+      "seed": 171057,
+      "prompt_sha256": "92cab127a814bc0b395a1f4a756747c2f3ad281c0a9a21d92c221fbb0392547d",
+      "batch_drugs": [
+        "abaloparatide",
+        "teduglutide",
+        "pramlintide acetate",
+        "dasiglucagon",
+        "liraglutide",
+        "teriparatide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "teduglutide",
+      "text": "+TMSB10 -SFTPB +HMGA1 -SFTPA2 +CSF2RA -JUN +RBM25 -ALCAM +PLEC -SEMA4A +PPARD -ARHGAP20 +PKM -ZNF576 +PHLDA1 -PON3 +MED15 -KLRC4-KLRK1 +INF2 -TRIM6 +GPI -MMD +RPS15A -COQ9 +RPL30 -ZNF268 +INTS11 -COMMD2 +RPL36A -MID1IP1 +UBA52 -KLRK1 +HPCAL4 -DHRS7B +ITPA -FZD7 +STARD10 -TMEM231 +DKK3 -CCDC174",
+      "ended": false,
+      "seed": 171057,
+      "prompt_sha256": "1e380461e69bb69600f185b4cd55ca6a26fc5d4e8e5b4a7090772ebeb663bab6",
+      "batch_drugs": [
+        "abaloparatide",
+        "teduglutide",
+        "pramlintide acetate",
+        "dasiglucagon",
+        "liraglutide",
+        "teriparatide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "pramlintide acetate",
+      "text": "+TMSB10 -JUN +HMGA1 -MT-ND5 +RPL9 -ALCAM +RPL29 -SEMA4A +RPS27A -PON3 +RPL35A -KRIT1 +RPL17 -UNC13A +RPS15A -MT-CYB +RPS8 -NKAIN3 +UBA52 -COQ9 +KDELR1 -TMEM231 +RPS21 -ZNF576 +RPL37 -BHLHE41 +RPL31 -ARHGAP20 +RPS13 -KLRC4-KLRK1 +RPL11 -ZNF268 +RPS26 -CXCL2 +RPL19 -ZNF346 +RPL23A -MMD +RPL10 -KLRC4-KLRK1",
+      "ended": false,
+      "seed": 171057,
+      "prompt_sha256": "d67c2c2d3617710f161f6b0cfcddb75c832d02e5c30d9ff36633cb286d11e642",
+      "batch_drugs": [
+        "abaloparatide",
+        "teduglutide",
+        "pramlintide acetate",
+        "dasiglucagon",
+        "liraglutide",
+        "teriparatide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "dasiglucagon",
+      "text": "+TMSB10 -SFTPA2 +CSF2RA -SFTPB +FTH1 -SFTPD +RCAN3 -MT-ND5 +PHLDA1 -MT-CYB +MYL6 -MT2A +RPL35A -NFKBIZ +HMGA1 -APLP2 +RPS27A -ALCAM +RPS19 -PON3 +RPS21 -ARHGAP20 +MIF -JUNB +RPS29 -SEMA4A +RPS17 -KRIT1 +RPS15A -ARHGDIA +RPL17 -ATF4 +RPL31 -HEXA +UBA52 -NKAIN3 +RPLP2 -KLRC4-KLRK1 +STARD10 -MMD",
+      "ended": false,
+      "seed": 171057,
+      "prompt_sha256": "559dd566d9536c03c42c3d5c14c7db45fc69c7e1860c6a94794cfb1c26ce2f44",
+      "batch_drugs": [
+        "abaloparatide",
+        "teduglutide",
+        "pramlintide acetate",
+        "dasiglucagon",
+        "liraglutide",
+        "teriparatide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "liraglutide",
+      "text": "+FTH1 -MT2A +TMSB10 -PON3 +APOA2 -KLRC4-KLRK1 +FN1 -SEMA4A +SFTPA2 -NKAIN3 +MARCKSL1 -MORN2 +SOX4 -ARHGAP20 +PGK1 -SYT9 +RPS15A -TMEM231 +RPL35A -P2RY1 +RPL9 -TMEM231 +MYL6 -ZNF576 +RPL36 -MTMR2 +RPL29 -BHLHE41 +RPL36A -UNC13A +RPS27A -KRIT1 +FTL -PAK3 +RPS26 -BDNF +KDELR1 -ZNF704 +ISYNA1 -KLRC4-KLRK1",
+      "ended": false,
+      "seed": 171057,
+      "prompt_sha256": "93258000096be81f1bdfc6c4a480f8e1bdc92682c5d1b01b8ab577fe56a4b684",
+      "batch_drugs": [
+        "abaloparatide",
+        "teduglutide",
+        "pramlintide acetate",
+        "dasiglucagon",
+        "liraglutide",
+        "teriparatide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "teriparatide",
+      "text": "+RCAN3 -MT2A +TMSB10 -ARHGAP20 +PKM -MMD +MYL6 -DTX3 +RPS26 -KLRC4-KLRK1 +HMGA1 -TMEM231 +LIMS1 -ATF4 +C15ORF39 -KRIT1 +PFKFB4 -NKAIN3 +RPS27A -DHRS7B +PLEC -DYRK3 +DKK3 -ZNF346 +UBA52 -ABITRAM +ST13 -TMEM231 +GM2A -MTMR2 +PPARD -ITGBL1 +NKAIN1 -KLRK1 +MSI1 -ZNF576 +NKD2 -UNC13A +EEF1A2 -MRPS14",
+      "ended": false,
+      "seed": 171057,
+      "prompt_sha256": "14756b805d821f9ed6e9820ceab69f72325f0d488671256c7a6a41fd5fa923c7",
+      "batch_drugs": [
+        "abaloparatide",
+        "teduglutide",
+        "pramlintide acetate",
+        "dasiglucagon",
+        "liraglutide",
+        "teriparatide"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

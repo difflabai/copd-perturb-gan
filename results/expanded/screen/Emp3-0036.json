@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 36,
+    "prompts_sha256": "a4578e355e61402af3c6d0d762e97012f1fabd6ba61ceca492c99335de501147"
+  },
+  "predictions": [
+    {
+      "drug": "risperidone",
+      "text": "+FTH1 -CXCL2 +TMSB10 -ARHGAP20 +HLA-B -GUCY1A2 +HLA-A -MT2A +PLEC -SEMA4A +ACTG1 -ZNF12 +HLA-C -ZNF576 +CAST -LINS1 +PGK1 -EIF4B +CDH1 -KCTD8 +DHCR24 -KLRC4 +CPD -COMMD2 +IL13RA1 -TMEM231 +PRR36 -MED21 +LSR -ABITRAM +C15ORF39 -ZNF410 +ST6GALNAC5 -SYT9 +SCUBE3 -TIGD1 +RPS15A -SPX +CSF2RA -MRPS14",
+      "ended": false,
+      "seed": 172036,
+      "prompt_sha256": "5a38469cc487b874fe529d60a17e3b5fd38e17d544d4330cbcd662b420aa7c7f",
+      "batch_drugs": [
+        "risperidone",
+        "triclosan",
+        "lubiprostone",
+        "sertraline hydrochloride",
+        "benzocaine",
+        "topiramate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "triclosan",
+      "text": "+FTH1 -MT2A +TMSB10 -TFPI +PLEC -MT-ND5 +TCIRG1 -ZNF704 +SOX4 -GUCY1A2 +HLA-B -DYRK3 +CLIP2 -SEMA4A +KDELR1 -ZNF576 +VEGFA -TMEM231 +CTSD -SENP3 +SFTPA2 -UNC13A +C15ORF39 -DHRS7B +LSR -MAP9 +SLC4A2 -BHLHE41 +EEF1A2 -ZNF268 +ISYNA1 -MORN2 +PPARD -ZNF576 +RPS26 -SPRED3 +RNF187 -AIM2 +RPL36A -SPX",
+      "ended": false,
+      "seed": 172036,
+      "prompt_sha256": "f4820a2615277af9a4ac29702cf2495e00705a9d98401c9cf4bd506d155fb36a",
+      "batch_drugs": [
+        "risperidone",
+        "triclosan",
+        "lubiprostone",
+        "sertraline hydrochloride",
+        "benzocaine",
+        "topiramate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "lubiprostone",
+      "text": "+TMSB10 -ARHGAP20 +FTH1 -MMD +PLEC -DHRS7B +HPCAL4 -ZNF576 +VEGFA -KLRC4-KLRK1 +PHLDA1 -TMEM231 +EEF1A2 -SEMA4A +HMGA1 -UNC13A +GPI -BHLHE41 +MBD6 -KLRK1 +SLC4A2 -COMMD2 +SF3A2 -MTMR2 +CTDSP2 -AIM2 +TCIRG1 -MED12L +PRRC2A -DHRS7B +PKM -PTER +PLBD2 -ARHGDIA +ISYNA1 -CCNT1 +C15ORF39 -ZNF268 +MYRF -GUCY1A2",
+      "ended": false,
+      "seed": 172036,
+      "prompt_sha256": "0b440b85dc6358f923d9bebdda92497687629e8ebd7d70b74c9dc7cd450470c2",
+      "batch_drugs": [
+        "risperidone",
+        "triclosan",
+        "lubiprostone",
+        "sertraline hydrochloride",
+        "benzocaine",
+        "topiramate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "sertraline hydrochloride",
+      "text": "+TMSB10 -CXCL2 +PFKFB4 -ARHGAP20 +NKAIN1 -ATF4 +PRR36 -DHRS7B +DPH2 -KRIT1 +VEZF1 -ZNF576 +RNF187 -PICK1 +DDX42 -KLRC4-KLRK1 +PXN -TMEM231 +LSR -SEMA4A +BAZ2A -ABITRAM +NUDT1 -BHLHE41 +SMIM26 -PIP4P1 +PLEC -KLRK1 +BCL9L -H1-4 +ISYNA1 -COMMD2 +HPCAL4 -ARHGDIA +SLC25A53 -UNC13A +MGRN1 -KLRC4 +MPI -MED12L",
+      "ended": false,
+      "seed": 172036,
+      "prompt_sha256": "4fd8f12ebb8c781dcc86038cfbd07c0327a2c7ee7110dcecda9e0a2c1bf224b5",
+      "batch_drugs": [
+        "risperidone",
+        "triclosan",
+        "lubiprostone",
+        "sertraline hydrochloride",
+        "benzocaine",
+        "topiramate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "benzocaine",
+      "text": "+IGF2 -FOSB +TMSB10 -ARHGAP20 +FTH1 -SEMA4A +PXN -PIP4P1 +CSNK1D -NEFH +PCBP1 -SRSF10 +HMGA1 -KCTD8 +COPG1 -ADCK5 +COL6A3 -ZNF576 +SLC25A6 -PYGO2 +SELENON -ANKRD50 +OS9 -DYRK3 +CSTB -PICK1 +CLMN -ARHGDIA +RNF44 -EDC3 +CCDC85B -KBTBD6 +ZMIZ2 -DTX3 +LTBP3 -PPP1R18 +MT-ND4L -LIN7C +DGCR6L -TMEM231",
+      "ended": false,
+      "seed": 172036,
+      "prompt_sha256": "ce0e2288efed6c548bbafe0c7d73a4a1ec5860541141b18f968399949c318061",
+      "batch_drugs": [
+        "risperidone",
+        "triclosan",
+        "lubiprostone",
+        "sertraline hydrochloride",
+        "benzocaine",
+        "topiramate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "topiramate",
+      "text": "+TMSB10 -CYP4B1 +HLA-B -FOSB +PKM -ALCAM +ALDOA -NKAIN3 +PLEC -MMD +PGK1 -CTTNBP2NL +HLA-A -GUCY1A2 +HNRNPH1 -ZNF576 +RPS27A -AGO3 +ENO1 -TMEM231 +WFDC2 -KLRK1 +KRT18 -MTMR2 +FAS -PON3 +MYH9 -ZNF704 +RPS19 -DNAJB12 +INF2 -KLRC4-KLRK1 +PPIA -DYRK3 +CD9 -P2RY1 +IL27RA -SPOCK1 +MYL6 -ARHGDIA",
+      "ended": false,
+      "seed": 172036,
+      "prompt_sha256": "e3dbe2d74b6a2637212f761f98e87ecc011532c3b7c8084764c0b342a49769fd",
+      "batch_drugs": [
+        "risperidone",
+        "triclosan",
+        "lubiprostone",
+        "sertraline hydrochloride",
+        "benzocaine",
+        "topiramate"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

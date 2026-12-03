@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 19,
+    "prompts_sha256": "b4f8d913b5c5fdcab8a3653065670c7968d010d29d40e88cc0d102fa04f8ff19"
+  },
+  "predictions": [
+    {
+      "drug": "ibuprofen",
+      "text": "+TMSB10 -SFTPA2 +FTH1 -MT2A +HLA-B -MT-ND5 +PLEC -ARHGAP20 +RNF187 -ATF4 +C15ORF39 -TMEM231 +GPI -ZNF576 +DDX42 -UNC13A +DPH2 -SEMA4A +PXN -LINS1 +CLIP2 -KLRC4-KLRK1 +CEP170B -COMMD2 +ISYNA1 -KLRK1 +HPCAL4 -MTMR2 +CORO7 -KLRC4 +PKM -PCDHGA8 +STARD10 -MMD +BEST1 -SURF6 +PRR36 -FZD7 +GJA3 -DPM2",
+      "ended": false,
+      "seed": 170019,
+      "prompt_sha256": "67a13b2f71cd6818b2b908f1172e3e6959bb5cf528d8fabe9fb2f34f4642f8e1",
+      "batch_drugs": [
+        "ibuprofen",
+        "acarbose",
+        "indomethacin",
+        "selumetinib",
+        "venetoclax",
+        "cefaclor"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "acarbose",
+      "text": "+TMSB10 -SFTPA2 +FN1 -MT2A +PLEC -JUN +FTH1 -ELF3 +INF2 -FOSB +ACTG1 -TFPI +PLEC -YBX3 +PIK3IP1 -CYP4B1 +RASA4 -SEMA4A +PFKFB4 -ATF4 +EPS8L1 -PON3 +TMEM130 -RND3 +KRT18 -SPOCK1 +MARCKSL1 -MMD +CTSD -ZNF576 +TCIRG1 -MTMR2 +IL27RA -AIM2 +E2F5 -TMEM231 +PRR36 -MED12L +SRPX2 -PRRC2C",
+      "ended": false,
+      "seed": 170019,
+      "prompt_sha256": "e36b85501e3417391541498981efc64ce483e7f1d4eda650fcfb52f859e7f24d",
+      "batch_drugs": [
+        "ibuprofen",
+        "acarbose",
+        "indomethacin",
+        "selumetinib",
+        "venetoclax",
+        "cefaclor"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "indomethacin",
+      "text": "+TMSB10 -SFTPD +FTH1 -NFKBIZ +ACTG1 -SEMA4A +PLEC -KLRC4-KLRK1 +HLA-B -ARHGAP20 +SOX4 -MMD +EEF1A2 -ZNF576 +RPLP2 -H1-4 +RPS15A -ARHGDIA +RPS23 -SRSF10 +RPL35A -ATF4 +S100A1 -UNC13A +RPS19 -TMEM231 +RPS17 -BHLHE41 +EEF1A1 -ZNF704 +RPL36 -NKAIN3 +RPS27A -MTMR2 +RPL36A -ARRDC4 +ISYNA1 -SPX +RPL9 -AIM2",
+      "ended": false,
+      "seed": 170019,
+      "prompt_sha256": "e50abc1a68ef0ea39b399590ee6eabbd297ce5acbcdd11ed9ea40ed03ffc0479",
+      "batch_drugs": [
+        "ibuprofen",
+        "acarbose",
+        "indomethacin",
+        "selumetinib",
+        "venetoclax",
+        "cefaclor"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "selumetinib",
+      "text": "+FN1 -CXCL2 +FTH1 -MT2A +TMSB10 -FOSB +PLEC -NFKB1 +C15ORF39 -PTP4A1 +EEF1A2 -PON3 +ACTG1 -P2RY1 +ACTB -BHLHE41 +C15ORF39 -NKAIN3 +BCL9L -GUCY1A2 +PHLDA1 -SEMA4A +NCOR2 -MT-ND5 +SLC4A2 -MTMR2 +TCIRG1 -TMEM231 +CTSD -KLRC4-KLRK1 +CTDSP2 -MED12L +SMYD2 -SURF6 +TGFBI -ZNF576 +RRP1 -SYT9 +DPH2 -AGO3",
+      "ended": false,
+      "seed": 170019,
+      "prompt_sha256": "3cc386b1411886a5ba0f60bccca57f256314b36893981f1aaff8aa7a34112fe0",
+      "batch_drugs": [
+        "ibuprofen",
+        "acarbose",
+        "indomethacin",
+        "selumetinib",
+        "venetoclax",
+        "cefaclor"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "venetoclax",
+      "text": "+TMSB10 -JUN +RCAN3 -MT-CYB +RIPPLY3 -CXCL2 +RCAN3 -MT2A +CSF2RA -ELF3 +GDPD4 -MT-ND5 +ZC3H3 -SFTPD +RIPPLY3 -KLF6 +PYCR1 -FOSB +FN1 -PPP1R15A +GATD1 -ERRFI1 +MDK -TXNIP +CIB3 -NFKBIZ +PSMG3 -TM4SF1 +CIB3 -EZR +STAC2 -GPRC5A +CHRNB4 -RRAD +GRXCR2 -AKAP13 +NUDC -LTBP1 +FTH1 -DTX3",
+      "ended": false,
+      "seed": 170019,
+      "prompt_sha256": "7e9bc568c0bc69ddf3840b6572ccaac1ea84b8062fa008311a0120c84e87a89a",
+      "batch_drugs": [
+        "ibuprofen",
+        "acarbose",
+        "indomethacin",
+        "selumetinib",
+        "venetoclax",
+        "cefaclor"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cefaclor",
+      "text": "+TMSB10 -SFTPA2 +SOX4 -MT2A +ACTG1 -FOSB +FTH1 -JUN +PLEC -TFPI +FN1 -YBX3 +ACTB -RND3 +C15ORF39 -RYBP +TCIRG1 -SEMA4A +ISYNA1 -PPP2CB +INF2 -ATF4 +NACC2 -ARHGDIA +HTATIP2 -DPP9 +ST6GALNAC5 -SYT9 +MARCKSL1 -SAR1A +STARD10 -COPS2 +CTSD -NKAIN3 +SLC4A2 -FZD7 +PRR36 -CCNT1 +LTBP3 -RSL24D1",
+      "ended": false,
+      "seed": 170019,
+      "prompt_sha256": "1ee5f82fb59ee2d419b3407a07eea8ba736ccebf7eb416d1918f47094a8c70b8",
+      "batch_drugs": [
+        "ibuprofen",
+        "acarbose",
+        "indomethacin",
+        "selumetinib",
+        "venetoclax",
+        "cefaclor"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

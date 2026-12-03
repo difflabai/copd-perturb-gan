@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 15,
+    "prompts_sha256": "09de20973ed4573afa67503b5df8a71f12bb8a246a63278f01d2008e6926a8ea"
+  },
+  "predictions": [
+    {
+      "drug": "clozapine",
+      "text": "+CSF2RA -MT-CYB +TMSB10 -MT-CO3 +FTH1 -MT-ND5 +PLEC -MT-ND1 +FN1 -MT2A +LSR -CXCL2 +ZMIZ2 -SEMA4A +OGA -MT-ND4L +NKAIN1 -ARHGDIA +PFKFB4 -HDLBP +VEZF1 -DYNLL1 +C4BPB -ARHGAP20 +SMYD2 -TMEM231 +CLIP2 -ATF4 +SOX4 -UNC13A +PRR36 -KRIT1 +C15ORF39 -DHRS7B +CIB1 -COMMD2 +BCL9L -DYRK3 +INF2 -PICK1",
+      "ended": false,
+      "seed": 171015,
+      "prompt_sha256": "678ffdd950e872be252d763ce5a7f68ae1e7e27f20b38776cdf735fd033a12b1",
+      "batch_drugs": [
+        "clozapine",
+        "cefaclor",
+        "elafibranor",
+        "bumetanide",
+        "podofilox",
+        "acetylcysteine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cefaclor",
+      "text": "+FN1 -JUN +TMSB10 -EZR +FTH1 -FOSB +SOX4 -MT2A +ACTG1 -AKAP13 +TGFBI -CCN1 +PLEC -RRAD +CTSD -MT-ND5 +RFX1 -SRSF7 +INF2 -TFPI +EEF1A2 -TOP1 +PSG5 -JUNB +MARCKSL1 -PPP2CB +TCIRG1 -RTN4 +RPS15A -APLP2 +SLC4A2 -PRRC2C +ST6GALNAC5 -KIF5B +PRR36 -RND3 +RPS25 -TLE4 +ISYNA1 -EMP1",
+      "ended": false,
+      "seed": 171015,
+      "prompt_sha256": "766f33b70a928fb9d27494e2e6a0fcf433631e7c9d797c43b6aa876ac0def754",
+      "batch_drugs": [
+        "clozapine",
+        "cefaclor",
+        "elafibranor",
+        "bumetanide",
+        "podofilox",
+        "acetylcysteine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "elafibranor",
+      "text": "+FTH1 -ARHGAP20 +TMSB10 -SEMA4A +CLIP2 -TMEM231 +PLEC -UNC13A +RETREG3 -ZNF576 +VEZF1 -KBTBD6 +PRR36 -IL1A +C15ORF39 -KLRK1 +PLP2 -DHRS7B +BAZ2A -LINS1 +CD276 -BHLHE41 +STARD10 -MED12L +NKAIN1 -DYRK3 +PRR36 -TRIM54 +HPCAL4 -MMD +MEF2D -KLRC4-KLRK1 +PKM -SOX12 +ISYNA1 -COMMD2 +SOX4 -ZNF576 +ZMIZ2 -DHRS7B",
+      "ended": false,
+      "seed": 171015,
+      "prompt_sha256": "f470e49fcfd19a880ece5bfcbb11c8a6da93ce8242c1c3b8aa62c261ddb18450",
+      "batch_drugs": [
+        "clozapine",
+        "cefaclor",
+        "elafibranor",
+        "bumetanide",
+        "podofilox",
+        "acetylcysteine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "bumetanide",
+      "text": "+TMSB10 -CXCL2 +FTH1 -RTN4 +PLEC -SEMA4A +ACTG1 -SURF6 +FTL -NCOA6 +C15ORF39 -BHLHE41 +RPS27A -ZNF576 +RPL35A -SYT9 +RPL31 -TMEM231 +RPL18A -MMD +RPS25 -MED12L +RPS15A -UNC13A +RPL17 -TMEM231 +RPLP2 -KLRC4 +RPL36 -ZNF365 +SMIM26 -ZNF576 +RPL9 -UNC13A +RPL36A -ARHGAP20 +RPL11 -KLRC4-KLRK1 +RPS17 -MB",
+      "ended": false,
+      "seed": 171015,
+      "prompt_sha256": "8ff2489bbf03256c38fc1251f308e84b1b4c5b6f5cbd1a7a9ebd5433df2e8e3b",
+      "batch_drugs": [
+        "clozapine",
+        "cefaclor",
+        "elafibranor",
+        "bumetanide",
+        "podofilox",
+        "acetylcysteine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "podofilox",
+      "text": "+ACTB -SFTPD +FN1 -MT2A +TMSB10 -ETNK1 +PLEC -SYT9 +ACTG1 -TMEM231 +PKM -ZNF365 +PGK1 -QTRT1 +KDELR1 -CDKN2AIPNL +PPP1CA -MED12L +CNIH4 -SRSF10 +MYL6 -DHRS7B +GPX4 -FZD7 +STARD10 -ZNF576 +C15ORF39 -SURF6 +DVL3 -LINS1 +CAMKK2 -SEMA4A +LSR -BHLHE41 +EEF1A2 -MMD +DXO -MTMR2 +RASA4 -SPRED3",
+      "ended": false,
+      "seed": 171015,
+      "prompt_sha256": "50693a5aa8432e98199d10d5534b971fbfd5b66fc1dfe63369ebf4e1fb5af718",
+      "batch_drugs": [
+        "clozapine",
+        "cefaclor",
+        "elafibranor",
+        "bumetanide",
+        "podofilox",
+        "acetylcysteine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "acetylcysteine",
+      "text": "+FTH1 -SFTPA2 +FN1 -MT2A +TMSB10 -ALCAM +PLEC -SEMA4A +C15ORF39 -SDC4 +MARCKSL1 -TFPI +KRT18 -ZNF704 +ACTG1 -TMEM231 +PKM -DOCK3 +ACTB -MED12L +EEF1A2 -SURF6 +ZMIZ2 -UNC13A +INF2 -DPM2 +PRR36 -PCDHGA8 +CEP170B -ZNF576 +DPH2 -DHRS7B +TCIRG1 -SPRED3 +AGRN -SENP3 +DVL3 -BHLHE41 +STARD10 -GINS3",
+      "ended": false,
+      "seed": 171015,
+      "prompt_sha256": "5b7890d4aebe90727c681d29ae96779c567d835c2e169f2abd5bd2ed3ca78917",
+      "batch_drugs": [
+        "clozapine",
+        "cefaclor",
+        "elafibranor",
+        "bumetanide",
+        "podofilox",
+        "acetylcysteine"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 21,
+    "prompts_sha256": "2a3811ebb3a9ed1c8ab5a97dec97738ad7115296b6bf849ec459f17ab1d5e2c1"
+  },
+  "predictions": [
+    {
+      "drug": "triclosan",
+      "text": "+TMSB10 -MT-CYB +FTH1 -MT-ND5 +PLEC -MT2A +FN1 -CXCL2 +SOX4 -FOSB +RPLP2 -CYP4B1 +RPL23A -GUCY1A2 +RPS15A -TMEM231 +PHLDA1 -DYRK3 +RPS25 -LIF +KDELR1 -ZNF576 +RPL17 -DHRS7B +RPL36A -SPX +RPL35A -SEMA4A +RPS17 -NKAIN3 +VEZF1 -BHLHE41 +RPS27A -KLRK1 +RPL18A -SUCO +RPS26 -AGO3 +UBA52 -SYT9",
+      "ended": false,
+      "seed": 171021,
+      "prompt_sha256": "0a4fd1ee62a98564ac80ee8143856a90f7a68e8b189725a9d21d27b928db962f",
+      "batch_drugs": [
+        "triclosan",
+        "ciclesonide",
+        "clindamycin",
+        "gefitinib",
+        "alcaftadine",
+        "fulvestrant"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ciclesonide",
+      "text": "+CACNG2 -MT-CYB +SEC14L5 -JUN +PTCRA -SFTPD +IRAG1 -MT2A +EMC10 -FOSB +PYCR1 -GPRC5A +NUDC -AKAP13 +ERMAP -RND3 +TIMM10 -SDC4 +ZNF529 -ARHGAP20 +FTH1 -JUNB +CSF2RA -NFKBIZ +LDHAL6A -MYO5A +ENPP2 -AIM2 +PCLAF -ATF4 +POLE2 -KCMF1 +SLC39A14 -SENP3 +ALAS1 -EDC3 +IGDCC4 -ARHGDIA +TMSB10 -DTX3",
+      "ended": false,
+      "seed": 171021,
+      "prompt_sha256": "6061391627e4e2cb43ccf76ee0df36238e3d7e9fba08cdc27f04b872febef36f",
+      "batch_drugs": [
+        "triclosan",
+        "ciclesonide",
+        "clindamycin",
+        "gefitinib",
+        "alcaftadine",
+        "fulvestrant"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "clindamycin",
+      "text": "+TMSB10 -NPC2 +FTH1 -CXCL2 +PLEC -KLF6 +PFKFB4 -MT2A +LENG8 -MT-CYB +BRPF3 -SDC4 +ISYNA1 -IFI27 +SLC4A2 -ZNF576 +TCIRG1 -DSTN +BAZ2A -TMEM116 +SOX13 -DYNLL1 +ZNF496 -SURF6 +MEN1 -GADD45A +GATAD2B -TFPI2 +GLRX2 -TRIM6 +IDUA -ATF4 +DVL3 -CCN1 +SREBF1 -CDKN2AIPNL +MINK1 -CALB2 +ZFYVE1 -LINS1",
+      "ended": false,
+      "seed": 171021,
+      "prompt_sha256": "c3548b1f51223d0da32f54878e4617a4f6dcc81f6818086da40d780eb33d65af",
+      "batch_drugs": [
+        "triclosan",
+        "ciclesonide",
+        "clindamycin",
+        "gefitinib",
+        "alcaftadine",
+        "fulvestrant"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "gefitinib",
+      "text": "+TMSB10 -JUN +FTH1 -FOSB +RCAN3 -RRAD +FN1 -EZR +PLEC -SRRM2 +CSF2RA -PPP1R15A +SQSTM1 -PRRC2C +ACTG1 -SRSF7 +RPL35A -PON3 +RPL17 -DOCK3 +RPL34 -MT2A +RPS15A -HEXA +RPL36 -KRIT1 +RPLP2 -TLE4 +LSR -ETNK1 +RPS27A -DNAJC1 +RPS23 -ZNF281 +UBA52 -PELO +RPS19 -DNM1L +RPS21 -MAP4K3",
+      "ended": false,
+      "seed": 171021,
+      "prompt_sha256": "8d64d717dfc36055835086c2130309fd3c2e219fcb8d5dc05b0ea0670178f39a",
+      "batch_drugs": [
+        "triclosan",
+        "ciclesonide",
+        "clindamycin",
+        "gefitinib",
+        "alcaftadine",
+        "fulvestrant"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "alcaftadine",
+      "text": "+FN1 -FOSB +FTH1 -SDC4 +TMSB10 -ASPH +PLEC -APLP2 +PABPC1 -SRSF7 +UBC -SEMA4A +PPARD -S100A16 +ZMIZ2 -KLRC4-KLRK1 +VEGFA -DYRK3 +CDH1 -DOCK3 +CIB1 -SAR1A +EIF4H -SYT9 +PRKCZ -AQP1 +IL13RA1 -MMD +LITAF -MED12L +PXN -DPM2 +MED15 -TMEM231 +DXO -BHLHE41 +C15ORF39 -ARHGAP20 +AFAP1 -ARMC3",
+      "ended": false,
+      "seed": 171021,
+      "prompt_sha256": "952878d08dc6f312b4e34109f36260181ea0e3e7744b0e895ce11e166b2b3a78",
+      "batch_drugs": [
+        "triclosan",
+        "ciclesonide",
+        "clindamycin",
+        "gefitinib",
+        "alcaftadine",
+        "fulvestrant"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "fulvestrant",
+      "text": "+TMSB10 -SFTPA2 +NOX5 -MT-ND5 +CSF2RA -MT-CYB +RPL35A -MT2A +RPL37 -AKAP13 +RPL17 -EZR +RPS25 -FOSB +RPS27A -C4BPA +RPS21 -SRRM2 +RPL31 -NFKBIZ +RPS15A -TOP1 +UBA52 -PPP1R15A +RPL9 -SRSF7 +RPLP1 -DUSP14 +RPLP2 -SEMA4A +RPL24 -ZNF704 +RPS17 -KLRC4-KLRK1 +KDELR1 -DNM1L +RPL36A -KIAA0753 +UQCRB -CTTNBP2NL",
+      "ended": false,
+      "seed": 171021,
+      "prompt_sha256": "5a96b80e40646433a2d557436eed9feb05b096557207840b9fa11f3a53ea8fe0",
+      "batch_drugs": [
+        "triclosan",
+        "ciclesonide",
+        "clindamycin",
+        "gefitinib",
+        "alcaftadine",
+        "fulvestrant"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

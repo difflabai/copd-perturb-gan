@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 38,
+    "prompts_sha256": "bd01c13e3b9fb55867913c05a42b31052e202833456b36de91007b4d5d78cafc"
+  },
+  "predictions": [
+    {
+      "drug": "istradefylline",
+      "text": "+FTH1 -MT2A +TMSB10 -MT-ND5 +FN1 -ALCAM +C15ORF39 -CXCL2 +PLEC -JUNB +ACTG1 -TFPI +PRR36 -SENP3 +PFKFB4 -ATF4 +SMIM26 -PPP1R15A +DVL3 -SEMA4A +CEP170B -ZNF576 +CTSD -SURF6 +LTBP3 -BHLHE41 +RPS15A -KLRC4-KLRK1 +ISYNA1 -MTMR2 +RPS25 -DPM2 +EEF1A2 -SPX +SPDEF -MED12L +CAMKK2 -TMEM231 +GM2A -ZNF576",
+      "ended": false,
+      "seed": 171038,
+      "prompt_sha256": "87e8e5a6f9583350eaafc670245ea2e0cd01f29cd7e0c0b4a03c0f86282dd745",
+      "batch_drugs": [
+        "istradefylline",
+        "ioversol",
+        "stiripentol",
+        "triamcinolone acetonide",
+        "aripiprazole",
+        "duvelisib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ioversol",
+      "text": "+PLEC -MT2A +AHNAK -FOSB +PSAP -MT-ND1 +MYH9 -MT-CYB +APLP2 -TOP1 +STT3A -MT-CO3 +HSPA8 -TXNIP +HNRNPA3 -FTL +APP -KLF6 +CALM3 -MT-ND5 +RCN1 -CD55 +PRKAR1A -TXNDC17 +DYNC1H1 -RND3 +OS9 -RTN4 +SYNCRIP -ATF4 +SERPINH1 -RASAL2 +NCKIPSD -H1-2 +MYL6 -ROMO1 +EHBP1L1 -IWS1 +MKRN1 -H1-0",
+      "ended": false,
+      "seed": 171038,
+      "prompt_sha256": "76458c31cde870c7dbd64612b47cf2d64890256b31bd09e7f95acda72a1fb389",
+      "batch_drugs": [
+        "istradefylline",
+        "ioversol",
+        "stiripentol",
+        "triamcinolone acetonide",
+        "aripiprazole",
+        "duvelisib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "stiripentol",
+      "text": "+PLEC -SFTPA2 +H1-0 -SFTPA1 +KLF10 -LMO7 +CFAP20DC -ATP1B1 +CSF2RA -CYB5A +EGR1 -KRT8 +CRABP2 -SFTPD +BIRC7 -MT2A +ARMH1 -GPRC5A +BHLHE40 -CRIM1 +DUSP15 -CSNK1A1 +SQSTM1 -TPI1 +PHLDA2 -KCMF1 +CEP170B -MIA2 +UPP1 -YBX3 +SLC28A3 -CSNK1G1 +MARCKSL1 -ETNK1 +CACNG2 -STRAP +CHRNB4 -UBXN1 +PFKFB4 -IGF2",
+      "ended": false,
+      "seed": 171038,
+      "prompt_sha256": "2e83bfb5edbd33b5640e27728ccfde83e50b3dbedcfbb55d71fa04bfbd4f9a1c",
+      "batch_drugs": [
+        "istradefylline",
+        "ioversol",
+        "stiripentol",
+        "triamcinolone acetonide",
+        "aripiprazole",
+        "duvelisib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "triamcinolone acetonide",
+      "text": "+ACTG1 -MT2A +ACTB -FOSB +TMSB10 -JUN +FTH1 -EZR +PLEC -C4BPA +FN1 -ALCAM +C15ORF39 -CXCL2 +KDELR1 -SYT9 +CEP170B -SEMA4A +VEZF1 -DYRK3 +TGFBI -PON3 +RPS15A -AGO3 +IHO1 -KIF5B +SFTPA2 -BHLHE41 +ISYNA1 -DHRS7B +EEF1A2 -MTMR2 +SMYD2 -ZNF576 +HPCAL4 -MED12L +RPS27A -ARHGAP20 +CD276 -TMEM231",
+      "ended": false,
+      "seed": 171038,
+      "prompt_sha256": "24d8d8a06eb0a2840b0ccbfa4dde793264e3535469de8c80c0e8f0edb9559a84",
+      "batch_drugs": [
+        "istradefylline",
+        "ioversol",
+        "stiripentol",
+        "triamcinolone acetonide",
+        "aripiprazole",
+        "duvelisib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "aripiprazole",
+      "text": "+FTH1 -RTN4 +TMSB10 -PPP1R15A +C15ORF48 -MED13 +ACTG1 -CTTNBP2NL +CSTB -MT2A +PGK1 -SURF6 +CHI3L1 -SPRED3 +CAST -TMEM231 +KDELR1 -ZNF576 +LITAF -SPX +HSPB1 -ZNF365 +ACTB -LINS1 +P4HA1 -DNM1L +ARPC1A -EDC3 +CDH1 -ZNF12 +CIB1 -CCDC88A +CLMN -FZD7 +ELF3 -GBF1 +GAPDH -ZNF704 +FN1 -SLC13A3",
+      "ended": false,
+      "seed": 171038,
+      "prompt_sha256": "d01b6e7197d3546acb5b8d7378467c541bc4d1e14dba8057a66756b793b7e865",
+      "batch_drugs": [
+        "istradefylline",
+        "ioversol",
+        "stiripentol",
+        "triamcinolone acetonide",
+        "aripiprazole",
+        "duvelisib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "duvelisib",
+      "text": "+TMSB10 -MT-CYB +FN1 -MT-ND5 +FTH1 -FOSB +ACTB -TOP1 +PLEC -MT2A +SOX4 -EZR +OCIAD2 -RRAD +RFX1 -AHR +NUDC -RTN4 +LPP -CSNK1A1 +TGFBI -EPS8 +SLC4A2 -TFPI +VWA1 -SRSF7 +INF2 -RND3 +GSDMA -DOCK3 +KDELR1 -MAP4K3 +IFITM3 -TLE4 +CGN -LIF +ISYNA1 -HAS2 +CEP170B -CRIM1",
+      "ended": false,
+      "seed": 171038,
+      "prompt_sha256": "44e40e354ef80b227df96fae82d18b80b3135ee913a44c15deda96ede4150b58",
+      "batch_drugs": [
+        "istradefylline",
+        "ioversol",
+        "stiripentol",
+        "triamcinolone acetonide",
+        "aripiprazole",
+        "duvelisib"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

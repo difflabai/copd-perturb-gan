@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 47,
+    "prompts_sha256": "9b5e8ecd9c72e27d3a5030406174a3cb8806615a2f3209ce5520e3319444ee64"
+  },
+  "predictions": [
+    {
+      "drug": "chlorpheniramine maleate",
+      "text": "+TMSB10 -SFTPD +FTH1 -CXCL2 +FN1 -MT-ND5 +IFI27 -MT-ND4 +CSTB -MT-CYB +PLEC -MT2A +VEGFA -FOSB +UPP1 -TOP1 +IFITM3 -SRSF7 +INF2 -SRRM2 +MDK -CRIM1 +MEST -DNM1L +EEF1A2 -ETNK1 +RCAN3 -NKAIN3 +PGK1 -SEMA4A +C15ORF39 -MT-CO3 +KDELR1 -SENP3 +RPL18A -ZNF704 +RPS25 -ZNF576 +OCIAD2 -KLRC4-KLRK1",
+      "ended": false,
+      "seed": 170047,
+      "prompt_sha256": "cec5b7cd5623c75dda93907ae1fa322bf013c595882737a766e32d1c467da1b2",
+      "batch_drugs": [
+        "chlorpheniramine maleate",
+        "mitapivat",
+        "desoximetasone",
+        "piroxicam",
+        "nadolol",
+        "meropenem"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "mitapivat",
+      "text": "+TMSB10 -MT-CYB +FTH1 -MT2A +FN1 -JUN +SOX4 -FOSB +PLEC -SRSF7 +C15ORF39 -PPP1R15A +KDELR1 -TFPI +PGK1 -RRAD +PRR36 -ALCAM +MEST -AHCYL1 +LITAF -DNAJA1 +CSNK1D -EZR +ST6GALNAC5 -ETNK1 +TGFBI -ZNF704 +EEF1A2 -PHF6 +STARD10 -TMEM231 +PYGB -SURF6 +ISYNA1 -ZNF576 +TCIRG1 -SEMA4A +ARPC1A -SPRED3",
+      "ended": false,
+      "seed": 170047,
+      "prompt_sha256": "a0d8768fe62eb4b5ad36275e56c533d74d00fe3fc252a54ea0f491797406f520",
+      "batch_drugs": [
+        "chlorpheniramine maleate",
+        "mitapivat",
+        "desoximetasone",
+        "piroxicam",
+        "nadolol",
+        "meropenem"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "desoximetasone",
+      "text": "+PLEC -MT2A +TMSB10 -JUN +FN1 -CYP4B1 +CTSD -AQP1 +FTH1 -SEMA4A +OCIAD2 -ZNF576 +HLA-B -SPOCK1 +BCL9L -AIM2 +PRRC2A -DHRS7B +CDH3 -ATF4 +MARCKSL1 -CH25H +GPI -MMD +RPS15A -TMEM231 +TCIRG1 -PTER +ISYNA1 -DYRK3 +RRP1 -NKAIN3 +CD276 -STXBP4 +STARD10 -GUCY1A2 +PRR36 -MAP9 +CRTC1 -UNC13A",
+      "ended": false,
+      "seed": 170047,
+      "prompt_sha256": "5352610cf43bcbf26fe744c918dee7e80d4b043befd9234e5613a8cd580c3cf5",
+      "batch_drugs": [
+        "chlorpheniramine maleate",
+        "mitapivat",
+        "desoximetasone",
+        "piroxicam",
+        "nadolol",
+        "meropenem"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "piroxicam",
+      "text": "+TMSB10 -SFTPA2 +PLEC -NPC2 +FN1 -CXCL2 +FTH1 -MT2A +CTSD -ELF3 +CLIP2 -ARHGAP20 +C15ORF39 -ZNF576 +ZFYVE1 -KLRC4-KLRK1 +TCIRG1 -KLRC4 +PRRC2A -TMEM231 +LSR -SEMA4A +PKM -BHLHE41 +GPI -MED12L +MED15 -DYRK3 +CDH1 -MMD +BAZ2A -ZNF704 +PLEC -MTMR2 +BCL9L -PCDHGA8 +CEP170B -MRPS14 +LTBP3 -DHRS7B",
+      "ended": false,
+      "seed": 170047,
+      "prompt_sha256": "82b88d29f1b563d9cda8cddab35ca249ebf89e8da024c91464f6dda6adbddd81",
+      "batch_drugs": [
+        "chlorpheniramine maleate",
+        "mitapivat",
+        "desoximetasone",
+        "piroxicam",
+        "nadolol",
+        "meropenem"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "nadolol",
+      "text": "+FN1 -NPC2 +TMSB10 -CXCL2 +ACTB -MT-ND4 +PKM -MT-CYB +PLEC -MT-CO2 +SLC2A1 -MT-CO3 +GPI -MT-ND3 +HMGA1 -MT-ATP6 +PFKFB4 -MT-ND1 +SLC4A2 -SLC34A2 +DUSP5 -SFTPB +DOT1L -MT2A +TCIRG1 -ELF3 +EGR1 -S100A6 +LTBP3 -KLF6 +NCOR2 -JUND +SLC1A5 -S100A10 +C15ORF39 -YBX3 +ZBED6 -APOE +ZMIZ1 -MT-ND4L",
+      "ended": false,
+      "seed": 170047,
+      "prompt_sha256": "b612f196fb2e2f69c510be9ca2d53588e629c83e4a2b8d61f871821d7fb4964f",
+      "batch_drugs": [
+        "chlorpheniramine maleate",
+        "mitapivat",
+        "desoximetasone",
+        "piroxicam",
+        "nadolol",
+        "meropenem"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "meropenem",
+      "text": "+FN1 -MT2A +FTH1 -AKAP13 +TMSB10 -EZR +MDK -RRAD +RFX1 -FOSB +TGFBI -RND3 +SOX4 -PPP1R15A +PFKFB4 -PRRC2C +INF2 -CRIM1 +EEF1A2 -SRSF7 +PTCRA -ATP6V1D +CSRP1 -DOCK3 +KDELR1 -CSNK1A1 +PRR36 -RYBP +RGS14 -MYEF2 +GPR55 -CDH11 +TLR9 -RO60 +SMARCD3 -DPM2 +CORO7 -KCMF1 +GM2A -ZNF704",
+      "ended": false,
+      "seed": 170047,
+      "prompt_sha256": "0b0bdb38a7db91b8ee75cef14e0e55883e33a191307c42ba7163953c51d8a64e",
+      "batch_drugs": [
+        "chlorpheniramine maleate",
+        "mitapivat",
+        "desoximetasone",
+        "piroxicam",
+        "nadolol",
+        "meropenem"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

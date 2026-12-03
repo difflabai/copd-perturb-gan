@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 13,
+    "prompts_sha256": "c487de60569f294a622f6c7f89b7ae8c75708ac3ce90db2d8656290d9963124b"
+  },
+  "predictions": [
+    {
+      "drug": "terlipressin",
+      "text": "+TMSB10 -MT-CYB +FTH1 -MT2A +PLEC -MT-ND5 +FN1 -CXCL2 +PGK1 -ARHGAP20 +INF2 -ATF4 +GPI -MT-CO3 +CLIP2 -TMEM231 +PKM -KLRK1 +CTDSP2 -ZNF576 +DDX42 -UNC13A +KRT18 -NKAIN3 +SLC4A2 -SEMA4A +PPP1CA -MT-ND4L +PFKFB3 -KLRC4-KLRK1 +PRR36 -ZNF268 +C15ORF39 -DHRS7B +EPN1 -MT-CO2 +STARD10 -AIM2 +SMYD2 -BHLHE41",
+      "ended": false,
+      "seed": 170013,
+      "prompt_sha256": "8e998481b0ba698fa84c8b4dd564880c5ba1c6b9120cdfb0ae3931bfa3239850",
+      "batch_drugs": [
+        "terlipressin",
+        "cimetidine",
+        "carfilzomib",
+        "exemestane",
+        "delgocitinib",
+        "mirtazapine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cimetidine",
+      "text": "+FN1 -MT2A +TMSB10 -RRAD +PLEC -RTN4 +DCBLD2 -EPS8 +FTH1 -PTP4A1 +PGK1 -ATF4 +HLA-B -PRRC2C +HLA-A -RPS24 +SOX4 -CLINT1 +ACTG1 -PPP1R15A +MAP1B -MT-CO3 +ZMIZ2 -SRSF7 +NSFL1C -RYBP +CDCP1 -SLC19A2 +IFI44L -WDR36 +SCUBE3 -NPM1 +HLA-C -PSMB7 +STARD10 -KDM1A +ST6GALNAC5 -SLC25A36 +DKK3 -EIF4B",
+      "ended": false,
+      "seed": 170013,
+      "prompt_sha256": "20f83e92912fe59fe097f52bb4282cf2b279fe1946ed87b43b42fd1f7e698e63",
+      "batch_drugs": [
+        "terlipressin",
+        "cimetidine",
+        "carfilzomib",
+        "exemestane",
+        "delgocitinib",
+        "mirtazapine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "carfilzomib",
+      "text": "+TMSB10 -MT2A +CSF2RA -MT-ND5 +FN1 -JUN +DOP1B -CXCL2 +HES1 -TFPI +ATP13A2 -MT-CYB +PEBP4 -ASPH +ADAP1 -HAS2 +SFTPA2 -LTBP1 +PLEC -PELO +COL1A1 -AFTPH +INF2 -MTMR2 +TCIRG1 -ZNF576 +SOX4 -DYRK3 +BRF1 -KIF5B +ISYNA1 -MMD +CUX2 -UTP25 +NKAIN1 -DTX3 +PRR36 -ERGIC2 +C15ORF39 -SPX",
+      "ended": false,
+      "seed": 170013,
+      "prompt_sha256": "7a59bc5b1a5ecfddf47c68b4b4714b53c75941349234fdc95ad0b40da4a1d399",
+      "batch_drugs": [
+        "terlipressin",
+        "cimetidine",
+        "carfilzomib",
+        "exemestane",
+        "delgocitinib",
+        "mirtazapine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "exemestane",
+      "text": "+TMSB10 -CXCL2 +PKM -C4BPA +FTH1 -ALCAM +ACTG1 -CYB5A +PLEC -SEMA4A +CSNK1D -BHLHE41 +BAZ2A -DHRS7B +DVL3 -DYRK3 +TCIRG1 -PTER +ITPA -C21ORF91 +PXN -SPX +HMGA1 -KLRC4-KLRK1 +JUP -NKAIN3 +KXD1 -TMEM231 +LENG8 -SPOCK1 +PLP2 -KLRC4 +CTDSP2 -AIM2 +ZFAND2B -ZNF576 +BCL9L -ZNF16 +FOXP4 -ZNF568",
+      "ended": false,
+      "seed": 170013,
+      "prompt_sha256": "f3e1cdc28f1be92560de7b13c6e22afda0e7c5aca65a6cf2dad0f32baca748f3",
+      "batch_drugs": [
+        "terlipressin",
+        "cimetidine",
+        "carfilzomib",
+        "exemestane",
+        "delgocitinib",
+        "mirtazapine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "delgocitinib",
+      "text": "+TMSB10 -MT2A +FTH1 -EPS8 +HLA-B -FOSB +HLA-A -PTP4A1 +PLEC -PPP1R15A +PGK1 -PRRC2C +C15ORF48 -TOR1AIP2 +CAST -SRSF7 +SOX4 -MBNL1 +STARD10 -EZR +HLA-C -MS4A4A +PHLDA1 -JUN +IFITM3 -JUNB +GPX4 -ETNK1 +RPLP2 -RTN4 +TMSB4X -DYRK3 +RPS19 -HMGCS1 +CFL1 -SRSF10 +RPL36 -CLINT1 +RPS27A -PPP1R15B",
+      "ended": false,
+      "seed": 170013,
+      "prompt_sha256": "dfe799803a1766df07950f6ece040f6535786ae6f2a31998c81aa4d2fe5aee47",
+      "batch_drugs": [
+        "terlipressin",
+        "cimetidine",
+        "carfilzomib",
+        "exemestane",
+        "delgocitinib",
+        "mirtazapine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "mirtazapine",
+      "text": "+TMSB10 -SLC34A2 +ACTB -MT2A +PLEC -CYB5A +PKM -NPC2 +PSAP -CCL4 +ACTG1 -MT-ND4L +HLA-A -ARHGAP20 +FTH1 -TMEM231 +HLA-B -SEMA4A +CHI3L1 -SURF6 +SLC39A14 -BDP1 +VEGFA -ZNF12 +TNIP1 -ZNF576 +BNIP3L -CCDC106 +PGK1 -PPM1H +CDH1 -SPX +CDC42EP1 -KLRK1 +MYL6 -COMMD2 +SCNN1A -LINS1 +LRP10 -SEC62",
+      "ended": false,
+      "seed": 170013,
+      "prompt_sha256": "a96ebe2edfa2d04b5d71885952ff821788c8c62af45d64f9cba79d7e4ffef95e",
+      "batch_drugs": [
+        "terlipressin",
+        "cimetidine",
+        "carfilzomib",
+        "exemestane",
+        "delgocitinib",
+        "mirtazapine"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "repeat",
+    "batch": 0,
+    "prompts_sha256": "ee606f33dba623ae771c86092e9776b59ee58419061fc36815b166ec2800ac05"
+  },
+  "predictions": [
+    {
+      "drug": "telmisartan",
+      "text": "+PXN -NPC2 +GPI -STEAP4 +PLEC -CXCL2 +CEP170B -MT2A +PFKFB4 -TFPI +DOT1L -FTL +SLC2A1 -UBB +ITGA5 -ELF3 +TRAF3 -IFI27 +DVL3 -ZNF576 +ATPAF2 -KRIT1 +KMT2B -ARHGAP20 +CHTOP -CDKN2AIPNL +SMYD2 -POLD4 +EGLN1 -IL6 +SON -ATF4 +AKIRIN2 -ZNF576 +LRPPRC -SMIM14 +ANKRD11 -COMMD2 +HPCAL1 -CKAP4",
+      "ended": false,
+      "seed": 432000,
+      "prompt_sha256": "de5f04876377b1cd5d6a2471d43e91fa49ab117e1d5b6af85799016041c0fed8",
+      "batch_drugs": [
+        "telmisartan",
+        "sildenafil",
+        "hydrocortisone",
+        "levocetirizine dihydrochloride",
+        "budesonide",
+        "oxytocin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "sildenafil",
+      "text": "+EGR1 -MT2A +CSF2RA -NPC2 +RIPPLY3 -RPL24 +TMSB10 -CXCL2 +NCOR2 -RPS27 +PLEC -FTL +KRT7 -TPT1 +PABPC1 -ATF4 +HLA-B -HNRNPK +EWSR1 -RPS24 +PRRC2A -RPS11 +MIDEAS -H1-10 +TPRA1 -RPS9 +PXN -CKAP4 +GPI -RPL14 +SMYD2 -ZNF576 +ACTN4 -RPL26 +FKBP10 -GPX4 +MLEC -RPS4X +GLRX2 -RPS8",
+      "ended": false,
+      "seed": 432000,
+      "prompt_sha256": "4848d0997ab9b8f4e4eec1466c76d289f7f772da640f98a790b240e5faadac1c",
+      "batch_drugs": [
+        "telmisartan",
+        "sildenafil",
+        "hydrocortisone",
+        "levocetirizine dihydrochloride",
+        "budesonide",
+        "oxytocin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "hydrocortisone",
+      "text": "+PLEC -ALCAM +HLA-B -FOSB +HSPA8 -MT-ND5 +HNRNPUL1 -MT-CO3 +ACTG1 -NPC2 +PRRC2A -CXCL1 +PSAP -JUND +ITGA3 -ATF4 +HLA-A -MT2A +PCNX3 -MT-CO2 +DBN1 -MT-ATP6 +APLP2 -MT-CYB +BRPF3 -PNRC1 +ZNF185 -S100A10 +TRIP10 -RPS24 +MIDEAS -CD55 +PPP1R18 -SFTPB +HGS -S100A6 +TMSB10 -MT-ND4L +MYH9 -IER3",
+      "ended": false,
+      "seed": 432000,
+      "prompt_sha256": "ae97cad01114807c405cea4966fa81df13eb0f8f77c1ade5362dd793e89f78ad",
+      "batch_drugs": [
+        "telmisartan",
+        "sildenafil",
+        "hydrocortisone",
+        "levocetirizine dihydrochloride",
+        "budesonide",
+        "oxytocin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "levocetirizine dihydrochloride",
+      "text": "+FN1 -MT2A +FTH1 -MED13 +TMSB10 -MMD +HLA-B -TMEM231 +TGFBI -ARHGAP20 +TIMP1 -BHLHE41 +REEP3 -AHCYL1 +MARCKSL1 -MTMR2 +MEST -ZNF576 +PKM -BCL3 +COL6A2 -KLRC4-KLRK1 +PLEC -ATF4 +CKB -UNC13A +ISYNA1 -TMEM231 +GPI -KLRK1 +EGR1 -MED12L +VEGFA -ZNF704 +PGK1 -NKAIN3 +PHLDA1 -ZNF576 +ZMIZ2 -SYT9",
+      "ended": false,
+      "seed": 432000,
+      "prompt_sha256": "64ce62ca4cd8d1d9b77401dd0b6e45edb9b39d51e1e211c78f9d3fed31dea94c",
+      "batch_drugs": [
+        "telmisartan",
+        "sildenafil",
+        "hydrocortisone",
+        "levocetirizine dihydrochloride",
+        "budesonide",
+        "oxytocin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "budesonide",
+      "text": "+GPI -NPC2 +NSD2 -FTL +SON -MT2A +ANKRD11 -DSTN +PLEC -RPL24 +LRPPRC -HNRNPK +USP36 -IFI27 +SMYD2 -TPT1 +TMEM63B -ATF4 +SF3A1 -H1-0 +SKI -PCBP1 +CSNK1D -ALCAM +KMT2B -RPS24 +BAZ2A -RPS9 +ZNF460 -KLRC4 +MCM5 -GBP1 +PCNX3 -RPS8 +MAPK8IP3 -LSM5 +CDCA4 -KRIT1 +C1ORF226 -COMMD2",
+      "ended": false,
+      "seed": 432000,
+      "prompt_sha256": "9db9d29a76a5b9c5d45115c3368f4c401f4729faf4660d51141aac4179f0848f",
+      "batch_drugs": [
+        "telmisartan",
+        "sildenafil",
+        "hydrocortisone",
+        "levocetirizine dihydrochloride",
+        "budesonide",
+        "oxytocin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "oxytocin",
+      "text": "+TMSB10 -ARHGAP20 +PLEC -ATF4 +PKM -KRIT1 +PXN -MT-CYB +PGK1 -KLRC4-KLRK1 +AHNAK -SEMA4A +ZMIZ2 -IL1A +IRF6 -MT-CO3 +C15ORF39 -IL6 +CD46 -PON3 +VEZF1 -MT-ND5 +ZNF532 -DHRS7B +GID8 -COMMD2 +SLC4A2 -MID1IP1 +FBRS -AGO3 +ENO1 -TMEM231 +INF2 -MT-ND4L +CDCA4 -MRPS14 +PPP1CA -PIP4P1 +RGS14 -KLRK1",
+      "ended": false,
+      "seed": 432000,
+      "prompt_sha256": "6d62ba4da4f601b8a526164c3bd200112f4c55568288f416f4a9df3443e255b5",
+      "batch_drugs": [
+        "telmisartan",
+        "sildenafil",
+        "hydrocortisone",
+        "levocetirizine dihydrochloride",
+        "budesonide",
+        "oxytocin"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

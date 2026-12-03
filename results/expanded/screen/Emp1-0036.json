@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 36,
+    "prompts_sha256": "2b5e0281e480af9f029d7a7d8223be8b6c6428cba0f5dca5398ffa2c9f0381dc"
+  },
+  "predictions": [
+    {
+      "drug": "fulvestrant",
+      "text": "+TMSB10 -CXCL2 +PKM -CYP4B1 +HMGA1 -ARHGAP20 +PLP2 -ZNF576 +PLEC -KLRC4-KLRK1 +CSNK1D -ATF4 +ZFYVE1 -TMEM231 +KDELR1 -BHLHE41 +PXN -SEMA4A +VEZF1 -UNC13A +ATP5F1E -DYRK3 +BCL9L -COL24A1 +TCIRG1 -DHRS7B +CD276 -KLRK1 +C15ORF39 -MED12L +DPH2 -MORN2 +ISYNA1 -P2RY1 +SLC35F6 -ZNF816 +ITPA -ZNF268 +SLC4A2 -MRPS14",
+      "ended": false,
+      "seed": 170036,
+      "prompt_sha256": "b1590717371c6e6d31b92de7675b24d2e4f9918c2823637de39afd470ee4d8f2",
+      "batch_drugs": [
+        "fulvestrant",
+        "pseudoephedrine hydrochloride",
+        "aspirin",
+        "nitisinone",
+        "sildenafil",
+        "natamycin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "pseudoephedrine hydrochloride",
+      "text": "+TMSB10 -SFTPA2 +PLEC -MT2A +HLA-B -FOSB +JADE2 -MT-ND5 +PHLDA1 -MT-CYB +FTH1 -CYP4B1 +CLIP2 -DHRS7B +VEGFA -NKAIN3 +TCIRG1 -DYRK3 +RNF187 -TMEM231 +C15ORF39 -BHLHE41 +SOX4 -SEMA4A +BCL9L -AIM2 +MARCKSL1 -GUCY1A2 +PRR36 -GINS3 +SLC4A2 -ZNF704 +PKM -KLRC4-KLRK1 +STARD10 -CCNT1 +CTSD -MORN2 +ITPA -ZNF576",
+      "ended": false,
+      "seed": 170036,
+      "prompt_sha256": "2a6576ff03838b3e5b7fe063c98362eaa8d659189f226c1f96675915e4b26b5b",
+      "batch_drugs": [
+        "fulvestrant",
+        "pseudoephedrine hydrochloride",
+        "aspirin",
+        "nitisinone",
+        "sildenafil",
+        "natamycin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "aspirin",
+      "text": "+TMSB10 -MT-CYB +FN1 -MT-ND5 +PLEC -MT-ND4 +FTH1 -MT-CO3 +GPI -MT-ATP6 +CTSD -MT2A +HLA-B -MT-ND1 +PKM -ZNF576 +EEF1A2 -SEMA4A +EEF2 -SURF6 +P4HA1 -TMEM231 +PGK1 -COMMD2 +COL6A2 -KBTBD6 +BCL9L -MT-ND4L +LENG8 -LINS1 +BRPF3 -BHLHE41 +RNF187 -KLRK1 +DVL3 -ARHGAP20 +STARD10 -KLRC4-KLRK1 +CNIH4 -MMD",
+      "ended": false,
+      "seed": 170036,
+      "prompt_sha256": "fe10678d12245ebb219e01ab3342316bc989284aedab71901a1382a7994b0822",
+      "batch_drugs": [
+        "fulvestrant",
+        "pseudoephedrine hydrochloride",
+        "aspirin",
+        "nitisinone",
+        "sildenafil",
+        "natamycin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "nitisinone",
+      "text": "+TMSB10 -CYB5A +FN1 -MT2A +PLEC -CXCL2 +FTH1 -ELF3 +BHLHE40 -SDC4 +PKM -ARHGAP20 +CSTB -CNTNAP2 +SEMA3B -DYRK3 +ACTG1 -SYT9 +SOX4 -ELMOD1 +AGRN -SEMA4A +PLP2 -BHLHE41 +TIMP1 -TMEM231 +PSAP -NKAIN3 +SEMA3B -PON3 +PLEC -KLRK1 +CLCF1 -DHRS7B +AFAP1 -ACSS1 +GPI -SPTBN4 +COL6A2 -PIP4P1",
+      "ended": false,
+      "seed": 170036,
+      "prompt_sha256": "0c71b82ac886017dd202fc3f331835095362690f752fa7d0f455676a452e9051",
+      "batch_drugs": [
+        "fulvestrant",
+        "pseudoephedrine hydrochloride",
+        "aspirin",
+        "nitisinone",
+        "sildenafil",
+        "natamycin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "sildenafil",
+      "text": "+PLEC -NPC2 +EGR1 -MT2A +KLF10 -FTL +GPI -CXCL2 +TMSB10 -RPL24 +USP36 -TPT1 +VEZF1 -HNRNPK +NCOR2 -DSTN +CAMKK2 -RPS8 +TMCO6 -RPS11 +CSNK1D -RPS27 +INF2 -RPS12 +CDC42EP1 -RPS18 +TMCO6 -RPS24 +PARP6 -ATF4 +RNF187 -GPX4 +TCEAL8 -RPS19 +TRAF3 -RPS4X +MEF2D -RPL28 +SLC4A2 -SERF2",
+      "ended": false,
+      "seed": 170036,
+      "prompt_sha256": "e418ab521c0614a28a164b60ceb572d4d18dabe67be32a8252722b7c39df55d4",
+      "batch_drugs": [
+        "fulvestrant",
+        "pseudoephedrine hydrochloride",
+        "aspirin",
+        "nitisinone",
+        "sildenafil",
+        "natamycin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "natamycin",
+      "text": "+TMSB10 -SFTPA2 +FTH1 -SFTPB +PLEC -MT-CO3 +KRT18 -MT-CYB +ALDOA -MT-CO2 +ACTB -MT-CO1 +DSP -MT-ND1 +MYH9 -MT-ND2 +HNRNPH1 -MT-ATP6 +TMSB4X -NPC2 +KRT19 -ZFP36 +EPS8L2 -FOSB +PGK1 -JUND +MYL6 -MT-ND4 +SLC2A1 -NFKBIZ +ITGB4 -CD55 +HNRNPUL2 -PNRC1 +ENO1 -ELF3 +PRKCZ -AREG +PKM -MT-ND3",
+      "ended": false,
+      "seed": 170036,
+      "prompt_sha256": "f1ab358f5eb8412c0a829d6ccd5cc760ae8eeb003bc6a2073036e9f586beaa14",
+      "batch_drugs": [
+        "fulvestrant",
+        "pseudoephedrine hydrochloride",
+        "aspirin",
+        "nitisinone",
+        "sildenafil",
+        "natamycin"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

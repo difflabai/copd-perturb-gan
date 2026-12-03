@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 24,
+    "prompts_sha256": "fe46898c9f86f7b2ddff9710cc56208ad12309ce1bf85fc9ae2e7a0ae11f8079"
+  },
+  "predictions": [
+    {
+      "drug": "danazol",
+      "text": "+FTH1 -CYP4B1 +TMSB10 -RTN4 +FTL -ATF4 +CSTB -MT2A +ACTG1 -NAMPT +ACTB -ALCAM +HLA-B -CTTNBP2NL +IFI27 -CRIM1 +KDELR1 -PHF6 +HLA-A -ETNK1 +IFITM3 -SEMA4A +UBE2L6 -PPP2CB +IFITM1 -SRSF10 +GPX4 -GNG12 +CNIH4 -ZNF365 +ISG15 -GUCY1A2 +LCN2 -TMEM231 +IL32 -ZNF704 +OCIAD2 -MTMR2 +SOX4 -SPX",
+      "ended": false,
+      "seed": 172024,
+      "prompt_sha256": "250cfce5a47726d2bf651066f59a9c1eeb8325b06b24c7d4303129681a26b67d",
+      "batch_drugs": [
+        "danazol",
+        "bexagliflozin",
+        "lumateperone",
+        "cephalexin",
+        "piroxicam",
+        "ioversol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "bexagliflozin",
+      "text": "+CSF2RA -ADCK5 +KDELR1 -ARHGDIA +UPP1 -NCOA6 +TMSB10 -ARHGAP20 +ATP5F1E -ZNF576 +RASA4 -COQ9 +NKAIN1 -H1-4 +VEZF1 -UNC13A +HPCAL4 -KRIT1 +DPH2 -PIP4P1 +TMEM30B -ZNF346 +PGK1 -ATF4 +VWA5B2 -SEMA4A +PRR36 -MRM3 +DLGAP4 -DHRS7B +IL27RA -KLRC4-KLRK1 +VWA5B2 -KLRC4 +TTLL9 -TLCD5 +SMYD2 -SPX +C15ORF39 -FZD7",
+      "ended": false,
+      "seed": 172024,
+      "prompt_sha256": "f21c5db7cad0daef77bda271cf55f089f002a824b67c4a44b487906fd78d0991",
+      "batch_drugs": [
+        "danazol",
+        "bexagliflozin",
+        "lumateperone",
+        "cephalexin",
+        "piroxicam",
+        "ioversol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "lumateperone",
+      "text": "+ACTB -MT-ND4L +FTH1 -SEMA4A +TMSB10 -DYRK3 +HSPA8 -KLRC4-KLRK1 +ACTG1 -ITGBL1 +PLEC -TMEM231 +PKM -SURF6 +MYL6 -BHLHE41 +FTL -ZNF576 +SLC7A1 -CFAP300 +MYH9 -TMEM231 +ARF6 -ARHGAP20 +CDC42EP1 -COMMD2 +CLIP2 -UNC13A +C15ORF39 -KLRK1 +DPH2 -SEMA4A +CEP170B -BCL3 +VEZF1 -ZNF12 +SLC4A2 -KBTBD6 +CD276 -COL24A1",
+      "ended": false,
+      "seed": 172024,
+      "prompt_sha256": "7c24edf6002e64fe53691390cabe1d13074a01607592cd49ba77a1eaf726bd0e",
+      "batch_drugs": [
+        "danazol",
+        "bexagliflozin",
+        "lumateperone",
+        "cephalexin",
+        "piroxicam",
+        "ioversol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cephalexin",
+      "text": "+FN1 -SFTPA2 +TMSB10 -ELF3 +FTH1 -SFTPB +ACTG1 -CXCL2 +PLEC -ALCAM +HLA-B -MT2A +PHLDA1 -SEMA4A +PKM -JUNB +CDCP1 -ZNF576 +PGK1 -ARHGAP20 +ST6GALNAC5 -TMEM231 +SOX4 -RND3 +CDC42EP1 -APLP2 +FGF14 -MED12L +HLA-A -YBX3 +SMYD2 -UBXN1 +ZMIZ2 -DCUN1D3 +CLCF1 -ASPH +KDELR1 -ATF4 +BCL9L -BHLHE41",
+      "ended": false,
+      "seed": 172024,
+      "prompt_sha256": "f2257db4a2934392152ec9f68bcc494e2c369725a299f7871ab970b78cbfc8f8",
+      "batch_drugs": [
+        "danazol",
+        "bexagliflozin",
+        "lumateperone",
+        "cephalexin",
+        "piroxicam",
+        "ioversol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "piroxicam",
+      "text": "+TMSB10 -SFTPA2 +FN1 -ARHGAP20 +PLEC -DYRK3 +FTH1 -SEMA4A +ACTG1 -BHLHE41 +HLA-B -KLRC4-KLRK1 +CLIP2 -DHRS7B +C15ORF39 -TMEM231 +CTSD -ZNF576 +PKM -SYT9 +MED15 -MMD +LSR -MED12L +VEGFA -TRIM6 +SLC4A2 -TMEM231 +SEMA3B -KLRK1 +GAS6 -ABITRAM +DXO -MRPS14 +CD276 -MORN2 +ISYNA1 -UNC13A +LTBP3 -DPM2",
+      "ended": false,
+      "seed": 172024,
+      "prompt_sha256": "14958b626d0147395c4782a686f865dcfedac0748f1bcacb8d89100562ec3ae2",
+      "batch_drugs": [
+        "danazol",
+        "bexagliflozin",
+        "lumateperone",
+        "cephalexin",
+        "piroxicam",
+        "ioversol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ioversol",
+      "text": "+AHNAK -MT2A +PLEC -FOSB +MYH9 -MT-ND1 +HNRNPA3 -FTL +PSAP -RTN4 +SFT2D2 -TXNDC17 +MT-ND6 -JUNB +DYNC1H1 -PNRC1 +SRRT -RND3 +HSPA8 -MT-CO3 +PRPF6 -ROMO1 +PFKP -MT-CYB +HNRNPUL2 -ATF4 +KRT8 -CD55 +PRKAR1A -KLF6 +HNRNPA2B1 -H1-0 +SUN1 -IER3 +FSCN2 -NFKB1 +KLC1 -PEBP1 +MYL6 -SOWAHC",
+      "ended": false,
+      "seed": 172024,
+      "prompt_sha256": "70bc02f6f2190c295123b8c97f9d474d60e93a67e23d42bea86ce790319e70aa",
+      "batch_drugs": [
+        "danazol",
+        "bexagliflozin",
+        "lumateperone",
+        "cephalexin",
+        "piroxicam",
+        "ioversol"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

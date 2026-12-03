@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 25,
+    "prompts_sha256": "58bec2d476b190871c4dbedfca068ce8380977e821aeeb0950594e358ce1e6b7"
+  },
+  "predictions": [
+    {
+      "drug": "carvedilol",
+      "text": "+RCAN3 -RTN4 +PLEC -CYB5A +NHSL3 -MT2A +TMSB10 -ARIH1 +PKM -SLC25A36 +DHCR24 -SESTD1 +RASA4 -SAR1A +EEF1A2 -PPP2CB +CPD -SECISBP2L +PPP1CA -PRRC2C +ACTB -FOSB +FN1 -PHF6 +KDELR1 -ETNK1 +LSR -SYT9 +ACTG1 -TMEM231 +LENG8 -ZNF365 +BCL9L -MMD +UCN2 -GDAP2 +TCIRG1 -DHRS7B +AHNAK -MIA2",
+      "ended": false,
+      "seed": 172025,
+      "prompt_sha256": "04d298d9228aa6a9503f2d379b8989df6633c4a6929b96a2a9323c3c00ed4dcb",
+      "batch_drugs": [
+        "carvedilol",
+        "rifabutin",
+        "histamine",
+        "adapalene",
+        "chlorpheniramine maleate",
+        "mupirocin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "rifabutin",
+      "text": "+ALDOA -MT-CO3 +PGK1 -MT-ND1 +CCNB1 -MT-ND3 +HSPA8 -MT-CYB +HNRNPH1 -MT-ATP6 +ENO1 -MT-ND4L +TACSTD2 -MT-CO1 +DSP -MT-ND2 +CEP70 -MT-ND4 +CTNNB1 -ELF3 +MYH9 -NPC2 +ACTG1 -MT-CO2 +HNRNPA2B1 -MT-ND5 +PLEC -SFTPA2 +HMGN2 -MCU +HNRNPU -GNB2 +APLP2 -RDH10 +DIAPH1 -SAR1A +BIRC3 -ARHGAP20 +PTPN11 -KCTD8",
+      "ended": false,
+      "seed": 172025,
+      "prompt_sha256": "0c2d932a2680ef66218bc388ef3ff2081c5613b47ef3cf3ea0bf410d1ae9be78",
+      "batch_drugs": [
+        "carvedilol",
+        "rifabutin",
+        "histamine",
+        "adapalene",
+        "chlorpheniramine maleate",
+        "mupirocin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "histamine",
+      "text": "+FTH1 -MT2A +TMSB10 -RTN4 +FN1 -SLIT2 +HLA-B -GUCY1A2 +ALDOA -SEMA4A +PLEC -BHLHE41 +ACTG1 -ZNF704 +HSPA8 -ZNF576 +PKM -TMEM231 +FTL -MED12L +CLIP2 -DHRS7B +PGK1 -UNC13A +HLA-A -PCDHGA8 +DVL3 -SURF6 +CLCF1 -DPM2 +PHLDA1 -H1-4 +CAST -SPX +HPCAL4 -MRPS14 +LSR -KLRK1 +C15ORF39 -COMMD2",
+      "ended": false,
+      "seed": 172025,
+      "prompt_sha256": "76b3487511ae95730c6280e0f241fe7eb7f661cf43167a8cb5adeb4722c7906a",
+      "batch_drugs": [
+        "carvedilol",
+        "rifabutin",
+        "histamine",
+        "adapalene",
+        "chlorpheniramine maleate",
+        "mupirocin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "adapalene",
+      "text": "+CACNG2 -SFTPD +CSF2RA -MT-ND5 +TMSB10 -EZR +PYCR1 -AKAP13 +PTCRA -ASPH +KDELR2 -MT2A +ACTB -RTN4 +RCAN3 -EPS8 +FN1 -PDZD8 +MYL6 -SESTD1 +GRXCR2 -SAR1A +FTH1 -SMURF1 +RPS27A -PRRC2C +TMSB4X -GCC2 +RPL35A -RND3 +RPL36 -CBLB +COX7B -LTBP1 +PYGB -CRIM1 +RPS25 -USP22 +GLT1D1 -RDH10",
+      "ended": false,
+      "seed": 172025,
+      "prompt_sha256": "50d71988b97cd3fdce34b62e6cb7b5b6f6034e5d761f65708c1a54d9dd890ed1",
+      "batch_drugs": [
+        "carvedilol",
+        "rifabutin",
+        "histamine",
+        "adapalene",
+        "chlorpheniramine maleate",
+        "mupirocin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "chlorpheniramine maleate",
+      "text": "+TMSB10 -NFKB1 +FTH1 -SEMA4A +C15ORF48 -NCOA6 +PLEC -KLRC4-KLRK1 +VEGFA -ARHGAP20 +PGK1 -MMD +INF2 -DHRS7B +RRP1 -H1-4 +MGRN1 -COQ9 +MEST -ATF4 +PHLDA1 -ARHGDIA +RPL36 -MTMR2 +BEST1 -ZNF346 +SLC39A14 -KRIT1 +EMP3 -ABITRAM +PRR36 -TMEM231 +CLIP2 -DESI1 +CTSD -DHRS7B +C1ORF210 -UNC13A +P4HA1 -ZNF816",
+      "ended": false,
+      "seed": 172025,
+      "prompt_sha256": "6538c7c1c5080eed32ec4a79dd28c8f79f8622da69574cb87678ffb4ad6a0641",
+      "batch_drugs": [
+        "carvedilol",
+        "rifabutin",
+        "histamine",
+        "adapalene",
+        "chlorpheniramine maleate",
+        "mupirocin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "mupirocin",
+      "text": "+FTH1 -CYP4B1 +PLEC -SEMA4A +RPS26 -TMEM231 +TMSB10 -DYRK3 +PPARD -KLRC4-KLRK1 +SOX4 -MMD +PHLDA1 -GUCY1A2 +CLIP2 -DHRS7B +HMGA1 -MTMR2 +BEST1 -ARHGAP20 +PGK1 -ATF4 +CTDSP2 -DNAJB12 +GPI -SURF6 +IL27RA -TMEM231 +RPS15A -UNC13A +DKK3 -BHLHE41 +STARD10 -ZNF576 +VEZF1 -MORN2 +RPL36A -SPX +LTBP3 -AIM2",
+      "ended": false,
+      "seed": 172025,
+      "prompt_sha256": "3ce012f211ab5e44a4bc49c0c0fcaaaa3b62608d425b7bfff6e74ecc9c3c468b",
+      "batch_drugs": [
+        "carvedilol",
+        "rifabutin",
+        "histamine",
+        "adapalene",
+        "chlorpheniramine maleate",
+        "mupirocin"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

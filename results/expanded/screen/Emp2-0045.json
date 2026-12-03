@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 45,
+    "prompts_sha256": "f902a4d82cdeb5e13462d7ca7dba127320950019768354d624e516225cf42a03"
+  },
+  "predictions": [
+    {
+      "drug": "clofarabine",
+      "text": "+TMSB10 -SFTPD +FTH1 -MT2A +ACTG1 -JUN +FN1 -SEMA4A +PGK1 -ARHGAP20 +CDCP1 -ATF4 +QSOX1 -ARHGDIA +PKM -MMD +NSFL1C -H1-10 +PLEC -KLRC4-KLRK1 +SEC61G -ATF4 +ZNF532 -PIP4P1 +ARPC1B -BHLHE41 +SMYD2 -UNC13A +PSMF1 -ZNF576 +ST6GALNAC5 -TMEM231 +ST20-MTHFS -PIK3R4 +ISYNA1 -H1-4 +TALDO1 -MTMR2 +DXO -WNT4",
+      "ended": false,
+      "seed": 171045,
+      "prompt_sha256": "f0a7186f7a5a0cd5d4cf974b333a9074ba42122adb4e79c33b5d98d25e1b913d",
+      "batch_drugs": [
+        "clofarabine",
+        "pseudoephedrine hydrochloride",
+        "irbesartan",
+        "trofinetide",
+        "difluprednate",
+        "aztreonam"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "pseudoephedrine hydrochloride",
+      "text": "+PLEC -MT2A +TMSB10 -FOSB +PLEC -MT-ND5 +FTH1 -JUNB +PPARD -MT-CYB +GPI -EZR +INF2 -MT-ND1 +VEGFA -IFI27 +SLC4A2 -ZNF576 +VEZF1 -SEMA4A +RNF187 -DHRS7B +KDELR1 -SURF6 +CEP170B -NKAIN3 +ISYNA1 -PON3 +CLIP2 -ZNF704 +STARD10 -KLRK1 +TCIRG1 -ARHGAP20 +BAZ2A -TMEM231 +PRR36 -KLRC4-KLRK1 +MED15 -AGO3",
+      "ended": false,
+      "seed": 171045,
+      "prompt_sha256": "057c6d2cbc306d8892e2540232f4b6382c894e6a5991f9a00ec258cea753e53e",
+      "batch_drugs": [
+        "clofarabine",
+        "pseudoephedrine hydrochloride",
+        "irbesartan",
+        "trofinetide",
+        "difluprednate",
+        "aztreonam"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "irbesartan",
+      "text": "+PLEC -MT2A +SBF2 -RTN4 +TPCN1 -SEMA4A +DDX42 -ALCAM +PRRC2A -BHLHE41 +TOP3B -AIM2 +ST6GALNAC5 -DHRS7B +GSDMA -ATF4 +ISYNA1 -ZNF576 +VEZF1 -TMEM231 +NCOR2 -CDKN2AIPNL +MGRN1 -MED12L +RPS15A -ABHD10 +INF2 -SURF6 +STARD10 -ABITRAM +SMYD2 -SYT9 +SPDEF -IL1A +PIAS3 -LINS1 +C17ORF100 -CCDC88A +CTDP1 -PCDHGA8",
+      "ended": false,
+      "seed": 171045,
+      "prompt_sha256": "801df6c909aef56e52039082acd6535cca6a73d6dc149f908c6c72e391eebfd2",
+      "batch_drugs": [
+        "clofarabine",
+        "pseudoephedrine hydrochloride",
+        "irbesartan",
+        "trofinetide",
+        "difluprednate",
+        "aztreonam"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "trofinetide",
+      "text": "+PLEC -MT2A +EGR1 -NPC2 +FN1 -IFI27 +TMSB10 -ALCAM +PPARD -DYNLL1 +FTH1 -SEMA4A +PHLDA1 -ZNF576 +PSAP -TMEM231 +NCOR2 -BHLHE41 +VEZF1 -SURF6 +BHLHE40 -ATF4 +QSOX1 -KLRC4 +AGRN -DYRK3 +CDC25B -ARHGAP20 +BCL9L -UNC13A +MED15 -KLRC4-KLRK1 +CTSD -MORN2 +FBRS -KBTBD6 +CEP170B -KLRK1 +BRPF3 -FZD7",
+      "ended": false,
+      "seed": 171045,
+      "prompt_sha256": "0d3fc7a60540c76253c1d3a0a22a2d32e34d5fa3adf784348eb85bfbcb10b57d",
+      "batch_drugs": [
+        "clofarabine",
+        "pseudoephedrine hydrochloride",
+        "irbesartan",
+        "trofinetide",
+        "difluprednate",
+        "aztreonam"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "difluprednate",
+      "text": "+PLEC -NPC2 +GPI -MT2A +CTNNBIP1 -FTL +EWSR1 -ATF4 +CSNK1D -RPL24 +RNF187 -DYNLL1 +EGR1 -RPL28 +NCOR2 -HNRNPK +HYOU1 -IFI27 +CHTOP -RPS24 +HPCAL1 -TXNDC17 +USP36 -SEMA4A +PRRC2A -RPS8 +COPZ1 -TMEM116 +C1ORF226 -COMMD2 +NTAQ1 -PCBP1 +MEN1 -RPS9 +GATAD2B -KRIT1 +FLII -PIP4P1 +BAZ2A -CDKN2AIPNL",
+      "ended": false,
+      "seed": 171045,
+      "prompt_sha256": "c50e1de6713f11986996b21862bf8006533d492b7bae1ad1f342597101327a34",
+      "batch_drugs": [
+        "clofarabine",
+        "pseudoephedrine hydrochloride",
+        "irbesartan",
+        "trofinetide",
+        "difluprednate",
+        "aztreonam"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "aztreonam",
+      "text": "+PLEC -SFTPD +TMSB10 -SFTPA2 +FTH1 -MT-CYB +INF2 -MT-ND5 +PKM -CYB5A +C15ORF39 -MT-CO3 +CEP170B -NPC2 +ZMIZ2 -MT-ND3 +BCL9L -MT-ND1 +KDELR1 -MT2A +ARPC1A -ALCAM +SELENON -CXCL1 +CLIP2 -SEMA4A +CTSD -ZNF576 +EEF1A2 -TMEM231 +STARD10 -MMD +SOX13 -KLRC4-KLRK1 +HPCAL4 -BHLHE41 +MED15 -DYRK3 +ITPA -SURF6",
+      "ended": false,
+      "seed": 171045,
+      "prompt_sha256": "b054826479ec310bb3db76cb350b27b35212ffdc2e0da3ab6a4b97f3da85a194",
+      "batch_drugs": [
+        "clofarabine",
+        "pseudoephedrine hydrochloride",
+        "irbesartan",
+        "trofinetide",
+        "difluprednate",
+        "aztreonam"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

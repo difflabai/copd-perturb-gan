@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 10,
+    "prompts_sha256": "961873d22cb6f25d5a69b9914154ebfd0e251a9c55f16af9e7b164ec09099eeb"
+  },
+  "predictions": [
+    {
+      "drug": "stiripentol",
+      "text": "+DUSP15 -SFTPA1 +CSF2RA -SFTPA2 +GDPD4 -SFTPD +ACYP2 -MT2A +PSMG3 -AKAP13 +STAT6 -SMURF1 +KRT18 -HIF1A +TMSB10 -CRIM1 +PLEC -ETNK1 +FN1 -AP3S1 +PTCRA -CSNK1A1 +ACTB -PELO +HES1 -CDH11 +PLEC -RBMS1 +ACTG1 -CBLB +MARCKSL1 -RND3 +RCAN3 -HAS2 +NUDC -TSPAN5 +ERMAP -USP32 +KLK4 -RTN4",
+      "ended": false,
+      "seed": 172010,
+      "prompt_sha256": "52f9f99fedc4799626b4e5fc70e5df916d8fe113a5191167f28f8ec23123c2b3",
+      "batch_drugs": [
+        "stiripentol",
+        "argatroban",
+        "sulfasalazine",
+        "sildenafil",
+        "atovaquone",
+        "levetiracetam"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "argatroban",
+      "text": "+GSDMA -JUN +PLEC -RTN4 +TMSB10 -MT-ND5 +JADE2 -EPS8 +INF2 -FOSB +KDELR1 -PDZD8 +OSTC -NKAIN3 +SLC4A2 -RND3 +IHO1 -ARHGAP20 +SIGIRR -SYT9 +ISYNA1 -IL1A +VEGFA -DHRS7B +GPI -PIP4P1 +BHLHE40 -ZNF576 +PIAS3 -DHRS7B +C15ORF39 -DYRK3 +CSNK1D -AIM2 +BCL9L -SEMA4A +VEZF1 -BHLHE41 +PKM -H1-4",
+      "ended": false,
+      "seed": 172010,
+      "prompt_sha256": "911b004b34b6ac34915c3185ea82c05d5e657af0f1b55031f9222d480287869a",
+      "batch_drugs": [
+        "stiripentol",
+        "argatroban",
+        "sulfasalazine",
+        "sildenafil",
+        "atovaquone",
+        "levetiracetam"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "sulfasalazine",
+      "text": "+FN1 -MT2A +FTH1 -TFPI +TMSB10 -RTN4 +PLEC -SRSF7 +C15ORF39 -LIF +LSR -NFKB1 +SLC4A2 -SLC36A4 +TCIRG1 -SURF6 +KDELR1 -MTMR2 +CRTC2 -TMEM231 +HPCAL4 -ZNF576 +ITPA -UNC13A +ISYNA1 -SEMA4A +DVL3 -SOX12 +MGRN1 -MED12L +NKAIN1 -DHRS7B +RETREG3 -CDKN2AIPNL +MED15 -DPM2 +MECP2 -BHLHE41 +MBD6 -KBTBD6",
+      "ended": false,
+      "seed": 172010,
+      "prompt_sha256": "af0fbb8fc41e1ff792f45814245ba2979a08eabf881ba3205ef7f3608df0bb34",
+      "batch_drugs": [
+        "stiripentol",
+        "argatroban",
+        "sulfasalazine",
+        "sildenafil",
+        "atovaquone",
+        "levetiracetam"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "sildenafil",
+      "text": "+PLEC -NPC2 +SLC4A2 -RPL24 +MYO1B -MT2A +PDLIM4 -FTL +BCL9L -RPS27 +EGR1 -TPT1 +PRRC2A -RPS9 +TNK2 -ATF4 +SH3GLB1 -UBB +EWSR1 -HNRNPK +NCOR2 -RPL15 +INF2 -RPS8 +TMCO6 -H1-10 +HPCAL1 -RPS19 +TMEM127 -RPS24 +ATPAF2 -RPS29 +RNF44 -RPLP1 +KMT2B -RPS11 +CUL9 -CDKN2AIPNL +DVL3 -ARL6IP4",
+      "ended": false,
+      "seed": 172010,
+      "prompt_sha256": "4848d0997ab9b8f4e4eec1466c76d289f7f772da640f98a790b240e5faadac1c",
+      "batch_drugs": [
+        "stiripentol",
+        "argatroban",
+        "sulfasalazine",
+        "sildenafil",
+        "atovaquone",
+        "levetiracetam"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "atovaquone",
+      "text": "+FN1 -CXCL2 +PLEC -MT-CYB +PGK1 -MT2A +TMSB10 -MT-ND5 +PFKFB4 -TFPI +NKAIN1 -FOSB +P4HA1 -CXCL1 +PKM -RRAD +PHLDA1 -PRRC2C +CDCP1 -ALCAM +CAST -RTN4 +KDELR1 -APLP2 +SMYD2 -PPP1R15A +PIAS3 -H1-10 +TMEM130 -SEMA4A +TCIRG1 -BHLHE41 +PPARD -DYRK3 +CIB1 -ATF4 +KXD1 -CCDC88A +SLC4A2 -RND3",
+      "ended": false,
+      "seed": 172010,
+      "prompt_sha256": "e5e340fb814948ab51a2277b9fdf4fb5201bbf3024ac5040599d0b4bd12ae0ee",
+      "batch_drugs": [
+        "stiripentol",
+        "argatroban",
+        "sulfasalazine",
+        "sildenafil",
+        "atovaquone",
+        "levetiracetam"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "levetiracetam",
+      "text": "+TMSB10 -CXCL2 +FTH1 -CYP4B1 +PLEC -SEMA4A +ARPC1A -KLRC4-KLRK1 +ACTG1 -ARHGAP20 +SOX4 -ATF4 +RASA4 -PPP1R15A +RPS25 -KRIT1 +RPS27A -TMEM231 +RPL31 -SYT9 +RPS15A -TMEM231 +RPL35A -UNC13A +ISYNA1 -MMD +RPLP2 -ZNF704 +RPL36A -ABITRAM +STARD10 -PON3 +SMIM26 -ZNF576 +RPL9 -ARHGDIA +RPS17 -KLRK1 +RPL23A -H1-4",
+      "ended": false,
+      "seed": 172010,
+      "prompt_sha256": "a5a49e1e49fb5b21d581ba90f258911a3a2412f552b761b9d5acd04ffb6cc440",
+      "batch_drugs": [
+        "stiripentol",
+        "argatroban",
+        "sulfasalazine",
+        "sildenafil",
+        "atovaquone",
+        "levetiracetam"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

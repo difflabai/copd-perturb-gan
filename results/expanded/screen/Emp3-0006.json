@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 6,
+    "prompts_sha256": "93c703d75ebcb29ee2d319b32f2b91cf5cec50c63f0553cab12e3ae078795bed"
+  },
+  "predictions": [
+    {
+      "drug": "acetazolamide",
+      "text": "+ACTG1 -SFTPA2 +TMSB10 -CXCL2 +PKM -CYP4B1 +PLEC -SEMA4A +HLA-B -DYRK3 +FTH1 -BHLHE41 +HSPA8 -GUCY1A2 +HMGA1 -TMEM231 +GPI -MORN2 +TUBB -DHRS7B +PXN -KLRC4 +STARD10 -ABITRAM +CEP170B -COMMD2 +RPS15A -UNC13A +BEST1 -ZNF576 +CERS2 -CCNT1 +CAST -SPRED3 +UBC -PIP4P1 +PHLDA1 -SURF6 +KDELR1 -ZNF12",
+      "ended": false,
+      "seed": 172006,
+      "prompt_sha256": "02294ace9420031ff3cc2c9382005ecb564a3806642d45f88678124b063217d7",
+      "batch_drugs": [
+        "acetazolamide",
+        "flurandrenolide",
+        "tioconazole",
+        "beclomethasone dipropionate",
+        "tolnaftate",
+        "azacitidine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "flurandrenolide",
+      "text": "+HLA-B -SFTPB +PLEC -SFTPA2 +TMSB10 -ELF3 +PSAP -CXCL2 +HLA-C -MT-ND5 +HLA-A -MT-ND4 +ALDOA -MT-CYB +ITGA3 -MT-CO3 +DBN1 -FOSB +EPS8L2 -MT2A +VEGFA -IER3 +TMSB4X -MT-ATP6 +ZNF185 -AREG +MYH9 -CXCL8 +PPP1R18 -CD55 +BCL9L -MT-CO2 +NECTIN4 -TM4SF1 +NCOR2 -MT-ND2 +APP -CXCL1 +SLC2A1 -JUND",
+      "ended": false,
+      "seed": 172006,
+      "prompt_sha256": "7adb8dcc79f45d95c286f369125c4f3cf2d8a1bbcca38cb9d832a7bd7bab5b0d",
+      "batch_drugs": [
+        "acetazolamide",
+        "flurandrenolide",
+        "tioconazole",
+        "beclomethasone dipropionate",
+        "tolnaftate",
+        "azacitidine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tioconazole",
+      "text": "+TMSB10 -RTN4 +FN1 -MT2A +PLEC -NFKBIZ +PHLDA1 -TFPI +PABPC1 -FOSB +SOX4 -PRRC2C +PRRC2A -LIF +SFTPA2 -PPP1R15A +KDELR1 -SYT9 +NKAIN1 -ATF4 +TCIRG1 -MMD +PRR36 -RO60 +C15ORF39 -ZNF576 +ZMIZ2 -MTMR2 +INF2 -DNM1L +VEZF1 -RAB8B +LSR -NKAIN3 +SLC4A2 -GUCY1A2 +MRPL23 -ZNF365 +DVL3 -SURF6",
+      "ended": false,
+      "seed": 172006,
+      "prompt_sha256": "78143b693b596ae2316a9c9fd4e41abb780997dbdcb5ae79f705be00a3981747",
+      "batch_drugs": [
+        "acetazolamide",
+        "flurandrenolide",
+        "tioconazole",
+        "beclomethasone dipropionate",
+        "tolnaftate",
+        "azacitidine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "beclomethasone dipropionate",
+      "text": "+TMSB10 -CXCL2 +PLEC -FTL +AHNAK -JUN +ESYT2 -ELF3 +PTPN12 -NPC2 +CPD -MT-ND4 +ATP2B4 -MT-CYB +MICAL2 -MT-ND5 +ASAP1 -JUND +ERRFI1 -MT-ND3 +FKBP5 -MT-ND1 +COL6A1 -MT-CO3 +SERPINA1 -MT-CO1 +RAPH1 -IER3 +PLXNA1 -ASPH +CLMP -ATP1B1 +RAP1GDS1 -MT-ATP6 +HPCAL1 -MT2A +MPRIP -ALCAM +FCHO2 -SDC4",
+      "ended": false,
+      "seed": 172006,
+      "prompt_sha256": "bbbddfcdcfdece7d83e2835caff5c99efc72a52d63193f25e06df627cd870f75",
+      "batch_drugs": [
+        "acetazolamide",
+        "flurandrenolide",
+        "tioconazole",
+        "beclomethasone dipropionate",
+        "tolnaftate",
+        "azacitidine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tolnaftate",
+      "text": "+TMSB10 -ZNF576 +PLEC -SEMA4A +TIMP1 -BCL3 +HMGA1 -BHLHE41 +RPS17 -SYT9 +PHLDA1 -ARHGAP20 +PKM -TMEM231 +PXN -TMEM231 +LSR -KLRC4-KLRK1 +PLIN3 -UNC13A +NKAIN1 -KLRC4 +KDELR1 -MMD +MED15 -ZNF576 +PLP2 -DHRS7B +SOX4 -DYRK3 +BCL9L -MRPS14 +PPARD -COL24A1 +CEP170B -KLRK1 +DVL3 -SURF6 +HPCAL4 -KBTBD6",
+      "ended": false,
+      "seed": 172006,
+      "prompt_sha256": "30b74130d648a3db40a5db245a6724f0b538ae59988b384c8a213d47e330d8fd",
+      "batch_drugs": [
+        "acetazolamide",
+        "flurandrenolide",
+        "tioconazole",
+        "beclomethasone dipropionate",
+        "tolnaftate",
+        "azacitidine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "azacitidine",
+      "text": "+FTH1 -PELO +RPS27A -SESTD1 +PABPC1 -MMD +TMSB10 -DHRS7B +PGK1 -MT2A +PLEC -LIF +FN1 -ZNF576 +GPI -CETN2 +UBC -SURF6 +SLC4A2 -MTMR2 +CLIP2 -TMEM231 +ISYNA1 -GDAP2 +RPL17 -UNC13A +EEF1A2 -ZNF704 +VWA5B2 -NKAIN3 +RPL18A -HAPLN3 +BEST1 -MORN2 +RPS15A -AIM2 +NKAIN1 -MIA2 +POGLUT1 -SEMA4A",
+      "ended": false,
+      "seed": 172006,
+      "prompt_sha256": "282f7d2c1a35c49e755c77d0daa5976b375269e788513142f13d84ea69a78201",
+      "batch_drugs": [
+        "acetazolamide",
+        "flurandrenolide",
+        "tioconazole",
+        "beclomethasone dipropionate",
+        "tolnaftate",
+        "azacitidine"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

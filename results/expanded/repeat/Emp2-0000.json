@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "repeat",
+    "batch": 0,
+    "prompts_sha256": "009aad4b5cdb2e871ea316539a160b8d3838cc9896d3574c175ebc39e94fe92f"
+  },
+  "predictions": [
+    {
+      "drug": "ospemifene",
+      "text": "+PFKFB4 -MT-CYB +PLEC -MT-CO3 +FN1 -MT-ND5 +TMSB10 -MT2A +COL1A1 -MT-CO1 +FTH1 -FOSB +PSAP -MT-CO2 +GPI -MT-ND3 +SLC4A2 -MT-ND1 +LENG8 -TOP1 +PRR36 -ALCAM +C15ORF39 -PPP2CB +SLC4A2 -DHRS7B +TCIRG1 -TMEM231 +VEZF1 -BHLHE41 +DPH2 -ZNF576 +PPARD -SEMA4A +MINK1 -MT-ND4L +AGRN -SURF6 +CEP170B -ARHGAP20",
+      "ended": false,
+      "seed": 431000,
+      "prompt_sha256": "ae62069fd97abb0f5bf2620eac65d25219000e3523aa8dadc9a173905aee5ab3",
+      "batch_drugs": [
+        "ospemifene",
+        "hydrocortisone",
+        "sildenafil",
+        "telmisartan",
+        "omeprazole magnesium",
+        "oxytocin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "hydrocortisone",
+      "text": "+PLEC -SFTPB +PSAP -SFTPA2 +ACTG1 -MT-ND5 +ALDOA -MT-CYB +MYH9 -MT-CO3 +DBN1 -FOSB +ITGA3 -MT-CO2 +BCL9L -JUND +EPS8L2 -MT-ATP6 +BHLHE40 -MT2A +FLNA -CXCL2 +TMSB10 -MT-ND3 +HLA-B -MT-ND1 +S100A16 -ALCAM +AGRN -HMGCS1 +HNRNPUL1 -ATF4 +COPG1 -SRSF10 +CGN -MT-ND4L +NFKBIZ -MT-ATP8 +HLA-A -CD55",
+      "ended": false,
+      "seed": 431000,
+      "prompt_sha256": "ebd616320e657fe069c0dd57062d6eccf32201f14451a646818d3c4dca0efaef",
+      "batch_drugs": [
+        "ospemifene",
+        "hydrocortisone",
+        "sildenafil",
+        "telmisartan",
+        "omeprazole magnesium",
+        "oxytocin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "sildenafil",
+      "text": "+CSF2RA -RPL24 +TMSB10 -MT2A +EGR1 -NPC2 +PEAK3 -CXCL2 +PLEC -RPS27 +TAC3 -TPT1 +GPI -TFPI +TAC3 -RPS24 +PABPC1 -FTL +VEZF1 -RPS8 +PRRC2A -ATF4 +NXF1 -TXNDC17 +HPCAL1 -RPL14 +POM121 -RPL28 +INF2 -HNRNPK +FLII -RPS19 +CRTC2 -RPS12 +DVL3 -RPS29 +C1ORF226 -RPS23 +LGALS3BP -RPL26",
+      "ended": false,
+      "seed": 431000,
+      "prompt_sha256": "c7c1a9e0f75e764cc62df2176b6d6e2d17d2bb603df2816bd8e6ecf78fc2d3ee",
+      "batch_drugs": [
+        "ospemifene",
+        "hydrocortisone",
+        "sildenafil",
+        "telmisartan",
+        "omeprazole magnesium",
+        "oxytocin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "telmisartan",
+      "text": "+NXF1 -NPC2 +EGR1 -CXCL2 +HSPA1B -MT2A +ANKRD11 -CYB5A +PLEC -TPT1 +ZNF207 -FTL +PRRC2A -IFI27 +NSD2 -HNRNPK +EWSR1 -CKAP4 +NUMA1 -KRIT1 +NCOR2 -ZNF576 +BCL7B -TRIM6 +ITGA5 -PON3 +SRCAP -BDNF +ACTN4 -POLD4 +ELP2 -LSM5 +CSRP2 -SMIM14 +MGRN1 -COMMD2 +MED15 -TXNDC17 +GATAD2B -RPL28",
+      "ended": false,
+      "seed": 431000,
+      "prompt_sha256": "1e72badd1e0b511aea90fde2b589430853854ca90e8f9a56693fb330ac6d9378",
+      "batch_drugs": [
+        "ospemifene",
+        "hydrocortisone",
+        "sildenafil",
+        "telmisartan",
+        "omeprazole magnesium",
+        "oxytocin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "omeprazole magnesium",
+      "text": "+FN1 -SFTPA2 +TMSB10 -SFTPA1 +PLEC -SFTPD +COL6A2 -ARHGAP20 +COL6A1 -MT2A +FTH1 -CYB5A +AGRN -MMD +APOA2 -PON3 +ZMIZ2 -ATF4 +INF2 -ARHGDIA +PSAP -ETNK1 +SBF2 -COQ9 +PGK1 -MRPS14 +FLNC -DHRS7B +PHLDA1 -P2RY1 +STARD10 -TMEM231 +DVL3 -KCTD8 +RASA4 -UNC13A +ISYNA1 -IL6 +RAB15 -BHLHE41",
+      "ended": false,
+      "seed": 431000,
+      "prompt_sha256": "9a040cbdb0efef16f39976f9aa5662ec75f93fa98f4a0952286c4f0f28da6a73",
+      "batch_drugs": [
+        "ospemifene",
+        "hydrocortisone",
+        "sildenafil",
+        "telmisartan",
+        "omeprazole magnesium",
+        "oxytocin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "oxytocin",
+      "text": "+TMSB10 -NPC2 +PKM -CXCL2 +PGK1 -MT-CYB +PLEC -MT-ND1 +ENO1 -MT-CO3 +AHNAK -MT-ND4 +SLC2A1 -MT-ND5 +INF2 -MT-ATP6 +DRAP1 -MT-ND3 +PSAP -MT-ND2 +FLNA -FOSB +PTTG1IP -CD55 +ACTG1 -EPS8 +ITGA3 -IL6 +GID8 -ARHGAP20 +INPPL1 -ATF3 +PLEC -SEMA4A +PVR -MT-ND4L +C15ORF39 -KLRC4-KLRK1 +RPS15A -DHRS7B",
+      "ended": false,
+      "seed": 431000,
+      "prompt_sha256": "da6a67ba1675a8984d3b4e6b056306a496fc961005259fd08b642f88ce14ea0d",
+      "batch_drugs": [
+        "ospemifene",
+        "hydrocortisone",
+        "sildenafil",
+        "telmisartan",
+        "omeprazole magnesium",
+        "oxytocin"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

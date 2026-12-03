@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 22,
+    "prompts_sha256": "1fa92944e1e190bb70c12cefe4e197077cb9726b9ee339d1d9c24e8c4841075d"
+  },
+  "predictions": [
+    {
+      "drug": "ritonavir",
+      "text": "+CACNG2 -MT2A +TMSB10 -PRRC2C +FN1 -MIDN +RCAN3 -CRIM1 +FTH1 -ETNK1 +EEF1A2 -UTP25 +LSR -SYT9 +SFTPA2 -SURF6 +TGFBI -AGO3 +ACTG1 -HNRNPU +NUDC -LIF +SOX4 -MTMR2 +KDELR1 -ZNF704 +C15ORF39 -DHRS7B +OCIAD2 -TFPI +NES -MED13 +TTLL9 -MRPS31 +PRR36 -PHF6 +RASA4 -CUL3 +NKAIN1 -SENP3",
+      "ended": false,
+      "seed": 172022,
+      "prompt_sha256": "54ab849446fc211c92b902f05cbef982a6d4592c3e470cddcc76570f464b76bb",
+      "batch_drugs": [
+        "ritonavir",
+        "elafibranor",
+        "calcifediol",
+        "glycopyrrolate",
+        "resmetirom",
+        "malathion"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "elafibranor",
+      "text": "+TMSB10 -SFTPB +PLEC -SFTPA2 +INF2 -ELF3 +SOX4 -ZNF576 +VEGFA -KLRC4-KLRK1 +ZMIZ1 -SEMA4A +PPARD -ARHGAP20 +C15ORF39 -TMEM231 +PRRC2A -TMEM231 +CD276 -MED12L +CLIP2 -DHRS7B +PHLDA1 -BHLHE41 +PRR36 -ZNF576 +GSK3A -UNC13A +HPCAL4 -TRIM54 +MED15 -CDKN2AIPNL +PLP2 -KLRC4 +LSR -ABITRAM +MRPL28 -DYRK3 +PLBD2 -FZD7",
+      "ended": false,
+      "seed": 172022,
+      "prompt_sha256": "4eda2282a6c8ca612fc66206d0db9871dd788006a04a29f4faa828ef52583f82",
+      "batch_drugs": [
+        "ritonavir",
+        "elafibranor",
+        "calcifediol",
+        "glycopyrrolate",
+        "resmetirom",
+        "malathion"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "calcifediol",
+      "text": "+PLEC -CXCL2 +TMSB10 -MT2A +GPI -MT-ND5 +CDCP1 -ARHGAP20 +VEZF1 -DHRS7B +SOX13 -ATF4 +BCL9L -DHRS7B +SLC4A2 -MORN2 +ATPAF2 -UNC13A +PXN -SEMA4A +CLIP2 -KLRK1 +BAZ2A -TMEM231 +INF2 -SPX +PRR36 -MRPS14 +MEN1 -P2RY1 +LRRC20 -MED12L +DPH2 -ZNF576 +TCEAL8 -SYT9 +TCIRG1 -KLRC4-KLRK1 +MINK1 -MMD",
+      "ended": false,
+      "seed": 172022,
+      "prompt_sha256": "fc81940ef3cf4f96713385f3708d7aebbfd06e2943c73715ec608d501e36f7f4",
+      "batch_drugs": [
+        "ritonavir",
+        "elafibranor",
+        "calcifediol",
+        "glycopyrrolate",
+        "resmetirom",
+        "malathion"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "glycopyrrolate",
+      "text": "+TMSB10 -CXCL2 +FTH1 -CYP4B1 +PLEC -MT2A +PHLDA1 -MB +SOX4 -GUCY1A2 +MEST -TMEM231 +CTDSP2 -ZNF576 +C15ORF39 -DHRS7B +PRAG1 -AIM2 +VEZF1 -NKAIN3 +LSR -MORN2 +STARD10 -TMEM231 +RPS15A -UNC13A +PRR36 -FIGN +DPH2 -KLRC4-KLRK1 +DRAP1 -PON3 +KDELR1 -KLRK1 +ISYNA1 -ATF4 +LTBP3 -KLRC4 +CLIP2 -SURF6",
+      "ended": false,
+      "seed": 172022,
+      "prompt_sha256": "1a80c3471dbef35e909de7044846881b29769d1ea5c416217bb2c852e11f87c9",
+      "batch_drugs": [
+        "ritonavir",
+        "elafibranor",
+        "calcifediol",
+        "glycopyrrolate",
+        "resmetirom",
+        "malathion"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "resmetirom",
+      "text": "+FN1 -MT2A +TMSB10 -FOSB +FTH1 -RTN4 +SFTPA2 -NFKB1 +EEF1A2 -PRRC2C +PLEC -MT-ND5 +MDK -MIDN +SOX4 -RND3 +C15ORF39 -CRIM1 +RPS15A -LIF +LSR -MAP4K3 +KDELR1 -CTTNBP2NL +INF2 -RAB8B +RPS27A -PPFIBP1 +RPLP2 -SYT9 +NKAIN1 -DOCK3 +PRR36 -MMD +RPL18A -ZNF365 +RPS25 -SPRED3 +NKAIN1 -NKAIN3",
+      "ended": false,
+      "seed": 172022,
+      "prompt_sha256": "0e4b368d2c54a73c928e310a7c94046cfcca0d91b2d0af1695caa46d620fc948",
+      "batch_drugs": [
+        "ritonavir",
+        "elafibranor",
+        "calcifediol",
+        "glycopyrrolate",
+        "resmetirom",
+        "malathion"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "malathion",
+      "text": "+P4HB -ARHGAP20 +SNX3 -KCTD8 +COPG1 -SEMA3A +PKM -MID1IP1 +HMGA1 -HDAC9 +PLEC -SEMA4A +TMSB10 -H1-10 +GLUD1 -PYGO2 +PCBP1 -MMD +SLC25A6 -ADCK5 +PXN -BDNF +INF2 -KLRC4-KLRK1 +DNASE2 -NBPF20 +DRAP1 -SYT9 +HLA-B -PCDHGA8 +YWHAE -ARHGDIA +CYC1 -DYRK3 +HSBP1 -DTX3 +RPL17 -PRKCG +IL32 -MRM3",
+      "ended": false,
+      "seed": 172022,
+      "prompt_sha256": "4b4114dbb133471576ff2c2dae0a6531f115e9a175c06e66787e16442d24c678",
+      "batch_drugs": [
+        "ritonavir",
+        "elafibranor",
+        "calcifediol",
+        "glycopyrrolate",
+        "resmetirom",
+        "malathion"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

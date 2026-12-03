@@ -1,0 +1,70 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "repeat",
+    "batch": 2,
+    "prompts_sha256": "79f71d554f24c04294e7c64d4488f59e652eada243ee6b5f6c074e3ca98750c4"
+  },
+  "predictions": [
+    {
+      "drug": "anidulafungin",
+      "text": "+EGR1 -TPT1 +PLEC -MT2A +SON -RPL24 +HSPA1B -NPC2 +HPCAL1 -RPS27 +NXF1 -RPS9 +MLEC -RPS4X +CSRP2 -RPS12 +ACTN4 -RPS8 +HYOU1 -RPLP1 +SRRT -DSTN +EWSR1 -RPS24 +POM121 -RPL28 +PTBP1 -RPS18 +INF2 -ATF4 +BAZ2A -RPS19 +LGALS3BP -RPS29 +PXN -FTL +SNRNP70 -SOD1 +PRRC2A -RPL38",
+      "ended": false,
+      "seed": 432002,
+      "prompt_sha256": "eb5a7b17976399ce71f7f0c0067923b104b25cccf9f52ce073afab07f0a9d018",
+      "batch_drugs": [
+        "anidulafungin",
+        "tirzepatide",
+        "liraglutide",
+        "semaglutide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tirzepatide",
+      "text": "+TMSB10 -ARHGAP20 +VEGFA -ZNF576 +BHLHE40 -CDKN2AIPNL +PLEC -DHRS7B +EGR1 -SEMA4A +PKM -KLRC4 +MED15 -KLRC4-KLRK1 +PLP2 -NKAIN3 +HSPA8 -COMMD2 +DRAP1 -IL1A +LENG8 -ZNF576 +CTSA -H1-4 +INF2 -SIAH1 +MINK1 -TMEM231 +HPCAL4 -MCM9 +HPCAL4 -DHRS7B +NCOR2 -KRIT1 +RNF187 -COQ9 +CRTC1 -ARHGDIA +INTS11 -MRPS14",
+      "ended": false,
+      "seed": 432002,
+      "prompt_sha256": "1870a2a0c1e135cf7611901183da466ca2dd73205df29edfba6cef1d714bbfc1",
+      "batch_drugs": [
+        "anidulafungin",
+        "tirzepatide",
+        "liraglutide",
+        "semaglutide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "liraglutide",
+      "text": "+TMSB10 -CXCL2 +EGR1 -SFTPB +PHLDA2 -SFTPA2 +PRRC2A -PON3 +UBE2S -KLRC4-KLRK1 +APOA2 -ARHGAP20 +ANKRD11 -ZNF576 +SKP1 -KRIT1 +SOX13 -COMMD2 +GID8 -MTMR2 +NKAIN1 -MMD +SPDEF -UNC13A +CEP170B -SEMA4A +PLEC -MRPS14 +VEZF1 -BDNF +DDX42 -BHLHE41 +SMG5 -DHRS7B +PFKFB4 -KLRC4 +PRR36 -TRIM6 +GDPD3 -NKAIN3",
+      "ended": false,
+      "seed": 432002,
+      "prompt_sha256": "3902416f80db0cd2aac847c5bdf316a92a52f34b3ef375b92098dd1796a64981",
+      "batch_drugs": [
+        "anidulafungin",
+        "tirzepatide",
+        "liraglutide",
+        "semaglutide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "semaglutide",
+      "text": "+TMSB10 -CXCL2 +GATD1 -PON3 +RPS26 -MTMR2 +HMGA1 -KRIT1 +PHLDA1 -NKAIN3 +IL27RA -KLRC4-KLRK1 +SOX4 -H1-4 +RPL36A -ZNF576 +PKM -DYRK3 +MIF -SEMA4A +HLA-B -FZD7 +DCBLD2 -PYGO2 +VEZF1 -TMEM231 +RPL35A -ARHGAP20 +MYL6 -BHLHE41 +PXN -UNC13A +RGS14 -TMEM231 +PLP2 -COQ9 +RPS15A -ATF4 +STARD10 -ARHGDIA",
+      "ended": false,
+      "seed": 432002,
+      "prompt_sha256": "f76301b47f165a1ffaaf548f90c5acfe9902f9add2c5127327b41e0d21974698",
+      "batch_drugs": [
+        "anidulafungin",
+        "tirzepatide",
+        "liraglutide",
+        "semaglutide"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

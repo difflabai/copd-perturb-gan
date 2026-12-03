@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 13,
+    "prompts_sha256": "97eafc0b6e31b2ba3e1973d1914a5494efe7c7ec3817d7491f02aeed92e79154"
+  },
+  "predictions": [
+    {
+      "drug": "bicalutamide",
+      "text": "+FTH1 -ARHGAP20 +PLEC -MMD +PGK1 -KLRC4-KLRK1 +EEF1A2 -SEMA4A +TMSB10 -TMEM231 +KDELR1 -DYRK3 +PKM -BHLHE41 +BHLHE40 -ZNF576 +ANKRD11 -COL24A1 +TCEAL8 -COMMD2 +RPS15A -ARHGDIA +NKAIN1 -DHRS7B +DPH2 -TRIM54 +DDX42 -KLRK1 +PRR36 -BCL3 +C15ORF39 -UNC13A +SMIM26 -MED12L +LSR -ZNF576 +VEZF1 -CCNT1 +RASA4 -FZD7",
+      "ended": false,
+      "seed": 172013,
+      "prompt_sha256": "a527b8be7ca30a69b3e148bd7bbfbdae848a1dbfc8d75a71c62a15c244b15ff0",
+      "batch_drugs": [
+        "bicalutamide",
+        "doxercalciferol",
+        "givinostat",
+        "pentoxifylline",
+        "pemetrexed",
+        "caffeine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "doxercalciferol",
+      "text": "+ALDOA -MT-ND1 +TMSB10 -MT-CO3 +RPL36A -SFTPA2 +RPS3 -MT-CO1 +RPS27A -MT-CO2 +RPS19 -MT-CYB +RPL37 -SLC34A2 +RPS12 -NFKBIA +RPS17 -SFTPA1 +RPS27 -SFTPB +RPL31 -JUN +RPS25 -RNASE1 +RPL13 -JUND +RPLP0 -AREG +RPS6 -IER3 +RPS18 -NFKBIZ +RPL26 -MGLL +RPL36 -LPP +UQCRB -MT-ND4L +RPL13A -LONRF2",
+      "ended": false,
+      "seed": 172013,
+      "prompt_sha256": "be68f7ade22838f0a6585430468456b247cb14b2751c72ebfd1824569b371ea5",
+      "batch_drugs": [
+        "bicalutamide",
+        "doxercalciferol",
+        "givinostat",
+        "pentoxifylline",
+        "pemetrexed",
+        "caffeine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "givinostat",
+      "text": "+TMSB10 -CXCL2 +PLEC -ASPH +ACTG1 -FOSB +ACTB -TFPI +FN1 -RRAD +FTH1 -HAS2 +PLEC -PON3 +EGR1 -HEXA +HLA-B -MMD +KRT7 -NRBF2 +ISYNA1 -ITPR1 +DRAP1 -ZNF704 +KDELR1 -RASEF +KRT18 -ZNF462 +SLC4A2 -DOCK3 +RPS15A -MTMR2 +PGK1 -NKAIN3 +RPL17 -CDH11 +RPS26 -GUCY1A2 +UPP1 -PAK3",
+      "ended": false,
+      "seed": 172013,
+      "prompt_sha256": "291823f90dfa2ebfcc7005a03fffc2d6c3e7e0bbad8f1198bb529e666acbad7f",
+      "batch_drugs": [
+        "bicalutamide",
+        "doxercalciferol",
+        "givinostat",
+        "pentoxifylline",
+        "pemetrexed",
+        "caffeine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "pentoxifylline",
+      "text": "+TMSB10 -CYP4B1 +FTH1 -SEMA4A +FTL -MIDN +FN1 -DOCK3 +ALDOA -DHRS7B +CSTB -MMD +PLEC -ARHGAP20 +PHLDA1 -SYT9 +HLA-A -ATF4 +CTSD -ZNF576 +CTSA -BHLHE41 +ACTG1 -KLRC4-KLRK1 +PKM -SURF6 +HLA-B -KLRK1 +ACTB -TMEM231 +SOX4 -MORN2 +AGRN -UNC13A +GPI -ARHGDIA +KDELR1 -DYRK3 +CNIH4 -NKAIN3",
+      "ended": false,
+      "seed": 172013,
+      "prompt_sha256": "2e0a4c91ce4718089bdcc9ef30564f39144759e892b7cd0f3951362335438b4a",
+      "batch_drugs": [
+        "bicalutamide",
+        "doxercalciferol",
+        "givinostat",
+        "pentoxifylline",
+        "pemetrexed",
+        "caffeine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "pemetrexed",
+      "text": "+TMSB10 -MT2A +PLEC -ARHGAP20 +INF2 -KLRC4-KLRK1 +PRRC2A -ZNF576 +PHLDA1 -SEMA4A +PPARD -UNC13A +NBEAL2 -MMD +PKM -TMEM231 +VEZF1 -KLRK1 +NSD2 -ATF4 +SLC4A2 -MED12L +LAMA5 -SURF6 +ANKRD11 -KLRC4 +NCOR2 -BHLHE41 +RNF187 -MTMR2 +FOXP4 -ZNF704 +FN3K -SYT9 +ISYNA1 -ZNF576 +PRR36 -MRPS14 +MINK1 -AIM2",
+      "ended": false,
+      "seed": 172013,
+      "prompt_sha256": "9bebf5034848176846f964736e0bdc0d1d1d7f192caa4673be5caf03e22a7022",
+      "batch_drugs": [
+        "bicalutamide",
+        "doxercalciferol",
+        "givinostat",
+        "pentoxifylline",
+        "pemetrexed",
+        "caffeine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "caffeine",
+      "text": "+FTH1 -MT-ND5 +TMSB10 -MT2A +HLA-B -RTN4 +PYCR1 -PRRC2C +IFI27 -EZR +PLEC -FOSB +ACTB -PPP1R15A +KRT18 -MED13 +ACTG1 -DNM1L +IFITM3 -LIF +HLA-C -SUCO +HLA-A -ATF4 +MDK -SEMA4A +WFDC2 -SLIT2 +FN1 -RND3 +GPX4 -SCML1 +CIB1 -SRSF7 +PKM -ZNF704 +IFITM1 -TLE4 +ALDOA -HAS2",
+      "ended": false,
+      "seed": 172013,
+      "prompt_sha256": "9084446152ca94a730b226d4139b78d1dd49844d9f0514f5e2b57c844a53fe2e",
+      "batch_drugs": [
+        "bicalutamide",
+        "doxercalciferol",
+        "givinostat",
+        "pentoxifylline",
+        "pemetrexed",
+        "caffeine"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 54,
+    "prompts_sha256": "783a7f141071a8b46483dea27a37e84dadd08f5b7c166565e544f837680d0542"
+  },
+  "predictions": [
+    {
+      "drug": "linaclotide",
+      "text": "+FN1 -CXCL2 +TMSB10 -MT2A +HLA-B -ARHGAP20 +FTH1 -NKAIN3 +PLEC -SEMA4A +LTBP3 -KLRC4-KLRK1 +PKM -IL1A +TMEM248 -ZNF576 +HLA-A -P2RY1 +PGK1 -MB +MED15 -KRIT1 +CEP170B -COQ9 +HPCAL4 -PIP4P1 +PVR -SPX +CLIP2 -FZD7 +MPND -TMEM231 +SLC4A2 -DHRS7B +NOSIP -MRPS14 +GSK3A -AIM2 +CSNK1G2 -CCDC174",
+      "ended": false,
+      "seed": 170054,
+      "prompt_sha256": "67b862c7660f59be565b323ce0d60c3df718a64b67abaa062009f336e0bd1eb5",
+      "batch_drugs": [
+        "linaclotide",
+        "plecanatide",
+        "oritavancin",
+        "micafungin",
+        "bivalirudin",
+        "afamelanotide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "plecanatide",
+      "text": "+TMSB10 -SFTPD +PKM -MT-ND5 +PPP1CA -MT-CYB +PLEC -MT-CO3 +ENO1 -MT-ND1 +PGK1 -MT-ND4 +INF2 -MT-ATP6 +LAMA5 -MT-ND3 +SLC2A1 -CD55 +RPS15A -ZFP36 +KRT18 -ARHGAP20 +RPS17 -MT-ND2 +PXN -SEMA4A +ACTG1 -SLC19A2 +CDCA4 -MT-CO2 +LTBP3 -UBLCP1 +GID8 -MT-ND4L +CANX -CLDN1 +NRBP1 -MT-CO1 +EEF1A1 -KRIT1",
+      "ended": false,
+      "seed": 170054,
+      "prompt_sha256": "074e194e2786173808fc1f8d925dd8b84e1d0733f3de1fc0ba7e80350cbec1f0",
+      "batch_drugs": [
+        "linaclotide",
+        "plecanatide",
+        "oritavancin",
+        "micafungin",
+        "bivalirudin",
+        "afamelanotide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "oritavancin",
+      "text": "+TMSB10 -JUN +ARL6IP1 -CXCL2 +PLEC -CYP4B1 +FLNA -ZNF576 +PRKCZ -ARHGAP20 +RPS27A -GBP1 +EEF2 -GUCY1A2 +HMGA1 -SEMA4A +PKM -ATF4 +GATAD2B -IL6 +CD276 -MTMR2 +RPS15A -ZNF576 +DRAP1 -UNC13A +RBM25 -COMMD2 +PPP1CA -ABITRAM +HDGF -DHRS7B +TIMP1 -ZNF346 +UBC -AIM2 +ATP5F1E -PIP4P1 +SFT2D2 -MORN2",
+      "ended": false,
+      "seed": 170054,
+      "prompt_sha256": "038fb02291a2e277380019a89d64a482d8aafe17cfb6d4db6ece8c8ccad06c58",
+      "batch_drugs": [
+        "linaclotide",
+        "plecanatide",
+        "oritavancin",
+        "micafungin",
+        "bivalirudin",
+        "afamelanotide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "micafungin",
+      "text": "+GPI -MT2A +EGR1 -NPC2 +SON -TPT1 +ELP2 -FTL +LRPPRC -KLF6 +MAPKAPK2 -RPL24 +ZNF207 -RPS24 +CRTC2 -AREG +POM121 -RPS27 +NSD2 -RPS4X +PLEC -RPL28 +CD99L2 -RPS12 +EWSR1 -CXCL2 +SMYD2 -RPL15 +PIAS3 -RPL37A +ANKRD11 -RPS8 +MGRN1 -RPS18 +RPRD1B -RPS9 +GLUL -RPL13 +USP42 -GSTP1",
+      "ended": false,
+      "seed": 170054,
+      "prompt_sha256": "b2c025850668179b3d4604bd7c03025647f244b4692157517aff8e96003ab98e",
+      "batch_drugs": [
+        "linaclotide",
+        "plecanatide",
+        "oritavancin",
+        "micafungin",
+        "bivalirudin",
+        "afamelanotide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "bivalirudin",
+      "text": "+TMSB10 -MT2A +ACTB -ALCAM +TGFBI -SEMA4A +ENO1 -MB +PKM -ARHGAP20 +HLA-B -ZNF576 +HMGA1 -MTMR2 +PXN -UNC13A +PGK1 -MMD +SEC61G -NKAIN3 +KDELR1 -KLRK1 +MIF -TMEM231 +PPIB -KLRC4-KLRK1 +PHLDA1 -ZNF704 +DRAP1 -AGO3 +UBC -FZD7 +RPS15A -AIM2 +COL6A2 -DTX3 +RPL10 -MED12L +GM2A -ZNF816",
+      "ended": false,
+      "seed": 170054,
+      "prompt_sha256": "5334be4dccc92d498155df22bbcbd70c3e72b240936a196d375fc2b6bf2b6173",
+      "batch_drugs": [
+        "linaclotide",
+        "plecanatide",
+        "oritavancin",
+        "micafungin",
+        "bivalirudin",
+        "afamelanotide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "afamelanotide",
+      "text": "+PALM -MT2A +RFX1 -MT-ND5 +CSF2RA -MT-CYB +PTCRA -TFPI +TMSB10 -MT-ND4 +RIPPLY3 -JUNB +PYCR1 -NFKBIZ +GMFG -SRRM2 +UBA52 -NFKB1 +RPS15A -SEMA4A +RPS17 -KRIT1 +RPL29 -ZNF576 +RASA4 -KLRC4-KLRK1 +RPL35A -MTMR2 +RPL32 -DNAJB12 +RPL9 -NKAIN3 +RPL36 -ARHGDIA +PABPC1 -MMD +VAT1 -COQ9 +RPL34 -UNC13A",
+      "ended": false,
+      "seed": 170054,
+      "prompt_sha256": "29bc3c5cb94efec7495c28301d3faad28dc7c1134aee94ad1b913e51b5ebaa7a",
+      "batch_drugs": [
+        "linaclotide",
+        "plecanatide",
+        "oritavancin",
+        "micafungin",
+        "bivalirudin",
+        "afamelanotide"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

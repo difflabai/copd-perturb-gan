@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 40,
+    "prompts_sha256": "ae81f8325e44f59b20730cb28b61db04e247013969ae00602446590345956307"
+  },
+  "predictions": [
+    {
+      "drug": "megestrol acetate",
+      "text": "+TMSB10 -MT2A +PLEC -MT-ND5 +FN1 -RTN4 +FTH1 -ALCAM +PGK1 -ARHGAP20 +PKM -MT-CO3 +ACTG1 -SEMA4A +HLA-B -ATF4 +ZMIZ2 -UNC13A +SLC4A2 -BHLHE41 +ZFYVE1 -ZNF576 +PXN -DHRS7B +PFKFB4 -NKAIN3 +C15ORF39 -SURF6 +ISYNA1 -TMEM231 +GPI -MED12L +CEP170B -KLRC4-KLRK1 +RNF187 -MMD +TCIRG1 -DYRK3 +MED15 -MRPS14",
+      "ended": false,
+      "seed": 172040,
+      "prompt_sha256": "3cc0eae1ca340eaba201ab37ca02afe3318e83c4e857289a9600407c5ea696c0",
+      "batch_drugs": [
+        "megestrol acetate",
+        "omeprazole",
+        "cariprazine",
+        "fomepizole",
+        "carfilzomib",
+        "fexofenadine hydrochloride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "omeprazole",
+      "text": "+TMSB10 -SFTPD +FTH1 -RRAD +HLA-B -MT2A +HLA-A -PTP4A1 +PLEC -EPS8 +C15ORF48 -JUN +RPLP2 -MMD +RPS27A -ETNK1 +SOX4 -CTTNBP2NL +TMSB4X -ZNF365 +KRT18 -PRRC2C +RPS25 -PHF6 +RPL36 -ZNF704 +RPS29 -RASSF8 +ACTG1 -GBF1 +GPX4 -PON3 +RPL35A -HOXD3 +ARPC3 -WDR36 +RPL36A -TFPI +RPL31 -SRSF7",
+      "ended": false,
+      "seed": 172040,
+      "prompt_sha256": "2ebfeb71a69bc29da2397c1f4ea7e94c9801eb97592a1b4b4ad2c57a46cde144",
+      "batch_drugs": [
+        "megestrol acetate",
+        "omeprazole",
+        "cariprazine",
+        "fomepizole",
+        "carfilzomib",
+        "fexofenadine hydrochloride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cariprazine",
+      "text": "+TMSB10 -CXCL2 +FTH1 -CXCL1 +ZMIZ2 -MT-ND5 +HLA-B -MT-CYB +FN1 -SEMA4A +PLEC -ARHGAP20 +MDK -KLRC4-KLRK1 +SOX4 -MT-CO3 +PHLDA1 -TMEM231 +VEGFA -ATF4 +ITGA3 -ARHGDIA +PGK1 -COMMD2 +HLA-A -BHLHE41 +CSTB -MID1IP1 +ACTG1 -MTMR2 +C15ORF39 -FZD7 +PKM -ZNF576 +CIB1 -DHRS7B +INF2 -PIP4P1 +DKK3 -DYRK3",
+      "ended": false,
+      "seed": 172040,
+      "prompt_sha256": "9d8e4b47c9765603abdbc6a4e3bb4c53eec8095e6a7d32f0eca50fa9c5dbd7a6",
+      "batch_drugs": [
+        "megestrol acetate",
+        "omeprazole",
+        "cariprazine",
+        "fomepizole",
+        "carfilzomib",
+        "fexofenadine hydrochloride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "fomepizole",
+      "text": "+FTH1 -SFTPA1 +TMSB10 -CXCL1 +HLA-B -MT2A +HLA-A -CXCL2 +PHLDA1 -RRAD +CAST -RTN4 +PLEC -NFKBIZ +ZMIZ2 -LRRFIP1 +C15ORF39 -EZR +DCAF12 -ALCAM +ACTG1 -SDC4 +LSR -TOR1AIP2 +UBC -PPP1R15A +CTSA -SEMA4A +CTSD -DYNLL1 +CIB1 -BHLHE41 +CEP170B -SRSF10 +PRR36 -GUCY1A2 +CNIH4 -PON3 +C1R -UNC13A",
+      "ended": false,
+      "seed": 172040,
+      "prompt_sha256": "ea5fdba9f97dc5218db2e4dbe22b96060e3ab71b9758c5d45b84da5213a32c8f",
+      "batch_drugs": [
+        "megestrol acetate",
+        "omeprazole",
+        "cariprazine",
+        "fomepizole",
+        "carfilzomib",
+        "fexofenadine hydrochloride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "carfilzomib",
+      "text": "+RCAN3 -MT2A +TMSB10 -RRAD +FN1 -CYB5A +ATP13A2 -ALCAM +CSF2RA -MT-ND5 +PSMG3 -PRRC2C +ARMH1 -FOSB +GDPD4 -CRIM1 +ZC3H3 -ETNK1 +NUDC -NKAIN3 +DOP1B -MMD +COL1A1 -AGO3 +ADAP1 -PPFIBP1 +GSDMA -MIA2 +CUX2 -ZNF704 +PEAK3 -ASPH +IHO1 -MYEF2 +PALM -PAK3 +CDH3 -AFTPH +PEBP4 -RDH10",
+      "ended": false,
+      "seed": 172040,
+      "prompt_sha256": "d3c7a6e903fd422294367cf88e58398e6b4ffdc6ddba9ca6ead820700e801e1e",
+      "batch_drugs": [
+        "megestrol acetate",
+        "omeprazole",
+        "cariprazine",
+        "fomepizole",
+        "carfilzomib",
+        "fexofenadine hydrochloride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "fexofenadine hydrochloride",
+      "text": "+PKM -STEAP4 +TMSB10 -ALCAM +BHLHE40 -CYB5A +PGK1 -CXCL2 +PLEC -ZNF576 +ACTG1 -GUCY1A2 +PHLDA1 -ARHGAP20 +FERMT1 -SEMA4A +HMGA1 -DHRS7B +KDELR1 -BHLHE41 +PLP2 -DYRK3 +KCNN4 -TMEM231 +LSR -SOX12 +PXN -DPM2 +CLCF1 -UNC13A +DOT1L -ZNF576 +CEP170B -MED12L +INF2 -KLRC4-KLRK1 +C15ORF39 -KLRC4 +TCIRG1 -PCDHGA8",
+      "ended": false,
+      "seed": 172040,
+      "prompt_sha256": "54ee0331f8bc58e67f0f3a6e30658b8f9ed7142f6494e8c91e1d08e2c2125a05",
+      "batch_drugs": [
+        "megestrol acetate",
+        "omeprazole",
+        "cariprazine",
+        "fomepizole",
+        "carfilzomib",
+        "fexofenadine hydrochloride"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

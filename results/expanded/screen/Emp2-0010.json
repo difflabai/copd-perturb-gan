@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 10,
+    "prompts_sha256": "a01597f8908186389244dd8a23716a5cb728973a034e4ec9a5770254d38b985a"
+  },
+  "predictions": [
+    {
+      "drug": "digoxin",
+      "text": "+TMSB10 -SFTPD +PLEC -MT-ND5 +GPI -MT-CYB +FTH1 -MT-ND4 +INF2 -CYP4B1 +VEZF1 -ARHGAP20 +STARD10 -PON3 +JADE2 -IL6 +VASP -SEMA4A +RRP1 -IL1A +SLC4A2 -ZNF576 +RPS15A -TMEM231 +ISYNA1 -ATF4 +HID1 -DHRS7B +PRR36 -SURF6 +GTPBP6 -BHLHE41 +C1ORF226 -SIAH1 +PGK1 -UNC13A +PABPC1 -KLRC4-KLRK1 +NDST1 -ZNF576",
+      "ended": false,
+      "seed": 171010,
+      "prompt_sha256": "9a197c24506a48376d62f73e180e6e427d2983a2eabc703c2735533b30158123",
+      "batch_drugs": [
+        "digoxin",
+        "bexarotene",
+        "danazol",
+        "meropenem",
+        "nicardipine",
+        "flumazenil"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "bexarotene",
+      "text": "+FN1 -MT2A +PLEC -CRIM1 +FTH1 -SEMA4A +TMSB10 -SYT9 +PKM -DYNLL1 +COL6A2 -AIM2 +PRRC2A -MMD +IL13RA1 -ZNF576 +PRR36 -UNC13A +EEF1A2 -ZNF268 +NKAIN1 -ARHGAP20 +CEP170B -KLRC4-KLRK1 +ISYNA1 -BHLHE41 +NKAIN1 -GINS3 +CAMKK2 -MTMR2 +NBEAL2 -SPX +CORO7 -GUCY1A2 +PFKFB4 -TMEM231 +GMIP -MAP9 +RASA4 -LIF",
+      "ended": false,
+      "seed": 171010,
+      "prompt_sha256": "467896dd2c850f72cb889ebd85a34c911f4e78dfaa13824548a0f9fdd4bf35ad",
+      "batch_drugs": [
+        "digoxin",
+        "bexarotene",
+        "danazol",
+        "meropenem",
+        "nicardipine",
+        "flumazenil"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "danazol",
+      "text": "+TMSB10 -SFTPA2 +FTH1 -CYP4B1 +FTL -SEMA4A +CSTB -DYRK3 +ACTG1 -GNG12 +KDELR1 -P2RY1 +CNIH4 -BHLHE41 +GPX4 -RYBP +ACTB -GUCY1A2 +PKM -MMD +TKT -NKAIN3 +UQCRB -TMEM231 +HMGA1 -KLRC4-KLRK1 +UBE2B -PHF6 +SMIM26 -SURF6 +RPS15A -MED12L +OCIAD2 -UNC13A +RACK1 -MTMR2 +KXD1 -ZNF576 +UBE2L3 -ZNF365",
+      "ended": false,
+      "seed": 171010,
+      "prompt_sha256": "5e82752a253916b174ce0e44e99c20d4a2cb01e4dfc0a98c28bc023d0df3235b",
+      "batch_drugs": [
+        "digoxin",
+        "bexarotene",
+        "danazol",
+        "meropenem",
+        "nicardipine",
+        "flumazenil"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "meropenem",
+      "text": "+TMSB10 -SFTPA2 +PFKFB4 -JUN +ADAP1 -MT-ND5 +GSDMA -MT-CYB +CSF2RA -MT2A +C19ORF33 -FOSB +ZC3H3 -AKAP13 +ACTB -TOP1 +FN1 -EZR +PLEC -RND3 +PSMG3 -ASPH +COL1A1 -PPP1R15A +FN1 -SRSF7 +RCAN3 -PELO +SDHAF4 -ATP6V1D +IRAG1 -DNM1L +FTH1 -UTP25 +NES -PRRC2C +ISYNA1 -MYEF2 +TUBA4B -SLIT2",
+      "ended": false,
+      "seed": 171010,
+      "prompt_sha256": "d7757d68a373aaca9048177585cbd9d19651dc75c1271b8ce5f462d4f06db67b",
+      "batch_drugs": [
+        "digoxin",
+        "bexarotene",
+        "danazol",
+        "meropenem",
+        "nicardipine",
+        "flumazenil"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "nicardipine",
+      "text": "+TMSB10 -MT2A +FN1 -MT-ND5 +FTH1 -RRAD +PFKFB4 -ASPH +PLEC -RTN4 +SFTPA2 -SRSF7 +RCAN3 -ALCAM +ZMIZ2 -JUNB +SOX4 -ATF4 +KDELR1 -TOR1AIP2 +INF2 -SEMA4A +ISYNA1 -ZNF704 +NKAIN1 -ZNF576 +PKM -AIM2 +CLIP2 -H1-4 +C15ORF39 -UNC13B +GPI -SPX +PHLDA1 -DYRK3 +RASA4 -CCDC88A +PRR36 -SURF6",
+      "ended": false,
+      "seed": 171010,
+      "prompt_sha256": "169158c11d6f8619915c81858c6f609d7ec0bc1dc5b5a9eacef966cd44534edc",
+      "batch_drugs": [
+        "digoxin",
+        "bexarotene",
+        "danazol",
+        "meropenem",
+        "nicardipine",
+        "flumazenil"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "flumazenil",
+      "text": "+FN1 -FOSB +TMSB10 -MT-CYB +FTH1 -MT-ND5 +HMGA1 -ARHGAP20 +IGF2 -MT-ND3 +PLEC -MT-CO3 +CLMN -MT-ATP6 +ZMIZ2 -ADCK5 +LTBP3 -BDNF +INF2 -HMGCS1 +RFX8 -EDC3 +PXN -ZNF576 +COL6A3 -ARHGDIA +OS9 -MID1IP1 +CSTB -MMD +COPG1 -PYGO2 +DRAP1 -SEMA4A +SELENON -DYRK3 +COL6A2 -KLRC4-KLRK1 +COL6A1 -KLRK1",
+      "ended": false,
+      "seed": 171010,
+      "prompt_sha256": "a2beca071e30b16d2d82f9b2f2238a1b7bc0f52a1d472afc8bc0bbe25af7d3b9",
+      "batch_drugs": [
+        "digoxin",
+        "bexarotene",
+        "danazol",
+        "meropenem",
+        "nicardipine",
+        "flumazenil"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

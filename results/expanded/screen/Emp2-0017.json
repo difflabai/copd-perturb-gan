@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 17,
+    "prompts_sha256": "bdcdf22a5d4f61480e2f6329f4a747f7fa678c520dc6db49976712903944fa5a"
+  },
+  "predictions": [
+    {
+      "drug": "levocarnitine",
+      "text": "+EGR1 -NPC2 +PKM -MT-CO3 +TMSB10 -MT-CYB +NECTIN4 -MT-CO1 +PLEC -MT-ND1 +ALDOA -MT-ND2 +PHLDA1 -MT-ATP6 +SLC2A1 -MT-ND4L +ACTB -MT-ND4 +FTH1 -MT-ND3 +BHLHE40 -TPT1 +CRABP2 -ASH1L +PSAP -PNRC1 +CSNK1D -PSMA6 +KMT2D -RPS24 +TMEM259 -KMT2A +BCL9L -RPL35A +MCL1 -MIA2 +KMT2B -GCC2 +MINK1 -EPC1",
+      "ended": false,
+      "seed": 171017,
+      "prompt_sha256": "88b538e07d8a71349305777a930809659f94b2bebf484a8e3883753575c90cfc",
+      "batch_drugs": [
+        "levocarnitine",
+        "pentoxifylline",
+        "glipizide",
+        "setmelanotide",
+        "iloperidone",
+        "phenol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "pentoxifylline",
+      "text": "+FTH1 -FOSB +TMSB10 -MT2A +FN1 -PPP1R15A +PLEC -ASPH +PRR36 -TFPI +AGRN -TOR1AIP2 +KDELR1 -DOCK3 +C15ORF39 -TLE4 +LITAF -ZNF704 +INF2 -MMD +TCIRG1 -NKAIN3 +BAZ2A -DYRK3 +SELENON -KLRC4-KLRK1 +PLIN3 -SEMA4A +CAPN15 -ARRDC4 +DVL3 -SYT9 +PFKFB4 -PON3 +ISYNA1 -TMEM231 +DXO -MAP9 +NKAIN1 -CCNT1",
+      "ended": false,
+      "seed": 171017,
+      "prompt_sha256": "df89ef7cb98e04f908c3990bb89b39cf3d06c50d39607d5d3d0aca4c9c5b104b",
+      "batch_drugs": [
+        "levocarnitine",
+        "pentoxifylline",
+        "glipizide",
+        "setmelanotide",
+        "iloperidone",
+        "phenol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "glipizide",
+      "text": "+PLEC -MT2A +AHNAK -FOSB +MYH9 -CXCL2 +PFKFB3 -MT-CYB +PLEC -KLF6 +OCLN -JUNB +DSP -MT-CO3 +TMSB10 -MT-ND1 +CDH1 -MT-ND5 +PGK1 -RRAD +UBC -MT-ATP6 +CLSTN1 -IFI27 +ZNF185 -TXNDC17 +QSOX1 -YBX3 +GPI -SENP3 +PKM -MMD +CEP170B -ZNF704 +SNX12 -KLRC4-KLRK1 +SLC4A2 -DHRS7B +DDX42 -LIF",
+      "ended": false,
+      "seed": 171017,
+      "prompt_sha256": "9af102a1fd2c2ddb83abb8d47f7f64338b6f56d446e965013dcc31fde5841c55",
+      "batch_drugs": [
+        "levocarnitine",
+        "pentoxifylline",
+        "glipizide",
+        "setmelanotide",
+        "iloperidone",
+        "phenol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "setmelanotide",
+      "text": "+FN1 -SFTPB +TMSB10 -SFTPD +PKM -CXCL2 +PGK1 -SFTPA2 +NDRG1 -MT-CYB +SOX4 -MT-CO3 +ENO1 -MT-ND5 +INF2 -MT-ND1 +VEGFA -FOSB +PFKFB3 -NKAIN3 +PLEC -ARHGAP20 +GPI -MT-ND4L +LSR -SEMA4A +AHNAK -MT-CO1 +BRPF3 -MT-ATP6 +CGN -MMD +SLC4A2 -DHRS7B +SLC2A1 -DHRS7B +AGRN -ZNF576 +CTDSP2 -AIM2",
+      "ended": false,
+      "seed": 171017,
+      "prompt_sha256": "cd6de1f65de749b577de68fe6240a3acc320cc46042b45143039ac6104126b96",
+      "batch_drugs": [
+        "levocarnitine",
+        "pentoxifylline",
+        "glipizide",
+        "setmelanotide",
+        "iloperidone",
+        "phenol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "iloperidone",
+      "text": "+FTH1 -SDC4 +TMSB10 -MT2A +PLEC -ALCAM +SOX4 -SEMA4A +KDELR1 -H1-4 +RPS15A -DHRS7B +RPS25 -TMEM231 +RPL35A -KLRC4-KLRK1 +RPS17 -SURF6 +ZMIZ2 -AIM2 +RPL36A -ZNF576 +RPL36 -UNC13A +DVL3 -MED12L +EEF1A2 -ZNF576 +HPCAL4 -MMD +NKAIN1 -SEC22B +ISYNA1 -MTMR2 +RPS27A -PCDHGA8 +SMIM26 -DPM2 +PHLDA1 -COMMD2",
+      "ended": false,
+      "seed": 171017,
+      "prompt_sha256": "b227514866231ac4cfc8bc1d97d8b2a440ff7617849ed57c6d8c392c09cc7e7f",
+      "batch_drugs": [
+        "levocarnitine",
+        "pentoxifylline",
+        "glipizide",
+        "setmelanotide",
+        "iloperidone",
+        "phenol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "phenol",
+      "text": "+PLEC -NPC2 +FTH1 -MT2A +TMSB10 -ARHGAP20 +PHLDA1 -ZNF576 +MED15 -BHLHE41 +C15ORF39 -SEMA4A +BCL9L -KLRC4-KLRK1 +PKM -TMEM231 +CNIH4 -KLRK1 +BAZ2A -ATF4 +PPARD -KBTBD6 +VEZF1 -UNC13A +PGK1 -KLRC4 +SLC4A2 -MED12L +PRR36 -TMEM231 +FBRS -CCDC106 +STARD10 -FZD7 +C1ORF226 -COMMD2 +DCAF15 -ZNF12 +RPL18A -MRPS14",
+      "ended": false,
+      "seed": 171017,
+      "prompt_sha256": "6c08e59ba35743eca1693561ae01a9578432eb014cb59f6ab594670057eb612b",
+      "batch_drugs": [
+        "levocarnitine",
+        "pentoxifylline",
+        "glipizide",
+        "setmelanotide",
+        "iloperidone",
+        "phenol"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

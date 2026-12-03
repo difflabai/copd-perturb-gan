@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 41,
+    "prompts_sha256": "691c1665b19f0f46cc3eb9869e5efde22f3422ee92378405cbfb4fe503cb56ab"
+  },
+  "predictions": [
+    {
+      "drug": "telmisartan",
+      "text": "+PLEC -NPC2 +EGR1 -MT2A +ANKRD11 -CYB5A +PRRC2A -IFI27 +MLEC -TXNDC17 +GAK -DSTN +DVL3 -ZNF576 +GATAD2B -POLD4 +ACTN4 -RPL28 +SOX13 -RPS27 +INF2 -RPS24 +SNRNP70 -HNRNPK +GPI -RPS8 +AKIRIN2 -RPL24 +MGRN1 -GSTP1 +VEZF1 -GPX4 +BCL9L -ATF4 +ELP2 -RPS9 +BAZ2A -RPS29 +MTOR -TPT1",
+      "ended": false,
+      "seed": 171041,
+      "prompt_sha256": "1e72badd1e0b511aea90fde2b589430853854ca90e8f9a56693fb330ac6d9378",
+      "batch_drugs": [
+        "telmisartan",
+        "atovaquone",
+        "naloxone hydrochloride",
+        "roflumilast",
+        "miglitol",
+        "deferiprone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "atovaquone",
+      "text": "+FN1 -MT2A +PLEC -JUND +CAST -RRAD +SBF2 -FOSB +KDELR1 -H1-0 +ARPC1A -RPS24 +PPARD -ATF4 +DVL3 -SEMA4A +ISYNA1 -BHLHE41 +ST6GALNAC5 -ARHGDIA +C1ORF226 -COMMD2 +PEG3 -CCNT1 +AGRN -H1-4 +VEZF1 -TMEM231 +IL13RA1 -CFAP210 +TCIRG1 -DHRS7B +LTBP3 -MED12L +CEP170B -ZNF576 +NACC2 -AIM2 +XAB2 -SURF6",
+      "ended": false,
+      "seed": 171041,
+      "prompt_sha256": "29f5e8b95d5de5e4e08e124d2dd2b142fb8be240c753d0231cc4a63b90873d00",
+      "batch_drugs": [
+        "telmisartan",
+        "atovaquone",
+        "naloxone hydrochloride",
+        "roflumilast",
+        "miglitol",
+        "deferiprone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "naloxone hydrochloride",
+      "text": "+FN1 -MT2A +TMSB10 -FOSB +FTH1 -MT-ND5 +RCAN3 -MT-CYB +RFX1 -AHR +CTSD -TFPI +C15ORF39 -ALCAM +PFKFB4 -TOP1 +NDUFC1 -RND3 +PHLDA1 -AHCYL1 +NCSTN -SEMA4A +EEF1A2 -PRRC2C +LTBP3 -DYRK3 +TGFBI -CRIM1 +PLEC -SYT9 +SLC4A2 -UTP25 +SMYD2 -RO60 +NKAIN1 -ZNF576 +PRR36 -SPRED3 +DVL3 -DHRS7B",
+      "ended": false,
+      "seed": 171041,
+      "prompt_sha256": "88dc668bfe6ba7190d8a58a3102bfaaa30a9609fa96f3678e1aa79cd9cf10974",
+      "batch_drugs": [
+        "telmisartan",
+        "atovaquone",
+        "naloxone hydrochloride",
+        "roflumilast",
+        "miglitol",
+        "deferiprone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "roflumilast",
+      "text": "+PLEC -CYP4B1 +BCL9L -SEMA4A +PFKFB4 -ZNF576 +DDX42 -MRPS14 +EEF2 -KLRC4-KLRK1 +RNF187 -TMEM231 +TMSB10 -SYT9 +BHLHE40 -SURF6 -BHLHE41 -DHRS7B -ZNF12 -SOX12 -C11ORF71 -COMMD2 -ZNF268 -PICK1 -MMD -MFSD5 -MED12L -ARHGAP20 -CDKN2AIPNL -TRIM54 -KIF5C -AGO3 -FZD7 -ZNF433 -IL1A -KLRK1 -ZNF576 -UNC13A -ZNF283 -TAF10",
+      "ended": false,
+      "seed": 171041,
+      "prompt_sha256": "5e3d4ed76a98ac30c0d12c03e70995417fb3118fa196409f697c8600e526fa02",
+      "batch_drugs": [
+        "telmisartan",
+        "atovaquone",
+        "naloxone hydrochloride",
+        "roflumilast",
+        "miglitol",
+        "deferiprone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "miglitol",
+      "text": "+RCAN3 -MT2A +TMSB10 -FOSB +FTH1 -JUN +FN1 -TFPI +PLEC -SEMA4A +RPL36A -KRIT1 +TGFBI -TXNDC17 +DVL3 -LIF +RPL18A -TMEM231 +SMIM26 -ZNF704 +RPS27A -ZNF576 +COL6A2 -SURF6 +C15ORF39 -MED12L +INF2 -MB +ISYNA1 -MMD +PIAS3 -DNM1L +NKAIN1 -C1D +PABPC1 -KIAA0753 +KDELR1 -ERGIC2 +RPS15A -MIA2",
+      "ended": false,
+      "seed": 171041,
+      "prompt_sha256": "b879b133a7e40a084a370cd209240d0f17abd4de4524d1d799db723ee7e6431e",
+      "batch_drugs": [
+        "telmisartan",
+        "atovaquone",
+        "naloxone hydrochloride",
+        "roflumilast",
+        "miglitol",
+        "deferiprone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "deferiprone",
+      "text": "+TMSB10 -MT-CYB +FTH1 -MT2A +RCAN3 -RASAL2 +FN1 -CRIM1 +PLEC -SEMA4A +PGK1 -MTMR2 +CGN -SURF6 +SOX4 -CTTNBP2NL +INF2 -SYT9 +C15ORF39 -TMEM231 +STARD10 -MMD +PHLDA1 -KLRC4-KLRK1 +EEF1A2 -UNC13A +PRR36 -ZNF576 +RASA4 -ARHGAP20 +ZMIZ2 -ZNF704 +SMYD2 -BHLHE41 +DKK3 -GUCY1A2 +IL27RA -PCDHGA8 +CSNK1G2 -ARHGDIA",
+      "ended": false,
+      "seed": 171041,
+      "prompt_sha256": "f2faa090d8f4bf29751787e698a70bb5783d6a128dee9db0c033a9c0557327d4",
+      "batch_drugs": [
+        "telmisartan",
+        "atovaquone",
+        "naloxone hydrochloride",
+        "roflumilast",
+        "miglitol",
+        "deferiprone"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

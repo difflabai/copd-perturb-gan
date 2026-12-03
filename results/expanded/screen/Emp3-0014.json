@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 14,
+    "prompts_sha256": "fe6122ba5f44e66efd7c8492282b1484e762552265c11a995070093f5db9fbbf"
+  },
+  "predictions": [
+    {
+      "drug": "estriol",
+      "text": "+TMSB10 -CXCL2 +ACTB -PON3 +ACTG1 -NR4A2 +PLEC -SEC22B +MT1E -PTP4A1 +PKM -SRSF10 +ARPC1B -DHRS7B +IFI27 -SURF6 +S100A16 -KLRC4-KLRK1 +AHNAK -GUCY1A2 +ATP2B4 -TMEM231 +SDC4 -AIM2 +ACTN1 -BHLHE41 +KRT8 -MED12L +CAVIN1 -PCDHGA8 +PPP1CA -GINS3 +PXN -ZNF365 +BCL2L1 -SEMA4A +DUSP6 -DPM2 +KRT18 -TIMM9",
+      "ended": false,
+      "seed": 172014,
+      "prompt_sha256": "69d219030b47f563eb92416f86d231f824368e0158accf32162bbb54b9eb79ea",
+      "batch_drugs": [
+        "estriol",
+        "allantoin",
+        "nicardipine",
+        "zanamivir",
+        "belinostat",
+        "acetaminophen"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "allantoin",
+      "text": "+TMSB10 -RTN4 +FTH1 -CXCL1 +HLA-B -ALCAM +PLEC -SEMA4A +ACTG1 -ARHGAP20 +ZMIZ2 -DYRK3 +SOX4 -AIM2 +RPS15A -BHLHE41 +C15ORF39 -DHRS7B +KDELR1 -TMEM231 +LSR -GUCY1A2 +CTSD -KLRC4-KLRK1 +HPCAL4 -ZNF576 +RPS27A -UNC13A +RPS25 -ABITRAM +PHLDA1 -ATF4 +HLA-A -MED12L +DPH2 -H1-4 +TLR9 -PCDHGA8 +RPL36A -SURF6",
+      "ended": false,
+      "seed": 172014,
+      "prompt_sha256": "b5f593f55d686eef1e0c17d0105b538d1cc7ed2f1edc0ee1408c6e097cdc7d40",
+      "batch_drugs": [
+        "estriol",
+        "allantoin",
+        "nicardipine",
+        "zanamivir",
+        "belinostat",
+        "acetaminophen"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "nicardipine",
+      "text": "+FN1 -C4BPA +TMSB10 -MT2A +PLEC -RTN4 +PKM -ALCAM +PRRC2A -APLP2 +SLC2A1 -SMIM14 +GSDMA -MT-ND5 +NKAIN1 -DYRK3 +SOX4 -ATF4 +PHLDA1 -DHRS7B +LSR -NKAIN3 +SLC4A2 -MMD +TCIRG1 -TMEM231 +GPI -ARHGAP20 +ZMIZ2 -KLRC4-KLRK1 +INF2 -BHLHE41 +CLIP2 -TMEM231 +C15ORF39 -SPX +ISYNA1 -FZD7 +BCL9L -SEMA4A",
+      "ended": false,
+      "seed": 172014,
+      "prompt_sha256": "023a48fd674205da767d592559bd1feb8d31e8d243c4bfa484f2e3af03e2fd49",
+      "batch_drugs": [
+        "estriol",
+        "allantoin",
+        "nicardipine",
+        "zanamivir",
+        "belinostat",
+        "acetaminophen"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "zanamivir",
+      "text": "+FTH1 -CYP4B1 +PLEC -SEMA4A +TMEM130 -CTTNBP2NL +ARHGAP9 -TMEM231 +STARD10 -KLRC4-KLRK1 +DDX42 -P2RY1 +SRPX2 -MMD +MRPL49 -GUCY1A2 +CSF2RA -SURF6 +PRR36 -MTMR2 +SP8 -PON3 +MST1R -KLRK1 +MARCKSL1 -COMMD2 +TMSB10 -ARHGDIA +RNF187 -MORN2 +KRT18 -UNC13A +PCYT1B -ZNF576 +CRTC1 -BHLHE41 +SPMIP10 -MED12L +SPDEF -CCNT1",
+      "ended": false,
+      "seed": 172014,
+      "prompt_sha256": "971e55b4e90c3bfd056cc070fe078ce8c146278ba5c1ff5ffa660a551f633418",
+      "batch_drugs": [
+        "estriol",
+        "allantoin",
+        "nicardipine",
+        "zanamivir",
+        "belinostat",
+        "acetaminophen"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "belinostat",
+      "text": "+PLEC -MT-ND5 +ACTG1 -MT-CYB +C15ORF39 -MT-ND4 +EGR1 -CXCL2 +FTH1 -FOSB +TMSB10 -MT-CO3 +BCL9L -TFPI +CEP170B -ASPH +HPCAL4 -NAMPT +TCIRG1 -ALCAM +ZFYVE1 -KLF6 +VWA5B2 -CRIM1 +RPS15A -HDAC9 +MED15 -CSNK1A1 +CLIP2 -HAS2 +KDELR1 -RASEF +HPCAL4 -PRRC2C +RPL28 -SEMA4A +SLC4A2 -KLRC4-KLRK1 +BRF1 -SURF6",
+      "ended": false,
+      "seed": 172014,
+      "prompt_sha256": "efa77f4ee589a22e4069b386407ebd2cc81a6387ccbb0155b08d44535c091135",
+      "batch_drugs": [
+        "estriol",
+        "allantoin",
+        "nicardipine",
+        "zanamivir",
+        "belinostat",
+        "acetaminophen"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "acetaminophen",
+      "text": "+FN1 -NPC2 +FTH1 -ATF4 +ACTG1 -SEMA4A +PLEC -TMEM231 +HLA-B -ARHGAP20 +TMSB10 -ZNF576 +PGK1 -BHLHE41 +PSAP -KLRC4-KLRK1 +ALDOA -DYRK3 +PKM -KLRK1 +HSPA8 -UNC13A +GPI -TRIM54 +KRT18 -KLRC4 +DHCR24 -MMD +PHLDA1 -MED12L +CAST -SURF6 +EEF1A2 -DPM2 +HLA-A -KBTBD6 +QSOX1 -DHRS7B +CTSD -PCDHGA8",
+      "ended": false,
+      "seed": 172014,
+      "prompt_sha256": "08b4a9ba36e2678406c19eef499f012fa6b51d7a8b63d9259dabff24349203d2",
+      "batch_drugs": [
+        "estriol",
+        "allantoin",
+        "nicardipine",
+        "zanamivir",
+        "belinostat",
+        "acetaminophen"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

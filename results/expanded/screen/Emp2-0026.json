@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 26,
+    "prompts_sha256": "1a49586f705056b1b70f4826670d6838d24802a4514fe62fe48e77d7fcebce8d"
+  },
+  "predictions": [
+    {
+      "drug": "chlorothiazide",
+      "text": "+FTH1 -MT-CYB +TMSB10 -MT2A +SQSTM1 -EZR +FN1 -FOSB +INF2 -AKAP13 +RCAN3 -SRSF7 +CSF2RA -ALCAM +RPL35A -MT-ND5 +RPLP2 -DNM1L +VWA5B2 -ARHGAP20 +NKAIN1 -PRRC2C +RPS15A -CRIM1 +EEF1A1 -CTTNBP2NL +RPL7A -SLC36A4 +RPS25 -MTMR2 +RPS23 -ARHGDIA +RPL36 -SEMA4A +RPL34 -RND3 +RPS17 -SENP3 +RPL36A -MED12L",
+      "ended": false,
+      "seed": 171026,
+      "prompt_sha256": "6f0aed01693af2f2ffc0e0a2f529e76215d9f7debaab6c94648a07689c1ce614",
+      "batch_drugs": [
+        "chlorothiazide",
+        "ifosfamide",
+        "tazarotene",
+        "dexamethasone",
+        "methyldopa",
+        "lamivudine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ifosfamide",
+      "text": "+PLEC -NPC2 +AHNAK -MT2A +KLC1 -JUND +CEP170B -CXCL2 +SOX13 -YBX3 +MPRIP -S100A10 +DYNC1H1 -FOSB +SEPTIN9 -SPTSSA +BCL9L -IFI27 +ITPR3 -RPS24 +FLNA -ROMO1 +PSAP -SRSF10 +DBN1 -DYNLL1 +DSP -ATF4 +MYH9 -GUCY1A2 +NCOR2 -MLF1 +RRP1 -NUTF2 +COPG1 -SURF6 +MIDEAS -CFAP210 +MINK1 -RPL18",
+      "ended": false,
+      "seed": 171026,
+      "prompt_sha256": "1503e454c8741a4165381c3a6434938014336a56be7a5b0768ab8d9a5c601749",
+      "batch_drugs": [
+        "chlorothiazide",
+        "ifosfamide",
+        "tazarotene",
+        "dexamethasone",
+        "methyldopa",
+        "lamivudine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tazarotene",
+      "text": "+TMSB10 -ARHGAP20 +SLC25A6 -ADCK5 +HMGA1 -ZNF576 +PCBP1 -KCTD8 +MT-ND4 -EDC3 +MT-ND4L -MID1IP1 +HMGB2 -SEMA4A +IGF2 -DYRK3 +RPL17 -PYGO2 +MT-ND1 -DTX3 +PXN -SYT9 +CSTB -PCDHGA8 +RPL36 -ADCK5 +MT-CO1 -ARHGDIA +PFN1 -KPNA4 +PHLDA1 -UNC13A +MT-ND2 -B9D2 +CLMN -MB +DGCR6L -BDNF +CNTN1 -KLRC4-KLRK1",
+      "ended": false,
+      "seed": 171026,
+      "prompt_sha256": "7a82b9bc4f701dc13699b11ce80c0341a27218149575d09646e24cc420d38895",
+      "batch_drugs": [
+        "chlorothiazide",
+        "ifosfamide",
+        "tazarotene",
+        "dexamethasone",
+        "methyldopa",
+        "lamivudine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "dexamethasone",
+      "text": "+TMSB10 -SFTPA2 +FTH1 -C4BPA +PLEC -MT2A +PGK1 -FOSB +ACTB -ALCAM +GPI -JUNB +NCOR2 -ATF4 +KRT18 -HMGCS1 +PLEC -NKAIN3 +ACTG1 -ZNF576 +MARCKSL1 -DYRK3 +SOX4 -DHRS7B +CTSD -TMEM231 +BCL9L -MTMR2 +SLC4A2 -SPX +CEP170B -AIM2 +CGN -BHLHE41 +ISYNA1 -DOCK3 +STARD10 -SEMA4A +PFKFB4 -MMD",
+      "ended": false,
+      "seed": 171026,
+      "prompt_sha256": "d8271cbf9d3240e9d8e6d930fd42a752e120011ff99d002cd6c22dd19b44af17",
+      "batch_drugs": [
+        "chlorothiazide",
+        "ifosfamide",
+        "tazarotene",
+        "dexamethasone",
+        "methyldopa",
+        "lamivudine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "methyldopa",
+      "text": "+TMSB10 -CXCL2 +PLEC -MT-ND5 +PFKFB4 -MT-CYB +PHLDA1 -NPC2 +PKM -MT2A +C15ORF39 -MT-CO3 +CRTC2 -MT-ND1 +KDELR1 -ZNF576 +BAZ2A -ARHGAP20 +PLP2 -SEMA4A +RPS15A -TMEM231 +GPI -ATF4 +MED15 -UNC13A +ITPA -BHLHE41 +TCIRG1 -SURF6 +CTSD -MTMR2 +RPL18A -KLRC4 +RPL36A -KLRC4-KLRK1 +PXN -DHRS7B +LSR -DYRK3",
+      "ended": false,
+      "seed": 171026,
+      "prompt_sha256": "92cc2b4c2e190f2a15f41eabb2012001c6b06f070950a26df94d3edcc39132b8",
+      "batch_drugs": [
+        "chlorothiazide",
+        "ifosfamide",
+        "tazarotene",
+        "dexamethasone",
+        "methyldopa",
+        "lamivudine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "lamivudine",
+      "text": "+TMSB10 -MT2A +FTH1 -JUN +PLEC -FOSB +ACTG1 -CXCL2 +CLIP2 -EZR +KDELR1 -ASPH +SOX4 -PPP1R15A +FN1 -RND3 +DVL3 -SYT9 +CTSD -SEMA4A +INF2 -PRRC2C +C15ORF39 -NRG1 +PRR36 -BHLHE41 +GM2A -DPM2 +STARD10 -ZNF576 +SLC4A2 -SURF6 +ZFYVE1 -KLRC4-KLRK1 +PRR36 -MED12L +TPRA1 -CCDC88A +ISYNA1 -TFPI",
+      "ended": false,
+      "seed": 171026,
+      "prompt_sha256": "145dc627a14ed7707d2d256c22e92ab55aa5c1627b58def461786af44d65bc8e",
+      "batch_drugs": [
+        "chlorothiazide",
+        "ifosfamide",
+        "tazarotene",
+        "dexamethasone",
+        "methyldopa",
+        "lamivudine"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

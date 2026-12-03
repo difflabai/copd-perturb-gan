@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 0,
+    "prompts_sha256": "5715a3e56fc582e3acbb49436cdb9f8d8e81ff5b60c089faf3753c8fe31ccac4"
+  },
+  "predictions": [
+    {
+      "drug": "chlorothiazide",
+      "text": "+TMSB10 -SFTPA2 +FTH1 -MT2A +HLA-B -AKAP13 +FN1 -FOSB +RCAN3 -TFPI +SQSTM1 -NFKBIZ +HLA-C -SENP3 +KRT18 -CTTNBP2NL +PLEC -MMD +C15ORF39 -PPIG +IL13RA1 -ZNF576 +CSF2RA -PTP4A1 +PSG5 -SEMA4A +PRR36 -KLRC4-KLRK1 +CSNK1G2 -DNM1L +DVL3 -MTMR2 +MARCKSL1 -DTX3 +GM2A -SPRED3 +CEP170B -UTP25 +IL27RA -CDH11",
+      "ended": false,
+      "seed": 170000,
+      "prompt_sha256": "67bc579aedd1dfa53f4a94a391264ec5a186f303e0d2c298312297aa84a496fe",
+      "batch_drugs": [
+        "chlorothiazide",
+        "oxybutynin",
+        "felbamate",
+        "fluoxetine",
+        "tolnaftate",
+        "lamotrigine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "oxybutynin",
+      "text": "+PLEC -CXCL2 +TMSB10 -C4BPA +ACTB -MT2A +FTH1 -SDC4 +PFKFB4 -ARHGAP20 +DDX42 -AIM2 +ISYNA1 -KLRC4-KLRK1 +VWA5B2 -ATF4 +VEZF1 -KLRK1 +CFL1 -ROMO1 +DBN1 -LINS1 +PPIA -TMEM231 +TKT -MMD +GPI -UNC13A +ATF6B -ZNF576 +UNC45A -MED12L +RPS17 -P2RY1 +RPS15A -SEMA4A +FKBP10 -ZNF268 +HSBP1 -MTMR2",
+      "ended": false,
+      "seed": 170000,
+      "prompt_sha256": "fc9b2c9f7138307b06d96dbac30ce2665777f323359e25ec4ac21b753955cd3e",
+      "batch_drugs": [
+        "chlorothiazide",
+        "oxybutynin",
+        "felbamate",
+        "fluoxetine",
+        "tolnaftate",
+        "lamotrigine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "felbamate",
+      "text": "+TMSB10 -MT-CYB +PLEC -RTN4 +SOX4 -MT2A +FN1 -TFPI +FTH1 -FOSB +EEF2 -NRBF2 +KDELR1 -RND3 +GJA3 -CCDC88A +ISYNA1 -MAP4K3 +EEF1A2 -ZNF268 +RPS15A -MTMR2 +CD276 -MMD +RPL18A -ZNF365 +RPL23A -ZNF704 +LSR -NKAIN3 +RPS25 -SENP3 +PFKFB4 -SPX +PRR36 -TMEM231 +VWA5B2 -ZNF576 +HPCAL4 -SYT9",
+      "ended": false,
+      "seed": 170000,
+      "prompt_sha256": "adc0503b8e927c1ac2aab11251d3fe186f8f06a0dd71d080e9c693d5feac4a3e",
+      "batch_drugs": [
+        "chlorothiazide",
+        "oxybutynin",
+        "felbamate",
+        "fluoxetine",
+        "tolnaftate",
+        "lamotrigine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "fluoxetine",
+      "text": "+PLEC -MT-ND5 +ACTB -MT-CYB +PKM -MT-CO3 +TMSB10 -MT2A +ACTG1 -FOSB +FN1 -TOP1 +SOX4 -SRSF7 +INF2 -APLP2 +CNN3 -RTN4 +FTH1 -PPP2CB +HLA-B -SEMA4A +AGRN -SAR1A +CERS2 -MT-ATP6 +KRT19 -RYBP +IFI27 -SRSF10 +TCEAL8 -SYT9 +RFX1 -PCDHGA8 +CAMKK2 -ZNF365 +AHNAK -DPM2 +CHI3L1 -TMEM231",
+      "ended": false,
+      "seed": 170000,
+      "prompt_sha256": "6c792be0eabb5bd94f147e3d73420ee6c6bd7e13417a9b35b2cafc92b5b3beab",
+      "batch_drugs": [
+        "chlorothiazide",
+        "oxybutynin",
+        "felbamate",
+        "fluoxetine",
+        "tolnaftate",
+        "lamotrigine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tolnaftate",
+      "text": "+TMSB10 -CXCL2 +FN1 -MT-ND5 +PKM -MT-CYB +ACTB -MT2A +EEF1A2 -FOSB +SOX4 -PPP1R15A +PLEC -MT-ND1 +PLIN3 -CXCL1 +COL1A1 -SEMA4A +KDELR1 -ZNF576 +PHLDA1 -RNF6 +C15ORF39 -TMEM231 +PIAS3 -DYRK3 +INF2 -TMEM231 +ZMIZ2 -KLRC4-KLRK1 +CAPN15 -ARHGAP20 +TCIRG1 -KLRC4 +VEZF1 -CFAP210 +MINK1 -GTF2F1 +CD276 -BHLHE41",
+      "ended": false,
+      "seed": 170000,
+      "prompt_sha256": "baf1e36209e6a0cfae497fbf44ada5f91d072c2a0be31286102870da1b993488",
+      "batch_drugs": [
+        "chlorothiazide",
+        "oxybutynin",
+        "felbamate",
+        "fluoxetine",
+        "tolnaftate",
+        "lamotrigine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "lamotrigine",
+      "text": "+TMSB10 -SFTPB +FTH1 -SFTPA2 +SOX4 -SFTPA1 +HLA-B -JUN +PLEC -NFKBIZ +BCL9L -CXCL1 +PKM -SEMA4A +CLIP2 -KLRC4-KLRK1 +VEZF1 -DHRS7B +C15ORF39 -ARHGAP20 +HMGA1 -ZNF576 +GPI -UNC13A +ITPA -ZNF346 +PHLDA1 -BHLHE41 +DDX42 -COQ9 +ISYNA1 -ARHGDIA +RPS15A -P2RY1 +HPCAL4 -ZNF268 +MGRN1 -KRIT1 +PPARD -MTMR2",
+      "ended": false,
+      "seed": 170000,
+      "prompt_sha256": "28db210d62266a5438328139f394ba8b13ba789e1062765c91e54ef1b812e0ff",
+      "batch_drugs": [
+        "chlorothiazide",
+        "oxybutynin",
+        "felbamate",
+        "fluoxetine",
+        "tolnaftate",
+        "lamotrigine"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

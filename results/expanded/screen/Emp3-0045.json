@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 45,
+    "prompts_sha256": "6f580a97f02a6730f03faa1f6b1a2b077ef08901816f90126bc6848d501bc45f"
+  },
+  "predictions": [
+    {
+      "drug": "mitapivat",
+      "text": "+FTH1 -CYP4B1 +TMSB10 -SEMA4A +PLEC -TMEM231 +STARD10 -TMEM231 +PRR36 -KLRC4-KLRK1 +TCEAL4 -ZNF576 +CSNK1D -SURF6 +MDH2 -BHLHE41 +C15ORF39 -UNC13A +MEST -KLRK1 +C1ORF210 -ATF4 +KDELR1 -ARHGAP20 +PGK1 -MED12L +LTBP3 -ZNF576 +VEZF1 -MORN2 +TCEAL8 -MTMR2 +CYC1 -COMMD2 +TCIRG1 -ZNF704 +SEC61G -UNC13A +PKM -MRPS14",
+      "ended": false,
+      "seed": 172045,
+      "prompt_sha256": "fe9d4f45c101f02aff40ab7167c1e526db71a2ca82a79f58a05b23a01219dbf3",
+      "batch_drugs": [
+        "mitapivat",
+        "amcinonide",
+        "trimethoprim",
+        "tofacitinib",
+        "tetrabenazine",
+        "zidovudine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "amcinonide",
+      "text": "+RHCG -SFTPA2 +SULT2B1 -ELF3 +ELAVL3 -JUN +PYCR1 -GPRC5A +CACNG2 -NFKBIZ +PTCRA -MT2A +PTCRA -FOSB +CSF2RA -TFPI +RCAN3 -AKAP13 +ADAM33 -EZR +RIPPLY3 -TSC22D2 +RIPPLY3 -RDH10 +GSDMA -ERRFI1 +CCDC63 -DCUN1D3 +P2RX1 -ARRDC3 +PLA2G5 -JUNB +RPL31 -CLINT1 +RPL23A -FAM107B +CPED1 -H1-10 +RPL35A -MMD",
+      "ended": false,
+      "seed": 172045,
+      "prompt_sha256": "428f0dc5e9d1eb2bc715e662b4ef812157f66ffd1b5b8d7f35c626c118dd7bb8",
+      "batch_drugs": [
+        "mitapivat",
+        "amcinonide",
+        "trimethoprim",
+        "tofacitinib",
+        "tetrabenazine",
+        "zidovudine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "trimethoprim",
+      "text": "+FN1 -ATF4 +PLEC -MT2A +EEF1A2 -SYT9 +TMSB10 -SEMA4A +FTH1 -CFAP210 +ACTG1 -SURF6 +GPI -DHRS7B +HLA-B -TMEM231 +COL6A2 -ZNF576 +PKM -TMEM231 +HSPA8 -FZD7 +ISYNA1 -ARHGAP20 +RASA4 -UNC13A +CTSD -BHLHE41 +COL6A1 -GINS3 +RPS15A -ZNF704 +PHLDA1 -KLRC4-KLRK1 +PPP1CA -KLRK1 +LSR -MED12L +RPS25 -CDKN2AIPNL",
+      "ended": false,
+      "seed": 172045,
+      "prompt_sha256": "1539470b180679fd5e8209ae9ae9d9ebb1191f9036b7ddbd7675c295394d1fd1",
+      "batch_drugs": [
+        "mitapivat",
+        "amcinonide",
+        "trimethoprim",
+        "tofacitinib",
+        "tetrabenazine",
+        "zidovudine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tofacitinib",
+      "text": "+TMSB10 -RRAD +FTH1 -MT2A +PLEC -FOSB +HLA-B -EPS8 +RPS27A -RTN4 +RCAN3 -PPP1R15A +RPL13A -CRIM1 +PGK1 -ETNK1 +RPLP2 -PRRC2C +RPL31 -SLIT2 +RPL17 -LIF +FN1 -ZNF704 +RPL35A -DYRK3 +RPS25 -ZNF365 +RPL36 -NKAIN3 +RPS15A -RND3 +RPL23A -HEXA +RPL10 -TLE4 +NKAIN1 -DOCK3 +RPS27 -PHF6",
+      "ended": false,
+      "seed": 172045,
+      "prompt_sha256": "e918d989d601ac6e39e57994b2b96b47b93fe57d0ab6a867a6c4bfc388926b9d",
+      "batch_drugs": [
+        "mitapivat",
+        "amcinonide",
+        "trimethoprim",
+        "tofacitinib",
+        "tetrabenazine",
+        "zidovudine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tetrabenazine",
+      "text": "+PLEC -MT2A +TMSB10 -TFPI +EGR1 -RTN4 +UBC -ALCAM +HLA-B -ATF4 +FTH1 -ARHGDIA +PFKFB4 -UNC13A +HPCAL4 -MMD +C15ORF39 -ARHGAP20 +DDX42 -ZNF576 +NAA80 -MTMR2 +EIF4EBP1 -NKAIN3 +SMYD2 -PON3 +FN3K -KLRC4-KLRK1 +TCEAL8 -KLRK1 +PRR36 -PHF6 +TMEM30B -TMEM231 +SLC4A2 -MORN2 +ISYNA1 -DESI1 +DPH2 -ZNF704",
+      "ended": false,
+      "seed": 172045,
+      "prompt_sha256": "ebc884fca4d036e5934688032f14c6cee08f641114b02409a5fb4d90fda3b307",
+      "batch_drugs": [
+        "mitapivat",
+        "amcinonide",
+        "trimethoprim",
+        "tofacitinib",
+        "tetrabenazine",
+        "zidovudine"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "zidovudine",
+      "text": "+FN1 -CYP4B1 +TMSB10 -TMEM231 +PLEC -ARHGAP20 +SLC2A1 -ATF4 +HLA-B -KRIT1 +FTH1 -UNC13A +PGK1 -MT2A +COL6A2 -BHLHE41 +PSAP -KLRC4-KLRK1 +PKM -KLRK1 +GPI -SEMA4A +CDH1 -ABITRAM +KRT18 -DHRS7B +DSP -PHF6 +CRABP2 -SURF6 +MED15 -ZNF576 +ACTG1 -MED12L +INF2 -TMEM231 +HLA-A -MORN2 +AGRN -P2RY1",
+      "ended": false,
+      "seed": 172045,
+      "prompt_sha256": "e1792b209e2ff273a057fa64ce7459370f3b2c78264b33e466ccbbf8ba134f48",
+      "batch_drugs": [
+        "mitapivat",
+        "amcinonide",
+        "trimethoprim",
+        "tofacitinib",
+        "tetrabenazine",
+        "zidovudine"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

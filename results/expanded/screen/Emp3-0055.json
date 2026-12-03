@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 55,
+    "prompts_sha256": "f6672aeb7e008e18833f1a5ff53f4e20d2016f1ef3f5bc6a06edc68c76d57d28"
+  },
+  "predictions": [
+    {
+      "drug": "oritavancin",
+      "text": "+TMSB10 -JUN +FLNA -CXCL2 +PLEC -ELF3 +AHNAK -SLC34A2 +COL1A1 -CYP4B1 +PRKCZ -MT-ND5 +ALDOA -ATF4 +PKM -MT2A +PXN -ZNF576 +PRRC2A -MORN2 +SFT2D2 -RSL24D1 +SOX13 -SEMA4A +UBC -GUCY1A2 +SEMA3B -DHRS7B +CEP170B -ABITRAM +PPP1CA -DYRK3 +INF2 -TMEM231 +KDELR1 -ZNF226 +RPS15A -ZNF816 +GATAD2B -MRPS14",
+      "ended": false,
+      "seed": 172055,
+      "prompt_sha256": "b9d9fdac5df3dac117e830c8398883467be5b6ae75b12d7e546ac4e723410c7b",
+      "batch_drugs": [
+        "oritavancin",
+        "nafarelin acetate",
+        "linaclotide",
+        "goserelin acetate",
+        "cyanocobalamin",
+        "dactinomycin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "nafarelin acetate",
+      "text": "+TMSB10 -SFTPA2 +PHLDA1 -SFTPA1 +DCBLD2 -JUN +KPNB1 -ELF3 +HMGA1 -CXCL2 +NSD2 -NPC2 +TUBA1B -CYP4B1 +CDCP1 -MT2A +ANKRD11 -PPP1R15A +PGK1 -CYB5A +PAFAH1B2 -DUSP1 +ENO1 -NEDD9 +DIAPH1 -SEMA4A +CEP170B -YBX3 +PLEC -PTP4A1 +PXN -ARHGAP20 +KDELR1 -KLRC4-KLRK1 +CBX3 -TXNDC17 +AGO2 -BHLHE41 +TUBB -MED12L",
+      "ended": false,
+      "seed": 172055,
+      "prompt_sha256": "052ca2fd18b5316e08378f37d66ba636069aee14cd9e021f162ca0400db141e0",
+      "batch_drugs": [
+        "oritavancin",
+        "nafarelin acetate",
+        "linaclotide",
+        "goserelin acetate",
+        "cyanocobalamin",
+        "dactinomycin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "linaclotide",
+      "text": "+PLEC -MT-CYB +TMSB10 -CXCL2 +HSPA8 -MT-CO3 +ENO1 -MT-ND5 +PGK1 -MT-ND1 +PKM -MT2A +LAMC2 -MT-ND4 +AHNAK -CYB5A +ACTG1 -CEBPD +CANX -SDC4 +DCBLD2 -MT-ND2 +ASPH -MT-ND3 +FLNA -NEDD9 +LDHA -ARHGAP20 +DSP -MT-ATP6 +MYH9 -KLRC4-KLRK1 +PPP2R2C -COQ9 +PSAP -PIP4P1 +CEP170B -ZNF576 +EEF1A1 -DHRS7B",
+      "ended": false,
+      "seed": 172055,
+      "prompt_sha256": "e4e6182b9d3efd44e334b158b298533ec3e72f04da50e47598e80b947612e435",
+      "batch_drugs": [
+        "oritavancin",
+        "nafarelin acetate",
+        "linaclotide",
+        "goserelin acetate",
+        "cyanocobalamin",
+        "dactinomycin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "goserelin acetate",
+      "text": "+FN1 -SFTPA1 +TMSB10 -NPC2 +PSAP -MT2A +PLEC -CXCL2 +CPD -ALCAM +ACTG1 -SEMA4A +TGFBI -CYSTM1 +RAPGEF1 -DSTN +C15ORF39 -JUND +HLA-B -BHLHE41 +QSOX1 -ITGBL1 +AHNAK -CDKN2AIPNL +NCOR2 -TMEM116 +INF2 -ZNF576 +CEP170B -FZD7 +TCIRG1 -ARHGAP20 +SLC4A2 -TMEM231 +ISYNA1 -KLRC4 +ITPA -KIF5C +BCL9L -ATF4",
+      "ended": false,
+      "seed": 172055,
+      "prompt_sha256": "faaa5287fecaf61c491daa33bd06ad1794b797fdadc53866345f105902fe3f67",
+      "batch_drugs": [
+        "oritavancin",
+        "nafarelin acetate",
+        "linaclotide",
+        "goserelin acetate",
+        "cyanocobalamin",
+        "dactinomycin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cyanocobalamin",
+      "text": "+ACTB -SFTPA2 +FN1 -SFTPB +FTH1 -CYB5A +PTCRA -SDC4 +PYCR1 -MT2A +CSF2RA -ASPH +TMSB4X -RTN4 +PTCRA -EPS8 +ACTG1 -EZR +RCAN3 -NEDD9 +TMSB10 -CSNK1A1 +KRT18 -CD44 +NCAN -C4BPA +TEF -YBX3 +P2RX4 -TOP1 +KRT18 -FOSB +GRXCR2 -KMT2E +ALDH5A1 -TLE1 +PLS3 -DNAJC1 +NES -DYRK1A",
+      "ended": false,
+      "seed": 172055,
+      "prompt_sha256": "eb503cb25a0a07f3de882338c80e273b5dc636de2bc2c1398a20c4e99894dc1b",
+      "batch_drugs": [
+        "oritavancin",
+        "nafarelin acetate",
+        "linaclotide",
+        "goserelin acetate",
+        "cyanocobalamin",
+        "dactinomycin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "dactinomycin",
+      "text": "+TMSB10 -SFTPA2 +FTH1 -ELF3 +RASA4 -JUN +FN1 -NFKB1 +PATJ -MT2A +PLEC -SEMA4A +SOX4 -PTP4A1 +SBF2 -PRRC2C +PRKCZ -RND3 +GSDMA -UBXN1 +WWP2 -ALCAM +RPS15A -ATF4 +SLC4A2 -ARHGAP20 +NKAIN1 -MMD +CIB1 -ARHGDIA +ISYNA1 -MTMR2 +TMEM130 -JUNB +ZMIZ2 -MED12L +RPS25 -TMEM231 +MIB1 -DCUN1D3",
+      "ended": false,
+      "seed": 172055,
+      "prompt_sha256": "985b58f20a5f16aeeaf9d081a1cb68630d918fb9d83bf7b140969f47a8e93cfc",
+      "batch_drugs": [
+        "oritavancin",
+        "nafarelin acetate",
+        "linaclotide",
+        "goserelin acetate",
+        "cyanocobalamin",
+        "dactinomycin"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

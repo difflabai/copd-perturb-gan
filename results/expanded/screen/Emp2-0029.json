@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 29,
+    "prompts_sha256": "cb50aa1d778a7fa372d2d3e2ab70c13360df83cd98698e42c4dfca2b654a6f69"
+  },
+  "predictions": [
+    {
+      "drug": "finasteride",
+      "text": "+TMSB10 -SFTPA2 +PHLDA1 -SFTPB +HMGA1 -SFTPC +FTH1 -C4BPA +FTL -CXCL2 +PKM -NPC2 +SOX4 -MT2A +EGR1 -ARHGAP20 +KDELR1 -DYNLL1 +DCBLD2 -PCDHGA8 +CSNK1D -DYRK3 +SMIM26 -KLRC4-KLRK1 +PLP2 -ITGBL1 +CSTB -P2RY1 +PPDPF -GTF2F1 +PXN -BHLHE41 +BCL9L -TMEM231 +INF2 -SEMA4A +DRAP1 -MMD +ISYNA1 -ARMC3",
+      "ended": false,
+      "seed": 171029,
+      "prompt_sha256": "8f371f981dfdbe9b0de32f6d374c77cd62c7476c85c344f9b782dba3c7e062f3",
+      "batch_drugs": [
+        "finasteride",
+        "binimetinib",
+        "efinaconazole",
+        "azacitidine",
+        "fluticasone propionate",
+        "lumateperone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "binimetinib",
+      "text": "+FN1 -MT2A +FTH1 -JUN +PLEC -FOSB +PGK1 -CXCL2 +ACTG1 -MT-CYB +TMSB10 -MT-ND5 +ACTB -AHR +CDCP1 -PPP1R15A +C15ORF39 -DUSP1 +PFKFB4 -JUNB +INF2 -KLF6 +BCL9L -YBX3 +SMYD2 -ELF3 +RFX1 -SEMA4A +CEP170B -BHLHE41 +KDELR1 -PTP4A1 +PRR36 -KLRC4-KLRK1 +ZMIZ2 -NRG1 +SLC4A2 -KLHL29 +NACC2 -ARHGAP20",
+      "ended": false,
+      "seed": 171029,
+      "prompt_sha256": "dcdf436a6d679fb24a9992443d0b2af8fbcac968b08c4283d0718ef677252b1b",
+      "batch_drugs": [
+        "finasteride",
+        "binimetinib",
+        "efinaconazole",
+        "azacitidine",
+        "fluticasone propionate",
+        "lumateperone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "efinaconazole",
+      "text": "+FTH1 -MT2A +FN1 -SDC4 +TMSB10 -PPP1R15A +C15ORF39 -ALCAM +RPS15A -PDLIM5 +RPL34 -KLRC4-KLRK1 +RPL35A -ARHGAP20 +RPL36 -SEMA4A +HMGA1 -CRIM1 +ATP5MC2 -TMEM231 +RPS23 -MMD +RPS17 -ZNF704 +RPL18A -UBL3 +EEF1A2 -LIF +RPL36A -SRSF7 +RPS27 -ZNF576 +RPLP2 -UNC13A +RPL37 -SENP3 +RPS19 -KLRK1 +RPS25 -MTMR2",
+      "ended": false,
+      "seed": 171029,
+      "prompt_sha256": "5e92fc71eb2862a73d51ef66406a8b93f2a2ee762711ac6b552941d922d063f4",
+      "batch_drugs": [
+        "finasteride",
+        "binimetinib",
+        "efinaconazole",
+        "azacitidine",
+        "fluticasone propionate",
+        "lumateperone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "azacitidine",
+      "text": "+FTH1 -MT2A +HSPB1 -RTN4 +FN1 -SRSF7 +TMSB10 -CRIM1 +PLEC -PHF6 +PFKFB4 -ARHGDIA +SMIM26 -PMP22 +PGK1 -PTP4A1 +C15ORF39 -SENP3 +NKAIN1 -CTTNBP2NL +PATJ -LIF +HSPA8 -ATF4 +NFATC4 -TMEM231 +MARCKSL1 -ZNF576 +PRR36 -DHRS7B +SFTPA2 -UNC13A +TMEM130 -MED12L +LDHAL6A -MMD +TTLL9 -MTMR2 +KLHL36 -KLRC4-KLRK1",
+      "ended": false,
+      "seed": 171029,
+      "prompt_sha256": "285028400109657b693e897c5fa400e3fa24b36c822877d025dfd9523649ebd9",
+      "batch_drugs": [
+        "finasteride",
+        "binimetinib",
+        "efinaconazole",
+        "azacitidine",
+        "fluticasone propionate",
+        "lumateperone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "fluticasone propionate",
+      "text": "+PLEC -CXCL2 +CPD -JUN +ATP2B4 -MT-CYB +EREG -NPC2 +LHFPL2 -MT2A +RAP1GDS1 -GPRC5A +COL6A1 -JUND +RYR1 -MT-ND1 +EDN1 -MT-CO3 +SIPA1L1 -JUNB +SERPINA1 -ASPH +PAQR5 -SDC4 +KRT18 -ATF3 +CCBE1 -SOX4 +CLMP -MIDN +CCDC6 -RND3 +KRT8 -FTL +PYGB -WSB1 +SCNN1A -ATF4 +MICAL2 -MT-CO1",
+      "ended": false,
+      "seed": 171029,
+      "prompt_sha256": "12b9832961be2b322ab0aac8241eb987b5aa1919a68e3409090ed603541881e6",
+      "batch_drugs": [
+        "finasteride",
+        "binimetinib",
+        "efinaconazole",
+        "azacitidine",
+        "fluticasone propionate",
+        "lumateperone"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "lumateperone",
+      "text": "+FTH1 -CXCL2 +TMSB10 -MT-ND5 +ACTB -MT-CO3 +PSAP -MT-CYB +ACTG1 -MT-ND4L +PLEC -ALCAM +PKM -SEMA4A +FTL -TMEM231 +MYL6 -BHLHE41 +MYH9 -SURF6 +CTSD -ZNF576 +TPI1 -UNC13A +HSPA8 -KLRC4-KLRK1 +HLA-A -ITGBL1 +EEF1A1 -ARHGAP20 +ARF6 -COMMD2 +ALDOA -KLRC4 +CLIP2 -DYRK3 +CDC42EP1 -SEMA4A +CD276 -MED12L",
+      "ended": false,
+      "seed": 171029,
+      "prompt_sha256": "bfb5a6248677602081b52a6949ecb827dc991ef533280ec72038bfae73a5646a",
+      "batch_drugs": [
+        "finasteride",
+        "binimetinib",
+        "efinaconazole",
+        "azacitidine",
+        "fluticasone propionate",
+        "lumateperone"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

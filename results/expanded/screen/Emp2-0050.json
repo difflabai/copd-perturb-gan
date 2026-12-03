@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 50,
+    "prompts_sha256": "c80eefff4eb51a3fe6bbd8150e3e9a189d23586dacb7e75a7aa8b3c11696a41f"
+  },
+  "predictions": [
+    {
+      "drug": "glimepiride",
+      "text": "+PLEC -MT2A +TMSB10 -JUNB +ZMIZ2 -FTL +CLSTN1 -IFI27 +FN1 -KLF6 +CDC42BPA -NPC2 +GIPC1 -SDC4 +INF2 -ATF4 +LTBP3 -YBX3 +SLC4A2 -DSTN +FKBP9 -RPS24 +DZIP1L -DYNLL1 +ISYNA1 -S100A10 +EWSR1 -PCBP1 +CTTN -TPT1 +SOX13 -JUN +RRP1 -FOSB +NRBP2 -RTN4 +PFKFB4 -TXNDC17 +STEAP3 -ALCAM",
+      "ended": false,
+      "seed": 171050,
+      "prompt_sha256": "5d7a8d0e634d9f8befe6fd5733153b195d1aa9f69f616e30a393233b9bed4b34",
+      "batch_drugs": [
+        "glimepiride",
+        "riociguat",
+        "dextromethorphan hydrobromide",
+        "donepezil hydrochloride",
+        "canagliflozin",
+        "sildenafil"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "riociguat",
+      "text": "+PFKFB4 -SFTPA2 +TMSB10 -CYP4B1 +PLEC -DYRK3 +SOX4 -TMEM231 +PHLDA1 -BHLHE41 +FTH1 -ARHGAP20 +GPI -SEMA4A +CLIP2 -MTMR2 +BCL9L -ZNF576 +PRR36 -UNC13A +CTSD -TRIM54 +LTBP3 -RNF6 +STARD10 -DHRS7B +ISYNA1 -NKAIN3 +CRTC1 -FZD7 +SLC4A2 -SPX +HMGA1 -ZNF365 +C15ORF39 -KLRC4-KLRK1 +FOXP4 -SURF6 +DKK3 -MORN2",
+      "ended": false,
+      "seed": 171050,
+      "prompt_sha256": "2bc4b0f5366283bc89c3de30fb67368dd10295b6c52362a8e395ce1a962d7095",
+      "batch_drugs": [
+        "glimepiride",
+        "riociguat",
+        "dextromethorphan hydrobromide",
+        "donepezil hydrochloride",
+        "canagliflozin",
+        "sildenafil"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "dextromethorphan hydrobromide",
+      "text": "+TMSB10 -MT2A +FN1 -ASPH +FTH1 -ALCAM +PLEC -SEMA4A +C15ORF39 -CXCL2 +GPI -MTMR2 +LAMA5 -AIM2 +CLIP2 -KLRC4-KLRK1 +PFKFB4 -SURF6 +PRR36 -DHRS7B +NKAIN1 -DYRK3 +SLC4A2 -PCDHGA8 +RRP1 -ZNF576 +BAZ2A -KLRK1 +TCIRG1 -MED12L +ZMIZ2 -MORN2 +L1CAM -SPX +ISYNA1 -TMEM231 +BCL9L -RASGRP3 +CORO7 -THAP12",
+      "ended": false,
+      "seed": 171050,
+      "prompt_sha256": "2a42473101d972853702ae7d080a55c6795d492037f7d8726485c3870def0ace",
+      "batch_drugs": [
+        "glimepiride",
+        "riociguat",
+        "dextromethorphan hydrobromide",
+        "donepezil hydrochloride",
+        "canagliflozin",
+        "sildenafil"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "donepezil hydrochloride",
+      "text": "+FTH1 -MT2A +TMSB10 -JUN +FN1 -FOSB +PLEC -CXCL2 +CRABP2 -RRAD +PGK1 -CYB5A +P4HA1 -ALCAM +PHLDA1 -SEMA4A +PKM -DHRS7B +CTSD -SYT9 +PPARD -DYRK3 +ACTG1 -TMEM231 +ACTB -BHLHE41 +CNIH4 -SURF6 +NSFL1C -LIF +STARD10 -MTMR2 +DVL3 -SPX +SMYD2 -ZNF576 +KXD1 -NKAIN3 +CAMKK2 -MAP9",
+      "ended": false,
+      "seed": 171050,
+      "prompt_sha256": "387a1f3a1dbc76f8f5ab71cbed89da856f055a26dd4c8814a6b581e33a6b96a9",
+      "batch_drugs": [
+        "glimepiride",
+        "riociguat",
+        "dextromethorphan hydrobromide",
+        "donepezil hydrochloride",
+        "canagliflozin",
+        "sildenafil"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "canagliflozin",
+      "text": "+TMSB10 -CYP4B1 +FTH1 -SEMA4A +PLEC -ARHGAP20 +STARD10 -IL1A +VEGFA -ZNF576 +PGK1 -SIAH1 +PKM -DHRS7B +CEP170B -MMD +DDX42 -MTMR2 +SPDEF -UNC13A +VEZF1 -TRIM54 +PRR36 -MRPS14 +DPH2 -KLRC4-KLRK1 +HPCAL4 -H1-4 +C15ORF39 -MED12L +NKAIN1 -TMEM231 +SCUBE3 -ZNF576 +MED15 -DHRS7B +SLC4A2 -PIP4P1 +CLIP2 -SURF6",
+      "ended": false,
+      "seed": 171050,
+      "prompt_sha256": "9af39a74db4c3ed80b44128f01058766d40fbcd3ce2b458d00fd87724e25db42",
+      "batch_drugs": [
+        "glimepiride",
+        "riociguat",
+        "dextromethorphan hydrobromide",
+        "donepezil hydrochloride",
+        "canagliflozin",
+        "sildenafil"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "sildenafil",
+      "text": "+PFKFB4 -NPC2 +HSPA6 -FTL +GET4 -MT2A +TPRA1 -ATF4 +FN1 -RPS27 +PLEC -RPL24 +NKD2 -RPS8 +EGR1 -HNRNPK +GPI -RPS12 +VEZF1 -RPS24 +SMYD2 -TPT1 +MKRN1 -RPS23 +C1ORF226 -MT-ND4L +NCOR2 -RPS3 +C1ORF226 -RPS18 +ZMIZ2 -NPM1 +GAK -RPL28 +FLII -KLF6 +RNF187 -DSTN +TMEM127 -RPL37A",
+      "ended": false,
+      "seed": 171050,
+      "prompt_sha256": "c7c1a9e0f75e764cc62df2176b6d6e2d17d2bb603df2816bd8e6ecf78fc2d3ee",
+      "batch_drugs": [
+        "glimepiride",
+        "riociguat",
+        "dextromethorphan hydrobromide",
+        "donepezil hydrochloride",
+        "canagliflozin",
+        "sildenafil"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

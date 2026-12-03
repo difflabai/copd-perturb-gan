@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 44,
+    "prompts_sha256": "9d248615a2f79015df9be0a784b4b88c41f04756ff6df0fd5b3c2f1d167bb6cb"
+  },
+  "predictions": [
+    {
+      "drug": "vandetanib",
+      "text": "+PLEC -MT2A +TMSB10 -FOSB +FN1 -AKAP13 +DCBLD2 -PPP1R15A +PKM -CXCL2 +ACTG1 -ELF3 +AHNAK -JUN +CDCP1 -CD55 +DSP -DUSP1 +FTH1 -HSPA1A +PGK1 -SRSF7 +DSG2 -SREK1 +ITGA3 -ATF3 +ANXA2 -HSPA1B +LAMC2 -SAFB2 +SEMA3B -DNAJA1 +ACTB -ETNK1 +PHLDA1 -RRAD +F11R -AMD1 +HLA-B -UNC13B",
+      "ended": false,
+      "seed": 170044,
+      "prompt_sha256": "fa235758b4bc1195e64cb8b4846bc81a051382f2695b165c361cfe3243a04557",
+      "batch_drugs": [
+        "vandetanib",
+        "nicotine",
+        "flibanserin",
+        "risperidone",
+        "fluorescein",
+        "pindolol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "nicotine",
+      "text": "+FTH1 -FOSB +TMSB10 -SDC4 +HLA-B -AKAP13 +HLA-A -NFKBIZ +HLA-C -ELF3 +VEGFA -TIPARP +FN1 -CD55 +APOBEC3B -NEDD9 +IFITM3 -APLP2 +PSME2 -EZR +PKM -PPP1R15A +MDK -JUN +ISG15 -CSNK1A1 +ACTB -EPS8 +IFI6 -ATF3 +HLA-E -SREK1 +ATP5MC2 -PRRC2C +MIF -SEMA4A +TMSB4X -SRSF7 +B2M -SAFB2",
+      "ended": false,
+      "seed": 170044,
+      "prompt_sha256": "031158e60fcbf2c60dcba139c20f4212e36fbfdcbd9ff0bf6567fac3c44d2f84",
+      "batch_drugs": [
+        "vandetanib",
+        "nicotine",
+        "flibanserin",
+        "risperidone",
+        "fluorescein",
+        "pindolol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "flibanserin",
+      "text": "+TMSB10 -ARHGAP20 +PLEC -MT2A +ACTG1 -ALCAM +PGK1 -SEMA4A +IL13RA1 -TMEM231 +PKM -SYT9 +SOX4 -DHRS7B +BHLHE40 -ZNF576 +STARD10 -CDKN2AIPNL +KDELR1 -BHLHE41 +DPH2 -SURF6 +CEP170B -PCDHGA8 +C15ORF39 -MED12L +ISYNA1 -KLRC4-KLRK1 +CSNK1D -CES4A +VEZF1 -GINS3 +PXN -ZNF576 +TCIRG1 -UNC13A +RETREG3 -KLRK1 +PRR36 -KLRC4",
+      "ended": false,
+      "seed": 170044,
+      "prompt_sha256": "c701f494eaf668c92081f30f922d9b10ee8be7a16e40a367f34e1558d1abbb82",
+      "batch_drugs": [
+        "vandetanib",
+        "nicotine",
+        "flibanserin",
+        "risperidone",
+        "fluorescein",
+        "pindolol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "risperidone",
+      "text": "+TMSB10 -CXCL2 +FTH1 -ARHGAP20 +HLA-B -GUCY1A2 +HLA-A -KCTD8 +PLEC -SEMA4A +HLA-C -TAF10 +BHLHE40 -ZNF570 +PGK1 -GDAP2 +DKK3 -BHLHE41 +CAST -ZNF12 +IL13RA1 -MRPS14 +ACTG1 -DHRS7B +CTSA -COMMD2 +PXN -PTPN4 +CLCF1 -TMEM231 +PKM -ZNF576 +LSR -ZNF704 +ST6GALNAC5 -SYT9 +C15ORF39 -PYGO2 +PPARD -TMEM116",
+      "ended": false,
+      "seed": 170044,
+      "prompt_sha256": "51e08d2efcb971e8f8407ae0b5f73f25532f721fd23e1d321ba828bcdd4cbadc",
+      "batch_drugs": [
+        "vandetanib",
+        "nicotine",
+        "flibanserin",
+        "risperidone",
+        "fluorescein",
+        "pindolol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "fluorescein",
+      "text": "+TMSB10 -MT2A +PLEC -NPC2 +C15ORF39 -RTN4 +PKM -JUN +BCL9L -CYB5A +SLC2A1 -DSTN +GPI -CXCL2 +ZNF532 -TFPI +EEF1A2 -SEMA4A +CEP170B -RYBP +CLIP2 -ZNF576 +ISYNA1 -TMEM231 +KDELR1 -RND3 +LSR -MRPS14 +CEP170B -MSANTD3 +TCIRG1 -DHRS7B +IL13RA1 -PCDHGA8 +SLC4A2 -MED12L +AGRN -SURF6 +STARD10 -BHLHE41",
+      "ended": false,
+      "seed": 170044,
+      "prompt_sha256": "1e2e84f94e98f329207c6fc71b6973049829e1648da924c90b95687617ecbb28",
+      "batch_drugs": [
+        "vandetanib",
+        "nicotine",
+        "flibanserin",
+        "risperidone",
+        "fluorescein",
+        "pindolol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "pindolol",
+      "text": "+FN1 -CXCL2 +PLEC -MT2A +AHNAK -MT-CO3 +PKM -FOSB +MIDEAS -MT-ND3 +PFKFB4 -MT-CYB +ZBED6 -NPC2 +PRRC2A -TFPI2 +TCIRG1 -ZNF576 +LSR -CDKN2AIPNL +DUSP5 -SLC25A20 +PFKFB4 -LINS1 +C15ORF39 -DHRS7B +NBEAL2 -BHLHE41 +BCL9L -SURF6 +BAZ2A -ARHGAP20 +TMSB10 -COMMD2 +SELENON -FAN1 +HMGA1 -ZNF576 +DVL3 -ATF4",
+      "ended": false,
+      "seed": 170044,
+      "prompt_sha256": "b6eb89bb7bbe79252ae9b9e6e9312e8d35a70d270b8fb5fd8d408b017aa43cf8",
+      "batch_drugs": [
+        "vandetanib",
+        "nicotine",
+        "flibanserin",
+        "risperidone",
+        "fluorescein",
+        "pindolol"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

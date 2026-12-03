@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 20,
+    "prompts_sha256": "d59767bf402b4b539954b2eb324e20ff34e8adc1139d3c7d126a2e9aabf84ef2"
+  },
+  "predictions": [
+    {
+      "drug": "paroxetine hydrochloride",
+      "text": "+CSF2RA -MT2A +RIPPLY3 -RRAD +PSMG3 -ASPH +PTCRA -RND3 +MROH8 -CRIM1 +ZC3H3 -PELO +IDO2 -TLE4 +IRAG1 -PPP2CB +TMEM179B -RASAL2 +CHRNB4 -DOCK3 +TMSB10 -ETNK1 +ARMH1 -MBNL1 +ACYP2 -EYA4 +NUDC -SRSF7 +GDPD4 -RTN4 +CDA -MAP2K4 +PTCRA -HAS2 +COG4 -RANBP2 +ACTB -UNC13B +TGFBI -TXNIP",
+      "ended": false,
+      "seed": 171020,
+      "prompt_sha256": "18e50a95d830846af97eae2fd130cf4a622b36cd013eeb3d950383f7e9a1a269",
+      "batch_drugs": [
+        "paroxetine hydrochloride",
+        "vemurafenib",
+        "dacarbazine",
+        "benzocaine",
+        "maribavir",
+        "nadolol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "vemurafenib",
+      "text": "+HES1 -SFTPD +FN1 -MT2A +PTCRA -SRSF7 +UBC -ARHGAP20 +PLEC -KIF5B +VEZF1 -GDAP2 +TSPAN8 -KLRC4-KLRK1 +GPR55 -ARHGDIA +ELF3 -DNM1L +COMT -MMD +PSD3 -RDX +PRR36 -MYEF2 +LSR -SOX12 +POGLUT1 -ZNF576 +C15ORF39 -TMEM231 +PRR36 -MTMR2 +KDELR1 -ZNF704 +NKAIN1 -PHF6 +ST6GALNAC5 -SURF6 +IL13RA1 -PCDHGA8",
+      "ended": false,
+      "seed": 171020,
+      "prompt_sha256": "6a72dea18b0611241a101b4a857fcd62ca0610a1e48e3ae4e55267528106f53f",
+      "batch_drugs": [
+        "paroxetine hydrochloride",
+        "vemurafenib",
+        "dacarbazine",
+        "benzocaine",
+        "maribavir",
+        "nadolol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "dacarbazine",
+      "text": "+FTH1 -MT2A +TMSB10 -MT-ND5 +PLEC -MT-CYB +C15ORF39 -CXCL2 +AGRN -FOSB +GPI -IFI27 +CTSD -ALCAM +OCIAD2 -SEMA4A +FBRS -ATF4 +BEST1 -NPC2 +ZMIZ2 -MORN2 +BAZ2A -MT-ND3 +HLA-A -SURF6 +RRP1 -MT-CO3 +PFKFB4 -ARHGAP20 +STARD10 -BHLHE41 +DKK3 -DYRK3 +PIAS3 -UBB +NDST1 -COMMD2 +TCIRG1 -TMEM231",
+      "ended": false,
+      "seed": 171020,
+      "prompt_sha256": "59b3822eabbd830c12ee8a8ad8a435e528a7ea59a1940cf928f574b28f439d0a",
+      "batch_drugs": [
+        "paroxetine hydrochloride",
+        "vemurafenib",
+        "dacarbazine",
+        "benzocaine",
+        "maribavir",
+        "nadolol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "benzocaine",
+      "text": "+FTH1 -ARHGAP20 +TMSB10 -MID1IP1 +FN1 -CD55 +CLMN -FOSB +MT-ND4 -SEMA4A +MT-CO1 -BDNF +MT-ND1 -MAT2B +MT-ND4L -ADCK5 +ZMIZ2 -ARHGDIA +DOT1L -SRSF10 +CSTB -KPNA4 +PXN -SYT9 +PCBP1 -EDC3 +CSNK1D -PYGO2 +UBE2B -PPP1R18 +SNX3 -DYRK3 +CD99 -FXYD3 +HMGA1 -ZNF576 +IGF2 -ADCK5 +CDC42EP1 -MRM3",
+      "ended": false,
+      "seed": 171020,
+      "prompt_sha256": "a9de355ff89ef1579fd73fa99a5a1eea639cbd1194719a446940a5fc05f8b2bc",
+      "batch_drugs": [
+        "paroxetine hydrochloride",
+        "vemurafenib",
+        "dacarbazine",
+        "benzocaine",
+        "maribavir",
+        "nadolol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "maribavir",
+      "text": "+TMSB10 -SEMA4A +PKM -ARHGAP20 +TIMP1 -KLRC4-KLRK1 +PLEC -ARHGDIA +STARD10 -KRIT1 +PGK1 -UNC13A +SEC61G -ATF4 +VEZF1 -ZNF576 +INF2 -BHLHE41 +PXN -TMEM231 +DPH2 -H1-4 +TCEAL8 -NKAIN3 +SLC4A2 -FZD7 +RNF187 -ARRDC4 +ISYNA1 -SIAH1 +LTBP3 -PIP4P1 +BCL9L -ZNF346 +HPCAL4 -AIM2 +PHLDA1 -DHRS7B +GID8 -ABITRAM",
+      "ended": false,
+      "seed": 171020,
+      "prompt_sha256": "4b317cedc923d41a2c8e0bbde174d68a6b9df574cfeec73c75255f6c101195b0",
+      "batch_drugs": [
+        "paroxetine hydrochloride",
+        "vemurafenib",
+        "dacarbazine",
+        "benzocaine",
+        "maribavir",
+        "nadolol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "nadolol",
+      "text": "+EGR1 -NPC2 +BHLHE40 -MT2A +AGRN -CXCL2 +MIDEAS -S100A10 +TMSB10 -MT-CO3 +PLEC -S100A6 +DUSP5 -MT-ND3 +GPI -ARHGAP20 +SLC1A5 -ATF4 +CAPN1 -MED12L +PRRC2A -CDKN2AIPNL +HMGA1 -LINS1 +C15ORF39 -ZNF576 +PKM -FAN1 +NCOR2 -SLC25A20 +BCL9L -COMMD2 +EPN1 -MT-ND4L +FBRS -BHLHE41 +CEP170B -TMEM116 +INF2 -SURF6",
+      "ended": false,
+      "seed": 171020,
+      "prompt_sha256": "c70f6bae5dd37b7faf8156fa9332eecc8ec76bafe1e39bae4e599f91cfc1c856",
+      "batch_drugs": [
+        "paroxetine hydrochloride",
+        "vemurafenib",
+        "dacarbazine",
+        "benzocaine",
+        "maribavir",
+        "nadolol"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

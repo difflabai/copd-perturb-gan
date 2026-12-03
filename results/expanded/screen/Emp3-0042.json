@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 42,
+    "prompts_sha256": "dc0228f7d4570f3dbda92cdcee6011b87aa56e7a8dbcf9683197748f75ec40f1"
+  },
+  "predictions": [
+    {
+      "drug": "naltrexone hydrochloride",
+      "text": "+RIPPLY3 -CXCL2 +TMSB10 -MT2A +RCAN3 -FOSB +ACYP2 -NFKBIZ +GATD1 -TFPI +CSF2RA -ASPH +CACNA2D4 -CYB5A +GDPD4 -ERRFI1 +RIPPLY3 -NEDD9 +SLC16A13 -ARHGAP20 +PTCRA -RDH10 +CACNG2 -JUNB +C3ORF84 -RORA +RPS26 -HERPUD1 +RPS27A -DCUN1D3 +TUBA1B -MYO5A +RPL36A -TXNIP +RPS21 -MMD +RPLP2 -LIF +RPS23 -ETNK1",
+      "ended": false,
+      "seed": 172042,
+      "prompt_sha256": "6f60c48d377dc5d31f815a6cee3f89ad7fc5fcc50ce24c15698c74a9efaad4d6",
+      "batch_drugs": [
+        "naltrexone hydrochloride",
+        "fluticasone propionate",
+        "rifaximin",
+        "daunorubicin hydrochloride",
+        "crizotinib",
+        "zanubrutinib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "fluticasone propionate",
+      "text": "+PLEC -CXCL2 +AHNAK -JUN +FLNA -SDC4 +ATP2B4 -ASPH +RAP1GDS1 -MT2A +MICAL2 -FOSB +MICAL2 -CYB5A +PYGB -FTL +ZNF185 -JUND +ALS2CL -NPC2 +MPRIP -ATF4 +ASAP1 -GNB2 +MT1E -ALCAM +KRT18 -TFPI2 +ITPR3 -IER3 +EDN1 -JUNB +TGFBI -NFKBIZ +ABHD2 -UBR3 +CCBE1 -RDH10 +LARP1 -SAR1A",
+      "ended": false,
+      "seed": 172042,
+      "prompt_sha256": "c20427d1aade9e4959150364c4f01dbe5bd9388dfc28f166fb5abbfe37f6c6c4",
+      "batch_drugs": [
+        "naltrexone hydrochloride",
+        "fluticasone propionate",
+        "rifaximin",
+        "daunorubicin hydrochloride",
+        "crizotinib",
+        "zanubrutinib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "rifaximin",
+      "text": "+FTH1 -MT-CO3 +ALDOA -MT-ND1 +CTNNB1 -MT-ND3 +BIRC3 -MT-CYB +TMSB4X -MT-CO1 +PSAP -MT-ATP6 +PLEC -MT-ND2 +MYH9 -MT-ND4L +TNIP1 -MT-ND4 +TACSTD2 -MT-ND5 +MUC1 -MT-CO2 +GPX4 -FOSB +ACTG1 -JUND +APLP2 -ELF3 +HSPA8 -SFTPA2 +APLP2 -NPC2 +MYL6 -ASH1L +SPTAN1 -MCU +CTSS -SAR1A +NFE2L1 -GUCY1A2",
+      "ended": false,
+      "seed": 172042,
+      "prompt_sha256": "ac0fd59014cb05e8b9500f3a8552448cd48c3588ce55db90fdf9ddbe3c2bedea",
+      "batch_drugs": [
+        "naltrexone hydrochloride",
+        "fluticasone propionate",
+        "rifaximin",
+        "daunorubicin hydrochloride",
+        "crizotinib",
+        "zanubrutinib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "daunorubicin hydrochloride",
+      "text": "+TMSB10 -SFTPA2 +FTH1 -CYP4B1 +HLA-B -DYRK3 +PHLDA1 -SEMA4A +HLA-A -GUCY1A2 +SOX4 -ZNF12 +PLEC -AIM2 +UBC -KLRC4-KLRK1 +LITAF -DYRK3 +ACTG1 -BHLHE41 +IFITM3 -CCNT1 +CTSA -MAP9 +PKM -MORN2 +CTSD -DHRS7B +KDELR1 -ZNF576 +FTL -CETN2 +RPS15A -SYT9 +HMGA1 -TMEM231 +CDH1 -SPX +LSR -SURF6",
+      "ended": false,
+      "seed": 172042,
+      "prompt_sha256": "76fc84eb3b99e0680c8207de486a666c061f05697738595ca8bd0918e3b07a1a",
+      "batch_drugs": [
+        "naltrexone hydrochloride",
+        "fluticasone propionate",
+        "rifaximin",
+        "daunorubicin hydrochloride",
+        "crizotinib",
+        "zanubrutinib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "crizotinib",
+      "text": "+TMSB10 -MT-ND5 +SFTPA2 -MT-CYB +PKM -MT2A +CSF2RA -CXCL1 +PHLDA1 -RRAD +PLEC -PRRC2C +HLA-B -EPS8 +C15ORF39 -TFPI +KDELR1 -ALCAM +PRR36 -LIF +PGK1 -ATF4 +HMGA1 -SEMA4A +GM2A -MTMR2 +CTSD -ARHGAP20 +SEC61G -ZNF576 +PXN -UNC13A +NKAIN1 -CCDC88A +SLC4A2 -DNAJB12 +PIAS3 -KLRC4-KLRK1 +VEZF1 -MMD",
+      "ended": false,
+      "seed": 172042,
+      "prompt_sha256": "1a337b288383e0039bf2a02021c7ba14cc9fd67f94afb8fd0e8ee3f6824846d0",
+      "batch_drugs": [
+        "naltrexone hydrochloride",
+        "fluticasone propionate",
+        "rifaximin",
+        "daunorubicin hydrochloride",
+        "crizotinib",
+        "zanubrutinib"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "zanubrutinib",
+      "text": "+TMSB10 -SFTPA2 +ACTG1 -CXCL2 +FTH1 -MT2A +PLEC -ALCAM +PKM -FOSB +VEGFA -APLP2 +CDH1 -SEMA4A +PRKCZ -ARHGAP20 +PPARD -DYRK3 +SOX4 -BHLHE41 +CEP170B -DHRS7B +CLIP2 -SYT9 +CGN -TMEM231 +CSNK1D -NKAIN3 +SBF2 -PON3 +BCL9L -MRPS14 +RPS15A -TRIM6 +PLP2 -MMD +CD276 -GUCY1A2 +KDELR1 -MAP9",
+      "ended": false,
+      "seed": 172042,
+      "prompt_sha256": "edf5cb84c22c6984aeda1a5dd6066fbfa0920dff1dfbcb17fbced4e5f7751d6c",
+      "batch_drugs": [
+        "naltrexone hydrochloride",
+        "fluticasone propionate",
+        "rifaximin",
+        "daunorubicin hydrochloride",
+        "crizotinib",
+        "zanubrutinib"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

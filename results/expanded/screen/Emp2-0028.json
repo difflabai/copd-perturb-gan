@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 28,
+    "prompts_sha256": "5f2f1aea49b6e29fa5f24b3d7678dee842b4eb3e7341e8223862ea6e688e5e6c"
+  },
+  "predictions": [
+    {
+      "drug": "fenbendazole",
+      "text": "+TMSB10 -NPC2 +PLEC -ARHGAP20 +PKM -ATF4 +PHLDA1 -AGO3 +BCL9L -MT2A +GPI -SEMA4A +SLC2A1 -PIP4P1 +PPARD -FZD7 +BAZ2A -DYNLL1 +PPP1CA -SPX +NCOR2 -DHRS7B +LAMA5 -ZNF576 +CTSA -MRPS14 +COL6A2 -AIM2 +GNAI2 -TMEM231 +MINK1 -GUCY1A2 +LGALS3BP -KLRC4 +CEP170B -CDKN2AIPNL +CNIH4 -PTGER3 +ISYNA1 -MED12L",
+      "ended": false,
+      "seed": 171028,
+      "prompt_sha256": "b56afd00e26683e003cb916c0835335f3168a32a0eabcc07c1a6ae2deaaff7f7",
+      "batch_drugs": [
+        "fenbendazole",
+        "sertraline hydrochloride",
+        "lemborexant",
+        "mometasone furoate",
+        "givinostat",
+        "ibuprofen"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "sertraline hydrochloride",
+      "text": "+TMSB10 -SFTPA1 +FTH1 -CXCL2 +FN1 -MT-CYB +PFKFB4 -CYB5A +S100A1 -MT-ND5 +SOX4 -NPC2 +PRR36 -MT-CO3 +BHLHE40 -MT-ND1 +C15ORF39 -ARHGAP20 +MED15 -MMD +MGRN1 -DHRS7B +SLC4A2 -KLRC4-KLRK1 +MRPL49 -IL1A +PRR36 -ZNF576 +GLRX2 -DYRK3 +DPH2 -TMEM231 +CDC42EP1 -UNC13A +ISYNA1 -TRIM54 +SMIM26 -ARHGDIA +BCL9L -KLRK1",
+      "ended": false,
+      "seed": 171028,
+      "prompt_sha256": "387e9dcc5d4d8c2fe14bc7cc64c56141f03aa182c249f0c7139180d0e24c79a3",
+      "batch_drugs": [
+        "fenbendazole",
+        "sertraline hydrochloride",
+        "lemborexant",
+        "mometasone furoate",
+        "givinostat",
+        "ibuprofen"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "lemborexant",
+      "text": "+FTH1 -MT2A +TMSB10 -RRAD +KRT7 -FOSB +PLEC -RTN4 +CGN -PPP2CB +TUBB -PRRC2C +RPL17 -EZR +FN1 -CRIM1 +PYGB -TOR1AIP2 +C15ORF39 -RND3 +SMYD2 -SYT9 +HSPB1 -ALCAM +RFX1 -HAS2 +EEF1A2 -AHCYL1 +NFATC4 -FAM107B +SCUBE3 -PPFIBP1 +SDC1 -MTMR2 +STARD10 -NKAIN3 +NHSL3 -MT-ND5 +CIB1 -ZNF365",
+      "ended": false,
+      "seed": 171028,
+      "prompt_sha256": "271cf716325bc99988e601fcd7700dc9251f312dd834c288993af822b8962df9",
+      "batch_drugs": [
+        "fenbendazole",
+        "sertraline hydrochloride",
+        "lemborexant",
+        "mometasone furoate",
+        "givinostat",
+        "ibuprofen"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "mometasone furoate",
+      "text": "+TMSB10 -JUN +FTH1 -CYP4B1 +PLEC -MT2A +STARD10 -FOSB +VEZF1 -CD55 +HSPB1 -NFKBIZ +MDH2 -LIF +LTBP3 -PTP4A1 +ORM1 -CSNK1A1 +RPS15A -MCL1 +EPS8L1 -ASPH +MARCKSL1 -RND3 +CTSD -JUNB +PRR36 -DOCK3 +RPS17 -RAB8B +RPL35A -CTTNBP2NL +KRT18 -SYT9 +KDELR1 -SLIT2 +RPL36A -AIM2 +EEF1D -NCOA7",
+      "ended": false,
+      "seed": 171028,
+      "prompt_sha256": "467d588ace19c7b3ce40761b89fe5050bd547a2f1ec8cd44eea583edf36bcbdc",
+      "batch_drugs": [
+        "fenbendazole",
+        "sertraline hydrochloride",
+        "lemborexant",
+        "mometasone furoate",
+        "givinostat",
+        "ibuprofen"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "givinostat",
+      "text": "+TMSB10 -CXCL2 +PLEC -FOSB +ACTB -MT2A +FTH1 -MT-CYB +ACTG1 -AHR +FN1 -RND3 +EEF1A2 -ASPH +MARCKSL1 -RRAD +MYH9 -TOR1AIP2 +ISYNA1 -CXCL1 +RPS15A -NFKBIZ +RPL17 -TFPI +EEF1A1 -DOCK3 +PIK3IP1 -NKAIN3 +RPL23A -HEXA +UBC -HDAC9 +RPL35A -ETNK1 +MYL6 -MAP4K3 +RPS17 -ZNF704 +RPL18A -CRIM1",
+      "ended": false,
+      "seed": 171028,
+      "prompt_sha256": "b6775ec47e16dd36d66fd82e21a5295f76871f88057dbd6652c3c3e1ced59ea8",
+      "batch_drugs": [
+        "fenbendazole",
+        "sertraline hydrochloride",
+        "lemborexant",
+        "mometasone furoate",
+        "givinostat",
+        "ibuprofen"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ibuprofen",
+      "text": "+FTH1 -MT2A +TMSB10 -RTN4 +FN1 -PPP1R15A +SFTPA2 -ALCAM +PLEC -SEMA4A +PKM -TMEM231 +C15ORF39 -SAR1A +PPARD -ZNF576 +STARD10 -PRRC2C +PRR36 -SURF6 +ISYNA1 -BHLHE41 +CEP170B -COMMD2 +BEST1 -TMEM231 +LIAS -ZNF704 +SELENON -UNC13A +NOSIP -DHRS7B +SLC4A2 -PIP4P1 +LSR -FZD7 +NKAIN1 -MED12L +DVL3 -SYT9",
+      "ended": false,
+      "seed": 171028,
+      "prompt_sha256": "8e4031bd04d5332a92bd87219954afd008c6a49dbadd6e21108be0c233627966",
+      "batch_drugs": [
+        "fenbendazole",
+        "sertraline hydrochloride",
+        "lemborexant",
+        "mometasone furoate",
+        "givinostat",
+        "ibuprofen"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

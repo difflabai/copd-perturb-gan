@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 4,
+    "prompts_sha256": "a24d511bf5f7eda3f2845163bbdeeed9cca4d23558b19f9044938f152c31b11f"
+  },
+  "predictions": [
+    {
+      "drug": "pemetrexed",
+      "text": "+PLEC -MT2A +PFKFB4 -SDC4 +FN1 -RRAD +TMSB10 -ALCAM +PGK1 -ETNK1 +PLEC -BHLHE41 +INF2 -TMEM231 +LTBP3 -KLRC4-KLRK1 +PXN -MMD +NBEAL2 -ARHGAP20 +PRR36 -ZNF704 +VEZF1 -ZNF576 +ISYNA1 -SEMA4A +PPARD -UNC13A +PHLDA1 -ZNF576 +DVL3 -SPRED3 +DKK3 -AIM2 +PRKCZ -KLRC4 +CD99L2 -MTMR2 +MARCKSL1 -PCDHGA8",
+      "ended": false,
+      "seed": 171004,
+      "prompt_sha256": "0beed3ada8f1ed0e91b2010b1f258cfe20cf224f6b1e2397d7e2eab6a7c989a1",
+      "batch_drugs": [
+        "pemetrexed",
+        "amcinonide",
+        "desonide",
+        "doxercalciferol",
+        "tiratricol",
+        "megestrol acetate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "amcinonide",
+      "text": "+DUSP12 -JUN +CACNG2 -SFTPD +RIPPLY3 -MT2A +ZC3H3 -GPRC5A +USP45 -AKAP13 +RCAN3 -MT-CYB +KDELR2 -FOSB +PSMG3 -DUSP1 +ATP13A2 -JUNB +NOS1 -TXNIP +IRAG1 -TOP1 +CDA -IER2 +TMPRSS9 -ELF3 +ERMAP -MT-ND5 +NUDC -WSB1 +ERMAP -LMO7 +TTLL9 -EZR +RIPPLY3 -HSPA1B +PYCR1 -APLP2 +IRAG1 -VGLL3",
+      "ended": false,
+      "seed": 171004,
+      "prompt_sha256": "3997b5fef8e05352845bb6ed518df8c056603c82668f1d11188c958a09fdb7e2",
+      "batch_drugs": [
+        "pemetrexed",
+        "amcinonide",
+        "desonide",
+        "doxercalciferol",
+        "tiratricol",
+        "megestrol acetate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "desonide",
+      "text": "+FTH1 -MT2A +TMSB10 -EZR +MDK -FOSB +ACTB -AKAP13 +ACTG1 -EPS8 +FN1 -SRSF7 +KRT7 -JUN +ISG15 -PRRC2C +EEF1A2 -MBNL1 +IFI27 -RND3 +CSTB -RTN4 +GPX4 -PPP1R15A +KRT18 -SREK1 +TMSB4X -RYBP +IFITM1 -ETNK1 +PSME2 -CLINT1 +IFI6 -USP22 +KDELR1 -RANBP2 +HSPB1 -SUCO +MYL6 -KPNA4",
+      "ended": false,
+      "seed": 171004,
+      "prompt_sha256": "f53d1ba0b56b41e50ae482a76e8f110fc698f8405a24f5ca7aa11d29fc35a3c2",
+      "batch_drugs": [
+        "pemetrexed",
+        "amcinonide",
+        "desonide",
+        "doxercalciferol",
+        "tiratricol",
+        "megestrol acetate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "doxercalciferol",
+      "text": "+FTH1 -SFTPA2 +TMSB10 -MT-ND1 +ALDOA -MT-CYB +RPL36A -MT-CO3 +RPS27A -MT-CO1 +RPS3 -MT-ND2 +RPS19 -SLC34A2 +RPL36 -SFTPB +RPLP0 -FOSB +RPL17 -SFTPC +RPS27 -ZFP36 +ATP5F1E -CYB5A +GPX4 -JUND +RPL31 -AKAP13 +UQCRB -KRT7 +RPLP1 -ZFP36L1 +RPL26 -LDLR +RPS25 -CD55 +RPL37 -ELF3 +RPS12 -MT-CO2",
+      "ended": false,
+      "seed": 171004,
+      "prompt_sha256": "3d7f9bd2eaf9a846445f4626cba0ebad6e671a4521f9d6641969db20b9d78524",
+      "batch_drugs": [
+        "pemetrexed",
+        "amcinonide",
+        "desonide",
+        "doxercalciferol",
+        "tiratricol",
+        "megestrol acetate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tiratricol",
+      "text": "+TMSB10 -MT2A +FN1 -MT-ND5 +FTH1 -RRAD +PLEC -TFPI +INF2 -SRSF7 +DVL3 -FOSB +SLC4A2 -PPP2CB +CEP170B -SAR1A +C15ORF39 -SEMA4A +TCIRG1 -ATF4 +KDELR1 -DYRK3 +BCL9L -RND3 +PRR36 -NKAIN3 +ISYNA1 -SYT9 +CTSD -MT-ND1 +PKM -TLE4 +MED15 -ZNF704 +ITPA -BHLHE41 +STARD10 -MAP9 +LTBP3 -PRRC2C",
+      "ended": false,
+      "seed": 171004,
+      "prompt_sha256": "47d9667e41655dd713e92606f2a2173b28191efb7a8329419eb3276934d51581",
+      "batch_drugs": [
+        "pemetrexed",
+        "amcinonide",
+        "desonide",
+        "doxercalciferol",
+        "tiratricol",
+        "megestrol acetate"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "megestrol acetate",
+      "text": "+TMSB10 -MT-ND5 +HMGA1 -MT-CYB +FTH1 -MT2A +PHLDA1 -MT-CO3 +PKM -CXCL2 +PLEC -NPC2 +DCBLD2 -ALCAM +GPI -SEMA4A +BCL9L -KLRC4-KLRK1 +PLP2 -MT-ND1 +C15ORF39 -ATF4 +SLC4A2 -ARHGAP20 +CEP170B -ZNF576 +VEZF1 -UNC13A +KDELR1 -KLRK1 +TCIRG1 -TMEM231 +CLCF1 -ZNF704 +SOX13 -KLRC4 +PPARD -DHRS7B +PXN -BHLHE41",
+      "ended": false,
+      "seed": 171004,
+      "prompt_sha256": "5fcbf3f78bcf2c0334bfca78c1b1be5e35f466a051e42f76e00e9419d6cef231",
+      "batch_drugs": [
+        "pemetrexed",
+        "amcinonide",
+        "desonide",
+        "doxercalciferol",
+        "tiratricol",
+        "megestrol acetate"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

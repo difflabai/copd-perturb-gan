@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp2",
+    "stage": "screen",
+    "batch": 19,
+    "prompts_sha256": "6482c1eb9b265f04d8d0f7bb6c2b49da07c02f03cf4411f2892578f6263e17ca"
+  },
+  "predictions": [
+    {
+      "drug": "dextromethorphan",
+      "text": "+PLEC -MT2A +TMSB10 -SEMA4A +C15ORF39 -TMEM231 +INPPL1 -KLRK1 +SLC2A1 -KLRC4-KLRK1 +RRP1 -ARHGAP20 +BAZ2A -ATF4 +STARD10 -KRIT1 +VEZF1 -AIM2 +PRR36 -DHRS7B +ANKRD11 -ZNF576 +DPH2 -SURF6 +C17ORF100 -TMEM231 +SLC4A2 -UNC13A +ISYNA1 -FZD7 +C1ORF226 -COMMD2 +FBRS -SPX +BCL9L -MED12L +ST13 -LIN7C +CLIP2 -TRIM54",
+      "ended": false,
+      "seed": 171019,
+      "prompt_sha256": "596941396454530213e696bc9b7ed3d9dc1393ea76a29b228d70dfba9dd549e9",
+      "batch_drugs": [
+        "dextromethorphan",
+        "esomeprazole",
+        "selexipag",
+        "floxuridine",
+        "cefprozil",
+        "bimatoprost"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "esomeprazole",
+      "text": "+TMSB10 -MT-CYB +FTH1 -SFTPD +PLEC -MT2A +PSAP -JUN +PGK1 -FOSB +INF2 -RRAD +C15ORF39 -MED13 +RPS27A -PTP4A1 +KRT18 -TMEM231 +MARCKSL1 -ARHGAP20 +GPX4 -ZNF576 +RPLP2 -ZNF704 +HMGA1 -MMD +RPL18A -BHLHE41 +RPS15A -SYT9 +RPL31 -MTMR2 +RPL35A -AIM2 +RPS19 -KLRC4-KLRK1 +RPS25 -UNC13A +RPL36 -SENP3",
+      "ended": false,
+      "seed": 171019,
+      "prompt_sha256": "a8accafe05bae23a557aad2846e4da9cb69ffddc2c84367e72f2543034f8dafe",
+      "batch_drugs": [
+        "dextromethorphan",
+        "esomeprazole",
+        "selexipag",
+        "floxuridine",
+        "cefprozil",
+        "bimatoprost"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "selexipag",
+      "text": "+TMSB10 -SFTPD +FTH1 -CYP4B1 +FTL -ZNF576 +CSF2RA -TMEM231 +SQSTM1 -ATF4 +PLEC -BHLHE41 +LITAF -GUCY1A2 +STARD10 -MTMR2 +TCEAL8 -SPX +C15ORF39 -NKAIN3 +LSR -DOCK3 +TMEM30B -TMEM231 +BCL9L -MMD +DVL3 -SEMA4A +CSTB -KLRC4-KLRK1 +MARCKSL1 -ABITRAM +VWA5B2 -MED12L +DXO -SURF6 +HPCAL4 -UNC13A +MST1R -WNT4",
+      "ended": false,
+      "seed": 171019,
+      "prompt_sha256": "05bf27fd2ad7ad1498e1c602e8f957efc7fe85c4272c69f657ac2c71b65e76cd",
+      "batch_drugs": [
+        "dextromethorphan",
+        "esomeprazole",
+        "selexipag",
+        "floxuridine",
+        "cefprozil",
+        "bimatoprost"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "floxuridine",
+      "text": "+PLEC -MT2A +TMSB10 -FOSB +INF2 -EZR +TNNT1 -SRSF7 +TMC4 -PPP1R15A +RFX1 -RND3 +CSF2RA -SDC4 +MARCKSL1 -SYT9 +ISYNA1 -NKAIN3 +PALM -PON3 +NDUFC1 -NEU3 +KRT18 -SLIT2 +ACTB -GUCY1A2 +SSNA1 -PIP4P1 +OCIAD2 -AIM2 +NFATC4 -CETN2 +CD276 -DNM1L +KDELR1 -ITGA10 +FTH1 -TMEM231 +TCEAL8 -ZNF365",
+      "ended": false,
+      "seed": 171019,
+      "prompt_sha256": "2acdc8201e57e07aedc2a8600829b2e5761a744dad68be31e06ab6def25d1cf7",
+      "batch_drugs": [
+        "dextromethorphan",
+        "esomeprazole",
+        "selexipag",
+        "floxuridine",
+        "cefprozil",
+        "bimatoprost"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cefprozil",
+      "text": "+FN1 -MT2A +TMSB10 -FOSB +FTH1 -ALCAM +ABCC3 -TOR1AIP2 +PLEC -SEMA4A +KDELR1 -PPP1R15A +PFKFB4 -PRRC2C +C15ORF39 -RND3 +EEF1A2 -ATF4 +SBF2 -SYT9 +PHLDA1 -PON3 +BCL9L -TMEM231 +NKAIN1 -MMD +ISYNA1 -THAP12 +TCIRG1 -GUCY1A2 +SOX4 -CCDC88A +CEP170B -PTER +CTSD -SYT9 +HPCAL4 -DYRK3 +DKK3 -CETN2",
+      "ended": false,
+      "seed": 171019,
+      "prompt_sha256": "cc2a45b79cf9061423e0e8e796216daa43cbefcdfc48c88e9d6c73183891e033",
+      "batch_drugs": [
+        "dextromethorphan",
+        "esomeprazole",
+        "selexipag",
+        "floxuridine",
+        "cefprozil",
+        "bimatoprost"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "bimatoprost",
+      "text": "+TMSB10 -SFTPA2 +ALDOA -MT-ND1 +ACTB -MT-CO3 +FTH1 -MT-CYB +PLEC -MT-CO2 +ENO1 -MT-CO1 +MYH9 -MT-ND2 +PGK1 -MT-ND3 +HNRNPH1 -NPC2 +RPL36A -SFTPB +DSP -JUN +KRT18 -JUND +MYL6 -MDK +ITGB4 -ZFP36 +HNRNPUL2 -FOSB +MSN -NFKBIZ +LAMC1 -CYB5A +TMSB4X -NFKBIA +EEF1D -CD55 +GPX4 -DHFR",
+      "ended": false,
+      "seed": 171019,
+      "prompt_sha256": "49b41f788f97dc2526b8df85af2a2402f0ea724c9700e27c6ea541b68da852c4",
+      "batch_drugs": [
+        "dextromethorphan",
+        "esomeprazole",
+        "selexipag",
+        "floxuridine",
+        "cefprozil",
+        "bimatoprost"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

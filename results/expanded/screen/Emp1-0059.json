@@ -1,0 +1,92 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 59,
+    "prompts_sha256": "dfeaae12a1cd23280a588c20c6c1b4e998702b66730fe61bcf88d54d76e9adba"
+  },
+  "predictions": [
+    {
+      "drug": "vasopressin",
+      "text": "+TMSB10 -CXCL2 +PLEC -MT-CYB +BHLHE40 -MT2A +PKM -MT-CO3 +FN1 -ARHGAP20 +EGR1 -SEMA4A +DCBLD2 -DHRS7B +PHLDA1 -ZNF576 +HMGA1 -SIAH1 +SOX4 -TMEM231 +PGK1 -SPX +GPI -KLRC4-KLRK1 +INF2 -AIM2 +PXN -BHLHE41 +CTDSP2 -ATF4 +VEZF1 -DHRS7B +PFKFB4 -MED12L +SLC4A2 -UNC13A +FBRS -TRIM54 +PRRC2A -ZNF576",
+      "ended": false,
+      "seed": 170059,
+      "prompt_sha256": "ed39d1d5b1ad66d1c2548de6bfffac6646061bdf8b6b37d895ff483c810c90bc",
+      "batch_drugs": [
+        "vasopressin",
+        "trametinib dimethyl sulfoxide",
+        "metformin hydrochloride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "trametinib dimethyl sulfoxide",
+      "text": "+TMSB10 -SFTPC +FN1 -MT2A +TGFBI -FOSB +SOX4 -CDH11 +ACTG1 -HAS2 +PLEC -SYT9 +ACTB -MBNL1 +RFX1 -UBXN4 +TPM4 -RYBP +PTPRN2 -RND3 +TYK2 -ABL2 +LY6K -CRIM1 +IL13RA1 -CCDC6 +TCEANC2 -DOCK3 +ST6GALNAC5 -ZNF365 +GPR55 -SENP3 +SDHAF4 -PON3 +CSF2RA -RORA +PRR36 -SRSF7 +MARCKSL1 -SCML1",
+      "ended": false,
+      "seed": 170059,
+      "prompt_sha256": "af538af3c15d6ee07d6f0be881e79547e975030ae919be75599ec2eb719f9f4e",
+      "batch_drugs": [
+        "vasopressin",
+        "trametinib dimethyl sulfoxide",
+        "metformin hydrochloride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "metformin hydrochloride",
+      "text": "+TMSB10 -SFTPA2 +PLEC -SFTPA1 +CLIP2 -SFTPB +ACTB -JUN +PHLDA1 -CYP4B1 +FTH1 -NFKBIZ +C15ORF39 -TMEM231 +HLA-B -DYRK3 +SOX4 -SEMA4A +ZMIZ2 -BHLHE41 +STARD10 -DHRS7B +BCL9L -KLRC4-KLRK1 +ISYNA1 -P2RY1 +ITPA -MAP9 +INF2 -LIF +MEST -CCNT1 +CTSD -ZNF576 +PFKFB4 -SURF6 +ACP2 -ARHGDIA +SLC19A1 -ZNF365",
+      "ended": false,
+      "seed": 170059,
+      "prompt_sha256": "9c5015af65f58fe5b7b397d10b2e2fb5f1cef2417fef59e41c4a969cdf6a55a4",
+      "batch_drugs": [
+        "vasopressin",
+        "trametinib dimethyl sulfoxide",
+        "metformin hydrochloride"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "angiotensin ii",
+      "text": "+TMSB10 -CXCL2 +HMGA1 -NPC2 +PHLDA1 -SFTPB +PKM -SFTPA2 +EGR1 -SFTPA1 +SOX4 -CYB5A +C15ORF39 -MT2A +PLP2 -MT-CYB +BCL9L -MT-CO3 +HLA-B -SLC34A2 +VEGFA -MT-CO1 +S100A1 -MT-CO2 +SLC4A2 -MT-ATP6 +PLEC -JUN +CSNK1D -MT-ND1 +GPI -MT-ND5 +PXN -MT-ND4 +FBRS -ZNF576 +KDELR1 -KRIT1 +PRRC2A -KLRC4-KLRK1",
+      "ended": false,
+      "seed": 270059,
+      "prompt_sha256": "869bfc5b3626114c9a36d7e9a77ff4fcd5f3cfbb5fa432c9675a52f93582221b",
+      "batch_drugs": [
+        "angiotensin ii",
+        "losartan potassium",
+        "tirzepatide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "losartan potassium",
+      "text": "+TMSB10 -CYP4B1 +PLEC -ARHGAP20 +PHLDA1 -DYRK3 +FTH1 -SEMA4A +VEZF1 -KLRC4-KLRK1 +STARD10 -SYT9 +PGK1 -ZNF346 +LTBP3 -DHRS7B +PLP2 -MRPS14 +DVL3 -TMEM231 +DXO -UNC13A +S100A1 -BHLHE41 +TMPRSS2 -ZNF576 +SLC4A2 -ARHGDIA +PFKFB4 -ZNF816 +SMYD2 -TRIM54 +CDCA4 -FZD7 +PRR36 -PLEKHM3 +STX10 -MMD +BTBD8 -GINS3",
+      "ended": false,
+      "seed": 270059,
+      "prompt_sha256": "badff85f0d57b4ef14b68c23b20ddb57c23eb91162cda23c16cd394066193f2f",
+      "batch_drugs": [
+        "angiotensin ii",
+        "losartan potassium",
+        "tirzepatide"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tirzepatide",
+      "text": "+TMSB10 -NPC2 +EGR1 -ARHGAP20 +PKM -ZNF576 +PLEC -KRIT1 +HMGA1 -DYRK3 +VEGFA -CDKN2AIPNL +MED15 -UNC13A +PHLDA1 -SEMA4A +PPARD -SIAH1 +SOX13 -IL1A +LTBP3 -KLRK1 +INF2 -COMMD2 +PLP2 -ABITRAM +HPCAL4 -ATF4 +SLC4A2 -ARHGDIA +CTDSP2 -CCNT1 +NTAQ1 -DHRS7B +TNKS1BP1 -MRPS14 +LENG8 -KLRC4-KLRK1 +CLDN9 -ZNF576",
+      "ended": false,
+      "seed": 270059,
+      "prompt_sha256": "a212ead1cbad03274a60d3db13425607f7c26c049b9d8e61710c4b513883d6f3",
+      "batch_drugs": [
+        "angiotensin ii",
+        "losartan potassium",
+        "tirzepatide"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "repeat",
+    "batch": 1,
+    "prompts_sha256": "3d1da137119aea3cdbbc1ab14df0c9eab4cb19e75baf161d6e46c4b6a86682d9"
+  },
+  "predictions": [
+    {
+      "drug": "capecitabine",
+      "text": "+SRCAP -NPC2 +ZSWIM8 -RPL12 +PLEC -RPS9 +CSRNP1 -RPS27 +SON -MT2A +CHTOP -RPL24 +STXBP2 -RPS8 +EGR1 -RPS4X +ACTN4 -RPS12 +KMT2B -RPL13 +PRRC2A -TPT1 +GAK -RPL14 +NCOR2 -RPS18 +POM121 -RPS21 +ITPR3 -RPL3 +NXF1 -RPL15 +BAZ2A -RPLP1 +MIDEAS -RPS11 +ZNF592 -RPL28 +ITGA3 -RPL37A",
+      "ended": false,
+      "seed": 432001,
+      "prompt_sha256": "63a2e7f3a348184b3ce6f40bc0fadca8aff4684a49022208bcd1349ce4016fe2",
+      "batch_drugs": [
+        "capecitabine",
+        "omeprazole magnesium",
+        "allantoin",
+        "ospemifene",
+        "micafungin",
+        "daptomycin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "omeprazole magnesium",
+      "text": "+HES1 -CXCL2 +TMSB10 -SFTPA2 +EGR1 -SFTPA1 +CSF2RA -SLC34A2 +ACTB -ELF3 +FTH1 -RNASE1 +LAT2 -SDC4 +CACNG2 -CYP4B1 +HLA-B -MT2A +PLEC -PON3 +PSAP -CYB5A +TIMP1 -MT-ATP6 +SQSTM1 -CD55 +KRT18 -MT-CO3 +GPX4 -MT-ND3 +COL6A2 -ARHGAP20 +PLEC -IL6 +GPX3 -MRPL14 +PCSK1N -SEMA4A +C15ORF48 -YBX3",
+      "ended": false,
+      "seed": 432001,
+      "prompt_sha256": "58c55f9192811a5a783beed3091571b62daa17dc0624195940a43753558026bf",
+      "batch_drugs": [
+        "capecitabine",
+        "omeprazole magnesium",
+        "allantoin",
+        "ospemifene",
+        "micafungin",
+        "daptomycin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "allantoin",
+      "text": "+TMSB10 -SFTPA2 +FTH1 -SFTPA1 +ALDOA -CXCL2 +PLEC -RNASE1 +HLA-B -CYP4B1 +PGK1 -DYRK3 +CLIP2 -SEMA4A +CSNK1D -TMEM231 +SOX4 -BHLHE41 +S100A1 -ARHGAP20 +PHLDA1 -SYT9 +KDELR1 -PON3 +BHLHE40 -DHRS7B +ACTG1 -TMEM231 +HLA-A -KLRC4-KLRK1 +C15ORF39 -NCF2 +LSR -UNC13A +CTSD -KLRK1 +LITAF -CH25H +PKM -MED12L",
+      "ended": false,
+      "seed": 432001,
+      "prompt_sha256": "b5f593f55d686eef1e0c17d0105b538d1cc7ed2f1edc0ee1408c6e097cdc7d40",
+      "batch_drugs": [
+        "capecitabine",
+        "omeprazole magnesium",
+        "allantoin",
+        "ospemifene",
+        "micafungin",
+        "daptomycin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ospemifene",
+      "text": "+PLEC -MT2A +GPI -TFPI +PFKFB4 -MT-ND5 +ZMIZ1 -MT-CYB +PFKFB4 -ALCAM +FN1 -MT-CO3 +PRKCZ -ZNF576 +GMIP -DHRS7B +DVL3 -KLHL29 +PCNX3 -SURF6 +PIAS3 -ATF4 +ATP13A1 -TMEM231 +PPARD -UNC13A +GID8 -KLRC4-KLRK1 +VEZF1 -FZD7 +MGRN1 -COMMD2 +DDX42 -BHLHE41 +PRRC2A -MORN2 +ZNF460 -SPX +PVR -SEMA4A",
+      "ended": false,
+      "seed": 432001,
+      "prompt_sha256": "4d59bc4ecba8f1a2fd5b6717042286d99a63df5e00d87cbd6263264f0eff51e3",
+      "batch_drugs": [
+        "capecitabine",
+        "omeprazole magnesium",
+        "allantoin",
+        "ospemifene",
+        "micafungin",
+        "daptomycin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "micafungin",
+      "text": "+PLEC -NPC2 +EGR1 -MT2A +SON -RPL37A +ACTN4 -TPT1 +HPCAL1 -RPL24 +EGLN1 -RPS9 +KDM6B -RPS27 +HYOU1 -IFI27 +GAK -ATF4 +ANKRD11 -RPS19 +SNRNP70 -HNRNPK +INF2 -RPLP1 +LRPPRC -UBB +MEF2D -FTL +PEPD -RPS8 +LARP1 -GADD45A +GPI -ARL6IP4 +CRTC2 -PCBP1 +SMYD2 -H1-10 +BAZ2A -SERF2",
+      "ended": false,
+      "seed": 432001,
+      "prompt_sha256": "baadfe3a8a2de8ef3188134ac688f8ff8af12db445d302652181fc88d2bba048",
+      "batch_drugs": [
+        "capecitabine",
+        "omeprazole magnesium",
+        "allantoin",
+        "ospemifene",
+        "micafungin",
+        "daptomycin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "daptomycin",
+      "text": "+PLEC -NAMPT +TPM4 -MT-CO3 +MYH9 -MT-CO1 +DST -MT-CYB +SBF2 -ELF3 +SBF2 -HOPX +PAM -NPC2 +CLMN -MT-ATP6 +MAP1B -CXCL2 +ATP2B4 -MUC1 +VGLL3 -ASPH +SEMA3B -NR4A1 +KCNQ5 -ID1 +GOLM1 -SERPINA1 +NR3C2 -RSRP1 +CD151 -NFKBIA +TUBB -USP15 +DSC2 -ISOC1 +AFAP1 -POLR2L +RRAS2 -FUCA1",
+      "ended": false,
+      "seed": 432001,
+      "prompt_sha256": "38f4accc0d57796cf71fd196ba74dd03d0b927c433ff975b550242e253db3ebb",
+      "batch_drugs": [
+        "capecitabine",
+        "omeprazole magnesium",
+        "allantoin",
+        "ospemifene",
+        "micafungin",
+        "daptomycin"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

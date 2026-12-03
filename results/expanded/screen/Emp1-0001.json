@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 1,
+    "prompts_sha256": "0d9f3e99d1a6b573f9ab63673a283a6f5cf70235d3adb1dcaea94ec3daa9beae"
+  },
+  "predictions": [
+    {
+      "drug": "phenylephrine hydrochloride",
+      "text": "+TMSB10 -SFTPC +FN1 -JUN +RPL35A -FOSB +RPL36 -NAMPT +RPS15A -EZR +RPLP2 -JUNB +RPL32 -ASPH +RPS21 -SRRM2 +RPS27A -TOP1 +RPS17 -AHR +RPL9 -PPP1R15A +RPL23A -APLP2 +RPS19 -SRSF7 +RPL31 -CRIM1 +RPS29 -KPNA4 +UBA52 -DNM1L +COX7C -RTN4 +RPL37 -UNC13B +RPL17 -DOCK3 +UQCRB -ABL2",
+      "ended": false,
+      "seed": 170001,
+      "prompt_sha256": "8f616e8011d0c56a897335cc84bb3d4cc06dae81ebe1e38445f76c52bfe843be",
+      "batch_drugs": [
+        "phenylephrine hydrochloride",
+        "levonorgestrel",
+        "megestrol acetate",
+        "iopromide",
+        "cetirizine hydrochloride",
+        "doxercalciferol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "levonorgestrel",
+      "text": "+TMSB10 -MT2A +ACTB -CXCL2 +IFI27 -CYP4B1 +ACTG1 -SEMA4A +FTH1 -ZNF12 +PKM -DYRK3 +CSTB -GUCY1A2 +SOX4 -KLRC4-KLRK1 +KRT18 -CCNT1 +HLA-B -BHLHE41 +HMGA1 -SPX +KDELR1 -DHRS7B +AREG -TMEM231 +HLA-A -SURF6 +MYL12A -MORN2 +FTL -TAF10 +PLP2 -SUCO +PLEC -SRSF10 +PHLDA1 -RYBP +S100A16 -ZNF576",
+      "ended": false,
+      "seed": 170001,
+      "prompt_sha256": "0aef616dcd0a278364056fe3ce60c3a93215d7683f1bb27e4534b78b78a1cc31",
+      "batch_drugs": [
+        "phenylephrine hydrochloride",
+        "levonorgestrel",
+        "megestrol acetate",
+        "iopromide",
+        "cetirizine hydrochloride",
+        "doxercalciferol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "megestrol acetate",
+      "text": "+TMSB10 -CXCL2 +FN1 -CYP4B1 +PLEC -DYRK3 +CLIP2 -SEMA4A +PKM -ARHGAP20 +HMGA1 -ATF4 +PXN -BHLHE41 +CTSD -FIGN +HLA-B -TMEM231 +KDELR1 -KLRC4-KLRK1 +SOX4 -ZNF576 +PLP2 -DHRS7B +IL27RA -UNC13A +BCL9L -PIP4P1 +STARD10 -MED12L +LSR -KLRC4 +LENG8 -H1-4 +SLC4A2 -KLRK1 +CTDSP2 -SYT9 +CEP170B -ZNF576",
+      "ended": false,
+      "seed": 170001,
+      "prompt_sha256": "fb7c95f2c66f70fa5ab978ea877c641f574e8f3ce4160c412354880c636110b4",
+      "batch_drugs": [
+        "phenylephrine hydrochloride",
+        "levonorgestrel",
+        "megestrol acetate",
+        "iopromide",
+        "cetirizine hydrochloride",
+        "doxercalciferol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "iopromide",
+      "text": "+PLEC -MT2A +TMSB10 -FOSB +ACTB -TFPI +RCAN3 -RND3 +PFKFB4 -NR4A2 +PRKCZ -FTL +CRIP1 -LIF +HSPA8 -JUNB +AHNAK -SENP3 +RRP1 -MTMR2 +MPND -ZNF365 +HIF1AN -MMD +PGK1 -TRMT6 +MRPL23 -MT-ND1 +DDX42 -NRBF2 +SFT2D2 -PCBP1 +DENR -ZNF570 +SLC4A2 -UTP25 +FN3K -DTX3 +GATD1 -ZNF528",
+      "ended": false,
+      "seed": 170001,
+      "prompt_sha256": "e0874871790533bd6b56c426abb5dc6ad0215ae90e89b78603e4f626103cac88",
+      "batch_drugs": [
+        "phenylephrine hydrochloride",
+        "levonorgestrel",
+        "megestrol acetate",
+        "iopromide",
+        "cetirizine hydrochloride",
+        "doxercalciferol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cetirizine hydrochloride",
+      "text": "+FN1 -MT2A +TMSB10 -JUN +RCAN3 -CXCL2 +KRT19 -FOSB +CSF2RA -SRSF7 +COL1A1 -LTBP1 +TIMP1 -ATF4 +SFTPA2 -JUNB +SOX4 -ARHGAP20 +CSTB -MMD +PHLDA1 -MTMR2 +PGK1 -ZNF576 +REEP3 -DYRK3 +AFAP1 -BHLHE41 +COL6A2 -MED12L +HLA-B -NKAIN3 +INF2 -SREK1 +KDELR1 -ZNF704 +ZMIZ2 -TMEM231 +PKM -KLRC4-KLRK1",
+      "ended": false,
+      "seed": 170001,
+      "prompt_sha256": "ee8763b42f41c9477f375f9df4b27ca177b1b52542cb0cec9e063487688efe3a",
+      "batch_drugs": [
+        "phenylephrine hydrochloride",
+        "levonorgestrel",
+        "megestrol acetate",
+        "iopromide",
+        "cetirizine hydrochloride",
+        "doxercalciferol"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "doxercalciferol",
+      "text": "+FTH1 -SFTPA1 +TMSB10 -SFTPA2 +RPS19 -SLC34A2 +ALDOA -MT-ND1 +RPL36A -MT-CYB +RPS27A -MT-CO3 +EEF1D -MT-CO1 +RPS3 -MT-CO2 +UQCRB -AREG +RPLP0 -MT-ND2 +RPL31 -PGC +RPS17 -JUND +COX6B1 -FOSB +RPS27 -AKAP13 +RPL13A -NFKBIZ +RPL36 -GALNT2 +RPLP2 -MGLL +UBA52 -FASN +RPLP1 -EPAS1 +RPL37 -RHOBTB3",
+      "ended": false,
+      "seed": 170001,
+      "prompt_sha256": "c770dfb480afda247f53cab119a953aed81a5b892e3caadfd9e4ec5b76efdb47",
+      "batch_drugs": [
+        "phenylephrine hydrochloride",
+        "levonorgestrel",
+        "megestrol acetate",
+        "iopromide",
+        "cetirizine hydrochloride",
+        "doxercalciferol"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

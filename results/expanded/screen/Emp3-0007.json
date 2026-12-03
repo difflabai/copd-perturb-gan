@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 7,
+    "prompts_sha256": "458b9d3ddc54b986199f380d477f03ab7f31e1a585c38cc869cd4ba8b8bc69ab"
+  },
+  "predictions": [
+    {
+      "drug": "flunisolide",
+      "text": "+TMSB10 -CYP4B1 +FTH1 -MT2A +PLEC -RND3 +PSAP -MIDN +PHLDA1 -TFPI +SOX4 -GUCY1A2 +CTSD -MMD +HLA-B -MTMR2 +KDELR1 -ATF4 +RPS15A -PON3 +C1R -ZNF576 +C15ORF39 -MED12L +RPS27A -CDH11 +EEF1G -ZNF704 +RPL36A -NKAIN3 +CTSA -SYT9 +RPL27A -UTP25 +LITAF -RAB8B +RPL35A -PHF6 +GPX4 -UNC13B",
+      "ended": false,
+      "seed": 172007,
+      "prompt_sha256": "c87213b35de0ebdebb9310ce4a48280b6f04cf2a4ec5345d9ae939e01b770a67",
+      "batch_drugs": [
+        "flunisolide",
+        "telmisartan",
+        "futibatinib",
+        "ticagrelor",
+        "cefaclor",
+        "avacopan"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "telmisartan",
+      "text": "+PLEC -NPC2 +GATAD2B -FTL +BAIAP2 -MT2A +PXN -ZNF576 +ANKRD11 -SMIM14 +RNF187 -CXCL2 +SON -POLD4 +TRAF3 -RPS24 +SKI -LSM5 +NCOR2 -GUCY1A2 +EWSR1 -COMMD2 +GLUL -POLD4 +LRPPRC -TXNDC17 +BAZ2A -CDKN2AIPNL +AKIRIN2 -KRIT1 +SMYD2 -CEP44 +CHTOP -BDNF +EP400 -RPL28 +EPN1 -CKAP4 +CSNK1D -PPM1N",
+      "ended": false,
+      "seed": 172007,
+      "prompt_sha256": "de5f04876377b1cd5d6a2471d43e91fa49ab117e1d5b6af85799016041c0fed8",
+      "batch_drugs": [
+        "flunisolide",
+        "telmisartan",
+        "futibatinib",
+        "ticagrelor",
+        "cefaclor",
+        "avacopan"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "futibatinib",
+      "text": "+PLEC -ATF4 +GSDMA -SEMA4A +PFKFB4 -DHRS7B +PXN -MT2A +SLC4A2 -TMEM231 +RETREG3 -LINS1 +DVL3 -MED12L +RASA4 -SURF6 +INF2 -CDKN2AIPNL +HPCAL4 -FZD7 +TAC3 -PCDHGA8 +PRR36 -ZNF576 +ISYNA1 -ZNF365 +NKAIN1 -BHLHE41 +EPN1 -GINS3 +RNF187 -SPX +VEZF1 -MAP9 +C15ORF39 -KLRC4-KLRK1 +LSR -AIM2 +FOXP4 -CCDC88A",
+      "ended": false,
+      "seed": 172007,
+      "prompt_sha256": "d8c886f4829d92a359a415ce01b6eec899a6e7bbe3d66915aaa802da0fe6f3a0",
+      "batch_drugs": [
+        "flunisolide",
+        "telmisartan",
+        "futibatinib",
+        "ticagrelor",
+        "cefaclor",
+        "avacopan"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "ticagrelor",
+      "text": "+ACTB -SFTPA1 +FN1 -SFTPC +ACTG1 -SFTPA2 +TMSB10 -RRAD +FTH1 -RTN4 +PGK1 -CXCL1 +KRT18 -MT2A +CDH1 -AKAP13 +PLEC -FOSB +PTPRF -TOP1 +TPM4 -CSNK1A1 +CAST -MIDN +MYL6 -SECISBP2L +RCAN3 -MBNL1 +DSP -GCC2 +KRT19 -SRSF7 +PLS3 -PHF6 +MYH9 -RPRD1B +HLA-B -DNM1L +TMSB4X -PDZD8",
+      "ended": false,
+      "seed": 172007,
+      "prompt_sha256": "c22a89ff37af2fb2cf95c2d500c1b2ac54fff446ce9a4b8b2446dff758ef3e5c",
+      "batch_drugs": [
+        "flunisolide",
+        "telmisartan",
+        "futibatinib",
+        "ticagrelor",
+        "cefaclor",
+        "avacopan"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "cefaclor",
+      "text": "+TMSB10 -JUN +FTH1 -EZR +PLEC -ALCAM +FN1 -SEMA4A +ACTG1 -DYRK3 +HLA-B -NKAIN3 +SOX4 -ZNF365 +PHLDA1 -SYT9 +FGF14 -H2BC15 +SLC4A2 -BHLHE41 +ISYNA1 -ZNF576 +RPS15A -TMEM231 +RPS27A -GUCY1A2 +EEF1A1 -H1-4 +IL27RA -KIAA0513 +RPS25 -MED12L +DKK3 -CFAP210 +NTRK3 -ARHGDIA +PSG5 -ARRDC4 +RPL7A -FGF13",
+      "ended": false,
+      "seed": 172007,
+      "prompt_sha256": "75b19e1774052f1bbe2bd23246207aa47c59c6538669ee5d441355783d358c94",
+      "batch_drugs": [
+        "flunisolide",
+        "telmisartan",
+        "futibatinib",
+        "ticagrelor",
+        "cefaclor",
+        "avacopan"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "avacopan",
+      "text": "+PLEC -RRAD +TMSB10 -RTN4 +ACTG1 -NFKB1 +FTH1 -MT2A +HLA-B -RND3 +SOX4 -PRRC2C +CDCP1 -SRSF7 +BCL9L -PPP1R15A +HMGA1 -ALCAM +PHLDA1 -PHF6 +C15ORF39 -SYT9 +RPS15A -DNM1L +ARPC1A -GUCY1A2 +CIB1 -SEMA4A +PYGB -ZNF365 +CEP170B -NKAIN3 +INF2 -ATF4 +LSR -ZNF12 +MDH2 -TMEM231 +DPH2 -SPRED3",
+      "ended": false,
+      "seed": 172007,
+      "prompt_sha256": "f1f3dd1f4f395d4417f2fcddc465f97fb579991304b0699099c60dcdbbba6a83",
+      "batch_drugs": [
+        "flunisolide",
+        "telmisartan",
+        "futibatinib",
+        "ticagrelor",
+        "cefaclor",
+        "avacopan"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

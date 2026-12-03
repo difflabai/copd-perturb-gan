@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp3",
+    "stage": "screen",
+    "batch": 21,
+    "prompts_sha256": "66e63a9963e0a62016ff2c6f0357b0c03284824e3957aee7d8b386836cc594da"
+  },
+  "predictions": [
+    {
+      "drug": "etonogestrel",
+      "text": "+FTH1 -CXCL2 +TMSB10 -ELF3 +FTL -SFTPA2 +CSTB -CYP4B1 +ACTG1 -PON3 +ACTB -SEMA4A +IFI27 -TMEM231 +SOX4 -KLRC4-KLRK1 +HLA-A -BHLHE41 +HLA-B -PHF6 +PKM -DYRK3 +KDELR1 -NKAIN3 +GPX4 -MMD +SEC61G -SYT9 +IFITM3 -TRIM54 +IFITM1 -TMEM231 +CIB1 -CCNT1 +PHLDA1 -DHRS7B +CTSD -RYBP +HMGA1 -ZNF12",
+      "ended": false,
+      "seed": 172021,
+      "prompt_sha256": "9328eaebe8c890438cd533f170c8109c8f971fe85703521300997dfcfda99506",
+      "batch_drugs": [
+        "etonogestrel",
+        "dexamethasone",
+        "lidocaine",
+        "felbamate",
+        "omeprazole magnesium",
+        "simvastatin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "dexamethasone",
+      "text": "+TMSB10 -SFTPA2 +FTH1 -SFTPA1 +PLEC -CYP4B1 +COL6A1 -MT2A +CGN -NFKBIZ +IGDCC4 -MT-ND5 +KRT18 -LIF +FLNA -PPP1R15A +FN1 -FOSB +IGDCC4 -MS4A4A +ACTG1 -ATF4 +RASA4 -MMD +PRR36 -RND3 +EPS8L1 -DYRK3 +TCIRG1 -AIM2 +RPS15A -DHRS7B +POGLUT1 -SEMA4A +MARCKSL1 -DOCK3 +ISYNA1 -NKAIN3 +SLC4A2 -PON3",
+      "ended": false,
+      "seed": 172021,
+      "prompt_sha256": "03927eaa00f352529b056787dfe4f270ba5b4f9ce71cea54f9ae78c69de8dabf",
+      "batch_drugs": [
+        "etonogestrel",
+        "dexamethasone",
+        "lidocaine",
+        "felbamate",
+        "omeprazole magnesium",
+        "simvastatin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "lidocaine",
+      "text": "+TMSB10 -SFTPA2 +PLEC -MT2A +HLA-B -MT-ND5 +PKM -ATF4 +JADE2 -MT-CO3 +CSNK1D -ARHGAP20 +RPS15A -ALCAM +DHCR24 -DYRK3 +HSPA8 -TMEM231 +DRAP1 -SEMA4A +MED15 -MORN2 +RNF187 -MT-ND1 +ISYNA1 -UNC13A +RPL36A -KLRK1 +RPL18A -ZNF576 +CTDSP2 -AIM2 +EEF1A1 -MTMR2 +SLC4A2 -GUCY1A2 +PRR36 -LINS1 +NKAIN1 -MMD",
+      "ended": false,
+      "seed": 172021,
+      "prompt_sha256": "ed74dc7a58add81ce849d201714e0ce6dcb27dfbfb615234a3720d5d90eb3865",
+      "batch_drugs": [
+        "etonogestrel",
+        "dexamethasone",
+        "lidocaine",
+        "felbamate",
+        "omeprazole magnesium",
+        "simvastatin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "felbamate",
+      "text": "+TMSB10 -MT-CYB +PLEC -MT-ND5 +FTH1 -TFPI +VEGFA -MT-ND1 +CLIP2 -ETNK1 +SOX4 -MTMR2 +CTSD -MT2A +SBF2 -SENP3 +KDELR1 -DHRS7B +PFKFB4 -SEMA4A +HPCAL4 -MMD +RPS25 -NKAIN3 +GPI -ARHGAP20 +ITPA -ZNF576 +CIB1 -ZNF704 +PKM -TMEM231 +RPS15A -KLRC4-KLRK1 +PPP1CA -UNC13A +DVL3 -MED12L +ISYNA1 -TMEM231",
+      "ended": false,
+      "seed": 172021,
+      "prompt_sha256": "da963e723a3ef204626419b355c6f435db05ff28ef53072b51bac3d58e90258f",
+      "batch_drugs": [
+        "etonogestrel",
+        "dexamethasone",
+        "lidocaine",
+        "felbamate",
+        "omeprazole magnesium",
+        "simvastatin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "omeprazole magnesium",
+      "text": "+TMSB10 -SFTPD +EGR1 -ARHGAP20 +HES1 -MMD +PLEC -CYB5A +HLA-B -SDC4 +PKM -PON3 +FTH1 -MT-ND3 +PSAP -ETNK1 +COL6A2 -MT-ATP6 +COL6A1 -MT-ND5 +SOX4 -MT-ND4L +ALDOA -MT-CO3 +HLA-A -ATF4 +APOA2 -CTTNBP2NL +PGK1 -COQ9 +PHLDA1 -MRPS14 +BZW1 -ANKRD50 +GPI -IL6 +GPX4 -MTMR2 +AHNAK -DHRS7B",
+      "ended": false,
+      "seed": 172021,
+      "prompt_sha256": "58c55f9192811a5a783beed3091571b62daa17dc0624195940a43753558026bf",
+      "batch_drugs": [
+        "etonogestrel",
+        "dexamethasone",
+        "lidocaine",
+        "felbamate",
+        "omeprazole magnesium",
+        "simvastatin"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "simvastatin",
+      "text": "+FN1 -NFKBIZ +TMSB10 -SDC4 +PLEC -MT2A +COL1A1 -MT-ND5 +FTH1 -ALCAM +SLC4A2 -MT-CYB +HLA-B -TFPI +ISYNA1 -SMIM14 +MED15 -ATF4 +PHLDA1 -JUNB +PRRC2A -ARHGAP20 +PFKFB4 -MMD +NCOR2 -SEMA4A +COL6A2 -KRIT1 +TCIRG1 -SURF6 +NKAIN1 -LIF +GPI -DHRS7B +DVL3 -ZNF576 +ZFYVE1 -TMEM116 +BAZ2A -SENP3",
+      "ended": false,
+      "seed": 172021,
+      "prompt_sha256": "c800cf8dbcfd06a37bca6a4100f2d3c7cf7d45321ac4495f8b37f1dde40b2807",
+      "batch_drugs": [
+        "etonogestrel",
+        "dexamethasone",
+        "lidocaine",
+        "felbamate",
+        "omeprazole magnesium",
+        "simvastatin"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}

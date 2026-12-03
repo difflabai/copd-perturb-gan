@@ -1,0 +1,110 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "temperature": 0.7,
+    "donor": "Emp1",
+    "stage": "screen",
+    "batch": 2,
+    "prompts_sha256": "fc11bc0ea4ec1b3f4fbecf264ef1dbf33ee4a15b832365be5562741e8b78c894"
+  },
+  "predictions": [
+    {
+      "drug": "propylthiouracil",
+      "text": "+EGR1 -NPC2 +ACTN4 -FTL +HYOU1 -MT2A +CSNK1D -AREG +PLEC -IFI27 +SLC2A1 -ZNF576 +HPCAL1 -CDKN2AIPNL +GATAD2B -KRIT1 +RNF187 -COMMD2 +CHTOP -TMEM116 +AKIRIN2 -ATF4 +DOT1L -ALCAM +ANKRD11 -CEP44 +STX1A -TMEM233 +NCOR2 -POLD4 +BAZ2A -UBB +EPN1 -H1-2 +GPI -FIGN +NTAQ1 -MTERF1 +RNF187 -RPL36A-HNRNPH2",
+      "ended": false,
+      "seed": 170002,
+      "prompt_sha256": "800aa019ce12e6a55ca138457158b11e128fcee5a381f02abee8ad89f1965920",
+      "batch_drugs": [
+        "propylthiouracil",
+        "efinaconazole",
+        "voriconazole",
+        "bexagliflozin",
+        "tazarotene",
+        "secnidazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "efinaconazole",
+      "text": "+HLA-B -SFTPA2 +TMSB10 -SFTPA1 +FTH1 -MT-CYB +HLA-A -MT-ND5 +PGK1 -MT2A +FN1 -CXCL2 +C15ORF39 -FOSB +HLA-C -PPP1R15A +IL32 -TFPI +PSMF1 -TOP1 +PKM -RGCC +C15ORF48 -SEMA4A +CAMKK2 -BHLHE41 +PLEC -PTP4A1 +DKK3 -SENP3 +LSR -TMEM231 +GPX4 -KLRC4-KLRK1 +PRR36 -KLRK1 +FBRS -DOCK3 +MDH2 -ZNF576",
+      "ended": false,
+      "seed": 170002,
+      "prompt_sha256": "e4809f17726866ce6ca79dcf966a1efaa9be7a71d1120833b23eed388234b9e1",
+      "batch_drugs": [
+        "propylthiouracil",
+        "efinaconazole",
+        "voriconazole",
+        "bexagliflozin",
+        "tazarotene",
+        "secnidazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "voriconazole",
+      "text": "+TMSB10 -SFTPA2 +RCAN3 -SFTPD +HLA-B -MT2A +FN1 -EZR +FTH1 -FOSB +IL32 -MT-ND5 +PLEC -CRIM1 +SOX4 -RND3 +LY6K -AIM2 +IFITM3 -NKAIN3 +KRT18 -ETNK1 +EPS8L2 -MAP4K3 +IL13RA1 -PRRC2C +INF2 -DNAJC1 +IFI6 -ATP6V1D +EEF1A2 -TLE4 +DDR1 -KPNA4 +RFX1 -RTN4 +NKAIN1 -PTP4A1 +CDH3 -ARIH1",
+      "ended": false,
+      "seed": 170002,
+      "prompt_sha256": "0e88b34fbcc4b45b23dca5267898a9c75372fef0833d207322ebe4b5bfe88b58",
+      "batch_drugs": [
+        "propylthiouracil",
+        "efinaconazole",
+        "voriconazole",
+        "bexagliflozin",
+        "tazarotene",
+        "secnidazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "bexagliflozin",
+      "text": "+TMSB10 -CXCL2 +HMGA1 -SEMA4A +PKM -ARHGDIA +KDELR1 -ZNF576 +PGK1 -TRIM54 +BCL9L -MMD +CSNK1D -H1-4 +NKAIN1 -COQ9 +CEP170B -MRM3 +VEZF1 -ZNF346 +VCF2 -ABITRAM +PRR36 -KLRC4-KLRK1 +ZMIZ2 -DYRK3 +HPCAL4 -ARRDC4 +DPH2 -TLCD5 +SPDEF -GTF2F1 +TTLL9 -ARHGAP20 +RASA4 -SPX +GSDMA -TMEM231 +RNF187 -TSEN2",
+      "ended": false,
+      "seed": 170002,
+      "prompt_sha256": "b9231eef096228fc6ad2415949f8ab63efd86f823e985e4611a1d5fe3c1a47d4",
+      "batch_drugs": [
+        "propylthiouracil",
+        "efinaconazole",
+        "voriconazole",
+        "bexagliflozin",
+        "tazarotene",
+        "secnidazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "tazarotene",
+      "text": "+FN1 -ADCK5 +TMSB10 -ZNF576 +FTH1 -ARHGAP20 +HMGA1 -KCTD8 +PXN -ADCK5 +CSTB -BDNF +SNX3 -PYGO2 +COL6A3 -SRSF10 +HLA-B -ARHGDIA +IGF2 -EDC3 +SLC25A6 -TMEM231 +PCBP1 -SEMA4A +RPL17 -PPP1R18 +P4HB -DTX3 +OS9 -PICK1 +HLA-A -UNC13A +PFN1 -MAT2B +INF2 -PCDHGA8 +ZMIZ2 -KLRC4-KLRK1 +COL6A2 -PTER",
+      "ended": false,
+      "seed": 170002,
+      "prompt_sha256": "c3b06373cccd48e2047de07bbc0d589300b80a3647d201111288bf67ec05638a",
+      "batch_drugs": [
+        "propylthiouracil",
+        "efinaconazole",
+        "voriconazole",
+        "bexagliflozin",
+        "tazarotene",
+        "secnidazole"
+      ],
+      "max_tokens": 80
+    },
+    {
+      "drug": "secnidazole",
+      "text": "+TMSB10 -CYP4B1 +PLEC -ARHGAP20 +BHLHE40 -BHLHE41 +ACTG1 -DHRS7B +PLP2 -SEMA4A +PKM -MID1IP1 +ACTB -DYRK3 +SEMA3B -PYGO2 +DNAJC5 -DHRS7B +PXN -MORN2 +ESYT2 -ZNF268 +CLIP2 -KLRC4-KLRK1 +DVL3 -KLRK1 +PGK1 -SURF6 +PRKCZ -TMEM231 +ISYNA1 -ZNF576 +PHLDA1 -UNC13A +CDC42EP1 -PICK1 +SLC4A2 -COMMD2 +CD276 -ZNF816",
+      "ended": false,
+      "seed": 170002,
+      "prompt_sha256": "07f5c8f454c096aab8a841d87428a94832f3a217a21a647e44aa52f46891da22",
+      "batch_drugs": [
+        "propylthiouracil",
+        "efinaconazole",
+        "voriconazole",
+        "bexagliflozin",
+        "tazarotene",
+        "secnidazole"
+      ],
+      "max_tokens": 80
+    }
+  ]
+}
