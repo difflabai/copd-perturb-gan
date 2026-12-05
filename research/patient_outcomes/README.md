@@ -2,6 +2,8 @@
 
 The pooled trial median had lower held-out error than either ParticleGAN setting. A direct randomized comparison found fewer patients experienced an exacerbation with tiotropium than with salmeterol. A four-year trial showed that the treatment decision changes with the outcome chosen. Preventing repeated exacerbations and slowing lung-function decline gave different results.
 
+A separate same-drug replication study examines replication across exacerbation-prevention trials. [Replication results](../trial_replication/README.md)
+
 ## Trial-level validation
 
 The Baker dataset contains 39 publication labels and 94 arms. Four reports compared only active treatments. Donohue 2002 was included in Brusasco 2003 and Casaburi 2000 in Casaburi 2002. We retained the fuller pooled reports as single clusters, recorded the excluded arms, and refit before scoring. The resulting 33 eligible clusters contained 48 placebo-controlled contrasts. All four prespecified treatment classes had support. Twenty-two clusters entered fitting and 11 reserved clusters supplied 14 scored contrasts. Shared controls stay within the same split and bootstrap cluster. Baseline exacerbation risk, follow-up duration, event definitions and background therapy differ between trials. Aggregate records do not identify individual smoking cessation or treatment response. [Baker et al.](https://doi.org/10.1592/phco.29.8.891) · [Pinned source arm counts](https://raw.githubusercontent.com/wviechtb/metadat/143503b13d2310bf323b4f4e75a9bc74c909fc8b/data-raw/dat.baker2009.txt) · [Overlap audit](https://pmc.ncbi.nlm.nih.gov/articles/PMC6544812/) · [Exclusions](excluded.csv)
