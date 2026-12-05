@@ -1,0 +1,3 @@
+# Transport to four additional interventions
+
+Freeze a second check on the cAMP interventions in Figure S4B–C in the same supplementary report. The four named compounds are forskolin, IBMX, dibutyryl cAMP and olodaterol. Apply the original fitted models and reference coefficients to the airway gain observed at the same dose. Compare the predictions with the alveolar gain after freezing them. Retain the 25-point threshold and the matched smoke deficit. Copied smoke controls and the same laboratory limit independence. This check cannot change the primary model or cutoff. An observed activity for olodaterol would warrant comparison with human bronchodilator evidence before inferring any structural benefit.
