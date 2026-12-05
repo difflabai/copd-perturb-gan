@@ -9,3 +9,5 @@ Use a baseline that could plausibly win. Fit preprocessing within training donor
 The COPD ParticleGAN training entry point is `scripts/train.py`. It supplies categorical diagnosis labels to the released EMPF penalty and draws from all eligible training cells with equal donor weight. The [conditioning audit](protocols/conditional.md) and `scripts/conditional_checks.py` document the original integration error and its regression checks.
 
 Follow Mikkel's authenticated Ember/Ada worker instructions and use the current session's private Babel mailbox. Start with the [project report](README.md) and the [frozen study design and amendments](protocols/pilot.md).
+
+Use [RESEARCH.md](RESEARCH.md) for the cross-project treatment report. Follow the [shared research format](research/PROTOCOL.md) when adding candidates or comparing a new ranking rule.

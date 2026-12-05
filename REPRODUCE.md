@@ -88,9 +88,9 @@ The broad run used the same frozen CellGemma checkpoint and NF4 linear layers as
 
 ## Build the public research report
 
-The report is written in Markdown. The published HTML and figure are in `docs/`. From the repository root, run the following with Pandoc installed.
+Build the treatment overview and replay its leaderboard with `python3 -B research/build.py`. The full 355-drug report is written in Markdown. The published HTML and figure are in `docs/`. From the repository root, run the following with Pandoc installed.
 
 ```bash
 cp results/expanded/replication.png docs/replication.png
-pandoc --from=gfm --to=html5 --standalone --metadata lang=en --metadata pagetitle='Screening 355 marketed drugs for smoking-related COPD' --css=report.css docs/REPORT.md -o docs/index.html
+pandoc --from=gfm --to=html5 --standalone --metadata lang=en --metadata pagetitle='Screening 355 marketed drugs for smoking-related COPD' --css=report.css docs/REPORT.md -o docs/screen.html
 ```
