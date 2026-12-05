@@ -51,12 +51,16 @@ def pooled_forecast(model, classes, seed, queries):
     )
 
 
-def fit(arm, seed, replay):
+def fit(arm, seed, replay, external=None):
     if version("particlegan") != FORMULATION["release"]:
         raise ValueError("install the ParticleGAN release pinned by the ALZ reference")
     torch.set_num_threads(1)
     train = pd.read_csv(ROOT / "development.csv")
     inputs = pd.read_csv(ROOT / "reserved_inputs.csv")
+    if external is not None:
+        if not replay:
+            raise ValueError("external compounds use frozen weights")
+        inputs = external
     if set(inputs.columns) != {"compound", "point", "proxy"} or set(
         inputs.compound
     ) & set(train.compound):
@@ -140,6 +144,8 @@ def fit(arm, seed, replay):
             )
         pred = pooled_forecast(model, classes, seed, queries) * scale[1] + center[1]
         meta["predictions"] = dict(zip(inputs.point, pred.tolist(), strict=True))
+        if external is not None:
+            return meta["predictions"]
         if replay:
             if meta["predictions"] != prior["predictions"]:
                 raise ValueError("predictions changed in checkpoint replay")
@@ -149,9 +155,11 @@ def fit(arm, seed, replay):
             )
 
 
-def combine():
+def combine(external=None):
     train = pd.read_csv(ROOT / "development.csv")
     out = pd.read_csv(ROOT / "reserved_inputs.csv")
+    if external is not None:
+        out = external.copy()
     weight = 1 / train.groupby("compound").compound.transform("size")
     mean = np.average(train.proxy, weights=weight)
     std = np.sqrt(np.average((train.proxy - mean) ** 2, weights=weight))
@@ -164,12 +172,18 @@ def combine():
     for arm in FORMULATION["variants"]:
         predictions = []
         for seed in FORMULATION["seeds"]:
-            meta = json.loads((ROOT / "fits" / f"{arm}-{seed}.json").read_text())
-            if set(meta["predictions"]) != set(out.point):
+            if external is None:
+                data = json.loads((ROOT / "fits" / f"{arm}-{seed}.json").read_text())[
+                    "predictions"
+                ]
+            else:
+                data = fit(arm, seed, True, external)
+            if set(data) != set(out.point):
                 raise ValueError("forecast keys differ from reserved inputs")
-            predictions.append(out.point.map(meta["predictions"]).to_numpy())
+            predictions.append(out.point.map(data).to_numpy())
         out[arm] = np.mean(predictions, axis=0)
-    out.to_csv(ROOT / "forecasts.csv", index=False, float_format="%.10g")
+    filename = "forecasts.csv" if external is None else "followup_forecasts.csv"
+    out.to_csv(ROOT / filename, index=False, float_format="%.10g")
 
 
 if __name__ == "__main__":
