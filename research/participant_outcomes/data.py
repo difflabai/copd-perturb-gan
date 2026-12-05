@@ -35,7 +35,7 @@ def participants():
     if df.index.isna().any() or not df.index.is_unique:
         raise ValueError("requires one row per participant")
     hashes = [
-        hashlib.sha256(f"participant-v17-20261205/{int(i)}".encode()).hexdigest()
+        hashlib.sha256(f"participant-v17-20261205/{i}".encode()).hexdigest()
         for i in df.index
     ]
     df = df.assign(key=hashes).sort_values("key").reset_index(drop=True)
