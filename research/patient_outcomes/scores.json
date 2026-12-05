@@ -1,0 +1,89 @@
+{
+  "internal": {
+    "fitting_trials": 22,
+    "reserved_trials": 11,
+    "scored_trials": 11,
+    "scored_arms": 14,
+    "reserved_arms": 14,
+    "unsupported_reserved_conditions": [],
+    "mae_on_common_trials": {
+      "null": 0.49005442137991795,
+      "pooled": 0.3828802099814794,
+      "shrinkage": 0.40095202671278984,
+      "primary": 0.3974717247827716,
+      "challenger": 0.39722756183374874
+    },
+    "direction_on_common_trials": {
+      "null": 0.0,
+      "pooled": 0.8787878787878788,
+      "shrinkage": 0.8787878787878788,
+      "primary": 0.8787878787878788,
+      "challenger": 0.8787878787878788
+    },
+    "empirical_mae_on_all_reserved": {
+      "null": 0.49005442137991795,
+      "pooled": 0.3828802099814794,
+      "shrinkage": 0.40095202671278984
+    },
+    "comparison": {
+      "primary": {
+        "relative_gain_vs_best": -0.038109869407974895,
+        "delta_vs_shrinkage": -0.003480301930018229,
+        "paired_95_percentile_interval": [
+          -0.025610508073827153,
+          0.020025709586695115
+        ],
+        "clears_gate": false
+      },
+      "challenger": {
+        "relative_gain_vs_best": -0.03747216878345139,
+        "delta_vs_shrinkage": -0.00372446487904117,
+        "paired_95_percentile_interval": [
+          -0.026542156085475513,
+          0.020879029680936606
+        ],
+        "clears_gate": false
+      }
+    }
+  },
+  "external": {
+    "trial": "POET-COPD / NCT00563381",
+    "scale": "log risk ratio",
+    "observed": -0.11221276921942906,
+    "predictions": {
+      "null": 0.0,
+      "pooled": 0.0,
+      "shrinkage": -0.10059338787161068,
+      "primary": -0.024082002168695826,
+      "challenger": -0.01587620351179922
+    },
+    "absolute_errors": {
+      "null": 0.11221276921942906,
+      "pooled": 0.11221276921942906,
+      "shrinkage": 0.011619381347818383,
+      "primary": 0.08813076705073324,
+      "challenger": 0.09633656570762984
+    }
+  },
+  "second_external": {
+    "trial": "UPLIFT / NCT00144339",
+    "scale": "log risk ratio",
+    "observed": -0.017029221441382213,
+    "predictions": {
+      "null": 0.0,
+      "pooled": -0.1894412249681788,
+      "shrinkage": -0.2524000021267643,
+      "primary": -0.1672775383566361,
+      "challenger": -0.1634263319976755,
+      "random_effects": -0.2172619682983051
+    },
+    "absolute_errors": {
+      "null": 0.017029221441382213,
+      "pooled": 0.1724120035267966,
+      "shrinkage": 0.23537078068538206,
+      "primary": 0.1502483169152539,
+      "challenger": 0.1463971105562933,
+      "random_effects": 0.20023274685692288
+    }
+  }
+}

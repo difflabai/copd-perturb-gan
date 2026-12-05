@@ -1,0 +1,46 @@
+{
+  "recipe": "unified_v17",
+  "release": "0.16.2",
+  "torch": "2.14.1+cu130",
+  "numpy": "1.26.4",
+  "seed": 251,
+  "epsilon": 0.35,
+  "rho": 6.0,
+  "center": -0.18944122496817883,
+  "scale": 0.5059501416188552,
+  "conditions": [
+    "ICS",
+    "ICS+LABA",
+    "LABA",
+    "LAMA"
+  ],
+  "fit_studies_by_condition": {
+    "ICS": 8,
+    "ICS+LABA": 6,
+    "LABA": 12,
+    "LAMA": 8
+  },
+  "development_sha256": "f18dbfc697887804ad9a8078a5faa3337611a0009a66977b068a13a8889a7739",
+  "initial_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "training_curve": {
+    "300": 0.2923424839545562,
+    "1000": 0.29712342361978106,
+    "3000": 0.29587018972300777
+  },
+  "updates": 3000,
+  "final_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "forecast": {
+    "ICS": -0.12378732662536834,
+    "ICS+LABA": -0.13675140454837026,
+    "LABA": -0.13984866194315454,
+    "LAMA": -0.16922918114461558
+  }
+}

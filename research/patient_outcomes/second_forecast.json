@@ -1,0 +1,38 @@
+{
+  "target": {
+    "trial": "UPLIFT / NCT00144339",
+    "active_condition": "LAMA",
+    "comparator_condition": null,
+    "endpoint": "Tiotropium added to usual respiratory care versus placebo plus usual care. Use the four-year proportion experiencing at least one exacerbation, with the protocol-defined FEV1 slope as a separate endpoint. Prefer crude patient counts if reported."
+  },
+  "development_by_condition": {
+    "ICS": {
+      "studies": 8,
+      "estimate": -0.04031327056296811,
+      "tau_squared": 0.006059377129884729
+    },
+    "ICS+LABA": {
+      "studies": 6,
+      "estimate": -0.09388420819435882,
+      "tau_squared": 0.0
+    },
+    "LABA": {
+      "studies": 12,
+      "estimate": -0.06999556907570069,
+      "tau_squared": 0.005205259039034764
+    },
+    "LAMA": {
+      "studies": 8,
+      "estimate": -0.2172619682983051,
+      "tau_squared": 0.0
+    }
+  },
+  "predictions": {
+    "null": 0.0,
+    "pooled": -0.1894412249681788,
+    "shrinkage": -0.2524000021267643,
+    "primary": -0.1672775383566361,
+    "challenger": -0.1634263319976755,
+    "random_effects": -0.2172619682983051
+  }
+}

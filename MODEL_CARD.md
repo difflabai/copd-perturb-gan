@@ -17,7 +17,7 @@ From a checkout of this release, using Python 3.11 and the pinned dependencies, 
 git clone --branch v0.1.0 --depth 1 https://github.com/difflabai/copd-perturb-gan.git
 cd copd-perturb-gan
 python3.11 -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m pip install -r requirements-reproduce-0.10.0.txt
 .venv/bin/python scripts/sample.py --fold 0 --seed 11 --condition copd --draw-seed 2026 --count 4
 ```
 

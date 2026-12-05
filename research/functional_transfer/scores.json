@@ -1,0 +1,136 @@
+{
+  "held_out_compounds": 5,
+  "held_out_points": 5,
+  "observed_positive_points": 0,
+  "observed_positive_compounds": 0,
+  "best_reference": "ridge",
+  "criterion": {
+    "threshold": 25,
+    "favorable": "higher",
+    "unit": "percentage points of normalized alveolar organoid count"
+  },
+  "methods": {
+    "identity": {
+      "mae": 17.32673268,
+      "points": {
+        "tp": 0,
+        "tn": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      "compounds": {
+        "tp": 0,
+        "tn": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      "compound_rank": {
+        "ACSS2i": 3.0,
+        "CTSCi": 5.0,
+        "GSK": 4.0,
+        "L-alanine": 2.0,
+        "LEPR": 1.0
+      }
+    },
+    "median": {
+      "mae": 12.17821794,
+      "points": {
+        "tp": 0,
+        "tn": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      "compounds": {
+        "tp": 0,
+        "tn": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      "compound_rank": {
+        "ACSS2i": 1.0,
+        "CTSCi": 1.0,
+        "GSK": 1.0,
+        "L-alanine": 1.0,
+        "LEPR": 1.0
+      }
+    },
+    "ridge": {
+      "mae": 11.123089828399998,
+      "points": {
+        "tp": 0,
+        "tn": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      "compounds": {
+        "tp": 0,
+        "tn": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      "compound_rank": {
+        "ACSS2i": 3.0,
+        "CTSCi": 5.0,
+        "GSK": 4.0,
+        "L-alanine": 2.0,
+        "LEPR": 1.0
+      }
+    },
+    "primary": {
+      "mae": 11.8618870364,
+      "points": {
+        "tp": 0,
+        "tn": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      "compounds": {
+        "tp": 0,
+        "tn": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      "compound_rank": {
+        "ACSS2i": 1.0,
+        "CTSCi": 4.0,
+        "GSK": 4.0,
+        "L-alanine": 2.0,
+        "LEPR": 2.0
+      },
+      "difference": 0.7387972080000008,
+      "interval": [
+        -4.978475680799999,
+        6.4560700968
+      ],
+      "passes": false
+    },
+    "challenger": {
+      "mae": 11.8618870364,
+      "points": {
+        "tp": 0,
+        "tn": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      "compounds": {
+        "tp": 0,
+        "tn": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      "compound_rank": {
+        "ACSS2i": 1.0,
+        "CTSCi": 4.0,
+        "GSK": 4.0,
+        "L-alanine": 2.0,
+        "LEPR": 2.0
+      },
+      "difference": 0.7387972080000008,
+      "interval": [
+        -4.978475680799999,
+        6.4560700968
+      ],
+      "passes": false
+    }
+  }
+}
