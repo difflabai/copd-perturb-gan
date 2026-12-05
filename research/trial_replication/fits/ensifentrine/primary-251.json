@@ -1,0 +1,43 @@
+{
+  "drug": "Ensifentrine",
+  "training_programs": [
+    "Benralizumab",
+    "Dupilumab",
+    "Mepolizumab"
+  ],
+  "training_trials": [
+    "GALATHEA",
+    "BOREAS",
+    "METREX"
+  ],
+  "recipe": "unified_v17",
+  "variant": "primary",
+  "seed": 251,
+  "release": "0.16.2",
+  "torch": "2.14.1+cu130",
+  "numpy": "1.26.4",
+  "epsilon": 0.35,
+  "rho": 6.0,
+  "center": 0.247151820284688,
+  "scale": 0.07760248194696305,
+  "anchor": 0.4462871026284195,
+  "anchor_se": 0.2337476356821824,
+  "anchor_file_sha256": "5394e418bbff1dd6da7b58942d8bd2dc4041857405384b5b509be1278d6c2cf0",
+  "initial_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "development_mae": {
+    "300": 0.0007221288928572859,
+    "1000": 0.0008521158566645315,
+    "3000": 0.0008171257179616365
+  },
+  "updates": 3000,
+  "final_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "forecast": 0.2675691230406069
+}

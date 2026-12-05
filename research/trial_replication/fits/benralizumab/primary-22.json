@@ -1,0 +1,43 @@
+{
+  "drug": "Benralizumab",
+  "training_programs": [
+    "Dupilumab",
+    "Ensifentrine",
+    "Mepolizumab"
+  ],
+  "training_trials": [
+    "BOREAS",
+    "ENHANCE-1",
+    "METREX"
+  ],
+  "recipe": "unified_v17",
+  "variant": "primary",
+  "seed": 22,
+  "release": "0.16.2",
+  "torch": "2.14.1+cu130",
+  "numpy": "1.26.4",
+  "epsilon": 0.35,
+  "rho": 6.0,
+  "center": 0.33380432843033003,
+  "scale": 0.10246296835128449,
+  "anchor": 0.1863295781914934,
+  "anchor_se": 0.0946591023956204,
+  "anchor_file_sha256": "5394e418bbff1dd6da7b58942d8bd2dc4041857405384b5b509be1278d6c2cf0",
+  "initial_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "development_mae": {
+    "300": 0.0005737550044340641,
+    "1000": 0.00011772269611224721,
+    "3000": 0.0002063467288198617
+  },
+  "updates": 3000,
+  "final_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "forecast": 0.2291131099427544
+}
