@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Treatment decisions across all six studies
+
+In IMPACT, triple inhaler therapy was associated with about 29 fewer people with a moderate or severe exacerbation and 30 more with pneumonia per 1,000 than the same two bronchodilators over one year. The published combined endpoint favored triple therapy. [Clinical comparisons, model results and reproducible analysis](research/treatment_decisions/README.md)
+
 ### Randomized treatment outcomes
 
 On 11 held-out trial clusters, primary v17 had mean absolute log-risk-ratio error of 0.397, compared with 0.383 for the pooled median. In POET-COPD, 34.4% on tiotropium and 38.5% on salmeterol experienced a moderate or severe exacerbation over one year. [Two external comparisons, harms and replay](research/patient_outcomes/README.md)
