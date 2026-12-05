@@ -21,3 +21,7 @@ Score one absolute prediction error per trial, averaging errors across its eligi
 ## Treatment decision
 
 Use directly randomized contrasts to describe observed benefit, duration, baseline risk where available, harms and population. Prefer a documented direct comparison for a practical product choice. Seek a distinct trial for external calibration and screen for overlapping participants. Prediction failure is grounds to change the ranking method. It leaves the underlying clinical evidence intact. A clinical benefit on one endpoint does not establish repair or an individual treatment response.
+
+## Independent clinical check
+
+POET-COPD (NCT00563381). Forecast tiotropium versus salmeterol as LAMA minus LABA on the log-risk-ratio scale. Compare with the proportions experiencing one or more exacerbations by one year where reported. Report the time-to-first hazard ratio and recurrent-event rate ratio as separate endpoints. Record exacerbation history, device and relevant harms. Verify trial identity against every fitting and test study. For this external forecast reuse the frozen training-only fits, without test-driven refitting. If an intervention has fewer than two fitting trials, mark its conditional forecast unavailable. Retain the empirical estimate and the direct clinical evidence with explicit coverage.
