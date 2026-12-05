@@ -25,3 +25,7 @@ Use directly randomized contrasts to describe observed benefit, duration, baseli
 ## Independent clinical check
 
 POET-COPD (NCT00563381). Forecast tiotropium versus salmeterol as LAMA minus LABA on the log-risk-ratio scale. Compare with the proportions experiencing one or more exacerbations by one year where reported. Report the time-to-first hazard ratio and recurrent-event rate ratio as separate endpoints. Record exacerbation history, device and relevant harms. Verify trial identity against every fitting and test study. For this external forecast reuse the frozen training-only fits, without test-driven refitting. If an intervention has fewer than two fitting trials, mark its conditional forecast unavailable. Retain the empirical estimate and the direct clinical evidence with explicit coverage.
+
+### Publication overlap audit
+
+Before scoring the reserved outcomes, we identified Casaburi 2000 and Donohue 2002 as subset reports included in Casaburi 2002 and Brusasco 2003, respectively. Retain the fuller report as one study cluster and list the earlier arms among the exclusions. Recompute the hash split and refit all four models. The initial fits used publication labels and were discarded before scoring. The pooled studies count as one validation unit each. [Study identity audit](https://pmc.ncbi.nlm.nih.gov/articles/PMC6544812/) · [Brusasco pooled report](https://pubmed.ncbi.nlm.nih.gov/12728159/)
