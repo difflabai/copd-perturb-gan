@@ -1,0 +1,65 @@
+{
+  "panel": [
+    {
+      "name": "sildenafil",
+      "role": "screen candidate",
+      "catalog_rank": "1",
+      "assay_rows": []
+    },
+    {
+      "name": "daptomycin",
+      "role": "screen candidate",
+      "catalog_rank": "6",
+      "assay_rows": []
+    },
+    {
+      "name": "budesonide",
+      "role": "screen candidate",
+      "catalog_rank": "10",
+      "assay_rows": []
+    },
+    {
+      "name": "Olodaterol",
+      "role": "reference",
+      "catalog_rank": null,
+      "assay_rows": [
+        {
+          "table": "followup_scored.csv",
+          "compound": "Olodaterol",
+          "point": "Olodaterol",
+          "proxy": "-20",
+          "target": "-1",
+          "primary": "7.719186206",
+          "ridge": "-1.61211494"
+        }
+      ]
+    }
+  ],
+  "clinical_contrasts": [
+    {
+      "id": "rao_walk",
+      "unit": "metres",
+      "active_minus_control": 190.0
+    },
+    {
+      "id": "euroscop_loss",
+      "unit": "mL lost",
+      "active_minus_control": -40.0
+    },
+    {
+      "id": "ethos_exacerbations",
+      "unit": "events per person-year",
+      "active_minus_control": -0.34
+    },
+    {
+      "id": "ct_density",
+      "unit": "g/L per year",
+      "active_minus_control": 0.69
+    },
+    {
+      "id": "ct_low_density",
+      "unit": "percentage points per year",
+      "active_minus_control": -0.7
+    }
+  ]
+}
