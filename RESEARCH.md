@@ -12,6 +12,10 @@ For repurposing, match the active ingredient and route to an achievable lung exp
 
 On 11 held-out trial clusters, primary v17 had mean absolute log-risk-ratio error of 0.397, compared with 0.383 for the pooled median. In POET-COPD, 34.4% on tiotropium and 38.5% on salmeterol experienced a moderate or severe exacerbation over one year. [Two external comparisons, harms and replay](research/patient_outcomes/README.md)
 
+### Marketed candidates and clinical evidence
+
+The budesonide OTC entry was nasal. In people with prior exacerbations, a lung-delivered budesonide combination reduced moderate or severe exacerbations by 0.34 events per person-year against the same two bronchodilators. Sildenafil results depended on pulmonary hypertension and the functional endpoint. [Candidate identities, comparative outcomes and replay](research/candidate_translation/README.md)
+
 ### Functional measurements in held-out compounds
 
 Ridge regression had lower average error on the five held-out smoke-screen compounds. Four additional cAMP interventions also missed the alveolar rescue threshold. Post-smoke mouse cultures support iloprost as an assay control, while a human COPD trial documented reduced resting oxygenation. [Experiments, treatment comparisons and replay](research/functional_transfer/README.md)

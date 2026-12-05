@@ -1,0 +1,30 @@
+{
+  "catalog": "results/expanded/screen_ranks.csv",
+  "catalog_sha256": "6b3aac4dbf9c387b2a9e45aa0d9fa0fd078bfcace24f42b0fcba7deacb8dc5b9",
+  "name_column": "drug",
+  "rank_column": "rank",
+  "alz_formulation_sha256": "d05242cc708831f50e7d6fca2f3166ab557727e630f03ba25b063b502716a12a",
+  "assay_tables": [
+    "development.csv",
+    "scored_forecasts.csv",
+    "followup_scored.csv"
+  ],
+  "panel": [
+    {
+      "name": "sildenafil",
+      "role": "screen candidate"
+    },
+    {
+      "name": "daptomycin",
+      "role": "screen candidate"
+    },
+    {
+      "name": "budesonide",
+      "role": "screen candidate"
+    },
+    {
+      "name": "Olodaterol",
+      "role": "reference"
+    }
+  ]
+}
