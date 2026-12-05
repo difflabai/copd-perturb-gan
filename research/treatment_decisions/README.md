@@ -15,10 +15,6 @@ An earlier trial of the same drug forecast five confirmation trials more accurat
 
 The model ranked a nasal budesonide listing, while clinical exacerbation trials evaluated lung-delivered combinations. None of the three reviewed catalog candidates had a matched smoke-exposed airway-organoid measurement. For the next retest, use direct epithelial function at a tolerated lung exposure and retain an evidence-based comparator. [Product and route audit](../candidate_translation/README.md) · [Functional forecasts and measured outcomes](../functional_transfer/README.md)
 
-## Oral steroids by eosinophil count during an exacerbation
-
-The blood-eosinophil strategy reduced steroid prescribing in STARR2. ParticleGAN trained on an earlier trial predicted almost no difference in treatment failure for low-eosinophil episodes. [Subgroup forecasts and independent trial outcomes](../subgroup_transfer/README.md)
-
 ## How the comparisons can be checked
 
 Each risk difference is the active-arm event proportion minus the comparator-arm proportion, scaled to 1,000 people. The intervals use Newcombe’s independent-arm score method. They are marginal, unadjusted estimates. The source trials also report covariate-adjusted or time-to-event results. One row counts people with the stated outcome during the trial horizon. [Inputs and primary sources](arms.csv) · [Calculated differences](effects.csv) · [Calculation](effects.py)
