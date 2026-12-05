@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Oral steroids by eosinophil count during an exacerbation
+
+The blood-eosinophil strategy reduced steroid prescribing in STARR2. ParticleGAN trained on an earlier trial predicted almost no difference in treatment failure for low-eosinophil episodes. [External subgroup comparison](research/subgroup_transfer/README.md)
+
 ### Treatment decisions across all six studies
 
 In IMPACT, triple inhaler therapy was associated with about 29 fewer people with a moderate or severe exacerbation and 30 more with pneumonia per 1,000 than the same two bronchodilators over one year. The published combined endpoint favored triple therapy. [Clinical comparisons, model results and reproducible analysis](research/treatment_decisions/README.md)
