@@ -1,6 +1,10 @@
 # Smoking-related COPD and alveolar repair
 
-[Read the public research report](https://difflabai.github.io/copd-perturb-gan/) · [Download the trained models](https://github.com/difflabai/copd-perturb-gan/releases/tag/v0.1.0) · [Model card and quickstart](MODEL_CARD.md)
+**Current decision.** Daptomycin repeated a weak predicted RNA shift. On a 55-drug retrospective check, measured A549 responses found four HCC515 hits in five picks, compared with three for the AT2 model.
+
+[Research overview](RESEARCH.md) · [Candidate leaderboard](RESEARCH.md#candidate-leaderboard) · [Benchmark leaderboard](RESEARCH.md#benchmark-leaderboard) · [Branded report](https://difflabai.github.io/copd-perturb-gan/)
+
+[Read the 355-drug research report](https://difflabai.github.io/copd-perturb-gan/screen.html) · [Download the trained models](https://github.com/difflabai/copd-perturb-gan/releases/tag/v0.1.0) · [Model card and quickstart](MODEL_CARD.md)
 
 **A 355-drug model screen found one reproducible RNA lead, the peptide antibiotic daptomycin.** Its weaker-cohort score fell from +0.014 to +0.003 on repeat. We found no matching measured lung-cell response for it, no OTC candidate passed both runs, and the screen provides no evidence of recovered lung tissue or breathing capacity. [All 355 rankings](results/expanded/screen_ranks.csv) · [Repeat decisions](results/expanded/repeat_decisions.csv)
 

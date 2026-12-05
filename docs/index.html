@@ -1,180 +1,141 @@
-<!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="generator" content="pandoc" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
-  <title>Screening 355 marketed drugs for smoking-related COPD</title>
-  <style>
-    /* Default styles provided by pandoc.
-    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
-    */
-    code{white-space: pre-wrap;}
-    span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: min(4vw, 1.5em);}
-    div.column{flex: auto; overflow-x: auto;}
-    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
-    /* The extra [class] is a hack that increases specificity enough to
-       override a similar rule in reveal.js */
-    ul.task-list[class]{list-style: none;}
-    ul.task-list li input[type="checkbox"] {
-      font-size: inherit;
-      width: 0.8em;
-      margin: 0 0.8em 0.2em -1.6em;
-      vertical-align: middle;
-    }
-    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
-  </style>
-  <link rel="stylesheet" href="report.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smoking-related COPD treatment research · DiffLab</title>
+<link rel="icon" href="brand/favicon-32.png">
+<link rel="stylesheet" href="brand/tokens.css">
+<link rel="stylesheet" href="brand/fonts.css">
+<link rel="stylesheet" href="research.css">
 </head>
 <body>
-<h1 id="screening-355-marketed-drugs-for-smoking-related-copd">Screening
-355 marketed drugs for smoking-related COPD</h1>
-<p>Differential AI Lab · Research report · 3 December 2026</p>
-<p><strong>One peptide antibiotic, daptomycin, produced a small,
-repeatable RNA signal in our model of cells from damaged air sacs. No
-over-the-counter ingredient passed the same checks twice.</strong> Even
-the highest RNA score in the screen was common when we shuffled donor
-diagnoses. The study identifies a prediction that can be tested. It
-gives no evidence that a drug restored lung tissue or improved
-breathing. <a
-href="https://github.com/difflabai/copd-perturb-gan/blob/v0.1.0/results/expanded/screen_ranks.csv">Ranked
-results</a> · <a
-href="https://github.com/difflabai/copd-perturb-gan/releases/tag/v0.1.0">Model
-release</a></p>
-<h2 id="what-the-models-saw">What the models saw</h2>
-<p>We asked whether an existing drug could shift alveolar type II cells,
-which maintain the lining of the air sacs, toward the RNA profile of
-smoking-exposed people without COPD. We selected 249 prescription
-nonpeptides, 63 OTC-listed nonpeptides and 43 peptides or
-peptide-derived drugs from US marketed products. Disease indications and
-prior treatment studies did not determine the ranking. Availability was
-specific to formulation and route. For example, budesonide's OTC listing
-was for a nasal product. <a
-href="https://github.com/difflabai/copd-perturb-gan/blob/v0.1.0/data/expanded_compounds.csv">Drug
-identities and routes</a> · <a
-href="https://github.com/difflabai/copd-perturb-gan/blob/v0.1.0/protocols/expanded.md">Selection
-protocol</a></p>
-<p>Google CellGemma predicted a response to every chemical structure in
-cells from each of three emphysema donors, yielding 1,065 initial
-profiles. We scored the direction of gene-expression change against two
-human COPD comparisons. The first included eight cases and four
-controls, all former smokers. The second included two cases and two
-controls with smoking exposure. Each drug's rank used its weaker score
-across those two cohorts. Every predicted response also went through
-nine diagnosis-conditioned ParticleGAN models and 15 lung-function
-networks. We compared the ParticleGAN results with a simple estimate
-from the measured cells, giving each donor equal weight. <a
-href="https://github.com/difflabai/copd-perturb-gan/blob/v0.1.0/MODEL_CARD.md">Model
-card</a> · <a
-href="https://github.com/difflabai/copd-perturb-gan/blob/v0.1.0/results/expanded/screen_donors.csv">Donor-level
-results</a></p>
-<h2 id="which-signals-survived-a-second-run">Which signals survived a
-second run?</h2>
-<p>Eleven drugs scored positively in both human cohorts. Four also
-passed the donor-consistency, ParticleGAN and measured-cell reference
-checks. We repeated 16 drugs selected under the original protocol and
-added two after seeing the rankings so that all four initial hits
-received a fresh run. Both runs used the same three donors. Positive
-values below indicate that the predicted RNA shift pointed toward the
-smoking controls. Their size has no clinical unit. <a
-href="https://github.com/difflabai/copd-perturb-gan/blob/v0.1.0/results/expanded/repeat_decisions.csv">Prespecified
-repeats</a> · <a
-href="https://github.com/difflabai/copd-perturb-gan/blob/v0.1.0/results/expanded/gate_repeat_decisions.csv">Two
-additional repeats</a></p>
+<a class="skip" href="#research-approach">Skip to research</a>
+<header><div class="wrap mast">
+<a href="https://difflab.ai/" aria-label="DiffLab home"><img class="logo" src="brand/lockup-dark.png" alt="difflab.ai"></a>
+<nav class="programs" aria-label="Research programs"><a href="https://difflabai.github.io/alz-perturb-gan/">Alzheimer’s</a><a href="https://difflabai.github.io/osteoporosis-perturb-gan/">Osteoporosis</a><a href="./" aria-current="page">COPD</a></nav>
+</div></header>
+<main>
+<div class="intro"><div class="wrap hero">
+<div><p class="eyebrow">Research snapshot · 5 December 2026</p><h1>Smoking-related COPD treatment research</h1><p>Can a drug preserve breathing capacity and everyday activity after smoking-related lung injury? Daptomycin repeated a small predicted RNA shift. The immediate decision is whether any candidate can recover function in damaged human alveolar cells.</p>
+</div>
+<div class="count"><strong>355</strong><span>marketed drugs screened</span><a href="#benchmark-leaderboard">View benchmark ↓</a></div>
+</div></div>
+<div class="wrap layout">
+<nav class="contents" aria-label="Report sections"><a href="#research-approach">Research approach</a><a href="#candidate-leaderboard">Candidate leaderboard</a><a href="#benchmark-leaderboard">Benchmark leaderboard</a><a href="#next-experiment">Next experiment</a><a href="#evidence-and-reproduction">Evidence and reproduction</a></nav>
+<article><section id="research-approach" class="level2">
+<h2>Research approach</h2>
+<p>Build a route-specific catalogue of marketed drugs, including prescription, OTC and peptide products. Predict their RNA responses in alveolar type II (AT2) cells from three emphysema donors. Rank against two human comparisons of COPD with smoking-exposed controls, using the weaker of the two scores. Cross-check the leaders against measured drug responses, donor-balanced baselines and functional literature. The 355-drug catalogue contained 43 peptide or peptide-derived drugs. Its 63 OTC entries came from a drug registry, which leaves the dietary supplement market unsurveyed. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/protocols/expanded.md">Frozen screen</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/data/expanded_compounds.csv">Ingredients and routes</a></p>
+<p>For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/PROTOCOL.md">Shared candidate search and ranking protocol</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/protocols/pilot.md">Study design and amendments</a></p>
+</section>
+<section id="candidate-leaderboard" class="level2">
+<h2>Candidate leaderboard</h2>
+<p>Initial ranks use the predicted weaker-cohort cosine across 355 drugs. Positive values indicate a shift toward the smoking-exposed controls. Daptomycin was the only drug to pass the direction checks twice. The second run reused the same three donor prompts. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/results/expanded/screen_ranks.csv">All initial ranks</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/results/expanded/repeat_decisions.csv">Prespecified repeats</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/results/expanded/gate_repeat_decisions.csv">Additional repeats</a></p>
 <table>
 <thead>
 <tr>
+<th>Initial rank</th>
 <th>Candidate</th>
-<th>Initial → repeat, weaker cohort</th>
-<th>What happened</th>
+<th>What determines the next decision</th>
 </tr>
 </thead>
 <tbody>
 <tr>
+<td>1</td>
+<td>Sildenafil</td>
+<td>Weaker-cohort cosine +0.0342 initially and +0.0284 on repeat. The generator check disagreed both times.</td>
+</tr>
+<tr>
+<td>6</td>
 <td>Daptomycin</td>
-<td>+0.0140 → +0.0030</td>
-<td>Passed the RNA and generator checks twice. Neither lung cell line
-had a matched measured response.</td>
+<td>+0.0140 initially and +0.0030 on repeat. This marketed IV lipopeptide has no matched lung-cell perturbation in our panel. Check free alveolar exposure and measured AT2 response first.</td>
 </tr>
 <tr>
-<td>Levocetirizine, oral OTC</td>
-<td>+0.0007 → −0.0218</td>
-<td>The signal changed sign in the primary cohort.</td>
-</tr>
-<tr>
-<td>Nadolol</td>
-<td>+0.0110 → −0.0266</td>
-<td>The primary cohort and ParticleGAN changed direction.</td>
-</tr>
-<tr>
-<td>Difluprednate</td>
-<td>+0.0093 → +0.0054</td>
-<td>Both ParticleGAN and the measured-cell reference changed
-direction.</td>
-</tr>
-<tr>
-<td>Sildenafil, first by RNA rank</td>
-<td>+0.0342 → +0.0284</td>
-<td>ParticleGAN disagreed on both runs.</td>
+<td>10</td>
+<td>Budesonide</td>
+<td>+0.0038 initially and +0.0036 on repeat. Both measured cell lines agreed in direction. The initial empirical check failed and the recorded OTC formulation was nasal.</td>
 </tr>
 </tbody>
 </table>
-<p><img src="replication.png"
-alt="Initial and repeat RNA scores of the leading three compounds in each drug group" /></p>
-<h2 id="how-much-confidence-does-the-screen-warrant">How much confidence
-does the screen warrant?</h2>
-<p>In <strong>618 of 1,350</strong> assignments of shuffled donor
-labels, at least one of the 355 drugs scored as highly as the observed
-winner (familywise p = 0.458). The 16 prespecified repeats preserved
-much of the original ordering (Spearman ρ = 0.91), while agreement with
-measured responses in two lung cancer cell lines was weak (ρ =
-0.12–0.21). Only 67 drugs had matching experiments in either line. In an
-independent check against airway RNA changes in 36 paired participants
-from a randomized trial, the model ranked the drug actually given,
-budesonide, <strong>37th of 355</strong> (95% participant-bootstrap rank
-interval 5–133). <a
-href="https://github.com/difflabai/copd-perturb-gan/blob/v0.1.0/results/expanded/label_permutation.csv">Permutation
-analysis</a> · <a
-href="https://github.com/difflabai/copd-perturb-gan/blob/v0.1.0/results/expanded/calibration.csv">Measured-response
-comparisons</a> · <a
-href="https://github.com/difflabai/copd-perturb-gan/blob/v0.1.0/results/expanded/disarm_identity.json">Randomized
-trial check</a></p>
-<p>The lung-function networks estimated FEV1, the volume a person can
-forcibly exhale in one second. For 318 of 355 drugs, none of the short
-predicted gene lists overlapped the networks' selected features, so
-their sensitivity was exactly zero. Those scores cannot resolve whether
-a drug changes breathing capacity. In ParticleGAN's external validation,
-simply resampling measured cells performed better on every external COPD
-donor. <a
-href="https://github.com/difflabai/copd-perturb-gan/blob/v0.1.0/results/expanded/screen_fev1_folds.csv.gz">Lung-function
-scores</a> · <a
-href="https://github.com/difflabai/copd-perturb-gan/blob/v0.1.0/results/conditional/donor_comparisons.csv">External
-donor comparisons</a></p>
-<h2 id="what-the-peptide-result-means">What the peptide result
-means</h2>
-<p>Daptomycin is an intravenous lipopeptide antibiotic. Lung surfactant
-inhibits its antibacterial activity in vitro, an example of why a
-nominal concentration in a model tells us little about drug activity in
-an air sac. Liraglutide, semaglutide and tirzepatide scored negative in
-their weaker cohort in both runs. Applying CellGemma's
-chemical-structure prompt to large peptides extends beyond its
-small-molecule benchmarks. To assess a repair claim, the next
-observation would be recovery from a measured deficit in human COPD
-alveolar cells at an achievable exposure, compared with matched
-untreated cells. <a
-href="https://pubmed.ncbi.nlm.nih.gov/15898002/">Surfactant
-experiment</a> · <a
-href="https://huggingface.co/google/cellgemma-e4b">Google CellGemma
-model card</a> · <a
-href="https://github.com/difflabai/copd-perturb-gan/blob/v0.1.0/README.md">Full
-research record</a></p>
-<p><a
-href="https://github.com/difflabai/copd-perturb-gan/releases/tag/v0.1.0">Download
-models and checksums</a> · <a
-href="https://github.com/difflabai/copd-perturb-gan/blob/v0.1.0/REPRODUCE.md">Reproduce
-the analysis</a> · <a
-href="https://github.com/difflabai/copd-perturb-gan">GitHub
-repository</a></p>
-</body>
-</html>
+<section id="clinical-references-and-other-candidate-classes" class="level3">
+<h3>Clinical references and other candidate classes</h3>
+<ul>
+<li><strong>Available drugs — roflumilast and metformin.</strong> Roflumilast reduced exacerbations in randomized trials in severe chronic bronchitic COPD with prior exacerbations. Use it for that clinical endpoint. In a separate observational cohort, metformin users had slower CT emphysema progression, with an inconclusive FEV1 difference. Use that result to motivate a preservation hypothesis. Neither study documented recovery of established damage. <a href="https://pubmed.ncbi.nlm.nih.gov/19716960/">Roflumilast trials</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8521702/">Metformin cohort</a></li>
+<li><strong>Custom peptide reference — RTR.</strong> This research peptide antagonizes the matrix fragment PGP. A smoke-exposure study reported reduced inflammation and attenuated emphysema in mice. Human alveolar exposure, tolerability, and recovery after a documented deficit remain unknown. Compare the published material with an inactive control before considering an analogue. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6827070/">Original smoke-exposure study</a></li>
+<li><strong>Supplement and nutrition evidence.</strong> In a 45-person COPD trial involving low weight or involuntary weight loss, a defined nutrition formulation yielded secondary signals on exercise-related fatigue and dyspnea against an isocaloric comparator. The product contained several ingredients. Vitamin D alone gave an exacerbation rate ratio of 0.90 (95% CI 0.67–1.21) in a separate trial among people with low vitamin D. Carry forward the population and the whole formulation for a symptom study. <a href="https://pubmed.ncbi.nlm.nih.gov/28891198/">Nutrition trial</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9348978/">Vitamin D trial</a></li>
+</ul>
+</section>
+</section>
+<section id="benchmark-leaderboard" class="level2">
+<h2>Benchmark leaderboard</h2>
+<p>This retrospective comparison asks which five drugs to pick if the goal is a <strong>measured RNA shift</strong> in the HCC515 lung cancer cell line. Of the 355 drugs, 55 had measurements in both A549 and HCC515. Rank these 55 by either the predicted AT2 response or the measured A549 response, using each drug’s weaker cosine across the two human disease signatures. Break ties by drug name. Score a pick as a hit if <em>both</em> HCC515 cosines are positive. HCC515 values enter the scoring step only. The source outcomes were public before this comparison. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/results/expanded/screen_ranks.csv">Compound-level data</a></p>
+<!-- begin scored round -->
+
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Confirmed hits / slots</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Measured A549 response</td>
+<td style="text-align: right;">4 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Predicted AT2 response</td>
+<td style="text-align: right;">3 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<!-- end scored round -->
+
+<p>In the HCC515 evaluation, 17 of 55 eligible drugs were positive and the two shortlists shared budesonide. One extra hit in five slots is weak evidence for choosing a ranking method. Keep measured perturbations as a comparator on a fresh panel. Daptomycin was ineligible because its measured response was missing. In the broader screen 618 of 1,350 shuffled donor-label assignments yielded a winner at least as strong as the observed one. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/results/expanded/label_permutation.csv">Permutation analysis</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/results/expanded/calibration.csv">Screen calibration</a></p>
+<!-- begin follow-ups -->
+
+<section id="reverse-the-cell-lines" class="level3">
+<h3>Reverse the cell lines</h3>
+<p>Positive A549 RNA cosine against both human disease contrasts. Retrospective sensitivity analysis on the same 55 drugs. Rank by measured HCC515 or predicted AT2 response, then evaluate the first five in A549. Both directions reuse the original measurements. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/results/expanded/screen_ranks.csv">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-05-reverse-line/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Confirmed hits / slots</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Measured HCC515 response</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Predicted AT2 response</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<!-- end follow-ups -->
+
+</section>
+</section>
+<section id="next-experiment" class="level2">
+<h2>Next experiment</h2>
+<p>First check response and active exposure in human COPD-derived epithelium. Iloprost and misoprostol supply literature-based comparators from post-smoke mouse epithelial cultures. For iloprost, include oxygenation and bronchospasm risk in the translational assessment. For daptomycin, establish activity in the alveolar environment before allocating a functional slot. Freeze model and evidence-based lists at equal budget, and evaluate on independent donors with a documented pretreatment deficit. Require recovery of epithelial function relative to vehicle, with viable cells and adequate free exposure. Test lung function, symptoms and activity in people before making a patient-benefit claim. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8942365/">Mouse organoid study</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/23300624/">Iloprost trial</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/15898002/">Daptomycin and surfactant</a></p>
+</section>
+<section id="evidence-and-reproduction" class="level2">
+<h2>Evidence and reproduction</h2>
+<p>Run <code>python3 -B research/build.py --check</code> from the repository root to verify the scored round and report. The JSON includes each selected identity, outcome and input hash. <a href="leaderboard.json">Machine-readable leaderboard</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/round.py">Round adapter</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/PROTOCOL.md#replay-or-open-a-round">How to score the next round</a></p>
+<p><a href="screen.html">Full 355-drug study</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/MODEL_CARD.md">Model card and weights</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/REPRODUCE.md">Reproduce the underlying screens</a></p>
+</section>
+</article>
+</div></main>
+<footer><div class="wrap"><a href="https://github.com/difflabai/copd-perturb-gan">Project repository ↗</a><a href="https://branding.difflab.ai/">DiffLab brand guide ↗</a></div></footer>
+<script>function followStudyBookmark() { if (["how-much-confidence-does-the-screen-warrant", "screening-355-marketed-drugs-for-smoking-related-copd", "what-the-models-saw", "what-the-peptide-result-means", "which-signals-survived-a-second-run"].includes(location.hash.slice(1))) location.replace("screen.html" + location.search + location.hash); } addEventListener('hashchange', followStudyBookmark); followStudyBookmark();</script>
+</body></html>

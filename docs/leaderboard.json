@@ -1,0 +1,157 @@
+{
+  "project": "copd-perturb-gan",
+  "pool": "55 drugs with measured RNA in both lung cell lines",
+  "eligible": 55,
+  "endpoint": "Positive HCC515 RNA cosine against both smoking-exposed cohort contrasts",
+  "evaluation": "Retrospective cross-line RNA comparison on previously published data.",
+  "source": "results/expanded/screen_ranks.csv",
+  "source_sha256": "6b3aac4dbf9c387b2a9e45aa0d9fa0fd078bfcace24f42b0fcba7deacb8dc5b9",
+  "results": [
+    {
+      "method": "Measured A549 response",
+      "hits": 4,
+      "budget": 5,
+      "unresolved": 0,
+      "yield_bounds": [
+        0.8,
+        0.8
+      ],
+      "picks": [
+        {
+          "id": "hydrocortisone",
+          "hit": true
+        },
+        {
+          "id": "vemurafenib",
+          "hit": true
+        },
+        {
+          "id": "megestrol acetate",
+          "hit": false
+        },
+        {
+          "id": "budesonide",
+          "hit": true
+        },
+        {
+          "id": "donepezil hydrochloride",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "method": "Predicted AT2 response",
+      "hits": 3,
+      "budget": 5,
+      "unresolved": 0,
+      "yield_bounds": [
+        0.6,
+        0.6
+      ],
+      "picks": [
+        {
+          "id": "nadolol",
+          "hit": true
+        },
+        {
+          "id": "budesonide",
+          "hit": true
+        },
+        {
+          "id": "clobetasol propionate",
+          "hit": true
+        },
+        {
+          "id": "sertraline hydrochloride",
+          "hit": false
+        },
+        {
+          "id": "fenbendazole",
+          "hit": false
+        }
+      ]
+    }
+  ],
+  "followups": [
+    {
+      "id": "2026-12-05-reverse-line",
+      "status": "Scored",
+      "title": "Reverse the cell lines",
+      "endpoint": "Positive A549 RNA cosine against both human disease contrasts.",
+      "design": "Retrospective sensitivity analysis on the same 55 drugs. Rank by measured HCC515 or predicted AT2 response, then evaluate the first five in A549. Both directions reuse the original measurements.",
+      "source": "results/expanded/screen_ranks.csv",
+      "results": [
+        {
+          "method": "Measured HCC515 response",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "dexamethasone",
+              "hit": true
+            },
+            {
+              "id": "mometasone furoate",
+              "hit": false
+            },
+            {
+              "id": "donepezil hydrochloride",
+              "hit": true
+            },
+            {
+              "id": "perphenazine",
+              "hit": false
+            },
+            {
+              "id": "naltrexone hydrochloride",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Predicted AT2 response",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "nadolol",
+              "hit": false
+            },
+            {
+              "id": "budesonide",
+              "hit": true
+            },
+            {
+              "id": "clobetasol propionate",
+              "hit": false
+            },
+            {
+              "id": "sertraline hydrochloride",
+              "hit": false
+            },
+            {
+              "id": "fenbendazole",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-05-reverse-line/round.json": "fb5c37012cd8e94dd4d06a1c932613430bd610dfc39f67a14ada36534572cac9",
+        "research/rounds/2026-12-05-reverse-line/picks.json": "9b2520298a892b3368fc6f63772736a2031299517368fc44404c2db36a7554ad",
+        "results/expanded/screen_ranks.csv": "6b3aac4dbf9c387b2a9e45aa0d9fa0fd078bfcace24f42b0fcba7deacb8dc5b9",
+        "research/rounds/2026-12-05-reverse-line/outcomes.csv": "453ec5ee660c69afaef3910bb978a2cb21282b5853f1b105ab59fa2988e9de10"
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+# Smoking-related COPD treatment research
+
+Can a drug preserve breathing capacity and everyday activity after smoking-related lung injury? Daptomycin repeated a small predicted RNA shift. The immediate decision is whether any candidate can recover function in damaged human alveolar cells.
+
+## Research approach
+
+Build a route-specific catalogue of marketed drugs, including prescription, OTC and peptide products. Predict their RNA responses in alveolar type II (AT2) cells from three emphysema donors. Rank against two human comparisons of COPD with smoking-exposed controls, using the weaker of the two scores. Cross-check the leaders against measured drug responses, donor-balanced baselines and functional literature. The 355-drug catalogue contained 43 peptide or peptide-derived drugs. Its 63 OTC entries came from a drug registry, which leaves the dietary supplement market unsurveyed. [Frozen screen](protocols/expanded.md) · [Ingredients and routes](data/expanded_compounds.csv)
+
+For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
+
+## Candidate leaderboard
+
+Initial ranks use the predicted weaker-cohort cosine across 355 drugs. Positive values indicate a shift toward the smoking-exposed controls. Daptomycin was the only drug to pass the direction checks twice. The second run reused the same three donor prompts. [All initial ranks](results/expanded/screen_ranks.csv) · [Prespecified repeats](results/expanded/repeat_decisions.csv) · [Additional repeats](results/expanded/gate_repeat_decisions.csv)
+
+| Initial rank | Candidate | What determines the next decision |
+| --- | --- | --- |
+| 1 | Sildenafil | Weaker-cohort cosine +0.0342 initially and +0.0284 on repeat. The generator check disagreed both times. |
+| 6 | Daptomycin | +0.0140 initially and +0.0030 on repeat. This marketed IV lipopeptide has no matched lung-cell perturbation in our panel. Check free alveolar exposure and measured AT2 response first. |
+| 10 | Budesonide | +0.0038 initially and +0.0036 on repeat. Both measured cell lines agreed in direction. The initial empirical check failed and the recorded OTC formulation was nasal. |
+
+### Clinical references and other candidate classes
+
+- **Available drugs — roflumilast and metformin.** Roflumilast reduced exacerbations in randomized trials in severe chronic bronchitic COPD with prior exacerbations. Use it for that clinical endpoint. In a separate observational cohort, metformin users had slower CT emphysema progression, with an inconclusive FEV1 difference. Use that result to motivate a preservation hypothesis. Neither study documented recovery of established damage. [Roflumilast trials](https://pubmed.ncbi.nlm.nih.gov/19716960/) · [Metformin cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC8521702/)
+- **Custom peptide reference — RTR.** This research peptide antagonizes the matrix fragment PGP. A smoke-exposure study reported reduced inflammation and attenuated emphysema in mice. Human alveolar exposure, tolerability, and recovery after a documented deficit remain unknown. Compare the published material with an inactive control before considering an analogue. [Original smoke-exposure study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6827070/)
+- **Supplement and nutrition evidence.** In a 45-person COPD trial involving low weight or involuntary weight loss, a defined nutrition formulation yielded secondary signals on exercise-related fatigue and dyspnea against an isocaloric comparator. The product contained several ingredients. Vitamin D alone gave an exacerbation rate ratio of 0.90 (95% CI 0.67–1.21) in a separate trial among people with low vitamin D. Carry forward the population and the whole formulation for a symptom study. [Nutrition trial](https://pubmed.ncbi.nlm.nih.gov/28891198/) · [Vitamin D trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC9348978/)
+
+## Benchmark leaderboard
+
+This retrospective comparison asks which five drugs to pick if the goal is a **measured RNA shift** in the HCC515 lung cancer cell line. Of the 355 drugs, 55 had measurements in both A549 and HCC515. Rank these 55 by either the predicted AT2 response or the measured A549 response, using each drug’s weaker cosine across the two human disease signatures. Break ties by drug name. Score a pick as a hit if *both* HCC515 cosines are positive. HCC515 values enter the scoring step only. The source outcomes were public before this comparison. [Compound-level data](results/expanded/screen_ranks.csv)
+
+<!-- begin scored round -->
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Measured A549 response | 4 / 5 | 0 |
+| Predicted AT2 response | 3 / 5 | 0 |
+
+<!-- end scored round -->
+
+In the HCC515 evaluation, 17 of 55 eligible drugs were positive and the two shortlists shared budesonide. One extra hit in five slots is weak evidence for choosing a ranking method. Keep measured perturbations as a comparator on a fresh panel. Daptomycin was ineligible because its measured response was missing. In the broader screen 618 of 1,350 shuffled donor-label assignments yielded a winner at least as strong as the observed one. [Permutation analysis](results/expanded/label_permutation.csv) · [Screen calibration](results/expanded/calibration.csv)
+
+<!-- begin follow-ups -->
+
+### Reverse the cell lines
+
+Positive A549 RNA cosine against both human disease contrasts. Retrospective sensitivity analysis on the same 55 drugs. Rank by measured HCC515 or predicted AT2 response, then evaluate the first five in A549. Both directions reuse the original measurements. [Source](results/expanded/screen_ranks.csv) · [Registered lists](research/rounds/2026-12-05-reverse-line/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Measured HCC515 response | 2 / 5 | 0 |
+| Predicted AT2 response | 1 / 5 | 0 |
+
+<!-- end follow-ups -->
+
+## Next experiment
+
+First check response and active exposure in human COPD-derived epithelium. Iloprost and misoprostol supply literature-based comparators from post-smoke mouse epithelial cultures. For iloprost, include oxygenation and bronchospasm risk in the translational assessment. For daptomycin, establish activity in the alveolar environment before allocating a functional slot. Freeze model and evidence-based lists at equal budget, and evaluate on independent donors with a documented pretreatment deficit. Require recovery of epithelial function relative to vehicle, with viable cells and adequate free exposure. Test lung function, symptoms and activity in people before making a patient-benefit claim. [Mouse organoid study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8942365/) · [Iloprost trial](https://pubmed.ncbi.nlm.nih.gov/23300624/) · [Daptomycin and surfactant](https://pubmed.ncbi.nlm.nih.gov/15898002/)
+
+## Evidence and reproduction
+
+Run `python3 -B research/build.py --check` from the repository root to verify the scored round and report. The JSON includes each selected identity, outcome and input hash. [Machine-readable leaderboard](docs/leaderboard.json) · [Round adapter](research/round.py) · [How to score the next round](research/PROTOCOL.md#replay-or-open-a-round)
+
+[Full 355-drug study](docs/screen.html) · [Model card and weights](MODEL_CARD.md) · [Reproduce the underlying screens](REPRODUCE.md)

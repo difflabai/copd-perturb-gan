@@ -1,6 +1,6 @@
 # Screening 355 marketed drugs for smoking-related COPD
 
-Differential AI Lab · Research report · 3 December 2026
+Differential AI Lab · Research report · 3 December 2026 · [Treatment research](index.html)
 
 **One peptide antibiotic, daptomycin, produced a small, repeatable RNA signal in our model of cells from damaged air sacs. No over-the-counter ingredient passed the same checks twice.** Even the highest RNA score in the screen was common when we shuffled donor diagnoses. The study identifies a prediction that can be tested. It gives no evidence that a drug restored lung tissue or improved breathing. [Ranked results](https://github.com/difflabai/copd-perturb-gan/blob/v0.1.0/results/expanded/screen_ranks.csv) · [Model release](https://github.com/difflabai/copd-perturb-gan/releases/tag/v0.1.0)
 
