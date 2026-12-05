@@ -10,10 +10,9 @@ from dataclasses import asdict, dataclass
 
 import numpy as np
 import torch
-from torch import nn
-
 from particlegan import GANTrainer, get_recipe
 from particlegan.init import deterministic_orthogonal_
+from torch import nn
 
 HIDDEN = 96
 Z_DIM = 16

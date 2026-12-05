@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Randomized treatment outcomes
+
+On 11 held-out trial clusters, primary v17 had mean absolute log-risk-ratio error of 0.397, compared with 0.383 for the pooled median. In POET-COPD, 34.4% on tiotropium and 38.5% on salmeterol experienced a moderate or severe exacerbation over one year. [Two external comparisons, harms and replay](research/patient_outcomes/README.md)
+
 ## Candidate leaderboard
 
 Initial ranks use the predicted weaker-cohort cosine across 355 drugs. Positive values indicate a shift toward the smoking-exposed controls. Daptomycin was the only drug to pass the direction checks twice. The second run reused the same three donor prompts. [All initial ranks](results/expanded/screen_ranks.csv) · [Prespecified repeats](results/expanded/repeat_decisions.csv) · [Additional repeats](results/expanded/gate_repeat_decisions.csv)

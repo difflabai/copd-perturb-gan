@@ -11,3 +11,5 @@ The COPD ParticleGAN training entry point is `scripts/train.py`. It supplies cat
 Follow Mikkel's authenticated Ember/Ada worker instructions and use the current session's private Babel mailbox. Start with the [project report](README.md) and the [frozen study design and amendments](protocols/pilot.md).
 
 Use [RESEARCH.md](RESEARCH.md) for the cross-project treatment report. Follow the [shared research format](research/PROTOCOL.md) when adding candidates or comparing a new ranking rule.
+
+For new patient-outcome attempts, use `research/patient_outcomes/reproduce.py` and its [pinned ALZ Unified v17 configuration](research/patient_outcomes/formulation.json). The [clinical report](research/patient_outcomes/README.md) documents the fitting, scoring and replay paths.

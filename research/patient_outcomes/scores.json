@@ -64,5 +64,26 @@
       "primary": 0.08813076705073324,
       "challenger": 0.09633656570762984
     }
+  },
+  "second_external": {
+    "trial": "UPLIFT / NCT00144339",
+    "scale": "log risk ratio",
+    "observed": -0.017029221441382213,
+    "predictions": {
+      "null": 0.0,
+      "pooled": -0.1894412249681788,
+      "shrinkage": -0.2524000021267643,
+      "primary": -0.1672775383566361,
+      "challenger": -0.1634263319976755,
+      "random_effects": -0.2172619682983051
+    },
+    "absolute_errors": {
+      "null": 0.017029221441382213,
+      "pooled": 0.1724120035267966,
+      "shrinkage": 0.23537078068538206,
+      "primary": 0.1502483169152539,
+      "challenger": 0.1463971105562933,
+      "random_effects": 0.20023274685692288
+    }
   }
 }
