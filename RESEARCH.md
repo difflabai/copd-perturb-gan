@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Does diaphragmatic stimulation add a measurable daily-activity benefit in COPD?
+
+In a 24-person COPD workbook, active diaphragmatic stimulation added to myofascial release improved the daily-activity limitation score by 3.0 points more than sham after baseline adjustment (95% CI 1.7–4.4). All 12 participants in each arm improved by at least three points. The difference concerns the size of improvement. [Participant outcomes and forecast comparison](research/baseline_prognosis/README.md)
+
 ### Did adding doxycycline help outpatients through a COPD exacerbation?
 
 Among outpatients treated with oral steroids, 24 of 150 assigned doxycycline and 40 of 151 assigned placebo met a secondary definition of treatment failure by day 21. That is 10.5 fewer per 100 (95% CI 1.2–19.6). The primary trial outcome showed no extension of the time to the next exacerbation. [Randomized outcomes and model comparison](research/program_transfer/README.md)

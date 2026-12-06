@@ -1,5 +1,7 @@
 # Smoking-related COPD and alveolar repair
 
+[Does diaphragmatic stimulation add a measurable daily-activity benefit in COPD?](research/baseline_prognosis/README.md)
+
 [Did adding doxycycline help outpatients through a COPD exacerbation?](research/program_transfer/README.md)
 
 [Can an earlier COPD trial establish that withdrawing inhaled steroids preserves lung function?](research/withdrawal_margins/README.md)
