@@ -12,6 +12,8 @@ A pooled analysis of the same 1,874 participants found fewer emergency-departmen
 
 In NOTUS, dupilumab recipients had about 49 fewer moderate or severe attacks per 100 patient-years among participants with baseline FeNO ≥20 ppb and 5.5 fewer in the remainder. These crude rate differences include recurrent attacks. Transferring the corresponding BOREAS subgroup rate ratio gave smaller errors in both groups than using its overall rate ratio. [Event counts, follow-up and model comparison](subgroups/README.md)
 
+A Chinese matched cohort observed a lower dupilumab attack rate than the whole-trial forecast or either trial’s FeNO-based range. Its interval included all four forecasts and it lacked subgroup outcomes to validate a cutoff. [External clinical comparison](external/README.md)
+
 ## What fits in two review slots
 
 The table counts programs with at least one separate trial whose lower 95% benefit limit cleared zero. Each drug counts once. Each column selects two of four drugs using only the anchor data. Expected counts average ties uniformly. A program with several trials has more opportunities to qualify. [Trial-by-trial counts and all-trials criterion](programs.csv)
