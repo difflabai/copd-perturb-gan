@@ -1,5 +1,7 @@
 # Smoking-related COPD and alveolar repair
 
+[Can a first hallway walk rule out low oxygen saturation on the second?](research/followup_screen/README.md)
+
 [Does early noninvasive ventilation reduce deaths during an acute COPD admission?](research/baseline_risk_transfer/README.md)
 
 [Does inspiratory muscle training add walking benefit to COPD rehabilitation?](research/prognostic_adjustment/README.md)

@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Can a first hallway walk rule out low oxygen saturation on the second?
+
+Of 37 people with COPD whose oxygen saturation was above 88% after their first hallway walk, eight finished the second at or below 88%. All 61 had resting saturation above 88% before their first walk. Resting saturation alone would have missed all 31 low second-walk readings. [Screening results and treatment evidence](research/followup_screen/README.md)
+
 ### Does early noninvasive ventilation reduce deaths during an acute COPD admission?
 
 During an acute COPD admission with respiratory acidosis, hospital mortality was 12/118 with noninvasive ventilation plus usual treatment and 24/118 with usual treatment alone in the ward trial. That is 10.2 fewer deaths per 100 (unadjusted 95% CI 0.9 to 19.4). [Trial evidence and forecast comparison](research/baseline_risk_transfer/README.md)
