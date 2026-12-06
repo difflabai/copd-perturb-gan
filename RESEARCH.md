@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Can a bronchodilator’s spirometry result predict how patients feel?
+
+Both ensifentrine trials improved trough FEV1. ParticleGAN predicted the same 2.58-point SGRQ advantage for both. The trials measured 2.3 and 0.5 points. Using two directly reported source contrasts changed the projections to 1.72 and 1.72. Replication of the spirometry result left the magnitude of quality-of-life benefit uncertain. [Held-out trial evidence](research/clinical_surrogates/README.md)
+
 ### How much does cessation medication increase sustained quitting in COPD?
 
 In smokers with mild to moderate COPD, 12 weeks of varenicline plus counseling produced about 130 extra sustained quitters per 1,000 treated through week 52. The mean from three earlier cessation trials forecast 114 and ParticleGAN forecast 86. The one-year spirometry data showed little separation between arms. [Trial counts and model comparisons](research/prevention_offers/README.md)

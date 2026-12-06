@@ -18,6 +18,22 @@ STUDIES = {
         [["reproduce.py"]],
         ["forecasts.csv", "reserved_predictions.csv", "scores.json"],
     ),
+    "clinical_surrogates": (
+        [["study.py", "freeze"], ["score.py"], ["sensitivity.py", "replay"]],
+        [
+            "development.csv",
+            "source_validation.csv",
+            "frozen.csv",
+            "scored.csv",
+            "comparison.csv",
+            "reported_contrasts/development.csv",
+            "reported_contrasts/reserved_inputs.csv",
+            "reported_contrasts/source_validation.csv",
+            "reported_contrasts/frozen.csv",
+            "reported_contrasts/scored.csv",
+            "reported_contrasts/comparison.csv",
+        ],
+    ),
     "prevention_offers": (
         [["forecast.py", "freeze"], ["score.py"]],
         ["development.csv", "frozen.csv", "clinical.csv", "comparison.csv"],
