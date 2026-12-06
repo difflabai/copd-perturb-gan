@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### How reproducible is the absolute exacerbation benefit of nebulized ensifentrine?
+
+Across two 24-week trials, about five to six fewer people per 100 experienced a moderate or severe COPD exacerbation on nebulized ensifentrine than on placebo. Both estimates came from symptomatic patients receiving at most one long-acting bronchodilator. [Randomized outcomes and rare-event forecasts](research/event_enrichment/README.md)
+
 ### How much did adding formoterol to aclidinium ease breathlessness?
 
 At 24 weeks, the aclidinium–formoterol inhaler improved mean breathlessness scores by 0.40 and 0.46 points over aclidinium alone in two randomized trials. The pooled odds of achieving a one-point improvement remained uncertain against either single drug. [Randomized outcomes and held-out forecasts](research/calibrated_combination/README.md)
