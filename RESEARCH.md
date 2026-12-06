@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Can background pneumothorax rates guide endobronchial valve decisions?
+
+In homogeneous emphysema, valves improved average six-month walking and quality of life. Aggregate data permit both fewer and more responders without early pneumothorax. In the matched heterogeneous-emphysema trial, local odds calibration worsened the primary point forecast. [Local control risks and clinical outcomes](research/local_risk/README.md)
+
 ### What is the early pneumothorax risk after endobronchial valves?
 
 LIBERATE recorded 297 additional early pneumothoraces per 1,000 valve recipients versus standard care. At one year the mean walking-distance advantage was 39 m. The study compares the early harm with an independent randomized trial. [Independent trials and forecasts](research/arm_transport/README.md)
