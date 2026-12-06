@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Did respiratory quality of life and daily symptoms improve in the same people?
+
+Three of 24 chlorhexidine recipients and one of 20 placebo recipients met both quality-of-life and symptom-diary thresholds at eight weeks. The documented difference was +7.5 percentage points (95% CI −12.8 to +26.5). [Linked outcomes and held-out model results](research/paired_response/README.md)
+
 ### At which doses do COPD RNA signals coexist with loss of lung-cell abundance?
 
 Dasatinib and selumetinib halved A549 abundance at both 2.5 and 10 µM. Quercetin alone improved barrier resistance in cultures from six COPD donors at 1 µM. Prioritize quercetin as the single-agent comparison when testing whether dasatinib adds a functional benefit. [Study and reproduction](research/dose_window/README.md)
