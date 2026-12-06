@@ -2,6 +2,8 @@
 
 In the Danish CORTICO-COP trial, eosinophil-guided treatment reduced **median systemic steroid exposure from five days to two**. At 30 days, treatment failure occurred in 42/159 guided patients (26.4%) and 41/159 controls (25.8%). The trial reported a difference of +0.6 percentage points (95% CI −9.0 to +10.3). Nine guided patients and six controls died by day 30. Steroid sparing was measurable, while the failure and mortality estimates leave uncertainty about harm. [CORTICO-COP primary report](https://pubmed.ncbi.nlm.nih.gov/31122894/)
 
+Glycemic control offers one reason steroid exposure matters. Among the 39 participants with pre-existing diabetes, HbA1c rose between baseline and day 30 in 2/24 guided patients and 10/15 controls. This small secondary comparison counted any increase in HbA1c. New diabetes was recorded in six people in each arm among the other 279 participants. Changes in FEV₁, COPD Assessment Test scores and dyspnea showed no between-arm difference at the measured visits. [CORTICO-COP, Table 2 and Figure 4](https://coptrin.dk/wp-content/uploads/2020/01/Eosinophil_guided_COPDexa_Sivapalan_et_al_LancetRespMed2019.pdf)
+
 Even the most unfavorable mixture of the earlier outpatient low- and high-eosinophil groups predicted much lower failure rates than the hospital observed. The table gives the range across every possible common mixture of those two groups. The last column compares active minus comparator within the same mixture. These ranges vary composition only and omit sampling uncertainty. [Full results with both settings and STARR2](case_mix.csv)
 
 | Forecast | Guided 30-day failure risk | Routine 30-day failure risk | Difference in percentage points |
