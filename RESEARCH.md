@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### What is the early pneumothorax risk after endobronchial valves?
+
+LIBERATE recorded 297 additional early pneumothoraces per 1,000 valve recipients versus standard care. At one year the mean walking-distance advantage was 39 m. The study compares the early harm with an independent randomized trial. [Independent trials and forecasts](research/arm_transport/README.md)
+
 ### Who gains quality of life after lung-volume-reduction surgery?
 
 In NETT, surgery produced 378 more quality-of-life responders per 1,000 in the upper-lobe, low-exercise group. In non-upper-lobe, low-exercise patients, quality of life also improved, while 90-day mortality increased. [Randomized treatment decisions](research/clinical_decision_transfer/README.md)
