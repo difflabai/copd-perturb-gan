@@ -1,0 +1,15 @@
+panel,rule,people,skipped,true_positive,false_positive,true_negative,false_negative,unknown_skipped,unknown_flagged,sensitivity_lower95,npv_lower95,worst_sensitivity_lower95,worst_npv_lower95,additional_detected_events,additional_correct_skips,qualifies
+full cohort,Overground post-walk <= 86% on both tests,61,42,18,1,37,5,0,0,0.5961011251,0.7658434829,0.5961011251,0.7658434829,80,61,False
+held out,Overground post-walk <= 86% on both tests,30,18,12,0,17,1,0,0,0.6836602352,0.7623390849,0.6836602352,0.7623390849,33,28,False
+full cohort,Overground post-walk <= 88% on both tests,61,37,23,1,29,8,0,0,0.5823396663,0.6435691559,0.5823396663,0.6435691559,111,105,False
+held out,Overground post-walk <= 88% on both tests,30,17,13,0,13,4,0,0,0.5394506401,0.5394506401,0.5394506401,0.5394506401,72,72,False
+full cohort,Overground post-walk <= 90% on both tests,61,28,31,2,24,4,0,0,0.7572779318,0.7023093581,0.7572779318,0.7023093581,54,61,False
+held out,Overground post-walk <= 90% on both tests,30,13,16,1,11,2,0,0,0.6897372603,0.5899013952,0.6897372603,0.5899013952,43,48,False
+full cohort,GRAIL post-walk <= 86% on both tests,61,59,2,0,54,5,0,0,0.05337550047,0.8300374445,0.05337550047,0.8300374445,96,44,False
+held out,GRAIL post-walk <= 86% on both tests,30,28,2,0,23,5,0,0,0.05337550047,0.6605980286,0.05337550047,0.6605980286,96,75,False
+full cohort,GRAIL post-walk <= 88% on both tests,61,54,5,2,50,4,0,0,0.2513676274,0.8384554234,0.2513676274,0.8384554234,80,35,False
+held out,GRAIL post-walk <= 88% on both tests,30,26,4,0,22,4,0,0,0.19290295,0.6817582107,0.19290295,0.6817582107,81,63,False
+full cohort,GRAIL post-walk <= 90% on both tests,61,49,9,3,45,4,0,0,0.4273806606,0.822852118,0.4273806606,0.822852118,76,40,False
+held out,GRAIL post-walk <= 90% on both tests,30,22,7,1,19,3,0,0,0.3933757839,0.684087192,0.3933757839,0.684087192,66,54,False
+full cohort,Resting <= 88% vs second hallway post-walk <= 88%,61,61,0,0,30,31,0,0,0,0.3804981553,0,0.3804981553,382,352,False
+held out,Resting <= 88% vs second hallway post-walk <= 88%,30,30,0,0,13,17,0,0,0,0.2786695738,0,0.2786695738,234,221,False
