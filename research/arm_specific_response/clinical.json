@@ -1,0 +1,138 @@
+{
+  "arms": {
+    "active": {
+      "total": 24,
+      "documented": 9,
+      "measured_failure": 10,
+      "unknown": 5
+    },
+    "placebo": {
+      "total": 20,
+      "documented": 5,
+      "measured_failure": 15,
+      "unknown": 0
+    }
+  },
+  "contrasts_vs_control": {
+    "active": {
+      "missing_response_tipping_points": [
+        {
+          "additional_treated_responses": 0,
+          "minimum_additional_control_responses_to_match": null
+        },
+        {
+          "additional_treated_responses": 1,
+          "minimum_additional_control_responses_to_match": null
+        },
+        {
+          "additional_treated_responses": 2,
+          "minimum_additional_control_responses_to_match": null
+        },
+        {
+          "additional_treated_responses": 3,
+          "minimum_additional_control_responses_to_match": null
+        },
+        {
+          "additional_treated_responses": 4,
+          "minimum_additional_control_responses_to_match": null
+        },
+        {
+          "additional_treated_responses": 5,
+          "minimum_additional_control_responses_to_match": null
+        }
+      ],
+      "documented_difference_and_95ci": [
+        0.125,
+        -0.14800494634090705,
+        0.3663436309290577
+      ],
+      "two_sided_fisher_p_documented": 0.5186251243100821,
+      "sample_missingness_bounds": [
+        0.125,
+        0.33333333333333337
+      ]
+    }
+  },
+  "components": {
+    "active": {
+      "benefit": {
+        "yes": 10,
+        "no": 10,
+        "unknown": 4
+      },
+      "second": {
+        "yes": 16,
+        "no": 2,
+        "unknown": 6
+      },
+      "second_among_benefit": {
+        "yes": 9,
+        "no": 0,
+        "unknown": 1
+      }
+    },
+    "placebo": {
+      "benefit": {
+        "yes": 5,
+        "no": 15,
+        "unknown": 0
+      },
+      "second": {
+        "yes": 17,
+        "no": 2,
+        "unknown": 1
+      },
+      "second_among_benefit": {
+        "yes": 5,
+        "no": 0,
+        "unknown": 0
+      }
+    }
+  },
+  "week8_items": {
+    "active": {
+      "adverse_irritation_2": {
+        "reported": 0,
+        "assessed": 18
+      },
+      "adverse_allergic_2": {
+        "reported": 0,
+        "assessed": 18
+      },
+      "adverse_taste_2": {
+        "reported": 0,
+        "assessed": 18
+      },
+      "adverse_teeth_2": {
+        "reported": 0,
+        "assessed": 18
+      },
+      "adverse_other_wk8_adj": {
+        "reported": 2,
+        "assessed": 18
+      }
+    },
+    "placebo": {
+      "adverse_irritation_2": {
+        "reported": 1,
+        "assessed": 19
+      },
+      "adverse_allergic_2": {
+        "reported": 0,
+        "assessed": 19
+      },
+      "adverse_taste_2": {
+        "reported": 0,
+        "assessed": 19
+      },
+      "adverse_teeth_2": {
+        "reported": 1,
+        "assessed": 19
+      },
+      "adverse_other_wk8_adj": {
+        "reported": 0,
+        "assessed": 19
+      }
+    }
+  }
+}

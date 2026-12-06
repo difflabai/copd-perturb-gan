@@ -1,5 +1,7 @@
 # Smoking-related COPD and alveolar repair
 
+[How often did respiratory quality of life improve alongside a negative week-eight adverse-event checklist?](research/arm_specific_response/README.md)
+
 [Did respiratory quality of life and daily symptoms improve in the same people?](research/paired_response/README.md)
 
 **Current decision.** Daptomycin repeated a weak predicted RNA shift. On a 55-drug retrospective check, measured A549 responses found four HCC515 hits in five picks, compared with three for the AT2 model.
