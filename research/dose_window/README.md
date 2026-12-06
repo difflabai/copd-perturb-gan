@@ -16,6 +16,15 @@ Supply four alternating anchors on a seven-concentration grid. Define a crossing
 
 The four-anchor rule recovered the first measured crossing for every one of the 31 held-out compounds. It used 142 of 217 possible concentration measurements, saving 75 (34.6%) on this retrospective panel. If the question is only whether *any* crossing exists, the primary v17 forecast used 139 concentrations by choosing which informative dose to measure first. Log-dose linear interpolation used 139 under the same stopping rule. Savings count concentrations and assume comparable repeated assays. Turnaround, additional controls, wells and fixed plate costs were not measured. [Counts by policy](verification.csv) · [Every assay decision](assay_cost.csv)
 
+### Use the rule for a new curve
+
+Supply the four observed anchor responses as log2 relative abundance, in ascending concentration order. This example uses rounded measured values for dasatinib. The first command returns the next required concentration, 2.5 µM. The second supplies that measurement and returns the first confirmed pair. For a new compound, repeat with each requested interior reading until the tool returns a decision. The tool covers this seven-dose grid and the study’s fixed threshold. [Decision tool](next_dose.py)
+
+```sh
+python research/dose_window/next_dose.py --anchors 0.04 -0.71 -0.71 -2.07
+python research/dose_window/next_dose.py --anchors 0.04 -0.71 -0.71 -2.07 --reading 2.5 -2.41
+```
+
 ## Forecasts on held-out scaffolds
 
 Training used 44 compounds. The 31 evaluation compounds came from 23 scaffolds, with 6 in the largest group. Every compound contributed three withheld observations and four observed anchors. The candidate compounds and every member of their scaffolds were reserved. Both ALZ variants used the same original formulation and produced identical predictions within this study. The primary model missed the promotion rule. Error is in log2 abundance units. [All comparisons, equal-scaffold errors and paired intervals](comparison.csv) · [Predicted and observed dose responses](scored.csv)
