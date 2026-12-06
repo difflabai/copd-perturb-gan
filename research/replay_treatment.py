@@ -34,6 +34,16 @@ STUDIES = {
             "missing_strata.csv",
         ],
     ),
+    "recovery_targets": (
+        [["evaluate.py"]],
+        [
+            "source_comparison.csv",
+            "cohort_bounds.csv",
+            "priority.csv",
+            "priority_overlap.csv",
+            "allocation.csv",
+        ],
+    ),
     "ordinal_benefit": (
         [["forecast.py"], ["analyze.py"], ["secondary.py"]],
         [
