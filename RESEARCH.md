@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Do beta-blockers prevent attacks when prescribed specifically for COPD?
+
+Trials of metoprolol and bisoprolol found no clear reduction in recurrent exacerbations in people without a cardiac indication. Metoprolol increased the hazard of a first exacerbation requiring hospitalization. An unchanged-effect forecast from the metoprolol trial beat ParticleGAN on the bisoprolol trial. [Trials and forecast comparison](research/confirmation_drift/README.md)
+
 ### Does home high-flow oxygen help patients avoid both admission and death?
 
 The same Danish trial produced different admission counts in two releases. With reported deaths included, the participant workbook allows 4 to 31 fewer people with a recorded admission or death per 100 assigned high-flow. A respiratory admission analysis restricted to device-use or control observation time allows 9 more to 18 fewer. The existing risk score could not reliably allocate devices. [Clinical analysis and model comparison](research/recovery_targets/README.md)
