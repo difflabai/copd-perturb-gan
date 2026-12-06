@@ -1,5 +1,7 @@
 # Smoking-related COPD and alveolar repair
 
+[How much time does azithromycin add before a first COPD exacerbation?](research/event_free_time/README.md)
+
 [Does simvastatin prevent attacks in smoking-related COPD?](research/statin_repurposing/README.md)
 
 [Does scheduled morphine improve severe chronic breathlessness?](research/symptom_relief/README.md)

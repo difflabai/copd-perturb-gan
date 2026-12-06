@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### How much time does azithromycin add before a first COPD exacerbation?
+
+Among participants at elevated risk of an exacerbation, 250 mg of azithromycin daily alongside usual care yielded **31.6 additional days before a first treated COPD exacerbation** over 360 days compared with placebo. The published medians differed by 92 days. The 31.6-day estimate averages the time without a first attack across participants over the fixed window. [Trial curves and forecast results](research/event_free_time/README.md)
+
 ### Does simvastatin prevent attacks in smoking-related COPD?
 
 Simvastatin did little to change exacerbation rates in the larger STATCOPE trial. A smaller Austrian trial found fewer attacks but no clear improvement in walking or quality of life, with more withdrawals. [Trial results, harms and forecast performance](research/statin_repurposing/README.md)
