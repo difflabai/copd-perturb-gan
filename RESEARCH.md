@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Does simvastatin prevent attacks in smoking-related COPD?
+
+Simvastatin did little to change exacerbation rates in the larger STATCOPE trial. A smaller Austrian trial found fewer attacks but no clear improvement in walking or quality of life, with more withdrawals. [Trial results, harms and forecast performance](research/statin_repurposing/README.md)
+
 ### Does scheduled morphine improve severe chronic breathlessness?
 
 A favorable post hoc COPD subgroup did not predict four-week relief in MABEL. The later trial excluded its one-point average improvement target and recorded 13 versus two study-drug withdrawals among treated participants. The COPD-only BEAMS trial also found no clear early benefit. [Trial contrasts, functional outcomes and forecast checks](research/symptom_relief/README.md)

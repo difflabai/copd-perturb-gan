@@ -1,5 +1,7 @@
 # Smoking-related COPD and alveolar repair
 
+[Does simvastatin prevent attacks in smoking-related COPD?](research/statin_repurposing/README.md)
+
 [Does scheduled morphine improve severe chronic breathlessness?](research/symptom_relief/README.md)
 
 [Does nutritional support after a COPD admission improve survival?](research/nutrition_outcomes/README.md)

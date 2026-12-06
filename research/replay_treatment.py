@@ -766,6 +766,10 @@ STUDIES = {
             "count_results.csv",
         ],
     ),
+    "statin_repurposing": (
+        [("forecast.py",), ("score.py",)],
+        ["calibration.csv", "forecasts.csv", "contrasts.csv", "scores.csv", "decision.json", "event_differences.csv"],
+    ),
 }
 
 
