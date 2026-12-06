@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Can an earlier COPD trial establish that withdrawing inhaled steroids preserves lung function?
+
+In SUNSET, switching from long-term triple therapy to two bronchodilators cost an average 26 mL of trough FEV1. The 95% interval ranged from a 1 mL gain to a 53 mL loss, crossing the trial’s 50 mL limit. Borrowing an extrapolated model forecast would have reversed that decision. [Randomized outcomes and model comparison](research/withdrawal_margins/README.md)
+
 ### Can a first hallway walk rule out low oxygen saturation on the second?
 
 Of 37 people with COPD whose oxygen saturation was above 88% after their first hallway walk, eight finished the second at or below 88%. All 61 had resting saturation above 88% before their first walk. Resting saturation alone would have missed all 31 low second-walk readings. [Screening results and treatment evidence](research/followup_screen/README.md)

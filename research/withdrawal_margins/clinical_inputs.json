@@ -1,0 +1,124 @@
+{
+  "counts": [
+    {
+      "outcome": "SUNSET serious pneumonia",
+      "stop": [
+        4,
+        527,
+        527
+      ],
+      "continue": [
+        3,
+        526,
+        526
+      ],
+      "source": "https://clinicaltrials.gov/study/NCT02603393?tab=results"
+    },
+    {
+      "outcome": "SUNSET any serious adverse event",
+      "stop": [
+        32,
+        527,
+        527
+      ],
+      "continue": [
+        34,
+        526,
+        526
+      ],
+      "source": "https://clinicaltrials.gov/study/NCT02603393?tab=results"
+    },
+    {
+      "outcome": "WISDOM serious pneumonia",
+      "stop": [
+        38,
+        1242,
+        1242
+      ],
+      "continue": [
+        34,
+        1243,
+        1243
+      ],
+      "source": "https://clinicaltrials.gov/study/NCT00975195?tab=results"
+    },
+    {
+      "outcome": "WISDOM any serious adverse event",
+      "stop": [
+        300,
+        1242,
+        1242
+      ],
+      "continue": [
+        292,
+        1243,
+        1243
+      ],
+      "source": "https://clinicaltrials.gov/study/NCT00975195?tab=results"
+    }
+  ],
+  "contrasts": [
+    {
+      "outcome": "SUNSET lung function loss",
+      "unit": "mL FEV1",
+      "estimate": 26,
+      "lower": -1,
+      "upper": 53,
+      "thresholds": [
+        50
+      ],
+      "source": "https://clinicaltrials.gov/study/NCT02603393?tab=results"
+    },
+    {
+      "outcome": "SUNSET moderate or severe attacks",
+      "unit": "rate ratio",
+      "estimate": 1.08,
+      "lower": 0.83,
+      "upper": 1.4,
+      "thresholds": [
+        1.2,
+        1.5
+      ],
+      "source": "https://pubmed.ncbi.nlm.nih.gov/29779416/"
+    },
+    {
+      "outcome": "SUNSET baseline eosinophils at least 300/µL",
+      "unit": "rate ratio",
+      "estimate": 1.86,
+      "lower": 1.06,
+      "upper": 3.29,
+      "thresholds": [
+        1.2,
+        1.5
+      ],
+      "source": "https://pubmed.ncbi.nlm.nih.gov/29779416/"
+    },
+    {
+      "outcome": "WISDOM moderate or severe attacks",
+      "unit": "rate ratio",
+      "estimate": 1.05,
+      "lower": 0.93,
+      "upper": 1.18,
+      "thresholds": [
+        1.2,
+        1.5
+      ],
+      "source": "https://clinicaltrials.gov/study/NCT00975195?tab=results"
+    },
+    {
+      "outcome": "WISDOM first moderate or severe attack",
+      "unit": "hazard ratio",
+      "estimate": 1.06,
+      "lower": 0.94,
+      "upper": 1.19,
+      "thresholds": [
+        1.2
+      ],
+      "source": "https://doi.org/10.1056/NEJMoa1407154"
+    }
+  ],
+  "continuation_rates": {
+    "SUNSET moderate or severe attacks": 0.48,
+    "WISDOM moderate or severe attacks": 0.91
+  }
+}
