@@ -1,5 +1,7 @@
 """Compare frozen probabilities, randomized-arm changes and secondary measurements."""
 
+import json
+
 import numpy as np
 import pandas as pd
 from clinical import collateral
@@ -54,11 +56,13 @@ def evaluate(d, forecasts, cohort):
 
 
 def counts(d, cohort, rule, threshold):
+    allocation_path = ROOT.parent / "functional_followup/allocation.json"
+    assigned = json.loads(allocation_path.read_text())["randomized"]
     rows = []
     for arm, g in d.groupby("arm"):
         c = g.dropna(subset=["earlier", "later"])
         changes = c.later - c.earlier
-        n, total = len(c), len(g)
+        n, total = len(c), assigned[arm] if cohort == "trial" else len(g)
         events = int(adverse(c.earlier, changes, rule, threshold).sum())
         lo, hi = proportion_confint(events, n, method="wilson")
         rows.append(

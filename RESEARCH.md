@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Does added breathing training relieve breathlessness that limits daily life?
+
+After 90 days, **17/25** completers offered added breathing training improved by at least three Dyspnoea-12 points, compared with **6/26** controls. Only 1/25 versus 0/26 improved by six points. The proportion improving by one grade on the mMRC activity-limitation scale was similar, at 10/25 versus 10/26. [Trial results and model comparison](research/symptom_assessment/README.md)
+
 ### How well does RSV vaccination prevent hospital admissions relevant to older adults with COPD?
 
 In an English hospital study, the estimated effectiveness of bivalent RSVpreF vaccine against an RSV-related admission for an exacerbation of **chronic lung disease** was **77.4% (95% CI 42.4–92.8%)**. A separate randomized Danish trial in adults aged at least 60 recorded 3 versus 18 RSV-related respiratory admissions. The studies do not isolate a smoking-related COPD effect. [Study and forecast evaluation](research/forecast_support/README.md)
@@ -166,7 +170,7 @@ At 300 mg every two weeks, itepekimab reduced the annualized exacerbation rate b
 
 ### Does adding breathing training improve walking capacity in stable COPD?
 
-In a 51-person randomized trial, 24 of 25 participants assigned additional breathing training and 16 of 26 on whole-body breathing exercise alone gained at least 30 m in the six-minute walk test by about 90 days. The baseline-adjusted difference in final distance was 19.5 m (95% interval 11.0 to 28.1). The added program took 30 minutes a day. [Participant outcomes and forecasts](research/functional_followup/README.md)
+Among 51 of 58 randomized participants with follow-up, 24 of 25 assigned additional breathing training and 16 of 26 on whole-body breathing exercise alone gained at least 30 m in the six-minute walk test by about 90 days. The baseline-adjusted difference in final distance was 19.5 m (95% interval 11.0 to 28.1). The added program took 30 minutes a day. [Participant outcomes and forecasts](research/functional_followup/README.md)
 
 ### Which inhaler comparisons reduce COPD exacerbations?
 

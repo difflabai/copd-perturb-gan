@@ -60,4 +60,9 @@ def cohort():
 
 def extra_endpoints(d, late):
     gain = d.final - d.baseline
-    return {"gain_at_least_30m": (gain >= 30).where(gain.notna())}
+    walking = gain.ge(30).astype("boolean").where(gain.notna())
+    health_status = d.cat_change.le(-2).astype("boolean").where(d.cat_change.notna())
+    return {
+        "gain_at_least_30m": walking,
+        "gain_at_least_30m_and_cat_improvement_at_least_2": walking & health_status,
+    }
