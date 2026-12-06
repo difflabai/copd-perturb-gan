@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Does the telmisartan airway signal transfer beyond a pretreatment assay?
+
+Telmisartan pretreatment attenuated about 62% of the smoke-induced increase in mucus fluorescence-recovery half-time in a four-donor experiment. Serious COPD-coded events varied in direction across vascular trials. The next treatment test belongs in smoke-injured donor cells at measured airway exposure. [Telmisartan study](research/telmisartan/README.md)
+
 ### Which airway result merits a COPD retest?
 
 Oral ivacaftor failed to improve mucus clearance in a randomized COPD trial. Telmisartan improved mucus viscosity in a four-donor pretreatment assay. A post-smoke retest at measured epithelial exposure would determine whether it can reverse an established deficit. [Assay and exposure comparison](research/assay_exposure/README.md)
