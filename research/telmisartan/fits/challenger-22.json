@@ -1,0 +1,76 @@
+{
+  "variant": "challenger",
+  "seed": 22,
+  "release": "0.16.2",
+  "torch": "2.14.1+cu130",
+  "numpy": "1.26.4",
+  "classes": [
+    "Blood and lymphatic system disorders",
+    "Cardiac disorders",
+    "Ear and labyrinth disorders",
+    "Eye disorders",
+    "Gastrointestinal disorders",
+    "General disorders",
+    "Hepatobiliary disorders",
+    "Infections and infestations",
+    "Injury, poisoning and procedural complications",
+    "Investigations",
+    "Metabolism and nutrition disorders",
+    "Musculoskeletal and connective tissue disorders",
+    "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+    "Nervous system disorders",
+    "Psychiatric disorders",
+    "Renal and urinary disorders",
+    "Reproductive system and breast disorders",
+    "Skin and subcutaneous tissue disorders",
+    "Social circumstances",
+    "Surgical and medical procedures",
+    "Vascular disorders"
+  ],
+  "center": [
+    0.07746687838863353,
+    0.019455645581127192
+  ],
+  "scale": [
+    0.45595410863765057,
+    0.6399233487149658
+  ],
+  "sha256": {
+    "development.csv": "98d663d3dc8355ab5a7bdd942e4e6c099508d0704ac0497513a86a8f7d0e521a",
+    "reserved_inputs.csv": "27c252f6f508287bf745608145fe39a6c74bdf59934b61143d6716759d76e89a",
+    "formulation.json": "d05242cc708831f50e7d6fca2f3166ab557727e630f03ba25b063b502716a12a"
+  },
+  "initial_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "development_mae": {
+    "300": 0.49573530797827625,
+    "1000": 0.47562806557076726,
+    "3000": 0.4837852349258936
+  },
+  "updates": 3000,
+  "final_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "predictions": {
+    "Acute pulmonary oedema": -0.12427231280755704,
+    "Asthma": -0.0689543558483198,
+    "Bronchitis chronic": 0.1508187329772286,
+    "Chronic obstructive pulmonary disease": 0.11371431740168189,
+    "Cough": -0.19318550981705251,
+    "Dyspnoea": 0.15610658606843422,
+    "Epistaxis": 0.08145925077109266,
+    "Haemoptysis": 0.04194454040933136,
+    "Lung disorder": -0.19318550981705251,
+    "Pleural effusion": 0.04920334500761798,
+    "Pneumonia aspiration": 0.16203334349589268,
+    "Pulmonary embolism": -0.3780468659035117,
+    "Pulmonary oedema": -0.12427231280755704,
+    "Respiratory failure": -0.12427231280755704,
+    "Sleep apnoea syndrome": 0.12683423635034322
+  }
+}
