@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### How much time does home ventilation add before a first readmission or death?
+
+In HOT-HMV, patients with persistent hypercapnia and hypoxemia had an estimated 6.42 versus 3.57 months alive before a first readmission or death during one year. Adding nocturnal home ventilation to oxygen gained about 87 days on this measure. The mortality comparison remained uncertain. [Treatment timing study](research/treatment_timing/README.md)
+
 ### Can background pneumothorax rates guide endobronchial valve decisions?
 
 In homogeneous emphysema, valves improved average six-month walking and quality of life. Aggregate data permit both fewer and more responders without early pneumothorax. In the matched heterogeneous-emphysema trial, local odds calibration worsened the primary point forecast. [Local control risks and clinical outcomes](research/local_risk/README.md)
