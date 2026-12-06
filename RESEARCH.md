@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Which add-on treatments repeatedly reduced COPD exacerbations?
+
+Of the four programs in this panel, dupilumab met the two-trial test for fewer moderate or severe exacerbations after adjustment across drugs. In two trials of patients with recurrent exacerbations and elevated blood eosinophils, it prevented about 32 and 44 exacerbations per 100 patient-years. [Replication evidence and forecast accuracy](research/replicated_benefit/README.md)
+
 ### Do patients finish single-inhaler triple therapy more often?
 
 In INTREPID, 6.55 more people per 100 assigned to the single inhaler failed to finish their assigned regimen (95% CI +4.01 to +9.09), even as more people met the symptom-response threshold. Study follow-up was similar in the two groups. The results support checking symptoms and treatment continuation separately after a switch. [Trial completion and model predictions](research/trial_completion/README.md)
