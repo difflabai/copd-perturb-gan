@@ -1,0 +1,59 @@
+{
+  "exclude_calibration": [],
+  "programs": [
+    {
+      "key": "vitamin D",
+      "study": "Jolliffe IPD, overall",
+      "endpoint": "moderate or severe COPD exacerbations",
+      "source": "https://doi.org/10.1136/thoraxjnl-2018-212092",
+      "units": "−log(IRR)",
+      "ratio": 0.94,
+      "ci": [
+        0.78,
+        1.13
+      ]
+    },
+    {
+      "key": "nocturnal oxygen",
+      "study": "Chaouat 1999",
+      "endpoint": "Death or requirement for long-term oxygen during follow-up averaging 35 months",
+      "source": "https://publications.ersnet.org/content/erj/14/5/1002.full.pdf",
+      "units": "per 100",
+      "events": [
+        19,
+        41,
+        14,
+        35
+      ],
+      "direction": -1
+    },
+    {
+      "key": "noninvasive ventilation",
+      "study": "Brochard ICU trial",
+      "endpoint": "In-hospital death, index hospitalization",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/7651472/",
+      "units": "per 100",
+      "events": [
+        4,
+        43,
+        12,
+        42
+      ],
+      "direction": -1
+    },
+    {
+      "key": "outpatient antibiotics",
+      "study": "Llor et al., amoxicillin–clavulanate",
+      "endpoint": "Clinical cure at days 9–11",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22923662/",
+      "units": "per 100",
+      "events": [
+        117,
+        158,
+        91,
+        152
+      ],
+      "direction": 1
+    }
+  ]
+}
