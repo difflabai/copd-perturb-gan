@@ -16,7 +16,15 @@ def catalogue(repo):
         ]
     )
     out = ranked[
-        ["drug", "rank", "measured_lines", "worst_human", "direction_gate"]
+        [
+            "drug",
+            "rank",
+            "measured_lines",
+            "worst_human",
+            "direction_gate",
+            "measured_A549_primary",
+            "measured_A549_GSE171541",
+        ]
     ].merge(catalog[["drug", "smiles"]], on="drug", validate="one_to_one")
     return out.merge(
         repeats[["drug", "selection"]], how="left", on="drug", validate="one_to_one"

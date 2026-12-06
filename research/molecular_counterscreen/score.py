@@ -63,6 +63,7 @@ def evaluate():
                 "n": len(test),
                 "groups": len(sizes),
                 "mae": err[method].mean(),
+                "group_balanced_mae": (totals[:, i] / sizes).mean(),
                 "primary_minus_method": err.primary.mean() - err[method].mean(),
                 "paired_lo": lo,
                 "paired_hi": hi,
@@ -132,6 +133,29 @@ def evaluate():
             write(pd.DataFrame(records), "secondary_scores.csv")
         else:
             raise ValueError("no independent repeat measurements on reserved parents")
+    paired_rna = coverage.dropna(
+        subset=["primary_target", "measured_A549_primary", "measured_A549_GSE171541"]
+    ).copy()
+    paired_rna["positive_both_signatures"] = (
+        paired_rna[["measured_A549_primary", "measured_A549_GSE171541"]].min(axis=1) > 0
+    )
+    paired_rna["half_abundance_or_lower"] = paired_rna.primary_target <= -1
+    write(
+        paired_rna[
+            [
+                "name",
+                "rank",
+                "point",
+                "measured_A549_primary",
+                "measured_A549_GSE171541",
+                "primary_target",
+                "secondary_target",
+                "positive_both_signatures",
+                "half_abundance_or_lower",
+            ]
+        ].sort_values("rank"),
+        "rna_comparison.csv",
+    )
     a, b = "primary_" + measure, "secondary_" + measure
     pair = coverage.dropna(subset=[a, b]).drop_duplicates("point").copy()
     # PRISM consistency uses a common half-abundance threshold in both runs.
