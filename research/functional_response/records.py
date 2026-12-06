@@ -10,7 +10,7 @@ import numpy as np
 from cohort import CONTROL, FILENAME, SHA256, URL, load
 
 
-def participants():
+def trial_file():
     cache = Path(
         os.environ.get(
             "PARTICIPANT_SOURCE_CACHE",
@@ -31,7 +31,11 @@ def participants():
         os.replace(temp.name, path)
     if hashlib.sha256(path.read_bytes()).hexdigest() != SHA256:
         raise ValueError("Trial file checksum mismatch")
-    data = load(path).sort_index()
+    return path
+
+
+def participants():
+    data = load(trial_file()).sort_index()
     if not data.index.is_unique or data.index.hasnans or data.arm.isna().any():
         raise ValueError("Invalid participant key or assignment")
     return data
