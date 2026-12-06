@@ -7,8 +7,8 @@ from study import ROOT
 METHODS = ["zero", "median", "anchored", "ridge", "nearest", "primary", "challenger"]
 
 
-def main():
-    frozen = pd.read_csv(ROOT / "frozen.csv")
+def score(study_dir=ROOT):
+    frozen = pd.read_csv(study_dir / "frozen.csv")
     observed = pd.read_csv(ROOT / "observed.csv")
     if (
         frozen.point.duplicated().any()
@@ -34,7 +34,7 @@ def main():
     scores["absolute_error"] = scores.error.abs()
     scores["forecast_crosses_benchmark"] = scores.prediction >= 4.0
     scores["observed_crosses_benchmark"] = scores.benefit >= 4.0
-    scores.to_csv(ROOT / "scored.csv", index=False, float_format="%.12g")
+    scores.to_csv(study_dir / "scored.csv", index=False, float_format="%.12g")
     summary = (
         scores.groupby(["method", "compound"])
         .absolute_error.mean()
@@ -42,7 +42,7 @@ def main():
         .mean()
         .rename("external_drug_weighted_mae")
     )
-    cv = pd.read_csv(ROOT / "source_validation.csv")
+    cv = pd.read_csv(study_dir / "source_validation.csv")
     cv = cv.melt(
         id_vars=["compound", "study", "observed"],
         value_vars=METHODS[:5],
@@ -58,9 +58,9 @@ def main():
         .rename("source_drug_held_out_mae")
     )
     pd.concat([summary, history], axis=1).reindex(METHODS).to_csv(
-        ROOT / "comparison.csv", float_format="%.12g"
+        study_dir / "comparison.csv", float_format="%.12g"
     )
 
 
 if __name__ == "__main__":
-    main()
+    score()

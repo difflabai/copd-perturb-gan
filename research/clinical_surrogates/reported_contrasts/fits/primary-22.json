@@ -1,0 +1,47 @@
+{
+  "variant": "primary",
+  "seed": 22,
+  "release": "0.16.2",
+  "torch": "2.14.1+cu130",
+  "numpy": "1.26.4",
+  "classes": [
+    "BEA2180",
+    "aclidinium",
+    "glycopyrronium",
+    "indacaterol/glycopyrronium",
+    "umeclidinium"
+  ],
+  "center": [
+    126.1,
+    3.3619999999999997
+  ],
+  "scale": [
+    41.041929779190454,
+    1.139041702485032
+  ],
+  "sha256": {
+    "development.csv": "fa1325c7783bbed1961a47a83da64fface629e25021ca7394d636a5e08942ead",
+    "reserved_inputs.csv": "ad5c563316db0f69e8e224b64fc64ec421b28518d1b12bfc960745b0a355cfde",
+    "formulation.json": "d05242cc708831f50e7d6fca2f3166ab557727e630f03ba25b063b502716a12a"
+  },
+  "initial_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "development_mae": {
+    "300": 0.027122182459236865,
+    "1000": 0.021342506390525796,
+    "3000": 0.39739927734828207
+  },
+  "updates": 3000,
+  "final_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "predictions": {
+    "ENHANCE-1": 1.7342256053918588,
+    "ENHANCE-2": 1.7342256053918588
+  }
+}

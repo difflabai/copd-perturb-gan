@@ -29,6 +29,12 @@ Five eligible placebo-controlled bronchodilator trials supplied one active compa
 
 Errors are mean absolute errors in SGRQ points of additional improvement, with equal weight per drug. Source cross-validation was specified for the five classical methods. The external test includes both prespecified ParticleGAN settings. Their seed-matched forecasts were identical here, so the agreement adds no independent evidence. The protocol predates fitting, and the numerical forecasts were committed before scoring. The trial outcomes were already public at study design. [Protocol](PROTOCOL.md) · [Frozen forecast commit](https://github.com/difflabai/copd-perturb-gan/commit/1bddc3b6c3a3e9169ec1d29ca442298a9f4d171f) · [Scores and screening benchmarks](scored.csv) · [Training curves](fits/)
 
+## Does the projection depend on how the source trials report treatment effects?
+
+We reran the same five-drug analysis after finding differences between the arm summaries and the adjusted pairwise estimates in two original reports. GLOW1 reported a 113 mL trough FEV1 advantage and a 2.81-point SGRQ advantage at 26 weeks, compared with the 52 mL and 2.58 points derived from the synthesis table. SHINE reported a 200 mL and 3.01-point advantage. Subtraction of the tabulated arm changes gave 200 mL and 3.64 points. The other three source contrasts, model settings, external biomarker inputs and external outcomes were held fixed. This is a post hoc sensitivity analysis. [GLOW1 results and Figure 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC3266210/) · [SHINE study](https://doi.org/10.1183/09031936.00200212)
+
+The source range became 74.5–200 mL. The primary ParticleGAN projection changed from 2.58 points in both trials to 1.72 in ENHANCE-1 and 1.72 in ENHANCE-2. Its mean absolute error changed from 1.18 to 0.90 points. The neural fits and the nearest measured source tied at 0.90, the lowest error in this sensitivity. Both external inputs still required extrapolation. Two quality-of-life results from one drug offer limited support for choosing among these predictors. [Direct source contrasts](direct_contrasts.csv) · [Sensitivity forecasts](reported_contrasts/frozen.csv) · [Errors by method](reported_contrasts/comparison.csv)
+
 ## Reproduce
 
 From the repository root, install the [pinned dependencies](../patient_outcomes/requirements.txt) and run the following commands.
@@ -36,6 +42,9 @@ From the repository root, install the [pinned dependencies](../patient_outcomes/
 ```sh
 python -B research/clinical_surrogates/study.py freeze
 python -B research/clinical_surrogates/score.py
+python -B research/clinical_surrogates/sensitivity.py replay
 ```
 
 The first command reconstructs the treatment contrasts and classical comparisons and replays all four checkpoints using the biomarker input alone. The second opens the [held-out clinical results](observed.csv). To retrain, run `python study.py prepare` and then `python study.py fit VARIANT SEED` from this study directory for each combination of `primary` or `challenger` with seed 22 or 251. All four fits use the ALZ `unified_v17` formulation, ParticleGAN 0.16.2 and 3,000 updates. Each seed contributes the median clinical outcome of the 64 nearest biomarker values among 512 generated pairs. Two seeds do not increase the number of independent trials. [Formulation](../patient_outcomes/formulation.json) · [Shared conditional model](../functional_transfer/forecast.py)
+
+The third command reconstructs the two adjusted contrasts and replays the four additional sensitivity fits. To retrain those weights, use `python sensitivity.py prepare` and `python sensitivity.py fit VARIANT SEED` from this study directory.

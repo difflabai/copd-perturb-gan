@@ -10,7 +10,7 @@ For repurposing, match the active ingredient and route to an achievable lung exp
 
 ### Can a bronchodilator’s spirometry result predict how patients feel?
 
-Both ensifentrine trials improved trough FEV1. ParticleGAN predicted the same 2.58-point SGRQ advantage for both. The trials measured 2.3 and 0.5 points. Replication of the spirometry result left the magnitude of quality-of-life benefit uncertain. [Held-out trial evidence](research/clinical_surrogates/README.md)
+Both ensifentrine trials improved trough FEV1. ParticleGAN predicted the same 2.58-point SGRQ advantage for both. The trials measured 2.3 and 0.5 points. Using two directly reported source contrasts changed the projections to 1.72 and 1.72. Replication of the spirometry result left the magnitude of quality-of-life benefit uncertain. [Held-out trial evidence](research/clinical_surrogates/README.md)
 
 ### How much does cessation medication increase sustained quitting in COPD?
 

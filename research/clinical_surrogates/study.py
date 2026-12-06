@@ -58,7 +58,7 @@ def baselines(train, queries):
     )
 
 
-def freeze(train):
+def freeze(train, study_dir=ROOT):
     folds = []
     for drug, held in train.groupby("compound"):
         out = baselines(train[train.compound != drug], held.proxy)
@@ -67,15 +67,17 @@ def freeze(train):
         out.insert(0, "compound", drug)
         folds.append(out)
     pd.concat(folds).to_csv(
-        ROOT / "source_validation.csv", index=False, float_format="%.12g"
+        study_dir / "source_validation.csv", index=False, float_format="%.12g"
     )
-    inputs = pd.read_csv(ROOT / "reserved_inputs.csv")
+    inputs = pd.read_csv(study_dir / "reserved_inputs.csv")
     predictions = baselines(train, inputs.proxy)
     for key in FORMULATION["variants"]:
         received = []
         for seed in FORMULATION["seeds"]:
-            fit(key, seed, True, study_dir=ROOT)
-            receipt = json.loads((ROOT / "fits" / f"{key}-{seed}.json").read_text())
+            fit(key, seed, True, study_dir=study_dir)
+            receipt = json.loads(
+                (study_dir / "fits" / f"{key}-{seed}.json").read_text()
+            )
             if receipt["updates"] != FORMULATION["updates"] or set(
                 receipt["predictions"]
             ) != set(inputs.point):
@@ -86,7 +88,7 @@ def freeze(train):
     out["outside_source_range"] = ~inputs.proxy.between(
         train.proxy.min(), train.proxy.max()
     )
-    out.to_csv(ROOT / "frozen.csv", index=False, float_format="%.12g")
+    out.to_csv(study_dir / "frozen.csv", index=False, float_format="%.12g")
 
 
 def main():
