@@ -50,4 +50,6 @@ python -m pip install -r research/participant_outcomes/requirements.txt
 python -B research/replay_treatment.py
 ```
 
+For an offline copy of a source, set `PARTICIPANT_SOURCE_CACHE` to the directory containing the publisher’s original file. The earlier rehabilitation study expects `lung.sav` with SHA-256 `1258dfd3b71c761e674186a20c67c2c55f8ff1269fe4a2dd229adfbf9bc5ef49`. The oral-rinse analysis uses the separate CLIMB source. During verification the Mendeley download returned a service error, so the integrated replay used a previously downloaded, checksum-verified rehabilitation file. [Rehabilitation dataset](https://doi.org/10.17632/xxfn9py9s8.1) · [CLIMB dataset](https://doi.org/10.5061/dryad.m0cfxpp37)
+
 The integrated replay reconstructs development counts from the checksummed public records, verifies the eight saved fits, and regenerates every treatment choice and comparison. To retrain one fit, run `python -B research/treatment_policy/learn.py fit 0 primary 22`. The two halves, primary and challenger settings, and seeds 22 and 251 all use ParticleGAN 0.16.2 with the shared ALZ Unified v17 formulation and 3,000 updates. [Protocol](PROTOCOL.md) · [Shared formulation](../patient_outcomes/formulation.json) · [Saved models](fits/)
