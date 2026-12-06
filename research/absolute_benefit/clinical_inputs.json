@@ -1,0 +1,28 @@
+{
+  "administrations_per_year": 730,
+  "minimum_prevented_per_year": [
+    0.05,
+    0.1,
+    0.2,
+    0.23
+  ],
+  "source": "https://doi.org/10.1038/s41467-024-51079-1",
+  "outcomes": [
+    {
+      "name": "Total exacerbations",
+      "active_rate": 0.65,
+      "control_rate": 0.72,
+      "ratio": 0.9,
+      "ratio_low": 0.8,
+      "ratio_high": 1.02
+    },
+    {
+      "name": "Moderate or severe exacerbations",
+      "active_rate": 0.34,
+      "control_rate": 0.45,
+      "ratio": 0.76,
+      "ratio_low": 0.64,
+      "ratio_high": 0.9
+    }
+  ]
+}
