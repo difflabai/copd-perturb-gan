@@ -1,0 +1,21 @@
+{
+  "index": "PANTHEON",
+  "target": "Zhou 2024",
+  "measure": "recurrent",
+  "direction": -1,
+  "scale": 100,
+  "unit": "fewer exacerbations per 100 person-years",
+  "thresholds": [
+    5,
+    10,
+    20
+  ],
+  "active_rate": 1.16,
+  "control_rate": 1.49,
+  "target_control_rate": 0.72,
+  "index_ratio": 0.78,
+  "index_low": 0.67,
+  "index_high": 0.9,
+  "index_source": "https://pubmed.ncbi.nlm.nih.gov/24621680/",
+  "target_source": "https://doi.org/10.1038/s41467-024-51079-1"
+}
