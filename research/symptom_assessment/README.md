@@ -42,7 +42,7 @@ Errors are in the symptom scale’s original units, with positive bias meaning p
 Run from the repository root. The preparation script validates the source file and keeps participant records in a local cache. The forecast script uses the comparator-only training table and active-arm baseline table. Set single-threaded BLAS for exact numerical replay.
 
 ```sh
-python -m pip install -r research/participant_outcomes/requirements.txt
+python -m pip install -r research/meaningful_change/requirements.txt
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
 python -B research/symptom_assessment/prepare.py
 python -B research/symptom_assessment/train.py freeze
