@@ -716,8 +716,14 @@ STUDIES = {
         ],
     ),
     "home_program": (
-        [["freeze.py"], ["evaluate.py"], ["clinical.py"]],
-        ["forecasts.csv", "scores.csv", "results.csv", "count_results.csv"],
+        [["freeze.py"], ["evaluate.py"], ["clinical.py"], ["threshold.py"]],
+        [
+            "forecasts.csv",
+            "scores.csv",
+            "results.csv",
+            "count_results.csv",
+            "margins.csv",
+        ],
     ),
 }
 

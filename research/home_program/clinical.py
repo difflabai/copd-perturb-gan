@@ -14,22 +14,28 @@ def run():
     rows = []
     for r in pd.read_csv(ROOT / "counts.csv").itertuples():
         if not (
-            0 <= r.home_events <= r.home_observed <= r.home_randomized
-            and 0 <= r.other_events <= r.other_observed <= r.other_randomized
+            0 <= r.program_events <= r.program_observed <= r.program_randomized
+            and 0
+            <= r.comparator_events
+            <= r.comparator_observed
+            <= r.comparator_randomized
         ):
             raise ValueError("Invalid event or observation counts")
         lo, estimate, hi = risk_difference(
-            r.home_events, r.home_observed, r.other_events, r.other_observed
+            r.program_events,
+            r.program_observed,
+            r.comparator_events,
+            r.comparator_observed,
         )
         # Enumerate worst feasible outcomes among the randomized people outside the observed denominator.
         low = (
-            r.home_events / r.home_randomized
-            - (r.other_events + r.other_randomized - r.other_observed)
-            / r.other_randomized
+            r.program_events / r.program_randomized
+            - (r.comparator_events + r.comparator_randomized - r.comparator_observed)
+            / r.comparator_randomized
         )
         high = (
-            r.home_events + r.home_randomized - r.home_observed
-        ) / r.home_randomized - r.other_events / r.other_randomized
+            r.program_events + r.program_randomized - r.program_observed
+        ) / r.program_randomized - r.comparator_events / r.comparator_randomized
         rows.append(
             {
                 "trial": r.trial,
