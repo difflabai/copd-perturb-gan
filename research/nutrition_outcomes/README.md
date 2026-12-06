@@ -18,7 +18,7 @@ Day 30 accounted for 2 versus 7 deaths. Only 1 versus 4 additional deaths were r
 
 ## Reproduction
 
-The primary and challenger models use the ALZ Unified v17 recipe in ParticleGAN 0.16.2, 3,000 updates each and seeds 22 and 251. Each fit returned the same thresholded event frequency for both treatment arms in its 4,096 draws per arm. For a same-cohort forecast the already recorded events can still produce different cumulative probabilities. The clinical comparisons use published counts. These retrospective forecasts use the source counts and duration alone. [Design](PROTOCOL.md) · [Formulation](../patient_outcomes/formulation.json) · [Fit receipts and learning curves](fits/) · [Per-seed probabilities](seed_risks.csv)
+The primary and challenger models use the ALZ Unified v17 recipe in ParticleGAN 0.16.2, 3,000 updates each and seeds 22 and 251. Changing the treatment arm changed the continuous generator scores in every fit. With the same random inputs for both arms, none of the 4,096 paired draws per fit changed its binary event classification. [Matched-draw check](arm_diagnostics.csv) For a same-cohort forecast the already recorded events can still produce different cumulative probabilities. The clinical comparisons use published counts. These retrospective forecasts use the source counts and duration alone. [Design](PROTOCOL.md) · [Formulation](../patient_outcomes/formulation.json) · [Fit receipts and learning curves](fits/) · [Per-seed probabilities](seed_risks.csv)
 
 Run from the repository root using the treatment research environment.
 
@@ -26,6 +26,7 @@ Run from the repository root using the treatment research environment.
 python -B research/verify_formulation.py --check-pypi
 python -B research/nutrition_outcomes/analyze.py freeze
 python -B research/nutrition_outcomes/analyze.py score
+python -B research/nutrition_outcomes/diagnostics.py
 python -B research/nutrition_outcomes/clinical.py
 python -B research/replay_treatment.py
 ```

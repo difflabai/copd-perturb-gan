@@ -35,15 +35,15 @@ def main():
             raise ValueError("Each disjoint group needs events and survivors")
         rr = (a / n) / (c / m)
         rows.append(
-            dict(
-                group=label,
-                active_deaths=a,
-                active_n=n,
-                control_deaths=c,
-                control_n=m,
-                risk_ratio=rr,
-                risk_difference=a / n - c / m,
-            )
+            {
+                "group": label,
+                "active_deaths": a,
+                "active_n": n,
+                "control_deaths": c,
+                "control_n": m,
+                "risk_ratio": rr,
+                "risk_difference": a / n - c / m,
+            }
         )
         variances.append(1 / a - 1 / n + 1 / c - 1 / m)
     ratio = rows[0]["risk_ratio"] / rows[1]["risk_ratio"]
@@ -53,11 +53,11 @@ def main():
         (
             "interaction.csv",
             [
-                dict(
-                    ratio_of_risk_ratios=ratio,
-                    lower95=ratio * math.exp(-half),
-                    upper95=ratio * math.exp(half),
-                )
+                {
+                    "ratio_of_risk_ratios": ratio,
+                    "lower95": ratio * math.exp(-half),
+                    "upper95": ratio * math.exp(half),
+                }
             ],
         ),
     ]:
