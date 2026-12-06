@@ -1,5 +1,7 @@
 # Smoking-related COPD and alveolar repair
 
+[How many quercetin recipients could have had meaningful symptom relief?](research/outcome_overlap/README.md)
+
 [How often did respiratory quality of life improve alongside a negative week-eight adverse-event checklist?](research/arm_specific_response/README.md)
 
 [Did respiratory quality of life and daily symptoms improve in the same people?](research/paired_response/README.md)
