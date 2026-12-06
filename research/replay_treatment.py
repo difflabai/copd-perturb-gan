@@ -766,6 +766,24 @@ STUDIES = {
             "count_results.csv",
         ],
     ),
+    "event_free_time": (
+        [
+            ["model.py", "prepare"],
+            ["model.py", "replay", "primary", "22"],
+            ["model.py", "replay", "primary", "251"],
+            ["model.py", "replay", "challenger", "22"],
+            ["model.py", "replay", "challenger", "251"],
+            ["forecast.py"],
+            ["score.py"],
+        ],
+        [
+            "development.csv",
+            "forecasts.csv",
+            "metrics.csv",
+            "areas.csv",
+            "decision.json",
+        ],
+    ),
     "statin_repurposing": (
         [("forecast.py",), ("score.py",)],
         ["calibration.csv", "forecasts.csv", "contrasts.csv", "scores.csv", "decision.json", "event_differences.csv"],
