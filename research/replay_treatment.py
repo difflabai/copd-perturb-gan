@@ -87,6 +87,20 @@ STUDIES = {
         ["forecasts.csv", "scored_trials.csv", "clinical_effects.csv", "scores.json"],
     ),
     "participant_outcomes": ([["check.py"], ["reproduce.py"]], ["scores.json"]),
+    "telmisartan": (
+        [["model.py", "freeze"], ["score.py"], ["sensitivity.py"], ["airway.py"]],
+        [
+            "development.csv",
+            "reserved_inputs.csv",
+            "forecasts.csv",
+            "scored.csv",
+            "comparison.csv",
+            "clinical.csv",
+            "availability.csv",
+            "sensitivity.csv",
+            "airway.csv",
+        ],
+    ),
     "assay_exposure": (
         [["calibrate.py"], ["exposure.py"]],
         ["radii.csv", "decisions.csv", "validation.csv", "case.json"],

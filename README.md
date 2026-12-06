@@ -2,6 +2,8 @@
 
 **Current decision.** Daptomycin repeated a weak predicted RNA shift. On a 55-drug retrospective check, measured A549 responses found four HCC515 hits in five picks, compared with three for the AT2 model.
 
+[Does the telmisartan airway signal transfer beyond a pretreatment assay?](research/telmisartan/README.md)
+
 [Which airway result merits a COPD retest?](research/assay_exposure/README.md)
 
 [Can a bronchodilator’s spirometry result predict how patients feel?](research/clinical_surrogates/README.md)
