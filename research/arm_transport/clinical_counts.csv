@@ -1,0 +1,5 @@
+trial,endpoint,active_events,active_total,control_events,control_total,source,location
+TRANSFORM,Any pneumothorax through day 45,18,65,0,32,https://www.accessdata.fda.gov/cdrh_docs/pdf18/P180002C.pdf,"Table 8, any pneumothorax from procedure to day 45"
+LIBERATE,Any pneumothorax through day 45,38,128,0,62,https://www.accessdata.fda.gov/cdrh_docs/pdf18/P180002B.pdf#page=32,"Table 16, treatment period"
+LIBERATE,Serious pneumothorax through day 45,34,128,0,62,https://doi.org/10.1164/rccm.201803-0590OC,Treatment-period serious adverse events (also FDA Table 17)
+LIBERATE,All-cause death through day 45,4,128,0,62,https://www.accessdata.fda.gov/cdrh_docs/pdf18/P180002B.pdf#page=32,"Treatment period, Table 16 continues on following page"
