@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### How much does maintenance azithromycin help people with frequent COPD exacerbations?
+
+COLUMBUS recorded 1.28 fewer exacerbations per person-year on azithromycin. Restricting treatment to the third with greatest predicted benefit in its 83-person external model evaluation retained an estimated 60% of the treat-all benefit. The selection rules need prospective evaluation. [Study and reproduction](research/treatment_setting/README.md)
+
 ### Does the telmisartan airway signal transfer beyond a pretreatment assay?
 
 Telmisartan pretreatment attenuated about 62% of the smoke-induced increase in mucus fluorescence-recovery half-time in a four-donor experiment. Serious COPD-coded events varied in direction across vascular trials. The next treatment test belongs in smoke-injured donor cells at measured airway exposure. [Telmisartan study](research/telmisartan/README.md)

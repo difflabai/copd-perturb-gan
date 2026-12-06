@@ -1,0 +1,15 @@
+# How much does maintenance azithromycin help people with frequent COPD exacerbations?
+
+Use MACRO’s 12-month randomized comparison of azithromycin and placebo to forecast COLUMBUS in people treated for at least three exacerbations in the preceding year. MACRO studied daily azithromycin and COLUMBUS used three doses weekly. Use the published adjusted rate ratios for recurrent exacerbations, transformed to minus log rate ratio. Obtain standard errors from the log width of the reported 95% intervals. Report the observed crude rates and absolute reductions, hearing effects, tolerability and the limits of smoking-subgroup evidence. Evaluate separately an independent publication that trained an individual treatment-effect model in MACRO and tested it in COLUMBUS. These reanalyses use the same trial participants. They add no third trial or randomized evaluation of treatment selection.
+
+## Forecast and comparison
+
+Reuse the four previously fitted treatment-trial models in this repository’s benefit–harm comparison. Each was trained without the target ingredient on historical pairs of trials, using the earlier standard error to put the two trial effects on a common scale. The weights use the ALZ Unified v17 recipe on ParticleGAN 0.16.2, both reference transport settings and seeds 22 and 251. The model receives only an earlier effect and its standard error. Treatment population, dose, external trial size and placebo rate provide no model inputs.
+
+Reproduce each checkpoint’s 4,096 draws. Apply the existing Gaussian-kernel conditional mean and average the two seeds within each variant. Compare zero, carry-forward, half carry-forward, ridge through zero and the existing empirical kernel regression. Choose the simple reference by the existing leave-one-ingredient-out historical mean absolute error. Use a 41-point grid across the earlier approximate 95% interval to show how sensitive a forecast is to its input, keeping the standard error and weights fixed. This range measures sensitivity to the earlier estimate. It does not estimate prediction interval coverage.
+
+Freeze all estimates in their own commit before the scoring script receives the later trial data. Report signed and absolute errors on the observed endpoint scale, and the difference between earlier and later effects with an approximate 95% interval using independent standard errors. For ratios score on the log scale and display native ratios too. Preserve the clinical measures and uncertainty separately by endpoint and trial. The clinical record was public and examples were inspected during study selection. This is retrospective external evaluation.
+
+[Historical training procedure](../benefit_harm_transfer/PROTOCOL.md) · [ALZ formulation](../patient_outcomes/formulation.json)
+
+The original protocol described both count analyses as negative binomial. The investigators describe negative binomial analysis for MACRO and Poisson analysis for COLUMBUS. The frozen inputs and endpoint use each publication’s reported rate ratio. [Analysis methods](https://doi.org/10.1136/thorax-2025-223095)
