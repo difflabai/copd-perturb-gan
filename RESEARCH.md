@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### How much exacerbation prevention does twice-daily acetylcysteine deliver in milder COPD?
+
+At the placebo rate in a two-year mild-to-moderate COPD trial, the adjusted effect of acetylcysteine corresponded to 7.2 fewer total attacks per 100 person-years (conditional 95% CI 1.4 more to 14.4 fewer). A secondary outcome showed fewer moderate or severe attacks, with little evidence of improved lung function. [Clinical evidence and forecast results](research/absolute_benefit/README.md)
+
 ### Do beta-blockers prevent attacks when prescribed specifically for COPD?
 
 Trials of metoprolol and bisoprolol found no clear reduction in recurrent exacerbations in people without a cardiac indication. Metoprolol increased the hazard of a first exacerbation requiring hospitalization. An unchanged-effect forecast from the metoprolol trial beat ParticleGAN on the bisoprolol trial. [Trials and forecast comparison](research/confirmation_drift/README.md)
