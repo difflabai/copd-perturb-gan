@@ -1,0 +1,31 @@
+{
+  "context": {
+    "source_sha256": "f61bc9edbb43ce302f50ce18e4d92a0a360e8e9b4039f2d2316af99f2e60e1d1",
+    "formulation_sha256": "d05242cc708831f50e7d6fca2f3166ab557727e630f03ba25b063b502716a12a",
+    "recipe": "unified_v17",
+    "release": "0.16.2",
+    "variant": "challenger",
+    "seed": 251,
+    "torch": "2.14.1+cu130",
+    "numpy": "1.26.4",
+    "initial_rates": {
+      "generator": 0.014,
+      "critic": 0.021,
+      "particles": 0.0406
+    }
+  },
+  "updates": 3000,
+  "final_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "learning_curve": {
+    "300": 0.05518470682123655,
+    "1000": 0.03980384744623655,
+    "3000": 0.008309706821236551
+  },
+  "forecast": [
+    0.350830078125
+  ]
+}
