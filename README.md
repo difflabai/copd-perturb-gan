@@ -1,5 +1,7 @@
 # Smoking-related COPD and alveolar repair
 
+[Which COPD add-ons reduced attacks, and which would the model have missed?](research/replication_priorities/README.md)
+
 **Current decision.** Daptomycin repeated a weak predicted RNA shift. On a 55-drug retrospective check, measured A549 responses found four HCC515 hits in five picks, compared with three for the AT2 model.
 
 [Research overview](RESEARCH.md) · [Candidate leaderboard](RESEARCH.md#candidate-leaderboard) · [Benchmark leaderboard](RESEARCH.md#benchmark-leaderboard) · [Branded report](https://difflabai.github.io/copd-perturb-gan/)
