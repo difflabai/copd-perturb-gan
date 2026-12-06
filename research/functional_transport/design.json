@@ -1,0 +1,20 @@
+{
+  "unit": "six-minute walk metres",
+  "higher_is_better": true,
+  "threshold": 30,
+  "rule": "below_change",
+  "active": "ACBT + WBBE",
+  "control": "WBBE",
+  "source": {
+    "filename": "imt-balance.xlsx",
+    "url": "https://ndownloader.figshare.com/files/30736376",
+    "rows": 32,
+    "sha256": "6cfa2485cb6c7a27899a359a3c6c84178beac71c8adc77687cb7ca797493c615"
+  },
+  "target": {
+    "filename": "acbt-walking.xlsx",
+    "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0349597.s001",
+    "rows": 51,
+    "sha256": "13e6242e128fee0eca34968f9f0461c97754d2d7a2df0eb6a49549f835337216"
+  }
+}
