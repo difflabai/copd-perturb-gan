@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Can one rehabilitation trial predict who will fall short of a 30-metre walking gain in another?
+
+When 26 of 51 COPD rehabilitation participants could be reassessed, the original ParticleGAN forecast found **4 of 11 documented shortfalls**. Prioritizing worse earlier function found 7. The most accurate simple score forecast had a mean absolute error of 14.6 metres, compared with 135.2 for ParticleGAN. [External validation and treatment outcomes](research/functional_transport/README.md)
+
 ### How much time does azithromycin add before a first COPD exacerbation?
 
 Among participants at elevated risk of an exacerbation, 250 mg of azithromycin daily alongside usual care yielded **31.6 additional days before a first treated COPD exacerbation** over 360 days compared with placebo. The published medians differed by 92 days. The 31.6-day estimate averages the time without a first attack across participants over the fixed window. [Trial curves and forecast results](research/event_free_time/README.md)

@@ -1,5 +1,7 @@
 # Smoking-related COPD and alveolar repair
 
+[Can one rehabilitation trial predict who will fall short of a 30-metre walking gain in another?](research/functional_transport/README.md)
+
 [How much time does azithromycin add before a first COPD exacerbation?](research/event_free_time/README.md)
 
 [Does simvastatin prevent attacks in smoking-related COPD?](research/statin_repurposing/README.md)
