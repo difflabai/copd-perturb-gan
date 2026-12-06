@@ -1,5 +1,7 @@
 # Smoking-related COPD and alveolar repair
 
+[Does early noninvasive ventilation reduce deaths during an acute COPD admission?](research/baseline_risk_transfer/README.md)
+
 [Does inspiratory muscle training add walking benefit to COPD rehabilitation?](research/prognostic_adjustment/README.md)
 
 [Does overnight oxygen delay death or long-term oxygen use in COPD?](research/replication_intervals/README.md)
