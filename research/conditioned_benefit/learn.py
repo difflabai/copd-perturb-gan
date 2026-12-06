@@ -45,7 +45,7 @@ def split(data, fold):
     return train, test, cut, supported
 
 
-def fit_or_draw(data, fold, variant, seed, replay, fit_directory=None):
+def fit_or_draw(data, fold, variant, seed, replay, fit_directory=None, *, observe_draws=None):
     train, _, _, _ = split(data, fold)
     development = pd.DataFrame(
         {
@@ -57,6 +57,8 @@ def fit_or_draw(data, fold, variant, seed, replay, fit_directory=None):
     means = {}
 
     def summarize(draws):
+        if observe_draws is not None:
+            observe_draws(draws)
         means.update({k: float(np.mean(v, dtype=np.float64)) for k, v in draws.items()})
 
     with TemporaryDirectory() as temporary:

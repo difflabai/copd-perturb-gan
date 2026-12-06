@@ -10,7 +10,7 @@ For repurposing, match the active ingredient and route to an achievable lung exp
 
 ### Can baseline activity limitations identify who benefits more from diaphragmatic stimulation?
 
-In 24 people assigned to active or sham stimulation, baseline activity limitations did not yield a reproducible selection rule. ParticleGAN estimated the between-arm differences more accurately than the simple forecasts in one held-out half and less accurately in the other. [Held-out treatment choices and functional outcomes](research/conditioned_benefit/README.md)
+In 24 people assigned to active or sham stimulation, baseline activity limitations did not yield a reproducible selection rule. ParticleGAN estimated the between-arm differences more accurately than the simple forecasts in one held-out half and less accurately in the other. All 24 source participants improved by at least four points under their assigned treatment. A separate question is how many would have improved at least three points more under stimulation than under sham. The observed distributions admit 42% to 75% under different ways of pairing outcomes across arms. Sampling uncertainty is large enough for a conservative 95% population range of 0% to 100%. [Held-out treatment choices and functional outcomes](research/conditioned_benefit/README.md)
 
 ### Does diaphragmatic stimulation add a measurable daily-activity benefit in COPD?
 

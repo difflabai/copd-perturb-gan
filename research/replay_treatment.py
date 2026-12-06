@@ -795,9 +795,10 @@ STUDIES = {
         ],
     ),
     "conditioned_benefit": (
-        [["evaluate.py"], ["routing.py"], ["interactions.py"]],
+        [["evaluate.py"], ["routing.py"], ["interactions.py"], ["external.py"]],
         ["support.csv", "contrasts.csv", "scores.csv", "policies.csv", "decision.json",
-         "route_probe.csv", "paired_fits.csv", "interactions.csv", "functional_events.csv"],
+         "route_probe.csv", "paired_fits.csv", "interactions.csv", "functional_events.csv",
+         "additional_response.csv", "external_effects.csv"],
     ),
     "baseline_prognosis": (
         [["clinical.py"], ["patient_events.py"], ["evaluate.py"], ["compare_fits.py"]],
