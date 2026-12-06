@@ -1,5 +1,7 @@
 # Smoking-related COPD and alveolar repair
 
+[Does scheduled morphine improve severe chronic breathlessness?](research/symptom_relief/README.md)
+
 [Does nutritional support after a COPD admission improve survival?](research/nutrition_outcomes/README.md)
 
 [How much pulmonary rehabilitation can people complete at home?](research/home_program/README.md)

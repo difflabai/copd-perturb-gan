@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Does scheduled morphine improve severe chronic breathlessness?
+
+A favorable post hoc COPD subgroup did not predict four-week relief in MABEL. The later trial excluded its one-point average improvement target and recorded 13 versus two study-drug withdrawals among treated participants. The COPD-only BEAMS trial also found no clear early benefit. [Trial contrasts, functional outcomes and forecast checks](research/symptom_relief/README.md)
+
 ### Does nutritional support after a COPD admission improve survival?
 
 A post hoc analysis of malnourished older adults admitted for COPD found 3 versus 11 deaths by day 90 with the multinutrient drink versus placebo. Readmissions showed no clear improvement. Comparing the remaining parent-trial participants leaves the size of any COPD-specific benefit uncertain. In a separate exacerbation trial, adding nutrition support to early rehabilitation improved quadriceps strength, while six-minute walking distance remained uncertain. [Trial evidence and forecasts](research/nutrition_outcomes/README.md)
