@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Which COPD screen concentrations still need a direct measurement?
+
+On 1,009 additional compounds, calibrated linear interpolation would have skipped 1,581 of 3,027 intermediate A549 measurements with zero threshold losses missed. ParticleGAN would have overlooked 194 losses without calibration and supported no omissions after calibration. Use the simple rule to plan repeats in this assay. Osteoglycin provides a separate cellular comparator in stage IV COPD organoids. [Dose decisions and independent functional measurements](research/assay_clearance/README.md)
+
 ### How much exacerbation prevention does twice-daily acetylcysteine deliver in milder COPD?
 
 At the placebo rate in a two-year mild-to-moderate COPD trial, the adjusted effect of acetylcysteine corresponded to 7.2 fewer total attacks per 100 person-years (conditional 95% CI 1.4 more to 14.4 fewer). A secondary outcome showed fewer moderate or severe attacks. The estimate for time before the first such attack was 13 additional days over two years (95% CI −20 to +46). [Clinical evidence and forecast results](research/absolute_benefit/README.md)

@@ -1,0 +1,75 @@
+{
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11937367/",
+  "assets": [
+    {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11937367.1/41536_2025_404_Fig4_HTML.jpg",
+      "sha256": "61c8787c2df838cb23fc39c6036b1ea5ad8c01953012d84848dfa74e2079535c"
+    },
+    {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11937367.1/41536_2025_404_Fig6_HTML.jpg",
+      "sha256": "24a7581388dbae1c1873f2f234ae3e76ec33c47fece044cf98cdfa874aaab288"
+    },
+    {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11937367.1/41536_2025_404_MOESM8_ESM.xlsx",
+      "sha256": "5c169d953e4c68b9d85354900fc08a5ed138d34217020ebaedb15b0dcae0f608"
+    }
+  ],
+  "panels": [
+    {
+      "panel": "4j",
+      "asset_index": 0,
+      "context": "full-length osteoglycin",
+      "endpoint": "colony formation efficiency (%)",
+      "summary": "mean",
+      "axis_y": [
+        633,
+        496.5
+      ],
+      "top_value": 3,
+      "arms": [
+        {
+          "name": "vehicle",
+          "dose": 0,
+          "x": 508,
+          "y": 564.5,
+          "n": 5
+        },
+        {
+          "name": "osteoglycin",
+          "dose": 0.3,
+          "x": 559,
+          "y": 547.5,
+          "n": 5
+        }
+      ]
+    },
+    {
+      "panel": "6f",
+      "asset_index": 1,
+      "context": "osteoglycin fragment",
+      "endpoint": "colony formation efficiency (%)",
+      "summary": "mean",
+      "axis_y": [
+        246,
+        138
+      ],
+      "top_value": 5,
+      "arms": [
+        {
+          "name": "vehicle",
+          "dose": 0,
+          "x": 673,
+          "y": 215.5,
+          "n": 5
+        },
+        {
+          "name": "fragment",
+          "dose": 0.3,
+          "x": 715,
+          "y": 202,
+          "n": 5
+        }
+      ]
+    }
+  ]
+}

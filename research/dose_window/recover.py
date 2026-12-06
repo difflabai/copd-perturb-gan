@@ -14,16 +14,17 @@ sys.path.insert(0, str(PARENT))
 from extract import identity, source
 
 
-def extract(cache, out):
+def extract(cache, out, catalog=None):
     RDLogger.DisableLog("rdApp.warning")
     cache.mkdir(parents=True, exist_ok=True)
     values, annotations, cells = source(cache, "secondary")
-    catalog = (
-        pd.read_csv(PARENT / "coverage.csv")
-        .dropna(subset=["point"])
-        .sort_values("rank")
-        .drop_duplicates("point")
-    )
+    if catalog is None:
+        catalog = (
+            pd.read_csv(PARENT / "coverage.csv")
+            .dropna(subset=["point"])
+            .sort_values("rank")
+            .drop_duplicates("point")
+        )
     meta = pd.read_csv(annotations)
     # Some released tables round the same nominal fourfold dilution differently.
     ratio = abs(meta.dose.to_numpy()[:, None] / DOSES[None, :] - 1.0)
