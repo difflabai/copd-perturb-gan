@@ -75,6 +75,26 @@ STUDIES = {
             "clinical.json",
         ],
     ),
+    "event_readout": (
+        [
+            ["readout.py", "freeze"],
+            ["readout.py", "score"],
+            ["resample.py"],
+            ["bounds.py"],
+        ],
+        [
+            "cutoffs.csv",
+            "source_risks.csv",
+            "forecasts.csv",
+            "scores.csv",
+            "paired.csv",
+            "decision.json",
+            "resamples.csv",
+            "event_bounds.csv",
+            "time_bounds.csv",
+            "time_summary.csv",
+        ],
+    ),
     "clinical_decision_transfer": (
         [
             ["policy.py", "freeze"],

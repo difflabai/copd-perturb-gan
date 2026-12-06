@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### How many patients might gain three months before readmission or death?
+
+The HOT-HMV survival curves allow 25.6% to 54.9% of patients to gain at least three months before first readmission or death within one year, conditional on the estimated curves. The source-calibrated mortality model did not establish an advantage over simpler forecasts. [Treatment benefit and model readout](research/event_readout/README.md)
+
 ### How much time does home ventilation add before a first readmission or death?
 
 In HOT-HMV, patients with persistent hypercapnia and hypoxemia had an estimated 6.42 versus 3.57 months alive before a first readmission or death during one year. Adding nocturnal home ventilation to oxygen gained about 87 days on this measure. The mortality comparison remained uncertain. [Treatment timing study](research/treatment_timing/README.md)
