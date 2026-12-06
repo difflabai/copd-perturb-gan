@@ -1,5 +1,7 @@
 # Which COPD add-ons would a two-place research shortlist miss?
 
+[Forecasts of exacerbations with and without COPD add-ons](background_risk/README.md)
+
 [Blood eosinophils, steroid exposure and treatment failure after hospital admission](care_setting/README.md) · [Source-only calibration and later trial results](risk_readout/README.md)
 
 The model’s confirmation-probability ranking selected dupilumab and benralizumab. It missed favorable exacerbation intervals for mepolizumab and ensifentrine. The same-drug probability ranking captured dupilumab and mepolizumab.
