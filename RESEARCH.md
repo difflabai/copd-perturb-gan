@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Which COPD screen concentrations still need a direct measurement?
+
+ParticleGAN would have cleared 2.5 µM dasatinib and selumetinib even though A549 abundance at that dose fell to about 19% and 18% of vehicle. After calibration, log-dose linear interpolation would have skipped 28 of 93 intermediate measurements with zero observed threshold errors. The model supported no omissions. [Dose decisions and independent functional measurements](research/assay_clearance/README.md)
+
 ### How much exacerbation prevention does twice-daily acetylcysteine deliver in milder COPD?
 
 At the placebo rate in a two-year mild-to-moderate COPD trial, the adjusted effect of acetylcysteine corresponded to 7.2 fewer total attacks per 100 person-years (conditional 95% CI 1.4 more to 14.4 fewer). A secondary outcome showed fewer moderate or severe attacks. The estimate for time before the first such attack was 13 additional days over two years (95% CI −20 to +46). [Clinical evidence and forecast results](research/absolute_benefit/README.md)
