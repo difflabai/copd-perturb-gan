@@ -1,0 +1,30 @@
+{
+  "copd_cmax_ng_ml": 695.4,
+  "molecular_weight_g_mol": 392.49,
+  "basolateral_medium_uM": 10,
+  "treated_velocity_um_s": 2.7,
+  "smoke_velocity_um_s": 0.27,
+  "copd_auc12": 7590,
+  "historical_cf_auc12": 10600,
+  "cat_change_active": -0.7,
+  "cat_change_placebo": -1,
+  "sources": {
+    "human_airway": "https://doi.org/10.1371/journal.pone.0039809",
+    "copd_pk_and_cat": "https://doi.org/10.1164/rccm.202407-1302OC",
+    "molecular_weight": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/203188s044lbl.pdf"
+  },
+  "note": "The peak is total systemic concentration. AUC numbers are 12-hour systemic exposure values in the same units. CAT is lower-is-better at day 84.",
+  "telmisartan": {
+    "basolateral_uM": 1,
+    "single_dose_80mg_cmax_ng_ml": 245,
+    "molecular_weight_g_mol": 514.62,
+    "cftr_donors": 3,
+    "bk_donors": 6,
+    "mucus_donors": 4,
+    "sources": {
+      "airway": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12188546/",
+      "cmax": "https://pdf.hres.ca/dpd_pm/00071588.PDF",
+      "molecular_weight": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/020850s045lbl.pdf"
+    }
+  }
+}

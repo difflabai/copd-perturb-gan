@@ -1,0 +1,46 @@
+panel,coverage_percent,method,compound,point,n_calibration,prediction,lower,upper,observed,call,observed_pass,covered
+leave_one_compound_out,75,identity,ACSS2i,ACSS2i,4,11.881188,-2.970297,26.732673,-23.762376,measure,False,False
+leave_one_compound_out,75,identity,CTSCi,CTSCi,4,-1.4851485,-37.1287125,34.1584155,-10.39604,measure,False,True
+leave_one_compound_out,75,identity,GSK,GSK,4,0,-35.643564,35.643564,13.366337,measure,False,True
+leave_one_compound_out,75,identity,LEPR,LEPR,4,19.80198,-15.841584,55.445544,5.9405941,measure,False,True
+leave_one_compound_out,75,identity,L-alanine,L-alanine,4,17.821782,-17.821782,53.465346,2.970297,measure,False,True
+separate_cAMP_panel,80,identity,Forskolin,Forskolin,5,-88,-123.643564,-52.356436,-4,fail,False,False
+separate_cAMP_panel,80,identity,IBMX,IBMX,5,-49.33333333,-84.97689733,-13.68976933,-3,fail,False,False
+separate_cAMP_panel,80,identity,Dibutyryl cAMP,Dibutyryl cAMP,5,-34.66666667,-70.31023067,0.97689733,-5,fail,False,True
+separate_cAMP_panel,80,identity,Olodaterol,Olodaterol,5,-20,-55.643564,15.643564,-1,fail,False,True
+leave_one_compound_out,75,median,ACSS2i,ACSS2i,4,7.4257426,-10.39604,25.2475252,-23.762376,measure,False,False
+leave_one_compound_out,75,median,CTSCi,CTSCi,4,7.4257426,-23.762376,38.6138612,-10.39604,measure,False,True
+leave_one_compound_out,75,median,GSK,GSK,4,7.4257426,-23.762376,38.6138612,13.366337,measure,False,True
+leave_one_compound_out,75,median,LEPR,LEPR,4,7.4257426,-23.762376,38.6138612,5.9405941,measure,False,True
+leave_one_compound_out,75,median,L-alanine,L-alanine,4,7.4257426,-23.762376,38.6138612,2.970297,measure,False,True
+separate_cAMP_panel,80,median,Forskolin,Forskolin,5,7.4257426,-23.762376,38.6138612,-4,measure,False,True
+separate_cAMP_panel,80,median,IBMX,IBMX,5,7.4257426,-23.762376,38.6138612,-3,measure,False,True
+separate_cAMP_panel,80,median,Dibutyryl cAMP,Dibutyryl cAMP,5,7.4257426,-23.762376,38.6138612,-5,measure,False,True
+separate_cAMP_panel,80,median,Olodaterol,Olodaterol,5,7.4257426,-23.762376,38.6138612,-1,measure,False,True
+leave_one_compound_out,75,ridge,ACSS2i,ACSS2i,4,4.833177571,-7.693821107,17.36017625,-23.762376,fail,False,False
+leave_one_compound_out,75,ridge,CTSCi,CTSCi,4,2.130958678,-26.46459489,30.72651225,-10.39604,measure,False,True
+leave_one_compound_out,75,ridge,GSK,GSK,4,2.431205222,-26.16434835,31.02675879,13.366337,measure,False,True
+leave_one_compound_out,75,ridge,LEPR,LEPR,4,6.43449247,-22.1610611,35.03004604,5.9405941,measure,False,True
+leave_one_compound_out,75,ridge,L-alanine,L-alanine,4,6.034163745,-22.56138983,34.62971732,2.970297,measure,False,True
+separate_cAMP_panel,80,ridge,Forskolin,Forskolin,5,-15.35940349,-43.95495706,13.23615008,-4,fail,False,True
+separate_cAMP_panel,80,ridge,IBMX,IBMX,5,-7.542317843,-36.13787141,21.05323573,-3,fail,False,True
+separate_cAMP_panel,80,ridge,Dibutyryl cAMP,Dibutyryl cAMP,5,-4.577216391,-33.17276996,24.01833718,-5,fail,False,True
+separate_cAMP_panel,80,ridge,Olodaterol,Olodaterol,5,-1.61211494,-30.20766851,26.98343863,-1,measure,False,True
+leave_one_compound_out,75,primary,ACSS2i,ACSS2i,4,-2.657691088,-20.18447562,14.86909345,-23.762376,fail,False,False
+leave_one_compound_out,75,primary,CTSCi,CTSCi,4,-4.160447535,-25.26513245,16.94423738,-10.39604,fail,False,True
+leave_one_compound_out,75,primary,GSK,GSK,4,-4.160447535,-25.26513245,16.94423738,13.366337,fail,False,True
+leave_one_compound_out,75,primary,LEPR,LEPR,4,-2.765741085,-23.870426,18.33894383,5.9405941,fail,False,True
+leave_one_compound_out,75,primary,L-alanine,L-alanine,4,-2.765741085,-23.870426,18.33894383,2.970297,fail,False,True
+separate_cAMP_panel,80,primary,Forskolin,Forskolin,5,7.719186206,-13.38549871,28.82387112,-4,measure,False,True
+separate_cAMP_panel,80,primary,IBMX,IBMX,5,7.719186206,-13.38549871,28.82387112,-3,measure,False,True
+separate_cAMP_panel,80,primary,Dibutyryl cAMP,Dibutyryl cAMP,5,7.719186206,-13.38549871,28.82387112,-5,measure,False,True
+separate_cAMP_panel,80,primary,Olodaterol,Olodaterol,5,7.719186206,-13.38549871,28.82387112,-1,measure,False,True
+leave_one_compound_out,75,challenger,ACSS2i,ACSS2i,4,-2.657691088,-20.18447562,14.86909345,-23.762376,fail,False,False
+leave_one_compound_out,75,challenger,CTSCi,CTSCi,4,-4.160447535,-25.26513245,16.94423738,-10.39604,fail,False,True
+leave_one_compound_out,75,challenger,GSK,GSK,4,-4.160447535,-25.26513245,16.94423738,13.366337,fail,False,True
+leave_one_compound_out,75,challenger,LEPR,LEPR,4,-2.765741085,-23.870426,18.33894383,5.9405941,fail,False,True
+leave_one_compound_out,75,challenger,L-alanine,L-alanine,4,-2.765741085,-23.870426,18.33894383,2.970297,fail,False,True
+separate_cAMP_panel,80,challenger,Forskolin,Forskolin,5,7.719186206,-13.38549871,28.82387112,-4,measure,False,True
+separate_cAMP_panel,80,challenger,IBMX,IBMX,5,7.719186206,-13.38549871,28.82387112,-3,measure,False,True
+separate_cAMP_panel,80,challenger,Dibutyryl cAMP,Dibutyryl cAMP,5,7.719186206,-13.38549871,28.82387112,-5,measure,False,True
+separate_cAMP_panel,80,challenger,Olodaterol,Olodaterol,5,7.719186206,-13.38549871,28.82387112,-1,measure,False,True

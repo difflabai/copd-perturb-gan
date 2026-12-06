@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Which airway result merits a COPD retest?
+
+Oral ivacaftor failed to improve mucus clearance in a randomized COPD trial. Telmisartan improved mucus viscosity in a four-donor pretreatment assay. A post-smoke retest at measured epithelial exposure would determine whether it can reverse an established deficit. [Assay and exposure comparison](research/assay_exposure/README.md)
+
 ### Can a bronchodilator’s spirometry result predict how patients feel?
 
 Both ensifentrine trials improved trough FEV1. ParticleGAN predicted the same 2.58-point SGRQ advantage for both. The trials measured 2.3 and 0.5 points. Using two directly reported source contrasts changed the projections to 1.72 and 1.72. Replication of the spirometry result left the magnitude of quality-of-life benefit uncertain. [Held-out trial evidence](research/clinical_surrogates/README.md)
