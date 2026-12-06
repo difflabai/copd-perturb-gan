@@ -1,0 +1,253 @@
+{
+  "observed_threshold_ranges": [
+    {
+      "subgroup": "upper_low",
+      "action": "medical",
+      "optimal_at_some_nonnegative_burden": true,
+      "lower": 0.37836438923395443,
+      "upper": null
+    },
+    {
+      "subgroup": "upper_low",
+      "action": "surgery",
+      "optimal_at_some_nonnegative_burden": true,
+      "lower": 0.0,
+      "upper": 0.37836438923395443
+    },
+    {
+      "subgroup": "upper_high",
+      "action": "medical",
+      "optimal_at_some_nonnegative_burden": true,
+      "lower": 0.30000000000000004,
+      "upper": null
+    },
+    {
+      "subgroup": "upper_high",
+      "action": "surgery",
+      "optimal_at_some_nonnegative_burden": true,
+      "lower": 0.0,
+      "upper": 0.30000000000000004
+    },
+    {
+      "subgroup": "other_low",
+      "action": "medical",
+      "optimal_at_some_nonnegative_burden": true,
+      "lower": 0.29417620706819314,
+      "upper": null
+    },
+    {
+      "subgroup": "other_low",
+      "action": "surgery",
+      "optimal_at_some_nonnegative_burden": true,
+      "lower": 0.0,
+      "upper": 0.29417620706819314
+    },
+    {
+      "subgroup": "other_high",
+      "action": "medical",
+      "optimal_at_some_nonnegative_burden": true,
+      "lower": 0.03520208604954368,
+      "upper": null
+    },
+    {
+      "subgroup": "other_high",
+      "action": "surgery",
+      "optimal_at_some_nonnegative_burden": true,
+      "lower": 0.0,
+      "upper": 0.03520208604954368
+    }
+  ],
+  "possible_overlap_in_observed_sample": [
+    {
+      "subgroup": "upper_low",
+      "arms": {
+        "medical": {
+          "n": 92,
+          "exercise": 0,
+          "quality": 9,
+          "both": [
+            0,
+            0
+          ],
+          "quality_without_exercise": [
+            9,
+            9
+          ]
+        },
+        "surgery": {
+          "n": 84,
+          "exercise": 25,
+          "quality": 40,
+          "both": [
+            0,
+            25
+          ],
+          "quality_without_exercise": [
+            15,
+            40
+          ]
+        }
+      },
+      "quality_only_risk_difference_bounds_per_1000": [
+        80.74534161490683,
+        378.36438923395445
+      ]
+    },
+    {
+      "subgroup": "upper_high",
+      "arms": {
+        "medical": {
+          "n": 138,
+          "exercise": 4,
+          "quality": 15,
+          "both": [
+            0,
+            4
+          ],
+          "quality_without_exercise": [
+            11,
+            15
+          ]
+        },
+        "surgery": {
+          "n": 115,
+          "exercise": 17,
+          "quality": 47,
+          "both": [
+            0,
+            17
+          ],
+          "quality_without_exercise": [
+            30,
+            47
+          ]
+        }
+      },
+      "quality_only_risk_difference_bounds_per_1000": [
+        152.17391304347828,
+        328.98550724637687
+      ]
+    },
+    {
+      "subgroup": "other_low",
+      "arms": {
+        "medical": {
+          "n": 41,
+          "exercise": 3,
+          "quality": 3,
+          "both": [
+            0,
+            3
+          ],
+          "quality_without_exercise": [
+            0,
+            3
+          ]
+        },
+        "surgery": {
+          "n": 49,
+          "exercise": 6,
+          "quality": 18,
+          "both": [
+            0,
+            6
+          ],
+          "quality_without_exercise": [
+            12,
+            18
+          ]
+        }
+      },
+      "quality_only_risk_difference_bounds_per_1000": [
+        171.72722747635638,
+        367.34693877551024
+      ]
+    },
+    {
+      "subgroup": "other_high",
+      "arms": {
+        "medical": {
+          "n": 59,
+          "exercise": 2,
+          "quality": 7,
+          "both": [
+            0,
+            2
+          ],
+          "quality_without_exercise": [
+            5,
+            7
+          ]
+        },
+        "surgery": {
+          "n": 65,
+          "exercise": 2,
+          "quality": 10,
+          "both": [
+            0,
+            2
+          ],
+          "quality_without_exercise": [
+            8,
+            10
+          ]
+        }
+      },
+      "quality_only_risk_difference_bounds_per_1000": [
+        4.4328552803129115,
+        69.10039113428945
+      ]
+    }
+  ],
+  "functional_cohort_weight_sensitivity": [
+    {
+      "method": "empirical",
+      "eligible_n": 643,
+      "active_fraction": 0.6671850699844479,
+      "functional_cohort_benefit_per_1000": 221.60518274521925,
+      "functional_cohort_net_per_1000": 154.88667574677447
+    },
+    {
+      "method": "primary",
+      "eligible_n": 643,
+      "active_fraction": 0.0,
+      "functional_cohort_benefit_per_1000": 0.0,
+      "functional_cohort_net_per_1000": 0.0
+    },
+    {
+      "method": "challenger",
+      "eligible_n": 643,
+      "active_fraction": 0.0,
+      "functional_cohort_benefit_per_1000": 0.0,
+      "functional_cohort_net_per_1000": 0.0
+    },
+    {
+      "method": "half_effect",
+      "eligible_n": 643,
+      "active_fraction": 0.2737169517884914,
+      "functional_cohort_benefit_per_1000": 103.56474728643231,
+      "functional_cohort_net_per_1000": 76.19305210758317
+    },
+    {
+      "method": "no_benefit",
+      "eligible_n": 643,
+      "active_fraction": 0.0,
+      "functional_cohort_benefit_per_1000": 0.0,
+      "functional_cohort_net_per_1000": 0.0
+    },
+    {
+      "method": "uniform_medical",
+      "eligible_n": 643,
+      "active_fraction": 0.0,
+      "functional_cohort_benefit_per_1000": 0.0,
+      "functional_cohort_net_per_1000": 0.0
+    },
+    {
+      "method": "uniform_surgery",
+      "eligible_n": 643,
+      "active_fraction": 1.0,
+      "functional_cohort_benefit_per_1000": 269.5692843101972,
+      "functional_cohort_net_per_1000": 169.5692843101972
+    }
+  ]
+}

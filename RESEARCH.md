@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Who gains quality of life after lung-volume-reduction surgery?
+
+In NETT, surgery produced 378 more quality-of-life responders per 1,000 in the upper-lobe, low-exercise group. In non-upper-lobe, low-exercise patients, quality of life also improved, while 90-day mortality increased. [Randomized treatment decisions](research/clinical_decision_transfer/README.md)
+
 ### Adding roflumilast for COPD with recurrent exacerbations
 
 In RE²SPOND the exacerbation rate ratio was 0.92 (95% CI 0.81 to 1.04) and adverse-event withdrawals increased. A separate randomized comparison found 62 fewer discontinuations per 1,000 with a four-week lower-dose start. [Trial evidence and forecasts](research/benefit_harm_transfer/README.md)
