@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Does adding balance training to pulmonary rehabilitation prevent falls?
+
+Adding balance training produced 1.28 falls per person-year in both randomized arms with falls data. The design-time model forecast missed the active rate by more than simply carrying the protocol comparator forward. [Study and reproduction](research/falls/README.md)
+
 ### How much does maintenance azithromycin help people with frequent COPD exacerbations?
 
 COLUMBUS recorded 1.28 fewer exacerbations per person-year on azithromycin. Restricting treatment to the third with greatest predicted benefit in its 83-person external model evaluation retained an estimated 60% of the treat-all benefit. The selection rules need prospective evaluation. [Study and reproduction](research/treatment_setting/README.md)
