@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Does early noninvasive ventilation reduce deaths during an acute COPD admission?
+
+During an acute COPD admission with respiratory acidosis, hospital mortality was 12/118 with noninvasive ventilation plus usual treatment and 24/118 with usual treatment alone in the ward trial. That is 10.2 fewer deaths per 100 (unadjusted 95% CI 0.9 to 19.4). [Trial evidence and forecast comparison](research/baseline_risk_transfer/README.md)
+
 ### Does inspiratory muscle training add walking benefit to COPD rehabilitation?
 
 In the eight-week pilot, walking distance increased 42.25 metres with inspiratory plus endurance training and 29.75 metres with endurance training alone. A larger sham-controlled trial in people with inspiratory weakness found 0.3 metres of additional walking benefit on average (95% CI −13 to 14). [Trial evidence and model comparison](research/prognostic_adjustment/README.md)
