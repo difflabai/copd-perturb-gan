@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### How many people might feel better with add-on dupilumab?
+
+In the NOTUS week-52 analysis, 128 of 362 dupilumab recipients and 93 of 359 placebo recipients had a documented improvement of at least 12 points in respiratory quality of life. The difference was 9.5 per 100 patients. Patient selection, incomplete follow-up and the response threshold matter when interpreting this result. [Ordered outcomes and external validation](research/ordinal_benefit/README.md)
+
 ### Which add-on treatments repeatedly reduced COPD exacerbations?
 
 Of the four programs in this panel, dupilumab met the two-trial test for fewer moderate or severe exacerbations after adjustment across drugs. In two trials of patients with recurrent exacerbations and elevated blood eosinophils, it prevented about 32 and 44 exacerbations per 100 patient-years. [Replication evidence and forecast accuracy](research/replicated_benefit/README.md)
