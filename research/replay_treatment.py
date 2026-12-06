@@ -715,6 +715,10 @@ STUDIES = {
             "functional_context.csv",
         ],
     ),
+    "home_program": (
+        [["freeze.py"], ["evaluate.py"], ["clinical.py"]],
+        ["forecasts.csv", "scores.csv", "results.csv", "count_results.csv"],
+    ),
 }
 
 
