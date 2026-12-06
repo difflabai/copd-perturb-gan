@@ -1,0 +1,24 @@
+# Does simvastatin prevent attacks in smoking-related COPD?
+
+The large STATCOPE trial found **1.36 versus 1.39 COPD exacerbations per person-year** with simvastatin 40 mg/day and placebo (primary analysis p=0.54). It enrolled 885 people at high exacerbation risk with at least 10 pack-years of smoking, mean 50.6 pack-years and mean FEV₁ 41.6% predicted. It excluded people with diabetes, cardiovascular disease or another indication for a statin. The registry reports COPD hospitalization rates of 0.31 per person-year in both groups. The primary publication reported similar nonfatal serious-event rates and 28 versus 30 deaths. [STATCOPE](https://pubmed.ncbi.nlm.nih.gov/24836125/) · [Registry denominators and hospitalization rates](https://clinicaltrials.gov/study/NCT01061671?tab=results)
+
+An independent Austrian trial assigned 209 people with GOLD grades 2–4 to the same dose or placebo for up to one year. Time to the first exacerbation favored simvastatin (HR 0.51, 95% CI 0.34–0.75). The recurrent exacerbation rates were 1.45 versus 1.90 per person-year (rate ratio 0.77, 0.60–0.99). Quality of life, six-minute walking distance and lung function showed no clear benefit. More people withdrew on simvastatin, 39/105 versus 29/104, a difference of 9.3 per 100 (95% CI −3.4 to +21.5). Four active-arm participants withdrew with myopathy. Differential withdrawal complicates the time-to-event and recurrent-event comparisons. Neither study establishes which smoking or cessation subgroup benefits. [Austrian trial](https://pubmed.ncbi.nlm.nih.gov/33574076/) · [Withdrawal reasons](https://publications.ersnet.org/content/erj/58/1/2001798.full.pdf#page=3) · [Withdrawal calculation](event_differences.csv)
+
+The larger trial and smaller trial differ in the scope of their evidence. Their estimated rate ratios differ by a factor of 0.79 (approximate 95% CI 0.58–1.06), so true differences between the settings remain uncertain. Assuming a common effect gives a rate ratio of 0.91 (0.80–1.04, unrounded lower limit 0.797). The combined evidence is too uncertain to rely on starting simvastatin solely to prevent COPD attacks. For a trial-supported option in selected people at increased exacerbation risk, a separate one-year azithromycin trial reported rates of 1.48 versus 1.83 on usual care plus placebo. It excluded people with hearing impairment, tachycardia or apparent QT-prolongation risk, and hearing decrements were more frequent with azithromycin. [Clinical contrasts](contrasts.csv) · [Azithromycin trial](https://pubmed.ncbi.nlm.nih.gov/21864166/)
+
+## Could STATCOPE predict the Austrian result?
+
+The crude rate ratio from the STATCOPE registry was 0.98. We reconstructed its standard error from the reported arm means, dispersions and analysis denominators. Its approximate interval (0.83–1.15) comes from the delta method. The trial's negative-binomial analysis supplies the primary p value. In the Austrian trial the published recurrent rate ratio was 0.77. The primary ParticleGAN predicted 1.03, and its central 80% forecast interval missed the later estimate. The learned rule predicted 0.98 after rounding and achieved the lowest distributional score by allowing greater variation. Carrying the earlier point estimate forward gave the smallest median error. Neither method met both criteria. Under the narrowest projected standard error the Student t comparator had the best distributional score. [Registry results](https://clinicaltrials.gov/study/NCT01061671?tab=results) · [Scores](scores.csv) · [Learned parameters](calibration.csv)
+
+## Reproduce the forecast
+
+Only the earlier statin trial and eight paired drug programs from the other two diseases enter the forecast. Predict the later trial’s standard error from the median ratio of later to earlier standard errors in those development programs. The ParticleGAN distribution uses four frozen disease-held-out fits (two variants, seeds 22 and 251) trained with ParticleGAN 0.16.2 and the ALZ Unified v17 configuration. A separate linear model learns the fraction of the earlier effect to retain. Its residual variance is calibrated using predictions that each leave out an entire development drug program. No later statin result or sampling precision enters either model. All trial reports were already public. These forecasts apply to study estimates and cannot identify individual responders. [Protocol](PROTOCOL.md) · [Training programs and fitted weights](../confirmation_drift/README.md) · [Formulation](../patient_outcomes/formulation.json)
+
+Use the treatment research environment and run these commands from the repository root. The forecast can be regenerated with the later trial and all scoring files removed.
+
+```sh
+python -B research/statin_repurposing/forecast.py
+python -B research/statin_repurposing/score.py
+python -B research/verify_formulation.py --check-pypi
+python -B research/replay_treatment.py
+```
