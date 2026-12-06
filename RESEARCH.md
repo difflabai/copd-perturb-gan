@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Respiratory quality of life after oral rinse
+
+In the eight-week CLIMB pilot, 10 of 20 assessed chlorhexidine recipients and 5 of 20 placebo recipients reported a clinically meaningful improvement in respiratory quality of life. All four withdrawals occurred in the active arm. [Randomized functional outcomes and model comparison](research/functional_response/README.md)
+
 ### Oral steroids by eosinophil count during an exacerbation
 
 The blood-eosinophil strategy reduced steroid prescribing in STARR2. ParticleGAN trained on an earlier trial predicted almost no difference in treatment failure for low-eosinophil episodes. [External subgroup comparison](research/subgroup_transfer/README.md)

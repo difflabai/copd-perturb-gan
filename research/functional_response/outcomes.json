@@ -1,0 +1,71 @@
+{
+  "arms": {
+    "active": {
+      "randomized": 24,
+      "measured": 20,
+      "responded": 10,
+      "missing": 4,
+      "rate_measured": 0.5,
+      "rate_bounds": [
+        0.4166666666666667,
+        0.5833333333333334
+      ]
+    },
+    "placebo": {
+      "randomized": 20,
+      "measured": 20,
+      "responded": 5,
+      "missing": 0,
+      "rate_measured": 0.25,
+      "rate_bounds": [
+        0.25,
+        0.25
+      ]
+    }
+  },
+  "effects": {
+    "active": {
+      "measured_difference": 0.25,
+      "missing_outcome_bounds": [
+        0.16666666666666669,
+        0.33333333333333337
+      ],
+      "measured_score_ci95": [
+        -0.04683558308331853,
+        0.49364621698518074
+      ],
+      "completion_score_envelope95": [
+        -0.11156139502803131,
+        0.5539301827695045
+      ]
+    }
+  },
+  "additional": {
+    "active": {
+      "bcss_measured": 19,
+      "mean_bcss_change": -0.3323315789473685,
+      "oral_irritation_n": 18,
+      "oral_irritation_events": 0,
+      "teeth_discoloration_n": 18,
+      "teeth_discoloration_events": 0,
+      "withdrawn": 4,
+      "current_smokers": 6,
+      "median_pack_years": 50.0,
+      "mean_sgrq_change": -4.6775,
+      "sd_sgrq_change": 8.040234923904833
+    },
+    "placebo": {
+      "bcss_measured": 18,
+      "mean_bcss_change": -0.10978722222222219,
+      "oral_irritation_n": 19,
+      "oral_irritation_events": 1,
+      "teeth_discoloration_n": 19,
+      "teeth_discoloration_events": 1,
+      "withdrawn": 0,
+      "current_smokers": 7,
+      "median_pack_years": 50.0,
+      "mean_sgrq_change": 1.6975000000000002,
+      "sd_sgrq_change": 8.928712923690862
+    }
+  }
+}
