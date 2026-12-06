@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Do fewer COPD exacerbations translate into fewer hospital-level attacks?
+
+In ETHOS, high-dose budesonide triple therapy reduced moderate or severe exacerbations relative to dual bronchodilators. At least one severe attack occurred in 219/2,137 versus 239/2,120 people. The absolute reduction in people with a severe attack remains uncertain. [Trial outcomes and external forecasts](research/severe_outcomes/README.md)
+
 ### How reproducible is the absolute exacerbation benefit of nebulized ensifentrine?
 
 Across two 24-week trials, about five to six fewer people per 100 experienced a moderate or severe COPD exacerbation on nebulized ensifentrine than on placebo. Both estimates came from symptomatic patients receiving at most one long-acting bronchodilator. [Randomized outcomes and rare-event forecasts](research/event_enrichment/README.md)
