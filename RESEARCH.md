@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Does inspiratory muscle training add walking benefit to COPD rehabilitation?
+
+In the eight-week pilot, walking distance increased 42.25 metres with inspiratory plus endurance training and 29.75 metres with endurance training alone. A larger sham-controlled trial in people with inspiratory weakness found 0.3 metres of additional walking benefit on average (95% CI −13 to 14). [Trial evidence and model comparison](research/prognostic_adjustment/README.md)
+
 ### Does overnight oxygen delay death or long-term oxygen use in COPD?
 
 In INOX, **48/123** people assigned overnight oxygen and **50/119** assessed controls died or qualified for long-term oxygen by three years. The estimated benefit was 3.0 fewer events per 100 (95% CI −9.1 to +15.1). Recruitment stopped after 243 of the planned 600 randomizations. [Trial evidence and model comparison](research/replication_intervals/README.md)

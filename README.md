@@ -1,5 +1,7 @@
 # Smoking-related COPD and alveolar repair
 
+[Does inspiratory muscle training add walking benefit to COPD rehabilitation?](research/prognostic_adjustment/README.md)
+
 [Does overnight oxygen delay death or long-term oxygen use in COPD?](research/replication_intervals/README.md)
 
 [Does added breathing training relieve breathlessness that limits daily life?](research/symptom_assessment/README.md)
