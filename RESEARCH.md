@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### At which doses do COPD RNA signals coexist with loss of lung-cell abundance?
+
+Dasatinib and selumetinib halved A549 abundance at both 2.5 and 10 µM. A separate experiment with dasatinib plus quercetin improved barrier resistance in three COPD bronchial cultures. That combination merits a controlled tissue retest with both single agents and measured free exposure. [Study and reproduction](research/dose_window/README.md)
+
 ### Do the lung RNA candidates suppress A549 cell abundance?
 
 Four of seven compounds with a favorable measured A549 RNA direction in both COPD comparisons also halved A549 cell abundance. The strict molecular match for daptomycin remains unresolved. The held-out ALZ v17 forecast had higher mean error than the other-tissue median. [Study and reproduction](research/molecular_counterscreen/README.md)
