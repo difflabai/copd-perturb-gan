@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Selecting an oral-rinse intervention by baseline symptoms
+
+None of the learned rules showed a reliable improvement over both uniform treatment choices in both halves of the trial. The test used 44 randomized participants and also assessed improvement in the breathlessness, cough and sputum diary score at eight weeks. [Selecting an oral-rinse intervention by baseline symptoms](research/treatment_policy/README.md)
+
 ### Respiratory quality of life after oral rinse
 
 In the eight-week CLIMB pilot, 10 of 20 assessed chlorhexidine recipients and 5 of 20 placebo recipients reported a clinically meaningful improvement in respiratory quality of life. All four withdrawals occurred in the active arm. [Randomized functional outcomes and model comparison](research/functional_response/README.md)
