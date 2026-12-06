@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Adding roflumilast for COPD with recurrent exacerbations
+
+In RE²SPOND the exacerbation rate ratio was 0.92 (95% CI 0.81 to 1.04) and adverse-event withdrawals increased. A separate randomized comparison found 62 fewer discontinuations per 1,000 with a four-week lower-dose start. [Trial evidence and forecasts](research/benefit_harm_transfer/README.md)
+
 ### Selecting an oral-rinse intervention by baseline symptoms
 
 None of the learned rules showed a reliable improvement over both uniform treatment choices in both halves of the trial. The test used 44 randomized participants and also assessed improvement in the breathlessness, cough and sputum diary score at eight weeks. [Selecting an oral-rinse intervention by baseline symptoms](research/treatment_policy/README.md)
