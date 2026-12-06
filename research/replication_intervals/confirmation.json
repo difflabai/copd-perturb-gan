@@ -1,0 +1,49 @@
+{
+  "trial": "INOX",
+  "primary": "Death or qualifying for long-term oxygen by 3 years",
+  "contrasts": [
+    {
+      "endpoint": "Death or qualifying for long-term oxygen by 3 years",
+      "events": [
+        48,
+        123,
+        50,
+        119
+      ],
+      "scale": "percentage_points",
+      "source": "https://www.nejm.org/doi/full/10.1056/NEJMoa2013219",
+      "published_limits": [
+        -9.1,
+        15.1
+      ]
+    },
+    {
+      "endpoint": "Stopped allocated device during first 3 years",
+      "events": [
+        27,
+        123,
+        26,
+        120
+      ],
+      "scale": "percentage_points",
+      "source": "https://www.nejm.org/doi/full/10.1056/NEJMoa2013219"
+    },
+    {
+      "endpoint": "Resumed smoking during trial",
+      "events": [
+        7,
+        123,
+        5,
+        120
+      ],
+      "scale": "percentage_points",
+      "source": "https://www.nejm.org/doi/full/10.1056/NEJMoa2013219"
+    }
+  ],
+  "allocation": {
+    "oxygen": 123,
+    "sham": 120,
+    "source": "https://www.nejm.org/doi/full/10.1056/NEJMoa2013219",
+    "location": "Figure 1"
+  }
+}

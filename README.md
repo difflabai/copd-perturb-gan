@@ -1,5 +1,7 @@
 # Smoking-related COPD and alveolar repair
 
+[Does overnight oxygen delay death or long-term oxygen use in COPD?](research/replication_intervals/README.md)
+
 [Does added breathing training relieve breathlessness that limits daily life?](research/symptom_assessment/README.md)
 
 [How well does RSV vaccination prevent hospital admissions relevant to older adults with COPD?](research/forecast_support/README.md)
