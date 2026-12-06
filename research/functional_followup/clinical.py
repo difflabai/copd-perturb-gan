@@ -57,6 +57,7 @@ def main():
     transitions(data).to_csv(ROOT / "transitions.csv", index=False)
     known = data.final.notna() & data.target.notna()
     success = (data.final >= data.target).where(known)
+    assigned = json.loads((ROOT / "allocation.json").read_text())["randomized"]
     endpoints = {"followup_goal": success, **extra_endpoints(data, success)}
     all_rows = []
     differences = []
@@ -64,7 +65,9 @@ def main():
         counts = {}
         for arm, group in data.groupby("arm"):
             measured = endpoint.loc[group.index]
-            counts[arm] = (int(measured.sum()), len(group), int(measured.isna().sum()))
+            counts[arm] = (
+                int(measured.sum()), assigned[arm], assigned[arm] - int(measured.count())
+            )
             y, n, u = counts[arm]
             all_rows.append(
                 dict(
@@ -86,7 +89,7 @@ def main():
                         endpoint=name,
                         arm=arm,
                         control=CONTROL,
-                        **observed_effect(a, n, b, m),
+                        **observed_effect(a, n - u, b, m - v),
                         missing_lower=a / n - (b + v) / m,
                         missing_upper=(a + u) / n - b / m,
                     )
@@ -98,7 +101,8 @@ def main():
         complete = g.dropna(subset=["baseline", "current", "final"])
         group = dict(
             arm=arm,
-            n=len(g),
+            n=assigned[arm],
+            workbook_rows=len(g),
             complete=len(complete),
             mean_baseline=complete.baseline.mean(),
             mean_current=complete.current.mean(),

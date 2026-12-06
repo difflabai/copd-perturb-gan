@@ -794,6 +794,10 @@ STUDIES = {
             "support.csv",
         ],
     ),
+    "symptom_assessment": (
+        [["prepare.py"], ["train.py", "freeze"], ["score.py"], ["clinical.py"]],
+        ["forecast_hashes.csv", "scores.csv", "arms.csv", "linked.csv", "contrasts.csv"],
+    ),
     "forecast_support": (
         [["forecast.py"], ["score.py"], ["absolute.py"]],
         ["forecasts.csv", "scores.csv", "coverage.csv", "clinical.csv", "absolute.csv"],
@@ -858,7 +862,7 @@ def copy_inputs(workspace):
         shutil.copytree(
             RESEARCH / study,
             workspace / "research" / study,
-            ignore=shutil.ignore_patterns("__pycache__", "*.pyc"),
+            ignore=shutil.ignore_patterns("__pycache__", "*.pyc", ".inputs"),
         )
     panel = json.loads((RESEARCH / "candidate_translation/panel.json").read_text())
     for relative in [panel["catalog"]]:

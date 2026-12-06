@@ -54,9 +54,11 @@ def wilson(events, total):
 
 
 def clinical(target):
+    allocation_path = ROOT.parent / "functional_followup/allocation.json"
+    assigned = json.loads(allocation_path.read_text())["randomized"]
     rows = []
     for arm, d in target.groupby("arm"):
-        n = len(d)
+        n = assigned[arm]
         known = d.shortfall.dropna()
         n_events, n_known = int(known.sum()), len(known)
         lo, hi = wilson(n_events, n_known) if n_known else (np.nan, np.nan)
