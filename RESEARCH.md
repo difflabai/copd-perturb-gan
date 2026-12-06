@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### How often does dupilumab improve respiratory quality of life in eosinophilic COPD?
+
+Across the two responder-analysis populations, about seven more people per 100 reached a meaningful respiratory quality-of-life improvement on add-on dupilumab. The NOTUS week-52 estimate alone was uncertain. [Clinical evidence and replication test](research/clinical_response_replication/README.md)
+
 ### How many quercetin recipients could have had meaningful symptom relief?
 
 Two published figures support different lower bounds on clinically meaningful improvement. At the same reading tolerance, the supplement allows 6–7 of 9 quercetin recipients and the main figure allows 3–7. One of four assessed placebo recipients improved by at least two points. [Treatment evidence and held-out test](research/outcome_overlap/README.md)
