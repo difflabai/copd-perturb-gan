@@ -1,5 +1,7 @@
 # Which COPD screen concentrations still need a direct measurement?
 
+On 1,009 additional compounds, calibrated linear interpolation would have skipped 1,581 of 3,027 intermediate A549 measurements with zero threshold losses missed. ParticleGAN would have overlooked 194 losses without calibration and supported no omissions after calibration. Use the simple rule to plan repeats in this assay. Osteoglycin provides a separate cellular comparator in stage IV COPD organoids.
+
 ParticleGAN would have cleared 2.5 µM dasatinib and selumetinib even though A549 abundance at that dose fell to about 19% and 18% of vehicle. After calibration, log-dose linear interpolation would have skipped 28 of 93 intermediate measurements with zero observed threshold errors. The model supported no omissions.
 
 The PRISM assay measures abundance of a lung adenocarcinoma cell line. It can flag a loss at a nominal dose. Lung repair requires an additional measurement in disease-relevant tissue. At 2.5 µM, ParticleGAN predicted about 84% and 83% of vehicle for dasatinib and selumetinib, respectively. The last consecutive measured dose above half abundance was 0.625 µM for both drugs. The calibrated linear rule stopped at the lowest anchor for dasatinib, preserving the 2.5 µM measurement. [Original dose series and exposure comparison](../dose_window/README.md)
@@ -21,6 +23,24 @@ The adjustment uses the largest overprediction for an entire calibration scaffol
 
 The smaller adjacent response skipped 39 measurements but covered only 20 of 23 scaffolds. Linear interpolation covered 22 of 23. Different results for bound coverage and threshold errors are possible because a missed bound can still fall on the correct side of the assay floor. Measuring all interior doses would skip zero measurements. Both v17 variants missed the prespecified rule for using the model to omit assays. [All methods, parent and scaffold errors](performance.csv)
 
+## Transfer with the original margins frozen
+
+We recovered all complete eligible seven-dose A549 curves in the Broad secondary screen after excluding chemical parents and scaffold labels represented in the original model or calibration panel. The final panel had 1,009 parents and 901 scaffolds. Checking parent InChIKeys caught a previously used compound under a different scaffold annotation. Removing the prior identity and its alternate scaffold also excluded a related compound. The transfer changes the chemistry while keeping the laboratory and cell line fixed. [PRISM source release](https://depmap.org/repurposing/) · [Eligibility and amendment](TRANSFER.md)
+
+Of 3,027 intermediate measurements, 363 fell to or below half of vehicle abundance. Calibrated log-dose linear interpolation would have omitted 1,581 measurements across 787 candidate compounds and 719 scaffolds. Every one of the 363 observed losses remained available for measurement. This would save 22.4% of the full 7,063-concentration workload when all four anchors are charged. The method covered every hidden observation on 855 of 901 entire scaffolds (94.9%). The primary model skipped 2,828 intermediate assays and overlooked 194 losses before adjustment. After adjustment it supported zero omissions.
+
+For another A549 series on this same grid, take the mean log2 response of each pair of neighboring anchors and subtract **1.024 log2 units**, the rounded margin calibrated on the 23 original reserved scaffolds. Starting at the lowest dose, retain the contiguous sequence whose measured anchors and lower bounds all exceed −1. Reserve the first uncertain intermediate concentration for a direct assay. The rule can prioritize measurements in this specific cell-line screen. Exposure, viability and epithelial function in a COPD donor still require separate measurements. [Exact margins](external_margins.csv)
+
+| Adjusted method | Skipped | Observed losses skipped | Whole scaffolds covered |
+| --- | ---: | ---: | ---: |
+| ALZ v17 primary | 0 | 0 | 870/901 |
+| Log-dose linear | 1581 | 0 | 855/901 |
+| Smaller adjacent response | 1442 | 0 | 883/901 |
+| Shape-preserving cubic | 820 | 0 | 850/901 |
+| Dose-specific ridge | 0 | 0 | 863/901 |
+
+The original four saved models produced the external forecasts using only the four measured anchors. We used all original reserved scaffolds to calibrate and applied the resulting margins without retuning on the new panel. Both v17 variants produced identical forecasts. [Frozen external forecasts](external_forecasts.csv) · [All policies](external_performance.csv) · [Every compound and decision](external_evaluated.csv)
+
 ### Human organoid formation after osteoglycin exposure
 
 At 300 nM, full-length osteoglycin raised mean colony-forming efficiency in lung epithelial organoids from people with stage IV COPD from approximately 1.51% to 1.88%, a gain of 0.37 percentage points. In the fragment panel, the plotted values were about 1.41% and 2.04%, a gain of roughly 0.6 points. Each paired panel reports n = 5. The authors identify shared controls across figures, so the two panels cannot serve as independent replications or a head-to-head comparison. The authors reported paired t-test significance. Individual paired measurements needed for an independent interval are unavailable in the displayed results. [Figures 4j and 6f](https://pmc.ncbi.nlm.nih.gov/articles/PMC11937367/) · [Digitized means](functional_measurements.csv)
@@ -41,4 +61,7 @@ python -B research/assay_clearance/prefix.py freeze
 python -B research/assay_clearance/score.py
 python -B research/assay_clearance/test_prefix.py
 python -B research/assay_clearance/figures.py --check-sources
+python -B research/assay_clearance/external_source.py --cache /tmp/prism-dose-source
+python -B research/assay_clearance/transfer.py freeze
+python -B research/assay_clearance/transfer.py score
 ```

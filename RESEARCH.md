@@ -10,7 +10,7 @@ For repurposing, match the active ingredient and route to an achievable lung exp
 
 ### Which COPD screen concentrations still need a direct measurement?
 
-ParticleGAN would have cleared 2.5 µM dasatinib and selumetinib even though A549 abundance at that dose fell to about 19% and 18% of vehicle. After calibration, log-dose linear interpolation would have skipped 28 of 93 intermediate measurements with zero observed threshold errors. The model supported no omissions. [Dose decisions and independent functional measurements](research/assay_clearance/README.md)
+On 1,009 additional compounds, calibrated linear interpolation would have skipped 1,581 of 3,027 intermediate A549 measurements with zero threshold losses missed. ParticleGAN would have overlooked 194 losses without calibration and supported no omissions after calibration. Use the simple rule to plan repeats in this assay. Osteoglycin provides a separate cellular comparator in stage IV COPD organoids. [Dose decisions and independent functional measurements](research/assay_clearance/README.md)
 
 ### How much exacerbation prevention does twice-daily acetylcysteine deliver in milder COPD?
 
