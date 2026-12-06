@@ -1,0 +1,46 @@
+{
+  "recipe": "unified_v17",
+  "release": "0.16.2",
+  "torch": "2.14.1+cu130",
+  "numpy": "1.26.4",
+  "seed": 251,
+  "epsilon": 0.45,
+  "rho": 7.5,
+  "center": 10.5,
+  "scale": 2.1392496088322392,
+  "conditions": [
+    "control/higher",
+    "control/lower",
+    "stimulation/higher",
+    "stimulation/lower"
+  ],
+  "fit_studies_by_condition": {
+    "control/higher": 3,
+    "control/lower": 3,
+    "stimulation/higher": 3,
+    "stimulation/lower": 3
+  },
+  "development_sha256": "9503a6549a8cd4324159f0e204b02db321d1d905ca6586c37e20be23a529a469",
+  "initial_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "training_curve": {
+    "300": 1.0218228555263715,
+    "1000": 1.0161513127663144,
+    "3000": 0.9248401556614508
+  },
+  "updates": 3000,
+  "final_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "forecast": {
+    "control/higher": 8.678171571042167,
+    "control/lower": 9.101797469607046,
+    "stimulation/higher": 10.989051067029436,
+    "stimulation/lower": 11.571577990541165
+  }
+}

@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Can baseline activity limitations identify who benefits more from diaphragmatic stimulation?
+
+In 24 people assigned to active or sham stimulation, baseline activity limitations did not yield a reproducible selection rule. ParticleGAN estimated the between-arm differences more accurately than the simple forecasts in one held-out half and less accurately in the other. [Held-out treatment choices and functional outcomes](research/conditioned_benefit/README.md)
+
 ### Does diaphragmatic stimulation add a measurable daily-activity benefit in COPD?
 
 In a 24-person COPD workbook, active diaphragmatic stimulation added to myofascial release improved the daily-activity limitation score by 3.0 points more than sham after baseline adjustment (95% CI 1.7–4.4). All 12 participants in each arm improved by at least three points. The difference concerns the size of improvement. [Participant outcomes and forecast comparison](research/baseline_prognosis/README.md)

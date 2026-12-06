@@ -1,5 +1,7 @@
 # Smoking-related COPD and alveolar repair
 
+[Can baseline activity limitations identify who benefits more from diaphragmatic stimulation?](research/conditioned_benefit/README.md)
+
 [Does diaphragmatic stimulation add a measurable daily-activity benefit in COPD?](research/baseline_prognosis/README.md)
 
 [Did adding doxycycline help outpatients through a COPD exacerbation?](research/program_transfer/README.md)
