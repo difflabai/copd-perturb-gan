@@ -691,6 +691,30 @@ STUDIES = {
             "external_performance.csv",
         ],
     ),
+    "assay_confirmation": (
+        [
+            ["prepare.py"],
+            ["model.py", "freeze"],
+            ["score.py"],
+            ["crosscheck.py"],
+            ["evidence.py"],
+        ],
+        [
+            "development.csv",
+            "reserved_inputs.csv",
+            "reserved_outcomes.csv",
+            "split.csv",
+            "forecasts.csv",
+            "scored.csv",
+            "performance.csv",
+            "paired_errors.csv",
+            "retest_picks.csv",
+            "omission_audit.csv",
+            "omission_by_compound.csv",
+            "line_disagreement.csv",
+            "functional_context.csv",
+        ],
+    ),
 }
 
 
