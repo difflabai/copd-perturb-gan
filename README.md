@@ -2,7 +2,7 @@
 
 [Which COPD add-ons reduced attacks, and which would the model have missed?](research/replication_priorities/README.md)
 
-[Fit the current patient-outcome model with the shared ALZ Unified v17 formulation](research/replication_priorities/risk_readout/PROTOCOL.md)
+[Fit the current patient-outcome model with the shared ALZ Unified v17 formulation](research/replication_priorities/risk_readout/README.md)
 
 **Current decision.** Daptomycin repeated a weak predicted RNA shift. On a 55-drug retrospective check, measured A549 responses found four HCC515 hits in five picks, compared with three for the AT2 model.
 
