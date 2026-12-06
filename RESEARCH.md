@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Does inspiratory muscle training improve confidence in everyday balance?
+
+Adding inspiratory muscle training improved average balance confidence by 7.3 points after baseline adjustment. One of 16 assessed participants reached a 19-point gain, compared with none of 16 controls. A larger sham-controlled trial found a 0.3 m difference in walking gain. [Patient records and model comparison](research/everyday_function/README.md)
+
 ### How often does dupilumab improve respiratory quality of life in eosinophilic COPD?
 
 Across the two responder-analysis populations, about seven more people per 100 reached a meaningful respiratory quality-of-life improvement on add-on dupilumab. The NOTUS week-52 estimate alone was uncertain. The two ParticleGAN settings produced identical fitted tensors at each seed, and a simple method predicted the treated rate more accurately in each direction. [Clinical evidence and replication test](research/clinical_response_replication/README.md)
