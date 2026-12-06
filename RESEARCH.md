@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Which inhaler comparisons reduce COPD exacerbations?
+
+In severe COPD with recurrent exacerbations, adding fluticasone to salmeterol produced 81 fewer patients with an exacerbation and 31 additional suspected pneumonia cases per 1,000 over 44 weeks. The primary ParticleGAN forecast missed the direction of the exacerbation difference. Against tiotropium, the combination produced similar recurrent exacerbation rates over two years and more reported pneumonia. [Head-to-head trials and forecasts](research/head_to_head/README.md)
+
 ### How many patients might gain three months before readmission or death?
 
 The HOT-HMV survival curves allow 25.6% to 54.9% of patients to gain at least three months before first readmission or death within one year, conditional on the estimated curves. The source-calibrated mortality model did not establish an advantage over simpler forecasts. [Treatment benefit and model readout](research/event_readout/README.md)
