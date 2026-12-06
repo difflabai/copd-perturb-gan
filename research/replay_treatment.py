@@ -773,6 +773,8 @@ STUDIES = {
             ["prepare.py", "outcomes"],
             ["score.py"],
             ["variants.py"],
+            ["anchor.py", "freeze"],
+            ["anchor.py", "score"],
         ],
         [
             "development.csv",
@@ -786,6 +788,9 @@ STUDIES = {
             "paired_errors.csv",
             "coverage.json",
             "secondary.csv",
+            "anchor_forecasts.csv",
+            "anchor_scores.csv",
+            "workload.csv",
         ],
     ),
     "event_free_time": (
