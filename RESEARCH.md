@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Does overnight oxygen delay death or long-term oxygen use in COPD?
+
+In INOX, **48/123** people assigned overnight oxygen and **50/119** assessed controls died or qualified for long-term oxygen by three years. The estimated benefit was 3.0 fewer events per 100 (95% CI −9.1 to +15.1). Recruitment stopped after 243 of the planned 600 randomizations. [Trial evidence and model comparison](research/replication_intervals/README.md)
+
 ### Does added breathing training relieve breathlessness that limits daily life?
 
 After 90 days, **17/25** completers offered added breathing training improved by at least three Dyspnoea-12 points, compared with **6/26** controls. Only 1/25 versus 0/26 improved by six points. The proportion improving by one grade on the mMRC activity-limitation scale was similar, at 10/25 versus 10/26. [Trial results and model comparison](research/symptom_assessment/README.md)
