@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Can prior admissions identify who benefits most from home high-flow oxygen?
+
+Among people with COPD already on long-term oxygen, 49/100 assigned home high-flow and 68/100 assigned usual care had a recorded COPD-related admission. The parent trial’s annual admission-rate comparison was inconclusive. Missing pretreatment exacerbations in 45 controls allowed the apparent subgroup advantage to reverse. [Participant analysis and sources](research/activity_outcomes/README.md)
+
 ### How many people might feel better with add-on dupilumab?
 
 In the NOTUS week-52 analysis, 128 of 362 dupilumab recipients and 93 of 359 placebo recipients had a documented improvement of at least 12 points in respiratory quality of life. The difference was 9.5 per 100 patients. Patient selection, incomplete follow-up and the response threshold matter when interpreting this result. [Ordered outcomes and external validation](research/ordinal_benefit/README.md)
