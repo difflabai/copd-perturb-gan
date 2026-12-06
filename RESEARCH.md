@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Do patients finish single-inhaler triple therapy more often?
+
+In INTREPID, 6.55 more people per 100 assigned to the single inhaler failed to finish their assigned regimen (95% CI +4.01 to +9.09), even as more people met the symptom-response threshold. Study follow-up was similar in the two groups. The results support checking symptoms and treatment continuation separately after a switch. [Trial completion and model predictions](research/trial_completion/README.md)
+
 ### When does using one inhaler for COPD triple therapy improve how patients feel?
 
 Two blinded trials recorded similar 12-week COPD Assessment Test response with once-daily single-inhaler and multiple-inhaler triple therapy. In the 24-week open-label INTREPID trial, 7.6 more people per 100 had a documented response with the single inhaler. That trial compared complete regimens as used in usual care. [Randomized outcomes and model forecasts](research/regimen_delivery/README.md)
