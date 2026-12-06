@@ -1,5 +1,7 @@
 # Smoking-related COPD and alveolar repair
 
+[Does nutritional support after a COPD admission improve survival?](research/nutrition_outcomes/README.md)
+
 [How much pulmonary rehabilitation can people complete at home?](research/home_program/README.md)
 
 [Do A549 dose omissions still clear the threshold in a second screen?](research/assay_confirmation/README.md)

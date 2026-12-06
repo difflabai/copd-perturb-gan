@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Does nutritional support after a COPD admission improve survival?
+
+A post hoc analysis of malnourished older adults admitted for COPD found 3 versus 11 deaths by day 90 with the multinutrient drink versus placebo. Readmissions showed no clear improvement. Comparing the remaining parent-trial participants leaves the size of any COPD-specific benefit uncertain. [Trial evidence and forecasts](research/nutrition_outcomes/README.md)
+
 ### How much pulmonary rehabilitation can people complete at home?
 
 Home delivery increased completion by 42 percentage points in one trial. Short-term walking met the trial’s noninferiority criterion, while one-year walking and breathlessness among completers still allowed clinically important disadvantages. [Trial comparisons and model forecasts](research/home_program/README.md)

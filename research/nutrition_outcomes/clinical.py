@@ -28,7 +28,7 @@ def main():
     }
     rows = []
     variances = []
-    for label, groups in [("COPD", copd), ("other admission diagnoses", other)]:
+    for label, groups in [("COPD", copd), ("remaining participants", other)]:
         a, n = groups["HP-HMB"]
         c, m = groups["placebo"]
         if not (0 < a < n and 0 < c < m):
