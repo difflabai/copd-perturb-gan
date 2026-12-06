@@ -8,6 +8,12 @@ For the later trial’s coprimary total-attack endpoint, the adjusted rate ratio
 
 At twice-daily scheduling, each year of treatment entails roughly 730 administrations. The point estimate for moderate or severe attacks translates to about 9.3 treatment-years per episode prevented across a population. This is an average recurrent-event calculation. Individual probabilities, actual adherence and the benefit of preventing a hospitalization are separate quantities. In the safety analysis, the investigators reported 40 versus 31 serious adverse events among 464 exposed participants per arm, and three versus five deaths. The trial does not establish improved spirometry, prolonged survival or repair of smoking-related injury. [Treatment burden at four benefit thresholds](burden.csv) · [Trial safety report](https://pmc.ncbi.nlm.nih.gov/articles/PMC11442465/)
 
+## Does treatment delay a first attack or identify who benefits?
+
+The source workbook contains a separate event/censoring history for each endpoint in the 464 treated and 460 placebo participants who contributed exacerbation data. Across 730 days, the estimated gain in time before a first moderate or severe attack was **13.1 days** (pointwise 95% CI −20.2 to +46.4). For a first attack of any severity it was **−4.2 days** (−41.7 to +33.3). At two years there were an estimated 5.7 fewer people with a first moderate or severe attack per 100 (−1.1 to +12.6). An intervention can reduce recurrent episodes without clearly delaying a first episode. These randomized-arm estimates integrate Kaplan–Meier survival curves, assume independent censoring within arm, and include only the exacerbation analysis set. Death as a competing event cannot be identified from the event indicators. [Restricted mean days and risk differences](time_effects.csv) · [Numbers at risk and arm estimates](time_by_arm.csv) · [Publisher source data](https://pmc-oa-opendata.s3.amazonaws.com/PMC11442465.1/41467_2024_51079_MOESM4_ESM.xlsx)
+
+For moderate or severe exacerbations the reported rate ratio was **0.71 in ever-smokers and 1.13 in never-smokers**. The approximate ratio of these ratios was 0.63 (95% CI 0.40 to 0.99). We calculated this exploratory interaction from rounded subgroup confidence limits using independent disjoint-stratum estimates. Its unadjusted P value was 0.046 and its Holm-adjusted P value was 0.79 across 18 interactions (six modifiers and three endpoints). The strongest interaction, GOLD stage for total attacks, had adjusted P=0.11. These data do not establish a smoking- or stage-based treatment rule. The workbook and the published Figure 4 both give 442 treated attacks in ever-smokers and 75 in never-smokers, totaling 517 against 497 overall. The moderate/severe counts reconcile (204 + 43 = 247). We retained the published estimates and flag the inconsistent count. [All interaction and reconciliation checks](subgroup_comparisons.csv) · [Original Figure 4](https://www.nature.com/articles/s41467-024-51079-1/figures/4)
+
 ## Can the earlier trial predict the absolute benefit?
 
 We supplied the comparison trial’s observed placebo frequency and withheld its treated outcome from the calculation. The results below use **fewer exacerbations per 100 person-years**. Each model prediction is the median of the previously frozen distribution after translation to the new baseline. The uncertainty scale assumes the new trial has the index trial’s precision. The observed benefit was **7.00**.
@@ -31,4 +37,7 @@ From the repository root, the integrated replay recreates the original ParticleG
 python research/absolute_benefit/forecast.py
 python research/absolute_benefit/score.py
 python research/absolute_benefit/burden.py
+python research/absolute_benefit/time_course.py
 ```
+
+To rebuild the aggregate life table and subgroup inputs, download the publisher workbook in the source manifest and supply its path with `time_course.py --from-workbook PATH`. Extraction verifies its SHA-256. [Source and attribution](workbook.json)
