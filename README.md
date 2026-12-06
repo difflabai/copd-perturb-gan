@@ -1,5 +1,7 @@
 # Smoking-related COPD and alveolar repair
 
+[Do A549 dose omissions still clear the threshold in a second screen?](research/assay_confirmation/README.md)
+
 [How often does dupilumab improve respiratory quality of life in eosinophilic COPD?](research/clinical_response_replication/README.md)
 
 [How many quercetin recipients could have had meaningful symptom relief?](research/outcome_overlap/README.md)

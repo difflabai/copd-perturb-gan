@@ -1,6 +1,8 @@
 # Which COPD screen concentrations still need a direct measurement?
 
-On 1,009 additional compounds, calibrated linear interpolation would have skipped 1,581 of 3,027 intermediate A549 measurements with zero threshold losses missed. ParticleGAN would have overlooked 194 losses without calibration and supported no omissions after calibration. Use the simple rule to plan repeats in this assay. Osteoglycin provides a separate cellular comparator in stage IV COPD organoids.
+On 1,009 additional compounds, calibrated linear interpolation would have skipped 1,581 of 3,027 intermediate A549 measurements with zero threshold losses missed. ParticleGAN would have overlooked 194 losses without calibration and supported no omissions after calibration. The matched 2.5 µM repeat shows why an omission needs independent confirmation when it decides which compound advances. Osteoglycin provides a separate cellular comparator in stage IV COPD organoids.
+
+At 2.5 µM, six of 168 proposed A549 dose omissions fell below half of vehicle abundance in the earlier screen. All 168 cleared that floor in the dose-series screen. ParticleGAN found 17 of 39 held-out losses in 58 retests, compared with 18 for direct ranking. [Follow-up in the earlier screening phase](../assay_confirmation/README.md)
 
 ParticleGAN would have cleared 2.5 µM dasatinib and selumetinib even though A549 abundance at that dose fell to about 19% and 18% of vehicle. After calibration, log-dose linear interpolation would have skipped 28 of 93 intermediate measurements with zero observed threshold errors. The model supported no omissions.
 

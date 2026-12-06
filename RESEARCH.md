@@ -8,9 +8,13 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Do lung-screen concentrations still clear the abundance floor on repeat?
+
+At 2.5 µM, six of 168 proposed A549 dose omissions fell below half of vehicle abundance in the earlier screen. All 168 cleared that floor in the dose-series screen. ParticleGAN found 17 of 39 held-out losses in 58 retests, compared with 18 for direct ranking. [Matched measurements and functional evidence](research/assay_confirmation/README.md)
+
 ### Which COPD screen concentrations still need a direct measurement?
 
-On 1,009 additional compounds, calibrated linear interpolation would have skipped 1,581 of 3,027 intermediate A549 measurements with zero threshold losses missed. ParticleGAN would have overlooked 194 losses without calibration and supported no omissions after calibration. Use the simple rule to plan repeats in this assay. Osteoglycin provides a separate cellular comparator in stage IV COPD organoids. [Dose decisions and independent functional measurements](research/assay_clearance/README.md)
+On 1,009 additional compounds, calibrated linear interpolation would have skipped 1,581 of 3,027 intermediate A549 measurements with zero threshold losses missed. ParticleGAN would have overlooked 194 losses without calibration and supported no omissions after calibration. The matched 2.5 µM repeat shows why an omission needs independent confirmation when it decides which compound advances. Osteoglycin provides a separate cellular comparator in stage IV COPD organoids. [Dose decisions and independent functional measurements](research/assay_clearance/README.md)
 
 ### How much exacerbation prevention does twice-daily acetylcysteine deliver in milder COPD?
 
