@@ -47,7 +47,7 @@ def participants():
         raise ValueError("Participant identifiers must be complete and unique")
     data["key"] = [hashlib.sha256(f"baseline-prognosis-v1/{i}".encode()).hexdigest() for i in ids]
     data["arm"] = data.arm.map({int(k): v for k, v in DESIGN["arms"].items()})
-    if data.isna().any().any():
+    if data[["arm", "before", "after", "covariate", "key"]].isna().any().any():
         raise ValueError("Unexpected missing arm, measurement or key in the released table")
     data = data.sort_values("key").reset_index(drop=True)
     data["fold"] = data.groupby("arm").cumcount() % 2
