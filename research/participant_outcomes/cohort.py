@@ -4,6 +4,7 @@ import pandas as pd
 import pyreadstat
 
 URL = "https://data.mendeley.com/public-files/datasets/xxfn9py9s8/files/1ec1eac8-7e95-46e5-bff8-3e254bdcaf7c/file_downloaded"
+MIRROR_URL = "https://elsevier.digitalcommonsdata.com/public-files/datasets/xxfn9py9s8/files/1ec1eac8-7e95-46e5-bff8-3e254bdcaf7c/file_downloaded"
 SHA256 = "1258dfd3b71c761e674186a20c67c2c55f8ff1269fe4a2dd229adfbf9bc5ef49"
 FILENAME = "lung.sav"
 FEATURES = ["baseline_adl", "baseline_balance"]
