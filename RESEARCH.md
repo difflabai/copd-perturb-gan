@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### How much pulmonary rehabilitation can people complete at home?
+
+Home delivery increased completion by 42 percentage points in one trial. Short-term walking met the trial’s noninferiority criterion, while one-year walking and breathlessness among completers still allowed clinically important disadvantages. [Trial comparisons and model forecasts](research/home_program/README.md)
+
 ### Do lung-screen concentrations still clear the abundance floor on repeat?
 
 At 2.5 µM, six of 168 proposed A549 dose omissions fell below half of vehicle abundance in the earlier screen. All 168 cleared that floor in the dose-series screen. ParticleGAN found 17 of 39 held-out losses in 58 retests, compared with 18 for direct ranking. [Matched measurements and functional evidence](research/assay_confirmation/README.md)
