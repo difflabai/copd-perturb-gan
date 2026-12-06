@@ -38,6 +38,8 @@ The estimated benefit of adding the second agent was +0.9 events prevented per 1
 
 In SUMMIT, the closest rule built from its own three source arms was second alone (error 0.10 points). When we used only the local vilanterol risk to transfer TORCH forecasts, the closest model rule (additive) missed by 2.20 points and the closest empirical rule (first alone) missed by 0.51. This is one external four-arm comparison. [External forecasts](summit_scores.csv)
 
+With the same additive rule, observed arm frequencies missed the combination mortality rate by 1.85 percentage points and ParticleGAN missed by 4.44. The model predicted that adding fluticasone to salmeterol would prevent 5.3 deaths per 100. The observed estimate was 0.9 fewer, and the upper limit of the unadjusted 95% interval was 3.3 fewer. The model would have selected the combination for a five-death survival benefit that the randomized comparison did not support. [Model draws](draws.csv) · [Decision thresholds](thresholds.csv)
+
 ## Reproduce
 
 Use the [shared study environment](../clinical_response_replication/README.md) and run from the repository root.
