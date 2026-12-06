@@ -1,0 +1,57 @@
+panel,key,study,method,observed,eligible,audit_error,returned_error,fallback_error
+holdout,Dupilumab,Dupilumab,zero,4.1350668155,False,4.1350668155,,0.5855604228
+holdout,Dupilumab,Dupilumab,same,4.1350668155,False,0.5855604228,,0.5855604228
+holdout,Dupilumab,Dupilumab,half,4.1350668155,False,2.3603136191,,0.5855604228
+holdout,Dupilumab,Dupilumab,linear,4.1350668155,False,2.9842251869,,0.5855604228
+holdout,Dupilumab,Dupilumab,empirical,4.1350668155,False,2.0661280809,,0.5855604228
+holdout,Dupilumab,Dupilumab,primary,4.1350668155,False,2.7789775962,,0.5855604228
+holdout,Dupilumab,Dupilumab,challenger,4.1350668155,False,2.7789775962,,0.5855604228
+holdout,Mepolizumab,Mepolizumab,zero,2.4709442639,True,2.4709442639,2.4709442639,2.4709442639
+holdout,Mepolizumab,Mepolizumab,same,2.4709442639,True,0.3423168849,0.3423168849,0.3423168849
+holdout,Mepolizumab,Mepolizumab,half,2.4709442639,True,1.4066305744,1.4066305744,1.4066305744
+holdout,Mepolizumab,Mepolizumab,linear,2.4709442639,True,1.2739863341,1.2739863341,1.2739863341
+holdout,Mepolizumab,Mepolizumab,empirical,2.4709442639,True,1.3697187785,1.3697187785,1.3697187785
+holdout,Mepolizumab,Mepolizumab,primary,2.4709442639,True,1.1147683327,1.1147683327,1.1147683327
+holdout,Mepolizumab,Mepolizumab,challenger,2.4709442639,True,1.1147683327,1.1147683327,1.1147683327
+holdout,Benralizumab,Benralizumab,zero,0.7666530846,True,0.7666530846,0.7666530846,0.7666530846
+holdout,Benralizumab,Benralizumab,same,0.7666530846,True,1.2017743933,1.2017743933,1.2017743933
+holdout,Benralizumab,Benralizumab,half,0.7666530846,True,0.2175606544,0.2175606544,0.2175606544
+holdout,Benralizumab,Benralizumab,linear,0.7666530846,True,0.4355043215,0.4355043215,0.4355043215
+holdout,Benralizumab,Benralizumab,empirical,0.7666530846,True,0.2856065920,0.2856065920,0.2856065920
+holdout,Benralizumab,Benralizumab,primary,0.7666530846,True,0.5895334207,0.5895334207,0.5895334207
+holdout,Benralizumab,Benralizumab,challenger,0.7666530846,True,0.5895334207,0.5895334207,0.5895334207
+holdout,Ensifentrine,Ensifentrine,zero,2.4048111396,True,2.4048111396,2.4048111396,2.4048111396
+holdout,Ensifentrine,Ensifentrine,same,2.4048111396,True,0.4955421909,0.4955421909,0.4955421909
+holdout,Ensifentrine,Ensifentrine,half,2.4048111396,True,1.4501766653,1.4501766653,1.4501766653
+holdout,Ensifentrine,Ensifentrine,linear,2.4048111396,True,1.2007336737,1.2007336737,1.2007336737
+holdout,Ensifentrine,Ensifentrine,empirical,2.4048111396,True,1.3683119899,1.3683119899,1.3683119899
+holdout,Ensifentrine,Ensifentrine,primary,2.4048111396,True,1.0486206882,1.0486206882,1.0486206882
+holdout,Ensifentrine,Ensifentrine,challenger,2.4048111396,True,1.0486206882,1.0486206882,1.0486206882
+supplement,overall,PRECOVID,zero,1.1142072528,True,1.1142072528,1.1142072528,1.1142072528
+supplement,overall,PRECOVID,same,1.1142072528,True,0.4598632306,0.4598632306,0.4598632306
+supplement,overall,PRECOVID,half,1.1142072528,True,0.7870352417,0.7870352417,0.7870352417
+supplement,overall,PRECOVID,linear,1.1142072528,True,0.1306002789,0.1306002789,0.1306002789
+supplement,overall,PRECOVID,empirical,1.1142072528,True,0.3094754975,0.3094754975,0.3094754975
+supplement,overall,PRECOVID,primary,1.1142072528,True,0.2420721755,0.2420721755,0.2420721755
+supplement,overall,PRECOVID,challenger,1.1142072528,True,0.2420721755,0.2420721755,0.2420721755
+clinical,RSVpreF,Scotland,zero,6.0367289417,False,6.0367289417,,0.2576269870
+clinical,RSVpreF,Scotland,same,6.0367289417,False,0.2576269870,,0.2576269870
+clinical,RSVpreF,Scotland,half,6.0367289417,False,2.8895509774,,0.2576269870
+clinical,RSVpreF,Scotland,linear,6.0367289417,False,4.9749746363,,0.2576269870
+clinical,RSVpreF,Scotland,empirical,6.0367289417,False,3.9385187357,,0.2576269870
+clinical,RSVpreF,Scotland,primary,6.0367289417,False,4.6807725605,,0.2576269870
+clinical,RSVpreF,Scotland,challenger,6.0367289417,False,4.6807725605,,0.2576269870
+clinical,RSVpreF,Wales,zero,6.2332623470,False,6.2332623470,,0.0610935816
+clinical,RSVpreF,Wales,same,6.2332623470,False,0.0610935816,,0.0610935816
+clinical,RSVpreF,Wales,half,6.2332623470,False,3.0860843827,,0.0610935816
+clinical,RSVpreF,Wales,linear,6.2332623470,False,5.1715080416,,0.0610935816
+clinical,RSVpreF,Wales,empirical,6.2332623470,False,4.1350521411,,0.0610935816
+clinical,RSVpreF,Wales,primary,6.2332623470,False,4.8773059658,,0.0610935816
+clinical,RSVpreF,Wales,challenger,6.2332623470,False,4.8773059658,,0.0610935816
+clinical,RSVpreF,Northern Ireland,zero,5.3422464917,False,5.3422464917,,0.9521094369
+clinical,RSVpreF,Northern Ireland,same,5.3422464917,False,0.9521094369,,0.9521094369
+clinical,RSVpreF,Northern Ireland,half,5.3422464917,False,2.1950685274,,0.9521094369
+clinical,RSVpreF,Northern Ireland,linear,5.3422464917,False,4.2804921863,,0.9521094369
+clinical,RSVpreF,Northern Ireland,empirical,5.3422464917,False,3.2440362858,,0.9521094369
+clinical,RSVpreF,Northern Ireland,primary,5.3422464917,False,3.9862901105,,0.9521094369
+clinical,RSVpreF,Northern Ireland,challenger,5.3422464917,False,3.9862901105,,0.9521094369

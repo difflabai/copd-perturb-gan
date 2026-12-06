@@ -1,5 +1,7 @@
 # Smoking-related COPD and alveolar repair
 
+[How well does RSV vaccination prevent hospital admissions relevant to older adults with COPD?](research/forecast_support/README.md)
+
 [Does vitamin D prevent COPD exacerbations in people with low vitamin D?](research/vitamin_d_transfer/README.md)
 
 [How often does a 30-metre walking gain accompany better health status in COPD?](research/meaningful_change/README.md)
