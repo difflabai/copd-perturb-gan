@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Did itepekimab reduce exacerbations consistently in former smokers?
+
+At 300 mg every two weeks, itepekimab reduced the annualized exacerbation rate by 27.1% in AERIFY-1 and 1.6% in AERIFY-2. ParticleGAN forecast a 30.4% reduction for both trials. Smoking history alone did not identify a reproducible benefit across these populations. [External drug-program test](research/external_program/README.md)
+
 ### Does adding breathing training improve walking capacity in stable COPD?
 
 In a 51-person randomized trial, 24 of 25 participants assigned additional breathing training and 16 of 26 on whole-body breathing exercise alone gained at least 30 m in the six-minute walk test by about 90 days. The baseline-adjusted difference in final distance was 19.5 m (95% interval 11.0 to 28.1). The added program took 30 minutes a day. [Participant outcomes and forecasts](research/functional_followup/README.md)
