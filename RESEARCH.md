@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### How often does a 30-metre walking gain accompany better health status in COPD?
+
+In a 90-day randomized COPD trial, **17/25** people assigned extra breathing training improved both walking distance by at least 30 m and COPD Assessment Test score by at least two points, compared with **4/26** controls. In a separate Dutch cohort, 25/61 gained at least 30 m on a second test before rehabilitation started. [Clinical outcomes and model comparison](research/meaningful_change/README.md)
+
 ### Can one rehabilitation trial predict who will fall short of a 30-metre walking gain in another?
 
 When 26 of 51 COPD rehabilitation participants could be reassessed, the original ParticleGAN forecast found **4 of 11 documented shortfalls**. Prioritizing worse earlier function found 7. The most accurate simple score forecast had a mean absolute error of 14.6 metres, compared with 135.2 for ParticleGAN. [External validation and treatment outcomes](research/functional_transport/README.md)
