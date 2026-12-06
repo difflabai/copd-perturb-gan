@@ -10,7 +10,7 @@ For repurposing, match the active ingredient and route to an achievable lung exp
 
 ### Does nutritional support after a COPD admission improve survival?
 
-A post hoc analysis of malnourished older adults admitted for COPD found 3 versus 11 deaths by day 90 with the multinutrient drink versus placebo. Readmissions showed no clear improvement. Comparing the remaining parent-trial participants leaves the size of any COPD-specific benefit uncertain. [Trial evidence and forecasts](research/nutrition_outcomes/README.md)
+A post hoc analysis of malnourished older adults admitted for COPD found 3 versus 11 deaths by day 90 with the multinutrient drink versus placebo. Readmissions showed no clear improvement. Comparing the remaining parent-trial participants leaves the size of any COPD-specific benefit uncertain. In a separate exacerbation trial, adding nutrition support to early rehabilitation improved quadriceps strength, while six-minute walking distance remained uncertain. [Trial evidence and forecasts](research/nutrition_outcomes/README.md)
 
 ### How much pulmonary rehabilitation can people complete at home?
 
