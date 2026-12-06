@@ -2,6 +2,8 @@
 
 **Current decision.** Daptomycin repeated a weak predicted RNA shift. On a 55-drug retrospective check, measured A549 responses found four HCC515 hits in five picks, compared with three for the AT2 model.
 
+[How much re-exacerbation risk can a five-day steroid course exclude?](research/medication_reduction/README.md)
+
 [Does adding balance training to pulmonary rehabilitation prevent falls?](research/falls/README.md)
 
 [How much does maintenance azithromycin help people with frequent COPD exacerbations?](research/treatment_setting/README.md)

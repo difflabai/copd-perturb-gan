@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### How much re-exacerbation risk can a five-day steroid course exclude?
+
+REDUCE met its prespecified noninferiority criterion for five versus fourteen days of systemic steroids and reduced mean cumulative exposure by 414 mg. Its 180-day interval allowed up to 9.8 additional exacerbations per 100. [Study and reproduction](research/medication_reduction/README.md)
+
 ### Does adding balance training to pulmonary rehabilitation prevent falls?
 
 Adding balance training produced 1.28 falls per person-year in both randomized arms with falls data. The design-time model forecast missed the active rate by more than simply carrying the protocol comparator forward. [Study and reproduction](research/falls/README.md)
