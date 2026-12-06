@@ -4,7 +4,7 @@ import hashlib
 import os
 import tempfile
 from pathlib import Path
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
 
 import pandas as pd
 
@@ -57,7 +57,10 @@ def participants():
     cache.mkdir(parents=True, exist_ok=True)
     path = cache / FILENAME
     if not path.exists():
-        with urlopen(SOURCE, timeout=60) as response:
+        request = Request(
+            SOURCE, headers={"User-Agent": "difflab-copd/1.0 (public dataset replay)"}
+        )
+        with urlopen(request, timeout=60) as response:
             content = response.read()
         if hashlib.sha256(content).hexdigest() != SHA256:
             raise ValueError("Publisher file has changed")
