@@ -8,6 +8,10 @@ BOREAS and NOTUS studied people with COPD, a smoking history of at least 10 pack
 
 A pooled analysis of the same 1,874 participants found fewer emergency-department visits or hospital admissions of any duration with dupilumab (rate ratio 0.62, 95% CI 0.43 to 0.90). Under the original, narrower severe-exacerbation definition, the rate ratio was 0.674 (0.438 to 1.037). Endpoint choice changes the certainty about hospital use. For treatment research in this population, measure recurrent attacks, urgent care and daily activity separately. Distinguishing the relative benefits of different add-ons for the same eligible patients would require a direct comparison. [Pooled emergency-care analysis](https://doi.org/10.1093/ajrccm/aamag227) · [Original pooled exacerbation analysis](https://pubmed.ncbi.nlm.nih.gov/39900091/)
 
+## Does an elevated FeNO result improve the forecast?
+
+In NOTUS, dupilumab recipients had about 49 fewer moderate or severe attacks per 100 patient-years among participants with baseline FeNO ≥20 ppb and 5.5 fewer in the remainder. These crude rate differences include recurrent attacks. Transferring the corresponding BOREAS subgroup rate ratio gave smaller errors in both groups than using its overall rate ratio. [Event counts, follow-up and model comparison](subgroups/README.md)
+
 ## What fits in two review slots
 
 The table counts programs with at least one separate trial whose lower 95% benefit limit cleared zero. Each drug counts once. Each column selects two of four drugs using only the anchor data. Expected counts average ties uniformly. A program with several trials has more opportunities to qualify. [Trial-by-trial counts and all-trials criterion](programs.csv)
