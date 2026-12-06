@@ -1,0 +1,30 @@
+{
+  "use_model": false,
+  "comparators": [
+    "same",
+    "tuned_shrinkage",
+    "empirical"
+  ],
+  "subsets": [
+    {
+      "omitted": "none",
+      "beats_comparators": true
+    },
+    {
+      "omitted": "vitamin D",
+      "beats_comparators": true
+    },
+    {
+      "omitted": "nocturnal oxygen",
+      "beats_comparators": false
+    },
+    {
+      "omitted": "noninvasive ventilation",
+      "beats_comparators": true
+    },
+    {
+      "omitted": "outpatient antibiotics",
+      "beats_comparators": true
+    }
+  ]
+}

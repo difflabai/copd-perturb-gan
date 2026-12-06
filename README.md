@@ -1,5 +1,7 @@
 # Smoking-related COPD and alveolar repair
 
+[Did adding doxycycline help outpatients through a COPD exacerbation?](research/program_transfer/README.md)
+
 [Can an earlier COPD trial establish that withdrawing inhaled steroids preserves lung function?](research/withdrawal_margins/README.md)
 
 [Can a first hallway walk rule out low oxygen saturation on the second?](research/followup_screen/README.md)

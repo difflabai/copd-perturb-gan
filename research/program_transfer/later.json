@@ -1,0 +1,60 @@
+[
+  {
+    "key": "vitamin D",
+    "study": "PRECOVID",
+    "endpoint": "adjusted recurrent exacerbation rate, 16800 IU/week vs placebo for one year",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35383823/",
+    "units": "−log(IRR)",
+    "ratio": 0.9,
+    "ci": [
+      0.67,
+      1.21
+    ]
+  },
+  {
+    "key": "nocturnal oxygen",
+    "study": "INOX",
+    "endpoint": "Death or qualifying for long-term oxygen by 3 years",
+    "source": "https://www.nejm.org/doi/full/10.1056/NEJMoa2013219",
+    "units": "per 100",
+    "events": [
+      48,
+      123,
+      50,
+      119
+    ],
+    "direction": -1,
+    "reported_ci": [
+      -9.1,
+      15.1
+    ]
+  },
+  {
+    "key": "noninvasive ventilation",
+    "study": "Plant ward trial",
+    "endpoint": "In-hospital death, index hospitalization",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10859037/",
+    "units": "per 100",
+    "events": [
+      12,
+      118,
+      24,
+      118
+    ],
+    "direction": -1
+  },
+  {
+    "key": "outpatient antibiotics",
+    "study": "van Velzen et al., doxycycline",
+    "endpoint": "Day 21 additional treatment, hospitalization or death",
+    "source": "https://doi.org/10.1183/23120541.00099-2020",
+    "units": "per 100",
+    "events": [
+      24,
+      150,
+      40,
+      151
+    ],
+    "direction": -1
+  }
+]
