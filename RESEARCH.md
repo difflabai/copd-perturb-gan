@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### What does adding fluticasone to salmeterol change in smoking-related COPD?
+
+Adding fluticasone to salmeterol reduced moderate or severe exacerbations from 0.97 to 0.85 per year. Reported pneumonia increased from 13.3% to 19.6% over three years. A survival benefit over salmeterol remained uncertain. [Four-arm trial and held-out predictions](research/combination/README.md)
+
 ### Does the lower budesonide dose retain the quality-of-life benefit of triple therapy?
 
 In ETHOS, meaningful respiratory quality-of-life improvement occurred in 48.7% on the lower budesonide triple inhaler and 50.4% on the higher dose. The direct difference was −1.7 points (95% CI −4.7 to +1.3). [Trial evidence and held-out dose forecasts](research/dose_retention/README.md)
