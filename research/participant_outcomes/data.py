@@ -4,11 +4,29 @@ import hashlib
 import os
 from pathlib import Path
 from tempfile import NamedTemporaryFile
+from urllib.error import URLError
 from urllib.request import Request, urlopen
 
 import numpy as np
 
-from cohort import FILENAME, SHA256, URL, read_participants
+from cohort import FILENAME, MIRROR_URL, SHA256, URL, read_participants
+
+
+def download_source():
+    for url in (URL, MIRROR_URL):
+        request = Request(url, headers={"User-Agent": "difflab-research-reproduction"})
+        try:
+            with urlopen(request, timeout=60) as response:
+                content = response.read()
+        except (URLError, TimeoutError) as error:
+            failure = error
+            continue
+        if hashlib.sha256(content).hexdigest() == SHA256:
+            return content
+        failure = ValueError(f"unexpected content from {url}")
+    raise ValueError(
+        "Neither publisher URL returned the checksummed participant file"
+    ) from failure
 
 
 def participants():
@@ -21,11 +39,7 @@ def participants():
     cache.mkdir(parents=True, exist_ok=True)
     path = cache / FILENAME
     if not path.exists():
-        req = Request(URL, headers={"User-Agent": "difflab-research-reproduction"})
-        with urlopen(req, timeout=60) as response:
-            content = response.read()
-        if hashlib.sha256(content).hexdigest() != SHA256:
-            raise ValueError("download does not match the published source checksum")
+        content = download_source()
         with NamedTemporaryFile(dir=cache, delete=False) as temp:
             temp.write(content)
         os.replace(temp.name, path)
