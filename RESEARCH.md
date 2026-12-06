@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Do the lung RNA candidates suppress A549 cell abundance?
+
+Four of seven compounds with a favorable measured A549 RNA direction in both COPD comparisons also halved A549 cell abundance. The strict molecular match for daptomycin remains unresolved. The held-out ALZ v17 forecast had higher mean error than the other-tissue median. [Study and reproduction](research/molecular_counterscreen/README.md)
+
 ### How much re-exacerbation risk can a five-day steroid course exclude?
 
 REDUCE met its prespecified noninferiority criterion for five versus fourteen days of systemic steroids and reduced mean cumulative exposure by 414 mg. Its 180-day interval allowed up to 9.8 additional exacerbations per 100. [Study and reproduction](research/medication_reduction/README.md)
