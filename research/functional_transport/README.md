@@ -41,6 +41,8 @@ After seeing the initial COPD error, we tested a correction in all three disease
 | Linear regression | 16.17 | 19.70 | 7/11 |
 | Earlier measurement plus mean change | 14.64 | 15.56 | 6/11 |
 
+The middle 90% of measured starting scores in the source cohort spanned 180.0–564.9. The corresponding generated interval was 448.4–455.4 after pooling equal draws from the two seeds. It contained 0 of 51 measured external starting scores, compared with 51 inside the source cohort’s interval. The generated pairs concentrated near 452 m and poorly represented the starting distances of the target group. Anchoring restored the measured starting distance in the forecast. [Observed and generated starting-score distributions](support.csv)
+
 Each direction trains four fits on paired observations. At 300, 1,000 and 3,000 updates, the original fits’ average distances between the generated and training means in standardized units were 0.255, 0.317 and 0.301. Both transport settings gave the same primary-direction predictions to the recorded precision. Reversing the cohorts changes the population, intervention and follow-up setting. Numerical agreement across seeds and settings is a reproducibility check. Sampling intervals use actual participants. Neither direction estimates an individual treatment effect. [Both directions](anchor_scores.csv) · [Paired bootstrap error differences](paired_errors.csv) · [Source and target measurement ranges](coverage.json)
 
 ## Reproduction
