@@ -1,0 +1,39 @@
+{
+  "clinical_differences": {
+    "RESCUE mortality, 12 months": {
+      "difference": 0.007029702970297036,
+      "lower95": -0.11768858484323508,
+      "upper95": 0.13130065580722888
+    }
+  },
+  "figure_checks": {
+    "NIV": {
+      "median_months": 4.3357,
+      "risk_by_12": 0.6335999999999999
+    },
+    "control": {
+      "median_months": 1.3781,
+      "risk_by_12": 0.8039000000000001
+    }
+  },
+  "restricted_mean_months_before_readmission_or_death": {
+    "3": {
+      "NIV": 2.2655234799999997,
+      "control": 1.64037621,
+      "difference_months": 0.6251472699999998,
+      "approximate_days": 19.027920030624994
+    },
+    "6": {
+      "NIV": 3.7913588799999998,
+      "control": 2.36788195,
+      "difference_months": 1.4234769299999996,
+      "approximate_days": 43.32707905687499
+    },
+    "12": {
+      "NIV": 6.41612326,
+      "control": 3.5672988,
+      "difference_months": 2.84882446,
+      "approximate_days": 86.71109450124999
+    }
+  }
+}
