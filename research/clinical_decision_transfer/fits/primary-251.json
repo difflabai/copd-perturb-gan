@@ -1,0 +1,71 @@
+{
+  "context": {
+    "source_sha256": "a4ff0d4ef33a86625cef5add452d79d9e995c3b55fe186da27c070e7abd2b501",
+    "formulation_sha256": "d05242cc708831f50e7d6fca2f3166ab557727e630f03ba25b063b502716a12a",
+    "variant": "primary",
+    "seed": 251,
+    "conditions": [
+      [
+        "upper_low",
+        "medical"
+      ],
+      [
+        "upper_low",
+        "surgery"
+      ],
+      [
+        "upper_high",
+        "medical"
+      ],
+      [
+        "upper_high",
+        "surgery"
+      ],
+      [
+        "other_low",
+        "medical"
+      ],
+      [
+        "other_low",
+        "surgery"
+      ],
+      [
+        "other_high",
+        "medical"
+      ],
+      [
+        "other_high",
+        "surgery"
+      ]
+    ],
+    "release": "0.16.2",
+    "torch": "2.14.1+cu130",
+    "numpy": "1.26.4",
+    "initial_rates": {
+      "generator": 0.014,
+      "critic": 0.021,
+      "particles": 0.0406
+    }
+  },
+  "updates": 3000,
+  "final_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "training_probability_mae": {
+    "300": 0.06842647534679623,
+    "1000": 0.06842647534679623,
+    "3000": 0.06146846753429623
+  },
+  "forecast": [
+    0.0,
+    0.0556640625,
+    0.05126953125,
+    0.05126953125,
+    0.05126953125,
+    0.05126953125,
+    0.05126953125,
+    0.05126953125
+  ]
+}

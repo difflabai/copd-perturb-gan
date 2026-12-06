@@ -1,0 +1,29 @@
+{
+  "title": "Can exercise response identify who gains quality of life from lung-volume-reduction surgery?",
+  "orientation": 1,
+  "thresholds": [
+    0,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "primary_threshold": 0.1,
+  "stratum_sizes": {
+    "upper_low": 290,
+    "upper_high": 419,
+    "other_low": 149,
+    "other_high": 220
+  },
+  "actions": [
+    {
+      "name": "medical",
+      "source_arm": "medical",
+      "burden": 0
+    },
+    {
+      "name": "surgery",
+      "source_arm": "surgery",
+      "burden": 1
+    }
+  ]
+}
