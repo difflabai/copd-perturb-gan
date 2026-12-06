@@ -1,0 +1,26 @@
+# Does a baseline walking forecast sharpen the breathing-exercise trial result?
+
+In Xiamen, 58 adults with stable COPD were randomized to whole-body breathing exercises alone or with an extra 30 minutes a day of active cycle of breathing technique. At about 90 days, **24/25 versus 16/26** assessed participants gained at least 30 metres on the six-minute walk. The difference was +34.5 percentage points (95% CI +12.1 to +53.7). Four and three participants respectively lacked follow-up. Assigning all seven missing outcomes either way gives a sample difference of +17.2 to +41.4 points. The trial supports a short-term walking-capacity benefit for the longer program. Equal training time, sustained daily activity, individual smoking exposure and arm-specific harms remain unresolved. [Xiamen trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC13245745/) · [Counts and intervals](randomized_response.csv)
+
+The forecast trained on 32 men in a separate endurance-training study changed the risk difference by 0.02 percentage points and left interval width essentially unchanged. Its Brier score was 0.185, worse than source prevalence (0.169) and direct weighting of source participants (0.171). Every observed target baseline was within the source range, although the median walking distance differed substantially between cohorts. The observed trial counts give the more direct treatment estimate. [Source population and baseline distributions](../functional_transport/README.md) · [Forecast comparison](adjustment.csv)
+
+## Can stimulation substitute for voluntary strength training?
+
+DICES randomized 120 people with disabling dyspnea and quadriceps weakness to high-frequency quadriceps neuromuscular electrical stimulation (41), low-frequency stimulation (39), or strength training (40) during eight weeks of inpatient pulmonary rehabilitation. Ninety-one completed the program. Mean six-minute walking gains were 66 ± 14, 51 ± 15 and 29 ± 12 metres respectively (mean ± SE). The trial reported no significant between-group differences for walking distance or performance of problematic daily activities. High-frequency stimulation produced a larger improvement in peak quadriceps torque than low-frequency stimulation (10.8 versus 1.4 Nm, P = .01). The investigators could continue stimulation through some nonhospitalized exacerbations when voluntary strength training was difficult. This supports feasibility in that setting. Superiority for daily activities remains unestablished. [DICES trial](https://doi.org/10.1136/thoraxjnl-2013-204388) · [Authors’ full report](https://cris.maastrichtuniversity.nl/files/691610/guid-c1e479cd-e053-4500-8bad-9b775ca7e928-ASSET1.0.pdf#page=130)
+
+Exacerbations requiring antibiotics or corticosteroids occurred in 58%, 41% and 41% in the same arm order (P = .254). The trial reported these percentages in its description of the intervention period. Dropout and rounded percentages preclude reconstructing precise person counts from the randomized denominators. DICES tested lower-limb training in a different population from Xiamen and cannot establish whether adding breathing practice improves everyday activity. [DICES trial](https://doi.org/10.1136/thoraxjnl-2013-204388)
+
+## Analysis and replay
+
+This retrospective analysis uses previously examined public trials. A participant is counted once. Report the observed active-minus-control risk difference with a Newcombe 95% interval. The all-randomized bounds assign every missing active and control outcome in opposing directions. Those bounds describe this sample and exclude sampling uncertainty.
+
+For each forecast, compute each participant’s observed outcome (0 or 1) minus their externally estimated probability. The difference of arm means gives the adjusted estimate. Compare interval widths using the same approximate Welch method for both estimates. Subtracting the constant source prevalence reproduces the unadjusted estimate and its Welch interval. Brier score is mean squared probability error, with smaller values better. Attrition can affect both estimates. Prognostic accuracy alone cannot identify who benefits from treatment. [Arm contrasts](randomized_response.csv) · [Adjustment results](adjustment.csv) · [Baseline coverage](support.csv)
+
+The two source-only ParticleGAN settings use the released 0.16.2 wheel and the ALZ Unified v17 formulation. Replay 4,096 generated baseline and follow-up pairs from each frozen seed (22 and 251), restore source units, and count responses. Weight pairs by their proximity to each observed baseline using the original Gaussian kernel with bandwidth 0.6 source standard deviations. Average probabilities across the two seeds. The empirical comparator uses the same kernel and the measured source pairs. Treatment assignment and target follow-up are excluded from prediction. Both settings yield the same probabilities in these joint-model replays. [Model and source](../functional_transport/train.py) · [Formulation](../patient_outcomes/formulation.json)
+
+Use the project’s participant-outcomes environment and run the following from the repository root.
+
+```sh
+python -B research/active_rehabilitation/response.py
+python -B research/verify_formulation.py --check-pypi
+```

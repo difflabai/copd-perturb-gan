@@ -8,6 +8,18 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Can an earlier breathing-exercise cohort stand in for the clinic rehabilitation arm?
+
+More participants finished supervised online rehabilitation than clinic rehabilitation (57/67 versus 43/67). The walking comparison was uncertain. The earlier breathing-exercise controls had too little baseline variation to represent the clinic arm, even though its mean walking distance was within their range. [Trial evidence and historical-control test](research/historical_controls/README.md)
+
+### Does a baseline walking forecast sharpen the breathing-exercise trial result?
+
+At about 90 days, 24/25 people receiving additional breathing training versus 16/26 controls gained at least 30 metres on the six-minute walk. An externally trained ParticleGAN forecast left precision unchanged. In a separate inpatient trial, high-frequency quadriceps stimulation improved strength more than low-frequency stimulation, with no clear advantage for walking or daily activities. [Trial outcomes and forecast comparison](research/active_rehabilitation/README.md)
+
+### Can baseline activity limitations identify who benefits more from diaphragmatic stimulation?
+
+In 24 people assigned to active or sham stimulation, baseline activity limitations did not yield a reproducible selection rule. ParticleGAN estimated the between-arm differences more accurately than the simple forecasts in one held-out half and less accurately in the other. All 24 source participants improved by at least four points under their assigned treatment. A separate question is how many would have improved at least three points more under stimulation than under sham. The observed distributions admit 42% to 75% under different ways of pairing outcomes across arms. Sampling uncertainty is large enough for a conservative 95% population range of 0% to 100%. [Held-out treatment choices and functional outcomes](research/conditioned_benefit/README.md)
+
 ### Does diaphragmatic stimulation add a measurable daily-activity benefit in COPD?
 
 In a 24-person COPD workbook, active diaphragmatic stimulation added to myofascial release improved the daily-activity limitation score by 3.0 points more than sham after baseline adjustment (95% CI 1.7–4.4). All 12 participants in each arm improved by at least three points. The difference concerns the size of improvement. [Participant outcomes and forecast comparison](research/baseline_prognosis/README.md)

@@ -1,5 +1,11 @@
 # Smoking-related COPD and alveolar repair
 
+[Can an earlier breathing-exercise cohort stand in for the clinic rehabilitation arm?](research/historical_controls/README.md)
+
+[Does a baseline walking forecast sharpen the breathing-exercise trial result?](research/active_rehabilitation/README.md)
+
+[Can baseline activity limitations identify who benefits more from diaphragmatic stimulation?](research/conditioned_benefit/README.md)
+
 [Does diaphragmatic stimulation add a measurable daily-activity benefit in COPD?](research/baseline_prognosis/README.md)
 
 [Did adding doxycycline help outpatients through a COPD exacerbation?](research/program_transfer/README.md)
