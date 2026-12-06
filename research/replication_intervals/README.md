@@ -12,7 +12,7 @@ Oxygen users averaged seven hours of concentrator use per night while receiving 
 
 ## How well did the pilot predict the next trial?
 
-The pilot’s standardized effect was outside the training range. An unrestricted ParticleGAN forecast nevertheless gave 15.4 fewer events per 100. The earlier range check instead carried forward the pilot estimate of 6.3 more events per 100. The later trial recorded 3.0 fewer. Predicting no difference had the smallest point error, while the range-check rule had the lowest interval score.
+The pilot’s standardized effect was outside the training range. An unrestricted ParticleGAN forecast nevertheless gave 15.4 fewer events per 100. The earlier range check instead carried forward the pilot estimate of 6.3 more events per 100. The later trial recorded 3.0 fewer. Predicting no difference had the smallest point error, while the range-check rule had the lowest interval score. The range-check forecast extended only to 6.3 fewer events per 100, below the illustrative ten-event benefit. INOX’s confidence interval for the treatment effect extended to 15.1 fewer. Covering the observed trial estimate provides too little evidence to dismiss a clinically important underlying benefit. [Decision thresholds](decisions.csv)
 
 All entries below are in percentage points. Positive estimates favor treatment. The 80% range predicts the later trial estimate. A lower interval score rewards a narrower range and penalizes missing the observation.
 
