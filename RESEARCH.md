@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### How well does RSV vaccination prevent hospital admissions relevant to older adults with COPD?
+
+In an English hospital study, the estimated effectiveness of bivalent RSVpreF vaccine against an RSV-related admission for an exacerbation of **chronic lung disease** was **77.4% (95% CI 42.4–92.8%)**. A separate randomized Danish trial in adults aged at least 60 recorded 3 versus 18 RSV-related respiratory admissions. The studies do not isolate a smoking-related COPD effect. [Study and forecast evaluation](research/forecast_support/README.md)
+
 ### Does vitamin D prevent COPD exacerbations in people with low vitamin D?
 
 In PRECOVID, vitamin D increased the measured blood level to **112 versus 42 nmol/L**, while the adjusted exacerbation rate ratio was **0.90 (95% CI 0.67–1.21)**. The 31 participants starting at 15–25 nmol/L had an estimated ratio of 0.91 (0.43–1.93). That subgroup leaves room for both substantial benefit and harm. [Independent trials and model comparison](research/vitamin_d_transfer/README.md)
