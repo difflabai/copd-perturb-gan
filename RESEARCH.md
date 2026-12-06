@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Can an earlier breathing-exercise cohort stand in for the clinic rehabilitation arm?
+
+More participants finished supervised online rehabilitation than clinic rehabilitation (57/67 versus 43/67). The walking comparison was uncertain. The earlier breathing-exercise controls had too little baseline variation to represent the clinic arm, even though its mean walking distance was within their range. [Trial evidence and historical-control test](research/historical_controls/README.md)
+
 ### Does a baseline walking forecast sharpen the breathing-exercise trial result?
 
 At about 90 days, 24/25 people receiving additional breathing training versus 16/26 controls gained at least 30 metres on the six-minute walk. An externally trained ParticleGAN forecast left precision unchanged. In a separate inpatient trial, high-frequency quadriceps stimulation improved strength more than low-frequency stimulation, with no clear advantage for walking or daily activities. [Trial outcomes and forecast comparison](research/active_rehabilitation/README.md)

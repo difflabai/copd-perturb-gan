@@ -794,6 +794,10 @@ STUDIES = {
             "support.csv",
         ],
     ),
+    "historical_controls": (
+        [["train.py", "replay"], ["evaluate.py"]],
+        ["source_summary.csv", "curves.csv", "feasibility.csv", "forecast_bounds.csv", "target_comparisons.csv"],
+    ),
     "active_rehabilitation": (
         [["response.py"]], ["support.csv", "randomized_response.csv", "adjustment.csv"],
     ),
