@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### How much did adding formoterol to aclidinium ease breathlessness?
+
+At 24 weeks, the aclidinium–formoterol inhaler improved mean breathlessness scores by 0.40 and 0.46 points over aclidinium alone in two randomized trials. The pooled odds of achieving a one-point improvement remained uncertain against either single drug. [Randomized outcomes and held-out forecasts](research/calibrated_combination/README.md)
+
 ### What does adding fluticasone to salmeterol change in smoking-related COPD?
 
 Adding fluticasone to salmeterol reduced moderate or severe exacerbations from 0.97 to 0.85 per year. Reported pneumonia increased from 13.3% to 19.6% over three years. A survival benefit over salmeterol remained uncertain. [Four-arm trial and held-out predictions](research/combination/README.md)
