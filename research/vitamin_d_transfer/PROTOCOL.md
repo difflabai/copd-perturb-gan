@@ -13,3 +13,7 @@ Also test the earlier below-25 nmol/L subgroup against PRECOVID’s low-baseline
 For each published comparison, calculate the target-to-anchor ratio of ratios with an approximate interval from independent log estimates. Within a study, overlapping follow-ups and subgroups remain separate. Report the amount of information required for 80% power at two-sided 0.05 to detect ratios of 0.80, 0.90 or 1.10. Scale the target study count by the square of its achieved log-ratio standard error divided by the required one. Planning numbers assume the same design, allocation, follow-up, ascertainment, dispersion, event rate and missingness. They have no force as treatment thresholds.
 
 Apply the overall forecast to Lung VITAL as a separate generalizability check in a broader population with clinically reported or symptom-defined COPD.
+
+## Exploratory clinical comparison after scoring
+
+Subtract the low subgroup from the PRECOVID totals. Reconstruct person-time from the counts divided by the reported crude rates. Propagate the rounding interval of ±0.005 at each reported two-decimal rate. These rounding bounds exclude sampling uncertainty and do not supply a covariate-adjusted interaction.

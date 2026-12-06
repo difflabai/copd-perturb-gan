@@ -10,6 +10,10 @@ PRECOVID tested 16,800 IU weekly for one year against placebo in Dutch COPD pati
 
 For the 31 participants in the prespecified low-baseline subgroup, the raw rates were 1.60 versus 1.29 per person-year (23 versus 18 episodes). The adjusted comparison was 0.91 (0.43–1.93), with the opposite point-estimate direction to the raw rates. Comparison against the earlier 0.55 gives a ratio of rate ratios of 1.65 (approximate 95% CI 0.70–3.92). The later trial neither confirmed the large reduction nor excluded it, and its screening threshold excluded concentrations below 15 nmol/L. The studies cannot answer whether withholding clinically indicated deficiency treatment is appropriate. [Observed and adjusted rate differences](absolute_rates.csv) · [Cross-study uncertainty](compatibility.csv)
 
+## Does PRECOVID’s unadjusted subgroup pattern reproduce the earlier signal?
+
+Subtracting the 31-person subgroup from the parent totals leaves **67 versus 79 attacks** among the other 124 people. Subtracting subgroup person-time, inferred from the reported counts and two-decimal incidence rates, gives approximately 1.21 versus 1.38 attacks per person-year, crude IRR 0.88. The corresponding crude IRR within the low-baseline subgroup was 1.24. Allowing for rounding places the complementary estimate between 0.869 and 0.888. That interval reflects rounding only. The published adjusted low-subgroup estimate of 0.91 has substantial sampling uncertainty. An adjusted interaction test for these two disjoint groups would require participant-level recurrence and covariate data. [Exploratory reconstruction](clinical_contrast.csv) · [PRECOVID, Table 2](https://pubmed.ncbi.nlm.nih.gov/35383823/)
+
 ## Where a clinical decision is better supported
 
 Lung VITAL compared 2,000 IU daily with placebo for five years. Among 1,977 people with COPD by diagnosis or symptoms, yearly questionnaire ascertainment yielded 0.27 versus 0.25 exacerbations per year (rate ratio 1.10, 95% CI 0.93–1.29). Its lower event rate and broader eligibility limit its relevance to patients with very low vitamin D and frequent attacks. The interval excludes a 10% reduction in that community cohort. [Lung VITAL](https://pubmed.ncbi.nlm.nih.gov/39922497/)
@@ -44,6 +48,7 @@ python -B research/vitamin_d_transfer/snapshots.py
 python -B research/vitamin_d_transfer/forecast.py
 python -B research/vitamin_d_transfer/score.py
 python -B research/vitamin_d_transfer/rates.py
+python -B research/vitamin_d_transfer/clinical_contrast.py
 python -B research/verify_formulation.py --check-pypi
 ```
 
