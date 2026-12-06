@@ -19,5 +19,43 @@
   },
   "reverse": true,
   "endpoint": "Reduction in limitations on the London Chest Activity of Daily Living scale",
-  "covariate": "baseline FEV1 as recorded"
+  "covariate": "baseline FEV1 as recorded",
+  "secondary": [
+    {
+      "outcome": "FEV1 change in reported units",
+      "start": "covariate",
+      "end": "secondary_after",
+      "direction": 1
+    },
+    {
+      "outcome": "Diaphragm mobility change during quiet breathing",
+      "start": "other_before",
+      "end": "other_after",
+      "direction": 1
+    }
+  ],
+  "events": [
+    {
+      "outcome": "At least 3 LCADL points better",
+      "all": [
+        {
+          "column": "after",
+          "op": "ge",
+          "threshold": 3,
+          "subtract": "before"
+        }
+      ]
+    },
+    {
+      "outcome": "At least 4 LCADL points better",
+      "all": [
+        {
+          "column": "after",
+          "op": "ge",
+          "threshold": 4,
+          "subtract": "before"
+        }
+      ]
+    }
+  ]
 }
