@@ -1,5 +1,7 @@
 # Smoking-related COPD and alveolar repair
 
+[Does a baseline walking forecast sharpen the breathing-exercise trial result?](research/active_rehabilitation/README.md)
+
 [Can baseline activity limitations identify who benefits more from diaphragmatic stimulation?](research/conditioned_benefit/README.md)
 
 [Does diaphragmatic stimulation add a measurable daily-activity benefit in COPD?](research/baseline_prognosis/README.md)
