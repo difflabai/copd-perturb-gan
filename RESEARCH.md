@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### How much does cessation medication increase sustained quitting in COPD?
+
+In smokers with mild to moderate COPD, 12 weeks of varenicline plus counseling produced about 130 extra sustained quitters per 1,000 treated through week 52. The mean from three earlier cessation trials forecast 114 and ParticleGAN forecast 86. The one-year spirometry data showed little separation between arms. [Trial counts and model comparisons](research/prevention_offers/README.md)
+
 ### Did itepekimab reduce exacerbations consistently in former smokers?
 
 At 300 mg every two weeks, itepekimab reduced the annualized exacerbation rate by 27.1% in AERIFY-1 and 1.6% in AERIFY-2. ParticleGAN forecast a 30.4% reduction for both trials. Smoking history alone did not identify a reproducible benefit across these populations. [External drug-program test](research/external_program/README.md)
