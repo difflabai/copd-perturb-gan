@@ -24,7 +24,7 @@ The safety-table denominator includes people without established COPD. These cou
 
 ### What the model predicted
 
-The primary model forecast 3.58 COPD-coded events per 1,000 treated PRoFESS participants, versus 3.50 observed. Fourteen of 15 frozen respiratory terms were reported under matching names. “Pulmonary embolism” was absent under that exact name and was left missing. Across the 14 scored terms, mean absolute treated-risk error was 0.175 per 1,000, versus 0.229 for ridge and 0.237 for equal risk. Both antiplatelet strata favored the model over the equal-risk baseline on this measure. On the log odds ratio scale, copying ONTARGET did slightly better. The advantage concerns reported terms in one trial. [External forecasts](scored.csv) · [Missing term](availability.csv) · [All comparators](comparison.csv) · [Stratum sensitivity](sensitivity.csv)
+The primary model forecast 3.58 COPD-coded events per 1,000 treated PRoFESS participants, versus 3.50 observed. Fourteen of 15 frozen respiratory terms were reported under matching names. “Pulmonary embolism” was absent under that exact name and was left missing. Across the 14 scored terms, mean absolute treated-risk error was 0.175 per 1,000, versus 0.229 for ridge and 0.237 for equal risk. Both antiplatelet strata favored the model over the equal-risk baseline on this measure. On the log odds ratio scale, copying ONTARGET did slightly better. Using raw placebo rates gave errors of 0.157 for the model and 0.223 for equal risks per 1,000. The advantage concerns reported terms in one trial. [External forecasts](scored.csv) · [Missing term](availability.csv) · [All comparators](comparison.csv) · [Stratum sensitivity](sensitivity.csv)
 
 ### Forecast design and safety
 
@@ -37,7 +37,7 @@ Serious hypotension in PRoFESS occurred in 45 of 10,013 telmisartan recipients a
 From the repository root, install the reference environment and verify the release. The study replays the fitted weights locally and scores the public counts. To retrain, run `model.py prepare`, then `model.py fit VARIANT SEED` for each primary or challenger setting and seeds 22 and 251 before replaying. To refresh the count tables into a separate directory, run `python research/telmisartan/registry.py OUTPUT_DIRECTORY`. The export selects the randomized arms by exact title and retains separate denominators for every term.
 
 ```sh
-python -m pip install -r research/patient_outcomes/requirements.txt
+python -m pip install -r research/patient_outcomes/requirements.txt scipy==1.16.0
 python research/verify_formulation.py --check-pypi
 python research/telmisartan/model.py freeze
 python research/telmisartan/score.py
@@ -45,4 +45,4 @@ python research/telmisartan/sensitivity.py
 python research/telmisartan/airway.py
 ```
 
-For the image audit, pass the downloaded Figure 7 JPEG to `airway.py --figure PATH`. It verifies the checksum and locates the mean bar edges within the recorded pixel windows. [Axis and bar calibration](airway_coordinates.csv)
+For the image audit, install Pillow 13.0.0 and pass the downloaded Figure 7 JPEG to `airway.py --figure PATH`. It verifies the checksum and locates the mean bar edges within the recorded pixel windows. [Axis and bar calibration](airway_coordinates.csv)
