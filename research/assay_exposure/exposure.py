@@ -43,6 +43,9 @@ def main():
         passes_direction_gate=telmi["direction_gate"] == "True",
         total_peak_uM=total_peak,
         nominal_to_total_peak=t["basolateral_uM"] / total_peak,
+        estimated_unbound_peak_upper_nM=1000
+        * total_peak
+        * (1 - t["plasma_binding_lower_bound"]),
     )
     (ROOT / "case.json").write_text(
         json.dumps(result, indent=2, allow_nan=False) + "\n"
