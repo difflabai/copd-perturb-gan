@@ -1,0 +1,40 @@
+{
+  "recipe": "unified_v17",
+  "release": "0.16.2",
+  "torch": "2.14.1+cu130",
+  "numpy": "1.26.4",
+  "seed": 251,
+  "epsilon": 0.35,
+  "rho": 6.0,
+  "center": 44.900000000000034,
+  "scale": 18.85359036377799,
+  "conditions": [
+    "ACBT + WBBE",
+    "WBBE"
+  ],
+  "fit_studies_by_condition": {
+    "ACBT + WBBE": 16,
+    "WBBE": 17
+  },
+  "development_sha256": "3b9b8dd3d5b5d7f0fae0b5e31ced5d9f4e6163f98441a8e4eb21f1642ad5d141",
+  "initial_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "training_curve": {
+    "300": 13.18072196983951,
+    "1000": 13.086252361968375,
+    "3000": 13.12653199155282
+  },
+  "updates": 3000,
+  "final_rates": {
+    "generator": 0.014,
+    "critic": 0.021,
+    "particles": 0.0406
+  },
+  "forecast": {
+    "ACBT + WBBE": 45.5019896542464,
+    "WBBE": 45.24261270424764
+  }
+}

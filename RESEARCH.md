@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Does adding breathing training improve walking capacity in stable COPD?
+
+In a 51-person randomized trial, 24 of 25 participants assigned additional breathing training and 16 of 26 on whole-body breathing exercise alone gained at least 30 m in the six-minute walk test by about 90 days. The baseline-adjusted difference in final distance was 19.5 m (95% interval 11.0 to 28.1). The added program took 30 minutes a day. [Participant outcomes and forecasts](research/functional_followup/README.md)
+
 ### Which inhaler comparisons reduce COPD exacerbations?
 
 In severe COPD with recurrent exacerbations, adding fluticasone to salmeterol produced 81 fewer patients with an exacerbation and 31 additional suspected pneumonia cases per 1,000 over 44 weeks. The primary ParticleGAN forecast missed the direction of the exacerbation difference. Against tiotropium, the combination produced similar recurrent exacerbation rates over two years and more reported pneumonia. [Head-to-head trials and forecasts](research/head_to_head/README.md)
