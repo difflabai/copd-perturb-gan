@@ -53,12 +53,12 @@ def pooled_forecast(model, classes, seed, queries):
     )
 
 
-def fit(arm, seed, replay, external=None):
+def fit(arm, seed, replay, external=None, *, study_dir=ROOT):
     if version("particlegan") != FORMULATION["release"]:
         raise ValueError("install the ParticleGAN release pinned by the ALZ reference")
     torch.set_num_threads(1)
-    train = pd.read_csv(ROOT / "development.csv")
-    inputs = pd.read_csv(ROOT / "reserved_inputs.csv")
+    train = pd.read_csv(study_dir / "development.csv")
+    inputs = pd.read_csv(study_dir / "reserved_inputs.csv")
     if external is not None:
         if not replay:
             raise ValueError("external compounds use frozen weights")
@@ -90,13 +90,13 @@ def fit(arm, seed, replay, external=None):
         sha256={
             path.name: hashlib.sha256(path.read_bytes()).hexdigest()
             for path in (
-                ROOT / "development.csv",
-                ROOT / "reserved_inputs.csv",
+                study_dir / "development.csv",
+                study_dir / "reserved_inputs.csv",
                 ROOT.parent / "patient_outcomes" / "formulation.json",
             )
         },
     )
-    destination = ROOT / "fits"
+    destination = study_dir / "fits"
     destination.mkdir(exist_ok=True)
     stem = destination / f"{arm}-{seed}"
     with seeded_cpu_rng(seed):
