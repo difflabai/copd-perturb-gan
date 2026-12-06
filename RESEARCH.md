@@ -8,6 +8,10 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
+### Does vitamin D prevent COPD exacerbations in people with low vitamin D?
+
+In PRECOVID, vitamin D increased the measured blood level to **112 versus 42 nmol/L**, while the adjusted exacerbation rate ratio was **0.90 (95% CI 0.67–1.21)**. The 31 participants starting at 15–25 nmol/L had an estimated ratio of 0.91 (0.43–1.93). That subgroup leaves room for both substantial benefit and harm. [Independent trials and model comparison](research/vitamin_d_transfer/README.md)
+
 ### How often does a 30-metre walking gain accompany better health status in COPD?
 
 In a 90-day randomized COPD trial, **17/25** people assigned extra breathing training improved both walking distance by at least 30 m and COPD Assessment Test score by at least two points, compared with **4/26** controls. In a separate Dutch cohort, 25/61 gained at least 30 m on a second test before rehabilitation started. [Clinical outcomes and model comparison](research/meaningful_change/README.md)

@@ -1,5 +1,7 @@
 # Smoking-related COPD and alveolar repair
 
+[Does vitamin D prevent COPD exacerbations in people with low vitamin D?](research/vitamin_d_transfer/README.md)
+
 [How often does a 30-metre walking gain accompany better health status in COPD?](research/meaningful_change/README.md)
 
 [Can one rehabilitation trial predict who will fall short of a 30-metre walking gain in another?](research/functional_transport/README.md)
