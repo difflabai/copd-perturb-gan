@@ -1,0 +1,20 @@
+{
+  "source_duration": 30,
+  "units": "days",
+  "active": "HP-HMB",
+  "comparator": "placebo",
+  "evaluations": [
+    {
+      "setting": "day-90",
+      "duration": 90,
+      "cohort": "same_cohort",
+      "role": "primary"
+    },
+    {
+      "setting": "day-60",
+      "duration": 60,
+      "cohort": "same_cohort",
+      "role": "secondary"
+    }
+  ]
+}
