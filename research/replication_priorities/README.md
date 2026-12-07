@@ -1,5 +1,7 @@
 # Which COPD add-ons would a two-place research shortlist miss?
 
+[Testing dupilumab forecasts against trial responses and airflow subgroups](arm_sharing/README.md)
+
 [Does dupilumab improve breathlessness as often as overall respiratory health?](daily_function/README.md)
 
 [How many repeat attacks occurred in the first 90 days on dupilumab](early_visits/README.md)
