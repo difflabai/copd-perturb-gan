@@ -1,5 +1,7 @@
 # Which COPD add-ons would a two-place research shortlist miss?
 
+[Mepolizumab after a COPD hospitalization](setting_evidence/README.md)
+
 [Prospective MISSION forecast for dupilumab after hospitalization for a COPD exacerbation](prospective/README.md)
 
 [Forecasts of exacerbations with and without COPD add-ons](background_risk/README.md)
