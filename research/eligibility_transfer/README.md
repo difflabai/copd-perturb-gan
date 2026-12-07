@@ -20,6 +20,8 @@ Anchoring the MRC empirical risk ratio to LOTT’s control rate predicted 134 de
 
 Every method uses the observed external control risk. Source counts use the empirical intervention-to-control risk ratio. Half log ratio takes its square root. The published outcomes were known when choosing the comparison. The recorded training inputs and source draws precede external scoring in Git. The model has only two source arms and no patient-level covariates. [Protocol](PROTOCOL.md)
 
+A randomized trial confined to moderate resting hypoxaemia recorded 38/68 versus 32/67 deaths and found no survival advantage from home oxygen. The source model recovered less than half the severe-hypoxaemia arm difference. [Grouped event rates and an additional randomized trial](grouped/README.md)
+
 ## Reproduce the result
 
 From the repository root, install the pinned CPU-compatible environment with Python 3.11. Each fit checks the ALZ formulation digest and verifies the imported ParticleGAN 0.16.2 sources against the latest wheel listed on PyPI. Use the same two seeds, two settings and 3,000 updates in each project. Running without write flags verifies the archived outputs. [ALZ formulation](../replication_priorities/inputs/formulation.json) · [Training requirements](../replication_priorities/risk_readout/requirements.txt)
