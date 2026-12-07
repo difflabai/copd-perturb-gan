@@ -1,5 +1,7 @@
 # Which COPD add-ons would a two-place research shortlist miss?
 
+[Does a positive COPD screen lead to better care?](case_finding/README.md)
+
 [Can a discharge score prioritise COPD follow-up?](discharge_risk/README.md)
 
 [Can admission measurements identify COPD patients needing closer follow-up?](participant_decisions/README.md)
