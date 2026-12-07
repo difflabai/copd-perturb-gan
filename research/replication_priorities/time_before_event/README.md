@@ -57,6 +57,18 @@ Nearly all of the second-half advantage arose because more people on ventilation
 
 The conditional difference among survivors was 2.9 days (approximate 95% interval −31.0 to 36.8). A prior event removes a person from this comparison. Randomization at baseline does not make these two survivor groups comparable at the midpoint. We computed each contribution symmetrically using the average of the two arms’ conditional remaining times or midpoint survival probabilities, respectively. The two contributions sum to the randomized groups’ later difference. All eight frozen forecasts appear alongside the observed figures. [Decomposition and forecasts](later_components.csv) · [Conditional intervals](midpoint_survivors.csv)
 
+### What happened when stable patients were randomized to stop ventilation?
+
+A separate Austrian trial randomized 26 people with COPD who remained hypercapnic and stable after six months on home ventilation. During the next year, **10 of 13 assigned to withdrawal and 2 of 13 assigned to continue** met the study’s definition of worsening. The definition included restarting ventilation for severe breathlessness or rising carbon dioxide in the withdrawal arm. [Randomized withdrawal trial](https://pubmed.ncbi.nlm.nih.gov/21111590/)
+
+| First reason counted as worsening | Withdrew ventilation (13) | Continued ventilation (13) |
+| --- | ---: | ---: |
+| ICU admission for acute-on-chronic respiratory failure | 3 | 2 |
+| Restart for severe breathlessness | 4 | Inapplicable |
+| Restart for rising carbon dioxide | 3 | Inapplicable |
+
+The strongest practical finding is that seven people assigned to withdrawal restarted because of symptoms or worsening hypercapnia. Only five ICU admissions contributed to the comparison common to both arms. The study gives little precision about the effect on ICU admission. Its stable, adherent participants and endpoint differ from HOT-HMV’s post-discharge population and first readmission-or-death outcome. [Endpoint definitions and event breakdown](https://www.resmedjournal.com/article/S0954-6111%2810%2900391-4/fulltext)
+
 ### How the uncertainty was estimated
 
 We combined the traced survival decrements with each arm’s published number still at risk. We approximated Greenwood’s restricted-mean variance using the area remaining after each decrement and added the two independent arm variances. The estimate assumes noninformative censoring and a normal approximation. Individual event and censoring times were unavailable. We repeated the calculations with each bracketing risk count and both digitization grids. The last row of the first table uses the wider count assumption on both grids and allows opposing vertical shifts of one pixel. It describes sensitivity to these choices and has no guaranteed coverage. The 0-, 7-, 30- and 60-day benchmarks are illustrative. [Methods and formula](https://journals.sagepub.com/doi/10.1177/17407745241254995) · [Analysis plan](https://github.com/difflabai/alz-perturb-gan/blob/89125fd445603dd3c5a57ade6c4f8801ffd8ee44/research/replication_priorities/time_before_event/PRECISION_PROTOCOL.md) · [Variance and endpoint results](precision.csv) · [Source counts](at_risk.csv) · [Benchmark comparisons](day_benchmarks.csv)
