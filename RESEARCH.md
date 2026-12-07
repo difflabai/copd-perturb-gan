@@ -1,6 +1,6 @@
 # Smoking-related COPD treatment research
 
-Five days met REDUCE’s prespecified noninferiority criterion, with a mean cumulative prednisone dose 414 mg lower than after fourteen days. Re-exacerbation was documented in 56/156 versus 57/155. A ParticleGAN fit to an earlier three-versus-ten-day trial overpredicted risk after the five-day course by about 12 percentage points. [Reduced-course evidence and forecasts](research/replication_priorities/shorter_course/README.md)
+Five days met REDUCE’s prespecified noninferiority criterion, with a mean cumulative prednisone dose 414 mg lower than after fourteen days. Re-exacerbation was documented in 56/156 versus 57/155. A ParticleGAN fit to an earlier three-versus-ten-day trial overpredicted risk after the five-day course by about 12 percentage points. The same result held using REDUCE’s published time-to-event estimates. [Reduced-course evidence and forecasts](research/replication_priorities/shorter_course/README.md)
 
 For 116 HOT-HMV participants with persistent hypercapnia after an acute COPD admission, adding home ventilation to oxygen gave about 87 additional days before the first readmission or death during one year. The primary ParticleGAN forecast underestimated the later-half gain by 13 days. Simpler forecasts were more accurate. [Trial curves and forecast results](research/replication_priorities/time_before_event/README.md) [Uncertainty and timing of the gain](research/replication_priorities/time_before_event/README.md#how-much-gain-is-supported)
 

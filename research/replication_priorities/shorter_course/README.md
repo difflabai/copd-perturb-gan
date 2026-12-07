@@ -29,6 +29,12 @@ The primary ParticleGAN forecast a 47.6% risk after five days, versus 35.9% obse
 
 For the odds-based forecasts, we applied the source odds ratio (reduced versus continued) to the target continued-course risk. Count estimates used a Jeffreys half-event correction. Model forecasts used the mean of the two seeds’ continuous risks after correction for eightfold enrichment of source events. The Brier comparison intervals hold the forecasts and target comparator count fixed and vary the reduced-arm event probability over its exact binomial interval. Each disease contributes one independent target trial. The scoring and tolerance analyses assess trial-group averages. [Baseline and model formulas](forecast.py) · [Change in the observed risk difference across trials](transport.csv)
 
+## Would adjusting for the published length of follow-up change the result?
+
+Using REDUCE’s 38.4% Kaplan–Meier conventional-course estimate as the comparator, the primary ParticleGAN and challenger predicted 49.2% and 48.6% re-exacerbations with a shorter course. The trial reported 37.2%. The no-increment forecast missed by 1.2 points, consistent with the documented-count analysis. These comparisons use rounded published time-to-event estimates. [REDUCE primary analysis](https://jamanetwork.com/journals/jama/fullarticle/1688035)
+
+This post hoc sensitivity uses the reported continued-arm probability directly and leaves the earlier-trial contrasts fixed. [Six forecast errors](alternative_scores.csv)
+
 ## Reproduction
 
 Run from the repository root in the shared treatment environment with SciPy installed. The fit command checks the current published ParticleGAN wheel, its digest and the ALZ formulation. The remaining commands reproduce the held-out comparison, tolerance checks and follow-up sensitivity offline. [Training environment](../risk_readout/README.md) · [Shared formulation](../inputs/formulation.json)
@@ -44,4 +50,5 @@ done
 python3 -B "$study/forecast.py"
 python3 -B "$study/score.py"
 python3 -B "$study/followup.py"
+python3 -B "$study/alternative.py"
 ```
