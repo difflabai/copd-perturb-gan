@@ -1,5 +1,7 @@
 # Which COPD add-ons would a two-place research shortlist miss?
 
+[Can baseline walking distance select who benefits from added respiratory training?](rehabilitation_offers/README.md)
+
 [Does a baseline six-minute walk identify persistent walking limitation after rehabilitation?](functional_checkpoint/README.md)
 
 [What did shortening systemic steroids after a COPD exacerbation actually change?](shorter_course/README.md)

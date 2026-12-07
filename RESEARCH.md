@@ -1,5 +1,7 @@
 # Smoking-related COPD treatment research
 
+ParticleGAN trained in a breathing-exercise trial would offer added inspiratory training to nobody at a ten-point minimum benefit. In the independent 35-man pilot, 15/17 versus 10/18 gained at least 30 m. A larger sham-controlled trial found no added mean walking benefit. A separate stable-COPD trial supports home delivery for access. [Randomized offer comparison and service costs](research/replication_priorities/rehabilitation_offers/README.md)
+
 Among 32 assessed men, all five walking below 350 m at baseline remained below it at eight weeks, while all 27 starting at or above 350 m stayed above or at it. Four of the five nevertheless gained at least 30 m. ParticleGAN reached the same five as the baseline walk. [External rehabilitation trial](research/replication_priorities/functional_checkpoint/README.md)
 
 Five days met REDUCE’s prespecified noninferiority criterion, with a mean cumulative prednisone dose 414 mg lower than after fourteen days. Re-exacerbation was documented in 56/156 versus 57/155. A ParticleGAN fit to an earlier three-versus-ten-day trial overpredicted risk after the five-day course by about 12 percentage points. The same result held using REDUCE’s published time-to-event estimates. [Reduced-course evidence and forecasts](research/replication_priorities/shorter_course/README.md)
