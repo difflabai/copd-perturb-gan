@@ -1,5 +1,7 @@
 # Which COPD add-ons would a two-place research shortlist miss?
 
+[How many repeat attacks occurred in the first 90 days on dupilumab](early_visits/README.md)
+
 [Mepolizumab after a COPD hospitalization](setting_evidence/README.md)
 
 [Prospective MISSION forecast for dupilumab after hospitalization for a COPD exacerbation](prospective/README.md)
