@@ -22,6 +22,14 @@ UCAP tested a more intensive treatment pathway. After case finding and a new spi
 
 For a prospective evaluation, the actionable comparison is a confirmed diagnosis followed by access to respiratory care. Record completed assessments, missed cases, treatment uptake, patient-initiated visits, scheduled service contacts and hospital admissions. A higher detection rate by itself cannot establish clinical benefit.
 
+## Did patients with COPD feel better?
+
+In UCAP’s newly diagnosed COPD subgroup, 37–38% were current smokers in each arm, 49–51% were former smokers, and mean post-bronchodilator FEV1 was about 75% of predicted. Specialist and educator care produced a **98 mL greater one-year improvement in FEV1** than usual primary care (95% CI 28 to 168 mL). Patients in both groups also reported better health. The estimated extra improvement with specialist care on the COPD Assessment Test was 0.4 points (95% CI −1.1 to 1.9), and on the St. George’s Respiratory Questionnaire (SGRQ) it was 2.3 points (−0.8 to 5.4). Both intervals allow an advantage in either direction. The clearest measured advantages for this population were fewer patient-initiated respiratory visits and greater improvement in airflow. [UCAP subgroup analysis, tables 1 and 6](https://doi.org/10.1164/rccm.202505-1260OC) · [Reported health and lung-function outcomes](health_status.csv)
+
+Across both arms, **131/236** people with COPD and paired SGRQ measurements improved by at least four points. UCAP reported that 64% of specialist-care participants and 56% of primary-care participants met this threshold across asthma and COPD combined. The difference specifically for COPD cannot be recovered from those margins. Taking the reported sample sizes and whole-percent rounding into account, 164 possible tables satisfy all the margins. The COPD difference can range from −56.0 to +83.0 percentage points in this sample. Those extremes describe incomplete reporting and carry no probability weights. Arm-specific COPD responder counts would permit a direct estimate of how many additional patients noticed meaningful benefit. [Responder margins](sgrq_margins.csv) · [Compatible tables at each extreme](possible_responses.csv) · [UCAP primary trial](https://www.nejm.org/doi/full/10.1056/NEJMoa2401389) · [Subgroup analysis, tables 4 and 6](https://doi.org/10.1164/rccm.202505-1260OC)
+
 ## Reproduction
 
 Run `python3 -B research/replication_priorities/case_finding/evaluate.py` from the repository root. It reconstructs the observed classification from four cells and compares it with two sets of reported operating characteristics at the same case mix. The published CAPTURE model supplies the screening rule. The earlier discharge ParticleGAN estimates concern 90-day readmission or death and do not estimate undiagnosed COPD.
+
+Run `python3 -B research/replication_priorities/case_finding/responders.py` to check the responder bounds against the published margins.
