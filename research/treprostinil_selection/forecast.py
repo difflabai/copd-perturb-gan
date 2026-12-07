@@ -1,6 +1,7 @@
 """Form source-only predictions for both exercise change and serious adverse events."""
 
 import argparse
+import hashlib
 import json
 from pathlib import Path
 
@@ -36,6 +37,7 @@ def walk_forecasts(fold):
         samples = []
         for seed in SEEDS:
             with np.load(ROOT / "weights" / f"walk{fold}-{var}-{seed}.npz") as w:
+                assert w["train_sha256"] == hashlib.sha256(t.tobytes()).hexdigest()
                 assert w["cutoff"] == split
                 assert np.array_equal(w["training_markers"], t["id"])
                 samples.append(
