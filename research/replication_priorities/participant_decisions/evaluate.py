@@ -24,9 +24,16 @@ def totals(rows, key):
 
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument(
+        "--data-dir",
+        type=Path,
+        default=HERE,
+        help="Directory containing the cohort tables and fitted probabilities",
+    )
     cli.add_argument("--write", action="store_true")
-    write = cli.parse_args().write
-    cells = read(HERE / "cells.csv")
+    args = cli.parse_args()
+    folder, write = args.data_dir, args.write
+    cells = read(folder / "cells.csv")
     development = [r for r in cells if r["cohort"] == "development"]
     test = [r for r in cells if r["cohort"] == "evaluation"]
     observed = []
@@ -52,7 +59,7 @@ def main():
             [cohort, "all", "all", e, n, fmt(e / n), *map(fmt, interval(e / n, n))]
         )
     table(
-        HERE / "observed.csv",
+        folder / "observed.csv",
         ["cohort", "grouping", "group", "events", "n", "risk", "lower95", "upper95"],
         observed,
         write,
@@ -84,7 +91,7 @@ def main():
     )
     for variant in ("primary", "challenger"):
         members = [
-            {r["profile"]: r for r in read(HERE / f"{variant}_{s}.csv")}
+            {r["profile"]: r for r in read(folder / f"{variant}_{s}.csv")}
             for s in (22, 251)
         ]
         for scale in ("positive", "continuous"):
@@ -124,13 +131,13 @@ def main():
             ]
         )
     table(
-        HERE / "predictions.csv",
+        folder / "predictions.csv",
         ["method", "profile", "simple", "alternative", "events", "n", "forecast"],
         predictions,
         write,
     )
     table(
-        HERE / "scores.csv",
+        folder / "scores.csv",
         [
             "method",
             "n",
