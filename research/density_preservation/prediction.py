@@ -157,6 +157,10 @@ def train(variant, seed, fold, write):
     print(variant, seed, fold, archive["slope_3000"], flush=True)
 
 
+def personalize(means, reliability, row):
+    return means[1] + reliability * (row["slope"] - means[row["group"]])
+
+
 def freeze():
     records = initial_fits()
     result = {}
@@ -189,18 +193,15 @@ def freeze():
                 continue
             rel = tau2 / (tau2 + sigma2 / r["sxx"])
 
-            def personalize(means):
-                return means[1] + rel * (r["slope"] - means[r["group"]])
-
             est = {
                 "persistence": 0.0,
                 "individual": r["slope"],
                 "active_mean": mu[1],
                 "active_median": float(np.median(y[g == 1])),
-                "empirical_bayes": personalize(mu),
+                "empirical_bayes": personalize(mu, rel, r),
             }
             for k, means in pg.items():
-                est[k] = personalize(means)
+                est[k] = personalize(means, rel, r)
                 est["group_" + k] = means[1]
             result[str(i)] = {
                 "fold": fold,
