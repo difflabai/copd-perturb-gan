@@ -1,5 +1,7 @@
 # Smoking-related COPD treatment research
 
+For 116 HOT-HMV participants with persistent hypercapnia after an acute COPD admission, adding home ventilation to oxygen gave about 87 additional days before the first readmission or death during one year. The primary ParticleGAN forecast underestimated the later-half gain by 13 days. Simpler forecasts were more accurate. [Trial curves and forecast results](research/replication_priorities/time_before_event/README.md)
+
 Can a drug preserve breathing capacity and everyday activity after smoking-related lung injury? Daptomycin repeated a small predicted RNA shift. The immediate decision is whether any candidate can recover function in damaged human alveolar cells.
 
 For exacerbation-prone COPD, three inhaler trials measured both attacks and pneumonia. Home ventilation after an admission addressed time to readmission or death. Forecast errors varied with the treatment setting. [Treatment decisions and cross-trial forecasts](research/replication_priorities/treatment_forecasts/README.md)

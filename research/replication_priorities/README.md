@@ -1,5 +1,7 @@
 # Which COPD add-ons would a two-place research shortlist miss?
 
+[How much time did home ventilation add before readmission or death?](time_before_event/README.md)
+
 [Did inspiratory training improve both walking and balance in the same people?](paired_rehabilitation/README.md)
 
 [How many people on a triple inhaler avoided both an exacerbation and pneumonia?](joint_outcomes/README.md)
