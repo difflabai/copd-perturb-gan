@@ -1,0 +1,13 @@
+{
+  "source": "Francis et al., PACE full report, chapter 3, Tables 7 to 9, medication use and adverse events",
+  "url": "https://doi.org/10.3310/hta24150",
+  "arms": ["usual_care", "crp_guided"],
+  "analysis_population": [324, 325],
+  "initial_prescription": {"assessed": [323, 325], "events": [225, 155]},
+  "week4_prescription": {"assessed": [316, 313], "events": [252, 185]},
+  "week4_reported_use": {"assessed": [274, 263], "events": [212, 150]},
+  "week2_ccq": {"assessed": [282, 281], "adjusted_mean_difference": -0.19, "ci90": [-0.33, -0.05], "noninferiority_margin": 0.3},
+  "initial_prescribing_by_crp_mg_l": {
+    "under_20": [79, 241], "20_to_40": [32, 38], "above_40": [36, 38]
+  }
+}
