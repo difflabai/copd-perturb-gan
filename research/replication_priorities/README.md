@@ -1,5 +1,7 @@
 # Which COPD add-ons would a two-place research shortlist miss?
 
+[Does weak inspiratory pressure identify who gains walking distance from extra training?](inspiratory_training/README.md)
+
 [Does starting varenicline in hospital help people with COPD stay off cigarettes?](cessation_after_admission/README.md)
 
 [Did patients with newly diagnosed COPD feel better with specialist care?](case_finding/README.md#did-patients-with-copd-feel-better)
