@@ -1,5 +1,7 @@
 # Which COPD add-ons would a two-place research shortlist miss?
 
+[Does starting varenicline in hospital help people with COPD stay off cigarettes?](cessation_after_admission/README.md)
+
 [Did patients with newly diagnosed COPD feel better with specialist care?](case_finding/README.md#did-patients-with-copd-feel-better)
 
 [Does a positive COPD screen lead to better care?](case_finding/README.md)
