@@ -1,0 +1,297 @@
+{
+  "cat": {
+    "observed": {
+      "difference": 0.2682352941176471,
+      "ci": [
+        0.011450985135835867,
+        0.47757649168580485
+      ]
+    },
+    "documented_per_randomized": {
+      "difference": 0.1167618059159315,
+      "ci": [
+        -0.08053156370103129,
+        0.3049434523480601
+      ]
+    },
+    "alive_and_improved_possible_counts": [
+      [
+        17,
+        31
+      ],
+      [
+        14,
+        26
+      ]
+    ],
+    "missingness_rd_bounds": [
+      -0.13855734302023875,
+      0.45822522055007786
+    ],
+    "hl_valve_minus_surgery": 5.0,
+    "independent_pair_at_least_two_better_with_surgery": 0.6470588235294118,
+    "individual_coupling_bounds_if_marginals_apply": [
+      0.4152941176470588,
+      0.9094117647058823
+    ],
+    "documented_improvement_without_additional_procedure_counts": {
+      "surgery": [
+        15,
+        17
+      ],
+      "valves": [
+        5,
+        13
+      ]
+    },
+    "repeat_or_crossover_valves_possible": [
+      7,
+      10
+    ],
+    "primary_minus_time_matched_brier_ci": [
+      -0.013431375405832835,
+      0.01266658753605085
+    ]
+  },
+  "celeb_scores": {
+    "cat": {
+      "empirical": {
+        "p": 0.5238095238095238,
+        "plotted_n": 34,
+        "improved": 14,
+        "brier_assessed": 0.2547685740963052,
+        "all_randomized_possible_brier": [
+          0.2480339653591933,
+          0.2601920200704395
+        ]
+      },
+      "pooled": {
+        "p": 0.4482758620689655,
+        "plotted_n": 34,
+        "improved": 14,
+        "brier_assessed": 0.24354759739805554,
+        "all_randomized_possible_brier": [
+          0.23176562855769473,
+          0.25817795430971235
+        ]
+      },
+      "half": {
+        "p": 0.5,
+        "plotted_n": 34,
+        "improved": 14,
+        "brier_assessed": 0.25,
+        "all_randomized_possible_brier": [
+          0.25,
+          0.25
+        ]
+      },
+      "one-year IMPACT": {
+        "p": 0.3953488372093023,
+        "plotted_n": 34,
+        "improved": 14,
+        "brier_assessed": 0.24248401361626312,
+        "all_randomized_possible_brier": [
+          0.21864607666018432,
+          0.2720849682979874
+        ]
+      },
+      "primary": {
+        "p": 0.4368896484375,
+        "plotted_n": 34,
+        "improved": 14,
+        "brier_assessed": 0.24284579561037176,
+        "all_randomized_possible_brier": [
+          0.22847022116184235,
+          0.26069678366184235
+        ]
+      },
+      "challenger": {
+        "p": 0.4368896484375,
+        "plotted_n": 34,
+        "improved": 14,
+        "brier_assessed": 0.24284579561037176,
+        "all_randomized_possible_brier": [
+          0.22847022116184235,
+          0.26069678366184235
+        ]
+      }
+    },
+    "dyspnoea": {
+      "empirical": {
+        "p": 0.34146341463414637,
+        "plotted_n": 35,
+        "improved": 15,
+        "brier_assessed": 0.25248576527577116,
+        "all_randomized_possible_brier": [
+          0.21779082866075156,
+          0.2919994430873213
+        ],
+        "table36_brier_range": [
+          0.2487110846718223,
+          0.257518672747703
+        ]
+      },
+      "pooled": {
+        "p": 0.21839080459770116,
+        "plotted_n": 35,
+        "improved": 15,
+        "brier_assessed": 0.2890738538776588,
+        "all_randomized_possible_brier": [
+          0.22744509378961777,
+          0.3592621639779278
+        ],
+        "table36_brier_range": [
+          0.282368873034747,
+          0.29801382833487466
+        ]
+      },
+      "half": {
+        "p": 0.5,
+        "plotted_n": 35,
+        "improved": 15,
+        "brier_assessed": 0.25,
+        "all_randomized_possible_brier": [
+          0.25,
+          0.25
+        ],
+        "table36_brier_range": [
+          0.25,
+          0.25
+        ]
+      },
+      "one-year IMPACT": {
+        "p": 0.2857142857142857,
+        "plotted_n": 35,
+        "improved": 15,
+        "brier_assessed": 0.26530612244897955,
+        "all_randomized_possible_brier": [
+          0.21841076856274425,
+          0.3187147199305254
+        ],
+        "table36_brier_range": [
+          0.2602040816326531,
+          0.27210884353741494
+        ]
+      },
+      "primary": {
+        "p": 0.197998046875,
+        "plotted_n": 35,
+        "improved": 15,
+        "brier_assessed": 0.2980620435306004,
+        "all_randomized_possible_brier": [
+          0.23197043068865514,
+          0.3733330470450381
+        ],
+        "table36_brier_range": [
+          0.290871520837148,
+          0.3076494071218703
+        ]
+      },
+      "challenger": {
+        "p": 0.1905517578125,
+        "plotted_n": 35,
+        "improved": 15,
+        "brier_assessed": 0.3015513228518622,
+        "all_randomized_possible_brier": [
+          0.2338301269931996,
+          0.3786782403575613
+        ],
+        "table36_brier_range": [
+          0.29418350756168365,
+          0.3113750765721003
+        ]
+      }
+    }
+  },
+  "believer_hifi": {
+    "all_measured": {
+      "n": 23,
+      "health": 13,
+      "walk": 12,
+      "both": 9,
+      "fev_responders": [
+        9,
+        5,
+        5
+      ],
+      "fev_nonresponders": [
+        14,
+        8,
+        7
+      ],
+      "spearman_airflow_health": 0.2628458498023716
+    },
+    "not_positive": {
+      "n": 19,
+      "health": 12,
+      "walk": 11,
+      "both": 9,
+      "fev_responders": [
+        9,
+        5,
+        5
+      ],
+      "fev_nonresponders": [
+        10,
+        7,
+        6
+      ],
+      "spearman_airflow_health": 0.05087719298245614
+    },
+    "known_negative": {
+      "n": 17,
+      "health": 10,
+      "walk": 10,
+      "both": 8,
+      "fev_responders": [
+        8,
+        4,
+        5
+      ],
+      "fev_nonresponders": [
+        9,
+        6,
+        5
+      ],
+      "spearman_airflow_health": 0.029411764705882353
+    }
+  },
+  "liberate": {
+    "empirical": {
+      "brier": {
+        "health4": 0.2509972299168975,
+        "walk25": 0.26918005540166207
+      },
+      "mean_brier": 0.2600886426592798,
+      "predicted_health_and_walk": 0.47368421052631576
+    },
+    "known negative": {
+      "brier": {
+        "health4": 0.24684429065743946,
+        "walk25": 0.2722560553633218
+      },
+      "mean_brier": 0.25955017301038064,
+      "predicted_health_and_walk": 0.47058823529411764
+    },
+    "primary": {
+      "brier": {
+        "health4": 0.258228515625,
+        "walk25": 0.26139647257328036
+      },
+      "mean_brier": 0.2598124940991402,
+      "predicted_health_and_walk": 0.50439453125
+    },
+    "challenger": {
+      "brier": {
+        "health4": 0.258228515625,
+        "walk25": 0.26139647257328036
+      },
+      "mean_brier": 0.2598124940991402,
+      "predicted_health_and_walk": 0.50439453125
+    }
+  },
+  "liberate_possible_health_and_walk_from_margins": [
+    0,
+    0.418
+  ]
+}
