@@ -91,8 +91,18 @@ def sources(src):
             "titrated": [int(v) for v in r[2].split()[0].split("/")],
             "reported_cluster_rr_ci": [float(v) for v in re.findall(r"\d+\.\d+", r[3])],
         }
+    ward_text = " ".join("".join(ward.itertext()).split())
+    if (
+        "Thirteen (31.7%) participants receiving oxygen" not in ward_text
+        or "three (7.7%) receiving air" not in ward_text
+        or "80 paired" not in ward_text
+    ):
+        raise ValueError("Paired capillary measurements differ")
+    capillary = next(row for row in table(ward, "Tab3") if row[0] == "35")
+    cap_n = [int(re.search(r"N\s*=\s*(\d+)", cell)[1]) for cell in capillary[1:3]]
     return {
         "threshold_counts": counts,
+        "paired_capillary_35min": {"oxygen": [13, cap_n[0]], "air": [3, cap_n[1]]},
         "adjusted_co2_difference_mmhg_and_95ci": changes,
         "ambulance_mortality": deaths,
     }

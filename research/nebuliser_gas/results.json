@@ -1,0 +1,569 @@
+{
+  "first": {
+    "inferred": {
+      "both": 5,
+      "total_by_early": [
+        39,
+        6
+      ],
+      "events_by_early": [
+        8,
+        5
+      ],
+      "paired_ci_percent": [
+        3.305041319078836,
+        27.80606979203227
+      ],
+      "paired_p": 0.01281971542876792
+    },
+    "metrics": {
+      "missed": 8,
+      "sensitivity": 0.38461538461538464,
+      "negative_predictive_value": 0.7948717948717949,
+      "risk_if_early_positive": 0.8333333333333334,
+      "brier": {
+        "prevalence": 0.2054320987654321,
+        "conditional": 0.15982905982905984,
+        "smoothed_conditional": 0.16017850056689342,
+        "persistence": 0.2,
+        "primary": 0.15994435482554967,
+        "challenger": 0.15994192924764422
+      }
+    },
+    "margins_only": [
+      {
+        "both": 0,
+        "missed": 13,
+        "sensitivity": 0.0,
+        "negative_predictive_value": 0.6666666666666667,
+        "risk_if_early_positive": 0.0,
+        "brier": {
+          "prevalence": 0.2054320987654321,
+          "conditional": 0.29943019943019944,
+          "smoothed_conditional": 0.2875594529478458,
+          "persistence": 0.4222222222222222,
+          "primary": 0.3018443114227719,
+          "challenger": 0.3018147591087553
+        }
+      },
+      {
+        "both": 1,
+        "missed": 12,
+        "sensitivity": 0.07692307692307693,
+        "negative_predictive_value": 0.6923076923076923,
+        "risk_if_early_positive": 0.16666666666666666,
+        "brier": {
+          "prevalence": 0.2054320987654321,
+          "conditional": 0.2715099715099715,
+          "smoothed_conditional": 0.2620832624716553,
+          "persistence": 0.37777777777777777,
+          "primary": 0.27346432010332744,
+          "challenger": 0.2734401931365331
+        }
+      },
+      {
+        "both": 2,
+        "missed": 11,
+        "sensitivity": 0.15384615384615385,
+        "negative_predictive_value": 0.717948717948718,
+        "risk_if_early_positive": 0.3333333333333333,
+        "brier": {
+          "prevalence": 0.2054320987654321,
+          "conditional": 0.24358974358974358,
+          "smoothed_conditional": 0.23660707199546485,
+          "persistence": 0.3333333333333333,
+          "primary": 0.24508432878388298,
+          "challenger": 0.24506562716431088
+        }
+      },
+      {
+        "both": 3,
+        "missed": 10,
+        "sensitivity": 0.23076923076923078,
+        "negative_predictive_value": 0.7435897435897436,
+        "risk_if_early_positive": 0.5,
+        "brier": {
+          "prevalence": 0.2054320987654321,
+          "conditional": 0.21566951566951564,
+          "smoothed_conditional": 0.21113088151927437,
+          "persistence": 0.28888888888888886,
+          "primary": 0.21670433746443854,
+          "challenger": 0.21669106119208867
+        }
+      },
+      {
+        "both": 4,
+        "missed": 9,
+        "sensitivity": 0.3076923076923077,
+        "negative_predictive_value": 0.7692307692307692,
+        "risk_if_early_positive": 0.6666666666666666,
+        "brier": {
+          "prevalence": 0.2054320987654321,
+          "conditional": 0.18774928774928776,
+          "smoothed_conditional": 0.18565469104308388,
+          "persistence": 0.24444444444444444,
+          "primary": 0.1883243461449941,
+          "challenger": 0.18831649521986643
+        }
+      },
+      {
+        "both": 5,
+        "missed": 8,
+        "sensitivity": 0.38461538461538464,
+        "negative_predictive_value": 0.7948717948717949,
+        "risk_if_early_positive": 0.8333333333333334,
+        "brier": {
+          "prevalence": 0.2054320987654321,
+          "conditional": 0.15982905982905984,
+          "smoothed_conditional": 0.16017850056689342,
+          "persistence": 0.2,
+          "primary": 0.15994435482554967,
+          "challenger": 0.15994192924764422
+        }
+      },
+      {
+        "both": 6,
+        "missed": 7,
+        "sensitivity": 0.46153846153846156,
+        "negative_predictive_value": 0.8205128205128205,
+        "risk_if_early_positive": 1.0,
+        "brier": {
+          "prevalence": 0.2054320987654321,
+          "conditional": 0.1319088319088319,
+          "smoothed_conditional": 0.13470231009070294,
+          "persistence": 0.15555555555555556,
+          "primary": 0.1315643635061052,
+          "challenger": 0.13156736327542198
+        }
+      }
+    ],
+    "margins_and_ever": [
+      {
+        "both": 1,
+        "missed": 12,
+        "sensitivity": 0.07692307692307693,
+        "negative_predictive_value": 0.6923076923076923,
+        "risk_if_early_positive": 0.16666666666666666,
+        "brier": {
+          "prevalence": 0.2054320987654321,
+          "conditional": 0.2715099715099715,
+          "smoothed_conditional": 0.2620832624716553,
+          "persistence": 0.37777777777777777,
+          "primary": 0.27346432010332744,
+          "challenger": 0.2734401931365331
+        }
+      },
+      {
+        "both": 2,
+        "missed": 11,
+        "sensitivity": 0.15384615384615385,
+        "negative_predictive_value": 0.717948717948718,
+        "risk_if_early_positive": 0.3333333333333333,
+        "brier": {
+          "prevalence": 0.2054320987654321,
+          "conditional": 0.24358974358974358,
+          "smoothed_conditional": 0.23660707199546485,
+          "persistence": 0.3333333333333333,
+          "primary": 0.24508432878388298,
+          "challenger": 0.24506562716431088
+        }
+      },
+      {
+        "both": 3,
+        "missed": 10,
+        "sensitivity": 0.23076923076923078,
+        "negative_predictive_value": 0.7435897435897436,
+        "risk_if_early_positive": 0.5,
+        "brier": {
+          "prevalence": 0.2054320987654321,
+          "conditional": 0.21566951566951564,
+          "smoothed_conditional": 0.21113088151927437,
+          "persistence": 0.28888888888888886,
+          "primary": 0.21670433746443854,
+          "challenger": 0.21669106119208867
+        }
+      },
+      {
+        "both": 4,
+        "missed": 9,
+        "sensitivity": 0.3076923076923077,
+        "negative_predictive_value": 0.7692307692307692,
+        "risk_if_early_positive": 0.6666666666666666,
+        "brier": {
+          "prevalence": 0.2054320987654321,
+          "conditional": 0.18774928774928776,
+          "smoothed_conditional": 0.18565469104308388,
+          "persistence": 0.24444444444444444,
+          "primary": 0.1883243461449941,
+          "challenger": 0.18831649521986643
+        }
+      },
+      {
+        "both": 5,
+        "missed": 8,
+        "sensitivity": 0.38461538461538464,
+        "negative_predictive_value": 0.7948717948717949,
+        "risk_if_early_positive": 0.8333333333333334,
+        "brier": {
+          "prevalence": 0.2054320987654321,
+          "conditional": 0.15982905982905984,
+          "smoothed_conditional": 0.16017850056689342,
+          "persistence": 0.2,
+          "primary": 0.15994435482554967,
+          "challenger": 0.15994192924764422
+        }
+      },
+      {
+        "both": 6,
+        "missed": 7,
+        "sensitivity": 0.46153846153846156,
+        "negative_predictive_value": 0.8205128205128205,
+        "risk_if_early_positive": 1.0,
+        "brier": {
+          "prevalence": 0.2054320987654321,
+          "conditional": 0.1319088319088319,
+          "smoothed_conditional": 0.13470231009070294,
+          "persistence": 0.15555555555555556,
+          "primary": 0.1315643635061052,
+          "challenger": 0.13156736327542198
+        }
+      }
+    ]
+  },
+  "capillary_35min": {
+    "capillary_positive": 16,
+    "minimum_missed_by_transcutaneous": 3,
+    "max_sensitivity_for_capillary_rise": 0.8125
+  },
+  "second": {
+    "inferred": {
+      "both": 8,
+      "total_by_early": [
+        35,
+        10
+      ],
+      "events_by_early": [
+        6,
+        8
+      ],
+      "paired_ci_percent": [
+        -3.153386139273878,
+        20.931163917051656
+      ],
+      "paired_p": 0.1479729884046065
+    },
+    "metrics": {
+      "missed": 6,
+      "sensitivity": 0.5714285714285714,
+      "negative_predictive_value": 0.8285714285714285,
+      "risk_if_early_positive": 0.8,
+      "brier": {
+        "prevalence": 0.21481481481481485,
+        "conditional": 0.14716195485426253,
+        "smoothed_conditional": 0.1473891014739229,
+        "persistence": 0.17777777777777778,
+        "primary": 0.1466439425945282,
+        "challenger": 0.1466481649213367
+      }
+    },
+    "margins_only": [
+      {
+        "both": 0,
+        "missed": 14,
+        "sensitivity": 0.0,
+        "negative_predictive_value": 0.6,
+        "risk_if_early_positive": 0.0,
+        "brier": {
+          "prevalence": 0.2148148148148148,
+          "conditional": 0.3705237782160859,
+          "smoothed_conditional": 0.3511986252834467,
+          "persistence": 0.5333333333333333,
+          "primary": 0.3736838731500838,
+          "challenger": 0.3736446926991145
+        }
+      },
+      {
+        "both": 1,
+        "missed": 13,
+        "sensitivity": 0.07142857142857142,
+        "negative_predictive_value": 0.6285714285714286,
+        "risk_if_early_positive": 0.1,
+        "brier": {
+          "prevalence": 0.2148148148148148,
+          "conditional": 0.34260355029585804,
+          "smoothed_conditional": 0.32572243480725627,
+          "persistence": 0.4888888888888889,
+          "primary": 0.3453038818306393,
+          "challenger": 0.3452701267268923
+        }
+      },
+      {
+        "both": 2,
+        "missed": 12,
+        "sensitivity": 0.14285714285714285,
+        "negative_predictive_value": 0.6571428571428571,
+        "risk_if_early_positive": 0.2,
+        "brier": {
+          "prevalence": 0.2148148148148148,
+          "conditional": 0.31468332237563007,
+          "smoothed_conditional": 0.3002462443310658,
+          "persistence": 0.4444444444444444,
+          "primary": 0.31692389051119485,
+          "challenger": 0.31689556075467
+        }
+      },
+      {
+        "both": 3,
+        "missed": 11,
+        "sensitivity": 0.21428571428571427,
+        "negative_predictive_value": 0.6857142857142857,
+        "risk_if_early_positive": 0.3,
+        "brier": {
+          "prevalence": 0.2148148148148148,
+          "conditional": 0.28676309445540216,
+          "smoothed_conditional": 0.2747700538548753,
+          "persistence": 0.4,
+          "primary": 0.28854389919175044,
+          "challenger": 0.2885209947824478
+        }
+      },
+      {
+        "both": 4,
+        "missed": 10,
+        "sensitivity": 0.2857142857142857,
+        "negative_predictive_value": 0.7142857142857143,
+        "risk_if_early_positive": 0.4,
+        "brier": {
+          "prevalence": 0.2148148148148148,
+          "conditional": 0.2588428665351742,
+          "smoothed_conditional": 0.24929386337868478,
+          "persistence": 0.35555555555555557,
+          "primary": 0.260163907872306,
+          "challenger": 0.2601464288102256
+        }
+      },
+      {
+        "both": 5,
+        "missed": 9,
+        "sensitivity": 0.35714285714285715,
+        "negative_predictive_value": 0.7428571428571429,
+        "risk_if_early_positive": 0.5,
+        "brier": {
+          "prevalence": 0.2148148148148148,
+          "conditional": 0.2309226386149463,
+          "smoothed_conditional": 0.22381767290249432,
+          "persistence": 0.3111111111111111,
+          "primary": 0.23178391655286154,
+          "challenger": 0.23177186283800338
+        }
+      },
+      {
+        "both": 6,
+        "missed": 8,
+        "sensitivity": 0.42857142857142855,
+        "negative_predictive_value": 0.7714285714285715,
+        "risk_if_early_positive": 0.6,
+        "brier": {
+          "prevalence": 0.2148148148148148,
+          "conditional": 0.20300241069471842,
+          "smoothed_conditional": 0.19834148242630384,
+          "persistence": 0.26666666666666666,
+          "primary": 0.20340392523341708,
+          "challenger": 0.20339729686578115
+        }
+      },
+      {
+        "both": 7,
+        "missed": 7,
+        "sensitivity": 0.5,
+        "negative_predictive_value": 0.8,
+        "risk_if_early_positive": 0.7,
+        "brier": {
+          "prevalence": 0.2148148148148148,
+          "conditional": 0.17508218277449045,
+          "smoothed_conditional": 0.17286529195011338,
+          "persistence": 0.2222222222222222,
+          "primary": 0.17502393391397264,
+          "challenger": 0.17502273089355894
+        }
+      },
+      {
+        "both": 8,
+        "missed": 6,
+        "sensitivity": 0.5714285714285714,
+        "negative_predictive_value": 0.8285714285714285,
+        "risk_if_early_positive": 0.8,
+        "brier": {
+          "prevalence": 0.21481481481481485,
+          "conditional": 0.14716195485426253,
+          "smoothed_conditional": 0.1473891014739229,
+          "persistence": 0.17777777777777778,
+          "primary": 0.1466439425945282,
+          "challenger": 0.1466481649213367
+        }
+      },
+      {
+        "both": 9,
+        "missed": 5,
+        "sensitivity": 0.6428571428571429,
+        "negative_predictive_value": 0.8571428571428572,
+        "risk_if_early_positive": 0.9,
+        "brier": {
+          "prevalence": 0.21481481481481476,
+          "conditional": 0.11924172693403463,
+          "smoothed_conditional": 0.12191291099773242,
+          "persistence": 0.13333333333333333,
+          "primary": 0.11826395127508375,
+          "challenger": 0.11827359894911448
+        }
+      },
+      {
+        "both": 10,
+        "missed": 4,
+        "sensitivity": 0.7142857142857143,
+        "negative_predictive_value": 0.8857142857142857,
+        "risk_if_early_positive": 1.0,
+        "brier": {
+          "prevalence": 0.2148148148148148,
+          "conditional": 0.0913214990138067,
+          "smoothed_conditional": 0.09643672052154195,
+          "persistence": 0.08888888888888889,
+          "primary": 0.0898839599556393,
+          "challenger": 0.08989903297689227
+        }
+      }
+    ],
+    "margins_and_ever": [
+      {
+        "both": 6,
+        "missed": 8,
+        "sensitivity": 0.42857142857142855,
+        "negative_predictive_value": 0.7714285714285715,
+        "risk_if_early_positive": 0.6,
+        "brier": {
+          "prevalence": 0.2148148148148148,
+          "conditional": 0.20300241069471842,
+          "smoothed_conditional": 0.19834148242630384,
+          "persistence": 0.26666666666666666,
+          "primary": 0.20340392523341708,
+          "challenger": 0.20339729686578115
+        }
+      },
+      {
+        "both": 7,
+        "missed": 7,
+        "sensitivity": 0.5,
+        "negative_predictive_value": 0.8,
+        "risk_if_early_positive": 0.7,
+        "brier": {
+          "prevalence": 0.2148148148148148,
+          "conditional": 0.17508218277449045,
+          "smoothed_conditional": 0.17286529195011338,
+          "persistence": 0.2222222222222222,
+          "primary": 0.17502393391397264,
+          "challenger": 0.17502273089355894
+        }
+      },
+      {
+        "both": 8,
+        "missed": 6,
+        "sensitivity": 0.5714285714285714,
+        "negative_predictive_value": 0.8285714285714285,
+        "risk_if_early_positive": 0.8,
+        "brier": {
+          "prevalence": 0.21481481481481485,
+          "conditional": 0.14716195485426253,
+          "smoothed_conditional": 0.1473891014739229,
+          "persistence": 0.17777777777777778,
+          "primary": 0.1466439425945282,
+          "challenger": 0.1466481649213367
+        }
+      },
+      {
+        "both": 9,
+        "missed": 5,
+        "sensitivity": 0.6428571428571429,
+        "negative_predictive_value": 0.8571428571428572,
+        "risk_if_early_positive": 0.9,
+        "brier": {
+          "prevalence": 0.21481481481481476,
+          "conditional": 0.11924172693403463,
+          "smoothed_conditional": 0.12191291099773242,
+          "persistence": 0.13333333333333333,
+          "primary": 0.11826395127508375,
+          "challenger": 0.11827359894911448
+        }
+      },
+      {
+        "both": 10,
+        "missed": 4,
+        "sensitivity": 0.7142857142857143,
+        "negative_predictive_value": 0.8857142857142857,
+        "risk_if_early_positive": 1.0,
+        "brier": {
+          "prevalence": 0.2148148148148148,
+          "conditional": 0.0913214990138067,
+          "smoothed_conditional": 0.09643672052154195,
+          "persistence": 0.08888888888888889,
+          "primary": 0.0898839599556393,
+          "challenger": 0.08989903297689227
+        }
+      }
+    ]
+  },
+  "primary_beats_baselines_on_reconstruction": true,
+  "primary_beats_baselines_across_feasible_tables": false,
+  "advance": false,
+  "cross_study": {
+    "timepoints": [
+      {
+        "minute": 5,
+        "arterial_no_retention": 1.124999999999996,
+        "arterial_retention": 4.7249999999999925,
+        "pooled": 3.149999999999994,
+        "adjusted_transcutaneous": 2.1,
+        "observed_interval": [
+          1.49,
+          2.71
+        ]
+      },
+      {
+        "minute": 10,
+        "arterial_no_retention": 1.8000000000000016,
+        "arterial_retention": 7.499999999999993,
+        "pooled": 5.006249999999997,
+        "adjusted_transcutaneous": 2.76,
+        "observed_interval": [
+          2.15,
+          3.37
+        ]
+      },
+      {
+        "minute": 15,
+        "arterial_no_retention": 2.549999999999999,
+        "arterial_retention": 8.625000000000004,
+        "pooled": 5.967187500000001,
+        "adjusted_transcutaneous": 2.97,
+        "observed_interval": [
+          2.36,
+          3.59
+        ]
+      },
+      {
+        "minute": 20,
+        "arterial_no_retention": 2.400000000000002,
+        "arterial_retention": 3.6750000000000016,
+        "pooled": 3.1171875000000018,
+        "adjusted_transcutaneous": 0.86,
+        "observed_interval": [
+          0.25,
+          1.48
+        ]
+      }
+    ],
+    "source_mix_mae_mmhg": 2.1376562499999987,
+    "no_difference_mae_mmhg": 2.1725,
+    "stable_crossover_35min": 3.1,
+    "hospitalized_35min": 3.31
+  }
+}
