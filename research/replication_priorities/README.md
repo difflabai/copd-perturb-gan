@@ -1,5 +1,7 @@
 # Which COPD add-ons would a two-place research shortlist miss?
 
+[What did shortening systemic steroids after a COPD exacerbation actually change?](shorter_course/README.md)
+
 [How much time did home ventilation add before readmission or death?](time_before_event/README.md) [Uncertainty and timing of the gain](time_before_event/README.md#how-much-gain-is-supported)
 
 [Did inspiratory training improve both walking and balance in the same people?](paired_rehabilitation/README.md)
