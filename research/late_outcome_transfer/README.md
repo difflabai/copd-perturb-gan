@@ -6,6 +6,8 @@ By day 270, the Kaplan–Meier cumulative failure estimates were 82.2% and 84.8%
 
 A different trial in selected stable patients at elevated exacerbation risk found 1.48 versus 1.83 exacerbations per patient-year during a year of azithromycin versus placebo. Hearing decrements occurred in 25% versus 20%. Among newly colonized participants with susceptibility testing, macrolide resistance was 81% versus 41%. The BACE participants were all scheduled to stop at day 90. Establishing whether continuing after hospitalization provides a favorable balance would require a randomized continuation comparison covering readmissions, hearing and resistance. [Albert et al., efficacy and harms](https://www.nejm.org/doi/full/10.1056/NEJMoa1104623)
 
+In frequent exacerbators, COLUMBUS measured 1.94 versus 3.22 exacerbations per patient-year during azithromycin versus placebo. RELIANCE has completed the active comparison with roflumilast and has no posted results. [Independent trials and decision analysis](clinical_decisions/README.md)
+
 ## Forecasting the later intervention groups
 
 Each forecast receives the later control rate. The early intervention contrast determines how far its forecast moves from that rate. The unmodified binary encoding produced identical positive draw counts in all arms within every fit. Giving the two classes continuous ranges restored some separation. The percentages below show how much of the original observed log odds difference the primary spread model reproduced in seeds 22 and 251, respectively.

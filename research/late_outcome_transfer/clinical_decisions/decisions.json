@@ -1,0 +1,129 @@
+{
+  "source_sha256": "65faf751603d588a80d8da6b55af37edd0ccdaa6c741cff3cde07b0dc011437a",
+  "absolute_risk_thresholds": [
+    0,
+    0.01,
+    0.025,
+    0.05,
+    0.1
+  ],
+  "observed_absolute_benefit": {
+    "azithromycin": -0.03136313631363141
+  },
+  "observed_act_at_thresholds": {
+    "azithromycin": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "forecasts": {
+    "direct": {
+      "forecast_absolute_benefit": {
+        "azithromycin": 0.08723251408368826
+      },
+      "act_at_thresholds": {
+        "azithromycin": [
+          true,
+          true,
+          true,
+          true,
+          false
+        ]
+      },
+      "mean_loss_per_1000": 65.40640986867922
+    },
+    "half": {
+      "forecast_absolute_benefit": {
+        "azithromycin": 0.04304783715375715
+      },
+      "act_at_thresholds": {
+        "azithromycin": [
+          true,
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "mean_loss_per_1000": 22.766733264684895
+    },
+    "no_contrast": {
+      "forecast_absolute_benefit": {
+        "azithromycin": 0.0
+      },
+      "act_at_thresholds": {
+        "azithromycin": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "mean_loss_per_1000": 0.0
+    },
+    "binary_primary": {
+      "forecast_absolute_benefit": {
+        "azithromycin": 0.0
+      },
+      "act_at_thresholds": {
+        "azithromycin": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "mean_loss_per_1000": 0.0
+    },
+    "binary_challenger": {
+      "forecast_absolute_benefit": {
+        "azithromycin": 0.0
+      },
+      "act_at_thresholds": {
+        "azithromycin": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "mean_loss_per_1000": 0.0
+    },
+    "spread_primary": {
+      "forecast_absolute_benefit": {
+        "azithromycin": 0.0493175631810574
+      },
+      "act_at_thresholds": {
+        "azithromycin": [
+          true,
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "mean_loss_per_1000": 27.62864475762427
+    },
+    "spread_challenger": {
+      "forecast_absolute_benefit": {
+        "azithromycin": 0.05484631056229761
+      },
+      "act_at_thresholds": {
+        "azithromycin": [
+          true,
+          true,
+          true,
+          true,
+          false
+        ]
+      },
+      "mean_loss_per_1000": 32.242112056131006
+    }
+  }
+}
