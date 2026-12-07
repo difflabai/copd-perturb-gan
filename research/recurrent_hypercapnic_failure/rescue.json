@@ -1,0 +1,11 @@
+{
+  "trial": "RESCUE, Struik et al., Thorax 2014",
+  "source": "https://doi.org/10.1136/thoraxjnl-2014-205126",
+  "arms": ["NIV", "usual care"],
+  "randomized": [101, 100],
+  "dead_365": [30, 29],
+  "deaths_in_flow_diagram": [[22, 4, 4], [22, 2, 5]],
+  "respiratory_readmission_or_death_percent": [65, 64],
+  "respiratory_readmission_percent": [56, 57],
+  "note": "Death counts are explicit. The ITT primary analysis used Kaplan-Meier. The report does not explicitly enumerate first respiratory admission or death counts by arm, so the model trains on mortality alone."
+}
