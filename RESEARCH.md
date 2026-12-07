@@ -70,6 +70,8 @@ Positive A549 RNA cosine against both human disease contrasts. Retrospective sen
 
 ## Next experiment
 
+After a COPD admission, 39/70 people offered pulmonary rehabilitation within two weeks in Gentofte attended more than three quarters of sessions, compared with 21/61 offered the same programme at two months. The early group recovered walking capacity faster over two months. One-year readmissions were similar. In Leicester, 14/24 versus 3/12 completed the early or delayed programme. [Scheduling, participation and clinical outcomes](https://github.com/difflabai/copd-perturb-gan/blob/224a50e89675b6190e9a40182807011d6f2de57f/research/rehabilitation_timing/README.md)
+
 First check response and active exposure in human COPD-derived epithelium. Iloprost and misoprostol supply literature-based comparators from post-smoke mouse epithelial cultures. For iloprost, include oxygenation and bronchospasm risk in the translational assessment. For daptomycin, establish activity in the alveolar environment before allocating a functional slot. Freeze model and evidence-based lists at equal budget, and evaluate on independent donors with a documented pretreatment deficit. Require recovery of epithelial function relative to vehicle, with viable cells and adequate free exposure. Test lung function, symptoms and activity in people before making a patient-benefit claim. [Mouse organoid study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8942365/) · [Iloprost trial](https://pubmed.ncbi.nlm.nih.gov/23300624/) · [Daptomycin and surfactant](https://pubmed.ncbi.nlm.nih.gov/15898002/)
 
 ## Evidence and reproduction
