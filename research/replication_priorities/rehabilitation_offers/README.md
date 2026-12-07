@@ -19,6 +19,10 @@ The small pilot's responder result merits a comparison with the larger blinded t
 
 The table compares each proposed offer with standard rehabilitation for everyone. We subtract one success equivalent per ten offers as an illustrative burden. The estimate uses the original randomization and includes all target participants. We counted missing functional assessments as lacking documented success and also varied their possible clinical outcomes. The sensitivity table includes thresholds of 0, 5, 10 and 20 extra successes per 100 offers, uncertainty from sampling, and a separate check allowing missing outcomes and baseline groups to vary. Stratum-standardized estimates assess sensitivity to severity imbalance in the observed-marker population. The trials randomized programmes directly. Policy performance is an estimate from that randomization. [Original analysis plan](https://github.com/difflabai/copd-perturb-gan/blob/01ec8768aeeea11e4cd643ac48ba8f2b08b11548/research/replication_priorities/rehabilitation_offers/PROTOCOL.md) · [Frozen source predictions](https://github.com/difflabai/copd-perturb-gan/blob/8bc3ad49eb6506ede46a286da3830b4b40b92fc2/research/replication_priorities/rehabilitation_offers/forecasts.csv) · [Policy values](policy_values.csv) · [Sparse-cell interval method](PROTOCOL.md)
 
+## Did people with poorer baseline function actually benefit more?
+
+In an exploratory interaction check, the add-on changed documented success by +17.5 percentage points in the lower group and +44.4 in the higher group. The lower-minus-higher difference was **−27.0 points** (approximate 95% interval −74.9 to +30.1). The corresponding source-trial interaction was +33.3 points. The difference changed to +2.0 points using the original 310.5 m cutoff. Only five target participants fell at or below that cutoff, and three randomized participants lacked baseline walking data. Both directions of effect modification remain plausible in the external trial. These intervals combine independent severity-group risk-difference intervals and condition on the measured baseline classification. [Interaction and missing-outcome checks](interaction.csv) · [Interval method](https://www.sciencedirect.com/science/article/pii/S0167947308004623)
+
 ## What practical service did a separate randomized trial support?
 
 When access to centre-based pulmonary rehabilitation is the obstacle, HomeBase tested an alternative in 166 people with stable COPD. One physiotherapist home visit and seven weekly calls met the short-term walking noninferiority criterion versus an eight-week centre programme. Mean improvement favoured home delivery by 18.6 m (95% CI −3.3 to +40.7). Programme completion was 91% versus 49%. Walking outcomes at 12 months could not exclude inferiority of home delivery. These were randomized delivery models for rehabilitation, whereas the smaller study tested an extra component during training. [HomeBase randomized trial](https://pubmed.ncbi.nlm.nih.gov/27672116/)
@@ -43,5 +47,6 @@ done
 python3 -B "$study/forecast.py"
 python3 -B "$study/target.py"
 python3 -B "$study/evaluate.py"
+python3 -B "$study/interaction.py"
 python3 -B "$study/budget.py"
 ```
