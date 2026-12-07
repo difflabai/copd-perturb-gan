@@ -1,0 +1,39 @@
+{
+  "gentofte": {
+    "order": ["early","delayed"],
+    "current_smokers": [22,15],
+    "former_smokers": [45,43],
+    "never_smokers": [3,3],
+    "mean_pack_years": [40.6,43.5],
+    "mean_fev1_percent_predicted": [40.2,44.1],
+    "walk_change_difference_m_at_2mo_ci95": [33.9,4.2,63.7],
+    "walk_change_difference_m_at_6mo_ci95": [17.7,-13.3,48.7],
+    "walk_threshold_used_in_trial_m": 47.5,
+    "cat_change_difference_at_2mo_ci95": [-1.4,-3.4,0.6],
+    "cat_change_difference_at_6mo_ci95": [-1.4,-3.5,0.6],
+    "one_year_deaths": [9,6],
+    "one_year_people_with_readmission": [41,36],
+    "one_year_people_readmitted_or_dead": [42,36],
+    "readmission_subdistribution_hr_adjusted_ci95": [0.79,0.47,1.23]
+  },
+  "leicester": {
+    "order": ["early","delayed"],
+    "mean_fev1_percent_predicted": [51.04,52.33],
+    "paired_walk_after_programme": [14,3],
+    "smoking_history": null
+  },
+  "switzerland": {
+    "order": ["early","delayed"],
+    "assigned": [19,17],
+    "began_rehabilitation": [15,13],
+    "started_inpatient_then_outpatient_path": [5,2],
+    "started_outpatient_only_path": [10,11],
+    "late_assigned_who_started_early": 3,
+    "completed_outpatient_programme_by_assignment": null,
+    "mean_pack_years": [58.6,57.6],
+    "mean_fev1_percent_predicted": [42.7,46.3],
+    "deaths_by_18_months": [2,2],
+    "exacerbations_mean_18mo": [2.61,2.77],
+    "exacerbations_adjusted_incidence_rate_ratio_ci95": [0.83,0.43,1.63]
+  }
+}

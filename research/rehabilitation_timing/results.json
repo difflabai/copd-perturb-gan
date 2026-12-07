@@ -1,0 +1,332 @@
+{
+  "studies": {
+    "gentofte": {
+      "flow": {
+        "completion_per_offer": {
+          "difference": 0.21288056206088996,
+          "ci95": [
+            0.04196388658331923,
+            0.3664489377772344
+          ]
+        },
+        "start_per_offer": {
+          "difference": 0.30398126463700237,
+          "ci95": [
+            0.1446224512090964,
+            0.4457947481310153
+          ]
+        },
+        "completion_per_start": {
+          "difference": 0.016163793103448287,
+          "ci95": [
+            -0.17338641256280884,
+            0.2195683681851907
+          ]
+        },
+        "all_allocation_record_bounds": [
+          0.05369843527738266,
+          0.3083214793741109
+        ],
+        "after_removing_duplicate_record_bounds": [
+          0.06054054054054053,
+          0.3028828828828829
+        ],
+        "descriptive_start_component": 0.20194445005249134,
+        "descriptive_retention_component": 0.01093611200839862
+      },
+      "forecasts": {
+        "offer": {
+          "source_pooled": {
+            "probability": [
+              0.4722222222222222,
+              0.4722222222222222
+            ],
+            "expected_completers": [
+              33.05555555555556,
+              28.805555555555554
+            ],
+            "predicted_difference_per_offer": 5.551115123125783e-17,
+            "absolute_difference_error": 0.2128805620608899,
+            "brier_per_person_at_stage": 0.24843911978135896
+          },
+          "source_arm": {
+            "probability": [
+              0.5833333333333334,
+              0.25
+            ],
+            "expected_completers": [
+              40.833333333333336,
+              15.25
+            ],
+            "predicted_difference_per_offer": 0.33333333333333337,
+            "absolute_difference_error": 0.12045277127244342,
+            "brier_per_person_at_stage": 0.24146522476675147
+          },
+          "primary": {
+            "probability": [
+              0.5213623046875,
+              0.312744140625
+            ],
+            "expected_completers": [
+              36.495361328125,
+              19.077392578125
+            ],
+            "predicted_difference_per_offer": 0.2086181640625,
+            "absolute_difference_error": 0.004262397998389955,
+            "brier_per_person_at_stage": 0.23810789899061655
+          },
+          "challenger": {
+            "probability": [
+              0.5352783203125,
+              0.3115234375
+            ],
+            "expected_completers": [
+              37.469482421875,
+              19.0029296875
+            ],
+            "predicted_difference_per_offer": 0.2237548828125,
+            "absolute_difference_error": 0.010874320751610045,
+            "brier_per_person_at_stage": 0.2377157727725633
+          }
+        },
+        "start": {
+          "source_pooled": {
+            "probability": [
+              0.6071428571428571,
+              0.6071428571428571
+            ],
+            "expected_completers": [
+              35.21428571428571,
+              19.428571428571427
+            ],
+            "predicted_difference_per_offer": 0.18456005352960853,
+            "absolute_difference_error": 0.02832050853128143,
+            "brier_per_person_at_stage": 0.225765306122449
+          },
+          "source_arm": {
+            "probability": [
+              0.6363636363636364,
+              0.5
+            ],
+            "expected_completers": [
+              36.90909090909091,
+              16.0
+            ],
+            "predicted_difference_per_offer": 0.2649776453055141,
+            "absolute_difference_error": 0.05209708324462414,
+            "brier_per_person_at_stage": 0.23168044077134986
+          },
+          "primary": {
+            "probability": [
+              0.57666015625,
+              0.57666015625
+            ],
+            "expected_completers": [
+              33.4462890625,
+              18.453125
+            ],
+            "predicted_difference_per_offer": 0.17529388356264636,
+            "absolute_difference_error": 0.0375866784982436,
+            "brier_per_person_at_stage": 0.23032339413960776
+          },
+          "challenger": {
+            "probability": [
+              0.5843505859375,
+              0.5843505859375
+            ],
+            "expected_completers": [
+              33.892333984375,
+              18.69921875
+            ],
+            "predicted_difference_per_offer": 0.17763163010465455,
+            "absolute_difference_error": 0.03524893195623541,
+            "brier_per_person_at_stage": 0.22899815936883292
+          }
+        }
+      }
+    },
+    "leicester": {
+      "flow": {
+        "completion_per_offer": {
+          "difference": 0.33333333333333337,
+          "ci95": [
+            -0.009764474055645123,
+            0.5689613593040792
+          ]
+        },
+        "start_per_offer": {
+          "difference": 0.41666666666666663,
+          "ci95": [
+            0.1145033555219423,
+            0.6701316036593599
+          ]
+        },
+        "completion_per_start": {
+          "difference": 0.13636363636363635,
+          "ci95": [
+            -0.23829496754420199,
+            0.4902572613500071
+          ]
+        },
+        "all_allocation_record_bounds": [
+          0.33333333333333337,
+          0.33333333333333337
+        ],
+        "after_removing_duplicate_record_bounds": [
+          0.33333333333333337,
+          0.33333333333333337
+        ],
+        "descriptive_start_component": 0.2367424242424242,
+        "descriptive_retention_component": 0.09659090909090907
+      },
+      "forecasts": {
+        "offer": {
+          "source_pooled": {
+            "probability": [
+              0.4580152671755725,
+              0.4580152671755725
+            ],
+            "expected_completers": [
+              10.992366412213741,
+              5.4961832061068705
+            ],
+            "predicted_difference_per_offer": 0.0,
+            "absolute_difference_error": 0.33333333333333337,
+            "brier_per_person_at_stage": 0.24943023263342592
+          },
+          "source_arm": {
+            "probability": [
+              0.5571428571428572,
+              0.3442622950819672
+            ],
+            "expected_completers": [
+              13.371428571428572,
+              4.131147540983607
+            ],
+            "predicted_difference_per_offer": 0.21288056206088996,
+            "absolute_difference_error": 0.12045277127244342,
+            "brier_per_person_at_stage": 0.22795612449046626
+          },
+          "primary": {
+            "probability": [
+              0.453857421875,
+              0.4537353515625
+            ],
+            "expected_completers": [
+              10.892578125,
+              5.44482421875
+            ],
+            "predicted_difference_per_offer": 0.0001220703125,
+            "absolute_difference_error": 0.33321126302083337,
+            "brier_per_person_at_stage": 0.24954907596111298
+          },
+          "challenger": {
+            "probability": [
+              0.4537353515625,
+              0.4537353515625
+            ],
+            "expected_completers": [
+              10.8896484375,
+              5.44482421875
+            ],
+            "predicted_difference_per_offer": 0.0,
+            "absolute_difference_error": 0.33333333333333337,
+            "brier_per_person_at_stage": 0.24957015944851768
+          }
+        },
+        "start": {
+          "source_pooled": {
+            "probability": [
+              0.6666666666666666,
+              0.6666666666666666
+            ],
+            "expected_completers": [
+              14.666666666666666,
+              4.0
+            ],
+            "predicted_difference_per_offer": 0.27777777777777773,
+            "absolute_difference_error": 0.055555555555555636,
+            "brier_per_person_at_stage": 0.24206349206349204
+          },
+          "source_arm": {
+            "probability": [
+              0.6724137931034483,
+              0.65625
+            ],
+            "expected_completers": [
+              14.793103448275863,
+              3.9375
+            ],
+            "predicted_difference_per_offer": 0.2882543103448276,
+            "absolute_difference_error": 0.045079022988505746,
+            "brier_per_person_at_stage": 0.24164232034036862
+          },
+          "primary": {
+            "probability": [
+              0.656494140625,
+              0.656494140625
+            ],
+            "expected_completers": [
+              14.44287109375,
+              3.93896484375
+            ],
+            "predicted_difference_per_offer": 0.27353922526041663,
+            "absolute_difference_error": 0.05979410807291674,
+            "brier_per_person_at_stage": 0.24095595734460012
+          },
+          "challenger": {
+            "probability": [
+              0.656494140625,
+              0.656494140625
+            ],
+            "expected_completers": [
+              14.44287109375,
+              3.93896484375
+            ],
+            "predicted_difference_per_offer": 0.27353922526041663,
+            "absolute_difference_error": 0.05979410807291674,
+            "brier_per_person_at_stage": 0.24095595734460012
+          }
+        }
+      }
+    }
+  },
+  "study_equal_means": {
+    "offer": {
+      "primary": {
+        "absolute_difference_error": 0.16873683050961166,
+        "brier_per_person_at_stage": 0.24382848747586477
+      },
+      "challenger": {
+        "absolute_difference_error": 0.1721038270424717,
+        "brier_per_person_at_stage": 0.24364296611054048
+      },
+      "source_arm": {
+        "absolute_difference_error": 0.12045277127244342,
+        "brier_per_person_at_stage": 0.23471067462860887
+      },
+      "source_pooled": {
+        "absolute_difference_error": 0.27310694769711163,
+        "brier_per_person_at_stage": 0.24893467620739246
+      }
+    },
+    "start": {
+      "primary": {
+        "absolute_difference_error": 0.04869039328558017,
+        "brier_per_person_at_stage": 0.23563967574210393
+      },
+      "challenger": {
+        "absolute_difference_error": 0.047521520014576074,
+        "brier_per_person_at_stage": 0.2349770583567165
+      },
+      "source_arm": {
+        "absolute_difference_error": 0.048588053116564944,
+        "brier_per_person_at_stage": 0.23666138055585922
+      },
+      "source_pooled": {
+        "absolute_difference_error": 0.04193803204341853,
+        "brier_per_person_at_stage": 0.23391439909297052
+      }
+    }
+  }
+}
