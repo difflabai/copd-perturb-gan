@@ -1,5 +1,7 @@
 # Which COPD add-ons would a two-place research shortlist miss?
 
+[Can admission measurements identify COPD patients needing closer follow-up?](participant_decisions/README.md)
+
 [Does the eosinophil signal persist when inhaled steroids are withdrawn?](marker_replication/README.md)
 
 [Does blood eosinophil count distinguish the benefits and harms of adding an inhaled steroid?](pretreatment/README.md)
