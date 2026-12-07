@@ -1,0 +1,7 @@
+# Independent check of agreement across settings
+
+After the UK CAT–LCQ pairs had been extracted, we identified a separate pulmonary rehabilitation study that measured both instruments and reported a 1.3-point meaningful LCQ change. Check whether the UK association transfers to that setting. The independent paper's summary and threshold were known before this amendment. Its numerical change correlations, ROC statistics and raw paired observations have yet to be examined. [Rebelo et al.](https://pubmed.ncbi.nlm.nih.gov/32099345/)
+
+Freeze the UK Pearson and Spearman correlations for continuous score changes and the ROC area for using continuous LCQ gain to identify a two-point CAT decline. Compare with the same estimand when reported in the rehabilitation cohort. If only a censoring or selection rule for correlations is reported, preserve the resulting range. If participant pairs are available, apply an ensemble trained on the UK folds without fitting to the new outcomes and compare the prespecified methods there. Record how the setting, intervention and eligibility differ.
+
+As an exploratory lower-burden comparator, read the adjacent UK cough-severity visual analogue scale (VAS) panel, using its own drawn observations. Check whether an improvement of at least 30 mm (and, separately, 20 mm) identifies the LCQ response. These VAS thresholds come from a separate refractory or unexplained chronic cough trial. The observations available to the CAT and VAS panels may differ. [VAS validation](https://pubmed.ncbi.nlm.nih.gov/34697975/)
