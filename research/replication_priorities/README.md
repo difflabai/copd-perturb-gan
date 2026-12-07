@@ -1,5 +1,7 @@
 # Which COPD add-ons would a two-place research shortlist miss?
 
+[Do dupilumab outcomes support choosing patients by smoking status?](external_populations/README.md)
+
 [Testing dupilumab forecasts against trial responses and airflow subgroups](arm_sharing/README.md)
 
 [Does dupilumab improve breathlessness as often as overall respiratory health?](daily_function/README.md)
