@@ -73,7 +73,7 @@ def extract(path, early):
             )
             distance = distance_transform_edt(np.pad(mask, 1))[1:-1, 1:-1]
             # The published solid lines have radius ~2 pixels and the dots ~9.
-            components, n = label(distance >= 5.3)
+            components, _ = label(distance >= 5.3)
             for j, box in enumerate(find_objects(components), 1):
                 y, x = np.nonzero(components[box] == j)
                 if len(x) < 6:
