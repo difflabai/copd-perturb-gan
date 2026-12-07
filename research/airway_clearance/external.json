@@ -1,0 +1,112 @@
+{
+  "group_n": [
+    35,
+    10
+  ],
+  "observed_lcq_means": [
+    1.0,
+    -0.4
+  ],
+  "observed_lcq_sd": [
+    2.1,
+    2.8
+  ],
+  "external_pearson": -0.2,
+  "external_pearson_95": [
+    -0.4661711108846781,
+    0.09937295787014881
+  ],
+  "fisher_two_sample_p": 0.09267664223636542,
+  "models": {
+    "pooled": {
+      "weighted_mean_score": 0.7985151661449905,
+      "equal_group_score": 1.628355337827089,
+      "individual_mse_from_moments": 5.698515166144991,
+      "mean_score_rounding_range": [
+        0.7332103186747524,
+        0.8688200136152285
+      ],
+      "difference_vs_pooled": 0.0,
+      "approx_95_vs_pooled": [
+        0.0,
+        0.0
+      ]
+    },
+    "continuous_cat": {
+      "weighted_mean_score": 1.542479800135196,
+      "equal_group_score": 1.0844301510012129,
+      "individual_mse_from_moments": 6.442479800135196,
+      "mean_score_rounding_range": [
+        1.426189316604172,
+        1.6637702836662205
+      ],
+      "difference_vs_pooled": 0.7439646339902056,
+      "approx_95_vs_pooled": [
+        -0.7772734945338121,
+        2.2652027625142233
+      ]
+    },
+    "empirical_bin": {
+      "weighted_mean_score": 1.932924652157854,
+      "equal_group_score": 1.2744382739901625,
+      "individual_mse_from_moments": 6.832924652157854,
+      "mean_score_rounding_range": [
+        1.8068064853877077,
+        2.0640428189280007
+      ],
+      "difference_vs_pooled": 1.1344094860128635,
+      "approx_95_vs_pooled": [
+        -0.6551977494792331,
+        2.92401672150496
+      ]
+    },
+    "shrunk_bin": {
+      "weighted_mean_score": 1.66806093292675,
+      "equal_group_score": 1.2428984588892509,
+      "individual_mse_from_moments": 6.56806093292675,
+      "mean_score_rounding_range": [
+        1.5449839708081412,
+        1.7961378950453586
+      ],
+      "difference_vs_pooled": 0.8695457667817595,
+      "approx_95_vs_pooled": [
+        -0.5832622040101173,
+        2.3223537375736365
+      ]
+    },
+    "primary": {
+      "weighted_mean_score": 0.6830780396452506,
+      "equal_group_score": 1.3893613237696152,
+      "individual_mse_from_moments": 5.583078039645251,
+      "mean_score_rounding_range": [
+        0.6226067556017134,
+        0.7485493236887877
+      ],
+      "difference_vs_pooled": -0.11543712649973988,
+      "approx_95_vs_pooled": [
+        -0.23779717352851792,
+        0.0069229205290381735
+      ]
+    },
+    "challenger": {
+      "weighted_mean_score": 0.641361478372329,
+      "equal_group_score": 1.3241803663401823,
+      "individual_mse_from_moments": 5.5413614783723295,
+      "mean_score_rounding_range": [
+        0.5843666603521366,
+        0.7033562963925216
+      ],
+      "difference_vs_pooled": -0.15715368777266145,
+      "approx_95_vs_pooled": [
+        -0.3162816037511713,
+        0.0019742282058483884
+      ]
+    }
+  },
+  "winners_at_rounding_corners": [
+    "challenger",
+    "challenger",
+    "challenger",
+    "challenger"
+  ]
+}
