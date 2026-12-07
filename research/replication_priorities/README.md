@@ -1,5 +1,7 @@
 # Which COPD add-ons would a two-place research shortlist miss?
 
+[When do local COPD outcomes improve a treatment forecast?](local_outcomes/README.md)
+
 [Which COPD treatment effects carried into another trial?](treatment_forecasts/README.md)
 
 [What can home ventilation achieve after a hypercapnic COPD admission?](home_ventilation/README.md)

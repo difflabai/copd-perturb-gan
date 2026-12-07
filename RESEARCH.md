@@ -4,6 +4,8 @@ Can a drug preserve breathing capacity and everyday activity after smoking-relat
 
 For exacerbation-prone COPD, three inhaler trials measured both attacks and pneumonia. Home ventilation after an admission addressed time to readmission or death. Forecast errors varied with the treatment setting. [Treatment decisions and cross-trial forecasts](research/replication_priorities/treatment_forecasts/README.md)
 
+The home-ventilation study recorded fewer early readmissions. Its one-year mortality results differed from stable outpatients, and forecasts for inhaler-associated pneumonia also changed across trial settings. [Local outcomes and forecasts](research/replication_priorities/local_outcomes/README.md)
+
 ## Research approach
 
 Build a route-specific catalogue of marketed drugs, including prescription, OTC and peptide products. Predict their RNA responses in alveolar type II (AT2) cells from three emphysema donors. Rank against two human comparisons of COPD with smoking-exposed controls, using the weaker of the two scores. Cross-check the leaders against measured drug responses, donor-balanced baselines and functional literature. The 355-drug catalogue contained 43 peptide or peptide-derived drugs. Its 63 OTC entries came from a drug registry, which leaves the dietary supplement market unsurveyed. [Frozen screen](protocols/expanded.md) · [Ingredients and routes](data/expanded_compounds.csv)
