@@ -1,0 +1,185 @@
+{
+  "clinical": {
+    "completers": 21,
+    "current_smokers": 2,
+    "mean_pack_years": 40.285714285714285,
+    "baseline_peak_saturation_range": [
+      81.6,
+      97.5
+    ],
+    "baseline_peak_saturation_below_90": 2,
+    "median_times_minutes": {
+      "placebo": 6.4,
+      "nitrate": 5.65
+    },
+    "median_paired_change_minutes": -0.04,
+    "sequence_means_minutes": {
+      "placebo_first": 1.921,
+      "nitrate_first": -2.0336363636363637
+    },
+    "sequence_adjusted_change_minutes": -0.05631818181818182,
+    "sequence_adjusted_95ci": [
+      -2.064978726797197,
+      1.9523423631608332
+    ],
+    "period_two_minus_one_minutes": 1.9773181818181818,
+    "period_difference_95ci": [
+      -0.031342363160833386,
+      3.985978726797197
+    ],
+    "any_time_gain": 10,
+    "gain_over_60s": 7,
+    "gain_over_101s": 7,
+    "gain_over_33pct": 5,
+    "loss_over_60s": 4,
+    "oxygen_and_endurance": {
+      "any_lower": {
+        "lower_o2_and_time_gain": 4,
+        "lower_o2_without_time_gain": 10,
+        "other_o2_and_time_gain": 3,
+        "other_o2_without_time_gain": 4
+      },
+      "at_least_one_lower": {
+        "lower_o2_and_time_gain": 2,
+        "lower_o2_without_time_gain": 5,
+        "other_o2_and_time_gain": 5,
+        "other_o2_without_time_gain": 9
+      }
+    },
+    "mean_oxygen_difference_ml_kg_min": -0.5814963436407409,
+    "mean_diastolic_pressure_difference_in_change": -5.476190476190476
+  },
+  "prediction": {
+    "each_held_sequence": {
+      "placebo_first": {
+        "pooled_rate": {
+          "people": 10,
+          "responders": 5,
+          "brier": 0.3350694444444444,
+          "selected": 0,
+          "responders_selected": 0,
+          "time_gain_minutes_per_completer": 0.0
+        },
+        "stratum_rate": {
+          "people": 10,
+          "responders": 5,
+          "brier": 0.283828125,
+          "selected": 0,
+          "responders_selected": 0,
+          "time_gain_minutes_per_completer": 0.0
+        },
+        "continuous_logistic": {
+          "people": 10,
+          "responders": 5,
+          "brier": 0.30469467915258913,
+          "selected": 0,
+          "responders_selected": 0,
+          "time_gain_minutes_per_completer": 0.0
+        },
+        "primary": {
+          "people": 10,
+          "responders": 5,
+          "brier": 0.3566004544496536,
+          "selected": 0,
+          "responders_selected": 0,
+          "time_gain_minutes_per_completer": 0.0
+        },
+        "challenger": {
+          "people": 10,
+          "responders": 5,
+          "brier": 0.365589602291584,
+          "selected": 0,
+          "responders_selected": 0,
+          "time_gain_minutes_per_completer": 0.0
+        }
+      },
+      "nitrate_first": {
+        "pooled_rate": {
+          "people": 11,
+          "responders": 2,
+          "brier": 0.25,
+          "selected": 11,
+          "responders_selected": 2,
+          "time_gain_minutes_per_completer": -2.0336363636363637
+        },
+        "stratum_rate": {
+          "people": 11,
+          "responders": 2,
+          "brier": 0.3352272727272727,
+          "selected": 8,
+          "responders_selected": 2,
+          "time_gain_minutes_per_completer": -1.9527272727272729
+        },
+        "continuous_logistic": {
+          "people": 11,
+          "responders": 2,
+          "brier": 0.23854615453676295,
+          "selected": 8,
+          "responders_selected": 2,
+          "time_gain_minutes_per_completer": -1.9527272727272729
+        },
+        "primary": {
+          "people": 11,
+          "responders": 2,
+          "brier": 0.2804330749945207,
+          "selected": 8,
+          "responders_selected": 2,
+          "time_gain_minutes_per_completer": -1.9527272727272729
+        },
+        "challenger": {
+          "people": 11,
+          "responders": 2,
+          "brier": 0.2860871919176795,
+          "selected": 8,
+          "responders_selected": 2,
+          "time_gain_minutes_per_completer": -1.9527272727272729
+        }
+      }
+    },
+    "pooled": {
+      "pooled_rate": {
+        "people": 21,
+        "responders": 7,
+        "brier": 0.29050925925925924,
+        "selected": 11,
+        "responders_selected": 2,
+        "time_gain_minutes_per_completer": -1.0652380952380953
+      },
+      "stratum_rate": {
+        "people": 21,
+        "responders": 7,
+        "brier": 0.3107514880952381,
+        "selected": 8,
+        "responders_selected": 2,
+        "time_gain_minutes_per_completer": -1.022857142857143
+      },
+      "continuous_logistic": {
+        "people": 21,
+        "responders": 7,
+        "brier": 0.27004545197287066,
+        "selected": 8,
+        "responders_selected": 2,
+        "time_gain_minutes_per_completer": -1.022857142857143
+      },
+      "primary": {
+        "people": 21,
+        "responders": 7,
+        "brier": 0.3167032556874411,
+        "selected": 8,
+        "responders_selected": 2,
+        "time_gain_minutes_per_completer": -1.022857142857143
+      },
+      "challenger": {
+        "people": 21,
+        "responders": 7,
+        "brier": 0.32394548257191974,
+        "selected": 8,
+        "responders_selected": 2,
+        "time_gain_minutes_per_completer": -1.022857142857143
+      }
+    },
+    "all_nitrate_time_gain_minutes": -0.15047619047619049,
+    "all_placebo_time_gain_minutes": 0.0,
+    "advance_primary": false
+  }
+}

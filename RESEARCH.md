@@ -70,6 +70,8 @@ Positive A549 RNA cosine against both human disease contrasts. Retrospective sen
 
 ## Next experiment
 
+For nitrate as an add-on to pulmonary rehabilitation, test whether improved walking persists in daily activity and track breathlessness and blood-pressure symptoms. In an acute crossover, 14 of 21 completers used less oxygen at matched cycling time on nitrate, but only four of those 14 cycled over one minute longer. A baseline oxygen-saturation rule missed five of seven such gains when tested across treatment orders. A separate rehabilitation trial found a 30 m improvement in incremental shuttle walking, with paired daily activity measurements available for only 65 of 165 participants. [Paired analysis, walking trials and reproducible forecasts](research/nitrate_exercise/README.md)
+
 First check response and active exposure in human COPD-derived epithelium. Iloprost and misoprostol supply literature-based comparators from post-smoke mouse epithelial cultures. For iloprost, include oxygenation and bronchospasm risk in the translational assessment. For daptomycin, establish activity in the alveolar environment before allocating a functional slot. Freeze model and evidence-based lists at equal budget, and evaluate on independent donors with a documented pretreatment deficit. Require recovery of epithelial function relative to vehicle, with viable cells and adequate free exposure. Test lung function, symptoms and activity in people before making a patient-benefit claim. [Mouse organoid study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8942365/) · [Iloprost trial](https://pubmed.ncbi.nlm.nih.gov/23300624/) · [Daptomycin and surfactant](https://pubmed.ncbi.nlm.nih.gov/15898002/)
 
 ## Evidence and reproduction
