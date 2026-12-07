@@ -1,0 +1,102 @@
+{
+  "paired_outcomes": {
+    "face": {
+      "n": 12,
+      "relative_gain": {
+        "both": 6,
+        "endurance_only": 2,
+        "relief_only": 4,
+        "neither": 0
+      },
+      "absolute_gain_including_contact": {
+        "both": 6,
+        "endurance_only": 1,
+        "relief_only": 4,
+        "neither": 1
+      },
+      "absolute_gain_excluding_contact": {
+        "both": 5,
+        "endurance_only": 0,
+        "relief_only": 5,
+        "neither": 2
+      },
+      "predictions_from_other_arm_below_then_above_threshold": {
+        "conditional_frequency": [
+          0.5,
+          0.8
+        ],
+        "overall_frequency": [
+          0.7142857142857143,
+          0.7142857142857143
+        ],
+        "endurance_as_relief": [
+          0.0,
+          1.0
+        ],
+        "primary": [
+          0.671630859375,
+          0.671630859375
+        ],
+        "challenger": [
+          0.662841796875,
+          0.662841796875
+        ]
+      }
+    },
+    "no_fan": {
+      "n": 7,
+      "relative_gain": {
+        "both": 4,
+        "endurance_only": 1,
+        "relief_only": 1,
+        "neither": 1
+      },
+      "absolute_gain_including_contact": {
+        "both": 3,
+        "endurance_only": 2,
+        "relief_only": 2,
+        "neither": 0
+      },
+      "absolute_gain_excluding_contact": {
+        "both": 3,
+        "endurance_only": 1,
+        "relief_only": 2,
+        "neither": 1
+      },
+      "predictions_from_other_arm_below_then_above_threshold": {
+        "conditional_frequency": [
+          1.0,
+          0.75
+        ],
+        "overall_frequency": [
+          0.8333333333333334,
+          0.8333333333333334
+        ],
+        "endurance_as_relief": [
+          0.0,
+          1.0
+        ],
+        "primary": [
+          1.0,
+          0.90771484375
+        ],
+        "challenger": [
+          1.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "both_difference_face_minus_no_fan_and_95pct_CI": [
+    -0.0714285714285714,
+    -0.43709710283425207,
+    0.33310248471153
+  ],
+  "held_participant_brier": {
+    "conditional_frequency": 0.22802631578947372,
+    "overall_frequency": 0.17707960377133314,
+    "endurance_as_relief": 0.42105263157894735,
+    "primary": 0.20202375713147616,
+    "challenger": 0.21134079130072342
+  }
+}
