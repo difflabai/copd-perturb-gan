@@ -1,0 +1,70 @@
+{
+  "early_log_odds_differences": {
+    "azithromycin": -0.35744191316973317
+  },
+  "late_rates": {
+    "placebo": 0.6161616161616161,
+    "azithromycin": 0.6475247524752475
+  },
+  "source_ratios_by_seed": {
+    "binary_primary": {
+      "azithromycin": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "binary_challenger": {
+      "azithromycin": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "spread_primary": {
+      "azithromycin": [
+        0.678481721384065,
+        0.4646483246377382
+      ]
+    },
+    "spread_challenger": {
+      "azithromycin": [
+        0.6647047684233939,
+        0.6042333466616142
+      ]
+    }
+  },
+  "forecast": {
+    "direct": {
+      "azithromycin": 0.5289291020779279
+    },
+    "half": {
+      "azithromycin": 0.573113779007859
+    },
+    "no_contrast": {
+      "azithromycin": 0.6161616161616161
+    },
+    "binary_primary": {
+      "azithromycin": 0.6161616161616161
+    },
+    "binary_challenger": {
+      "azithromycin": 0.6161616161616161
+    },
+    "spread_primary": {
+      "azithromycin": 0.5668440529805587
+    },
+    "spread_challenger": {
+      "azithromycin": 0.5613153055993185
+    }
+  },
+  "mean_absolute_error": {
+    "direct": 0.11859565039731967,
+    "half": 0.07441097346738856,
+    "no_contrast": 0.03136313631363141,
+    "binary_primary": 0.03136313631363141,
+    "binary_challenger": 0.03136313631363141,
+    "spread_primary": 0.08068069949468881,
+    "spread_challenger": 0.08620944687592902
+  },
+  "passes_source": false,
+  "beats_baselines": false,
+  "prioritize_replication": false
+}
