@@ -1,5 +1,7 @@
 # Which COPD add-ons would a two-place research shortlist miss?
 
+[How does adding an inhaled corticosteroid change pneumonia and exacerbation risk?](regimen_decisions/README.md)
+
 [How well did BOREAS predict the people who had a severe attack in NOTUS?](clinical_events/README.md)
 
 [Do dupilumab outcomes support choosing patients by smoking status?](external_populations/README.md)
