@@ -1,0 +1,166 @@
+{
+  "arms": [
+    "control",
+    "intervention"
+  ],
+  "outcome": {
+    "successes": [
+      10,
+      15
+    ],
+    "individually_known": [
+      28,
+      28
+    ],
+    "randomized": [
+      28,
+      28
+    ],
+    "unlinked_deaths": [
+      0,
+      0
+    ],
+    "arm_bounds": [
+      [
+        0.357142857143,
+        0.357142857143
+      ],
+      [
+        0.535714285714,
+        0.535714285714
+      ]
+    ],
+    "difference": 0.178571428571,
+    "newcombe_95": [
+      -0.077548640701,
+      0.404571962987
+    ],
+    "full_difference_bounds": [
+      0.178571428571,
+      0.178571428571
+    ],
+    "uncertain_successes": [
+      0,
+      3
+    ],
+    "sensitivity_difference_bounds": [
+      0.071428571429,
+      0.178571428571
+    ]
+  },
+  "folds": [
+    {
+      "heldout": 0,
+      "known": [
+        14,
+        14
+      ],
+      "successes": [
+        5,
+        8
+      ],
+      "paired_training": 13,
+      "link_coefficients": [
+        0.230992800249,
+        0.815532822729
+      ],
+      "observed_difference": 0.214285714286,
+      "predictions": {
+        "direct": [
+          0.357142857143,
+          0.5
+        ],
+        "pooled": [
+          0.428571428571,
+          0.428571428571
+        ],
+        "half_shrinkage": [
+          0.392857142857,
+          0.464285714286
+        ],
+        "empirical_link": [
+          0.458209527363,
+          0.54551735239
+        ],
+        "primary": [
+          0.467272112954,
+          0.530437577622
+        ],
+        "challenger": [
+          0.468753654523,
+          0.531114521292
+        ]
+      }
+    },
+    {
+      "heldout": 1,
+      "known": [
+        14,
+        14
+      ],
+      "successes": [
+        5,
+        7
+      ],
+      "paired_training": 18,
+      "link_coefficients": [
+        0.053753689753,
+        0.971558169423
+      ],
+      "observed_difference": 0.142857142857,
+      "predictions": {
+        "direct": [
+          0.357142857143,
+          0.571428571429
+        ],
+        "pooled": [
+          0.464285714286,
+          0.464285714286
+        ],
+        "half_shrinkage": [
+          0.410714285714,
+          0.517857142857
+        ],
+        "empirical_link": [
+          0.400481931994,
+          0.620140395612
+        ],
+        "primary": [
+          0.438099857909,
+          0.577839567249
+        ],
+        "challenger": [
+          0.435571027153,
+          0.578058951737
+        ]
+      }
+    }
+  ],
+  "performance": {
+    "direct": {
+      "brier": 0.241071428571,
+      "contrast_mae": 0.071428571429
+    },
+    "pooled": {
+      "brier": 0.248086734694,
+      "contrast_mae": 0.178571428571
+    },
+    "half_shrinkage": {
+      "brier": 0.242506377551,
+      "contrast_mae": 0.089285714286
+    },
+    "empirical_link": {
+      "brier": 0.245319871455,
+      "contrast_mae": 0.10188960501
+    },
+    "primary": {
+      "brier": 0.245125845354,
+      "contrast_mae": 0.077118841567
+    },
+    "challenger": {
+      "brier": 0.245102000795,
+      "contrast_mae": 0.076147032895
+    }
+  },
+  "advance_forecast": false
+}
