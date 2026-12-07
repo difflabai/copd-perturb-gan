@@ -1,5 +1,7 @@
 # Smoking-related COPD treatment research
 
+In 388 frequent exacerbators in AIRFLOW-3, the one-year risk of hospitalization for a COPD flare was about 21% after lung denervation and 14% after sham bronchoscopy. Eleven more people per 100 had an early serious adverse event after denervation, while more assessed participants reported relief of breathlessness. ParticleGAN trained on the pilot trial forecast 26 fewer people hospitalized per 100. [Hospitalization, breathlessness and procedural harms](https://github.com/difflabai/copd-perturb-gan/blob/33e6019ead900c21a87d950cfda39789ecfa0c54/research/denervation/README.md)
+
 ParticleGAN trained in a breathing-exercise trial would offer added inspiratory training to nobody at a ten-point minimum benefit. In the independent 35-man pilot, 15/17 versus 10/18 gained at least 30 m. A larger sham-controlled trial found no added mean walking benefit. A separate stable-COPD trial supports home delivery for access. [Randomized offer comparison and service costs](research/replication_priorities/rehabilitation_offers/README.md)
 
 Among 32 assessed men, all five walking below 350 m at baseline remained below it at eight weeks, while all 27 starting at or above 350 m stayed above or at it. Four of the five nevertheless gained at least 30 m. ParticleGAN reached the same five as the baseline walk. [External rehabilitation trial](research/replication_priorities/functional_checkpoint/README.md)
