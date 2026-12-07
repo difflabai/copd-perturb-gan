@@ -18,6 +18,8 @@ In IMPACT, 51.7% on triple therapy and 49.6% on dual bronchodilation had neither
 
 At eight weeks, 6/17 participants on added inspiratory training and 0/18 on endurance training alone met both walking and balance thresholds. The signal weakened with a stricter balance threshold or a self-rated confidence outcome. [Paired rehabilitation outcomes](research/replication_priorities/paired_rehabilitation/README.md)
 
+Adding Acapella to usual care improved three-month cough-related quality of life in stable COPD with regular sputum. Nine of 38 people without a two-point general COPD score improvement still reported meaningful cough relief across the trial arms. In the Canadian study, only two of 14 habitual sputum producers improved in ease of clearance, respiratory quality of life and walking together. [Paired symptoms, randomized outcomes and forecast comparisons](https://github.com/difflabai/copd-perturb-gan/blob/1b2820312230df88ac34d18780cedfa82c3cbaa5/research/airway_clearance/README.md)
+
 ## Research approach
 
 Build a route-specific catalogue of marketed drugs, including prescription, OTC and peptide products. Predict their RNA responses in alveolar type II (AT2) cells from three emphysema donors. Rank against two human comparisons of COPD with smoking-exposed controls, using the weaker of the two scores. Cross-check the leaders against measured drug responses, donor-balanced baselines and functional literature. The 355-drug catalogue contained 43 peptide or peptide-derived drugs. Its 63 OTC entries came from a drug registry, which leaves the dietary supplement market unsurveyed. [Frozen screen](protocols/expanded.md) · [Ingredients and routes](data/expanded_compounds.csv)
