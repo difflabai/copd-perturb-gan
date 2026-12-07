@@ -1,0 +1,534 @@
+{
+  "forecast": {
+    "source": [
+      [
+        0.10606060606060606,
+        0.35185185185185186
+      ],
+      [
+        0.12,
+        0.25925925925925924
+      ]
+    ],
+    "pooled": [
+      [
+        0.10989010989010989,
+        0.32098765432098764
+      ],
+      [
+        0.10989010989010989,
+        0.32098765432098764
+      ]
+    ],
+    "half_shrunk": [
+      [
+        0.10797535797535798,
+        0.33641975308641975
+      ],
+      [
+        0.11494505494505494,
+        0.2901234567901234
+      ]
+    ],
+    "primary_750": [
+      [
+        0.185302734375,
+        0.185302734375
+      ],
+      [
+        0.185302734375,
+        0.185302734375
+      ]
+    ],
+    "primary_1500": [
+      [
+        0.185302734375,
+        0.185302734375
+      ],
+      [
+        0.185302734375,
+        0.185302734375
+      ]
+    ],
+    "primary_3000": [
+      [
+        0.185302734375,
+        0.185302734375
+      ],
+      [
+        0.185302734375,
+        0.185302734375
+      ]
+    ],
+    "challenger_750": [
+      [
+        0.1927490234375,
+        0.1927490234375
+      ],
+      [
+        0.1927490234375,
+        0.1927490234375
+      ]
+    ],
+    "challenger_1500": [
+      [
+        0.1927490234375,
+        0.1927490234375
+      ],
+      [
+        0.1927490234375,
+        0.1927490234375
+      ]
+    ],
+    "challenger_3000": [
+      [
+        0.1927490234375,
+        0.1927490234375
+      ],
+      [
+        0.1927490234375,
+        0.1927490234375
+      ]
+    ]
+  },
+  "target_events": [
+    [
+      11,
+      27
+    ],
+    [
+      2,
+      7
+    ]
+  ],
+  "target_eligible": [
+    [
+      90,
+      78
+    ],
+    [
+      43,
+      32
+    ]
+  ],
+  "target_gain": [
+    0.2239316239316239,
+    0.17223837209302326
+  ],
+  "target_gain_ci": [
+    [
+      0.09661176581197226,
+      0.34634615067725094
+    ],
+    [
+      0.01911051242157613,
+      0.34436208796797385
+    ]
+  ],
+  "target_gain_interaction": 0.05169325183860066,
+  "target_interaction_ci": [
+    -0.16240233391273834,
+    0.2477377818972438
+  ],
+  "brier": {
+    "source": 0.14401606569731717,
+    "pooled": 0.14508403718277657,
+    "half_shrunk": 0.1443422837304812,
+    "primary_750": 0.15607184809421806,
+    "primary_1500": 0.15607184809421806,
+    "primary_3000": 0.15607184809421806,
+    "challenger_750": 0.1560064732660482,
+    "challenger_1500": 0.1560064732660482,
+    "challenger_3000": 0.1560064732660482
+  },
+  "gain_error": {
+    "source": [
+      0.02185962185962187,
+      0.03297911283376401
+    ],
+    "pooled": [
+      0.012834079500746165,
+      0.03885917233785449
+    ],
+    "half_shrunk": [
+      0.004512771179437852,
+      0.0029400297520452146
+    ],
+    "primary_750": [
+      0.2239316239316239,
+      0.17223837209302326
+    ],
+    "primary_1500": [
+      0.2239316239316239,
+      0.17223837209302326
+    ],
+    "primary_3000": [
+      0.2239316239316239,
+      0.17223837209302326
+    ],
+    "challenger_750": [
+      0.2239316239316239,
+      0.17223837209302326
+    ],
+    "challenger_1500": [
+      0.2239316239316239,
+      0.17223837209302326
+    ],
+    "challenger_3000": [
+      0.2239316239316239,
+      0.17223837209302326
+    ]
+  },
+  "primary_brier_improvement": -0.012055782396900888,
+  "rounding_range_improvement": [
+    -0.013301051338513947,
+    -0.01069590440178983
+  ],
+  "advances": false,
+  "held_out_policies": {
+    "0.1": {
+      "source": {
+        "offers_per_100": 100.0,
+        "extra_responders_per_100": 20.780947113047617,
+        "after_burden_per_100": 10.780947113047617
+      },
+      "pooled": {
+        "offers_per_100": 100.0,
+        "extra_responders_per_100": 20.780947113047617,
+        "after_burden_per_100": 10.780947113047617
+      },
+      "half_shrunk": {
+        "offers_per_100": 100.0,
+        "extra_responders_per_100": 20.780947113047617,
+        "after_burden_per_100": 10.780947113047617
+      },
+      "primary_750": {
+        "offers_per_100": 0.0,
+        "extra_responders_per_100": 0.0,
+        "after_burden_per_100": 0.0
+      },
+      "primary_1500": {
+        "offers_per_100": 0.0,
+        "extra_responders_per_100": 0.0,
+        "after_burden_per_100": 0.0
+      },
+      "primary_3000": {
+        "offers_per_100": 0.0,
+        "extra_responders_per_100": 0.0,
+        "after_burden_per_100": 0.0
+      },
+      "challenger_750": {
+        "offers_per_100": 0.0,
+        "extra_responders_per_100": 0.0,
+        "after_burden_per_100": 0.0
+      },
+      "challenger_1500": {
+        "offers_per_100": 0.0,
+        "extra_responders_per_100": 0.0,
+        "after_burden_per_100": 0.0
+      },
+      "challenger_3000": {
+        "offers_per_100": 0.0,
+        "extra_responders_per_100": 0.0,
+        "after_burden_per_100": 0.0
+      },
+      "all": {
+        "offers_per_100": 100.0,
+        "extra_responders_per_100": 20.780947113047617,
+        "after_burden_per_100": 10.780947113047617
+      },
+      "none": {
+        "offers_per_100": 0.0,
+        "extra_responders_per_100": 0.0,
+        "after_burden_per_100": 0.0
+      },
+      "low_perfusion": {
+        "offers_per_100": 68.8118811881188,
+        "extra_responders_per_100": 15.409156300245408,
+        "after_burden_per_100": 8.527968181433526
+      }
+    },
+    "0.2": {
+      "source": {
+        "offers_per_100": 68.8118811881188,
+        "extra_responders_per_100": 15.409156300245408,
+        "after_burden_per_100": 1.6467800626216444
+      },
+      "pooled": {
+        "offers_per_100": 100.0,
+        "extra_responders_per_100": 20.780947113047617,
+        "after_burden_per_100": 0.780947113047617
+      },
+      "half_shrunk": {
+        "offers_per_100": 68.8118811881188,
+        "extra_responders_per_100": 15.409156300245408,
+        "after_burden_per_100": 1.6467800626216444
+      },
+      "primary_750": {
+        "offers_per_100": 0.0,
+        "extra_responders_per_100": 0.0,
+        "after_burden_per_100": 0.0
+      },
+      "primary_1500": {
+        "offers_per_100": 0.0,
+        "extra_responders_per_100": 0.0,
+        "after_burden_per_100": 0.0
+      },
+      "primary_3000": {
+        "offers_per_100": 0.0,
+        "extra_responders_per_100": 0.0,
+        "after_burden_per_100": 0.0
+      },
+      "challenger_750": {
+        "offers_per_100": 0.0,
+        "extra_responders_per_100": 0.0,
+        "after_burden_per_100": 0.0
+      },
+      "challenger_1500": {
+        "offers_per_100": 0.0,
+        "extra_responders_per_100": 0.0,
+        "after_burden_per_100": 0.0
+      },
+      "challenger_3000": {
+        "offers_per_100": 0.0,
+        "extra_responders_per_100": 0.0,
+        "after_burden_per_100": 0.0
+      },
+      "all": {
+        "offers_per_100": 100.0,
+        "extra_responders_per_100": 20.780947113047617,
+        "after_burden_per_100": 0.780947113047617
+      },
+      "none": {
+        "offers_per_100": 0.0,
+        "extra_responders_per_100": 0.0,
+        "after_burden_per_100": 0.0
+      },
+      "low_perfusion": {
+        "offers_per_100": 68.8118811881188,
+        "extra_responders_per_100": 15.409156300245408,
+        "after_burden_per_100": 1.6467800626216444
+      }
+    },
+    "0.3": {
+      "source": {
+        "offers_per_100": 0.0,
+        "extra_responders_per_100": 0.0,
+        "after_burden_per_100": 0.0
+      },
+      "pooled": {
+        "offers_per_100": 0.0,
+        "extra_responders_per_100": 0.0,
+        "after_burden_per_100": 0.0
+      },
+      "half_shrunk": {
+        "offers_per_100": 0.0,
+        "extra_responders_per_100": 0.0,
+        "after_burden_per_100": 0.0
+      },
+      "primary_750": {
+        "offers_per_100": 0.0,
+        "extra_responders_per_100": 0.0,
+        "after_burden_per_100": 0.0
+      },
+      "primary_1500": {
+        "offers_per_100": 0.0,
+        "extra_responders_per_100": 0.0,
+        "after_burden_per_100": 0.0
+      },
+      "primary_3000": {
+        "offers_per_100": 0.0,
+        "extra_responders_per_100": 0.0,
+        "after_burden_per_100": 0.0
+      },
+      "challenger_750": {
+        "offers_per_100": 0.0,
+        "extra_responders_per_100": 0.0,
+        "after_burden_per_100": 0.0
+      },
+      "challenger_1500": {
+        "offers_per_100": 0.0,
+        "extra_responders_per_100": 0.0,
+        "after_burden_per_100": 0.0
+      },
+      "challenger_3000": {
+        "offers_per_100": 0.0,
+        "extra_responders_per_100": 0.0,
+        "after_burden_per_100": 0.0
+      },
+      "all": {
+        "offers_per_100": 100.0,
+        "extra_responders_per_100": 20.780947113047617,
+        "after_burden_per_100": -9.219052886952381
+      },
+      "none": {
+        "offers_per_100": 0.0,
+        "extra_responders_per_100": 0.0,
+        "after_burden_per_100": 0.0
+      },
+      "low_perfusion": {
+        "offers_per_100": 68.8118811881188,
+        "extra_responders_per_100": 15.409156300245408,
+        "after_burden_per_100": -5.234408056190235
+      }
+    }
+  },
+  "upper_lobe_policies": {
+    "low_exercise": {
+      "surgeries_per_100": 41.27906976744186,
+      "extra_responders_per_100": 8.87632135306554,
+      "survival": {
+        "0.25": {
+          "extra_survivors_per_100": 0.3906104651,
+          "mean_extra_months_alive": -0.0049323547
+        },
+        "1": {
+          "extra_survivors_per_100": 2.2221959302,
+          "mean_extra_months_alive": 0.1124730523
+        },
+        "3": {
+          "extra_survivors_per_100": 8.4111546512,
+          "mean_extra_months_alive": 1.4341180233
+        },
+        "5": {
+          "extra_survivors_per_100": 6.7750985465,
+          "mean_extra_months_alive": 3.3059174128
+        },
+        "7": {
+          "extra_survivors_per_100": 6.9399238372,
+          "mean_extra_months_alive": 4.9724636047
+        }
+      }
+    },
+    "low_perfusion": {
+      "surgeries_per_100": 69.76744186046511,
+      "extra_responders_per_100": 16.26494521843359,
+      "survival": {
+        "0.25": {
+          "extra_survivors_per_100": -0.5010616279,
+          "mean_extra_months_alive": -0.0242099128
+        },
+        "1": {
+          "extra_survivors_per_100": 0.5555377907,
+          "mean_extra_months_alive": -0.0193533721
+        },
+        "3": {
+          "extra_survivors_per_100": 5.8855232558,
+          "mean_extra_months_alive": 0.7690572674
+        },
+        "5": {
+          "extra_survivors_per_100": 7.7425055233,
+          "mean_extra_months_alive": 2.6314618314
+        },
+        "7": {
+          "extra_survivors_per_100": 12.2524104651,
+          "mean_extra_months_alive": 4.9614845058
+        }
+      }
+    },
+    "either": {
+      "surgeries_per_100": 81.68604651162791,
+      "extra_responders_per_100": 17.924721273558482,
+      "survival": {
+        "0.25": {
+          "extra_survivors_per_100": -0.7679787791,
+          "mean_extra_months_alive": -0.0261621802
+        },
+        "1": {
+          "extra_survivors_per_100": 0.4971008721,
+          "mean_extra_months_alive": -0.041853314
+        },
+        "3": {
+          "extra_survivors_per_100": 7.8455377907,
+          "mean_extra_months_alive": 1.0352688372
+        },
+        "5": {
+          "extra_survivors_per_100": 9.0936104651,
+          "mean_extra_months_alive": 3.2182302326
+        },
+        "7": {
+          "extra_survivors_per_100": 12.2272979651,
+          "mean_extra_months_alive": 5.7046905523
+        }
+      }
+    },
+    "both": {
+      "surgeries_per_100": 29.360465116279073,
+      "extra_responders_per_100": 7.216545297940647,
+      "survival": {
+        "0.25": {
+          "extra_survivors_per_100": 0.6575276163,
+          "mean_extra_months_alive": -0.0029800872
+        },
+        "1": {
+          "extra_survivors_per_100": 2.2806328488,
+          "mean_extra_months_alive": 0.1349729942
+        },
+        "3": {
+          "extra_survivors_per_100": 6.4511401163,
+          "mean_extra_months_alive": 1.1679064535
+        },
+        "5": {
+          "extra_survivors_per_100": 5.4239936047,
+          "mean_extra_months_alive": 2.7191490116
+        },
+        "7": {
+          "extra_survivors_per_100": 6.9650363372,
+          "mean_extra_months_alive": 4.2292575581
+        }
+      }
+    },
+    "all": {
+      "surgeries_per_100": 100.0,
+      "extra_responders_per_100": 21.079086808983035,
+      "survival": {
+        "0.25": {
+          "extra_survivors_per_100": -0.8323706395,
+          "mean_extra_months_alive": -0.0357422093
+        },
+        "1": {
+          "extra_survivors_per_100": 0.0483723837,
+          "mean_extra_months_alive": -0.0788475
+        },
+        "3": {
+          "extra_survivors_per_100": 8.6016293605,
+          "mean_extra_months_alive": 1.0433581105
+        },
+        "5": {
+          "extra_survivors_per_100": 8.2859468023,
+          "mean_extra_months_alive": 3.1549335465
+        },
+        "7": {
+          "extra_survivors_per_100": 11.2406520349,
+          "mean_extra_months_alive": 5.4227875291
+        }
+      }
+    },
+    "none": {
+      "surgeries_per_100": 0.0,
+      "extra_responders_per_100": 0.0,
+      "survival": {
+        "0.25": {
+          "extra_survivors_per_100": 0.0,
+          "mean_extra_months_alive": 0.0
+        },
+        "1": {
+          "extra_survivors_per_100": 0.0,
+          "mean_extra_months_alive": 0.0
+        },
+        "3": {
+          "extra_survivors_per_100": 0.0,
+          "mean_extra_months_alive": 0.0
+        },
+        "5": {
+          "extra_survivors_per_100": 0.0,
+          "mean_extra_months_alive": 0.0
+        },
+        "7": {
+          "extra_survivors_per_100": 0.0,
+          "mean_extra_months_alive": 0.0
+        }
+      }
+    }
+  }
+}
