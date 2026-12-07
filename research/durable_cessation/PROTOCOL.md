@@ -15,3 +15,9 @@ Compare with the two raw US annual transition probabilities, the population-wide
 ## Treatment outcomes
 
 Compare randomized assignment, observed cessation and function in their original units. Extract longer-term abstinence, FEV1, mortality and follow-up completeness. Separate the bundled counseling and cessation intervention from the bronchodilator arm and from extending nicotine replacement. Check whether the first quit visit, repeated verified quits and smoking at a later visit imply the same need for follow-up. No individual treatment response or repair claim follows from these group outcomes.
+
+## Exploratory calibration after the primary comparison
+
+The primary result was known before this extension, as were SAVE's published abstinence results. Use the Ellerbeck participants to estimate a single intercept shift on the log odds of documented quitting. Keep the two source probabilities and their log-odds separation otherwise fixed. Calibrate the raw LHS comparison by the same procedure. Also evaluate the unmodified primary and raw models, direct Ellerbeck status-specific frequencies and carrying forward each arm's week-26 quit fraction. Apply all rules to the separate hospitalized SAVE cohort.
+
+Use CO-confirmed seven-day point abstinence at weeks 26 and 52. Use all randomized in each arm as denominator and count an absent verification as absent. Compare absolute error in each week-52 arm fraction and their mean. Individual transitions are unavailable in SAVE. Its published continuous-abstinence definition permits limited smoking and its visit denominators vary. Keep these endpoints separate. This descriptive extension cannot satisfy the primary advancement rule.
