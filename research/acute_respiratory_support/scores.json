@@ -1,0 +1,659 @@
+{
+  "independent": {
+    "china_rd": [
+      0.11378002528445008,
+      0.008885939637517035,
+      0.21615141841335928
+    ],
+    "greece_rd": [
+      0.04793028322440088,
+      -0.09792045353296791,
+      0.19479947196655858
+    ],
+    "checkpoints": {
+      "750": {
+        "primary": {
+          "risk": [
+            0.1995849609375,
+            0.1995849609375
+          ],
+          "risk_difference": 0.0,
+          "absolute_difference_error": 0.04793028322440088,
+          "brier": 0.1428335985967091
+        },
+        "challenger": {
+          "risk": [
+            0.1920166015625,
+            0.1920166015625
+          ],
+          "risk_difference": 0.0,
+          "absolute_difference_error": 0.04793028322440088,
+          "brier": 0.14246468331132617
+        },
+        "raw": {
+          "risk": [
+            0.25663716814159293,
+            0.14285714285714285
+          ],
+          "risk_difference": 0.11378002528445008,
+          "absolute_difference_error": 0.0658497420600492,
+          "brier": 0.14326264388037083
+        },
+        "jeffreys": {
+          "risk": [
+            0.25877192982456143,
+            0.14601769911504425
+          ],
+          "risk_difference": 0.11275423070951718,
+          "absolute_difference_error": 0.0648239474851163,
+          "brier": 0.1433783791347768
+        },
+        "pooled": {
+          "risk": [
+            0.2,
+            0.2
+          ],
+          "risk_difference": 0.0,
+          "absolute_difference_error": 0.04793028322440088,
+          "brier": 0.14285714285714288
+        }
+      },
+      "1500": {
+        "primary": {
+          "risk": [
+            0.1995849609375,
+            0.1995849609375
+          ],
+          "risk_difference": 0.0,
+          "absolute_difference_error": 0.04793028322440088,
+          "brier": 0.1428335985967091
+        },
+        "challenger": {
+          "risk": [
+            0.1920166015625,
+            0.1920166015625
+          ],
+          "risk_difference": 0.0,
+          "absolute_difference_error": 0.04793028322440088,
+          "brier": 0.14246468331132617
+        },
+        "raw": {
+          "risk": [
+            0.25663716814159293,
+            0.14285714285714285
+          ],
+          "risk_difference": 0.11378002528445008,
+          "absolute_difference_error": 0.0658497420600492,
+          "brier": 0.14326264388037083
+        },
+        "jeffreys": {
+          "risk": [
+            0.25877192982456143,
+            0.14601769911504425
+          ],
+          "risk_difference": 0.11275423070951718,
+          "absolute_difference_error": 0.0648239474851163,
+          "brier": 0.1433783791347768
+        },
+        "pooled": {
+          "risk": [
+            0.2,
+            0.2
+          ],
+          "risk_difference": 0.0,
+          "absolute_difference_error": 0.04793028322440088,
+          "brier": 0.14285714285714288
+        }
+      },
+      "3000": {
+        "primary": {
+          "risk": [
+            0.1995849609375,
+            0.1995849609375
+          ],
+          "risk_difference": 0.0,
+          "absolute_difference_error": 0.04793028322440088,
+          "brier": 0.1428335985967091
+        },
+        "challenger": {
+          "risk": [
+            0.1920166015625,
+            0.1920166015625
+          ],
+          "risk_difference": 0.0,
+          "absolute_difference_error": 0.04793028322440088,
+          "brier": 0.14246468331132617
+        },
+        "raw": {
+          "risk": [
+            0.25663716814159293,
+            0.14285714285714285
+          ],
+          "risk_difference": 0.11378002528445008,
+          "absolute_difference_error": 0.0658497420600492,
+          "brier": 0.14326264388037083
+        },
+        "jeffreys": {
+          "risk": [
+            0.25877192982456143,
+            0.14601769911504425
+          ],
+          "risk_difference": 0.11275423070951718,
+          "absolute_difference_error": 0.0648239474851163,
+          "brier": 0.1433783791347768
+        },
+        "pooled": {
+          "risk": [
+            0.2,
+            0.2
+          ],
+          "risk_difference": 0.0,
+          "absolute_difference_error": 0.04793028322440088,
+          "brier": 0.14285714285714288
+        }
+      }
+    },
+    "gain_over_best": -0.00036891528538293694,
+    "advance": false
+  },
+  "transport": {
+    "folds": {
+      "hypoxemia": {
+        "observed_risk": [
+          0.3253012048192771,
+          0.3305084745762712
+        ],
+        "risk_difference": [
+          -0.005207269756994093,
+          -0.08841884810232421,
+          0.0778034732917331
+        ],
+        "checkpoints": {
+          "750": {
+            "inverse_variance": {
+              "source_odds_ratio": 1.0797126203237828,
+              "high_flow_risk": 0.34769393229231543,
+              "brier": 0.21998176520608562
+            },
+            "mantel_haenszel": {
+              "source_odds_ratio": 1.0719119347615496,
+              "high_flow_risk": 0.3460512050848803,
+              "brier": 0.21991089347342635
+            },
+            "equal_risk": {
+              "source_odds_ratio": 1.0,
+              "high_flow_risk": 0.3305084745762712,
+              "brier": 0.21950744662072594
+            },
+            "primary": {
+              "source_odds_ratio": 0.9998733915305736,
+              "high_flow_risk": 0.3304804584158303,
+              "brier": 0.21950715563022125
+            },
+            "challenger": {
+              "source_odds_ratio": 0.9999360332860099,
+              "high_flow_risk": 0.3304943201944487,
+              "brier": 0.2195072994097037
+            }
+          },
+          "1500": {
+            "inverse_variance": {
+              "source_odds_ratio": 1.0797126203237828,
+              "high_flow_risk": 0.34769393229231543,
+              "brier": 0.21998176520608562
+            },
+            "mantel_haenszel": {
+              "source_odds_ratio": 1.0719119347615496,
+              "high_flow_risk": 0.3460512050848803,
+              "brier": 0.21991089347342635
+            },
+            "equal_risk": {
+              "source_odds_ratio": 1.0,
+              "high_flow_risk": 0.3305084745762712,
+              "brier": 0.21950744662072594
+            },
+            "primary": {
+              "source_odds_ratio": 0.9355384905778021,
+              "high_flow_risk": 0.31593440568318015,
+              "brier": 0.21956806788845984
+            },
+            "challenger": {
+              "source_odds_ratio": 0.9752996471539552,
+              "high_flow_risk": 0.32499797679958536,
+              "brier": 0.21948042290963574
+            }
+          },
+          "3000": {
+            "inverse_variance": {
+              "source_odds_ratio": 1.0797126203237828,
+              "high_flow_risk": 0.34769393229231543,
+              "brier": 0.21998176520608562
+            },
+            "mantel_haenszel": {
+              "source_odds_ratio": 1.0719119347615496,
+              "high_flow_risk": 0.3460512050848803,
+              "brier": 0.21991089347342635
+            },
+            "equal_risk": {
+              "source_odds_ratio": 1.0,
+              "high_flow_risk": 0.3305084745762712,
+              "brier": 0.21950744662072594
+            },
+            "primary": {
+              "source_odds_ratio": 0.8776315659862863,
+              "high_flow_risk": 0.3022904457946078,
+              "brier": 0.22000982599329522
+            },
+            "challenger": {
+              "source_odds_ratio": 0.8817702366351011,
+              "high_flow_risk": 0.30328362831778716,
+              "brier": 0.21996510463740282
+            }
+          }
+        }
+      },
+      "immunocompromised": {
+        "observed_risk": [
+          0.5714285714285714,
+          0.36363636363636365
+        ],
+        "risk_difference": [
+          0.20779220779220775,
+          -0.0668811880661469,
+          0.44099766243386473
+        ],
+        "checkpoints": {
+          "750": {
+            "inverse_variance": {
+              "source_odds_ratio": 1.0245586979838774,
+              "high_flow_risk": 0.36926906564577966,
+              "brier": 0.2857664249620161
+            },
+            "mantel_haenszel": {
+              "source_odds_ratio": 1.0188065216158704,
+              "high_flow_risk": 0.3679587264989887,
+              "brier": 0.28629793697934186
+            },
+            "equal_risk": {
+              "source_odds_ratio": 1.0,
+              "high_flow_risk": 0.36363636363636365,
+              "brier": 0.28807556080283353
+            },
+            "primary": {
+              "source_odds_ratio": 1.0,
+              "high_flow_risk": 0.36363636363636365,
+              "brier": 0.28807556080283353
+            },
+            "challenger": {
+              "source_odds_ratio": 1.0,
+              "high_flow_risk": 0.36363636363636365,
+              "brier": 0.28807556080283353
+            }
+          },
+          "1500": {
+            "inverse_variance": {
+              "source_odds_ratio": 1.0245586979838774,
+              "high_flow_risk": 0.36926906564577966,
+              "brier": 0.2857664249620161
+            },
+            "mantel_haenszel": {
+              "source_odds_ratio": 1.0188065216158704,
+              "high_flow_risk": 0.3679587264989887,
+              "brier": 0.28629793697934186
+            },
+            "equal_risk": {
+              "source_odds_ratio": 1.0,
+              "high_flow_risk": 0.36363636363636365,
+              "brier": 0.28807556080283353
+            },
+            "primary": {
+              "source_odds_ratio": 1.0,
+              "high_flow_risk": 0.36363636363636365,
+              "brier": 0.28807556080283353
+            },
+            "challenger": {
+              "source_odds_ratio": 0.9990061481503657,
+              "high_flow_risk": 0.36340629824437987,
+              "brier": 0.2881712253243919
+            }
+          },
+          "3000": {
+            "inverse_variance": {
+              "source_odds_ratio": 1.0245586979838774,
+              "high_flow_risk": 0.36926906564577966,
+              "brier": 0.2857664249620161
+            },
+            "mantel_haenszel": {
+              "source_odds_ratio": 1.0188065216158704,
+              "high_flow_risk": 0.3679587264989887,
+              "brier": 0.28629793697934186
+            },
+            "equal_risk": {
+              "source_odds_ratio": 1.0,
+              "high_flow_risk": 0.36363636363636365,
+              "brier": 0.28807556080283353
+            },
+            "primary": {
+              "source_odds_ratio": 0.9953459102062818,
+              "high_flow_risk": 0.36255755841401155,
+              "brier": 0.28852505926140193
+            },
+            "challenger": {
+              "source_odds_ratio": 0.999142344452665,
+              "high_flow_risk": 0.36343783597410895,
+              "brier": 0.28815810521856167
+            }
+          }
+        }
+      },
+      "pulmonary_edema": {
+        "observed_risk": [
+          0.10294117647058823,
+          0.21323529411764705
+        ],
+        "risk_difference": [
+          -0.11029411764705882,
+          -0.19666452930047112,
+          -0.02337603757895422
+        ],
+        "checkpoints": {
+          "750": {
+            "inverse_variance": {
+              "source_odds_ratio": 1.1412413804317514,
+              "high_flow_risk": 0.23623800840022657,
+              "brier": 0.1101123360599177
+            },
+            "mantel_haenszel": {
+              "source_odds_ratio": 1.1425441737020743,
+              "high_flow_risk": 0.23644392374260256,
+              "brier": 0.11016727418661476
+            },
+            "equal_risk": {
+              "source_odds_ratio": 1.0,
+              "high_flow_risk": 0.21323529411764702,
+              "brier": 0.1045090830449827
+            },
+            "primary": {
+              "source_odds_ratio": 1.0,
+              "high_flow_risk": 0.21323529411764702,
+              "brier": 0.1045090830449827
+            },
+            "challenger": {
+              "source_odds_ratio": 1.0,
+              "high_flow_risk": 0.21323529411764702,
+              "brier": 0.1045090830449827
+            }
+          },
+          "1500": {
+            "inverse_variance": {
+              "source_odds_ratio": 1.1412413804317514,
+              "high_flow_risk": 0.23623800840022657,
+              "brier": 0.1101123360599177
+            },
+            "mantel_haenszel": {
+              "source_odds_ratio": 1.1425441737020743,
+              "high_flow_risk": 0.23644392374260256,
+              "brier": 0.11016727418661476
+            },
+            "equal_risk": {
+              "source_odds_ratio": 1.0,
+              "high_flow_risk": 0.21323529411764702,
+              "brier": 0.1045090830449827
+            },
+            "primary": {
+              "source_odds_ratio": 1.0000178425369342,
+              "high_flow_risk": 0.21323828747737134,
+              "brier": 0.10450974335388209
+            },
+            "challenger": {
+              "source_odds_ratio": 1.0,
+              "high_flow_risk": 0.21323529411764702,
+              "brier": 0.1045090830449827
+            }
+          },
+          "3000": {
+            "inverse_variance": {
+              "source_odds_ratio": 1.1412413804317514,
+              "high_flow_risk": 0.23623800840022657,
+              "brier": 0.1101123360599177
+            },
+            "mantel_haenszel": {
+              "source_odds_ratio": 1.1425441737020743,
+              "high_flow_risk": 0.23644392374260256,
+              "brier": 0.11016727418661476
+            },
+            "equal_risk": {
+              "source_odds_ratio": 1.0,
+              "high_flow_risk": 0.21323529411764702,
+              "brier": 0.1045090830449827
+            },
+            "primary": {
+              "source_odds_ratio": 1.0001605127536235,
+              "high_flow_risk": 0.2132622217791742,
+              "brier": 0.10451502369541853
+            },
+            "challenger": {
+              "source_odds_ratio": 1.0001070259813196,
+              "high_flow_risk": 0.21325324902903756,
+              "brier": 0.10451304400958004
+            }
+          }
+        }
+      },
+      "covid": {
+        "observed_risk": [
+          0.5126436781609195,
+          0.4697986577181208
+        ],
+        "risk_difference": [
+          0.0428450204427987,
+          -0.023061111933411566,
+          0.10823227288180691
+        ],
+        "checkpoints": {
+          "750": {
+            "inverse_variance": {
+              "source_odds_ratio": 0.8951984424156344,
+              "high_flow_risk": 0.4423420148947147,
+              "brier": 0.2547824612605579
+            },
+            "mantel_haenszel": {
+              "source_odds_ratio": 0.8875948686521976,
+              "high_flow_risk": 0.4402389177293884,
+              "brier": 0.25508258673571055
+            },
+            "equal_risk": {
+              "source_odds_ratio": 1.0,
+              "high_flow_risk": 0.4697986577181208,
+              "brier": 0.2516758331793069
+            },
+            "primary": {
+              "source_odds_ratio": 1.0000845285999762,
+              "high_flow_risk": 0.4698197119317046,
+              "brier": 0.251674029486164
+            },
+            "challenger": {
+              "source_odds_ratio": 1.000042268375549,
+              "high_flow_risk": 0.4698091860490642,
+              "brier": 0.2516749311170437
+            }
+          },
+          "1500": {
+            "inverse_variance": {
+              "source_odds_ratio": 0.8951984424156344,
+              "high_flow_risk": 0.4423420148947147,
+              "brier": 0.2547824612605579
+            },
+            "mantel_haenszel": {
+              "source_odds_ratio": 0.8875948686521976,
+              "high_flow_risk": 0.4402389177293884,
+              "brier": 0.25508258673571055
+            },
+            "equal_risk": {
+              "source_odds_ratio": 1.0,
+              "high_flow_risk": 0.4697986577181208,
+              "brier": 0.2516758331793069
+            },
+            "primary": {
+              "source_odds_ratio": 1.0003073087248802,
+              "high_flow_risk": 0.4698751935468517,
+              "brier": 0.2516692806787469
+            },
+            "challenger": {
+              "source_odds_ratio": 1.000042268375549,
+              "high_flow_risk": 0.4698091860490642,
+              "brier": 0.2516749311170437
+            }
+          },
+          "3000": {
+            "inverse_variance": {
+              "source_odds_ratio": 0.8951984424156344,
+              "high_flow_risk": 0.4423420148947147,
+              "brier": 0.2547824612605579
+            },
+            "mantel_haenszel": {
+              "source_odds_ratio": 0.8875948686521976,
+              "high_flow_risk": 0.4402389177293884,
+              "brier": 0.25508258673571055
+            },
+            "equal_risk": {
+              "source_odds_ratio": 1.0,
+              "high_flow_risk": 0.4697986577181208,
+              "brier": 0.2516758331793069
+            },
+            "primary": {
+              "source_odds_ratio": 0.96456333574363,
+              "high_flow_risk": 0.4608223761737894,
+              "brier": 0.25252558474220443
+            },
+            "challenger": {
+              "source_odds_ratio": 0.9921503990174934,
+              "high_flow_risk": 0.46783618016771344,
+              "brier": 0.25184784927897425
+            }
+          }
+        }
+      },
+      "copd": {
+        "observed_risk": [
+          0.2857142857142857,
+          0.2619047619047619
+        ],
+        "risk_difference": [
+          0.02380952380952378,
+          -0.16888189938245715,
+          0.22135722698857413
+        ],
+        "checkpoints": {
+          "750": {
+            "inverse_variance": {
+              "source_odds_ratio": 1.04705323784899,
+              "high_flow_risk": 0.27088992588311156,
+              "brier": 0.20430139429746538
+            },
+            "mantel_haenszel": {
+              "source_odds_ratio": 1.0419234186550328,
+              "high_flow_risk": 0.269920987830071,
+              "brier": 0.20433106091112077
+            },
+            "equal_risk": {
+              "source_odds_ratio": 1.0,
+              "high_flow_risk": 0.2619047619047619,
+              "brier": 0.20464852607709752
+            },
+            "primary": {
+              "source_odds_ratio": 0.9966333087729797,
+              "high_flow_risk": 0.26125337024354023,
+              "brier": 0.20467996903872818
+            },
+            "challenger": {
+              "source_odds_ratio": 0.998693431786387,
+              "high_flow_risk": 0.2616521018848353,
+              "brier": 0.2046606213437035
+            }
+          },
+          "1500": {
+            "inverse_variance": {
+              "source_odds_ratio": 1.04705323784899,
+              "high_flow_risk": 0.27088992588311156,
+              "brier": 0.20430139429746538
+            },
+            "mantel_haenszel": {
+              "source_odds_ratio": 1.0419234186550328,
+              "high_flow_risk": 0.269920987830071,
+              "brier": 0.20433106091112077
+            },
+            "equal_risk": {
+              "source_odds_ratio": 1.0,
+              "high_flow_risk": 0.2619047619047619,
+              "brier": 0.20464852607709752
+            },
+            "primary": {
+              "source_odds_ratio": 0.9490755775081637,
+              "high_flow_risk": 0.251927457516966,
+              "brier": 0.2052231824126964
+            },
+            "challenger": {
+              "source_odds_ratio": 0.9464166251500636,
+              "high_flow_risk": 0.25139909060591115,
+              "brier": 0.20525916526838706
+            }
+          },
+          "3000": {
+            "inverse_variance": {
+              "source_odds_ratio": 1.04705323784899,
+              "high_flow_risk": 0.27088992588311156,
+              "brier": 0.20430139429746538
+            },
+            "mantel_haenszel": {
+              "source_odds_ratio": 1.0419234186550328,
+              "high_flow_risk": 0.269920987830071,
+              "brier": 0.20433106091112077
+            },
+            "equal_risk": {
+              "source_odds_ratio": 1.0,
+              "high_flow_risk": 0.2619047619047619,
+              "brier": 0.20464852607709752
+            },
+            "primary": {
+              "source_odds_ratio": 0.8786480054857964,
+              "high_flow_risk": 0.2376760758259876,
+              "brier": 0.2063893022623334
+            },
+            "challenger": {
+              "source_odds_ratio": 0.9014028936522067,
+              "high_flow_risk": 0.24233965979706096,
+              "brier": 0.20596299082652042
+            }
+          }
+        }
+      }
+    },
+    "weighted_brier": {
+      "750": {
+        "inverse_variance": 0.2216683087068568,
+        "mantel_haenszel": 0.22182266858619212,
+        "equal_risk": 0.21922807593528273,
+        "primary": 0.21922835163234305,
+        "challenger": 0.21922806945929427
+      },
+      "1500": {
+        "inverse_variance": 0.2216683087068568,
+        "mantel_haenszel": 0.22182266858619212,
+        "equal_risk": 0.21922807593528273,
+        "primary": 0.2192648224037747,
+        "challenger": 0.2192472488425906
+      },
+      "3000": {
+        "inverse_variance": 0.2216683087068568,
+        "mantel_haenszel": 0.22182266858619212,
+        "equal_risk": 0.21922807593528273,
+        "primary": 0.21987253283835478,
+        "challenger": 0.21949720396536573
+      }
+    },
+    "copd_gain_over_best": -0.0020879079648680188,
+    "overall_gain_over_best": -0.0006444569030720493,
+    "advance": false
+  }
+}
