@@ -1,5 +1,7 @@
 # Which COPD add-ons would a two-place research shortlist miss?
 
+[How many people on a triple inhaler avoided both an exacerbation and pneumonia?](joint_outcomes/README.md)
+
 [When do local COPD outcomes improve a treatment forecast?](local_outcomes/README.md)
 
 [Which COPD treatment effects carried into another trial?](treatment_forecasts/README.md)
