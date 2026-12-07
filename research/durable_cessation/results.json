@@ -1,0 +1,216 @@
+{
+  "learning_curve": {
+    "primary": {
+      "750": [
+        0.8526611328125,
+        0.077392578125
+      ],
+      "1500": [
+        0.8526611328125,
+        0.077392578125
+      ],
+      "3000": [
+        0.8526611328125,
+        0.077392578125
+      ]
+    },
+    "challenger": {
+      "750": [
+        0.845947265625,
+        0.0687255859375
+      ],
+      "1500": [
+        0.845947265625,
+        0.0687255859375
+      ],
+      "3000": [
+        0.845947265625,
+        0.0687255859375
+      ]
+    }
+  },
+  "arms": {
+    "standard": [
+      [
+        15,
+        10
+      ],
+      [
+        8,
+        164
+      ]
+    ],
+    "extended": [
+      [
+        12,
+        7
+      ],
+      [
+        12,
+        166
+      ]
+    ]
+  },
+  "observed_by_early_status": [
+    {
+      "later_quit": 27,
+      "n": 44,
+      "wilson_95": [
+        0.4662357539237828,
+        0.7427879724947443
+      ]
+    },
+    {
+      "later_quit": 20,
+      "n": 350,
+      "wilson_95": [
+        0.03729236639934701,
+        0.0866090525208999
+      ]
+    }
+  ],
+  "month12_quitters_without_month6_verification": 0.425531914893617,
+  "methods": {
+    "primary": {
+      "conditional": [
+        0.8526611328125,
+        0.077392578125
+      ],
+      "pooled_brier": 0.08108204043456141,
+      "arm_brier": {
+        "standard": 0.07811103080432427,
+        "extended": 0.08405305006479855
+      },
+      "arm_quit_fraction": {
+        "standard": 0.17577691247620558,
+        "extended": 0.15216467223191624
+      }
+    },
+    "challenger": {
+      "conditional": [
+        0.845947265625,
+        0.0687255859375
+      ],
+      "pooled_brier": 0.08048356479497125,
+      "arm_brier": {
+        "standard": 0.07728443412006204,
+        "extended": 0.08368269546988047
+      },
+      "arm_quit_fraction": {
+        "standard": 0.16735777879124367,
+        "extended": 0.14368605250634517
+      }
+    },
+    "raw": {
+      "conditional": [
+        0.8011904761904762,
+        0.07755406413124534
+      ],
+      "pooled_brier": 0.07863590128095509,
+      "arm_brier": {
+        "standard": 0.07515528943719213,
+        "extended": 0.08211651312471803
+      },
+      "arm_quit_fraction": {
+        "standard": 0.16938609611845737,
+        "extended": 0.14734640844152647
+      }
+    },
+    "pooled": {
+      "conditional": [
+        0.2501419647927314,
+        0.2501419647927314
+      ],
+      "pooled_brier": 0.12218180282824431,
+      "arm_brier": {
+        "standard": 0.12091348792871504,
+        "extended": 0.1234501177277736
+      },
+      "arm_quit_fraction": {
+        "standard": 0.2501419647927314,
+        "extended": 0.2501419647927314
+      }
+    },
+    "persist": {
+      "conditional": [
+        1.0,
+        0.0
+      ],
+      "pooled_brier": 0.09390862944162437,
+      "arm_brier": {
+        "standard": 0.09137055837563451,
+        "extended": 0.09644670050761421
+      },
+      "arm_quit_fraction": {
+        "standard": 0.12690355329949238,
+        "extended": 0.09644670050761421
+      }
+    },
+    "half_year": {
+      "conditional": [
+        0.8925741944476544,
+        0.04190597941947385
+      ],
+      "pooled_brier": 0.08323273016767836,
+      "arm_brier": {
+        "standard": 0.08005861381632431,
+        "extended": 0.08640684651903241
+      },
+      "arm_quit_fraction": {
+        "standard": 0.14985879858548662,
+        "extended": 0.12395012198564354
+      }
+    }
+  },
+  "primary_minus_raw_95_conditional": [
+    0.0008752260380879309,
+    0.00401787199504475
+  ],
+  "advances": false,
+  "later_same_path": [
+    {
+      "from_year": 2,
+      "verified_fraction": [
+        0.8900445765230312,
+        0.06509635974304069
+      ],
+      "outside_branches": [
+        20,
+        124
+      ]
+    },
+    {
+      "from_year": 3,
+      "verified_fraction": [
+        0.9031719532554258,
+        0.06508013598834386
+      ],
+      "outside_branches": [
+        21,
+        107
+      ]
+    },
+    {
+      "from_year": 4,
+      "verified_fraction": [
+        0.9371534195933456,
+        0.06820682068206821
+      ],
+      "outside_branches": [
+        11,
+        42
+      ]
+    }
+  ],
+  "other_lhs_arm": {
+    "primary": 0.34718603515624996,
+    "raw": 0.3293795355278577,
+    "observed_year2": 0.33899999999999997
+  },
+  "fev1_quit_minus_smoking_ml": {
+    "scanlon_year1": 96,
+    "tashkin_week12": 83.9,
+    "tashkin_week24": 77.5,
+    "tashkin_week52": 36.699999999999996
+  }
+}
