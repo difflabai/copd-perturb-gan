@@ -70,6 +70,8 @@ Positive A549 RNA cosine against both human disease contrasts. Retrospective sen
 
 ## Next experiment
 
+In UK primary care, offering a point-of-care CRP test during a COPD flare reduced first-visit antibiotic prescribing from 69.7% to 47.7%. Two-week COPD health status met the trial’s noninferiority criterion. A risk ratio from the Dutch inpatient trial predicted 47.8%, while both ParticleGAN settings predicted 69.7%. The estimate for 30-day treatment failure in hospital remained imprecise. [Randomized trials, forecasts and rescue treatment](https://github.com/difflabai/copd-perturb-gan/tree/1e2e706c6dac8dfc3484d3743b989383fb4bdd2b/research/crp_antibiotics)
+
 First check response and active exposure in human COPD-derived epithelium. Iloprost and misoprostol supply literature-based comparators from post-smoke mouse epithelial cultures. For iloprost, include oxygenation and bronchospasm risk in the translational assessment. For daptomycin, establish activity in the alveolar environment before allocating a functional slot. Freeze model and evidence-based lists at equal budget, and evaluate on independent donors with a documented pretreatment deficit. Require recovery of epithelial function relative to vehicle, with viable cells and adequate free exposure. Test lung function, symptoms and activity in people before making a patient-benefit claim. [Mouse organoid study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8942365/) · [Iloprost trial](https://pubmed.ncbi.nlm.nih.gov/23300624/) · [Daptomycin and surfactant](https://pubmed.ncbi.nlm.nih.gov/15898002/)
 
 ## Evidence and reproduction
