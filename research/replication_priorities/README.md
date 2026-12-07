@@ -1,5 +1,7 @@
 # Which COPD add-ons would a two-place research shortlist miss?
 
+[Does the eosinophil signal persist when inhaled steroids are withdrawn?](marker_replication/README.md)
+
 [Does blood eosinophil count distinguish the benefits and harms of adding an inhaled steroid?](pretreatment/README.md)
 
 [How does adding an inhaled corticosteroid change pneumonia and exacerbation risk?](regimen_decisions/README.md)
