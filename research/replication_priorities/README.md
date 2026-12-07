@@ -1,5 +1,7 @@
 # Which COPD add-ons would a two-place research shortlist miss?
 
+[Does blood eosinophil count distinguish the benefits and harms of adding an inhaled steroid?](pretreatment/README.md)
+
 [How does adding an inhaled corticosteroid change pneumonia and exacerbation risk?](regimen_decisions/README.md)
 
 [How well did BOREAS predict the people who had a severe attack in NOTUS?](clinical_events/README.md)
