@@ -1,0 +1,1929 @@
+{
+  "ahrf_or_death": {
+    "counts": [
+      12,
+      17
+    ],
+    "niv_minus_control": -0.2010582010582011,
+    "interval_95": [
+      -0.4263728364610465,
+      0.05924015742195543
+    ]
+  },
+  "death_counts_at_90_from_curves": [
+    1,
+    2
+  ],
+  "probabilities": {
+    "source_arm": [
+      0.297029702970297,
+      0.29
+    ],
+    "source_pooled": [
+      0.2935323383084577,
+      0.2935323383084577
+    ],
+    "primary": [
+      0.313232421875,
+      0.313232421875
+    ],
+    "challenger": [
+      0.313232421875,
+      0.313232421875
+    ]
+  },
+  "time": {
+    "ahrf_or_death": {
+      "arm_mean_days": [
+        254.61785714285716,
+        184.3033333333333
+      ],
+      "difference_days": 70.31452380952385,
+      "sampling_interval_95": [
+        -11.61894179276824,
+        152.24798941181592
+      ],
+      "one_day_reading_sensitivity": [
+        69.25632275132278,
+        71.37272486772491
+      ]
+    },
+    "death": {
+      "arm_mean_days": [
+        312.6907142857143,
+        326.4222222222223
+      ],
+      "difference_days": -13.731507936507967,
+      "sampling_interval_95": [
+        -65.59590484943654,
+        38.1328889764206
+      ],
+      "one_day_reading_sensitivity": [
+        -14.239444444444475,
+        -13.223571428571459
+      ]
+    }
+  },
+  "history_and_rescue_quartile_check": {
+    "0.0": {
+      "max_prior_at_least_two": [
+        7,
+        7
+      ],
+      "max_control_followup_at_least_two": 6
+    },
+    "0.5": {
+      "max_prior_at_least_two": [
+        7,
+        7
+      ],
+      "max_control_followup_at_least_two": 7
+    }
+  },
+  "mortality_table": {
+    "mortality": {
+      "counts": [
+        9,
+        5
+      ],
+      "niv_minus_control": 0.13624338624338628,
+      "interval_95": [
+        -0.09450137007384127,
+        0.34832774845262404
+      ]
+    },
+    "alive_after_ahrf": {
+      "counts": [
+        3,
+        12
+      ],
+      "niv_minus_control": -0.33730158730158727,
+      "interval_95": [
+        -0.5327048194312395,
+        -0.10153603780605447
+      ]
+    },
+    "alive_without_ahrf": {
+      "counts": [
+        16,
+        10
+      ],
+      "niv_minus_control": 0.20105820105820105,
+      "interval_95": [
+        -0.059240157421955486,
+        0.4263728364610463
+      ]
+    },
+    "mortality_brier": {
+      "source_arm": 0.1908092980189108,
+      "source_pooled": 0.19127204322125244,
+      "primary": 0.19319622625004162,
+      "challenger": 0.19319622625004162
+    },
+    "bounds": {
+      "no_quartiles": {
+        "any_ahrf_counts": [
+          [
+            3,
+            12
+          ],
+          [
+            13,
+            17
+          ]
+        ],
+        "fewer_with_any_ahrf": [
+          0.05291005291005291,
+          0.5224867724867726
+        ],
+        "respiratory_readmission_or_death_counts": [
+          [
+            12,
+            28
+          ],
+          [
+            17,
+            27
+          ]
+        ],
+        "broad_source_arm_brier": [
+          0.12598545454545454,
+          0.26416727272727275
+        ],
+        "broad_source_pooled_brier": [
+          0.12600733892725421,
+          0.26312176678795074
+        ],
+        "broad_paired_brier_difference": [
+          -0.0018491118806689688,
+          0.0028727334381912772
+        ],
+        "interaction_examples": [
+          {
+            "interaction": -1.9230769230769231,
+            "niv": {
+              "with_history": [
+                9,
+                0,
+                3,
+                1
+              ],
+              "without_history": [
+                0,
+                0,
+                0,
+                15
+              ]
+            },
+            "control": {
+              "with_history": [
+                0,
+                0,
+                0,
+                10
+              ],
+              "without_history": [
+                5,
+                0,
+                12,
+                0
+              ]
+            }
+          },
+          {
+            "interaction": 1.6235294117647059,
+            "niv": {
+              "with_history": [
+                0,
+                0,
+                0,
+                13
+              ],
+              "without_history": [
+                9,
+                0,
+                3,
+                3
+              ]
+            },
+            "control": {
+              "with_history": [
+                1,
+                0,
+                9,
+                0
+              ],
+              "without_history": [
+                0,
+                4,
+                3,
+                10
+              ]
+            }
+          }
+        ]
+      },
+      "no_quartiles_or_rescue": {
+        "any_ahrf_counts": [
+          [
+            3,
+            12
+          ],
+          [
+            12,
+            17
+          ]
+        ],
+        "fewer_with_any_ahrf": [
+          0.015873015873015872,
+          0.5224867724867726
+        ],
+        "respiratory_readmission_or_death_counts": [
+          [
+            12,
+            28
+          ],
+          [
+            17,
+            27
+          ]
+        ],
+        "broad_source_arm_brier": [
+          0.12598545454545454,
+          0.26416727272727275
+        ],
+        "broad_source_pooled_brier": [
+          0.12600733892725421,
+          0.26312176678795074
+        ],
+        "broad_paired_brier_difference": [
+          -0.0018491118806689688,
+          0.0028727334381912772
+        ],
+        "interaction_examples": [
+          {
+            "interaction": -1.9230769230769231,
+            "niv": {
+              "with_history": [
+                9,
+                0,
+                3,
+                1
+              ],
+              "without_history": [
+                0,
+                0,
+                0,
+                15
+              ]
+            },
+            "control": {
+              "with_history": [
+                0,
+                0,
+                0,
+                10
+              ],
+              "without_history": [
+                5,
+                0,
+                12,
+                0
+              ]
+            }
+          },
+          {
+            "interaction": 1.6823529411764706,
+            "niv": {
+              "with_history": [
+                0,
+                0,
+                0,
+                13
+              ],
+              "without_history": [
+                9,
+                0,
+                3,
+                3
+              ]
+            },
+            "control": {
+              "with_history": [
+                0,
+                0,
+                10,
+                0
+              ],
+              "without_history": [
+                0,
+                5,
+                2,
+                10
+              ]
+            }
+          }
+        ]
+      },
+      "inverted_cdf_tolerance_0.0": {
+        "any_ahrf_counts": [
+          [
+            8,
+            12
+          ],
+          [
+            14,
+            17
+          ]
+        ],
+        "fewer_with_any_ahrf": [
+          0.08994708994708994,
+          0.34391534391534395
+        ],
+        "respiratory_readmission_or_death_counts": [
+          [
+            15,
+            25
+          ],
+          [
+            17,
+            23
+          ]
+        ],
+        "broad_source_arm_brier": [
+          0.1627127272727273,
+          0.2478036363636364
+        ],
+        "broad_source_pooled_brier": [
+          0.16292276181282636,
+          0.24730087126556272
+        ],
+        "broad_paired_brier_difference": [
+          -0.001306371039420634,
+          0.0015991015973952638
+        ],
+        "interaction_examples": [
+          {
+            "interaction": -1.9230769230769231,
+            "niv": {
+              "with_history": [
+                9,
+                0,
+                3,
+                1
+              ],
+              "without_history": [
+                0,
+                0,
+                0,
+                15
+              ]
+            },
+            "control": {
+              "with_history": [
+                0,
+                0,
+                0,
+                10
+              ],
+              "without_history": [
+                5,
+                0,
+                12,
+                0
+              ]
+            }
+          },
+          {
+            "interaction": 1.5647058823529412,
+            "niv": {
+              "with_history": [
+                0,
+                0,
+                0,
+                13
+              ],
+              "without_history": [
+                9,
+                0,
+                3,
+                3
+              ]
+            },
+            "control": {
+              "with_history": [
+                2,
+                0,
+                8,
+                0
+              ],
+              "without_history": [
+                0,
+                3,
+                4,
+                10
+              ]
+            }
+          }
+        ]
+      },
+      "inverted_cdf_tolerance_0.5": {
+        "any_ahrf_counts": [
+          [
+            8,
+            12
+          ],
+          [
+            14,
+            17
+          ]
+        ],
+        "fewer_with_any_ahrf": [
+          0.08994708994708994,
+          0.34391534391534395
+        ],
+        "respiratory_readmission_or_death_counts": [
+          [
+            15,
+            25
+          ],
+          [
+            17,
+            23
+          ]
+        ],
+        "broad_source_arm_brier": [
+          0.1627127272727273,
+          0.2478036363636364
+        ],
+        "broad_source_pooled_brier": [
+          0.16292276181282636,
+          0.24730087126556272
+        ],
+        "broad_paired_brier_difference": [
+          -0.001306371039420634,
+          0.0015991015973952638
+        ],
+        "interaction_examples": [
+          {
+            "interaction": -1.9230769230769231,
+            "niv": {
+              "with_history": [
+                9,
+                0,
+                3,
+                1
+              ],
+              "without_history": [
+                0,
+                0,
+                0,
+                15
+              ]
+            },
+            "control": {
+              "with_history": [
+                0,
+                0,
+                0,
+                10
+              ],
+              "without_history": [
+                5,
+                0,
+                12,
+                0
+              ]
+            }
+          },
+          {
+            "interaction": 1.5647058823529412,
+            "niv": {
+              "with_history": [
+                0,
+                0,
+                0,
+                13
+              ],
+              "without_history": [
+                9,
+                0,
+                3,
+                3
+              ]
+            },
+            "control": {
+              "with_history": [
+                2,
+                0,
+                8,
+                0
+              ],
+              "without_history": [
+                0,
+                3,
+                4,
+                10
+              ]
+            }
+          }
+        ]
+      },
+      "averaged_inverted_cdf_tolerance_0.0": {
+        "any_ahrf_counts": [
+          [
+            7,
+            12
+          ],
+          [
+            14,
+            17
+          ]
+        ],
+        "fewer_with_any_ahrf": [
+          0.08994708994708994,
+          0.37962962962962965
+        ],
+        "respiratory_readmission_or_death_counts": [
+          [
+            15,
+            25
+          ],
+          [
+            17,
+            23
+          ]
+        ],
+        "broad_source_arm_brier": [
+          0.1627127272727273,
+          0.2478036363636364
+        ],
+        "broad_source_pooled_brier": [
+          0.16292276181282636,
+          0.24730087126556272
+        ],
+        "broad_paired_brier_difference": [
+          -0.001306371039420634,
+          0.0015991015973952638
+        ],
+        "interaction_examples": [
+          {
+            "interaction": -1.9230769230769231,
+            "niv": {
+              "with_history": [
+                9,
+                0,
+                3,
+                1
+              ],
+              "without_history": [
+                0,
+                0,
+                0,
+                15
+              ]
+            },
+            "control": {
+              "with_history": [
+                0,
+                0,
+                0,
+                10
+              ],
+              "without_history": [
+                5,
+                0,
+                12,
+                0
+              ]
+            }
+          },
+          {
+            "interaction": 1.5647058823529412,
+            "niv": {
+              "with_history": [
+                0,
+                0,
+                0,
+                13
+              ],
+              "without_history": [
+                9,
+                0,
+                3,
+                3
+              ]
+            },
+            "control": {
+              "with_history": [
+                2,
+                0,
+                8,
+                0
+              ],
+              "without_history": [
+                0,
+                3,
+                4,
+                10
+              ]
+            }
+          }
+        ]
+      },
+      "averaged_inverted_cdf_tolerance_0.5": {
+        "any_ahrf_counts": [
+          [
+            7,
+            12
+          ],
+          [
+            14,
+            17
+          ]
+        ],
+        "fewer_with_any_ahrf": [
+          0.08994708994708994,
+          0.37962962962962965
+        ],
+        "respiratory_readmission_or_death_counts": [
+          [
+            14,
+            26
+          ],
+          [
+            17,
+            23
+          ]
+        ],
+        "broad_source_arm_brier": [
+          0.15725818181818182,
+          0.2532581818181818
+        ],
+        "broad_source_pooled_brier": [
+          0.15764912997203034,
+          0.25257450310635876
+        ],
+        "broad_paired_brier_difference": [
+          -0.001487284653170079,
+          0.001780015211144681
+        ],
+        "interaction_examples": [
+          {
+            "interaction": -1.9230769230769231,
+            "niv": {
+              "with_history": [
+                9,
+                0,
+                3,
+                1
+              ],
+              "without_history": [
+                0,
+                0,
+                0,
+                15
+              ]
+            },
+            "control": {
+              "with_history": [
+                0,
+                0,
+                0,
+                10
+              ],
+              "without_history": [
+                5,
+                0,
+                12,
+                0
+              ]
+            }
+          },
+          {
+            "interaction": 1.5647058823529412,
+            "niv": {
+              "with_history": [
+                0,
+                0,
+                0,
+                13
+              ],
+              "without_history": [
+                9,
+                0,
+                3,
+                3
+              ]
+            },
+            "control": {
+              "with_history": [
+                2,
+                0,
+                8,
+                0
+              ],
+              "without_history": [
+                0,
+                3,
+                4,
+                10
+              ]
+            }
+          }
+        ]
+      },
+      "linear_tolerance_0.0": {
+        "any_ahrf_counts": [
+          [
+            7,
+            12
+          ],
+          [
+            14,
+            17
+          ]
+        ],
+        "fewer_with_any_ahrf": [
+          0.08994708994708994,
+          0.37962962962962965
+        ],
+        "respiratory_readmission_or_death_counts": [
+          [
+            15,
+            25
+          ],
+          [
+            17,
+            22
+          ]
+        ],
+        "broad_source_arm_brier": [
+          0.1678036363636364,
+          0.2478036363636364
+        ],
+        "broad_source_pooled_brier": [
+          0.16819639365362238,
+          0.24730087126556272
+        ],
+        "broad_paired_brier_difference": [
+          -0.001306371039420634,
+          0.0014163788475083094
+        ],
+        "interaction_examples": [
+          {
+            "interaction": -1.9230769230769231,
+            "niv": {
+              "with_history": [
+                9,
+                0,
+                3,
+                1
+              ],
+              "without_history": [
+                0,
+                0,
+                0,
+                15
+              ]
+            },
+            "control": {
+              "with_history": [
+                0,
+                0,
+                0,
+                10
+              ],
+              "without_history": [
+                5,
+                0,
+                12,
+                0
+              ]
+            }
+          },
+          {
+            "interaction": 1.5647058823529412,
+            "niv": {
+              "with_history": [
+                0,
+                0,
+                0,
+                13
+              ],
+              "without_history": [
+                9,
+                0,
+                3,
+                3
+              ]
+            },
+            "control": {
+              "with_history": [
+                2,
+                0,
+                8,
+                0
+              ],
+              "without_history": [
+                0,
+                3,
+                4,
+                10
+              ]
+            }
+          }
+        ]
+      },
+      "linear_tolerance_0.5": {
+        "any_ahrf_counts": [
+          [
+            7,
+            12
+          ],
+          [
+            14,
+            17
+          ]
+        ],
+        "fewer_with_any_ahrf": [
+          0.08994708994708994,
+          0.37962962962962965
+        ],
+        "respiratory_readmission_or_death_counts": [
+          [
+            14,
+            25
+          ],
+          [
+            17,
+            23
+          ]
+        ],
+        "broad_source_arm_brier": [
+          0.1627127272727273,
+          0.2532581818181818
+        ],
+        "broad_source_pooled_brier": [
+          0.16292276181282636,
+          0.25257450310635876
+        ],
+        "broad_paired_brier_difference": [
+          -0.001306371039420634,
+          0.001780015211144681
+        ],
+        "interaction_examples": [
+          {
+            "interaction": -1.9230769230769231,
+            "niv": {
+              "with_history": [
+                9,
+                0,
+                3,
+                1
+              ],
+              "without_history": [
+                0,
+                0,
+                0,
+                15
+              ]
+            },
+            "control": {
+              "with_history": [
+                0,
+                0,
+                0,
+                10
+              ],
+              "without_history": [
+                5,
+                0,
+                12,
+                0
+              ]
+            }
+          },
+          {
+            "interaction": 1.5647058823529412,
+            "niv": {
+              "with_history": [
+                0,
+                0,
+                0,
+                13
+              ],
+              "without_history": [
+                9,
+                0,
+                3,
+                3
+              ]
+            },
+            "control": {
+              "with_history": [
+                2,
+                0,
+                8,
+                0
+              ],
+              "without_history": [
+                0,
+                3,
+                4,
+                10
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "intermittent_eligibility_sensitivity": [
+      {
+        "interaction": -1.5384615384615383,
+        "niv": {
+          "with_history": [
+            4,
+            0,
+            3,
+            6
+          ],
+          "without_history": [
+            0,
+            5,
+            0,
+            10
+          ]
+        },
+        "control": {
+          "with_history": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "without_history": [
+            5,
+            0,
+            12,
+            0
+          ]
+        }
+      },
+      {
+        "interaction": 1.5647058823529412,
+        "niv": {
+          "with_history": [
+            0,
+            0,
+            0,
+            13
+          ],
+          "without_history": [
+            9,
+            0,
+            3,
+            3
+          ]
+        },
+        "control": {
+          "with_history": [
+            2,
+            0,
+            8,
+            0
+          ],
+          "without_history": [
+            0,
+            3,
+            4,
+            10
+          ]
+        }
+      }
+    ]
+  },
+  "mortality_figure": {
+    "mortality": {
+      "counts": [
+        8,
+        6
+      ],
+      "niv_minus_control": 0.06349206349206349,
+      "interval_95": [
+        -0.16473794311958312,
+        0.2818286813591162
+      ]
+    },
+    "alive_after_ahrf": {
+      "counts": [
+        4,
+        11
+      ],
+      "niv_minus_control": -0.26455026455026454,
+      "interval_95": [
+        -0.46880189555543095,
+        -0.02806280491488672
+      ]
+    },
+    "alive_without_ahrf": {
+      "counts": [
+        16,
+        10
+      ],
+      "niv_minus_control": 0.20105820105820105,
+      "interval_95": [
+        -0.059240157421955486,
+        0.4263728364610463
+      ]
+    },
+    "mortality_brier": {
+      "source_arm": 0.19106492358146707,
+      "source_pooled": 0.1912720432212524,
+      "primary": 0.19319622625004162,
+      "challenger": 0.19319622625004162
+    },
+    "bounds": {
+      "no_quartiles": {
+        "any_ahrf_counts": [
+          [
+            4,
+            12
+          ],
+          [
+            13,
+            17
+          ]
+        ],
+        "fewer_with_any_ahrf": [
+          0.05291005291005291,
+          0.4867724867724868
+        ],
+        "respiratory_readmission_or_death_counts": [
+          [
+            12,
+            28
+          ],
+          [
+            17,
+            27
+          ]
+        ],
+        "broad_source_arm_brier": [
+          0.12598545454545454,
+          0.26416727272727275
+        ],
+        "broad_source_pooled_brier": [
+          0.12600733892725421,
+          0.26312176678795074
+        ],
+        "broad_paired_brier_difference": [
+          -0.0018491118806689688,
+          0.0028727334381912772
+        ],
+        "interaction_examples": [
+          {
+            "interaction": -1.9230769230769231,
+            "niv": {
+              "with_history": [
+                8,
+                0,
+                4,
+                1
+              ],
+              "without_history": [
+                0,
+                0,
+                0,
+                15
+              ]
+            },
+            "control": {
+              "with_history": [
+                0,
+                0,
+                0,
+                10
+              ],
+              "without_history": [
+                6,
+                0,
+                11,
+                0
+              ]
+            }
+          },
+          {
+            "interaction": 1.6235294117647059,
+            "niv": {
+              "with_history": [
+                0,
+                0,
+                0,
+                13
+              ],
+              "without_history": [
+                8,
+                0,
+                4,
+                3
+              ]
+            },
+            "control": {
+              "with_history": [
+                2,
+                0,
+                8,
+                0
+              ],
+              "without_history": [
+                0,
+                4,
+                3,
+                10
+              ]
+            }
+          }
+        ]
+      },
+      "no_quartiles_or_rescue": {
+        "any_ahrf_counts": [
+          [
+            4,
+            12
+          ],
+          [
+            11,
+            17
+          ]
+        ],
+        "fewer_with_any_ahrf": [
+          -0.021164021164021163,
+          0.4867724867724868
+        ],
+        "respiratory_readmission_or_death_counts": [
+          [
+            12,
+            28
+          ],
+          [
+            17,
+            27
+          ]
+        ],
+        "broad_source_arm_brier": [
+          0.12598545454545454,
+          0.26416727272727275
+        ],
+        "broad_source_pooled_brier": [
+          0.12600733892725421,
+          0.26312176678795074
+        ],
+        "broad_paired_brier_difference": [
+          -0.0018491118806689688,
+          0.0028727334381912772
+        ],
+        "interaction_examples": [
+          {
+            "interaction": -1.9230769230769231,
+            "niv": {
+              "with_history": [
+                8,
+                0,
+                4,
+                1
+              ],
+              "without_history": [
+                0,
+                0,
+                0,
+                15
+              ]
+            },
+            "control": {
+              "with_history": [
+                0,
+                0,
+                0,
+                10
+              ],
+              "without_history": [
+                6,
+                0,
+                11,
+                0
+              ]
+            }
+          },
+          {
+            "interaction": 1.7411764705882353,
+            "niv": {
+              "with_history": [
+                0,
+                0,
+                0,
+                13
+              ],
+              "without_history": [
+                8,
+                0,
+                4,
+                3
+              ]
+            },
+            "control": {
+              "with_history": [
+                0,
+                0,
+                10,
+                0
+              ],
+              "without_history": [
+                0,
+                6,
+                1,
+                10
+              ]
+            }
+          }
+        ]
+      },
+      "inverted_cdf_tolerance_0.0": {
+        "any_ahrf_counts": [
+          [
+            8,
+            12
+          ],
+          [
+            14,
+            17
+          ]
+        ],
+        "fewer_with_any_ahrf": [
+          0.08994708994708994,
+          0.34391534391534395
+        ],
+        "respiratory_readmission_or_death_counts": [
+          [
+            15,
+            25
+          ],
+          [
+            17,
+            23
+          ]
+        ],
+        "broad_source_arm_brier": [
+          0.1627127272727273,
+          0.2478036363636364
+        ],
+        "broad_source_pooled_brier": [
+          0.16292276181282636,
+          0.24730087126556272
+        ],
+        "broad_paired_brier_difference": [
+          -0.001306371039420634,
+          0.0015991015973952638
+        ],
+        "interaction_examples": [
+          {
+            "interaction": -1.9230769230769231,
+            "niv": {
+              "with_history": [
+                8,
+                0,
+                4,
+                1
+              ],
+              "without_history": [
+                0,
+                0,
+                0,
+                15
+              ]
+            },
+            "control": {
+              "with_history": [
+                0,
+                0,
+                0,
+                10
+              ],
+              "without_history": [
+                6,
+                0,
+                11,
+                0
+              ]
+            }
+          },
+          {
+            "interaction": 1.5647058823529412,
+            "niv": {
+              "with_history": [
+                0,
+                0,
+                0,
+                13
+              ],
+              "without_history": [
+                8,
+                0,
+                4,
+                3
+              ]
+            },
+            "control": {
+              "with_history": [
+                3,
+                0,
+                7,
+                0
+              ],
+              "without_history": [
+                0,
+                3,
+                4,
+                10
+              ]
+            }
+          }
+        ]
+      },
+      "inverted_cdf_tolerance_0.5": {
+        "any_ahrf_counts": [
+          [
+            8,
+            12
+          ],
+          [
+            14,
+            17
+          ]
+        ],
+        "fewer_with_any_ahrf": [
+          0.08994708994708994,
+          0.34391534391534395
+        ],
+        "respiratory_readmission_or_death_counts": [
+          [
+            15,
+            25
+          ],
+          [
+            17,
+            23
+          ]
+        ],
+        "broad_source_arm_brier": [
+          0.1627127272727273,
+          0.2478036363636364
+        ],
+        "broad_source_pooled_brier": [
+          0.16292276181282636,
+          0.24730087126556272
+        ],
+        "broad_paired_brier_difference": [
+          -0.001306371039420634,
+          0.0015991015973952638
+        ],
+        "interaction_examples": [
+          {
+            "interaction": -1.9230769230769231,
+            "niv": {
+              "with_history": [
+                8,
+                0,
+                4,
+                1
+              ],
+              "without_history": [
+                0,
+                0,
+                0,
+                15
+              ]
+            },
+            "control": {
+              "with_history": [
+                0,
+                0,
+                0,
+                10
+              ],
+              "without_history": [
+                6,
+                0,
+                11,
+                0
+              ]
+            }
+          },
+          {
+            "interaction": 1.5647058823529412,
+            "niv": {
+              "with_history": [
+                0,
+                0,
+                0,
+                13
+              ],
+              "without_history": [
+                8,
+                0,
+                4,
+                3
+              ]
+            },
+            "control": {
+              "with_history": [
+                3,
+                0,
+                7,
+                0
+              ],
+              "without_history": [
+                0,
+                3,
+                4,
+                10
+              ]
+            }
+          }
+        ]
+      },
+      "averaged_inverted_cdf_tolerance_0.0": {
+        "any_ahrf_counts": [
+          [
+            7,
+            12
+          ],
+          [
+            14,
+            17
+          ]
+        ],
+        "fewer_with_any_ahrf": [
+          0.08994708994708994,
+          0.37962962962962965
+        ],
+        "respiratory_readmission_or_death_counts": [
+          [
+            15,
+            25
+          ],
+          [
+            17,
+            23
+          ]
+        ],
+        "broad_source_arm_brier": [
+          0.1627127272727273,
+          0.2478036363636364
+        ],
+        "broad_source_pooled_brier": [
+          0.16292276181282636,
+          0.24730087126556272
+        ],
+        "broad_paired_brier_difference": [
+          -0.001306371039420634,
+          0.0015991015973952638
+        ],
+        "interaction_examples": [
+          {
+            "interaction": -1.9230769230769231,
+            "niv": {
+              "with_history": [
+                8,
+                0,
+                4,
+                1
+              ],
+              "without_history": [
+                0,
+                0,
+                0,
+                15
+              ]
+            },
+            "control": {
+              "with_history": [
+                0,
+                0,
+                0,
+                10
+              ],
+              "without_history": [
+                6,
+                0,
+                11,
+                0
+              ]
+            }
+          },
+          {
+            "interaction": 1.5647058823529412,
+            "niv": {
+              "with_history": [
+                0,
+                0,
+                0,
+                13
+              ],
+              "without_history": [
+                8,
+                0,
+                4,
+                3
+              ]
+            },
+            "control": {
+              "with_history": [
+                3,
+                0,
+                7,
+                0
+              ],
+              "without_history": [
+                0,
+                3,
+                4,
+                10
+              ]
+            }
+          }
+        ]
+      },
+      "averaged_inverted_cdf_tolerance_0.5": {
+        "any_ahrf_counts": [
+          [
+            7,
+            12
+          ],
+          [
+            14,
+            17
+          ]
+        ],
+        "fewer_with_any_ahrf": [
+          0.08994708994708994,
+          0.37962962962962965
+        ],
+        "respiratory_readmission_or_death_counts": [
+          [
+            14,
+            26
+          ],
+          [
+            17,
+            23
+          ]
+        ],
+        "broad_source_arm_brier": [
+          0.15725818181818182,
+          0.2532581818181818
+        ],
+        "broad_source_pooled_brier": [
+          0.15764912997203034,
+          0.25257450310635876
+        ],
+        "broad_paired_brier_difference": [
+          -0.001487284653170079,
+          0.001780015211144681
+        ],
+        "interaction_examples": [
+          {
+            "interaction": -1.9230769230769231,
+            "niv": {
+              "with_history": [
+                8,
+                0,
+                4,
+                1
+              ],
+              "without_history": [
+                0,
+                0,
+                0,
+                15
+              ]
+            },
+            "control": {
+              "with_history": [
+                0,
+                0,
+                0,
+                10
+              ],
+              "without_history": [
+                6,
+                0,
+                11,
+                0
+              ]
+            }
+          },
+          {
+            "interaction": 1.5647058823529412,
+            "niv": {
+              "with_history": [
+                0,
+                0,
+                0,
+                13
+              ],
+              "without_history": [
+                8,
+                0,
+                4,
+                3
+              ]
+            },
+            "control": {
+              "with_history": [
+                3,
+                0,
+                7,
+                0
+              ],
+              "without_history": [
+                0,
+                3,
+                4,
+                10
+              ]
+            }
+          }
+        ]
+      },
+      "linear_tolerance_0.0": {
+        "any_ahrf_counts": [
+          [
+            7,
+            12
+          ],
+          [
+            14,
+            17
+          ]
+        ],
+        "fewer_with_any_ahrf": [
+          0.08994708994708994,
+          0.37962962962962965
+        ],
+        "respiratory_readmission_or_death_counts": [
+          [
+            15,
+            25
+          ],
+          [
+            17,
+            22
+          ]
+        ],
+        "broad_source_arm_brier": [
+          0.1678036363636364,
+          0.2478036363636364
+        ],
+        "broad_source_pooled_brier": [
+          0.16819639365362238,
+          0.24730087126556272
+        ],
+        "broad_paired_brier_difference": [
+          -0.001306371039420634,
+          0.0014163788475083094
+        ],
+        "interaction_examples": [
+          {
+            "interaction": -1.9230769230769231,
+            "niv": {
+              "with_history": [
+                8,
+                0,
+                4,
+                1
+              ],
+              "without_history": [
+                0,
+                0,
+                0,
+                15
+              ]
+            },
+            "control": {
+              "with_history": [
+                0,
+                0,
+                0,
+                10
+              ],
+              "without_history": [
+                6,
+                0,
+                11,
+                0
+              ]
+            }
+          },
+          {
+            "interaction": 1.5647058823529412,
+            "niv": {
+              "with_history": [
+                0,
+                0,
+                0,
+                13
+              ],
+              "without_history": [
+                8,
+                0,
+                4,
+                3
+              ]
+            },
+            "control": {
+              "with_history": [
+                3,
+                0,
+                7,
+                0
+              ],
+              "without_history": [
+                0,
+                3,
+                4,
+                10
+              ]
+            }
+          }
+        ]
+      },
+      "linear_tolerance_0.5": {
+        "any_ahrf_counts": [
+          [
+            7,
+            12
+          ],
+          [
+            14,
+            17
+          ]
+        ],
+        "fewer_with_any_ahrf": [
+          0.08994708994708994,
+          0.37962962962962965
+        ],
+        "respiratory_readmission_or_death_counts": [
+          [
+            14,
+            25
+          ],
+          [
+            17,
+            23
+          ]
+        ],
+        "broad_source_arm_brier": [
+          0.1627127272727273,
+          0.2532581818181818
+        ],
+        "broad_source_pooled_brier": [
+          0.16292276181282636,
+          0.25257450310635876
+        ],
+        "broad_paired_brier_difference": [
+          -0.001306371039420634,
+          0.001780015211144681
+        ],
+        "interaction_examples": [
+          {
+            "interaction": -1.9230769230769231,
+            "niv": {
+              "with_history": [
+                8,
+                0,
+                4,
+                1
+              ],
+              "without_history": [
+                0,
+                0,
+                0,
+                15
+              ]
+            },
+            "control": {
+              "with_history": [
+                0,
+                0,
+                0,
+                10
+              ],
+              "without_history": [
+                6,
+                0,
+                11,
+                0
+              ]
+            }
+          },
+          {
+            "interaction": 1.5647058823529412,
+            "niv": {
+              "with_history": [
+                0,
+                0,
+                0,
+                13
+              ],
+              "without_history": [
+                8,
+                0,
+                4,
+                3
+              ]
+            },
+            "control": {
+              "with_history": [
+                3,
+                0,
+                7,
+                0
+              ],
+              "without_history": [
+                0,
+                3,
+                4,
+                10
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "intermittent_eligibility_sensitivity": [
+      {
+        "interaction": -1.5384615384615383,
+        "niv": {
+          "with_history": [
+            3,
+            0,
+            4,
+            6
+          ],
+          "without_history": [
+            0,
+            5,
+            0,
+            10
+          ]
+        },
+        "control": {
+          "with_history": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "without_history": [
+            6,
+            0,
+            11,
+            0
+          ]
+        }
+      },
+      {
+        "interaction": 1.5647058823529412,
+        "niv": {
+          "with_history": [
+            0,
+            0,
+            0,
+            13
+          ],
+          "without_history": [
+            8,
+            0,
+            4,
+            3
+          ]
+        },
+        "control": {
+          "with_history": [
+            3,
+            0,
+            7,
+            0
+          ],
+          "without_history": [
+            0,
+            3,
+            4,
+            10
+          ]
+        }
+      }
+    ]
+  }
+}
