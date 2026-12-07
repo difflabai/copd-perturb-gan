@@ -1,0 +1,116 @@
+{
+  "randomized": [
+    62,
+    58
+  ],
+  "analyzed": [
+    60,
+    58
+  ],
+  "hospital_home_delivered": 57,
+  "score_one": [
+    43,
+    31
+  ],
+  "deaths14": [
+    0,
+    0
+  ],
+  "deaths90": [
+    1,
+    1
+  ],
+  "readmitted90": [
+    22,
+    23
+  ],
+  "ed90": [
+    29,
+    26
+  ],
+  "acute_returns": [
+    2,
+    1
+  ],
+  "mean_sd_bed_days": {
+    "index": [
+      [
+        1.2,
+        2.1
+      ],
+      [
+        4.1,
+        4.6
+      ]
+    ],
+    "total": [
+      [
+        6.1,
+        9.7
+      ],
+      [
+        10.3,
+        15.8
+      ]
+    ]
+  },
+  "cat": {
+    "14": {
+      "responders": [
+        37,
+        33
+      ],
+      "assessed": [
+        60,
+        57
+      ]
+    },
+    "90": {
+      "responders": [
+        28,
+        20
+      ],
+      "assessed": [
+        54,
+        55
+      ]
+    }
+  },
+  "cost": {
+    "overall": [
+      3857.8,
+      4873.5
+    ],
+    "two_sided_bootstrap_ci": [
+      -2735.5,
+      644.8
+    ],
+    "bed": [
+      1540.8,
+      2775.2
+    ],
+    "home_visits_travel": [
+      383.9,
+      0.0
+    ],
+    "prespecified_upper": 312,
+    "margin": 150
+  },
+  "davies": {
+    "analyzed": [
+      100,
+      50
+    ],
+    "readmitted90": [
+      37,
+      17
+    ],
+    "deaths90": [
+      9,
+      4
+    ],
+    "screened": 583,
+    "eligible": 192,
+    "declined": 42
+  }
+}
