@@ -19,7 +19,7 @@ URL = "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1
 SHA256 = "6cfa2485cb6c7a27899a359a3c6c84178beac71c8adc77687cb7ca797493c615"
 
 
-def records(book):
+def participants(book):
     arm = None
     for row in book["Feuil1"].values:
         name = str(row[0])
@@ -30,19 +30,23 @@ def records(book):
         elif name == "SUBJECTS":
             header = row
         elif name.startswith("S") and name[1:].isdigit():
-            values = dict(zip(header, row, strict=True))
-            distance = values["6MWT post"] - values["6MWT pre"]
-            pressure = values["PImax post"] - values["PImax pre"]
-            yield (
-                name,
-                arm,
-                int(values["PImax pre"] < 60),
-                int(distance >= 30),
-                {
-                    "six minute walk change m": distance,
-                    "inspiratory pressure change cmH2O": pressure,
-                },
-            )
+            yield name, arm, dict(zip(header, row, strict=True))
+
+
+def records(book):
+    for name, arm, values in participants(book):
+        distance = values["6MWT post"] - values["6MWT pre"]
+        pressure = values["PImax post"] - values["PImax pre"]
+        yield (
+            name,
+            arm,
+            int(values["PImax pre"] < 60),
+            int(distance >= 30),
+            {
+                "six minute walk change m": distance,
+                "inspiratory pressure change cmH2O": pressure,
+            },
+        )
 
 
 def main():

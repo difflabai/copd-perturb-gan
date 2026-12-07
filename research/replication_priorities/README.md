@@ -1,5 +1,7 @@
 # Which COPD add-ons would a two-place research shortlist miss?
 
+[Did inspiratory training improve both walking and balance in the same people?](paired_rehabilitation/README.md)
+
 [How many people on a triple inhaler avoided both an exacerbation and pneumonia?](joint_outcomes/README.md)
 
 [When do local COPD outcomes improve a treatment forecast?](local_outcomes/README.md)
