@@ -18,6 +18,8 @@ In IMPACT, 51.7% on triple therapy and 49.6% on dual bronchodilation had neither
 
 At eight weeks, 6/17 participants on added inspiratory training and 0/18 on endurance training alone met both walking and balance thresholds. The signal weakened with a stricter balance threshold or a self-rated confidence outcome. [Paired rehabilitation outcomes](research/replication_priorities/paired_rehabilitation/README.md)
 
+For pulmonary hypertension associated with COPD, the PERFECT trial stopped early over safety concerns with inhaled treprostinil. Serious events occurred in 17/66 drug-exposed and 6/58 placebo-exposed participants. Mean walking distance fell by about five metres on both crossover treatments. ParticleGAN predicted a 15–27 m gain on drug. One listed responder fell outside the proposed subgroup, and one participant who died met all three cutoffs. [Randomized outcomes, forecasts and patient-selection tables](https://github.com/difflabai/copd-perturb-gan/blob/5b963e55cc75f65c197578c8567a0d86b63b819f/research/treprostinil_selection/README.md)
+
 ## Research approach
 
 Build a route-specific catalogue of marketed drugs, including prescription, OTC and peptide products. Predict their RNA responses in alveolar type II (AT2) cells from three emphysema donors. Rank against two human comparisons of COPD with smoking-exposed controls, using the weaker of the two scores. Cross-check the leaders against measured drug responses, donor-balanced baselines and functional literature. The 355-drug catalogue contained 43 peptide or peptide-derived drugs. Its 63 OTC entries came from a drug registry, which leaves the dietary supplement market unsurveyed. [Frozen screen](protocols/expanded.md) · [Ingredients and routes](data/expanded_compounds.csv)

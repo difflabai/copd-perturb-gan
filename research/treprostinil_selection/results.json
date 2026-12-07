@@ -1,0 +1,293 @@
+{
+  "deaths_meeting_all_three_thresholds": 1,
+  "deaths_with_dlco_at_most25": 4,
+  "external": {
+    "crossover_drug": {
+      "challenger": {
+        "absolute_mean_error_outer": [
+          19.339505090469814,
+          30.63400159171933
+        ],
+        "at_source_mix": 27.488664761618967,
+        "feasible_means_outer": [
+          14.869505090469813,
+          26.16400159171933
+        ],
+        "feasible_medians_outer": [
+          22.3177790623954,
+          29.96943058842979
+        ]
+      },
+      "group": {
+        "absolute_mean_error_outer": [
+          24.537105263157894,
+          30.244999999999997
+        ],
+        "at_source_mix": 26.444444444444443,
+        "feasible_means_outer": [
+          20.067105263157895,
+          25.775
+        ],
+        "feasible_medians_outer": [
+          19.0,
+          19.0
+        ]
+      },
+      "linear_mean": 25.60243063063064,
+      "pooled": {
+        "absolute_mean_error_outer": [
+          30.91444444444444,
+          30.914444444444445
+        ],
+        "at_source_mix": 26.444444444444443,
+        "feasible_means_outer": [
+          26.444444444444443,
+          26.444444444444446
+        ],
+        "feasible_medians_outer": [
+          19.0,
+          19.0
+        ]
+      },
+      "primary": {
+        "absolute_mean_error_outer": [
+          19.819598159917692,
+          31.540197791541406
+        ],
+        "at_source_mix": 28.444836019941718,
+        "feasible_means_outer": [
+          15.349598159917694,
+          27.070197791541407
+        ],
+        "feasible_medians_outer": [
+          21.858609523901613,
+          31.285750788083284
+        ]
+      },
+      "zero": {
+        "absolute_mean_error_outer": [
+          4.47,
+          4.47
+        ],
+        "at_source_mix": 0.0,
+        "feasible_means_outer": [
+          0.0,
+          0.0
+        ],
+        "feasible_medians_outer": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "parallel_drug": {
+      "challenger": {
+        "absolute_mean_error_outer": [
+          1.860012082020429,
+          1.860012082020429
+        ],
+        "at_source_mix": 27.488664761618967,
+        "feasible_means_outer": [
+          22.190012082020427,
+          22.190012082020427
+        ],
+        "feasible_medians_outer": [
+          26.161914861841186,
+          26.161914861841186
+        ]
+      },
+      "group": {
+        "absolute_mean_error_outer": [
+          3.4366666666666674,
+          3.4366666666666674
+        ],
+        "at_source_mix": 26.444444444444443,
+        "feasible_means_outer": [
+          23.766666666666666,
+          23.766666666666666
+        ],
+        "feasible_medians_outer": [
+          19.0,
+          19.0
+        ]
+      },
+      "linear_mean": 24.595363963963962,
+      "pooled": {
+        "absolute_mean_error_outer": [
+          6.114444444444445,
+          6.114444444444445
+        ],
+        "at_source_mix": 26.444444444444443,
+        "feasible_means_outer": [
+          26.444444444444443,
+          26.444444444444443
+        ],
+        "feasible_medians_outer": [
+          19.0,
+          19.0
+        ]
+      },
+      "primary": {
+        "absolute_mean_error_outer": [
+          2.6162831063404752,
+          2.6162831063404752
+        ],
+        "at_source_mix": 28.444836019941718,
+        "feasible_means_outer": [
+          22.946283106340474,
+          22.946283106340474
+        ],
+        "feasible_medians_outer": [
+          27.215140532658374,
+          27.215140532658374
+        ]
+      },
+      "zero": {
+        "absolute_mean_error_outer": [
+          20.33,
+          20.33
+        ],
+        "at_source_mix": 0.0,
+        "feasible_means_outer": [
+          0.0,
+          0.0
+        ],
+        "feasible_medians_outer": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "held_out_learning_curve": {
+    "challenger": {
+      "750": {
+        "brier30": 0.4171076930231518,
+        "mean_mae": 61.119369170662125
+      },
+      "1500": {
+        "brier30": 0.4028638021813499,
+        "mean_mae": 60.131722147701744
+      },
+      "3000": {
+        "brier30": 0.4490821477439668,
+        "mean_mae": 62.04765563844572
+      }
+    },
+    "primary": {
+      "750": {
+        "brier30": 0.41511278516716427,
+        "mean_mae": 61.678371453097355
+      },
+      "1500": {
+        "brier30": 0.4171664946609073,
+        "mean_mae": 60.401410562258015
+      },
+      "3000": {
+        "brier30": 0.4450037678082784,
+        "mean_mae": 62.32991454442549
+      }
+    }
+  },
+  "joint_rule_hits": 6,
+  "paired_risk_difference_bounds": {
+    "adverse_response": [
+      -0.20833333333333334,
+      0.375
+    ],
+    "any_sae": [
+      -0.125,
+      0.3541666666666667
+    ],
+    "functional_response": [
+      -0.08333333333333333,
+      0.125
+    ]
+  },
+  "pilot": {
+    "challenger": {
+      "brier30": 0.4490821477439668,
+      "mean_mae": 62.04765563844572,
+      "median_mae": 61.96123206434504
+    },
+    "group": {
+      "brier30": 0.3950617283950618,
+      "mean_mae": 62.64814814814815,
+      "median_mae": 58.94444444444444
+    },
+    "linear": {
+      "brier30": 0.3705870496346687,
+      "mean_mae": 58.06981375741017,
+      "median_mae": 59.298392103717056
+    },
+    "pooled": {
+      "brier30": 0.37367346938775514,
+      "mean_mae": 59.77248677248676,
+      "median_mae": 59.111111111111114
+    },
+    "primary": {
+      "brier30": 0.4450037678082784,
+      "mean_mae": 62.32991454442549,
+      "median_mae": 61.98296380604026
+    },
+    "zero": {
+      "brier30": 0.4444444444444444,
+      "mean_mae": 56.44444444444444,
+      "median_mae": 56.44444444444444
+    }
+  },
+  "rule_ppv_bounds_using_response_list_only": [
+    0.09230769230769231,
+    1.0
+  ],
+  "safety": {
+    "challenger_hard": {
+      "arm_errors": [
+        -0.03443122632575757,
+        0.11969625538793104
+      ],
+      "brier": 0.15249792991145963,
+      "drug_minus_placebo": 0.0
+    },
+    "challenger_soft": {
+      "arm_errors": [
+        -0.036019970473496477,
+        0.11860444238871047
+      ],
+      "brier": 0.15243580798228556,
+      "drug_minus_placebo": -0.0004969311485183425
+    },
+    "empirical": {
+      "arm_errors": [
+        -0.024446923219929362,
+        0.15422043579437278
+      ],
+      "brier": 0.15660835633086825,
+      "drug_minus_placebo": -0.024539877300613522
+    },
+    "pooled": {
+      "arm_errors": [
+        -0.012176984569622601,
+        0.141950497144066
+      ],
+      "brier": 0.15466940006483423,
+      "drug_minus_placebo": 0.0
+    },
+    "primary_hard": {
+      "arm_errors": [
+        -0.03443122632575757,
+        0.11969625538793104
+      ],
+      "brier": 0.15249792991145963,
+      "drug_minus_placebo": 0.0
+    },
+    "primary_soft": {
+      "arm_errors": [
+        -0.030815207239136333,
+        0.12224151540820082
+      ],
+      "brier": 0.15266038594381717,
+      "drug_minus_placebo": 0.0010707590663514566
+    }
+  }
+}
