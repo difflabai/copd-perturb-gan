@@ -10,3 +10,5 @@ This retrospective plan precedes extraction of the numerical PERFECT treatment a
 4. Report the randomized INCREASE walking and clinical worsening outcomes, its combined pulmonary fibrosis-emphysema subgroup and the current licensed population. Give the result that changes the decision in PH-COPD, including what the trials say about quality of life, functional class and treatment burden. Exclude cross-trial pooling of causal effects.
 
 [Open PH-COPD pilot](https://pmc.ncbi.nlm.nih.gov/articles/PMC5448530/) · [PERFECT](https://pubmed.ncbi.nlm.nih.gov/38811045/) · [Post hoc COPD study](https://pmc.ncbi.nlm.nih.gov/articles/PMC11446833/) · [INCREASE](https://doi.org/10.1056/NEJMoa2008470)
+
+The two pilot walks starting at the same reconstructed distance receive the same minimum baseline rank and fold. The preliminary full-data launch already under way used the same nine predictor/response pairs. Refit those four full-data models with the final fold identifiers to keep the stored training receipts aligned. This clarification used no PERFECT results.
