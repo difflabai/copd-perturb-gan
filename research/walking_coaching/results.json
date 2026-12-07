@@ -1,0 +1,267 @@
+{
+  "six_month_state": {
+    "improved": {
+      "people": 42,
+      "measured_at_twelve": 37,
+      "improved": 15,
+      "declines": 4,
+      "unknown_at_twelve": 5,
+      "decline_fraction_bounds": [
+        0.09523809523809523,
+        0.21428571428571427
+      ]
+    },
+    "stable": {
+      "people": 62,
+      "measured_at_twelve": 57,
+      "improved": 8,
+      "declines": 16,
+      "unknown_at_twelve": 5,
+      "decline_fraction_bounds": [
+        0.25806451612903225,
+        0.3387096774193548
+      ]
+    },
+    "decreased": {
+      "people": 29,
+      "measured_at_twelve": 27,
+      "improved": 0,
+      "declines": 16,
+      "unknown_at_twelve": 2,
+      "decline_fraction_bounds": [
+        0.5517241379310345,
+        0.6206896551724138
+      ]
+    },
+    "missing": {
+      "people": 16,
+      "measured_at_twelve": 7,
+      "improved": 3,
+      "declines": 3,
+      "unknown_at_twelve": 9,
+      "decline_fraction_bounds": [
+        0.1875,
+        0.75
+      ]
+    }
+  },
+  "held_arm": {
+    "full": {
+      "overall": {
+        "probabilities": [
+          0.30158730158730157,
+          0.30158730158730157,
+          0.30158730158730157
+        ],
+        "people": 58,
+        "declines": 17,
+        "squared_error_sum": 12.021415973796925,
+        "brier": 0.2072657926516711,
+        "flagged": 58,
+        "declines_flagged": 17,
+        "missing_flagged": 6,
+        "missing_unflagged": 0
+      },
+      "category": {
+        "probabilities": [
+          0.09523809523809523,
+          0.2692307692307692,
+          0.625
+        ],
+        "people": 58,
+        "declines": 17,
+        "squared_error_sum": 10.961934909565404,
+        "brier": 0.18899887775112764,
+        "flagged": 11,
+        "declines_flagged": 6,
+        "missing_flagged": 1,
+        "missing_unflagged": 5
+      },
+      "prior_decline": {
+        "probabilities": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "people": 58,
+        "declines": 17,
+        "squared_error_sum": 16.0,
+        "brier": 0.27586206896551724,
+        "flagged": 11,
+        "declines_flagged": 6,
+        "missing_flagged": 1,
+        "missing_unflagged": 5
+      },
+      "primary": {
+        "probabilities": [
+          0.2171630859375,
+          0.217529296875,
+          0.6348876953125
+        ],
+        "people": 58,
+        "declines": 17,
+        "squared_error_sum": 11.252519950270653,
+        "brier": 0.19400896465983883,
+        "flagged": 11,
+        "declines_flagged": 6,
+        "missing_flagged": 1,
+        "missing_unflagged": 5
+      },
+      "challenger": {
+        "probabilities": [
+          0.2169189453125,
+          0.216796875,
+          0.642822265625
+        ],
+        "people": 58,
+        "declines": 17,
+        "squared_error_sum": 11.27142709493637,
+        "brier": 0.19433494991269604,
+        "flagged": 11,
+        "declines_flagged": 6,
+        "missing_flagged": 1,
+        "missing_unflagged": 5
+      }
+    },
+    "light": {
+      "overall": {
+        "probabilities": [
+          0.29310344827586204,
+          0.29310344827586204,
+          0.29310344827586204
+        ],
+        "people": 63,
+        "declines": 19,
+        "squared_error_sum": 13.2743757431629,
+        "brier": 0.21070437687560156,
+        "flagged": 0,
+        "declines_flagged": 0,
+        "missing_flagged": 0,
+        "missing_unflagged": 6
+      },
+      "category": {
+        "probabilities": [
+          0.125,
+          0.2903225806451613,
+          0.5454545454545454
+        ],
+        "people": 63,
+        "declines": 19,
+        "squared_error_sum": 10.80631576203335,
+        "brier": 0.17152882161957697,
+        "flagged": 16,
+        "declines_flagged": 10,
+        "missing_flagged": 1,
+        "missing_unflagged": 5
+      },
+      "prior_decline": {
+        "probabilities": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "people": 63,
+        "declines": 19,
+        "squared_error_sum": 15.0,
+        "brier": 0.23809523809523808,
+        "flagged": 16,
+        "declines_flagged": 10,
+        "missing_flagged": 1,
+        "missing_unflagged": 5
+      },
+      "primary": {
+        "probabilities": [
+          0.25,
+          0.2506103515625,
+          0.48486328125
+        ],
+        "people": 63,
+        "declines": 19,
+        "squared_error_sum": 11.501112133264542,
+        "brier": 0.18255733544864353,
+        "flagged": 16,
+        "declines_flagged": 10,
+        "missing_flagged": 1,
+        "missing_unflagged": 5
+      },
+      "challenger": {
+        "probabilities": [
+          0.25830078125,
+          0.259033203125,
+          0.4471435546875
+        ],
+        "people": 63,
+        "declines": 19,
+        "squared_error_sum": 11.742117047309875,
+        "brier": 0.18638281027475992,
+        "flagged": 16,
+        "declines_flagged": 10,
+        "missing_flagged": 1,
+        "missing_unflagged": 5
+      }
+    }
+  },
+  "pooled": {
+    "overall": {
+      "people": 121,
+      "brier": 0.20905612989222996,
+      "flagged": 58,
+      "declines": 36,
+      "declines_flagged": 17,
+      "sensitivity": 0.4722222222222222,
+      "sensitivity_bounds_with_missing": [
+        0.40476190476190477,
+        0.5476190476190477
+      ]
+    },
+    "category": {
+      "people": 121,
+      "brier": 0.17990289811238638,
+      "flagged": 27,
+      "declines": 36,
+      "declines_flagged": 16,
+      "sensitivity": 0.4444444444444444,
+      "sensitivity_bounds_with_missing": [
+        0.34782608695652173,
+        0.47368421052631576
+      ]
+    },
+    "prior_decline": {
+      "people": 121,
+      "brier": 0.256198347107438,
+      "flagged": 27,
+      "declines": 36,
+      "declines_flagged": 16,
+      "sensitivity": 0.4444444444444444,
+      "sensitivity_bounds_with_missing": [
+        0.34782608695652173,
+        0.47368421052631576
+      ]
+    },
+    "primary": {
+      "people": 121,
+      "brier": 0.18804654614491897,
+      "flagged": 27,
+      "declines": 36,
+      "declines_flagged": 16,
+      "sensitivity": 0.4444444444444444,
+      "sensitivity_bounds_with_missing": [
+        0.34782608695652173,
+        0.47368421052631576
+      ]
+    },
+    "challenger": {
+      "people": 121,
+      "brier": 0.1901945796879855,
+      "flagged": 27,
+      "declines": 36,
+      "declines_flagged": 16,
+      "sensitivity": 0.4444444444444444,
+      "sensitivity_bounds_with_missing": [
+        0.34782608695652173,
+        0.47368421052631576
+      ]
+    }
+  },
+  "primary_advances": false
+}
