@@ -1,0 +1,240 @@
+{
+  "pilot_fev1_ml": {
+    "6 mo": {
+      "sham": 86.41,
+      "denervation": 127.6
+    },
+    "12 mo": {
+      "sham": 103.5,
+      "denervation": 74.32
+    }
+  },
+  "pivotal_fev1_l": {
+    "denervation": -0.01,
+    "sham": -0.05
+  },
+  "prior_fraction": 0.42,
+  "tdi": {
+    "denervation": [
+      63,
+      178
+    ],
+    "sham": [
+      42,
+      174
+    ]
+  },
+  "safety": {
+    "year": {
+      "All events": {
+        "denervation": [
+          74,
+          198
+        ],
+        "sham": [
+          65,
+          190
+        ]
+      },
+      "COPD exacerbation": {
+        "denervation": [
+          43,
+          198
+        ],
+        "sham": [
+          30,
+          190
+        ]
+      },
+      "Gastrointestinal disorders": {
+        "denervation": [
+          13,
+          198
+        ],
+        "sham": [
+          7,
+          190
+        ]
+      },
+      "All-cause mortality": {
+        "denervation": [
+          9,
+          198
+        ],
+        "sham": [
+          8,
+          190
+        ]
+      }
+    },
+    "early": {
+      "All events": {
+        "denervation": [
+          43,
+          198
+        ],
+        "sham": [
+          20,
+          190
+        ]
+      },
+      "COPD exacerbation": {
+        "denervation": [
+          23,
+          198
+        ],
+        "sham": [
+          7,
+          190
+        ]
+      },
+      "Gastrointestinal disorders": {
+        "denervation": [
+          10,
+          198
+        ],
+        "sham": [
+          2,
+          190
+        ]
+      },
+      "All-cause mortality": {
+        "denervation": [
+          1,
+          198
+        ],
+        "sham": [
+          1,
+          190
+        ]
+      }
+    }
+  },
+  "later_sae": {
+    "denervation": [
+      54,
+      197
+    ],
+    "sham": [
+      56,
+      189
+    ]
+  },
+  "registries": {
+    "airflow3": {
+      "nct": "NCT03639051",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "as_updated": "2024-11-14",
+      "results_posted": false,
+      "masking": "DOUBLE",
+      "enrollment": {
+        "count": 464,
+        "type": "ACTUAL"
+      },
+      "primary": [
+        {
+          "measure": "Moderate or severe COPD exacerbations",
+          "description": "A COPD exacerbation will be defined as a complex of respiratory events/symptoms (increase or new onset) of more than one of the following: cough, sputum, wheezing, dyspnea or chest tightness with at least one symptom lasting three days requiring treatment with antibiotics and/or systemic steroids (moderate exacerbation) and/or hospital admission (severe exacerbation).",
+          "timeFrame": "Randomization to 12 Months"
+        }
+      ],
+      "secondary": [
+        {
+          "measure": "Time to first severe COPD exacerbation",
+          "description": "Defined as a comparison between study arms of the survival distributions for events based on log-rank tests",
+          "timeFrame": "Randomization to 12 Months"
+        },
+        {
+          "measure": "Time to first severe COPD exacerbation (Subgroup)",
+          "description": "Defined as a comparison between study arms of the survival distributions for events based on log-rank tests, only for the subgroup of subjects who had a severe COPD exacerbation in the year prior to randomization.",
+          "timeFrame": "Randomization to 12 months"
+        },
+        {
+          "measure": "Change in St. George's Respiratory Questionnaire COPD Version (SGRQ-C) Total score",
+          "description": "Defined as a comparison between study arms of the mean change in FVC based on a linear model for change in SGRQ-C, adjusted for baseline SGRQ-C.\n\nThe SGRQ-C is a disease-specific HRQL questionnaire with a total and three component scores for: symptoms, activity and impacts; each score ranges from 0 (no impairment) to 100 (worst possible). A difference in four units in the SGRQ-C score is considered the minimum clinically important difference (MCID).",
+          "timeFrame": "Randomization to 12 months"
+        },
+        {
+          "measure": "Change in FVC",
+          "description": "Defined as a comparision between study arms of the mean change in FVC based on a linear model for change in FVC, adjusted for baseline FVC.",
+          "timeFrame": "Randomization to 12 Months"
+        },
+        {
+          "measure": "Change in FEV1",
+          "description": "Defined as a comparison between study arms of the mean change in FEV1 based on a linear model for change in FEV1, adjusted for baseline FEV1.",
+          "timeFrame": "Randomization to 12 months"
+        },
+        {
+          "measure": "Transition Dyspnea Index (TDI)",
+          "description": "Defined as a comparison between study arms of the TDI based on a linear model for change in TDI.",
+          "timeFrame": "Randomization to 12 months"
+        },
+        {
+          "measure": "Change in RV",
+          "description": "Defined as a comparison between study arms of the mean change in RV based on a linear model for change in RV, adjusted for baseline RV.",
+          "timeFrame": "Randomization to 12 months"
+        },
+        {
+          "measure": "Time to first respiratory-related hospitalization",
+          "description": "Defined as a comparison between study arms of the survival distributions for events based on log-rank tests.",
+          "timeFrame": "Randomization to 12 Months"
+        },
+        {
+          "measure": "Change in Short Form Health Survey (SF-36) total score",
+          "description": "Defined as a comparison between study arms of the mean change in SF-36 total score based on a linear model for change in SF-36 total score, adjusted for baseline SF-36 total score.\n\nSF-36 is composed of eight multi-item scales (Physical Functioning, Role-Physical, Bodily Pain, General Health, Vitality, Social Functioning, Role-Emotional, Mental Health), with scores for each of these scales (or dimensions) ranging from 0 to 100. Higher scores indicate higher HRQoL.",
+          "timeFrame": "Randomization to 12 Months"
+        },
+        {
+          "measure": "CAT responders",
+          "description": "Defined as a comparison between study arms of the proportion of subjects with a greater than or equal to 2 point decrease in CAT.\n\nThe CAT is a disease-specific HRQL with eight questions; each score ranges from 0 (no impairment) to 5 (worst possible). The CAT has a scoring range of 0-40. Higher scores denote a more severe impact of COPD on a patient's life. A difference in 2 units in the CAT score over 2 to 3 months suggests a clinically significant difference or change in health status.",
+          "timeFrame": "Randomization to 12 Months"
+        }
+      ]
+    },
+    "airflow4": {
+      "nct": "NCT07051707",
+      "status": "RECRUITING",
+      "as_updated": "2026-11-05",
+      "results_posted": false,
+      "masking": "NONE",
+      "enrollment": {
+        "count": 200,
+        "type": "ESTIMATED"
+      },
+      "primary": [
+        {
+          "measure": "The primary endpoint is improvement in FEV1 at 6 months.",
+          "description": "FEV1 will be measured through post bronchodilator (Post-BD) force expiratory volume in 1 second (FEV1) test. Change in FEV1 is defined by a comparison between study arms of the mean change in Post-BD FEV1 based on a linear model for change in Post-BD FEV1 from baseline to 6 months follow-up.",
+          "timeFrame": "6 months"
+        }
+      ],
+      "secondary": [
+        {
+          "measure": "Change in Post-BD FEV1",
+          "description": "A comparison between study arms of the mean change in Post-BD FEV1 based on a linear model for change in Post-BD FEV1, adjusted for baseline Post-BD FEV1",
+          "timeFrame": "12 months"
+        },
+        {
+          "measure": "Change in Post-BD RV",
+          "description": "A comparison between study arms of the mean change in Post-BD RV based on a linear model for change in Post-BD RV, adjusted for baseline Post-BD RV",
+          "timeFrame": "12 months"
+        },
+        {
+          "measure": "Transition Dyspnea Index (TDI)",
+          "description": "A comparison between study arms of the proportion of participants with a \u22651 point increase in TDI",
+          "timeFrame": "12 months"
+        },
+        {
+          "measure": "Change in SGRQ-C",
+          "description": "A comparison between study arms of proportion of participants with \u22654 point decrease in SGRQ-C total score from baseline",
+          "timeFrame": "12 months"
+        },
+        {
+          "measure": "Annualized rate of Moderate and Severe COPD Exacerbations",
+          "description": "A comparison between study arms of annualized rate of exacerbations based on log-rank tests",
+          "timeFrame": "91 days to 12 months."
+        }
+      ]
+    }
+  }
+}
