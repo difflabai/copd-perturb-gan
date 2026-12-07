@@ -70,6 +70,8 @@ Positive A549 RNA cosine against both human disease contrasts. Retrospective sen
 
 ## Next experiment
 
+After a COPD admission, a discharge coordinator in Slovenia and a coaching program in Minnesota each reduced six-month COPD readmissions. Transferring their average result to a Texas program predicted 14.5 fewer people per 100 readmitted, while the Texas comparison recorded 7.8 more. Its controls included a standard-care run-in. ParticleGAN predicted equal risk with and without the added program in every held-out study. [Program details, mortality and independent-study forecasts](research/discharge_support/README.md)
+
 First check response and active exposure in human COPD-derived epithelium. Iloprost and misoprostol supply literature-based comparators from post-smoke mouse epithelial cultures. For iloprost, include oxygenation and bronchospasm risk in the translational assessment. For daptomycin, establish activity in the alveolar environment before allocating a functional slot. Freeze model and evidence-based lists at equal budget, and evaluate on independent donors with a documented pretreatment deficit. Require recovery of epithelial function relative to vehicle, with viable cells and adequate free exposure. Test lung function, symptoms and activity in people before making a patient-benefit claim. [Mouse organoid study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8942365/) · [Iloprost trial](https://pubmed.ncbi.nlm.nih.gov/23300624/) · [Daptomycin and surfactant](https://pubmed.ncbi.nlm.nih.gov/15898002/)
 
 ## Evidence and reproduction

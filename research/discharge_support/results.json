@@ -1,0 +1,280 @@
+{
+  "conditions": [
+    "copd_control",
+    "copd_program",
+    "all_control",
+    "all_program"
+  ],
+  "held_studies": {
+    "golnik": {
+      "observed": [
+        0.3111111111111111,
+        0.1440677966101695,
+        0.4444444444444444,
+        0.3135593220338983
+      ],
+      "risk_difference": [
+        -0.16704331450094162,
+        -0.13088512241054612
+      ],
+      "forecast": {
+        "source_frequency": {
+          "risk": [
+            0.17742215568862274,
+            0.15501418439716314,
+            0.37113473053892215,
+            0.3741808510638298
+          ],
+          "mean_brier": 0.20670713805830274,
+          "mean_absolute_error": 0.06964164653623395,
+          "copd_risk_difference": -0.022407971291459605,
+          "absolute_copd_difference_error": 0.14463534320948201,
+          "copd_direction_matches": true
+        },
+        "common_risk": {
+          "risk": [
+            0.16621817004289294,
+            0.16621817004289294,
+            0.37265779080137595,
+            0.37265779080137595
+          ],
+          "mean_brier": 0.20747931603934322,
+          "mean_absolute_error": 0.07448210922787193,
+          "copd_risk_difference": 0.0,
+          "absolute_copd_difference_error": 0.16704331450094162,
+          "copd_direction_matches": false
+        },
+        "primary": {
+          "risk": [
+            0.2760009765625,
+            0.2760009765625,
+            0.2760009765625,
+            0.2760009765625
+          ],
+          "mean_brier": 0.21205240619945886,
+          "mean_absolute_error": 0.09326128196357109,
+          "copd_risk_difference": 0.0,
+          "absolute_copd_difference_error": 0.16704331450094162,
+          "copd_direction_matches": false
+        },
+        "challenger": {
+          "risk": [
+            0.2689208984375,
+            0.2689208984375,
+            0.2689208984375,
+            0.2689208984375
+          ],
+          "mean_brier": 0.21248903080905224,
+          "mean_absolute_error": 0.09680132102607109,
+          "copd_risk_difference": 0.0,
+          "absolute_copd_difference_error": 0.16704331450094162,
+          "copd_direction_matches": false
+        }
+      },
+      "risk_difference_95ci": [
+        [
+          -0.26455723236823286,
+          -0.063412607508651
+        ],
+        [
+          -0.2447920650443135,
+          -0.010850260335782874
+        ]
+      ],
+      "single_source_frequency": {
+        "minnesota": {
+          "risk": [
+            0.27699999999999997,
+            0.154,
+            0.377,
+            0.259
+          ],
+          "mean_brier": 0.2021435993408663,
+          "mean_absolute_error": 0.04151177024482109,
+          "copd_risk_difference": -0.12299999999999997,
+          "absolute_copd_difference_error": 0.04404331450094165,
+          "copd_direction_matches": true
+        }
+      }
+    },
+    "minnesota": {
+      "observed": [
+        0.27699999999999997,
+        0.154,
+        0.377,
+        0.259
+      ],
+      "risk_difference": [
+        -0.12299999999999997,
+        -0.118
+      ],
+      "forecast": {
+        "source_frequency": {
+          "risk": [
+            0.19447771124417831,
+            0.15004808270224787,
+            0.40485695276114436,
+            0.40146051208077893
+          ],
+          "mean_brier": 0.19631038827782046,
+          "mean_absolute_error": 0.06419791772387426,
+          "copd_risk_difference": -0.044429628541930444,
+          "absolute_copd_difference_error": 0.07857037145806953,
+          "copd_direction_matches": true
+        },
+        "common_risk": {
+          "risk": [
+            0.1722628969732131,
+            0.1722628969732131,
+            0.4031587324209617,
+            0.4031587324209617
+          ],
+          "mean_brier": 0.19752860339284695,
+          "mean_absolute_error": 0.07332936621048083,
+          "copd_risk_difference": 0.0,
+          "absolute_copd_difference_error": 0.12299999999999997,
+          "copd_direction_matches": false
+        },
+        "primary": {
+          "risk": [
+            0.2982177734375,
+            0.2982177734375,
+            0.2982177734375,
+            0.2982177734375
+          ],
+          "mean_brier": 0.19658465826511382,
+          "mean_absolute_error": 0.07085888671875001,
+          "copd_risk_difference": 0.0,
+          "absolute_copd_difference_error": 0.12299999999999997,
+          "copd_direction_matches": false
+        },
+        "challenger": {
+          "risk": [
+            0.289306640625,
+            0.289306640625,
+            0.289306640625,
+            0.289306640625
+          ],
+          "mean_brier": 0.19610323953628542,
+          "mean_absolute_error": 0.06640332031250001,
+          "copd_risk_difference": 0.0,
+          "absolute_copd_difference_error": 0.12299999999999997,
+          "copd_direction_matches": false
+        }
+      },
+      "single_source_frequency": {
+        "golnik": {
+          "risk": [
+            0.3111111111111111,
+            0.1440677966101695,
+            0.4444444444444444,
+            0.3135593220338983
+          ],
+          "mean_brier": 0.19153317231815747,
+          "mean_absolute_error": 0.04151177024482109,
+          "copd_risk_difference": -0.16704331450094162,
+          "absolute_copd_difference_error": 0.04404331450094165,
+          "copd_direction_matches": true
+        }
+      }
+    },
+    "garland": {
+      "observed": [
+        0.07784431137724551,
+        0.15602836879432624,
+        0.3652694610778443,
+        0.48936170212765956
+      ],
+      "risk_difference": [
+        0.07818405741708073,
+        0.12409224104981526
+      ],
+      "forecast": {
+        "source_frequency": {
+          "risk": [
+            0.2940555555555555,
+            0.14903389830508473,
+            0.4107222222222222,
+            0.2862796610169491
+          ],
+          "mean_brier": 0.19382677340829466,
+          "mean_absolute_error": 0.11793512923065996,
+          "copd_risk_difference": -0.14502165725047078,
+          "absolute_copd_difference_error": 0.2232057146675515,
+          "copd_direction_matches": false
+        },
+        "common_risk": {
+          "risk": [
+            0.22154472693032012,
+            0.22154472693032012,
+            0.34850094161958567,
+            0.34850094161958567
+          ],
+          "mean_brier": 0.1825669349246365,
+          "mean_absolute_error": 0.09171151341385025,
+          "copd_risk_difference": 0.0,
+          "absolute_copd_difference_error": 0.07818405741708073,
+          "copd_direction_matches": false
+        },
+        "primary": {
+          "risk": [
+            0.3150634765625,
+            0.3150634765625,
+            0.3150634765625,
+            0.3150634765625
+          ],
+          "mean_brier": 0.19991705253490566,
+          "mean_absolute_error": 0.15518962075848303,
+          "copd_risk_difference": 0.0,
+          "absolute_copd_difference_error": 0.07818405741708073,
+          "copd_direction_matches": false
+        },
+        "challenger": {
+          "risk": [
+            0.3148193359375,
+            0.3148193359375,
+            0.3148193359375,
+            0.3148193359375
+          ],
+          "mean_brier": 0.19989614655570365,
+          "mean_absolute_error": 0.15518962075848303,
+          "copd_risk_difference": 0.0,
+          "absolute_copd_difference_error": 0.07818405741708073,
+          "copd_direction_matches": false
+        }
+      },
+      "risk_difference_95ci": [
+        [
+          0.006448696745216018,
+          0.1540823954369722
+        ],
+        [
+          0.013407542014384474,
+          0.23117755126266515
+        ]
+      ]
+    }
+  },
+  "equal_study_average": {
+    "source_frequency": {
+      "mean_brier": 0.19894809991480597,
+      "mean_absolute_error": 0.08392489783025607,
+      "absolute_copd_difference_error": 0.14880380977836768
+    },
+    "common_risk": {
+      "mean_brier": 0.19585828478560888,
+      "mean_absolute_error": 0.07984099628406767,
+      "absolute_copd_difference_error": 0.12274245730600743
+    },
+    "primary": {
+      "mean_brier": 0.20285137233315945,
+      "mean_absolute_error": 0.10643659648026804,
+      "absolute_copd_difference_error": 0.12274245730600743
+    },
+    "challenger": {
+      "mean_brier": 0.2028294723003471,
+      "mean_absolute_error": 0.10613142069901804,
+      "absolute_copd_difference_error": 0.12274245730600743
+    }
+  }
+}
