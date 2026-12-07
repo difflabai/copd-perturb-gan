@@ -18,6 +18,8 @@ In IMPACT, 51.7% on triple therapy and 49.6% on dual bronchodilation had neither
 
 At eight weeks, 6/17 participants on added inspiratory training and 0/18 on endurance training alone met both walking and balance thresholds. The signal weakened with a stricter balance threshold or a self-rated confidence outcome. [Paired rehabilitation outcomes](research/replication_priorities/paired_rehabilitation/README.md)
 
+High-dose influenza vaccination prevented one additional influenza or pneumonia admission per 1,839 vaccinations compared with standard dose in older adults. The chronic lung disease subgroup had an estimated 1.11 fewer admissions per 1,000, with uncertainty in both directions. A shrunken pilot estimate predicted the later randomized trials more accurately than any of eight ParticleGAN fits. [Vaccine dose, COPD evidence and forecast scores](https://github.com/difflabai/copd-perturb-gan/blob/1c3faa51b5770d9a3288171734ff8aeeb40a5752/research/influenza_dose/README.md)
+
 ## Research approach
 
 Build a route-specific catalogue of marketed drugs, including prescription, OTC and peptide products. Predict their RNA responses in alveolar type II (AT2) cells from three emphysema donors. Rank against two human comparisons of COPD with smoking-exposed controls, using the weaker of the two scores. Cross-check the leaders against measured drug responses, donor-balanced baselines and functional literature. The 355-drug catalogue contained 43 peptide or peptide-derived drugs. Its 63 OTC entries came from a drug registry, which leaves the dietary supplement market unsurveyed. [Frozen screen](protocols/expanded.md) · [Ingredients and routes](data/expanded_compounds.csv)

@@ -1,0 +1,291 @@
+{
+  "one_season": {
+    "DANFLU-2": {
+      "risk_per_1000": [
+        6.846430591151379,
+        7.2795090843460475
+      ],
+      "fewer_per_1000": 0.4330784931946682,
+      "meets_threshold": false,
+      "both_codes": [
+        8,
+        19
+      ],
+      "flu_coded_fewer_per_1000": 0.4692502991727174,
+      "without_flu_code_fewer_per_1000": -0.0361718059780497,
+      "control_flu_fraction": 0.14793388429752066,
+      "conditional_forecast_fewer_per_1000": 0.2606064252195885
+    },
+    "GALFLU": {
+      "risk_per_1000": [
+        2.593415110369189,
+        3.3987632694006495
+      ],
+      "fewer_per_1000": 0.8053481590314607,
+      "meets_threshold": false,
+      "both_codes": [
+        5,
+        2
+      ],
+      "flu_coded_fewer_per_1000": 0.4384772120911396,
+      "without_flu_code_fewer_per_1000": 0.36687094694032135,
+      "control_flu_fraction": 0.4052863436123348,
+      "conditional_forecast_fewer_per_1000": 0.3333483058587492
+    },
+    "Overall": {
+      "risk_per_1000": [
+        5.6233953821294325,
+        6.167143758395599
+      ],
+      "fewer_per_1000": 0.5437483762661668,
+      "meets_threshold": false,
+      "both_codes": [
+        13,
+        21
+      ],
+      "flu_coded_fewer_per_1000": 0.46012078149631735,
+      "without_flu_code_fewer_per_1000": 0.083627594769849,
+      "control_flu_fraction": 0.1885873347251218,
+      "conditional_forecast_fewer_per_1000": 0.2814569394315241
+    },
+    "2022/2023": {
+      "risk_per_1000": [
+        4.87408610885459,
+        5.887727134301087
+      ],
+      "fewer_per_1000": 1.0136410254464965,
+      "meets_threshold": true,
+      "both_codes": [
+        0,
+        0
+      ],
+      "flu_coded_fewer_per_1000": 0.7105259099823769,
+      "without_flu_code_fewer_per_1000": 0.3031151154641197,
+      "control_flu_fraction": 0.15517241379310345,
+      "conditional_forecast_fewer_per_1000": 0.22109430514668563
+    },
+    "2023/2024": {
+      "risk_per_1000": [
+        6.024315666860804,
+        6.506032866840161
+      ],
+      "fewer_per_1000": 0.4817171999793564,
+      "meets_threshold": false,
+      "both_codes": [
+        4,
+        10
+      ],
+      "flu_coded_fewer_per_1000": 0.3548115877196151,
+      "without_flu_code_fewer_per_1000": 0.12690561225974212,
+      "control_flu_fraction": 0.16083916083916083,
+      "conditional_forecast_fewer_per_1000": 0.25323481774008627
+    },
+    "2024/2025": {
+      "risk_per_1000": [
+        5.300462249614792,
+        5.862616987462475
+      ],
+      "fewer_per_1000": 0.5621547378476835,
+      "meets_threshold": false,
+      "both_codes": [
+        9,
+        11
+      ],
+      "flu_coded_fewer_per_1000": 0.5406897474945493,
+      "without_flu_code_fewer_per_1000": 0.021464990353134254,
+      "control_flu_fraction": 0.2213855421686747,
+      "conditional_forecast_fewer_per_1000": 0.31409147095179235
+    },
+    "no_CLD": {
+      "risk_per_1000": [
+        4.243235904587021,
+        4.750101360067819
+      ],
+      "fewer_per_1000": 0.5068654554807985,
+      "meets_threshold": false
+    },
+    "CLD": {
+      "risk_per_1000": [
+        24.341530395705906,
+        25.448163469976183
+      ],
+      "fewer_per_1000": 1.1066330742702766,
+      "meets_threshold": true
+    },
+    "FinFluHD": {
+      "risk_per_1000": [
+        3.7464499365520574,
+        3.7475822050290133
+      ],
+      "fewer_per_1000": 0.0011322684769559874,
+      "meets_threshold": false,
+      "conditional_forecast_fewer_per_1000": 0.11702127659574468
+    }
+  },
+  "source_forecasts": {
+    "observed": {
+      "predicted_fewer_per_1000": 2.891658641418912,
+      "meets_threshold": true,
+      "by_country": {
+        "DANFLU-2": {
+          "brier": 0.007030676912054861,
+          "difference_error_per_1000": 2.4585801482242435
+        },
+        "GALFLU": {
+          "brier": 0.0029871321717899395,
+          "difference_error_per_1000": 2.086310482387451
+        },
+        "FinFluHD": {
+          "brier": 0.003735554815510108,
+          "difference_error_per_1000": 2.890526372941956
+        }
+      },
+      "two_country_mean": {
+        "brier": 0.0050089045419224,
+        "difference_error_per_1000": 2.2724453153058475
+      }
+    },
+    "pooled": {
+      "predicted_fewer_per_1000": 0.0,
+      "meets_threshold": false,
+      "by_country": {
+        "DANFLU-2": {
+          "brier": 0.007029224818606985,
+          "difference_error_per_1000": 0.4330784931946682
+        },
+        "GALFLU": {
+          "brier": 0.0029862063261445653,
+          "difference_error_per_1000": 0.8053481590314607
+        },
+        "FinFluHD": {
+          "brier": 0.0037334678353575655,
+          "difference_error_per_1000": 0.0011322684769559874
+        }
+      },
+      "two_country_mean": {
+        "brier": 0.005007715572375775,
+        "difference_error_per_1000": 0.6192133261130645
+      }
+    },
+    "shrunken": {
+      "predicted_fewer_per_1000": 0.7133950656488617,
+      "meets_threshold": false,
+      "by_country": {
+        "DANFLU-2": {
+          "brier": 0.00702919457050127,
+          "difference_error_per_1000": 0.2803165724541935
+        },
+        "GALFLU": {
+          "brier": 0.0029860462503853813,
+          "difference_error_per_1000": 0.09195309338259905
+        },
+        "FinFluHD": {
+          "brier": 0.003733594218952304,
+          "difference_error_per_1000": 0.7122627971719057
+        }
+      },
+      "two_country_mean": {
+        "brier": 0.005007620410443326,
+        "difference_error_per_1000": 0.18613483291839628
+      }
+    },
+    "original-primary": {
+      "predicted_fewer_per_1000": 0.0,
+      "meets_threshold": false,
+      "by_country": {
+        "DANFLU-2": {
+          "brier": 0.007062971140483338,
+          "difference_error_per_1000": 0.4330784931946682
+        },
+        "GALFLU": {
+          "brier": 0.002995174855469742,
+          "difference_error_per_1000": 0.8053481590314607
+        },
+        "FinFluHD": {
+          "brier": 0.0037470159852536792,
+          "difference_error_per_1000": 0.0011322684769559874
+        }
+      },
+      "two_country_mean": {
+        "brier": 0.00502907299797654,
+        "difference_error_per_1000": 0.6192133261130645
+      }
+    },
+    "original-challenger": {
+      "predicted_fewer_per_1000": 0.0,
+      "meets_threshold": false,
+      "by_country": {
+        "DANFLU-2": {
+          "brier": 0.007062971140483338,
+          "difference_error_per_1000": 0.4330784931946682
+        },
+        "GALFLU": {
+          "brier": 0.002995174855469742,
+          "difference_error_per_1000": 0.8053481590314607
+        },
+        "FinFluHD": {
+          "brier": 0.0037470159852536792,
+          "difference_error_per_1000": 0.0011322684769559874
+        }
+      },
+      "two_country_mean": {
+        "brier": 0.00502907299797654,
+        "difference_error_per_1000": 0.6192133261130645
+      }
+    },
+    "enriched-primary": {
+      "predicted_fewer_per_1000": 0.0,
+      "meets_threshold": false,
+      "by_country": {
+        "DANFLU-2": {
+          "brier": 0.007031333260084256,
+          "difference_error_per_1000": 0.4330784931946682
+        },
+        "GALFLU": {
+          "brier": 0.002986245372193528,
+          "difference_error_per_1000": 0.8053481590314607
+        },
+        "FinFluHD": {
+          "brier": 0.003733889362850479,
+          "difference_error_per_1000": 0.0011322684769559874
+        }
+      },
+      "two_country_mean": {
+        "brier": 0.0050087893161388924,
+        "difference_error_per_1000": 0.6192133261130645
+      }
+    },
+    "enriched-challenger": {
+      "predicted_fewer_per_1000": 0.0,
+      "meets_threshold": false,
+      "by_country": {
+        "DANFLU-2": {
+          "brier": 0.00703253123635533,
+          "difference_error_per_1000": 0.4330784931946682
+        },
+        "GALFLU": {
+          "brier": 0.0029863206969539943,
+          "difference_error_per_1000": 0.8053481590314607
+        },
+        "FinFluHD": {
+          "brier": 0.0037341721846243033,
+          "difference_error_per_1000": 0.0011322684769559874
+        }
+      },
+      "two_country_mean": {
+        "brier": 0.005009425966654662,
+        "difference_error_per_1000": 0.6192133261130645
+      }
+    }
+  },
+  "models_passing": [],
+  "subgroups": {
+    "pooled_CLD_percent": 2.489367025268952,
+    "pooled_no_CLD_percent": 0.44965291767875026,
+    "standard_risk_CLD_percent": 2.544816346997618,
+    "fewer_per_1000_at_measured_control_risk_using_published_relative_limits": [
+      -2.59571267393757,
+      4.326187789895951
+    ]
+  }
+}
