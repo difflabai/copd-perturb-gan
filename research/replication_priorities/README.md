@@ -1,5 +1,7 @@
 # Which COPD add-ons would a two-place research shortlist miss?
 
+[Does a baseline six-minute walk identify persistent walking limitation after rehabilitation?](functional_checkpoint/README.md)
+
 [What did shortening systemic steroids after a COPD exacerbation actually change?](shorter_course/README.md)
 
 [How much time did home ventilation add before readmission or death?](time_before_event/README.md) [Uncertainty and timing of the gain](time_before_event/README.md#how-much-gain-is-supported)
