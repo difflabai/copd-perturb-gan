@@ -1,5 +1,7 @@
 # Which COPD add-ons would a two-place research shortlist miss?
 
+[What can home ventilation achieve after a hypercapnic COPD admission?](home_ventilation/README.md)
+
 [Does weak inspiratory pressure identify who gains walking distance from extra training?](inspiratory_training/README.md)
 
 [Does starting varenicline in hospital help people with COPD stay off cigarettes?](cessation_after_admission/README.md)
