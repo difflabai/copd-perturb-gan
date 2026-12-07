@@ -1,5 +1,7 @@
 # Which COPD add-ons would a two-place research shortlist miss?
 
+[How well did BOREAS predict the people who had a severe attack in NOTUS?](clinical_events/README.md)
+
 [Do dupilumab outcomes support choosing patients by smoking status?](external_populations/README.md)
 
 [Testing dupilumab forecasts against trial responses and airflow subgroups](arm_sharing/README.md)
