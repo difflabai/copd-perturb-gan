@@ -2,17 +2,41 @@
 
 import argparse
 import hashlib
+from contextlib import contextmanager
 
 import numpy as np
 import pandas as pd
-
 from sources import DRUGS, HERE, table
 
 STEPS = (750, 1500, 3000)
 DONORS = ("D4", "D5", "D6", "D7")
 
 
-def forecasts(write):
+@contextmanager
+def saved_fit(name, separate):
+    if not separate:
+        with np.load(HERE / "weights" / name) as saved:
+            yield saved
+        return
+    merged = {}
+    pieces = {step: [] for step in STEPS}
+    for arm in DRUGS:
+        with np.load(HERE / "separate" / "weights" / arm / name) as saved:
+            assert str(saved["arm"]) == arm
+            for key in ["mean", "sd", "source_sha256"]:
+                if key in merged:
+                    np.testing.assert_array_equal(merged[key], saved[key])
+                else:
+                    merged[key] = saved[key]
+            for step in STEPS:
+                pieces[step].append(saved[f"standard_draws_{step}"])
+    for step, arrays in pieces.items():
+        merged[f"standard_draws_{step}"] = np.concatenate(arrays)
+    yield merged
+
+
+def forecasts(write, separate=False):
+    output = "separate/" if separate else ""
     rows = []
     seed_rows = []
     for donor in DONORS:
@@ -32,7 +56,7 @@ def forecasts(write):
         for variant in ("primary", "challenger"):
             per_seed = {key: [] for key in ((s, d) for s in STEPS for d in DRUGS)}
             for seed in (22, 251):
-                with np.load(HERE / "weights" / f"{donor}-{variant}-{seed}.npz") as f:
+                with saved_fit(f"{donor}-{variant}-{seed}.npz", separate) as f:
                     assert (
                         str(f["source_sha256"])
                         == hashlib.sha256(src.read_bytes()).hexdigest()
@@ -63,7 +87,7 @@ def forecasts(write):
                 "predicted_increment",
             ],
         ),
-        "seed_forecasts.csv",
+        output + "seed_forecasts.csv",
         write,
     )
     out = pd.DataFrame(
@@ -79,10 +103,12 @@ def forecasts(write):
     )
     out["drug_order"] = out.drug.map({d: i for i, d in enumerate(DRUGS)})
     out = out.sort_values(["donor", "method", "updates", "drug_order"])
-    table(out.drop(columns="drug_order"), "forecasts.csv", write)
+    table(out.drop(columns="drug_order"), output + "forecasts.csv", write)
 
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--separate", action="store_true")
     p.add_argument("--write", action="store_true")
-    forecasts(p.parse_args().write)
+    a = p.parse_args()
+    forecasts(a.write, a.separate)

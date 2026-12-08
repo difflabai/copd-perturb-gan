@@ -1,5 +1,7 @@
 # Smoking-related COPD treatment research
 
+Separate drug models recovered the ivacaftor response in D5 but picked the strongest measured COPD airway response in only one of four donors. In D4 the selected drug reduced current. Keep the three-drug panel for independent donors. [Held-out drug comparison](research/cftr_airway_function/separate/README.md)
+
 In airway cells from four COPD donors, a held-out model picked the strongest CFTR drug twice. Ivacaftor and icenticaftor tested separately captured at least 89% of the largest current increase in all four. Three other donors had no drug measurements. The two-drug comparison is a candidate for a new donor experiment. [Measured airway function, model predictions and randomized evidence](research/cftr_airway_function/README.md)
 
 Across four held-out lung drug exposures, ParticleGAN identified the correct retinoid label once and the same-compound measured mean identified it three times. In COPD capillary profiles, 16 of 42 drug and solvent prompts produced a complete response. No retinoid qualified for a repair study from these predictions. [Drug-specific inference and held-out measurements](research/retinoid_repair/README.md)
