@@ -1,5 +1,7 @@
 # Smoking-related COPD treatment research
 
+For oral icenticaftor, pooling four doses with ParticleGAN predicted cough and sputum effects in a separate 54-person COPD trial about as well as the original same-dose result (1.844 versus 1.845 points mean absolute error). The independent symptom intervals included zero. A new donor experiment can test whether mucus moves faster at clinically plausible free exposures across the baseline-current range. [Trial forecasts, symptoms and measured drug exposure](research/icenticaftor_symptoms/README.md)
+
 A cutoff at half the healthy reference current would exclude all three COPD donors with a measured drug response of at least 1 µA/cm². Keep both sides of the cutoff in a new mucus-transport experiment. For ivacaftor, ParticleGAN predicted a 2.45 µm/s bead-speed gain, close to the independent culture figure (about 2.36) and the source donor mean (2.54). A 12-week randomized trial found no clear improvement in lung clearance or symptoms. [Donor selection, inference and measured mucus transport](research/mucus_clearance/README.md)
 
 Among selected emphysema valve recipients who initially walked ≤140 m, 26/54 gained at least 26 m and 8/54 had a pneumothorax. A ParticleGAN using pretreatment walking distance predicted 100% response in this group and 97% in stronger walkers, compared with 48% and 24% observed. Baseline distance alone is a poor basis for closing specialist assessment. [Walking forecasts, procedural harms and the limits of a 140 m cutoff](research/valve_assessment/README.md)
