@@ -13,11 +13,18 @@ import pandas as pd
 HERE = Path(__file__).resolve().parent
 DEV, HELD = "NCT01009463", "NCT01017952"
 DIGEST = {
-    DEV: "44a237bdc13fe34138a1fe6bd938ca3260fdfa6b35323c4488f64c1f2a495c55",
-    HELD: "630dcee970133c6d4d1c06828bf4cf11307a699eccb0efa3e31a29eb3c53796a",
+    DEV: "84461e919a79ad4e2f8c50ea9492f1e374e7e898222da6de01fb9b1ada56be2a",
+    HELD: "194b26d59ee898359e29875df7b2920d64bf8876926d059f949b388aad97edbf",
 }
 DOSES = [0, 50, 100, 200]
 ENDPOINTS = ["exacerbation", "serious_pneumonia"]
+
+
+def verified_json(data, nct):
+    value = json.loads(data)
+    canonical = json.dumps(value, sort_keys=True, separators=(",", ":")).encode()
+    assert hashlib.sha256(canonical).hexdigest() == DIGEST[nct]
+    return value
 
 
 def record(cache, nct):
@@ -30,13 +37,11 @@ def record(cache, nct):
                 "https://clinicaltrials.gov/api/v2/studies/" + nct, timeout=45
             ) as r:
                 temp.write_bytes(r.read())
-            assert hashlib.sha256(temp.read_bytes()).hexdigest() == DIGEST[nct]
+            verified_json(temp.read_bytes(), nct)
             temp.replace(path)
         finally:
             temp.unlink(missing_ok=True)
-    data = path.read_bytes()
-    assert hashlib.sha256(data).hexdigest() == DIGEST[nct]
-    j = json.loads(data)
+    j = verified_json(path.read_bytes(), nct)
     assert j["protocolSection"]["identificationModule"]["nctId"] == nct
     return j["resultsSection"]
 
