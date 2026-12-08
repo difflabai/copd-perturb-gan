@@ -1,5 +1,7 @@
 # Smoking-related COPD treatment research
 
+In COPD donor cultures, measuring ivacaftor and one model-selected alternative captured the largest current in four of four people. Letting the model stop early missed the largest gain. In an independent five-donor airway experiment, SK-POT1 increased mucus bead velocity over ivacaftor in every donor. Keep both functional measurements in a new panel. [Second-assay predictions and paired transport outcomes](research/cftr_airway_function/second_assay/README.md)
+
 In a COPD pilot, a large sweat-chloride drop captured one of six measured symptom improvements. ParticleGAN matched the arm-only rule under the published labels and missed five improvements under the only two-label exchange consistent with the other figures. The predicted symptom advantage also failed to recur in a separate 12-week trial. Keep measuring symptoms regardless of the sweat result. [Held-out symptom predictions and independent trial comparison](research/ivacaftor_symptom_gate/README.md)
 
 Separate drug models recovered the ivacaftor response in D5 but picked the strongest measured COPD airway response in only one of four donors. In D4 the selected drug reduced current. Keep the three-drug panel for independent donors. [Held-out drug comparison](research/cftr_airway_function/separate/README.md)
