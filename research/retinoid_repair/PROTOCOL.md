@@ -13,3 +13,5 @@ The decision is whether to prioritize a molecule for an independent functional s
 ## Handling short generations
 
 Before any held-out scoring, one generation batch failed the 32-gene length check even at the extended token cap. Preserve every assigned prompt, raw completion and its actual signed-gene count. Stop extending a generation once it explicitly ends with a short list. Use a short completion only in the length audit. A donor/seed contrast requires both 32-gene prefixes. Nomination requires all six complete pairs, all six full drug prefixes for its external consensus, and all reserved-donor omission means above the reference. Report availability alongside means. Keep the same seeds and compounds.
+
+Report one additional descriptive specificity check on the frozen ParticleGAN and source means. For each reserved experiment, rank all four source labels by agreement with its gene signature, preserving ties and reporting the best competing label score. The four labels include closely related retinoids and two potentially overlapping names. This check does not modify nomination.

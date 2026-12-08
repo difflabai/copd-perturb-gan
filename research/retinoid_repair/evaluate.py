@@ -26,18 +26,19 @@ def save(frame, name, write):
     return frame
 
 
-def cosmos(a, b):
+def cosine(a, b):
     """Cosine on the gene union with absent genes coded as zero."""
     norm = np.linalg.norm(a) * np.linalg.norm(b)
     shared = a.index.intersection(b.index)
     return float(a.loc[shared] @ b.loc[shared]) / norm if norm else 0.0
 
 
-def prefixes():
+def prefixes(write):
     panel = [r["drug"] for r in json.loads((HERE / "panel.json").read_text())]
     donors = pd.read_csv(HERE / "donors.csv").query("role == 'prompt'").donor
     expected = {(d, s, g) for d in donors for s in (17, 43) for g in panel}
     predictions = {}
+    lengths = []
     for file in sorted((HERE / "predictions").glob("*.json")):
         data = json.loads(file.read_text())
         cfg = data["config"]
@@ -45,9 +46,18 @@ def prefixes():
         for r in data["predictions"]:
             key = cfg["donor"], cfg["seed"], r["drug"]
             prefix = signed_prefix(r["text"], r["ended"])
-            assert key not in predictions and len(prefix) == 32
+            assert key not in predictions
+            lengths.append((*key, len(prefix), r["ended"], data["max_new_tokens"]))
             predictions[key] = prefix
     assert predictions.keys() == expected
+    save(
+        pd.DataFrame(
+            lengths,
+            columns=["donor", "seed", "drug", "signed_genes", "ended", "max_tokens"],
+        ).sort_values(["donor", "seed", "drug"]),
+        "prefix_lengths.csv",
+        write,
+    )
     return predictions
 
 
@@ -89,11 +99,32 @@ def forecasts(raw):
 def lung_scores(raw, pred, write):
     vectors = forecasts(raw)
     for drug in {k[2] for k in pred} & set(DRUGS):
-        matches = [s for (_, _, g), s in pred.items() if g == drug]
+        matches = [s for (_, _, g), s in pred.items() if g == drug and len(s) == 32]
+        if len(matches) != 6:
+            continue
         vectors[drug]["cellgemma"] = pd.concat(matches, axis=1).fillna(0).mean(axis=1)
     rows = []
+    identity = []
     for key, drug, line, hours, dose, measured in records(raw, True):
         split = "lung" if line in LUNG else "breast"
+        for method in ("primary", "challenger", "matched_mean", "projected_mean"):
+            matched = cosine(vectors[drug][method], measured)
+            alternatives = [
+                cosine(vectors[d][method], measured) for d in DRUGS if d != drug
+            ]
+            identity.append(
+                (
+                    split,
+                    key,
+                    drug,
+                    method,
+                    matched,
+                    np.mean(alternatives),
+                    max(alternatives),
+                    1 + sum(v > matched for v in alternatives),
+                    sum(v == matched for v in alternatives),
+                )
+            )
         for method, vector in sorted(vectors[drug].items()):
             overlap = int(
                 (
@@ -112,9 +143,27 @@ def lung_scores(raw, pred, write):
                     method,
                     len(measured),
                     overlap,
-                    cosmos(vector, measured),
+                    cosine(vector, measured),
                 )
             )
+    save(
+        pd.DataFrame(
+            identity,
+            columns=[
+                "split",
+                "experiment",
+                "drug",
+                "method",
+                "matched",
+                "mean_other_label",
+                "best_other_label",
+                "rank",
+                "other_labels_tied",
+            ],
+        ),
+        "label_retrieval.csv",
+        write,
+    )
     scores = save(
         pd.DataFrame(
             rows,
@@ -169,7 +218,11 @@ def donor_scores(snapshot, pred, write):
             [d for d in cases if d != omit]
         ].mean(axis=1)
         for (donor, seed, drug), s in sorted(pred.items()):
-            score = cosmos(s[s.index.isin(atlas.index)], contrast)
+            score = (
+                cosine(s[s.index.isin(atlas.index)], contrast)
+                if len(s) == 32
+                else np.nan
+            )
             rows.append((omit, donor, seed, drug, score))
     scores = pd.DataFrame(
         rows, columns=["omitted_donor", "prompt_donor", "seed", "drug", "cosine"]
@@ -210,6 +263,7 @@ def decision(lines, donors, write):
                 group.cosine.mean(),
                 group.over_solvent.mean(),
                 pos,
+                int(group.over_solvent.notna().sum()),
                 len(group),
                 loo,
                 bool(better and gemma and pos == len(group) and loo > 0),
@@ -226,6 +280,7 @@ def decision(lines, donors, write):
                 "mean_donor_cosine",
                 "mean_over_solvent",
                 "donor_seeds_above_solvent",
+                "complete_pairs",
                 "donor_seeds",
                 "min_omission_mean_over_solvent",
                 "nominate",
@@ -242,7 +297,7 @@ if __name__ == "__main__":
     p.add_argument("--snapshot", type=Path, required=True)
     p.add_argument("--write", action="store_true")
     args = p.parse_args()
-    preds = prefixes()
+    preds = prefixes(args.write)
     print(
         decision(
             lung_scores(args.raw, preds, args.write),
