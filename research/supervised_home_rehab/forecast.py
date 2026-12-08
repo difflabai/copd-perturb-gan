@@ -8,9 +8,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 import torch
-from sklearn.linear_model import Ridge
-
 from fit_home import SPEC_FILE
+from sklearn.linear_model import Ridge
 from trial import FEATURES, HERE, baseline, development, table
 
 sys.path.insert(0, str(HERE.parent / "exertional_oxygen"))

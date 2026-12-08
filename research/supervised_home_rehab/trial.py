@@ -3,12 +3,12 @@
 import hashlib
 from io import BytesIO
 from pathlib import Path
-from urllib.request import urlopen
 from zipfile import ZipFile
 
 import numpy as np
 import pandas as pd
 import pyreadstat
+import requests
 
 HERE = Path(__file__).resolve().parent
 URL = "https://data.mendeley.com/public-api/zip/xxfn9py9s8/download/1"
@@ -35,10 +35,9 @@ def source(cache):
     cache.mkdir(parents=True, exist_ok=True)
     path = cache / "trial.sav"
     if not path.exists():
-        with (
-            urlopen(URL, timeout=45) as response,
-            ZipFile(BytesIO(response.read())) as archive,
-        ):
+        response = requests.get(URL, timeout=45)
+        response.raise_for_status()
+        with ZipFile(BytesIO(response.content)) as archive:
             payload = archive.read("COPD Pulmonary Rehabilitation/study data.sav")
         if hashlib.sha256(payload).hexdigest() != SHA:
             raise ValueError("Downloaded trial differs from the repository checksum")
