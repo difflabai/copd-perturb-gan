@@ -1,5 +1,7 @@
 # Smoking-related COPD treatment research
 
+Across 114 held-out COPD donors, the lowest lung osteoglycin expression group captured nine of 41 with FEV₁ below 50% predicted. In five of six COPD lungs, more damaged regions had higher OGN RNA. The human organoid response supports testing across the expression range and measuring recovery after a documented functional deficit. [Osteoglycin donor selection and lung function](research/osteoglycin_lung_function/README.md)
+
 ParticleGAN trained in a breathing-exercise trial would offer added inspiratory training to nobody at a ten-point minimum benefit. In the independent 35-man pilot, 15/17 versus 10/18 gained at least 30 m. A larger sham-controlled trial found no added mean walking benefit. A separate stable-COPD trial supports home delivery for access. [Randomized offer comparison and service costs](research/replication_priorities/rehabilitation_offers/README.md)
 
 Among 32 assessed men, all five walking below 350 m at baseline remained below it at eight weeks, while all 27 starting at or above 350 m stayed above or at it. Four of the five nevertheless gained at least 30 m. ParticleGAN reached the same five as the baseline walk. [External rehabilitation trial](research/replication_priorities/functional_checkpoint/README.md)
@@ -17,6 +19,8 @@ The home-ventilation study recorded fewer early readmissions. Its one-year morta
 In IMPACT, 51.7% on triple therapy and 49.6% on dual bronchodilation had neither a recorded moderate/severe exacerbation nor confirmed pneumonia. The published overlap allows a direct check of the model forecast. [Joint treatment outcomes](research/replication_priorities/joint_outcomes/README.md)
 
 At eight weeks, 6/17 participants on added inspiratory training and 0/18 on endurance training alone met both walking and balance thresholds. The signal weakened with a stricter balance threshold or a self-rated confidence outcome. [Paired rehabilitation outcomes](research/replication_priorities/paired_rehabilitation/README.md)
+
+Training the shared ALZ formulation on actual alveolar cells recovered 1.1–4.5% of the measured COPD–control separation. A positive budesonide-associated RNA shift in DISARM missed the independent six-month fluticasone replication criterion in GLUCOLD. Measured-cell ranking found four of five RNA hits in HCC515. The v17 screen found three. [Drug rankings, donor measurements and randomized patients](https://github.com/difflabai/copd-perturb-gan/blob/f828b0c17eba66eb6c85df6ac849d7466f8505eb/research/alveolar_donor_transfer/README.md)
 
 ## Research approach
 
