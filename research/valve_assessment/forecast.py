@@ -71,7 +71,15 @@ def forecast():
                 x, w = targets(group, shape)
 
                 def record(method, stats, variant="", seed="", step=0, mass=0, slope=0):
-                    delta, prob = stats
+                    pointwise = np.broadcast_to(stats, (len(x), 2))
+                    delta, prob = w @ pointwise
+                    slope_in_group = (
+                        w
+                        @ ((x - group.mean_m) * (pointwise[:, 0] - delta))
+                        / group.sd_m**2
+                        if len(x) > 1
+                        else np.nan
+                    )
                     rows.append(
                         dict(
                             source=src,
@@ -86,6 +94,7 @@ def forecast():
                             mean_change_m=delta,
                             mean_followup_m=group.mean_m + delta,
                             probability=prob,
+                            within_slope=slope_in_group,
                         )
                     )
 
@@ -95,17 +104,18 @@ def forecast():
                         shift = b * (x - UK_BASELINE)
                         record(
                             "empirical",
-                            w @ np.array([average(y + v) for v in shift]),
+                            np.array([average(y + v) for v in shift]),
                             slope=b,
                         )
                         record(
                             "normal",
-                            (
-                                y.mean() + w @ shift,
-                                w
-                                @ norm.sf(
-                                    26, loc=y.mean() + shift, scale=y.std(ddof=1)
-                                ),
+                            np.column_stack(
+                                (
+                                    y.mean() + shift,
+                                    norm.sf(
+                                        26, loc=y.mean() + shift, scale=y.std(ddof=1)
+                                    ),
+                                )
                             ),
                             slope=b,
                         )
@@ -114,13 +124,13 @@ def forecast():
                     record("empirical", average(y))
                     record(
                         "three_nearest",
-                        w @ np.array([three_nearest(raw, v) for v in x]),
+                        np.array([three_nearest(raw, v) for v in x]),
                     )
                     b, a = np.polyfit(z, y, 1)
                     residual = y - (a + b * z)
                     record(
                         "linear",
-                        w @ np.array([average(a + b * v + residual) for v in x]),
+                        np.array([average(a + b * v + residual) for v in x]),
                     )
                 for variant, step in product(("primary", "challenger"), STEPS):
                     options = (
@@ -138,11 +148,11 @@ def forecast():
                             pairs = archives[variant, seed, step]
                             if src == "uk":
                                 shift = b * (x - UK_BASELINE)
-                                stats = w @ np.array(
+                                stats = np.array(
                                     [average(pairs[:, 0] + v) for v in shift]
                                 )
                             elif mass:
-                                stats = w @ conditional(pairs, x, mass)
+                                stats = conditional(pairs, x, mass)
                             else:
                                 stats = average(pairs[:, 1])
                             estimates.append(stats)
