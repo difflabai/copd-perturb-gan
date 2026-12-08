@@ -18,6 +18,8 @@ def outcomes(write):
     rows = []
     for name, g in [
         ("exact_pairs", d),
+        ("maintenance_target", d[d.gap == 0]),
+        ("positive_target_gap", d[d.gap > 0]),
         ("reached_target", d[d.reached]),
         ("missed_target", d[~d.reached]),
         ("target_gap_under_600", d[d.gap < 600]),
