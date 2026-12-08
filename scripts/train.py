@@ -254,12 +254,24 @@ def main():
     )
     group.add_argument(
         "--arm",
-        choices=ARMS,
-        default="native_all",
-        help="Duration-selected training arm",
+        choices=("unified_v17", *ARMS),
+        default="unified_v17",
+        help="Use the current ALZ formulation or explicitly select a historical arm",
     )
     parser.add_argument("--workers", type=int, default=6)
+    parser.add_argument(
+        "--verify",
+        action="store_true",
+        help="Refit Unified v17 and compare with the archived arrays",
+    )
     args = parser.parse_args()
+    if not args.pilot and args.arm == "unified_v17":
+        from at2_v17 import run
+
+        run(args.workers, verify=args.verify)
+        return
+    if args.verify:
+        parser.error("--verify applies to Unified v17")
     prepare_folds(run_pilot=args.pilot)
     if not args.pilot:
         from duration import run
