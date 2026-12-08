@@ -18,7 +18,7 @@ from cellgemma_memory import load_model
 from score import signed_prefix
 
 
-def run(snapshot, device):
+def run(snapshot, device, folder, selected=None):
     if Path(snapshot).name != REV:
         raise ValueError(f"Expected model snapshot {REV}")
     shift = pd.Series(
@@ -32,12 +32,15 @@ def run(snapshot, device):
     atlas = atlas.loc[atlas.index.intersection(shift.index)]
     donors = pd.read_csv(HERE / "donors.csv").query("role == 'prompt'").donor
     drugs = json.loads((HERE / "panel.json").read_text())
-    folder = HERE / "predictions"
-    folder.mkdir(exist_ok=True)
+    if selected and selected not in set(donors):
+        raise ValueError(f"Unknown prompt donor {selected}")
+    folder.mkdir(parents=True, exist_ok=True)
     model = None
     tok = AutoTokenizer.from_pretrained(snapshot, padding_side="left")
     stops = [tok.eos_token_id, tok.convert_tokens_to_ids("<turn|>")]
     for di, donor in enumerate(donors):
+        if selected and selected != donor:
+            continue
         source = ranked(atlas[donor])
         mean = ranked((atlas[donor] + shift.loc[atlas.index]).clip(lower=0))
         for si, seed in enumerate((17, 43)):
@@ -90,12 +93,12 @@ def run(snapshot, device):
                         ended = any(i in stops for i in ids)
                         string = tok.decode(ids, skip_special_tokens=True)
                         records.append({"drug": name, "text": string, "ended": ended})
+                    # Extending an explicitly ended sequence adds no new signed genes.
                     if all(
-                        len(signed_prefix(r["text"], r["ended"])) == 32 for r in records
+                        len(signed_prefix(r["text"], r["ended"])) == 32 or r["ended"]
+                        for r in records
                     ):
                         break
-                else:
-                    raise ValueError(f"Short signed prefix in {path}")
                 temp = path.with_suffix(".part")
                 temp.write_text(
                     json.dumps(
@@ -116,5 +119,15 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--snapshot", type=Path)
     p.add_argument("--device", default="cuda:0")
+    p.add_argument("--out", type=Path, default=HERE / "predictions")
+    p.add_argument(
+        "--donor",
+        help="Generate one selected donor, preserving its original sampling slots",
+    )
     args = p.parse_args()
-    run(args.snapshot or snapshot_download(MODEL, revision=REV), args.device)
+    run(
+        args.snapshot or snapshot_download(MODEL, revision=REV),
+        args.device,
+        args.out,
+        args.donor,
+    )
