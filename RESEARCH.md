@@ -1,5 +1,7 @@
 # Smoking-related COPD treatment research
 
+In a COPD pilot, a large sweat-chloride drop captured one of six measured symptom improvements. ParticleGAN matched the arm-only rule under the published labels and missed five improvements under the only two-label exchange consistent with the other figures. The predicted symptom advantage also failed to recur in a separate 12-week trial. Keep measuring symptoms regardless of the sweat result. [Held-out symptom predictions and independent trial comparison](research/ivacaftor_symptom_gate/README.md)
+
 Separate drug models recovered the ivacaftor response in D5 but picked the strongest measured COPD airway response in only one of four donors. In D4 the selected drug reduced current. Keep the three-drug panel for independent donors. [Held-out drug comparison](research/cftr_airway_function/separate/README.md)
 
 In airway cells from four COPD donors, a held-out model picked the strongest CFTR drug twice. Ivacaftor and icenticaftor tested separately captured at least 89% of the largest current increase in all four. Three other donors had no drug measurements. The two-drug comparison is a candidate for a new donor experiment. [Measured airway function, model predictions and randomized evidence](research/cftr_airway_function/README.md)
