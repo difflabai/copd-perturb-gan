@@ -1,0 +1,40 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "donor": "JK08",
+    "seed": 17,
+    "drugs": [
+      "am580",
+      "palovarotene",
+      "adapalene",
+      "bexarotene"
+    ],
+    "temperature": 0.7,
+    "prompts_sha256": "ebd01a43cbe11b0125a72f135b9d5cf67ad54e6b2bb96d153cdaca2f9368fcb9"
+  },
+  "max_new_tokens": 128,
+  "predictions": [
+    {
+      "drug": "am580",
+      "text": "+R3HCC1 +PLA2G4C",
+      "ended": true
+    },
+    {
+      "drug": "palovarotene",
+      "text": "+ENTHD1 +SHMT2 +CEP89 +TUBB4B +TBP +PTCD1 +PCED1A +HNRNPL +SEPHS2",
+      "ended": true
+    },
+    {
+      "drug": "adapalene",
+      "text": "+ABCC3 -TIMP3 +DCBLD2 -MT2A +EPHB2 -TMSB4X +FMNL3 -HLA-E +SLC35F2 -HLA-C +ELL2 -DUSP1 +FOXP4 -FKBP5 +TNIK -ADGRL2 +MPRIP -TCF4 +SIPA1L3 -PECAM1 +ZHX2 -EPAS1 +PMEPA1 -ITM2B +ITGA3 -ADGRF5 +TXNRD1 -HLA-A +ZFPM2 -PTPRB +GLI2 -IFITM3 +TNIP1 -IFI27 +LAT2 -MT-CO2 +ADAMTS16 -PLCG2 +RCOR1 -GJA4 +CLDN12 -DDX3Y +SPRY4 -CCDC80 +ANK2 -PRSS23 +SMAD3 -HEG1 +FDFT1 -ILK +ZNF704 -RPS27 +DENND1A -EEF1A1 +ARMC9 -RPL13A +FOXP2 -TNFSF10 +LARS1 -RPS21 +TM4SF19 -RAPGEF5 +MT-ND5 -B2M",
+      "ended": false
+    },
+    {
+      "drug": "bexarotene",
+      "text": "+SCGB2A1 +SHMT2 +LY75 +ZNF730 +TAFAZZIN +EGLN2 +HTATIP2 +POLE +DNAJC9 +UHRF1 +RBIS +ANKLE1 +ZNF367 +CENPN +TSPAN13 +RTN4RL1 +KIF15 +TMED9 +ATP1A3 +PPIA +CDT1 +NUDT15 +ZWINT +CSF2RA +DNAJC25-GNG10 +SAC3D1 +E2F8 +DNAJC25-GNG10 +MCM5 +VAMP1 +FBXO5 +AGPAT2 +KIF18B +CCDC134 +CBR3 +CENPW +IDO1 +CALHM6 +CDC6 +NEIL3 +ASF1B +POC1A +MAD2L1 +PLD6 +FAAP100 +PHKG1 +POC1A +CEP55",
+      "ended": true
+    }
+  ]
+}

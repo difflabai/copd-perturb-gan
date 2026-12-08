@@ -1,6 +1,7 @@
 """Score frozen forecasts against held-out cell lines and the disjoint donor contrast."""
 
 import argparse
+import gzip
 import json
 import sys
 from pathlib import Path
@@ -201,8 +202,9 @@ def lung_scores(raw, pred, write):
     return per_drug
 
 
-def donor_scores(snapshot, pred, write):
-    genes = json.loads((snapshot / "decoders/tahoe/mean_delta_global.json").read_text())
+def donor_scores(pred, write):
+    with gzip.open(HERE / "reference_genes.txt.gz", "rt") as stream:
+        genes = stream.read().splitlines()
     atlas = pd.read_csv(
         HERE / "capillary.csv.gz", index_col="gene", float_precision="round_trip"
     )
@@ -294,14 +296,13 @@ def decision(lines, donors, write):
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--raw", type=Path, required=True)
-    p.add_argument("--snapshot", type=Path, required=True)
     p.add_argument("--write", action="store_true")
     args = p.parse_args()
     preds = prefixes(args.write)
     print(
         decision(
             lung_scores(args.raw, preds, args.write),
-            donor_scores(args.snapshot, preds, args.write),
+            donor_scores(preds, args.write),
             args.write,
         ).to_string(index=False)
     )

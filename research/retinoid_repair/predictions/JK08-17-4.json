@@ -1,0 +1,34 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "donor": "JK08",
+    "seed": 17,
+    "drugs": [
+      "dimethyl sulfoxide",
+      "tretinoin",
+      "isotretinoin"
+    ],
+    "temperature": 0.7,
+    "prompts_sha256": "a6a3a574f174ae0c797f992c53b0772fb40c21ab6cecedcdf5203f0e68f99e12"
+  },
+  "max_new_tokens": 128,
+  "predictions": [
+    {
+      "drug": "dimethyl sulfoxide",
+      "text": "+PCED1A +RBIS +PTCD1 +FAM50A +TRAPPC1 +KCNS3 +DDX49 +FBXW5 +DCTN3 +PMM1",
+      "ended": true
+    },
+    {
+      "drug": "tretinoin",
+      "text": "+MAST2 +ZSCAN2 +KLHL25 +ENTR1 +IRGQ +URM1 +ZNF580 +R3HCC1 +ENTR1 +DPH7",
+      "ended": true
+    },
+    {
+      "drug": "isotretinoin",
+      "text": "+R3HCC1 +CEP85 +SURF2 +RNF220 +COMMD5 +KLHL9 +PPIF +IL1R1 +RTN1 +NFAM1 +ATAD3A +SHMT2 +RPL18A +DPH7 +MLF2 +GMPPB +PCBD1 +COMMD5 +B3GLCT +CIPC +RHEBL1 +DDX49 +MMP9 +SURF2 +THG1L +ZNF593 +DPP7",
+      "ended": true
+    }
+  ]
+}

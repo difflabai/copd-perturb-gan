@@ -1,6 +1,7 @@
 """Build deterministic donor profiles for prompting and a disjoint untreated contrast."""
 
 import argparse
+import gzip
 import hashlib
 import json
 import sys
@@ -18,7 +19,16 @@ from atlas import column
 from primary import geo_header
 
 
-def build(raw):
+def reference_genes(snapshot, genes):
+    mean_file = snapshot / "decoders/tahoe/mean_delta_global.json"
+    digest = hashlib.sha256(mean_file.read_bytes()).hexdigest()
+    if digest != "a1aede845f37e3273573fcbc54173c479289d1486172c8796ca3c7063fba8407":
+        raise ValueError("Reference differs from the pinned CellGemma decoder")
+    common = sorted(set(json.loads(mean_file.read_text())).intersection(genes))
+    return gzip.compress(("\n".join(common) + "\n").encode(), mtime=0)
+
+
+def build(raw, snapshot):
     names = ["exposed-at2.h5ad", "GSE173896_series_matrix.txt.gz"]
     sources = {
         row["file"]: row for row in json.loads((ROOT / "data/sources.json").read_text())
@@ -72,6 +82,9 @@ def build(raw):
     info.loc[reserve, "role"] = "reserved"
     info.loc[info[info.group == "COPD"].index[:3], "role"] = "prompt"
     info.to_csv(HERE / "donors.csv", index=False)
+    (HERE / "reference_genes.txt.gz").write_bytes(
+        reference_genes(snapshot, matrix.index)
+    )
     # Keep full precision for exact repeatable ranking, including nearly tied gene counts.
     matrix.to_csv(
         HERE / "capillary.csv.gz",
@@ -83,4 +96,6 @@ def build(raw):
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("raw", type=Path)
-    build(p.parse_args().raw)
+    p.add_argument("--snapshot", type=Path, required=True)
+    args = p.parse_args()
+    build(args.raw, args.snapshot)

@@ -1,0 +1,34 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "donor": "JK08",
+    "seed": 43,
+    "drugs": [
+      "tretinoin",
+      "isotretinoin",
+      "am580"
+    ],
+    "temperature": 0.7,
+    "prompts_sha256": "eb896609c8ad021345354b2352b91fb6d96af26fc85254897dc710c8095eb0ad"
+  },
+  "max_new_tokens": 128,
+  "predictions": [
+    {
+      "drug": "tretinoin",
+      "text": "+FANCF +CEP85 +CEP89 +DPH7 +CEP72 +KLHL9 +UCK2 +SUGP1 +THOP1 +H2BC15",
+      "ended": true
+    },
+    {
+      "drug": "isotretinoin",
+      "text": "+TPTE2 +R3HCC1 +HFM1 +CEP85 +PPIF +GATD1",
+      "ended": true
+    },
+    {
+      "drug": "am580",
+      "text": "+SNX30 +SHMT2 +CACNB3 +PCED1A +PTCD1 +URM1 +SUGP1 +ENTR1 +NDUFB5 +DEF8",
+      "ended": true
+    }
+  ]
+}

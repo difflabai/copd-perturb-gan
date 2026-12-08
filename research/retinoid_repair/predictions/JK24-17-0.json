@@ -1,0 +1,40 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "donor": "JK24",
+    "seed": 17,
+    "drugs": [
+      "adapalene",
+      "bexarotene",
+      "dimethyl sulfoxide",
+      "tretinoin"
+    ],
+    "temperature": 0.7,
+    "prompts_sha256": "c06e014ae2358007675fe17f8ee582774c1a38eec108d5ffa788db4e422ebd3a"
+  },
+  "max_new_tokens": 128,
+  "predictions": [
+    {
+      "drug": "adapalene",
+      "text": "+PPM1N +IFI27L1 +RHEBL1 +PMM1 +SPRED3",
+      "ended": true
+    },
+    {
+      "drug": "bexarotene",
+      "text": "+EYS +SHMT2 +GFER +PLCB3 +IL1R1 +CDC34 +DPP7 +ROR1 +SEPHS2 +ZNF730 +PLEKHG4 +ZNF668",
+      "ended": true
+    },
+    {
+      "drug": "dimethyl sulfoxide",
+      "text": "+TTC39A +SPRING1 +PPM1N +IFI27L1 +UBXN11 +PMM1",
+      "ended": true
+    },
+    {
+      "drug": "tretinoin",
+      "text": "+HSPA1A +SHMT2 +DCAF17 +KLHL25 +MLF2 +R3HCC1 +SNCA +TTC7A +TMEM106B +ZC2HC1A +PPIA +CEP72 +RTN1 +LTBP3 +CDC26 +FERMT3",
+      "ended": true
+    }
+  ]
+}
