@@ -45,7 +45,7 @@ def prepare(archive, write):
     s2 = raw.split("Table S2:", 1)[1].split("*D: Donor", 1)[0]
     assert s2.index("VX-770") < s2.index("G1837") < s2.index("Icenticaftor")
     rows = []
-    for donor, values in re.findall(r"^(D\d) (\d[^\n]+)", s2, re.M):
+    for donor, values in re.findall(r"^(D\d) (\d[^\n]+)", s2, re.MULTILINE):
         pairs = re.findall(r"(\d+\.\d+) ± (\d+\.\d+)", values)
         assert len(pairs) == 4
         vehicle, vehicle_error = map(float, pairs[0])

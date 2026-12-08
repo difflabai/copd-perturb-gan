@@ -13,17 +13,17 @@ def choices(g, ranking):
     best = max(0.0, g.increment.max())
     chosen = g.loc[ranking[0]]
     realized = chosen.increment
-    return dict(
-        selected=ranking[0],
-        increment=realized,
-        best=best,
-        shortfall=best - realized,
-        fraction=realized / best if best > 0 else np.nan,
-        mae=abs(g.increment - g.predicted_increment).mean(),
-        prediction_span=g.predicted_increment.max() - g.predicted_increment.min(),
-        tied_at_top=(g.predicted_increment == g.predicted_increment.max()).sum(),
-        best_of_top_two=g.loc[ranking[:2]].increment.max(),
-    )
+    return {
+        "selected": ranking[0],
+        "increment": realized,
+        "best": best,
+        "shortfall": best - realized,
+        "fraction": realized / best if best > 0 else np.nan,
+        "mae": abs(g.increment - g.predicted_increment).mean(),
+        "prediction_span": g.predicted_increment.max() - g.predicted_increment.min(),
+        "tied_at_top": (g.predicted_increment == g.predicted_increment.max()).sum(),
+        "best_of_top_two": g.loc[ranking[:2]].increment.max(),
+    }
 
 
 def evaluate(write):
@@ -43,6 +43,18 @@ def evaluate(write):
         )
     units = pd.DataFrame(rows)
     table(units, "donor_choices.csv", write)
+    final_rows = units[units.updates.isin([0, 3000])]
+    omissions = []
+    for donor in d.donor.unique():
+        remaining = (
+            final_rows[final_rows.donor != donor]
+            .groupby("method")[["shortfall", "mae"]]
+            .mean()
+            .reset_index()
+        )
+        remaining.insert(0, "omitted_from_scoring", donor)
+        omissions.append(remaining)
+    table(pd.concat(omissions, ignore_index=True), "donor_influence.csv", write)
     summaries = []
     for (method, step), g in units.groupby(["method", "updates"]):
         summaries.append(
