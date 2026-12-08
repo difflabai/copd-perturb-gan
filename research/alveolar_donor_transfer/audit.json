@@ -1,0 +1,44 @@
+{
+  "folds": [
+    {
+      "fold": 0,
+      "largest_donor_sampling_share_deviation": 0.002760416666666682,
+      "test_cells": 265,
+      "training_cells": 1362,
+      "training_donors": 8
+    },
+    {
+      "fold": 1,
+      "largest_donor_sampling_share_deviation": 0.003604166666666686,
+      "test_cells": 1226,
+      "training_cells": 401,
+      "training_donors": 8
+    },
+    {
+      "fold": 2,
+      "largest_donor_sampling_share_deviation": 0.003604166666666686,
+      "test_cells": 136,
+      "training_cells": 1491,
+      "training_donors": 8
+    }
+  ],
+  "matched_historical_donors": 22,
+  "max_historical_empirical_difference": 1.1936379240573558e-07,
+  "recipes": {
+    "challenger": {
+      "critic_formulation": "unified_v17",
+      "prior_regularizer": "unified_v17",
+      "rhbi_eps": 0.45,
+      "rhbi_rho": 7.5,
+      "rhbi_weight": 0.0
+    },
+    "primary": {
+      "critic_formulation": "unified_v17",
+      "prior_regularizer": "unified_v17",
+      "rhbi_eps": 0.35,
+      "rhbi_rho": 6.0,
+      "rhbi_weight": 0.0
+    }
+  },
+  "release": "0.16.2"
+}

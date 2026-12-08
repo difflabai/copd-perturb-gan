@@ -4,13 +4,13 @@
 
 [Fit the current patient-outcome model with the shared ALZ Unified v17 formulation](research/replication_priorities/risk_readout/README.md)
 
-**Current decision.** Daptomycin repeated a weak predicted RNA shift. On a 55-drug retrospective check, measured A549 responses found four HCC515 hits in five picks, compared with three for the AT2 model.
+**Current decision.** The latest ALZ Unified v17 model reproduced only 1.1–4.5% of the measured separation between COPD and control cell profiles. Daptomycin's v17 RNA score changed sign between runs, and measured-cell ranking produced more hits in the five-drug HCC515 test. The model's budesonide-associated airway RNA shift missed its independent fluticasone replication criterion. Keep the functional repair decision with independent human COPD cultures. [Alveolar donors and randomized patients](research/alveolar_donor_transfer/README.md)
 
 [Research overview](RESEARCH.md) · [Candidate leaderboard](RESEARCH.md#candidate-leaderboard) · [Benchmark leaderboard](RESEARCH.md#benchmark-leaderboard) · [Branded report](https://difflabai.github.io/copd-perturb-gan/)
 
 [Read the 355-drug research report](https://difflabai.github.io/copd-perturb-gan/screen.html) · [Download the trained models](https://github.com/difflabai/copd-perturb-gan/releases/tag/v0.1.0) · [Model card and quickstart](MODEL_CARD.md)
 
-**A 355-drug model screen found one reproducible RNA lead, the peptide antibiotic daptomycin.** Its weaker-cohort score fell from +0.014 to +0.003 on repeat. We found no matching measured lung-cell response for it, no OTC candidate passed both runs, and the screen provides no evidence of recovered lung tissue or breathing capacity. [All 355 rankings](results/expanded/screen_ranks.csv) · [Repeat decisions](results/expanded/repeat_decisions.csv)
+**The original 355-drug model screen found one repeatable RNA lead, the peptide antibiotic daptomycin.** Its weaker-cohort score fell from +0.014 to +0.003 on repeat. We found no matching measured lung-cell response for it, no OTC candidate passed both runs, and the screen provides no evidence of recovered lung tissue or breathing capacity. [All 355 rankings](results/expanded/screen_ranks.csv) · [Repeat decisions](results/expanded/repeat_decisions.csv)
 
 The project asks whether a drug can preserve breathing capacity and daily function after long-term smoking, and eventually recover function already lost. The project focuses on alveolar type II (AT2) cells, which maintain the lining of the air sacs. The available measurements are snapshots of human lung RNA, spirometry and a published mouse perturbation study. [Study design and amendments](protocols/pilot.md) · [Reproduction and model use](REPRODUCE.md)
 

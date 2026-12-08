@@ -1,4 +1,8 @@
-# Reproduce the smoking-related COPD pilot
+# Reproduce the COPD alveolar models
+
+The current training and sampling CLIs default to the same Unified v17 formulation as ALZ. Use Python 3.11 and [current requirements](requirements.txt), run `python scripts/fetch.py` and `python scripts/primary.py` from the repository root, then run `python scripts/train.py --workers 6`. The repository supplies the original fold projections. Use `--verify` to reproduce every archived v17 array. Sample with `python scripts/sample.py --condition copd --seed 22 --count 4`. The [donor transfer study](research/alveolar_donor_transfer/README.md) gives the full evaluation commands.
+
+## Historical smoking-related COPD pilot
 
 Run from the repository root with Python 3.11. The local environment is available at `.venv/bin/python`. A clean installation needs a CUDA-enabled PyTorch build for CellGemma. The CPU analyses and saved-checkpoint replay use the same environment. The original run used PyTorch 2.14.1+cu130 and an RTX A6000 for the Google model. The frozen local ParticleGAN wheel and the PyPI 0.10.0 wheel contained identical Python source in all 93 modules. The drug panel contains the PubChem identifiers and exact molecular structures. [Requirements](requirements-reproduce-0.10.0.txt) · [Chemical structures](data/compounds.csv)
 
@@ -26,7 +30,7 @@ done
 python scripts/compare_arms.py
 ```
 
-For a new fit after preparing the cohort, `python scripts/train.py --workers 6` prepares the folds and trains the corrected all-cell model with nested duration selection. The explicit pilot flag above reproduces the historical comparison.
+With the historical 0.10.0 requirements, `python scripts/train.py --arm native_all --workers 6` prepares the folds and fits the corrected all-cell EMPF model with nested duration selection. The pilot flag above reproduces the original 300-update comparison.
 
 The acquisition manifest pins 28 public inputs by URL, byte count and SHA-256. `fetch.py --verify-only` checks the local copies. GEO sometimes republishes series matrices with revised metadata and HGNC updates its orthology table. Drugs@FDA updates its archive regularly. A digest mismatch requires reviewing and versioning the new source before reusing these results. The five human cohorts and the mouse experiment retain their source terms. [Input manifest](data/sources.json)
 
@@ -41,7 +45,7 @@ python scripts/figure.py
 python scripts/verify.py
 ```
 
-`scripts/compounds.py` can refresh chemical structures from PubChem. Review changes against the committed panel before rerunning inference. The three original 300-update runs per fold are under `models/at2/` with the training-only gene panels, principal-component loadings and scaling factors. The original duration confirmation stores its selected and terminal weights under `models/duration/`. New fits and the sampling CLI default to explicit EMPF diagnosis conditioning and fresh donor-balanced cells (`native_all`). The comparison arm `native_fixed` uses the same diagnosis conditioning with the pilot minibatches. Both store selected and terminal weights under `models/conditional/`. Pass `--arm legacy` to replay the previous duration-selected model. Each sample is an eight-dimensional cell-expression summary in that fold's standardized principal-component coordinates. The model supports COPD and smoking-exposed control conditions.
+`scripts/compounds.py` can refresh chemical structures from PubChem. Review changes against the committed panel before rerunning inference. The three original 300-update runs per fold are under `models/at2/` with the training-only gene panels, principal-component loadings and scaling factors. The original duration confirmation stores its selected and terminal weights under `models/duration/`. The historical `native_all` arm uses explicit EMPF diagnosis conditioning and fresh donor-balanced cells. The comparison arm `native_fixed` uses the same diagnosis conditioning with the pilot minibatches. Both store selected and terminal weights under `models/conditional/`. Pass `--arm legacy` to replay the previous duration-selected model. Each sample is an eight-dimensional cell-expression summary in that fold's standardized principal-component coordinates. The model supports COPD and smoking-exposed control conditions.
 
 ```bash
 python scripts/sample.py --fold 0 --seed 11 --condition copd --count 32
