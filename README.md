@@ -1,5 +1,7 @@
 # Smoking-related COPD and alveolar repair
 
+[Did chlorhexidine mouth rinse improve respiratory health and daily symptoms in COPD?](research/chlorhexidine_symptoms/README.md)
+
 [Which COPD add-ons reduced attacks, and which would the model have missed?](research/replication_priorities/README.md)
 
 [Fit the current patient-outcome model with the shared ALZ Unified v17 formulation](research/replication_priorities/risk_readout/README.md)
