@@ -85,19 +85,30 @@ def clinical(d, write):
                 }
             )
     table(pd.DataFrame(summary), "mean_changes.csv", write)
+    return records.reference_flag
 
 
-def score(d, write):
+def score(d, reference_flag, write):
     f = pd.read_csv(HERE / "forecasts.csv", float_precision="round_trip")
     held = d[d.fold >= 0]
     assert len(held) == 19 and set(f.case) == set(held.index)
     rows = []
     errors = {}
+    consistent = ~reference_flag.loc[held.index].to_numpy()
+    sensitivity = []
     for method, p in f.groupby("method", sort=False):
         p = p.set_index("case", verify_integrity=True).loc[held.index]
         assert (p.training_fold.to_numpy() == held.fold).all()
         loss = (p.prob_joint.to_numpy() - held.joint.to_numpy()) ** 2
         errors[method] = loss
+        sensitivity.append(
+            {
+                "method": method,
+                "held_people": consistent.sum(),
+                "joint_events": held.joint.to_numpy()[consistent].sum(),
+                "brier": loss[consistent].mean(),
+            }
+        )
         rows.append(
             {
                 "method": method,
@@ -112,6 +123,7 @@ def score(d, write):
             }
         )
     table(pd.DataFrame(rows), "model_scores.csv", write)
+    table(pd.DataFrame(sensitivity), "reference_sensitivity.csv", write)
     ix = np.random.default_rng(226810).integers(len(held), size=(20000, len(held)))
     pairs = []
     for method in ["mean", "nearest5", "ridge_logistic", "unchanged"]:
@@ -134,5 +146,5 @@ if __name__ == "__main__":
     parser.add_argument("--write", action="store_true")
     args = parser.parse_args()
     data = people(args.cache)
-    clinical(data, args.write)
-    score(data, args.write)
+    flags = clinical(data, args.write)
+    score(data, flags, args.write)
