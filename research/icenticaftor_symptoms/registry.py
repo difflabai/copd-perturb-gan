@@ -66,12 +66,12 @@ def observations(measure, visit):
             0 if name == "Placebo" else int(re.fullmatch(r"QBW251 (\d+)\s*mg", name)[1])
         )
         rows.append(
-            dict(
-                dose=dose,
-                n=denoms[ident],
-                value=float(item["value"]),
-                spread=float(item["spread"]) if "spread" in item else None,
-            )
+            {
+                "dose": dose,
+                "n": denoms[ident],
+                "value": float(item["value"]),
+                "spread": float(item["spread"]) if "spread" in item else None,
+            }
         )
     return pd.DataFrame(rows).set_index("dose")
 
@@ -100,15 +100,15 @@ def week12(record, trial):
             for dose, arm in vals.loc[vals.index.isin([25, 75, 150, 300])].iterrows():
                 control = vals.loc[0]
                 rows.append(
-                    dict(
-                        endpoint=endpoint,
-                        dose=dose,
-                        active_n=int(arm.n),
-                        placebo_n=int(control.n),
-                        active=scale * arm.value,
-                        placebo=scale * control.value,
-                        effect=scale * (arm.value - control.value),
-                    )
+                    {
+                        "endpoint": endpoint,
+                        "dose": dose,
+                        "active_n": int(arm.n),
+                        "placebo_n": int(control.n),
+                        "active": scale * arm.value,
+                        "placebo": scale * control.value,
+                        "effect": scale * (arm.value - control.value),
+                    }
                 )
     out = pd.DataFrame(rows)
     pivot = out.pivot(index="dose", columns="endpoint", values="effect")

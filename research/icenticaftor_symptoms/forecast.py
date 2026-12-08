@@ -6,16 +6,19 @@ import json
 import numpy as np
 import pandas as pd
 
-from fit import SPEC_FILE, profiles
+from fit import SPEC_FILE, profiles, projection
 from registry import ENDPOINTS, HERE, table
 
 STEPS = (750, 1500, 3000)
 
 
 def conditional(draws, mean, sd):
-    distance = np.abs(draws[:, 0] - (np.log(300) - mean[0]) / sd[0])
+    _, axes, original_mean, original_sd = projection()
+    coordinates = draws.astype(float) * sd + mean
+    restored = (coordinates @ axes) * original_sd + original_mean
+    distance = np.abs(restored[:, 0] - np.log(300))
     nearest = np.argsort(distance, kind="stable")[: round(0.05 * len(draws))]
-    chosen = draws[nearest].astype(float) * sd + mean
+    chosen = restored[nearest]
     return (
         chosen[:, 1:].mean(axis=0),
         np.exp(chosen[:, 0]).min(),
@@ -59,7 +62,7 @@ def forecast(write):
             forecasts[(setting, step)] = np.mean(seeds, axis=0)
     table(pd.DataFrame(detail), "seed_forecasts.csv", write)
     rows = [
-        dict(method=m, step=s, endpoint=e, forecast=v)
+        {"method": m, "step": s, "endpoint": e, "forecast": v}
         for (m, s), values in forecasts.items()
         for e, v in zip(ENDPOINTS, values)
     ]

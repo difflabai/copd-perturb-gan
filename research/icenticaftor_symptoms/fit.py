@@ -28,9 +28,25 @@ def profiles():
     return np.column_stack([np.log(frame.index.to_numpy()), frame[ENDPOINTS]])
 
 
+def projection():
+    raw = profiles()
+    mean, sd = raw.mean(axis=0), raw.std(axis=0)
+    z = (raw - mean) / sd
+    _, singular, axes = np.linalg.svd(z, full_matrices=False)
+    rank = np.linalg.matrix_rank(z)
+    assert rank == 3 and singular[rank] < 1e-12
+    axes = axes[:rank]
+    axes *= np.sign(axes[np.arange(rank), np.abs(axes).argmax(axis=1)])[:, None]
+    coordinates = z @ axes.T
+    np.testing.assert_allclose(
+        (coordinates @ axes) * sd + mean, raw, rtol=0, atol=2e-13
+    )
+    return coordinates, axes, mean, sd
+
+
 def run(setting, seed, write):
     torch.set_num_threads(1)
-    raw = profiles()
+    raw, _, _, _ = projection()
     digest = hashlib.sha256(raw.astype("<f8").tobytes()).hexdigest()
     fit_values(
         "dose", setting, seed, write, raw, digest, HERE / "weights", verify_wheel=False
