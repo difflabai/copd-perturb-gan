@@ -18,6 +18,8 @@ In IMPACT, 51.7% on triple therapy and 49.6% on dual bronchodilation had neither
 
 At eight weeks, 6/17 participants on added inspiratory training and 0/18 on endurance training alone met both walking and balance thresholds. The signal weakened with a stricter balance threshold or a self-rated confidence outcome. [Paired rehabilitation outcomes](research/replication_priorities/paired_rehabilitation/README.md)
 
+Training the shared ALZ formulation on actual alveolar cells recovered 1.1–4.5% of the measured COPD–control separation. A positive budesonide-associated RNA shift in DISARM missed the independent six-month fluticasone replication criterion in GLUCOLD. Measured-cell ranking found four of five RNA hits in HCC515. The v17 screen found three. [Drug rankings, donor measurements and randomized patients](https://github.com/difflabai/copd-perturb-gan/blob/f828b0c17eba66eb6c85df6ac849d7466f8505eb/research/alveolar_donor_transfer/README.md)
+
 ## Research approach
 
 Build a route-specific catalogue of marketed drugs, including prescription, OTC and peptide products. Predict their RNA responses in alveolar type II (AT2) cells from three emphysema donors. Rank against two human comparisons of COPD with smoking-exposed controls, using the weaker of the two scores. Cross-check the leaders against measured drug responses, donor-balanced baselines and functional literature. The 355-drug catalogue contained 43 peptide or peptide-derived drugs. Its 63 OTC entries came from a drug registry, which leaves the dietary supplement market unsurveyed. [Frozen screen](protocols/expanded.md) · [Ingredients and routes](data/expanded_compounds.csv)
