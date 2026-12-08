@@ -1,5 +1,7 @@
 # Smoking-related COPD research models
 
+The [current AT2 fit and donor comparisons](research/alveolar_donor_transfer/README.md) use ParticleGAN 0.16.2 and the shared ALZ Unified v17 settings. The release below documents the archived EMPF checkpoints.
+
 **Release v0.1.0 · Differential AI Lab · 3 December 2026**
 
 The release contains two sets of locally trained networks. The ParticleGAN models sample gene-expression profiles from alveolar type II (AT2) cells conditional on COPD or smoking-control status. The FEV1 networks estimate lung function from a whole-lung expression sample and clinical covariates. The drug screen used Google's frozen CellGemma-E4B to predict each drug's RNA response. Its original weights are available from Google. [Research report](https://difflabai.github.io/copd-perturb-gan/) · [Google model and license](https://huggingface.co/google/cellgemma-e4b/tree/6212145e0131d3744171739ea5232afc6aaa7c76)
