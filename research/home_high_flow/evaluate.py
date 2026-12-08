@@ -13,14 +13,11 @@ BASELINES = ["arm_rate", "logistic", "stratum", "prior_admissions", "prior_days"
 
 def resample(groups, rng):
     groups = np.asarray(groups)
-    return np.concatenate(
-        [
-            rng.choice(ids, (4000, len(ids)), replace=True)
-            for g in np.unique(groups)
-            if len(ids := np.flatnonzero(groups == g))
-        ],
-        axis=1,
-    )
+    by_group = []
+    for group in np.unique(groups):
+        ids = np.flatnonzero(groups == group)
+        by_group.append(rng.choice(ids, (4000, len(ids)), replace=True))
+    return np.concatenate(by_group, axis=1)
 
 
 def interval(values):
@@ -194,7 +191,7 @@ def clinical(d, write):
     save(
         pd.DataFrame(
             [[len(v), coef, *interval(estimates)]],
-            columns=["n", "adjusted_ltOT_minus_hf", "lower", "upper"],
+            columns=["n", "adjusted_ltot_minus_hf", "lower", "upper"],
         ),
         "baseline_adjusted.csv",
         write,
@@ -255,7 +252,7 @@ def history_bounds(d, write):
                 "known_frequent_LTOT",
                 "known_infrequent_LTOT",
                 "missing_history_LTOT",
-                "complete_history_ltOT_minus_hf",
+                "complete_history_ltot_minus_hf",
                 "possible_low",
                 "possible_high",
             ],

@@ -3,7 +3,7 @@
 import hashlib
 import os
 from pathlib import Path
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
 
 import numpy as np
 import pandas as pd
@@ -23,7 +23,10 @@ def source(cache):
     if not file.exists():
         temp = file.with_suffix(f".{os.getpid()}.tmp")
         try:
-            with urlopen(URL, timeout=60) as stream:
+            request = Request(
+                URL, headers={"User-Agent": "research-reproducibility/1.0"}
+            )
+            with urlopen(request, timeout=60) as stream:
                 temp.write_bytes(stream.read())
             assert hashlib.sha256(temp.read_bytes()).hexdigest() == SHA
             temp.replace(file)
