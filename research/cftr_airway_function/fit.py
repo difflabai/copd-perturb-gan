@@ -10,7 +10,6 @@ from importlib.metadata import version
 import numpy as np
 import pandas as pd
 import torch
-
 from sources import DRUGS, HERE
 
 sys.path.insert(0, str(HERE.parent / "replication_priorities/risk_readout"))
@@ -27,7 +26,7 @@ from train import (
 STEPS = (750, 1500, 3000)
 
 
-def fit(donor, variant, seed, write):
+def fit(donor, variant, seed, write, arm=None):
     spec = json.loads(SPEC_FILE.read_text())
     assert hashlib.sha256(SPEC_FILE.read_bytes()).hexdigest() == ALZ_SPEC_SHA256
     assert version("particlegan") == spec["release"] and seed in spec["seeds"]
@@ -40,6 +39,11 @@ def fit(donor, variant, seed, write):
     mean = raw.mean(axis=0)
     sd = raw.std(axis=0)
     assert min(sd) > 0 and min(np.bincount(labels, minlength=len(DRUGS))) >= 2
+    n_conditions = len(DRUGS)
+    if arm is not None:
+        raw = raw[labels == DRUGS.index(arm)]
+        labels = np.zeros(len(raw), dtype=int)
+        n_conditions = 1
     cfg = spec["variants"][variant].copy()
     lr = cfg.pop("lr")
     stored = {
@@ -51,7 +55,7 @@ def fit(donor, variant, seed, write):
     with seeded_cpu_rng(seed):
         model = ConditionalPGAN(
             2,
-            len(DRUGS),
+            n_conditions,
             seed,
             recipe_name=spec["recipe"],
             learning_rate=lr,
@@ -71,9 +75,14 @@ def fit(donor, variant, seed, write):
             noise.sigma = spec["draw_jitter"]
             try:
                 draws = np.stack(
-                    [model.sample(k, 4096, seed=8003 + seed) for k in range(len(DRUGS))]
+                    [
+                        model.sample(k, 4096, seed=8003 + seed)
+                        for k in range(n_conditions)
+                    ]
                 )
-                assert draws.shape == (len(DRUGS), 4096, 2) and np.isfinite(draws).all()
+                assert (
+                    draws.shape == (n_conditions, 4096, 2) and np.isfinite(draws).all()
+                )
                 stored[f"standard_draws_{step}"] = draws
             finally:
                 noise.sigma = old
@@ -98,8 +107,11 @@ def fit(donor, variant, seed, write):
                     else np.array(json.dumps(v, sort_keys=True))
                 )
     path = HERE / "weights" / f"{donor}-{variant}-{seed}.npz"
+    if arm is not None:
+        path = HERE / "separate" / "weights" / arm / path.name
+        stored["arm"] = np.array(arm)
     if write:
-        path.parent.mkdir(exist_ok=True)
+        path.parent.mkdir(exist_ok=True, parents=True)
         np.savez_compressed(path, **stored)
     else:
         with np.load(path) as orig:
@@ -114,7 +126,12 @@ if __name__ == "__main__":
     p.add_argument("donor", choices=["D4", "D5", "D6", "D7"])
     p.add_argument("variant", choices=["primary", "challenger"])
     p.add_argument("seed", type=int, choices=[22, 251])
+    p.add_argument(
+        "--arm",
+        choices=DRUGS,
+        help="Fit one treatment arm with pooled training preprocessing",
+    )
     p.add_argument("--write", action="store_true")
     a = p.parse_args()
     torch.set_num_threads(1)
-    fit(a.donor, a.variant, a.seed, a.write)
+    fit(a.donor, a.variant, a.seed, a.write, a.arm)
