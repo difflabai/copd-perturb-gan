@@ -6,12 +6,13 @@ import json
 import os
 import sys
 from importlib.metadata import version
+from pathlib import Path
 
 import numpy as np
 import pandas as pd
 import torch
 
-from source import HERE
+HERE = Path(__file__).resolve().parent
 
 sys.path.insert(0, str(HERE.parent / "replication_priorities/risk_readout"))
 from train import (
@@ -58,12 +59,19 @@ def source_values(arm):
 
 def fit(arm, setting, seed, write):
     raw, digest = source_values(arm)
+    fit_values(arm, setting, seed, write, raw, digest, HERE / "weights")
+
+
+def fit_values(
+    arm, setting, seed, write, raw, digest, output_dir, *, verify_wheel=True
+):
     mean, sd = raw.mean(axis=0), raw.std(axis=0)
     x = (raw - mean) / sd
     assert hashlib.sha256(SPEC_FILE.read_bytes()).hexdigest() == ALZ_SPEC_SHA256
     spec = json.loads(SPEC_FILE.read_bytes())
     assert version("particlegan") == spec["release"]
-    check_pypi(spec)
+    if verify_wheel:
+        check_pypi(spec)
     cfg = spec["variants"][setting].copy()
     lr = cfg.pop("lr")
     out = {
@@ -119,10 +127,15 @@ def fit(arm, setting, seed, write):
                     if torch.is_tensor(value)
                     else np.array(json.dumps(value, sort_keys=True))
                 )
-    path = HERE / "weights" / f"{arm}-{setting}-{seed}.npz"
+    path = output_dir / f"{arm}-{setting}-{seed}.npz"
     if write:
         path.parent.mkdir(exist_ok=True)
-        np.savez_compressed(path, **out)
+        temporary = path.with_suffix(f".{os.getpid()}.npz")
+        try:
+            np.savez_compressed(temporary, **out)
+            temporary.replace(path)
+        finally:
+            temporary.unlink(missing_ok=True)
     else:
         with np.load(path) as saved:
             assert set(saved.files) == set(out)
