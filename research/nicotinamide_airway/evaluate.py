@@ -45,7 +45,7 @@ def estimate(g, baseline, post):
     }
 
 
-def clinical_contrasts(frames, write):
+def rna_contrasts(frames, write):
     effects = []
     for (cohort, visit), g in frames.items():
         active = g.arm.eq("NR")
@@ -193,6 +193,34 @@ def followup(cache, frames, write):
     save(pd.DataFrame(repeat), "persistence", write)
 
 
+def stability(frames, write):
+    rows = []
+    summaries = []
+    for visit in ["post", "followup"]:
+        g = frames["COPD", visit].copy()
+        g["delta"] = g.outcome - g.CXCL8
+        g["drop_by_half"] = g.delta.le(-1)
+        rows.append(
+            g[["id", "arm", "CXCL8", "outcome", "delta", "drop_by_half"]].assign(
+                visit=visit
+            )
+        )
+        contrasts = []
+        for idx in g.index:
+            grp = g.drop(index=idx).groupby("arm").delta.mean()
+            contrasts.append(grp.NR - grp.Placebo)
+        summaries.append(
+            {
+                "visit": visit,
+                "omissions": len(contrasts),
+                "min_ratio": 2 ** min(contrasts),
+                "max_ratio": 2 ** max(contrasts),
+            }
+        )
+    save(pd.concat(rows), "measured_changes", write)
+    save(pd.DataFrame(summaries), "leave_one_out", write)
+
+
 def evaluate(cache, write):
     frames = {}
     for cohort in ("COPD", "Control"):
@@ -206,10 +234,11 @@ def evaluate(cache, write):
     assert len(g) == len(frames["COPD", "post"]) and np.allclose(
         g.CXCL8, g.baseline, atol=1e-10
     )
-    clinical_contrasts(frames, write)
+    rna_contrasts(frames, write)
     forecast_errors(g, write)
     enrollment(g, f, write)
     followup(cache, frames, write)
+    stability(frames, write)
 
 
 if __name__ == "__main__":
