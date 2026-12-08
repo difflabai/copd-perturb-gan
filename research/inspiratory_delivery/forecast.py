@@ -5,7 +5,6 @@ import json
 
 import numpy as np
 import pandas as pd
-
 from fit import SPEC_FILE, values
 from source import ARMS, COUNTS, HERE, table
 

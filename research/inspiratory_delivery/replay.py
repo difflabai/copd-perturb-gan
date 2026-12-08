@@ -7,7 +7,6 @@ import os
 import numpy as np
 import pandas as pd
 import torch
-
 from fit import SPEC_FILE
 from forecast import metrics, readout, weights
 from source import ARMS, HERE, table
