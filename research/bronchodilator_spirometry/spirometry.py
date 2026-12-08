@@ -28,8 +28,7 @@ CHECKS = dict(
 )
 
 
-def source(cache, kind, wave, columns):
-    name = f"{kind}_{wave}.xpt"
+def download(cache, name, wave):
     file = cache / name
     if not file.exists():
         cache.mkdir(parents=True, exist_ok=True)
@@ -48,6 +47,11 @@ def source(cache, kind, wave, columns):
             temp.unlink(missing_ok=True)
     if hashlib.sha256(file.read_bytes()).hexdigest() != CHECKS[name]:
         raise ValueError(f"Unexpected CDC file {name}")
+    return file
+
+
+def source(cache, kind, wave, columns):
+    file = download(cache, f"{kind}_{wave}.xpt", wave)
     d, _ = pyreadstat.read_xport(file, usecols=["SEQN", *columns], encoding="ascii")
     assert set(d.columns) == {"SEQN", *columns}
     return d.set_index("SEQN", verify_integrity=True)

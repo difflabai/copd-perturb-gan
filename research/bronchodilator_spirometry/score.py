@@ -123,7 +123,7 @@ def all_offers(d, f):
     seen = d.ab.to_numpy()
     y = d.crossed.fillna(False).to_numpy(bool)
     models = {
-        name: g.loc[d.index].priority_all_90.to_numpy()
+        name: allocate(g.loc[d.index].priority_score, len(d) // 3)
         for name, g in f.groupby("method")
     }
     base = models[PRIMARY]
@@ -136,6 +136,9 @@ def all_offers(d, f):
             {
                 "method": name,
                 "budget": a.sum(),
+                "recorded_safety_exclusions_in_slots": a[
+                    d.SPXBSTAT.eq(4).to_numpy()
+                ].sum(),
                 "verified_in_slots": a[seen].sum(),
                 "known_reversals_in_slots": a[seen] @ y[seen],
                 "unknown_in_slots": a[~seen].sum(),
@@ -160,6 +163,11 @@ def evaluate(cache, write):
     table(performance(d, f, d.ab), "model_scores.csv", write)
     table(performance(d, f, d.abc), "quality_sensitivity.csv", write)
     table(all_offers(d, f), "all_candidates.csv", write)
+    table(
+        all_offers(d[~d.SPXBSTAT.eq(4)], f),
+        "without_recorded_safety_exclusions.csv",
+        write,
+    )
     groups = []
     for b, g in d.groupby("ab"):
         groups.append(
