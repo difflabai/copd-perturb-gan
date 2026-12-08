@@ -29,12 +29,36 @@ def metrics(pred, y, selected, scaled):
     }
 
 
+def confirmation_counts(choices, identity):
+    """Count tested compounds separately from compounds with missing follow-up."""
+    confirmation = pd.read_csv(HERE / "confirmation.csv").set_index("entry")
+    assert len(confirmation) == 15 and confirmation.index.is_unique
+    labels = identity.dropna(subset=["drug"]).set_index("drug").entry
+    assert labels.index.is_unique
+    rows = []
+    for (panel, method), selected in choices.groupby(["panel", "method"]):
+        names = selected.name if panel == "library" else selected.name.map(labels)
+        assert names.notna().all()
+        checks = confirmation.reindex(names)
+        row = {"panel": panel, "method": method, "choices": len(selected)}
+        for field, col in [
+            ("repurchase", "repurchase_increased_growth"),
+            ("organoid", "increased_bronchosphere_area"),
+            ("colony", "increased_colony_formation"),
+        ]:
+            row[field + "_tested"] = checks[col].count()
+            row[field + "_increased"] = checks[col].eq(True).sum()
+        rows.append(row)
+    return pd.DataFrame(rows)
+
+
 def evaluate(cache, write):
     m = matches(cache)
     df = pd.read_csv(HERE / "forecasts.csv").set_index("drug")
     ps = panels(cache, df)
     choices = pd.read_csv(HERE / "choices.csv")
     pd.testing.assert_frame_equal(choices, shortlist(ps), rtol=1e-9, atol=1e-10)
+    write_table("followup_counts.csv", confirmation_counts(choices, m), write)
     table = source(cache, "1").set_index("entry")[["z"]].rename(columns={"z": "donor1"})
     table["donor2a"] = source(cache, "2a").set_index("entry").z
     table = table.join(m.set_index("entry")[["drug", "match"]])

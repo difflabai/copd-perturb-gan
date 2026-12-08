@@ -84,9 +84,7 @@ def matches(cache):
         elif len(possible) == 1:
             drug, rule = (
                 possible[0],
-                "alias"
-                if parent(entry) != SUFFIX.sub("", k) and k in ALIASES
-                else "parent",
+                "alias" if k in ALIASES else "parent",
             )
         else:
             drug, rule = None, "ambiguous" if possible else "unmatched"
