@@ -1,5 +1,7 @@
 # Smoking-related COPD treatment research
 
+In people with severe emphysema and little or no collateral airflow, 41.8% gained at least 25 metres on the six-minute walk test with valves versus 19.6% on standard care at one year. Serious pneumothorax occurred in 34/128 valve recipients by day 45. A model trained on 17 UK valve recipients forecast 92.0% would gain at least 25 metres and none would gain 54 metres. The trial observed 30.5% at the larger threshold. Use trial rates for group discussions. [Valve forecasts, walking outcomes and procedural risk](research/valve_walking/README.md)
+
 In COPD donor cultures, measuring ivacaftor and one model-selected alternative captured the largest current in four of four people. Letting the model stop early missed the largest gain. In an independent five-donor airway experiment, SK-POT1 increased mucus bead velocity over ivacaftor in every donor. Keep both functional measurements in a new panel. [Second-assay predictions and paired transport outcomes](research/cftr_airway_function/second_assay/README.md)
 
 In a COPD pilot, a large sweat-chloride drop captured one of six measured symptom improvements. ParticleGAN matched the arm-only rule under the published labels and missed five improvements under the only two-label exchange consistent with the other figures. The predicted symptom advantage also failed to recur in a separate 12-week trial. Keep measuring symptoms regardless of the sweat result. [Held-out symptom predictions and independent trial comparison](research/ivacaftor_symptom_gate/README.md)

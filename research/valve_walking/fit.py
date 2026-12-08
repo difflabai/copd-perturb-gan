@@ -42,12 +42,17 @@ def source_values(arm):
         frame = pd.read_csv(datafile, keep_default_na=False, na_values=[""]).dropna(
             subset=["walk_m"]
         )
-        if arm == "absent":
+        if arm in ("absent", "absent_walk"):
             frame = frame[frame.cv == "No"]
         if arm == "nonpositive":
             frame = frame[frame.cv != "Yes"]
         values = np.column_stack([frame.walk_m, -frame.sgrq_change])
-        assert len(values) == {"absent": 17, "nonpositive": 19, "all": 23}[arm]
+        assert (
+            len(values)
+            == {"absent_walk": 17, "absent": 17, "nonpositive": 19, "all": 23}[arm]
+        )
+    if arm == "absent_walk":
+        values = values[:, :1]
     return values, hashlib.sha256(datafile.read_bytes()).hexdigest()
 
 
@@ -128,7 +133,9 @@ def fit(arm, setting, seed, write):
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("arm", choices=["all", "absent", "nonpositive", "sham"])
+    p.add_argument(
+        "arm", choices=["all", "absent", "nonpositive", "sham", "absent_walk"]
+    )
     p.add_argument("setting", choices=["primary", "challenger"])
     p.add_argument("seed", type=int, choices=[22, 251])
     p.add_argument("--write", action="store_true")
