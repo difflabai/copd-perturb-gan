@@ -5,7 +5,7 @@ import hashlib
 import re
 import subprocess
 from pathlib import Path
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
 
 import numpy as np
 import pandas as pd
@@ -22,7 +22,10 @@ def fetch(path, url, sha):
     if path.exists():
         data = path.read_bytes()
     else:
-        with urlopen(url, timeout=45) as stream:
+        request = Request(
+            url, headers={"User-Agent": "DiffLab-Research/1.0", "Accept": "*/*"}
+        )
+        with urlopen(request, timeout=45) as stream:
             data = stream.read()
     if hashlib.sha256(data).hexdigest() != sha:
         raise ValueError(f"Unexpected contents of {path.name}")
