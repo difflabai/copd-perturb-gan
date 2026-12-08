@@ -6,7 +6,6 @@ from pathlib import Path
 from urllib.request import urlopen
 from zipfile import ZipFile
 
-import numpy as np
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
@@ -22,9 +21,11 @@ def source(cache):
     path = cache / FILE
     if not path.exists():
         cache.mkdir(parents=True, exist_ok=True)
-        with urlopen(URL, timeout=60) as response:
-            with ZipFile(BytesIO(response.read())) as archive:
-                payload = archive.read(FILE)
+        with (
+            urlopen(URL, timeout=60) as response,
+            ZipFile(BytesIO(response.read())) as archive,
+        ):
+            payload = archive.read(FILE)
         assert hashlib.sha256(payload).hexdigest() == SHA
         path.write_bytes(payload)
     assert hashlib.sha256(path.read_bytes()).hexdigest() == SHA
@@ -37,20 +38,27 @@ def split(path):
     )
     assert frame.id.is_unique and frame.baseline.between(0, 100).all()
     for arm, group in frame.groupby("arm"):
-        order = sorted(group.index, key=lambda i: hashlib.sha256(
-            ("climb-v1|" + frame.at[i, "id"]).encode()
-        ).digest())
+        order = sorted(
+            group.index,
+            key=lambda i: hashlib.sha256(
+                ("climb-v1|" + frame.at[i, "id"]).encode()
+            ).digest(),
+        )
         frame.loc[order[::2], "split"] = "development"
         frame.loc[order[1::2], "split"] = "held"
     assert frame.groupby(["arm", "split"]).size().to_dict() == {
-        (arm, part): count for arm, count in zip(ARMS, (12, 10)) for part in ("development", "held")
+        (arm, part): count
+        for arm, count in zip(ARMS, (12, 10))
+        for part in ("development", "held")
     }
     return frame
 
 
 def development(path, frame):
     dev = frame.loc[frame.split.eq("development")].copy()
-    endpoint = pd.read_csv(path, usecols=[END], skiprows=lambda i: i > 0 and i - 1 not in dev.index)
+    endpoint = pd.read_csv(
+        path, usecols=[END], skiprows=lambda i: i > 0 and i - 1 not in dev.index
+    )
     dev["improvement"] = dev.baseline - endpoint[END].to_numpy()
     return dev
 

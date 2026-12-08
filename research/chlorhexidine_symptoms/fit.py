@@ -13,7 +13,6 @@ from source import ARMS, HERE, development, inputs, save, source, split
 sys.path.insert(0, str(HERE.parent))
 from valve_walking.fit import SPEC_FILE, check_pypi, fit_values
 
-
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("cache", type=Path)
@@ -25,11 +24,26 @@ if __name__ == "__main__":
     path = source(args.cache)
     dev = development(path, split(path))
     save(dev, "development.csv", args.write)
-    with ProcessPoolExecutor(max_workers=args.jobs, mp_context=multiprocessing.get_context("spawn")) as pool:
+    with ProcessPoolExecutor(
+        max_workers=args.jobs, mp_context=multiprocessing.get_context("spawn")
+    ) as pool:
         futures = []
-        for arm, variant, seed in itertools.product(ARMS, spec["variants"], spec["seeds"]):
+        for arm, variant, seed in itertools.product(
+            ARMS, spec["variants"], spec["seeds"]
+        ):
             raw, digest = inputs(dev.loc[dev.arm.eq(arm)])
-            futures.append(pool.submit(fit_values, arm, variant, seed, args.write, raw, digest,
-                                       HERE / "weights", verify_wheel=False))
+            futures.append(
+                pool.submit(
+                    fit_values,
+                    arm,
+                    variant,
+                    seed,
+                    args.write,
+                    raw,
+                    digest,
+                    HERE / "weights",
+                    verify_wheel=False,
+                )
+            )
         for future in futures:
             future.result()
