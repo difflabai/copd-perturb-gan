@@ -4,11 +4,11 @@ import argparse
 import gzip
 import json
 import sys
+from itertools import combinations
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
-
 from signatures import DRUGS, HERE, LUNG, project, records, training
 
 sys.path.insert(0, str(HERE.parents[1] / "scripts"))
@@ -99,6 +99,28 @@ def forecasts(raw):
 
 def lung_scores(raw, pred, write):
     vectors = forecasts(raw)
+    comparisons = [
+        (method, a, b, cosine(vectors[a][method], vectors[b][method]))
+        for method in (
+            "primary",
+            "matched_mean",
+            "projected_mean",
+            "primary_22_750",
+            "primary_251_750",
+            "primary_22_1500",
+            "primary_251_1500",
+            "primary_22_3000",
+            "primary_251_3000",
+        )
+        for a, b in combinations(DRUGS, 2)
+    ]
+    save(
+        pd.DataFrame(
+            comparisons, columns=["method", "drug_a", "drug_b", "forecast_cosine"]
+        ),
+        "between_drugs.csv",
+        write,
+    )
     for drug in {k[2] for k in pred} & set(DRUGS):
         matches = [s for (_, _, g), s in pred.items() if g == drug and len(s) == 32]
         if len(matches) != 6:
@@ -260,8 +282,9 @@ def decision(lines, donors, write):
             (
                 drug,
                 has,
-                bool(better),
-                bool(gemma),
+                bool(better) if has else None,
+                scores.get("cellgemma", np.nan),
+                int(group.cosine.notna().sum()),
                 group.cosine.mean(),
                 group.over_solvent.mean(),
                 pos,
@@ -278,7 +301,8 @@ def decision(lines, donors, write):
                 "drug",
                 "matched_lung_measurement",
                 "pgan_beats_both",
-                "positive_cellgemma_lung",
+                "cellgemma_lung_cosine",
+                "complete_drug_prefixes",
                 "mean_donor_cosine",
                 "mean_over_solvent",
                 "donor_seeds_above_solvent",

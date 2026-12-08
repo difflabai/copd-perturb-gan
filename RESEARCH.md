@@ -1,5 +1,7 @@
 # Smoking-related COPD treatment research
 
+Across four held-out lung drug exposures, ParticleGAN identified the correct retinoid label once and the same-compound measured mean identified it three times. In COPD capillary profiles, 16 of 42 drug and solvent prompts produced a complete response. No retinoid qualified for a repair study from these predictions. [Drug-specific inference and held-out measurements](research/retinoid_repair/README.md)
+
 Across 114 held-out COPD donors, the lowest lung osteoglycin expression group captured nine of 41 with FEV₁ below 50% predicted. In five of six COPD lungs, more damaged regions had higher OGN RNA. The human organoid response supports testing across the expression range and measuring recovery after a documented functional deficit. [Osteoglycin donor selection and lung function](research/osteoglycin_lung_function/README.md)
 
 ParticleGAN trained in a breathing-exercise trial would offer added inspiratory training to nobody at a ten-point minimum benefit. In the independent 35-man pilot, 15/17 versus 10/18 gained at least 30 m. A larger sham-controlled trial found no added mean walking benefit. A separate stable-COPD trial supports home delivery for access. [Randomized offer comparison and service costs](research/replication_priorities/rehabilitation_offers/README.md)
