@@ -196,6 +196,18 @@ def clinical(data, write):
     save(pd.DataFrame(bounds), "bounds.csv", write)
 
 
+def adjusted_difference(y, design):
+    """Treatment coefficient (second column) and HC3 t interval."""
+    x = np.column_stack(design)
+    beta = np.linalg.lstsq(x, y, rcond=None)[0]
+    inv = np.linalg.inv(x.T @ x)
+    leverage = np.sum((x @ inv) * x, axis=1)
+    score = x * ((y - x @ beta) / (1 - leverage))[:, None]
+    se = np.sqrt((inv @ (score.T @ score) @ inv)[1, 1])
+    margin = t.ppf(0.975, len(y) - x.shape[1]) * se
+    return beta[1], beta[1] - margin, beta[1] + margin
+
+
 def severity(d, write):
     rows = []
     for group, frame in [
@@ -211,24 +223,18 @@ def severity(d, write):
             g = frame.loc[frame.complete].assign(
                 cough0=lambda x: (x.day0 + x.night0) / 2
             )
-            x = np.column_stack(
-                [np.ones(len(g)), g.arm.eq("NAC"), g[baseline] - g[baseline].mean()]
+            estimate, lo, hi = adjusted_difference(
+                g[outcome].to_numpy(),
+                [np.ones(len(g)), g.arm.eq("NAC"), g[baseline] - g[baseline].mean()],
             )
-            y = g[outcome].to_numpy()
-            beta = np.linalg.lstsq(x, y, rcond=None)[0]
-            inv = np.linalg.inv(x.T @ x)
-            leverage = np.sum((x @ inv) * x, axis=1)
-            score = x * ((y - x @ beta) / (1 - leverage))[:, None]
-            se = np.sqrt((inv @ (score.T @ score) @ inv)[1, 1])
-            margin = t.ppf(0.975, len(y) - x.shape[1]) * se
             rows.append(
                 {
                     "cohort": group,
                     "endpoint": outcome,
                     "n": len(g),
-                    "adjusted_NAC_minus_AMB": beta[1],
-                    "lo": beta[1] - margin,
-                    "hi": beta[1] + margin,
+                    "adjusted_NAC_minus_AMB": estimate,
+                    "lo": lo,
+                    "hi": hi,
                 }
             )
     save(pd.DataFrame(rows), "baseline_adjusted.csv", write)

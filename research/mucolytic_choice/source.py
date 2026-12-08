@@ -77,6 +77,10 @@ def patients(cache, stage):
                     sheet_night_change=o[8].value,
                     sheet_cat_change=o[11].value,
                 )
+            if stage == "scoring":
+                r.update(
+                    adherence=c[7].value, medications=c[8].value, remaining=c[9].value
+                )
             rows.append(r)
     finally:
         book.close()
