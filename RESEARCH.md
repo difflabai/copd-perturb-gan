@@ -1,5 +1,7 @@
 # Smoking-related COPD treatment research
 
+In airway cells from four COPD donors, a held-out model picked the strongest CFTR drug twice. Ivacaftor and icenticaftor tested separately captured at least 89% of the largest current increase in all four. Three other donors had no drug measurements. The two-drug comparison is a candidate for a new donor experiment. [Measured airway function, model predictions and randomized evidence](research/cftr_airway_function/README.md)
+
 Across four held-out lung drug exposures, ParticleGAN identified the correct retinoid label once and the same-compound measured mean identified it three times. In COPD capillary profiles, 16 of 42 drug and solvent prompts produced a complete response. No retinoid qualified for a repair study from these predictions. [Drug-specific inference and held-out measurements](research/retinoid_repair/README.md)
 
 Across 114 held-out COPD donors, the lowest lung osteoglycin expression group captured nine of 41 with FEV₁ below 50% predicted. In five of six COPD lungs, more damaged regions had higher OGN RNA. The human organoid response supports testing across the expression range and measuring recovery after a documented functional deficit. [Osteoglycin donor selection and lung function](research/osteoglycin_lung_function/README.md)
