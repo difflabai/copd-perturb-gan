@@ -14,7 +14,6 @@ import numpy as np
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
-BASE = "https://ftp.ncbi.nlm.nih.gov/geo"
 PLATFORMS = {
     "GPL10558": "GSE76925",
     "GPL14550": "GSE47460",
