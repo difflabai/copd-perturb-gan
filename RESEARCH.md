@@ -18,6 +18,8 @@ In IMPACT, 51.7% on triple therapy and 49.6% on dual bronchodilation had neither
 
 At eight weeks, 6/17 participants on added inspiratory training and 0/18 on endurance training alone met both walking and balance thresholds. The signal weakened with a stricter balance threshold or a self-rated confidence outcome. [Paired rehabilitation outcomes](research/replication_priorities/paired_rehabilitation/README.md)
 
+Mepolizumab prevented 21 moderate or severe exacerbations per 100 patient-years in stable COPD with high eosinophils on triple therapy. Starting it at discharge gave an estimated 188 versus 190 days alive before a first readmission or death over 48 weeks. Earlier maintenance trial hazards forecast the independent treatment difference more accurately than the ALZ ParticleGAN model. [Trial curves, function, harms and locked forecasts](https://github.com/difflabai/copd-perturb-gan/blob/aff67e6f46c795626b2229865eb4901c4abd6bd9/research/mepolizumab_discharge/README.md)
+
 ## Research approach
 
 Build a route-specific catalogue of marketed drugs, including prescription, OTC and peptide products. Predict their RNA responses in alveolar type II (AT2) cells from three emphysema donors. Rank against two human comparisons of COPD with smoking-exposed controls, using the weaker of the two scores. Cross-check the leaders against measured drug responses, donor-balanced baselines and functional literature. The 355-drug catalogue contained 43 peptide or peptide-derived drugs. Its 63 OTC entries came from a drug registry, which leaves the dietary supplement market unsurveyed. [Frozen screen](protocols/expanded.md) · [Ingredients and routes](data/expanded_compounds.csv)
