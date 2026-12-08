@@ -1,6 +1,22 @@
 # Smoking-related COPD treatment research
 
+ParticleGAN trained in a breathing-exercise trial would offer added inspiratory training to nobody at a ten-point minimum benefit. In the independent 35-man pilot, 15/17 versus 10/18 gained at least 30 m. A larger sham-controlled trial found no added mean walking benefit. A separate stable-COPD trial supports home delivery for access. [Randomized offer comparison and service costs](research/replication_priorities/rehabilitation_offers/README.md)
+
+Among 32 assessed men, all five walking below 350 m at baseline remained below it at eight weeks, while all 27 starting at or above 350 m stayed above or at it. Four of the five nevertheless gained at least 30 m. ParticleGAN reached the same five as the baseline walk. [External rehabilitation trial](research/replication_priorities/functional_checkpoint/README.md)
+
+Five days met REDUCE’s prespecified noninferiority criterion, with a mean cumulative prednisone dose 414 mg lower than after fourteen days. Re-exacerbation was documented in 56/156 versus 57/155. A ParticleGAN fit to an earlier three-versus-ten-day trial overpredicted risk after the five-day course by about 12 percentage points. The same result held using REDUCE’s published time-to-event estimates. [Reduced-course evidence and forecasts](research/replication_priorities/shorter_course/README.md)
+
+For 116 HOT-HMV participants with persistent hypercapnia after an acute COPD admission, adding home ventilation to oxygen gave about 87 additional days before the first readmission or death during one year. The primary ParticleGAN forecast underestimated the later-half gain by 13 days. Simpler forecasts were more accurate. [Trial curves and forecast results](research/replication_priorities/time_before_event/README.md) [Uncertainty and timing of the gain](research/replication_priorities/time_before_event/README.md#how-much-gain-is-supported)
+
 Can a drug preserve breathing capacity and everyday activity after smoking-related lung injury? Daptomycin repeated a small predicted RNA shift. The immediate decision is whether any candidate can recover function in damaged human alveolar cells.
+
+For exacerbation-prone COPD, three inhaler trials measured both attacks and pneumonia. Home ventilation after an admission addressed time to readmission or death. Forecast errors varied with the treatment setting. [Treatment decisions and cross-trial forecasts](research/replication_priorities/treatment_forecasts/README.md)
+
+The home-ventilation study recorded fewer early readmissions. Its one-year mortality results differed from stable outpatients, and forecasts for inhaler-associated pneumonia also changed across trial settings. [Local outcomes and forecasts](research/replication_priorities/local_outcomes/README.md)
+
+In IMPACT, 51.7% on triple therapy and 49.6% on dual bronchodilation had neither a recorded moderate/severe exacerbation nor confirmed pneumonia. The published overlap allows a direct check of the model forecast. [Joint treatment outcomes](research/replication_priorities/joint_outcomes/README.md)
+
+At eight weeks, 6/17 participants on added inspiratory training and 0/18 on endurance training alone met both walking and balance thresholds. The signal weakened with a stricter balance threshold or a self-rated confidence outcome. [Paired rehabilitation outcomes](research/replication_priorities/paired_rehabilitation/README.md)
 
 ## Research approach
 
