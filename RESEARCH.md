@@ -1,5 +1,7 @@
 # Smoking-related COPD treatment research
 
+After 16 people with advanced COPD switched home ventilation mode, 13 walked at least 30 m farther and three of those also had a rise of at least 5 mmHg in morning capillary CO₂. ParticleGAN assigned a probability of one to combined success for all six who missed that endpoint. The findings support measuring both outcomes in a controlled comparison. [Held-out forecasts and paired measurements](research/ventilation_mode/README.md)
+
 Among 111 smoking-exposed adults with baseline airflow obstruction, 45 crossed the 0.70 FEV₁/FVC threshold after albuterol. In 12, that crossing required a smaller recorded FVC, including six whose FEV₁ did not rise. The same pattern appeared in both earlier survey waves. In 37 confirmatory tests, a simple baseline volume-gap rule reached 30 crossings and ParticleGAN reached 26.5 after sharing ties. [Frozen individual forecasts, paired maneuvers and maintenance-inhaler outcomes](research/bronchodilator_spirometry/README.md)
 
 High exhaled nitric oxide predicted a larger biomarker fall on a steroid-containing inhaler in two randomized trials. An earlier 4.61-point advantage in symptom relief for the high versus low group was −0.30 points in the second trial. Among 20 people given budesonide, five improved in both symptoms and recorded airflow, and four of those five had inconsistent spirometry reference volumes. [Frozen patient forecasts and randomized inhaler comparisons](research/steroid_feno/README.md)
