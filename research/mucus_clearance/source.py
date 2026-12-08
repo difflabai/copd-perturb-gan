@@ -35,7 +35,7 @@ def values(source):
         raise ValueError(source)
     assert (
         series.index.is_unique
-        and len(series) == dict(basal=7, drug_current=4, bead_velocity=5)[source]
+        and len(series) == {"basal": 7, "drug_current": 4, "bead_velocity": 5}[source]
     )
     return series.to_numpy(dtype=float)[:, None]
 

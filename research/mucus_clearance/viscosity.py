@@ -1,12 +1,13 @@
 """Transfer a single-agent airway endpoint to a different compound, using observed cultures."""
 
 import argparse
-from pathlib import Path
 import re
+from pathlib import Path
 from zipfile import ZipFile
 
-from lxml import etree
 import pandas as pd
+from lxml import etree
+
 from public import document
 from source import csv_file
 
@@ -54,22 +55,22 @@ def panel(cache, labels):
         n = re.search(
             r"(\d+)\s+(?:observations?|samples?)\s+from\s+(\d+)\s+(?:COPD\s+)?lungs?",
             note,
-            re.I,
+            re.IGNORECASE,
         )
         a, at, cs, ct = [v[1] for v in vals]
-        record = dict(
-            panel=key,
-            drug=drug,
-            endpoint=endpoint,
-            air=a,
-            air_drug=at,
-            smoke=cs,
-            smoke_drug=ct,
-            recovered=(ct - cs) / (a - cs),
-            adjusted_p=data[-2][-1].split("*")[0].strip(),
-            model_coefficient=data[-2][-2],
-            model_notes=note,
-        )
+        record = {
+            "panel": key,
+            "drug": drug,
+            "endpoint": endpoint,
+            "air": a,
+            "air_drug": at,
+            "smoke": cs,
+            "smoke_drug": ct,
+            "recovered": (ct - cs) / (a - cs),
+            "adjusted_p": data[-2][-1].split("*")[0].strip(),
+            "model_coefficient": data[-2][-2],
+            "model_notes": note,
+        }
         for (label, _, sd), field in zip(
             vals, ["air", "air_drug", "smoke", "smoke_drug"]
         ):

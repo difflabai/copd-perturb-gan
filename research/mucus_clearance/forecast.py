@@ -47,18 +47,18 @@ def predictions():
     results = []
     for src in SOURCES:
         for (method, setting, seed, step), v in distributions(src):
-            vals = dict(
-                source=src,
-                method=method,
-                setting=setting,
-                seed=seed,
-                step=step,
-                mean=v.mean(),
-                median=np.median(v),
-                sd=v.std(),
-                min=v.min(),
-                max=v.max(),
-            )
+            vals = {
+                "source": src,
+                "method": method,
+                "setting": setting,
+                "seed": seed,
+                "step": step,
+                "mean": v.mean(),
+                "median": np.median(v),
+                "sd": v.std(),
+                "min": v.min(),
+                "max": v.max(),
+            }
             for cut in CUTS:
                 vals[f"p_low_{int(cut * 100)}"] = (
                     (v <= cut * HEALTHY).mean() if src == "basal" else np.nan
