@@ -5,7 +5,6 @@ from itertools import combinations
 
 import numpy as np
 import pandas as pd
-
 from sources import DRUGS, HERE, table
 
 
@@ -26,11 +25,12 @@ def choices(g, ranking):
     }
 
 
-def evaluate(write):
+def evaluate(write, separate=False):
+    output = "separate/" if separate else ""
     d = pd.read_csv(HERE / "measured.csv")
     # Round differences to the source precision. A printed 1.00 meets a 1-unit cutoff.
     d["increment"] = (d.current - d.vehicle).round(2)
-    f = pd.read_csv(HERE / "forecasts.csv")
+    f = pd.read_csv(HERE / output / "forecasts.csv")
     grouped = f.merge(d, on=["donor", "vehicle", "drug"], validate="many_to_one")
     rows = []
     for (method, step, donor), g in grouped.groupby(["method", "updates", "donor"]):
@@ -42,7 +42,7 @@ def evaluate(write):
             dict(method=method, updates=step, donor=donor, **choices(g, ranking))
         )
     units = pd.DataFrame(rows)
-    table(units, "donor_choices.csv", write)
+    table(units, output + "donor_choices.csv", write)
     final_rows = units[units.updates.isin([0, 3000])]
     omissions = []
     for donor in d.donor.unique():
@@ -54,7 +54,9 @@ def evaluate(write):
         )
         remaining.insert(0, "omitted_from_scoring", donor)
         omissions.append(remaining)
-    table(pd.concat(omissions, ignore_index=True), "donor_influence.csv", write)
+    table(
+        pd.concat(omissions, ignore_index=True), output + "donor_influence.csv", write
+    )
     summaries = []
     for (method, step), g in units.groupby(["method", "updates"]):
         summaries.append(
@@ -78,7 +80,21 @@ def evaluate(write):
             )
         )
     summary = pd.DataFrame(summaries)
-    table(summary, "scores.csv", write)
+    table(summary, output + "scores.csv", write)
+    if not separate:
+        observed_comparisons(d, write)
+    final = summary[(summary.method == "primary") & (summary.updates == 3000)].iloc[0]
+    baseline = summary[summary.method.isin(["training_mean", "nearest_vehicle"])]
+    passed = (
+        final.donors_at_80pct == sum(d.groupby("donor").increment.max() > 0)
+        and final.missed_at_one == 0
+        and final.mean_shortfall < baseline.mean_shortfall.min()
+    )
+    print(summary[(summary.updates.isin([0, 3000]))].to_string(index=False))
+    print("One assay per donor qualified:", bool(passed))
+
+
+def observed_comparisons(d, write):
     drug_sets = []
     for donor, g in d.groupby("donor"):
         current = g.set_index("drug").increment
@@ -169,18 +185,11 @@ def evaluate(write):
         "measurement_margins.csv",
         write,
     )
-    final = summary[(summary.method == "primary") & (summary.updates == 3000)].iloc[0]
-    baseline = summary[summary.method.isin(["training_mean", "nearest_vehicle"])]
-    passed = (
-        final.donors_at_80pct == sum(d.groupby("donor").increment.max() > 0)
-        and final.missed_at_one == 0
-        and final.mean_shortfall < baseline.mean_shortfall.min()
-    )
-    print(summary[(summary.updates.isin([0, 3000]))].to_string(index=False))
-    print("One assay per donor qualified:", bool(passed))
 
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--separate", action="store_true")
     p.add_argument("--write", action="store_true")
-    evaluate(p.parse_args().write)
+    a = p.parse_args()
+    evaluate(a.write, a.separate)
