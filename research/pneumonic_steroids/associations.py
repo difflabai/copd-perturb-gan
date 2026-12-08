@@ -43,11 +43,11 @@ def estimate(x, a, y):
     }
 
 
-def associations(frame):
+def associations(frame, outcome):
     sites = pd.get_dummies(frame.hospital, drop_first=True)
     x = np.column_stack([frame[FEATURES].to_numpy(float), sites])
     a = frame.steroid.to_numpy()
-    y = (~frame.delayed).to_numpy(int)
+    y = outcome.to_numpy(int)
     wheeze = frame.wheeze.to_numpy()
 
     def fit(idx):
@@ -83,4 +83,4 @@ if __name__ == "__main__":
     args = parser.parse_args()
     path = source(args.cache)
     frame = endpoints(path, cohort(path), development_only=False)
-    save(associations(frame), "associations.csv", args.write)
+    save(associations(frame, ~frame.delayed), "associations.csv", args.write)
