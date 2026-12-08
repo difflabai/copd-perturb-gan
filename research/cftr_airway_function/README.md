@@ -2,6 +2,8 @@
 
 **Keep all three drugs in a confirmatory donor experiment.** In cells from four people with COPD, the leading drug differed by donor. ParticleGAN picked the largest measured increase in airway ion current twice. Its choice retained at least 80% of the largest increase in three donors, but only 22% in the fourth. Two separate assays, ivacaftor and icenticaftor, captured at least 89% in all four. That pair emerged after comparing the results and needs a fresh donor test. [Prespecified decision](PROTOCOL.md) · [Observed single drugs and pairs](observed_panels.csv) [Separate drug model comparison](separate/README.md)
 
+With ivacaftor measured first, a two-assay model captured the highest current in all four donors. A model allowed to stop early missed the largest gain. [Second-assay predictions and five paired mucus-transport responses](second_assay/README.md)
+
 ![Measured and predicted current changes in four COPD donors](airway_currents.png)
 
 ## What actually changed in drug-treated cells?
