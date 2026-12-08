@@ -2,6 +2,7 @@
 
 import argparse
 import hashlib
+import json
 import subprocess
 import tempfile
 from pathlib import Path
@@ -29,16 +30,26 @@ def table(frame, name, write):
 
 
 def source_file(cache, name, url, digest):
+    def validate(data):
+        if name.endswith(".json"):
+            data = json.dumps(
+                json.loads(data),
+                sort_keys=True,
+                separators=(",", ":"),
+                ensure_ascii=False,
+            ).encode()
+        if hashlib.sha256(data).hexdigest() != digest:
+            raise ValueError(f"Changed source: {name}")
+
     cache.mkdir(exist_ok=True, parents=True)
     path = cache / name
     if not path.exists():
         with urlopen(url, timeout=45) as response:
             data = response.read()
-        if hashlib.sha256(data).hexdigest() != digest:
-            raise ValueError(f"Changed source: {name}")
+        validate(data)
         path.write_bytes(data)
-    if hashlib.sha256(path.read_bytes()).hexdigest() != digest:
-        raise ValueError(f"Incorrect {name}")
+    else:
+        validate(path.read_bytes())
     return path
 
 

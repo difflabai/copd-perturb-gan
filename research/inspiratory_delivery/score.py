@@ -10,7 +10,7 @@ from source import ARMS, HERE, source_file, table
 from statsmodels.stats.proportion import confint_proportions_2indep
 
 TRIAL = "NCT05165485"
-SHA = "1bb74546486269cea18de71380077edd7948c07a455d3e069b2ab3edbc46ef60"
+SHA = "e27ca8ca1e4e13e4246f2699bb29628ae4a9e23bd30a06f4b420cae00525de1b"
 ENDPOINTS = ("day85", "average", "day30", "day60", "fvc85", "response", "compex")
 
 
