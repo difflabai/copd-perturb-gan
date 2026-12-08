@@ -1,0 +1,12 @@
+group,level,n_as_printed,hazard_ratio,lower95,upper95
+stable dyspnea,eMRC <=3,160,0.65,0.35,1.22
+stable dyspnea,eMRC >3,78,1.11,0.77,1.61
+prior hospitalizations,none,79,0.92,0.50,1.68
+prior hospitalizations,one or more,159,0.98,0.68,1.42
+dyspnea and hospitalizations,eMRC <=3 and none,29,0.72,0.24,2.21
+dyspnea and hospitalizations,eMRC <=3 and one or more,49,0.64,0.30,1.36
+dyspnea and hospitalizations,eMRC >3 and none,50,1.02,0.49,2.11
+dyspnea and hospitalizations,eMRC >3 and one or more,62,1.41,0.75,1.76
+WHO clinical progression,no oxygen,98,0.93,0.58,1.50
+WHO clinical progression,mask or nasal cannula,119,0.93,0.58,1.48
+WHO clinical progression,NIV or high-flow nasal oxygen,21,1.29,0.43,3.84
