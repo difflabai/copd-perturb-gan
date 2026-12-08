@@ -1,0 +1,34 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "donor": "JK07",
+    "seed": 43,
+    "drugs": [
+      "bexarotene",
+      "dimethyl sulfoxide",
+      "tretinoin"
+    ],
+    "temperature": 0.7,
+    "prompts_sha256": "aa4b2f4d78caba798db94fa0d55b389edd90fe046bff4bf932c81decf3036545"
+  },
+  "max_new_tokens": 128,
+  "predictions": [
+    {
+      "drug": "bexarotene",
+      "text": "+HFM1 +GRID2 +BCL2L2-PABPN1 +UHRF1 +TANGO2 +WASHC1 +LINGO1 +ALK +SUN3 +WASHC1 +TMEM255B +MCRIP2 +NUDT2 +CCDC88B",
+      "ended": true
+    },
+    {
+      "drug": "dimethyl sulfoxide",
+      "text": "+DUSP22 -TIMP3 +BICDL1 -MT2A +ACSS2 -TXNIP +MYO1D -HLA-A +ENO1 -MT-CO2 +CLIP2 -MT-ND4 +KMT2C -MT-ND3 +GNA12 -HLA-E +CLCN2 -AQP1 +SEPTIN9 -PECAM1 +OSBPL1A -MT-CYB +ITPR3 -MT-ATP6 +EML5 -MT-CO3 +EHBP1L1 -HLA-B +UBR4 -MT-ND1 +CPNE8 -VIM +MLPH -TMSB4X +GLS -MT-CO1 +FOXJ3 -TMSB10 +ITGB5 -A2M +HARS1 -RPL10 +PLEC -S100A6 +VEGFA -MMRN2 +HK2 -RPS5 +MYO1D -EIF1 +SRCIN1 -RPLP1 +MDM4 -RPL28 +TTC7A -HSPB1 +SMYD3 -SNRK +ADGRL1 -RPS24 +CFAP92 -ADIRF +ARAP1 -RPS27A",
+      "ended": false
+    },
+    {
+      "drug": "tretinoin",
+      "text": "+EEF2 -EPAS1 +UGDH -PECAM1 +ALDOA -TMSB4X +SEPTIN9 -MT2A +LARP1 -MT-ND3 +DHRS2 -HLA-E +ACADVL -MT-CO2 +ITPR3 -MT-CYB +KRT18 -EDN1 +BCAP31 -MT-ND1 +LPCAT1 -MT-CO3 +HNRNPA2B1 -MMRN2 +FLNA -ETS2 +BRD2 -MT-ATP6 +MAT2A -IFITM3 +HDLBP -RPL13 +BRI3BP -RPS15 +SND1 -RPS27 +NONO -TPT1 +SLC2A1 -FRY +BRF1 -TMSB10 +PCNT -FGF2 +MAD1L1 -B2M +EIF4B -MT-ND4 +DDX39B -PDE4B +PCNT -CD44 +MYH9 -RPS27A +HSPA8 -HLA-DRA +PFKP -MT-ND2 +UBR4 -EVA1C +THOC6 -SERF2 +SEC13 -CLIC4",
+      "ended": false
+    }
+  ]
+}

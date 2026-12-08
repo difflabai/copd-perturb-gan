@@ -1,0 +1,34 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "donor": "JK07",
+    "seed": 17,
+    "drugs": [
+      "adapalene",
+      "bexarotene",
+      "dimethyl sulfoxide"
+    ],
+    "temperature": 0.7,
+    "prompts_sha256": "4992bef821fb407dffa220bae9c7224df90e6486fb15d6af129819a48207ed55"
+  },
+  "max_new_tokens": 128,
+  "predictions": [
+    {
+      "drug": "adapalene",
+      "text": "+ACSS2 +SBSPON +THOP1 +ZFPM1 +PHKG2 +DNAJA4 +MYEF2 +HACD4 +HACD4 +PMM1 +CIB2 +STXBP2 +MUTYH +RHEBL1 +RASSF1 +PPM1N +EPHX2 +CGRRF1",
+      "ended": true
+    },
+    {
+      "drug": "bexarotene",
+      "text": "+EIF5A2 +APOO +TANGO2 +FANCF +SERPINA1 +SHMT2 +FAM53A +POLE +ENTR1 +LINGO1 +ZNF555 +FAM83G +TMED9 +CDT1 +GPR160 +SUV39H1 +ESR2 +GINS3 +ZNF555 +TMEM255B +COL7A1 +GRB14 +BLOC1S1 +H1-5 +MAK +GFER +FEN1 +LRFN4 +WASHC1 +ERCC6L +PLEKHO2 +E2F8 +GINS2 +ALDH1B1 +TCF19 +DNAAF3 +LRFN4 +SLC25A10 +CRELD2 +XRCC2 +H2BC12 +PSMC3IP +ASF1B +GFER +CHTF18 +TCF19 +TMEM60 +GRTP1 +CTU1 +HEXIM2 +INCENP +WASHC1 +WDR45 +DDIAS +CTU1 +HSPA1B +DYNC2I2 +PKMYT1 +TEF +PARD6G +ZNF726 +PPP1R37 +CDC45 +CHAC1",
+      "ended": false
+    },
+    {
+      "drug": "dimethyl sulfoxide",
+      "text": "+C16ORF74 -ADGRL2 +GPRC5A -MT2A +AHNAK -TIMP3 +ITPR3 -TMSB4X +DYNC1H1 -TIE1 +MAP2K1 -TMSB10 +DUSP22 -ADIRF +P4HB -RDX +NIBAN2 -MARCKSL1 +CABIN1 -MECOM +PFKFB4 -RPLP1 +MCL1 -SLC39A8 +USP36 -RBM8A +ALDOA -SF3B6 +KMT2C -DAB2 +ENO1 -CCDC85B +CELSR1 -LRPAP1 +FBXO42 -PEA15 +PFKFB3 -ATF4 +PIGZ -S100A2 +CEP250 -TP53I3 +ITGB5 -SARM1 +DDX39B -ATP5F1D +SLC2A1 -MT-CO2 +YEATS2 -PMP22 +PTPRF -LMO4 +SCFD1 -HSP90AA1 +TTC3 -IMPDH2 +MAML1 -ARMCX1 +AGRN -RPL35A +PGK1 -CCND3 +PFKFB4 -TSPAN4",
+      "ended": false
+    }
+  ]
+}

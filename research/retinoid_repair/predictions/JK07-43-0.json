@@ -1,0 +1,40 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "donor": "JK07",
+    "seed": 43,
+    "drugs": [
+      "isotretinoin",
+      "am580",
+      "palovarotene",
+      "adapalene"
+    ],
+    "temperature": 0.7,
+    "prompts_sha256": "a6ddc0efddd88ce5ea317fe179963c5185e7e03fdeb8da8f012d343478f60500"
+  },
+  "max_new_tokens": 128,
+  "predictions": [
+    {
+      "drug": "isotretinoin",
+      "text": "+VPS28 -EPAS1 +LAMP3 -TMSB4X +SUPT6H -ADGRL2 +CABIN1 -HLA-E +SLC2A1 -MT-ATP6 +PARP12 -TMSB10 +PUM3 -KIAA1217 +CEP72 -MT-ND4 +DDX39B -MT-CO2 +CTNNBL1 -MT-CYB +BRI3BP -MT-CO3 +MCCC2 -MT-ND1 +AKAP1 -MT-ND3 +OSBPL3 -EEF1A1 +DIP2C -B2M +GCN1 -MT2A +EIF3L -VIM +MLLT1 -RPL10 +FKBP1A -MT-CO1 +ANKRD11 -MT-ND2 +CELSR3 -HLA-A +AGBL5 -ELMO1 +MYRF -EDN1 +PARP16 -MMRN2 +NEIL1 -A2M +PNLDC1 -S100A6 +ASB6 -ARHGAP15 +RECQL4 -ATP1B3 +MPP3 -MAL2 +MST1R -TMBIM6 +MTNR1A -C12ORF75 +BRSK2 -VIPR1",
+      "ended": false
+    },
+    {
+      "drug": "am580",
+      "text": "+ANGPTL4 -TIMP3 +TMSB10 -HLA-E +MET -ADGRL2 +SLC2A1 -B2M +PABPC1 -DACH1 +HMGA1 -IFI27 +MT-ND5 -GBP4 +MT-ND4 -TSC22D3 +DDX39B -SPARC +VEGFA -KCNMB4 +EGR1 -DMD +GAPDH -VIPR1 +ENO1 -DUSP4 +MT-CO1 -SVEP1 +SEPTIN9 -TMSB10 +LGALS3BP -PRDM5 +S100A14 -RPL28 +SRCIN1 -RGS20 +POU5F1 -COL4A2 +REXO4 -NME4 +TIMP1 -RPL26 +GLIPR1 -PIK3C2A +DNAH1 -SERF2 +SSUH2 -BCAR3 +TMPRSS4 -TNFSF12 +ZNF787 -F8 +IGFN1 -TMEM59 +SNRNP27 -DPYSL3 +ZNF787 -ZFHX4 +PEX5 -RGS20 +MMP14 -MLLT11 +TANGO2 -KLF6",
+      "ended": false
+    },
+    {
+      "drug": "palovarotene",
+      "text": "+CES1 +IL1R1 +DOCK3 +PMM1 +GUSB +SHMT2 +SLC35E2B +GSS +EMC7 +RPL18A",
+      "ended": true
+    },
+    {
+      "drug": "adapalene",
+      "text": "+SORL1 -MT2A +VEGFA -B2M +SPRY4 -HLA-E +SLC2A1 -PCK1 +AGRN -RPS27 +SKAP1 -TMSB10 +ZHX2 -TMSB4X +C6ORF132 -EEF1A1 +SEPTIN9 -RPS5 +PER2 -RPS29 +TMC5 -RGCC +NIBAN2 -RPS24 +MT-ND5 -HLA-C +IFIT3 -PNMA2 +ZMIZ1 -BDH2 +ATXN1 -RPL11 +HGD -RPS18 +SRCIN1 -UBA52 +TRAF7 -RPLP1 +GLIPR1 -SERF2 +RAB25 -RPS27A +EME2 -TPT1 +ZNF383 -PDE4B +CTSH -CHSY3 +POU5F1 -F8 +CDK9 -ZFHX4 +FAM234A -LCP1 +RAB11B -DPYSL3 +TRAF4 -TOX2 +TGFBR1 -IMPDH2 +PLXNB2 -RPL27 +ZNF697 -FTL",
+      "ended": false
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "config": {
+    "model": "google/cellgemma-e4b",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "nf4",
+    "donor": "JK24",
+    "seed": 43,
+    "drugs": [
+      "bexarotene",
+      "dimethyl sulfoxide",
+      "tretinoin",
+      "isotretinoin"
+    ],
+    "temperature": 0.7,
+    "prompts_sha256": "970ef65956bbfc4325bca9c20529520a135dfc0aadcaf483858ddd9b8c68d941"
+  },
+  "max_new_tokens": 128,
+  "predictions": [
+    {
+      "drug": "bexarotene",
+      "text": "+SEMA3C -EDN1 +HOXA5 +ADCY1 +C19ORF81 +POU6F1 +COL21A1 +ADRB2 +RTN1 +TRIM46 +TMEM143 +LEKR1",
+      "ended": true
+    },
+    {
+      "drug": "dimethyl sulfoxide",
+      "text": "+SAC3D1 +ZDHHC24 +RNF220",
+      "ended": true
+    },
+    {
+      "drug": "tretinoin",
+      "text": "+MAST2 +ACTR6 +CEP85 +R3HCC1 +SGTA +IRGQ +WDR89 +IRGQ +TBPL1",
+      "ended": true
+    },
+    {
+      "drug": "isotretinoin",
+      "text": "+ZNF395 +ANKFN1 +TBPL1 +R3HCC1 +SHMT2 +GPR137 +PPM1N",
+      "ended": true
+    }
+  ]
+}
