@@ -1,6 +1,8 @@
 # Smoking-related COPD and alveolar repair
 
-**Current decision.** Daptomycin repeated a weak predicted RNA shift. On a 55-drug retrospective check, measured A549 responses found four HCC515 hits in five picks, compared with three for the AT2 model.
+**Treatment decision · 11 December 2026**
+
+Luteolin stayed in both model shortlists across every donor and seed omission. Each ranking recovered two growth hits in three picks in a retrospective check. Test airway function at low exposure before drawing conclusions about repair. [Treatment decisions and model results](research/treatment/README.md) · [Earlier research PRs](research/treatment/previous.csv)
 
 [Research overview](RESEARCH.md) · [Candidate leaderboard](RESEARCH.md#candidate-leaderboard) · [Benchmark leaderboard](RESEARCH.md#benchmark-leaderboard) · [Branded report](https://difflabai.github.io/copd-perturb-gan/)
 

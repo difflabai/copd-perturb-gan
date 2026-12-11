@@ -1,6 +1,8 @@
 # Smoking-related COPD treatment research
 
-Can a drug preserve breathing capacity and everyday activity after smoking-related lung injury? Daptomycin repeated a small predicted RNA shift. The immediate decision is whether any candidate can recover function in damaged human alveolar cells.
+**Treatment decision · 11 December 2026**
+
+Luteolin stayed in both model shortlists across every donor and seed omission. Each ranking recovered two growth hits in three picks in a retrospective check. Test airway function at low exposure before drawing conclusions about repair. [Treatment decisions and model results](research/treatment/README.md) · [Earlier research PRs](research/treatment/previous.csv)
 
 ## Research approach
 
@@ -9,6 +11,8 @@ Build a route-specific catalogue of marketed drugs, including prescription, OTC 
 For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
 
 ## Candidate leaderboard
+
+**Earlier screens.** The tables preserve the original rankings and their endpoints. See the [Treatment decisions and model results](research/treatment/README.md) for which compounds merit follow-up now.
 
 Initial ranks use the predicted weaker-cohort cosine across 355 drugs. Positive values indicate a shift toward the smoking-exposed controls. Daptomycin was the only drug to pass the direction checks twice. The second run reused the same three donor prompts. [All initial ranks](results/expanded/screen_ranks.csv) · [Prespecified repeats](results/expanded/repeat_decisions.csv) · [Additional repeats](results/expanded/gate_repeat_decisions.csv)
 
@@ -54,7 +58,7 @@ Positive A549 RNA cosine against both human disease contrasts. Retrospective sen
 
 ## Next experiment
 
-First check response and active exposure in human COPD-derived epithelium. Iloprost and misoprostol supply literature-based comparators from post-smoke mouse epithelial cultures. For iloprost, include oxygenation and bronchospasm risk in the translational assessment. For daptomycin, establish activity in the alveolar environment before allocating a functional slot. Freeze model and evidence-based lists at equal budget, and evaluate on independent donors with a documented pretreatment deficit. Require recovery of epithelial function relative to vehicle, with viable cells and adequate free exposure. Test lung function, symptoms and activity in people before making a patient-benefit claim. [Mouse organoid study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8942365/) · [Iloprost trial](https://pubmed.ncbi.nlm.nih.gov/23300624/) · [Daptomycin and surfactant](https://pubmed.ncbi.nlm.nih.gov/15898002/)
+Check whether the growth seen with low-concentration luteolin translates to better barrier recovery in independent COPD airway donors, while preserving cilia and viable cells. Keep the 50 µM scratch result as a warning. Evidence of alveolar repair would require a separate experiment in damaged alveolar tissue. [Treatment decisions and model results](research/treatment/README.md)
 
 ## Evidence and reproduction
 
