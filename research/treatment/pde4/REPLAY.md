@@ -38,3 +38,17 @@ python -B compound.py "$DATA" --prepare
 ```
 
 The preparation verifies [four prompts](context.csv), the exact new structure and [training hashes](training.csv). Every held measurement is excluded.
+
+## From CellGemma states to the patient comparison
+
+```sh
+python -B compound.py "$DATA" --forward --device cuda:1 --write
+python -B compound.py "$DATA"
+python -B axes.py
+python -B participant.py "$DATA"
+python -B -m unittest discover -p 'test_*.py'
+```
+
+Skip the first command to replay the stored hidden states. Repeating that GPU command without `--write` verifies their bits in the recorded environment. The last three scripts verify frozen outputs by default. For a new copy, add `--write` to each script, then run without it. Make and commit the model and culture directions before running the participant step.
+
+The forecast head trains on available A549 RNA. The [model](compound.py) checks blank prompts in both COPD contexts and removes their activations. The [directions](axes.py) keep the landmark intersection separate from the full comparison. The [trial analysis](participant.py) reads participant-level inputs locally and publishes aggregate comparisons. Never use fitted directions from the same person to estimate generalization to that person.
