@@ -20,6 +20,8 @@ Require a functional change across independent donors, viable cells and credible
 
 ## What did ML add?
 
+[Simulated follow-up](https://github.com/difflabai/alz-perturb-gan/blob/4b8bd4b/research/treatment/monitoring/README.md) reached 19 of 30 people who missed the study goal in 20 slots. Logistic regression did as well. Splitting slots equally between programs reduced both counts to 17. The selected group had **lower symptom burden** at follow-up. Do not use this score to allocate help.
+
 * [Two of five chemistry picks met the growth threshold](airway/README.md) on the second screen. [CellGemma ranked quercetin sixth of eight](basal/README.md) against its measured RNA response.
 * [Independent ParticleGAN fits](current_v17/FULL_RNA.md) missed the best simple reference on whole-expression error. [The cilia comparison](cilia/README.md) shows why a model trained on both groups can lose their separation.
 * [Chemistry plus RNA](lincs/README.md) found one growth hit at the chosen level in five slots, tying three chemical neighbors. [Held donor ranks](cell_state/GENES.md) favor a measured reference. We’re checking how the [cell profile](cell_state/PROTOCOL.md) affects CellGemma’s drug choices.
