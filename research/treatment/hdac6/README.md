@@ -2,6 +2,8 @@
 
 **Compare ACY-1083 with [CHEMBL5410192](https://pubchem.ncbi.nlm.nih.gov/compound/135320993), compound 21 from [this oxadiazole study](https://doi.org/10.1021/acs.jmedchem.3c01269).** They engage the same tubulin readout in bronchial cells at similar concentrations despite different chemistry and very different short enzyme results. This gives an airway lab a concrete way to check whether the published functional effect tracks HDAC6 engagement. Neither has demonstrated that it helps a person with COPD breathe or maintain activity. [Short note for a collaborator](share.md)
 
+**[A check across all possible donor pairings](functional/README.md)** supports asking for replication. At the highest tested level, normalized transport rose from 8.7% to 72.7% of unchallenged control. The two lower levels delivered 9.6% and 24.7% of the largest gain, well below predictions based on the cell-line tubulin EC50. [Figure](functional/transport.png) · [Reading limits](functional/effects.csv)
+
 ## What has actually been measured?
 
 In [primary cultures from people with COPD](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0266310), ACY-1083 at nominal 10 µM reduced permeability in four donors and protected bead transport under TNF challenge in three. The whole-smoke permeability experiment used one donor. Bead speed, ciliary beat and the amount of mucus are different outcomes. The study does not establish that lost lung function was restored.
