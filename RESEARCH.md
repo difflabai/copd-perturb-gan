@@ -70,7 +70,17 @@ Growth Z above 1.96 at the selected concentration. One donor. Both structure rul
 
 Luminescence Z above 1.96 at the selected exposure. Retrospective family-held predictions. Both concentrations were known. No evidence of barrier improvement is inferred. [Source](research/treatment/morphology/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-morphology/picks.json)
 
-Awaiting outcomes.
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Three chemical neighbors | 1 / 5 | 0 |
+| Three image neighbors | 1 / 5 | 0 |
+| CellGemma with measured contrast | 1 / 5 | 0 |
+| Training mean | 0 / 5 | 0 |
+| Chemical kernel | 0 / 5 | 0 |
+| Image kernel | 0 / 5 | 0 |
+| Equal kernel mixture | 0 / 5 | 0 |
+| Image response length | 0 / 5 | 0 |
+| CellGemma with current ParticleGAN | 0 / 5 | 0 |
 
 ### A549 tubulin response
 
