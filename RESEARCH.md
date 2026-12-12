@@ -66,6 +66,12 @@ Growth Z above 1.96 at the selected concentration. One donor. Both structure rul
 | CellGemma and saved v17 | 1 / 5 | 0 |
 | CellGemma and refitted v17 | 0 / 5 | 0 |
 
+### Airway growth on the JUMP overlap
+
+Luminescence Z above 1.96 at the selected exposure. Retrospective family-held predictions. Both concentrations were known. No evidence of barrier improvement is inferred. [Source](research/treatment/morphology/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-morphology/picks.json)
+
+Awaiting outcomes.
+
 ### A549 tubulin response
 
 Cellular tubulin EC50 at or below 300 nM. This tests transfer from enzyme assays. A positive result cannot establish activity in COPD donors. Retrospective export of ordered choices committed at 544b264 before scoring. [Source](research/treatment/hdac6/README.md) · [Registered lists](research/rounds/2026-12-12-tubulin-a549/picks.json)

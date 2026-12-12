@@ -330,6 +330,309 @@
       }
     },
     {
+      "id": "2026-12-12-morphology",
+      "status": "Awaiting outcomes",
+      "title": "Airway growth on the JUMP overlap",
+      "endpoint": "Luminescence Z above 1.96 at the selected exposure.",
+      "design": "Retrospective family-held predictions. Both concentrations were known. No evidence of barrier improvement is inferred.",
+      "source": "research/treatment/morphology/PROTOCOL.md",
+      "results": [
+        {
+          "method": "Training mean",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "Anacardic acid@5uM",
+              "hit": null
+            },
+            {
+              "id": "AG-126@5uM",
+              "hit": null
+            },
+            {
+              "id": "AG-494@5uM",
+              "hit": null
+            },
+            {
+              "id": "Z-VAD-FMK@5uM",
+              "hit": null
+            },
+            {
+              "id": "MDL-28170@5uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Three chemical neighbors",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "SB-202190@5uM",
+              "hit": null
+            },
+            {
+              "id": "LY 294002@0.5uM",
+              "hit": null
+            },
+            {
+              "id": "KN-93@5uM",
+              "hit": null
+            },
+            {
+              "id": "Indirubin@0.5uM",
+              "hit": null
+            },
+            {
+              "id": "PD-98059@0.5uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Three image neighbors",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "Indirubin-3'-monooxime@0.5uM",
+              "hit": null
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": null
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": null
+            },
+            {
+              "id": "Resveratrol@5uM",
+              "hit": null
+            },
+            {
+              "id": "URB-597@5uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Chemical kernel",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "LY 294002@0.5uM",
+              "hit": null
+            },
+            {
+              "id": "TYRPHOSTIN 23@5uM",
+              "hit": null
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": null
+            },
+            {
+              "id": "AG-126@5uM",
+              "hit": null
+            },
+            {
+              "id": "Indirubin@5uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Image kernel",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "PP2@0.5uM",
+              "hit": null
+            },
+            {
+              "id": "PP1@0.5uM",
+              "hit": null
+            },
+            {
+              "id": "SB-202190@0.5uM",
+              "hit": null
+            },
+            {
+              "id": "SB-203580@0.5uM",
+              "hit": null
+            },
+            {
+              "id": "Indirubin-3'-monooxime@0.5uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Equal kernel mixture",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "SB-202190@5uM",
+              "hit": null
+            },
+            {
+              "id": "SB-203580@0.5uM",
+              "hit": null
+            },
+            {
+              "id": "PP2@0.5uM",
+              "hit": null
+            },
+            {
+              "id": "PP1@0.5uM",
+              "hit": null
+            },
+            {
+              "id": "Indirubin-3'-monooxime@0.5uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Image response length",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "Epigallocatechin gallate@5uM",
+              "hit": null
+            },
+            {
+              "id": "GM 6001@5uM",
+              "hit": null
+            },
+            {
+              "id": "AG-126@5uM",
+              "hit": null
+            },
+            {
+              "id": "TYRPHOSTIN 23@5uM",
+              "hit": null
+            },
+            {
+              "id": "Salermide@5uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "CellGemma with measured contrast",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "HA-1077@0.5uM",
+              "hit": null
+            },
+            {
+              "id": "GM 6001@0.5uM",
+              "hit": null
+            },
+            {
+              "id": "PP1@5uM",
+              "hit": null
+            },
+            {
+              "id": "ML-7@0.5uM",
+              "hit": null
+            },
+            {
+              "id": "Salermide@0.5uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "CellGemma with current ParticleGAN",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "KN-93@0.5uM",
+              "hit": null
+            },
+            {
+              "id": "Triacetylresveratrol@0.5uM",
+              "hit": null
+            },
+            {
+              "id": "Z-VAD-FMK@0.5uM",
+              "hit": null
+            },
+            {
+              "id": "Fumagillin@0.5uM",
+              "hit": null
+            },
+            {
+              "id": "AG-126@0.5uM",
+              "hit": null
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-12-morphology/round.json": "92fa1c8e854eaa0987565e250677213f25621388ba0f7e1850761869ba2076f0",
+        "research/rounds/2026-12-12-morphology/picks.json": "27d41a95935328a66ec9ad0b23fadb30e625b49627d119fb7f929862c44ecc14",
+        "research/treatment/morphology/PROTOCOL.md": "a1b061ea0bb89a31d1f1d9bf88fff9a91747cbe03c83ad867aa0ce73a627fe4f"
+      }
+    },
+    {
       "id": "2026-12-12-tubulin-a549",
       "status": "Scored",
       "title": "A549 tubulin response",
