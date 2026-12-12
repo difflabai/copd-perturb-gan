@@ -2,7 +2,7 @@
 
 **Treatment decision · 12 December 2026**
 
-[Compare ACY-1083 with compound 21](research/treatment/hdac6/share.md) on airway function. [Quercetin improved barrier development](research/treatment/basal/function/README.md) in donor cultures. The [paired airway study](research/treatment/cilia/share.md) recovered cell differentiation without identifying who will lose lung function. No finding establishes improved breathing in people. [Decisions and evidence](research/treatment/README.md) · [Earlier PRs](research/treatment/previous.csv)
+[Repeat the walking and symptom comparison with equal training time](research/treatment/activity/share.md). In one randomized COPD study, 17 of 25 people assigned extra training met both thresholds, versus 4 of 26 controls. Smoking history was unavailable. For drug comparisons, [test ACY-1083 against compound 21](research/treatment/hdac6/share.md) using [quercetin](research/treatment/basal/function/README.md) as a separate barrier reference. No drug comparison here establishes relief or repair in people. [Decisions and evidence](research/treatment/README.md) · [Earlier PRs](research/treatment/previous.csv)
 
 ## Research approach
 

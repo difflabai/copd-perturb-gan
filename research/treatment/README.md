@@ -1,6 +1,8 @@
-# COPD · Which comparisons could establish airway function?
+# COPD · Which comparisons merit a repeat?
 
 [What to share and with whom](SHARE.md) · [Cross-project model check](https://github.com/difflabai/alz-perturb-gan/blob/500d4fc/research/treatment/current_v17/share.md)
+
+**Ask for an equal-time replication of [extra breathing training](activity/share.md).** In [a secondary analysis of two randomized comparisons](activity/README.md), one program showed a difference in the fraction who both walked at least 25 m farther in six minutes and reported at least two points less impact from COPD. Counting all seven withdrawals against the extra training group gave 17/29 versus 7/29. The delivered time and the technique remain hard to separate. Neither trial supported personalizing the program from these baseline models.
 
 **Compare ACY-1083 with compound 21 on airway function.** A [test of the ranking in bronchial cells](hdac6/README.md) identified a chemically different compound with similar activity on cellular tubulin. In [three COPD donor cultures](hdac6/functional/README.md), bead speed averaged about 9% of reference with vehicle, 25% with 1 µM ACY-1083 and 73% with 10 µM. We lack these measurements for 21. Comparing the two could tell us whether the effect follows target engagement. We lack evidence that a useful free concentration is achievable and tolerable in human airways. [Research note for an airway lab](hdac6/share.md)
 
