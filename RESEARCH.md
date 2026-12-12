@@ -2,7 +2,7 @@
 
 **Treatment decision · 12 December 2026**
 
-[Compare ACY-1083 with compound 21](research/treatment/hdac6/share.md) on airway function. Check [quercetin in bronchial brushings](research/treatment/basal/brushing/share.md) against raw measurements. In [GLUCOLD](research/treatment/decline/glucold/README.md), using baseline clinical features to predict who benefited from fluticasone increased error. We found no evidence of lung repair. [Decisions and evidence](research/treatment/README.md) · [Earlier PRs](research/treatment/previous.csv)
+[Compare ACY-1083 with compound 21](research/treatment/hdac6/share.md) on airway function. [Quercetin improved barrier development](research/treatment/basal/function/README.md) in published donor cultures while the [RNA model](research/treatment/basal/README.md) ranked it sixth of eight. Confirm the paired observations and [array layout](research/treatment/basal/checks/share.md). No finding here establishes improved breathing in people. [Decisions and evidence](research/treatment/README.md) · [Earlier PRs](research/treatment/previous.csv)
 
 ## Research approach
 

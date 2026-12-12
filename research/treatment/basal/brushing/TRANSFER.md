@@ -19,6 +19,12 @@ The eight candidates have scores for 11 of 13 plotted markers. We cannot assign 
 
 After seeing the adjusted short rank we [checked the offset](short_uniform.csv). Removing the mean across genes from each vector makes the correlation invariant to GAPDH. Quercetin then ranked sixth on log ratios and first on scaled changes. The apparent lead depends on the measurement scale. The uniform control and centering are exploratory.
 
+## Longer forecasts and measured culture RNA
+
+At [8,192 tokens](long_ranks.csv), the adjusted log comparison put quercetin first with cosine +0.136 and 6/11 matching signs. Without subtracting GAPDH it ranked seventh, at −0.254 with 3/11 signs. On scaled change it ranked second with subtraction and seventh without. A [constant increase](long_uniform.csv) did better on the log comparison (+0.519, 8/11 directions), and removing the mean put quercetin sixth. Both lengths failed on the [full paired RNA measurement](../README.md).
+
+The [actual change in basal cultures](culture.csv) gave +0.438 with GAPDH on the log scale, matching just 6/11 signs. The cosine ranged from +0.431 to +0.450 after leaving out each culture donor. Its unadjusted cosine was +0.391 with 7/11 signs. On scaled mean change the adjusted comparison was +0.058. The [measured ELF3 change](culture_mean.csv) was +1.26 log2 units before GAPDH adjustment. These cross-study comparisons involve a selected marker panel, different cells and different times. They support asking about ELF3 in the actual brushings. They do not validate the model as a predictor of clinical response.
+
 ## Replay
 
 Use the [research environment](../../requirements.txt) with the saved cell forecasts and [brushings](changes.csv). The code uses only impersonal profile numbers. When comparing donors, an omission removes a person's entire paired observation.
@@ -27,4 +33,8 @@ Use the [research environment](../../requirements.txt) with the saved cell forec
 python -B -m unittest test_transfer
 python -B transfer.py
 python -B uniform.py
+python -B transfer.py --long
+python -B uniform.py --long
+# Use the AIR folder in the basal data instructions.
+python -B transfer.py --arrays "$AIR"
 ```

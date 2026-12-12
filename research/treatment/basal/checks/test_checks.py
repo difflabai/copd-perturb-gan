@@ -11,6 +11,14 @@ from read_cel import cel
 
 
 class Checks(unittest.TestCase):
+    def test_holm_order(self):
+        from exogenous import holm
+
+        # Adjustment must be monotonic in raw values, handle ties and
+        # preserve input order.
+        p = [0.3, 0.03, 0.01, 0.01, 0.95, 0.95]
+        np.testing.assert_allclose(holm(p), [0.9, 0.12, 0.06, 0.06, 1.0, 1.0])
+
     def test_bad_array(self):
         with self.assertRaises(ValueError):
             cel(bytes(100))

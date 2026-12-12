@@ -33,4 +33,6 @@ The clinical outcome has selection, missingness and precision limits. These are 
 
 ## Treatment decision
 
+**Do not use this score to choose a compound.** In [longer predictions](long_summary.csv) the number of first places for genistein fell from 17 to zero in the 50 tuned fits. Resveratrol was first in 22, with mean cosine +0.0004. The actual [quercetin culture response](culture_summary.csv) agreed with the direction of slower decline in just 10. Keep the [measured barrier endpoint](../basal/function/README.md) as a separate comparison. [Follow-up](FOLLOWUP.md#what-should-we-keep-for-functional-comparisons).
+
 In the [short CellGemma comparison](short_summary.csv), we compared mean basal-cell RNA predictions to each of 50 fitted full-transcriptome directions across 13,922 genes. Resveratrol ranked first in 21 fits, genistein in 17 and quercetin in none. Resveratrol’s mean cosine was +0.0020 and its sign was positive in 32 of 50. The training sets overlap, so those counts indicate sensitivity to split choice. They cannot be used as 50 independent tests. A [randomized COPD study](https://pubmed.ncbi.nlm.nih.gov/31996311/) reported an unexpected loss of lean mass on resveratrol. Its uncertain molecular rank provides no reason to discount that finding. [Weights](mean_weights.csv) · [Fold results](short_folds.csv) · [Next tests](REPLICATION.md)

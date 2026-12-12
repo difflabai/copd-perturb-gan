@@ -23,6 +23,12 @@ In each test fold, the six other donor differences define a mean direction. A po
 
 Using the prespecified mean cosine, the negative-control result is sufficient to stop. For the secondary correct count, 24 assignments were as good as seven correct. The [controls' median alone](orientation.csv) was uninformative. Ranking genes within each sample retained agreement between donors, but [quercetin](rank_scale.csv) still fell behind the panel average at both generation lengths. Multiple diagnostics on eight pairs warrant caution.
 
+### A more specific negative control
+
+**The [antigenomic background probes](https://documents.thermofisher.com/TFS-Assets/LSG/brochures/hugene_2_st_datasheet.pdf#page=2) failed to distinguish the conditions.** In a [separately specified check](EXOGENOUS.md), these 23 probes gave mean cosine −0.022, with 132 of 256 assignments at least as high. All 190 additional technical controls together gave +0.004, with 128 of 256 as high. No family passed Holm adjustment, with or without median removal. [Six comparisons and sensitivities](exogenous.csv). The intensity columns always summarize the original values. The median sensitivity changes the classifier inputs only.
+
+These 190 probes and the 5,201 intron and exon probes account for **all 5,391** extra rows in the later series. Presence of a probe for an external standard does not tell us if it was added. The failure on background is important counterevidence to a general technical explanation. The data still cannot separate a column effect from a drug effect. A biological response remains plausible.
+
 ## Reprocessing the same samples
 
 For each of the seven identical files, we calculated the change from the earlier processed values to the later vehicle values. We then compared it with the later treated-minus-vehicle change. The direction toward healthy is defined from the other donors' full RNA. Units are projections onto a vector of length one in the published log expression space.
@@ -46,6 +52,7 @@ Start with the [basal data instructions](../README.md). Use the two other PR roo
 python -B read_cel.py "$AIR"
 python -B reference.py "$AIR"
 python -B orientation.py "$AIR"
+python -B exogenous.py "$AIR"
 python -B normalize.py "$AIR" "$NEURON" "$BONE"
 python -B -m unittest test_checks
 ```

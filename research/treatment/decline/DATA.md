@@ -15,6 +15,10 @@ python -B participants.py "$DATA"
 python -B -m unittest test_prognosis test_therapy
 python -B prognosis.py "$DATA"
 python -B therapy.py "$DATA"
+# To replay all three comparisons, put the basal data in this folder too.
+python -B therapy.py "$DATA" --full
 ```
 
 The tests include hiding evaluation labels from the entire model selection step, solving the ridge systems a second way and checking that the exported weights reproduce the effect of a perturbation on a held-out sample with clinical predictors fixed.
+
+The full comparison uses the [two basal GEO matrices and GPL17692](../basal/README.md#replay), both lengths of the frozen forecasts and the measured treatment change. Keep those expression files in the same folder as the longitudinal inputs. The script checks the shorter results first.

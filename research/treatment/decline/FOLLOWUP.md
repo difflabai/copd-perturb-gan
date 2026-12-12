@@ -36,7 +36,9 @@ The [original longitudinal study](https://thorax.bmj.com/content/77/1/31) relate
 
 ## What should we keep for functional comparisons?
 
-**Genistein has a better case than resveratrol for a laboratory comparison.** It passed the [one-donor growth threshold](../airway/README.md) at 5 µM, ranked second by the short forecasts projected onto the average full RNA weights and first on the [measured LINCS comparison](connections.csv). With the shorter gene panel those ranks were first and second. The full-model cosines were only +0.0028 and +0.0090. The LINCS library used a different nominal concentration, and no lung term was available for genistein. The rank could reflect cell growth, cell composition or an unrelated response. The relevant functional comparison is barrier integrity and particle clearance in COPD cultures at attainable free exposure, with toxicity checked separately.
+**Keep quercetin as the functional reference and withdraw the ranking advantage for genistein.** The [barrier evidence](../basal/function/README.md) addresses an outcome the prediction failed to recover. Genistein passed the [one-donor growth threshold](../airway/README.md) at 5 µM. It ranked second on the average full RNA weights using short predictions and first on [measured LINCS](connections.csv), with small cosines of +0.0028 and +0.0090. In the [8,192-token comparison](long_connections.csv) it ranked last on the full RNA weights and third on the small panel. The [50 overlapping fits](long_summary.csv) put genistein first zero times, down from 17 in the short comparison. The [separate concentration test](https://github.com/difflabai/osteoporosis-perturb-gan/blob/549bcca/research/treatment/genistein/model/README.md) also failed its short-run control checks. These results give no basis to expect better barrier function or clearance.
+
+The [measured culture response](culture_summary.csv) to quercetin agreed with the direction predicting slower decline in only 10 of 50 tuned fits and 8 of 50 with fixed regularization. The mean cosines were −0.0126 and −0.0171 across 15,790 shared genes. The culture and longitudinal cohorts have different donors, severity and cell composition. A short treatment measurement cannot establish any change in annual lung function. No individual prescription follows from these projections.
 
 Resveratrol dropped from first of eight with short CellGemma responses to sixth of seven measured responses on full RNA. It ranked last of four in the lung subset. Our [main report](README.md) describes the clinical concern. Neither compound has established benefit for these patients in this analysis.
 
@@ -49,6 +51,7 @@ python -B -m unittest test_followup
 python -B reduction.py "$DATA"
 python -B biopsy.py "$DATA"
 python -B connections.py
+python -B connections.py --long
 ```
 
 **Clinical follow-up.** [The three-visit GLUCOLD comparison](glucold/README.md) has no exact common ID with the biopsy release. In the subset observed at 30 months, both arms lost lung function, with less loss on fluticasone. Prediction with treatment interactions failed to beat the simple arm means.
