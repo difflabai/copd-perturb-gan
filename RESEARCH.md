@@ -60,6 +60,12 @@ Favorable active versus placebo contrast on a specified primary measure with nom
 
 Awaiting outcomes.
 
+### Airway growth choices using CellGemma representations
+
+Growth Z above 1.96 at the single selected exposure. Retrospective family-held ranking. Drug-only text, measured and generated states use the same pool. Previous assay outcomes are known. [Source](research/treatment/cell_state/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-cell-state/picks.json)
+
+Awaiting outcomes.
+
 ### COPD · retrieval of clinical development targets
 
 Direct clinical precedence at Phase 2 or later, including preapproval and approval. Retrospective target prioritization on Open Targets 26.09. No qualifying record counts as a retrieval miss. A hit cannot establish therapeutic benefit. [Source](research/treatment/human_targets/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-clinical-targets/picks.json)
