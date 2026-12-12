@@ -30,6 +30,9 @@ NAMES = {
     "plus_empirical": "Mixture with measured contrast",
     "plus_v17": "Mixture with ParticleGAN",
     "plus_separate": "Mixture with separate fits",
+    "simulated": "CellGemma response kernel",
+    "chem_simulated": "Chemistry plus CellGemma responses",
+    "both": "Chemistry with both RNA sources",
 }
 TOPICS = {
     "copd": (
@@ -76,7 +79,10 @@ def feature_kernel(x, fit):
     return z @ z.T
 
 
-def weights(chem, expr, extra, fit, q, image=None):
+SIM = ("simulated", "chem_simulated", "both")
+
+
+def weights(chem, expr, extra, fit, q, image=None, simulated=None):
     assert not np.intersect1d(fit, q).size and len(fit)
 
     def take(a):
@@ -99,6 +105,10 @@ def weights(chem, expr, extra, fit, q, image=None):
         aux = feature_kernel(extra[:, [i]], fit)
         # A constant projection adds no information, so retain the mixture's penalty.
         out["plus_" + name] = did((mix + aux) / 2) if np.any(aux) else out["mix"]
+    if simulated is not None:
+        out["simulated"] = did(simulated)
+        out["chem_simulated"] = did((chem + simulated) / 2)
+        out["both"] = did(0.5 * chem + 0.25 * (expr + simulated))
     if image is not None:
         out["image"] = did(image)
         out["combined"] = did((chem + image) / 2)
@@ -118,10 +128,15 @@ class Experiment:
     extra: dict
     levels: list
     image: object
+    simulated: object = None
 
     @property
     def methods(self):
-        return BASE + (("image", "combined") if self.image is not None else ())
+        return (
+            BASE
+            + (SIM if self.simulated is not None else ())
+            + (("image", "combined") if self.image is not None else ())
+        )
 
     @classmethod
     def build(cls, d, root, variant="main"):
@@ -178,6 +193,21 @@ class Experiment:
             )
             assert np.isfinite(features).all()
             data.append((cosine(x), features))
+        simulated = None
+        if d == "copd":
+            g = pd.read_csv(root / "generated.csv.gz")
+            simulated = []
+            for a in ANCHORS[d]:
+                raw = (
+                    g[g.anchor == a]
+                    .drop(columns=["anchor", "name"])
+                    .set_index("key")
+                    .loc[book.key]
+                )
+                assert set(raw.columns) <= set(vectors.columns)
+                x = raw.to_numpy(float)
+                assert np.isfinite(x).all() and np.min(np.linalg.norm(x, axis=1)) > 0
+                simulated.append(cosine(x))
         area = root.parent / "morphology"
         fit, y, extra = inputs(book, area, d, variant)
         test = (
@@ -188,7 +218,9 @@ class Experiment:
         assert not np.isfinite(y[~fit]).any() and np.isfinite(y[fit]).all()
         if test.sum() < 5 or len(set(book.family[fit])) < 3:
             return None
-        return cls(d, area, variant, panel, book, fit, y, test, extra, data, image)
+        return cls(
+            d, area, variant, panel, book, fit, y, test, extra, data, image, simulated
+        )
 
     def predict(self, fraction=1.0, trial=0, drop=False):
         q = np.flatnonzero(self.test)
@@ -206,7 +238,15 @@ class Experiment:
                 near[i] = a.closest(train, i)
                 families[i] = len(set(a.group[train]))
             for j, (expr, feat) in enumerate(self.levels):
-                w = weights(a.matrices[0], expr, feat, train, held, self.image)
+                w = weights(
+                    a.matrices[0],
+                    expr,
+                    feat,
+                    train,
+                    held,
+                    self.image,
+                    None if self.simulated is None else self.simulated[j],
+                )
                 assert w.shape == (len(self.methods), len(held), len(train))
                 if len(self.levels) == 1:
                     out[:, held, :] = w @ y[train]
