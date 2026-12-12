@@ -1,0 +1,9 @@
+# PILASTER counts and severe exacerbations
+
+**Unsent question for the study team.** We worked from the [sponsor’s October 2026 summary](https://trialwatch.app/files/6567445f029d526c69c87a2c49c9078fc127962e134003fc7774c14190dfecd5/raw) for [CLI-06001AA1-04](https://clinicaltrials.gov/study/NCT04636801). We are trying to understand whether early evidence of airway activity predicted a meaningful reduction in subsequent exacerbations.
+
+1. For the 1,600 µg daily arm, page 24 lists 457 people with at least one moderate or severe attack in the global cohort. The frequency groups on pages 24–25 add to 452 (287 + 105 + 60). The component cohorts give 369 + 83 = 452. Pages 48 and 54 also give 452. Which count should we use? The 706 events reconcile across cohorts.
+2. Page 71 describes a safety set of 3,492 people. Page 8 describes two randomized participants who never started treatment. The denominators on pages 71, 82 and 88 add to 3,490 across main and China cohorts. Is 3,490 the intended exposed denominator? Page 3 lists the global end in 2025 while page 108 refers to early termination of the China cohort in 2026. Which date applies?
+3. The moderate or severe endpoint missed. In the main cohort the secondary severe attack rates were higher on both doses. We recognize that the doses share a comparator and that multiple endpoints were assessed. Could you point us to the adjudication criteria, multiplicity plan, off-treatment follow-up and any [planned cross-trial analysis](https://ctis.eu/trial/2023-510175-60-00) of severe events? We would also value the planned subgroup results by baseline serum IL-8 or blood PDE4 signature noted on page 108, including patients without complete marker data in the overall denominator.
+
+Our [counts and interval calculations](CLINICAL.md) are available for review. We do not interpret the severe-event observation as proof of treatment-related harm.
