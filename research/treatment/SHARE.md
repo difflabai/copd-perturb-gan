@@ -60,6 +60,8 @@ Use the first example for groups developing cell models. Use the second for grou
 
 ## A screening result for a methods discussion
 
+Use the [three-screen figure and short post](cell_state/share.md) for ML groups. Across 2,436 new CellGemma forward passes on measured and ParticleGAN profiles, the drug-only representation matched exactly when we changed only the cell inputs downstream. The primary ranking found zero of five in each screen. Sparse hits make that outcome common by chance. In the bone screen a secondary model found two of three low marker readings, tying the simpler measured-profile approach. These are the same biological measurements as in the earlier comparisons below.
+
 Ask colleagues how they handle exposure selection and absent readouts. An equal-weight model combining chemical similarity and independent Cell Painting images missed all five chosen slots in each of three comparisons. Keep the denominators separate.
 
 * In [62 airway compounds](morphology/README.md) the list contained PP1 and indirubin-3′-monooxime. The model chose the wrong concentration for both. CellGemma with measured contrasts selected PP1 at 5 µM.
