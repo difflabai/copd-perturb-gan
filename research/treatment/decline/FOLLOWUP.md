@@ -1,5 +1,7 @@
 # Which signal might transfer?
 
+**The [further concentration test](https://github.com/difflabai/osteoporosis-perturb-gan/blob/c49c502/research/treatment/genistein/model/README.md) failed.** The direct and ParticleGAN airway scores missed the quercetin control. In a separate assay the model recovered just one measured concentration out of four.
+
 **Check the signed scores against independent individual slopes, especially in former smokers with COPD.** We see some predictive information within this cohort. Its portability is uncertain. Reversing the observed expression signature is not a demonstrated route to changing disease. [Follow-up design](REPLICATION.md)
 
 ## How stable is the short panel?

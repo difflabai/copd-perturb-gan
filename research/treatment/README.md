@@ -20,6 +20,9 @@ Require a functional change across independent donors, viable cells and credible
 
 ## What did ML add?
 
+* [ALDH2 declined in held basal arrays](human_targets/cells/README.md) but rose in the external alveolar comparison. A four-gene score failed to improve prediction of subsequent lung-function loss over clinical variables alone.
+* The [genistein calibration](https://github.com/difflabai/osteoporosis-perturb-gan/blob/c49c502/research/treatment/genistein/model/README.md) matched one of four measured concentrations. Both primary airway scores placed triciribine ahead of quercetin.
+
 [Simulated follow-up](https://github.com/difflabai/alz-perturb-gan/blob/4b8bd4b/research/treatment/monitoring/README.md) reached 19 of 30 people who missed the study goal in 20 slots. Logistic regression did as well. Splitting slots equally between programs reduced both counts to 17. The selected group had **lower symptom burden** at follow-up. Do not use this score to allocate help.
 
 * [Two of five chemistry picks met the growth threshold](airway/README.md) on the second screen. [CellGemma ranked quercetin sixth of eight](basal/README.md) against its measured RNA response.
