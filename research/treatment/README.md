@@ -1,5 +1,7 @@
 # COPD · Which comparisons could establish airway function?
 
+[What to share and with whom](SHARE.md) · [Cross-project model check](https://github.com/difflabai/alz-perturb-gan/blob/500d4fc/research/treatment/current_v17/share.md)
+
 **Compare ACY-1083 with compound 21 on airway function.** A [test of the ranking in bronchial cells](hdac6/README.md) identified a chemically different compound with similar activity on cellular tubulin. Only ACY-1083 has barrier and bead transport evidence in primary COPD cultures here. Comparing the two could tell us whether the effect follows target engagement. We lack evidence that a useful free concentration is achievable and tolerable in human airways. [Research note for an airway lab](hdac6/share.md)
 
 **Check the [brushing data](basal/brushing/share.md) with the trial team.** A reconstructed ELF3 increase in 7 of 7 quercetin pairs versus 1 of 4 placebo pairs warrants checking against the raw measurements. The comparison was exploratory and missed adjustment for 13 markers. [Symptoms](basal/brushing/SYMPTOMS.md) and [agreement with RNA predictions](basal/brushing/TRANSFER.md) answer separate questions.
