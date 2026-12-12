@@ -22,4 +22,4 @@ Require a functional change across independent donors, viable cells and credible
 * [Independent ParticleGAN fits](current_v17/FULL_RNA.md) missed the best simple reference on whole-expression error. [The cilia comparison](cilia/README.md) shows why a model trained on both groups can lose their separation.
 * [Chemistry plus RNA](lincs/README.md) found one growth hit at the chosen level in five slots, tying three chemical neighbors. [Held donor ranks](cell_state/GENES.md) favor a measured reference. We’re checking how the [cell profile](cell_state/PROTOCOL.md) affects CellGemma’s drug choices.
 
-[Full evidence and replay](EVIDENCE.md) · [Earlier research PRs](previous.csv) · [Scoring rules](../PROTOCOL.md)
+[Full evidence and replay](EVIDENCE.md) · [Shared sources](EVIDENCE.md#where-the-evidence-overlaps) · [Earlier reports by commit](previous.csv) · [Scoring rules](../PROTOCOL.md)

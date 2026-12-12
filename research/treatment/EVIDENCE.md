@@ -85,4 +85,16 @@ To generate again, work in a copy of this directory with the relevant `draws/` d
 
 ## Earlier attempts
 
-The [index of 118 earlier research PRs](previous.csv) records the review links, head commits and base branches on 2026-12-11. These are historical experiments. Their open status carries no priority. This review starts from `main` and is independent of the earlier branches.
+The [index of 118 earlier research PRs](previous.csv) links to the report at each archived head commit as well as the original review. The branch snapshot is from 11 December 2026. This PR starts from `main`. Its inputs include earlier data, findings and hypotheses. Use the number of participants, trials or independent measurements as appropriate. Each can appear in multiple reports.
+
+### Where the evidence overlaps
+
+| Current question | Earlier reports | What overlaps |
+|---|---|---|
+| [Walking, disease impact and breathlessness](activity/README.md) | [#19](https://github.com/difflabai/copd-perturb-gan/pull/19) [#55](https://github.com/difflabai/copd-perturb-gan/pull/55) [#56](https://github.com/difflabai/copd-perturb-gan/pull/56) [#59](https://github.com/difflabai/copd-perturb-gan/pull/59) | One Xiamen workbook. PR 56 already reported the same joint counts at 30 m. PR 59 covered breathlessness and withdrawals. The new [intersection](activity/breath.png) counts people meeting multiple criteria. |
+| [Inspiratory training and daily activity](activity/README.md#what-else-did-the-randomized-comparisons-show) | [#34](https://github.com/difflabai/copd-perturb-gan/pull/34) [#55](https://github.com/difflabai/copd-perturb-gan/pull/55) [#61](https://github.com/difflabai/copd-perturb-gan/pull/61) and [#104](https://github.com/difflabai/copd-perturb-gan/pull/104) | The first three use the Tounsi study. PR 104 investigated the same INTAR-Step figure. Neither trial supplies a second estimate for the Xiamen program. |
+| [Quercetin in cultures](basal/function/README.md) and [in people](basal/brushing/SYMPTOMS.md) | [#29](https://github.com/difflabai/copd-perturb-gan/pull/29) [#32](https://github.com/difflabai/copd-perturb-gan/pull/32) | The barrier effect and small symptom study were already known. Our checks bound donor pairing and connect expression to the published study without joining unidentified people. |
+| [Airway growth](airway/README.md) and [image measurements](morphology/README.md) | [#110](https://github.com/difflabai/copd-perturb-gan/pull/110) [#111](https://github.com/difflabai/copd-perturb-gan/pull/111) | Published growth measurements inform the candidate choices. Wound closure, cell abundance and barrier function answer different questions. |
+| [Lung models](current_v17/README.md) and [steroid response](decline/glucold/README.md) | [#91](https://github.com/difflabai/copd-perturb-gan/pull/91) [#93](https://github.com/difflabai/copd-perturb-gan/pull/93) [#94](https://github.com/difflabai/copd-perturb-gan/pull/94) | Several expression series recur, including GSE173896, GSE136831 and GSE36221. Treat each as a shared source. We do not infer patient matches from similar clinical features. |
+
+This is a guide to the main overlaps. A shared citation can supply background only. Different citations can also describe the same participants. Use the study methods and source identifiers before combining evidence.
