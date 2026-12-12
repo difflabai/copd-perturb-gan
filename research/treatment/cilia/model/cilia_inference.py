@@ -22,6 +22,7 @@ IDENTITIES = [
 ]
 RULES = {
     "pg3000": "Differentiation ParticleGAN",
+    "separate3000": "Separate differentiation fits",
     "direct": "Paired mean",
     "projected": "Projected mean",
     "ridge": "Ridge",
@@ -92,7 +93,10 @@ def read_axes():
 
 def directions(earlier):
     axes = read_axes()
+    additional = pd.read_csv(HERE.parent / "separate_axes.csv.gz", index_col="gene")
     for p in PROFILES:
+        assert axes[p].index.equals(additional.index)
+        axes[p]["separate3000"] = additional[f"{p}_size12_separate3000"]
         for name in ("whole_direct", "whole_v17", "whole_separate"):
             t = earlier[p][name]
             assert t.index.is_unique and len(
@@ -255,13 +259,18 @@ def main(a):
     schedule = r.generator(TASK, sources[TASK], HERE, [])
     r.GENES[TASK] = PANEL
     r.plan(TASK, HERE, schedule, sd, old, a.plan and a.write)
+    digests = {}
+    for row in (HERE / "directions.sha256").read_text().splitlines():
+        digest, path = row.split()
+        digests[path] = digest
+    for name in ("axes.csv.gz", "separate_axes.csv.gz"):
+        assert (
+            hashlib.sha256((HERE.parent / name).read_bytes()).hexdigest()
+            == digests["../" + name]
+        )
+    axes = directions(old)
     if a.plan:
         return
-    axes = directions(old)
-    source = HERE.parent / "axes.csv.gz"
-    sha = hashlib.sha256(source.read_bytes()).hexdigest()
-    expected = (HERE / "directions.sha256").read_text().strip().split()[0]
-    assert sha == expected
     if a.generate:
         assert set(a.profiles) <= set(old)
         run([HERE], a.device, r.generator(TASK, sources[TASK], HERE, set(a.profiles)))
