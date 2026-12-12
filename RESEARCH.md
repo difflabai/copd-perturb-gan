@@ -1,14 +1,16 @@
 # Smoking-related COPD treatment research
 
-**Treatment decision · 12 December 2026**
+**For people still having flare-ups, identify which attacks the treatment can prevent.** In [two trials of dupilumab](research/treatment/trial_effects/README.md), people with frequent attacks and high eosinophils despite maintenance treatment had fewer moderate or severe flare-ups. A quality-of-life difference was less consistent. For someone still smoking, [help with quitting](research/treatment/cessation/README.md) addresses the ongoing injury. Neither comparison establishes repair.
 
-[Repeat the walking and symptom comparison with equal training time](research/treatment/activity/share.md). In one randomized COPD study, 17 of 25 people assigned extra training met both thresholds, versus 4 of 26 controls. [PR 56](https://github.com/difflabai/copd-perturb-gan/pull/56) already reported those counts at 30 m in the same people. Smoking history was unavailable. For drug comparisons, [test ACY-1083 against compound 21](research/treatment/hdac6/share.md) using [quercetin](research/treatment/basal/function/README.md) as a separate barrier reference. No drug comparison here establishes relief or repair in people. [Decisions and evidence](research/treatment/README.md) · [Earlier PRs](research/treatment/previous.csv)
+[What to investigate next](research/treatment/acetylcysteine/README.md) · [All 21 placebo comparisons](research/treatment/trial_effects/TRIALS.md) · [Walking and breathlessness](research/treatment/activity/share.md)
 
 ## Research approach
 
-Build a route-specific catalogue of marketed drugs, including prescription, OTC and peptide products. Predict their RNA responses in alveolar type II (AT2) cells from three emphysema donors. Rank against two human comparisons of COPD with smoking-exposed controls, using the weaker of the two scores. Cross-check the leaders against measured drug responses, donor-balanced baselines and functional literature. The 355-drug catalogue contained 43 peptide or peptide-derived drugs. Its 63 OTC entries came from a drug registry, which leaves the dietary supplement market unsurveyed. [Frozen screen](protocols/expanded.md) · [Ingredients and routes](data/expanded_compounds.csv)
+We separate ongoing smoke exposure, impaired mucus clearance, airway inflammation and loss of everyday activity. Each needs its own test. In [human airway data](research/treatment/cessation/README.md) a smoking marker tracked quitting better than the broad disease model. In a [concentration test](research/treatment/cilia/model/README.md) simply choosing the lower exposure more often preserved a higher fraction of ciliated cells than the model did. Tissue damage confounded those comparisons.
 
-For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
+[ParticleGAN, CellGemma and the other pretrained networks](research/treatment/transfer/README.md) test whether RNA forecasts improve selection over ordinary pharmacology. The [new test with unrelated chemical families](research/treatment/mechanisms/PROTOCOL.md) uses cell-line measurements. Symptoms, walking, serious attacks and harms still require patient comparisons.
+
+**How the earlier screen worked.** It evaluated 355 marketed drugs in three emphysema donor profiles. This was one finite model test. The [current search](research/PROTOCOL.md) includes drugs used anywhere, experimental compounds, behavior and devices. [Original study](protocols/expanded.md) · [Ingredients and routes](data/expanded_compounds.csv)
 
 ## Candidate leaderboard
 
@@ -297,7 +299,7 @@ Cellular tubulin EC50 at or below 300 nM. This tests transfer from enzyme assays
 
 ## Next experiment
 
-Check whether the growth seen with low-concentration luteolin translates to better barrier recovery in independent COPD airway donors, while preserving cilia and viable cells. Keep the 50 µM scratch result as a warning. Evidence of alveolar repair would require a separate experiment in damaged alveolar tissue. [Treatment decisions and model results](research/treatment/README.md)
+Verify [the repeated-attack counts](research/treatment/acetylcysteine/CLARIFICATION.md) in the Chinese acetylcysteine trial. Episodes after the first account for 72% of the crude gap in treated attacks. Both primary outcomes missed, and 41 people per arm had a hospitalization for an attack. Reanalyze recurrence with prior history, observation time and withdrawal. Separately compare [transport in viable airway cells](research/treatment/hdac6/share.md) at plausible airway exposure. [All treatment decisions](research/treatment/README.md)
 
 ## Evidence and reproduction
 
