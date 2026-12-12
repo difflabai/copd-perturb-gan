@@ -95,6 +95,12 @@ Growth Z above 1.96 at the single selected exposure. Retrospective family-held r
 | Structure and separate fit difference | 0 / 5 | 0 |
 | CellGemma with current ParticleGAN | 0 / 5 | 0 |
 
+### Four concentration choices for ciliated cells
+
+Higher multiciliated-cell fraction within each parent compound, with unresolved or damaged pairs left unknown Retrospective. Four nasal culture pairs with reported qualitative direction. Predictions frozen before measuring heights. Each rule chooses one concentration per compound. [Source](research/treatment/cilia/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-cilia/picks.json)
+
+Awaiting outcomes.
+
 ### COPD · retrieval of clinical development targets
 
 Direct clinical precedence at Phase 2 or later, including preapproval and approval. Retrospective target prioritization on Open Targets 26.09. No qualifying record counts as a retrieval miss. A hit cannot establish therapeutic benefit. [Source](research/treatment/human_targets/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-clinical-targets/picks.json)
