@@ -1,5 +1,7 @@
 # Reproduce the smoking-related COPD pilot
 
+The [current treatment runs](research/treatment/current_v17/README.md) use ParticleGAN 0.18.0 with the ALZ Unified v17 recipe. The commands below replay the earlier EMPF pilot. For that historical version only, install `particlegan==0.10.0` after the project requirements in a separate environment.
+
 Run from the repository root with Python 3.11. The local environment is available at `.venv/bin/python`. A clean installation needs a CUDA-enabled PyTorch build for CellGemma. The CPU analyses and saved-checkpoint replay use the same environment. The original run used PyTorch 2.14.1+cu130 and an RTX A6000 for the Google model. The frozen local ParticleGAN wheel and the PyPI 0.10.0 wheel contained identical Python source in all 93 modules. The drug panel contains the PubChem identifiers and exact molecular structures. [Requirements](requirements.txt) · [Chemical structures](data/compounds.csv)
 
 ```bash
