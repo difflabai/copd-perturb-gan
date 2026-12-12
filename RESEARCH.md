@@ -66,6 +66,12 @@ Growth Z above 1.96 at the selected concentration. One donor. Both structure rul
 | CellGemma and saved v17 | 1 / 5 | 0 |
 | CellGemma and refitted v17 | 0 / 5 | 0 |
 
+### Airway growth using independent RNA profiles
+
+Growth Z above 1.96 at the single selected exposure. Retrospective comparison using 24-hour LINCS profiles. Complete chemical families are held out for prediction. The original endpoint measurements are known. [Source](research/treatment/lincs/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-lincs/picks.json)
+
+Awaiting outcomes.
+
 ### Airway growth on the JUMP overlap
 
 Luminescence Z above 1.96 at the selected exposure. Retrospective family-held predictions. Both concentrations were known. No evidence of barrier improvement is inferred. [Source](research/treatment/morphology/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-morphology/picks.json)
