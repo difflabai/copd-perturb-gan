@@ -1,12 +1,16 @@
 # Smoking-related COPD and alveolar repair
 
-**Current decision.** Daptomycin repeated a weak predicted RNA shift. On a 55-drug retrospective check, measured A549 responses found four HCC515 hits in five picks, compared with three for the AT2 model.
+**Treatment decision · 12 December 2026**
+
+[Repeat the walking and symptom comparison with equal training time](research/treatment/activity/share.md). In one randomized COPD study, 17 of 25 people assigned extra training met both thresholds, versus 4 of 26 controls. [PR 56](https://github.com/difflabai/copd-perturb-gan/pull/56) already reported those counts at 30 m in the same people. Smoking history was unavailable. For drug comparisons, [test ACY-1083 against compound 21](research/treatment/hdac6/share.md) using [quercetin](research/treatment/basal/function/README.md) as a separate barrier reference. No drug comparison here establishes relief or repair in people. [Decisions and evidence](research/treatment/README.md) · [Earlier PRs](research/treatment/previous.csv)
+
+Install [the current environment](requirements.txt) with Python 3.11 and `python -m pip install -r requirements.txt`. The [treatment comparison](research/treatment/current_v17/README.md) uses [ParticleGAN 0.18.0](https://pypi.org/project/particlegan/0.18.0/) with the explicitly selected [ALZ Unified v17 settings](research/treatment/formulation.json). The [archived ALZ specification](research/treatment/formulation.source.json) preserves the original release metadata. The active file differs only in release and wheel hash. Current fits record 0.18.0 in every checkpoint. Earlier EMPF experiments used 0.10.0. To reproduce the historical software in a separate environment, install the requirements followed by `python -m pip install --no-deps particlegan==0.10.0`.
 
 [Research overview](RESEARCH.md) · [Candidate leaderboard](RESEARCH.md#candidate-leaderboard) · [Benchmark leaderboard](RESEARCH.md#benchmark-leaderboard) · [Branded report](https://difflabai.github.io/copd-perturb-gan/)
 
 [Read the 355-drug research report](https://difflabai.github.io/copd-perturb-gan/screen.html) · [Download the trained models](https://github.com/difflabai/copd-perturb-gan/releases/tag/v0.1.0) · [Model card and quickstart](MODEL_CARD.md)
 
-**A 355-drug model screen found one reproducible RNA lead, the peptide antibiotic daptomycin.** Its weaker-cohort score fell from +0.014 to +0.003 on repeat. We found no matching measured lung-cell response for it, no OTC candidate passed both runs, and the screen provides no evidence of recovered lung tissue or breathing capacity. [All 355 rankings](results/expanded/screen_ranks.csv) · [Repeat decisions](results/expanded/repeat_decisions.csv)
+**Earlier 355-drug RNA screen.** The only repeat hit was daptomycin, which lost priority in later checks. Its weaker-cohort score fell from +0.014 to +0.003 on repeat. We found no matching measured lung-cell response for it, no OTC candidate passed both runs, and the screen provides no evidence of recovered lung tissue or breathing capacity. [All 355 rankings](results/expanded/screen_ranks.csv) · [Repeat decisions](results/expanded/repeat_decisions.csv)
 
 The project asks whether a drug can preserve breathing capacity and daily function after long-term smoking, and eventually recover function already lost. The project focuses on alveolar type II (AT2) cells, which maintain the lining of the air sacs. The available measurements are snapshots of human lung RNA, spirometry and a published mouse perturbation study. [Study design and amendments](protocols/pilot.md) · [Reproduction and model use](REPRODUCE.md)
 

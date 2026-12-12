@@ -152,6 +152,5578 @@
         "results/expanded/screen_ranks.csv": "6b3aac4dbf9c387b2a9e45aa0d9fa0fd078bfcace24f42b0fcba7deacb8dc5b9",
         "research/rounds/2026-12-05-reverse-line/outcomes.csv": "453ec5ee660c69afaef3910bb978a2cb21282b5853f1b105ab59fa2988e9de10"
       }
+    },
+    {
+      "id": "2026-12-12-alveolar-placebo",
+      "status": "Scored",
+      "title": "COPD · overlapping tissue comparison on the same placebo panel",
+      "endpoint": "Favorable active versus placebo contrast on a specified primary measure with nominal two-sided P below 0.05 or a 95% interval excluding no effect.",
+      "design": "Retrospective. ClinicalTrials.gov protocol snapshot processed 11 December 2026. One study per parent. A pass on one measure does not establish an overall benefit or tolerable safety.",
+      "source": "research/treatment/trial_effects/ALVEOLAR.md",
+      "results": [
+        {
+          "method": "Basal · Separate ParticleGAN",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL2109607",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Basal · Measured change",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL2109607",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Basal · Empirical reconstruction",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL2109607",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "AT2 · Separate ParticleGAN",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.2,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL193240",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL332750",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL2109607",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "AT2 · Joint ParticleGAN",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL193240",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL332750",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL2109607",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594385",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "AT2 · Measured change",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL193240",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL332750",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL2109607",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594385",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "AT2 · Empirical reconstruction",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.2,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL193240",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL332750",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL2109607",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Basal · Joint ParticleGAN",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL3707229",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594385",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2109607",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL193240",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-12-alveolar-placebo/round.json": "7c1742645b3c2b55e39da9ca01e1ebb5ebb545e204a4377acff0268088b8a470",
+        "research/rounds/2026-12-12-alveolar-placebo/picks.json": "ba034f3d8d58311ac8e93df99c8ecfd4500b3bcbf9d1ff5197513b34c6b9f0b4",
+        "research/treatment/trial_effects/ALVEOLAR.md": "ab8753f6f84155157e6b2c2edbb8e75a7360ac11c1c3bdb8bb3223765246e9bb",
+        "research/rounds/2026-12-12-alveolar-placebo/outcomes.csv": "9331119279ba778a52adf00b6e9dc2c6d195d154fff73a467850b470fce1fb35"
+      }
+    },
+    {
+      "id": "2026-12-12-cell-state",
+      "status": "Scored",
+      "title": "Airway growth choices using CellGemma representations",
+      "endpoint": "Growth Z above 1.96 at the single selected exposure.",
+      "design": "Retrospective family-held ranking. Drug-only text, measured and generated states use the same pool. Previous assay outcomes are known.",
+      "source": "research/treatment/cell_state/PROTOCOL.md",
+      "results": [
+        {
+          "method": "Three chemical neighbors",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN 1@5uM",
+              "hit": false
+            },
+            {
+              "id": "2-Aminopurine@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "SU 4312@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "LY 294002@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "PD-98059@0.5uM",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Separate fit difference",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Indirubin@5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-825@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "NSC-3852@5uM",
+              "hit": false
+            },
+            {
+              "id": "PD-98059@0.5uM",
+              "hit": true
+            },
+            {
+              "id": "Phosphoramidon@0.5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma with measured contrast",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "HA-1077@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "GM 6001@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "PP1@5uM",
+              "hit": true
+            },
+            {
+              "id": "ML-7@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "CA-074@0.5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Training mean",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Anacardic acid@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-126@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-494@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "NNGH@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 51@0.5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemical kernel",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "LY 294002@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 1@5uM",
+              "hit": false
+            },
+            {
+              "id": "SU 4312@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "MC-1293@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Drug text",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN 1@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Olomoucine@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Salermide@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 23@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "N9-isopropyl-olomoucine@0.5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Model before cell input",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "AG-825@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 1@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "ITSA-1@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-494@5uM",
+              "hit": false
+            },
+            {
+              "id": "DL-Thiorphan@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Reference input",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "NSC-3852@5uM",
+              "hit": false
+            },
+            {
+              "id": "Indirubin@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "ZM 449829@5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-825@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Fumagillin@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Measured case input",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "NSC-3852@5uM",
+              "hit": false
+            },
+            {
+              "id": "Indirubin@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-825@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "ZM 449829@5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-494@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Measured difference",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Indirubin@5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-825@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "ZM 449829@5uM",
+              "hit": false
+            },
+            {
+              "id": "NSC-3852@5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-494@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Joint fit difference",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Indirubin@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-825@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Olomoucine@5uM",
+              "hit": false
+            },
+            {
+              "id": "SP 600125@5uM",
+              "hit": false
+            },
+            {
+              "id": "Indirubin-3'-monooxime@0.5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Structure and drug text",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "LY 294002@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "SU 4312@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 1@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 23@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Structure and model before cell input",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN 1@5uM",
+              "hit": false
+            },
+            {
+              "id": "LY 294002@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "ITSA-1@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Indirubin@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Structure and reference input",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Indirubin@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Nafamostat@5uM",
+              "hit": false
+            },
+            {
+              "id": "SU 4312@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "ZM 449829@5uM",
+              "hit": false
+            },
+            {
+              "id": "LY 294002@0.5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Structure and measured case input",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Indirubin@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Nafamostat@5uM",
+              "hit": false
+            },
+            {
+              "id": "ZM 449829@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "LY 294002@0.5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Structure and measured difference",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Indirubin@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "ZM 449829@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "Hypericin@5uM",
+              "hit": false
+            },
+            {
+              "id": "Splitomicin@0.5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Structure and joint fit difference",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Indirubin@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-825@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "LY 294002@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "Hypericin@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Structure and separate fit difference",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Indirubin@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Hypericin@5uM",
+              "hit": false
+            },
+            {
+              "id": "LY 294002@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-825@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma with current ParticleGAN",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Iso-olomoucine@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "KN-93@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Triacetylresveratrol@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-825@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 1@0.5uM",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-12-cell-state/round.json": "d71b378d99522b81f24fcd75040641366438e1d8ce888f7931d63a2691cbfbdc",
+        "research/rounds/2026-12-12-cell-state/picks.json": "c751b0d439f444ce5939d335ac4d8709bfe3de4a6958b04ebfc3be6a2f08a74c",
+        "research/treatment/cell_state/PROTOCOL.md": "23edeafe43cfefde70ed38bf9cc3ba70f99c1e6ab686793e401617231489f1d2",
+        "research/rounds/2026-12-12-cell-state/outcomes.csv": "54f46e2cd0f0a293cb595ffad3d2bff5aa7b383f211698fee51b9054d9ce8de8"
+      }
+    },
+    {
+      "id": "2026-12-12-clinical-targets",
+      "status": "Scored",
+      "title": "COPD · retrieval of clinical development targets",
+      "endpoint": "Direct clinical precedence at Phase 2 or later, including preapproval and approval.",
+      "design": "Retrospective target prioritization on Open Targets 26.09. No qualifying record counts as a retrieval miss. A hit cannot establish therapeutic benefit.",
+      "source": "research/treatment/human_targets/PROTOCOL.md",
+      "results": [
+        {
+          "method": "Number of drugs",
+          "hits": 8,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "HRH1",
+              "hit": false
+            },
+            {
+              "id": "SLC6A2",
+              "hit": false
+            },
+            {
+              "id": "DRD2",
+              "hit": false
+            },
+            {
+              "id": "ADRB2",
+              "hit": true
+            },
+            {
+              "id": "EGFR",
+              "hit": false
+            },
+            {
+              "id": "NR3C1",
+              "hit": true
+            },
+            {
+              "id": "OPRM1",
+              "hit": true
+            },
+            {
+              "id": "HTR2A",
+              "hit": false
+            },
+            {
+              "id": "CHRM1",
+              "hit": true
+            },
+            {
+              "id": "SLC6A4",
+              "hit": false
+            },
+            {
+              "id": "ADRB1",
+              "hit": true
+            },
+            {
+              "id": "FLT3",
+              "hit": false
+            },
+            {
+              "id": "AR",
+              "hit": true
+            },
+            {
+              "id": "MET",
+              "hit": false
+            },
+            {
+              "id": "KIT",
+              "hit": false
+            },
+            {
+              "id": "MAPK14",
+              "hit": true
+            },
+            {
+              "id": "KDR",
+              "hit": false
+            },
+            {
+              "id": "PPARG",
+              "hit": false
+            },
+            {
+              "id": "PGR",
+              "hit": true
+            },
+            {
+              "id": "ACHE",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Human genetics",
+          "hits": 6,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.3,
+            0.3
+          ],
+          "picks": [
+            {
+              "id": "SCN5A",
+              "hit": false
+            },
+            {
+              "id": "FTO",
+              "hit": false
+            },
+            {
+              "id": "ALDH2",
+              "hit": false
+            },
+            {
+              "id": "CFTR",
+              "hit": true
+            },
+            {
+              "id": "TSLP",
+              "hit": true
+            },
+            {
+              "id": "NR3C1",
+              "hit": true
+            },
+            {
+              "id": "ESR1",
+              "hit": true
+            },
+            {
+              "id": "OPRD1",
+              "hit": false
+            },
+            {
+              "id": "KCND3",
+              "hit": false
+            },
+            {
+              "id": "MAPKAPK5",
+              "hit": false
+            },
+            {
+              "id": "RARB",
+              "hit": false
+            },
+            {
+              "id": "DRD2",
+              "hit": false
+            },
+            {
+              "id": "NCAM1",
+              "hit": false
+            },
+            {
+              "id": "TGFB2",
+              "hit": false
+            },
+            {
+              "id": "HCN4",
+              "hit": false
+            },
+            {
+              "id": "ICAM1",
+              "hit": false
+            },
+            {
+              "id": "ELN",
+              "hit": false
+            },
+            {
+              "id": "EDNRA",
+              "hit": true
+            },
+            {
+              "id": "ADORA1",
+              "hit": true
+            },
+            {
+              "id": "DPYD",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Number of drugs and genetics",
+          "hits": 6,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.3,
+            0.3
+          ],
+          "picks": [
+            {
+              "id": "NR3C1",
+              "hit": true
+            },
+            {
+              "id": "SCN5A",
+              "hit": false
+            },
+            {
+              "id": "CFTR",
+              "hit": true
+            },
+            {
+              "id": "ESR1",
+              "hit": true
+            },
+            {
+              "id": "DRD2",
+              "hit": false
+            },
+            {
+              "id": "OPRD1",
+              "hit": false
+            },
+            {
+              "id": "ADORA1",
+              "hit": true
+            },
+            {
+              "id": "EDNRA",
+              "hit": true
+            },
+            {
+              "id": "NR3C2",
+              "hit": false
+            },
+            {
+              "id": "ERBB3",
+              "hit": false
+            },
+            {
+              "id": "HCN4",
+              "hit": false
+            },
+            {
+              "id": "KCNH2",
+              "hit": false
+            },
+            {
+              "id": "ICAM1",
+              "hit": false
+            },
+            {
+              "id": "KCND3",
+              "hit": false
+            },
+            {
+              "id": "NCAM1",
+              "hit": false
+            },
+            {
+              "id": "TGFB2",
+              "hit": false
+            },
+            {
+              "id": "FTO",
+              "hit": false
+            },
+            {
+              "id": "ALDH2",
+              "hit": false
+            },
+            {
+              "id": "MAP2K1",
+              "hit": false
+            },
+            {
+              "id": "ESR2",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Separate ParticleGAN and genetics",
+          "hits": 4,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "KCND3",
+              "hit": false
+            },
+            {
+              "id": "ICAM1",
+              "hit": false
+            },
+            {
+              "id": "DRD2",
+              "hit": false
+            },
+            {
+              "id": "CFTR",
+              "hit": true
+            },
+            {
+              "id": "TSLP",
+              "hit": true
+            },
+            {
+              "id": "EDNRA",
+              "hit": true
+            },
+            {
+              "id": "TGFB2",
+              "hit": false
+            },
+            {
+              "id": "NR3C1",
+              "hit": true
+            },
+            {
+              "id": "ERBB3",
+              "hit": false
+            },
+            {
+              "id": "ELN",
+              "hit": false
+            },
+            {
+              "id": "KCNH2",
+              "hit": false
+            },
+            {
+              "id": "DPYD",
+              "hit": false
+            },
+            {
+              "id": "PDE10A",
+              "hit": false
+            },
+            {
+              "id": "SCN5A",
+              "hit": false
+            },
+            {
+              "id": "TLR4",
+              "hit": false
+            },
+            {
+              "id": "ACVR2A",
+              "hit": false
+            },
+            {
+              "id": "ALDH2",
+              "hit": false
+            },
+            {
+              "id": "OPRD1",
+              "hit": false
+            },
+            {
+              "id": "EPHX2",
+              "hit": false
+            },
+            {
+              "id": "MAPK3",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Measured change and genetics",
+          "hits": 4,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "KCND3",
+              "hit": false
+            },
+            {
+              "id": "ICAM1",
+              "hit": false
+            },
+            {
+              "id": "DRD2",
+              "hit": false
+            },
+            {
+              "id": "CFTR",
+              "hit": true
+            },
+            {
+              "id": "TSLP",
+              "hit": true
+            },
+            {
+              "id": "EDNRA",
+              "hit": true
+            },
+            {
+              "id": "ERBB3",
+              "hit": false
+            },
+            {
+              "id": "NR3C1",
+              "hit": true
+            },
+            {
+              "id": "ELN",
+              "hit": false
+            },
+            {
+              "id": "TGFB2",
+              "hit": false
+            },
+            {
+              "id": "DPYD",
+              "hit": false
+            },
+            {
+              "id": "KCNH2",
+              "hit": false
+            },
+            {
+              "id": "SCN5A",
+              "hit": false
+            },
+            {
+              "id": "PDE10A",
+              "hit": false
+            },
+            {
+              "id": "ACVR2A",
+              "hit": false
+            },
+            {
+              "id": "ALDH2",
+              "hit": false
+            },
+            {
+              "id": "TLR4",
+              "hit": false
+            },
+            {
+              "id": "EPHX2",
+              "hit": false
+            },
+            {
+              "id": "OPRD1",
+              "hit": false
+            },
+            {
+              "id": "MAPK3",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Separate ParticleGAN and CellGemma",
+          "hits": 2,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.1,
+            0.1
+          ],
+          "picks": [
+            {
+              "id": "FN1",
+              "hit": false
+            },
+            {
+              "id": "MAP3K8",
+              "hit": false
+            },
+            {
+              "id": "MMP9",
+              "hit": true
+            },
+            {
+              "id": "FZD7",
+              "hit": false
+            },
+            {
+              "id": "EGR1",
+              "hit": false
+            },
+            {
+              "id": "DHFR",
+              "hit": false
+            },
+            {
+              "id": "TACSTD2",
+              "hit": false
+            },
+            {
+              "id": "AKT3",
+              "hit": false
+            },
+            {
+              "id": "AKT1",
+              "hit": false
+            },
+            {
+              "id": "PPARG",
+              "hit": false
+            },
+            {
+              "id": "PPARD",
+              "hit": false
+            },
+            {
+              "id": "PIK3CD",
+              "hit": true
+            },
+            {
+              "id": "IL2RB",
+              "hit": false
+            },
+            {
+              "id": "KIT",
+              "hit": false
+            },
+            {
+              "id": "TLR3",
+              "hit": false
+            },
+            {
+              "id": "MAP3K1",
+              "hit": false
+            },
+            {
+              "id": "EPCAM",
+              "hit": false
+            },
+            {
+              "id": "PRKCD",
+              "hit": false
+            },
+            {
+              "id": "GABBR1",
+              "hit": false
+            },
+            {
+              "id": "NAMPT",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Separate ParticleGAN",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "SLAMF7",
+              "hit": false
+            },
+            {
+              "id": "GPNMB",
+              "hit": false
+            },
+            {
+              "id": "TRPV3",
+              "hit": false
+            },
+            {
+              "id": "BCL2A1",
+              "hit": false
+            },
+            {
+              "id": "KCNJ2",
+              "hit": false
+            },
+            {
+              "id": "MMP9",
+              "hit": true
+            },
+            {
+              "id": "CD40",
+              "hit": false
+            },
+            {
+              "id": "SMO",
+              "hit": false
+            },
+            {
+              "id": "CDA",
+              "hit": false
+            },
+            {
+              "id": "MERTK",
+              "hit": false
+            },
+            {
+              "id": "CEACAM5",
+              "hit": false
+            },
+            {
+              "id": "MSLN",
+              "hit": false
+            },
+            {
+              "id": "FN1",
+              "hit": false
+            },
+            {
+              "id": "FZD1",
+              "hit": false
+            },
+            {
+              "id": "CTSK",
+              "hit": false
+            },
+            {
+              "id": "CPS1",
+              "hit": false
+            },
+            {
+              "id": "SOAT2",
+              "hit": false
+            },
+            {
+              "id": "HSD11B1",
+              "hit": false
+            },
+            {
+              "id": "AKT1",
+              "hit": false
+            },
+            {
+              "id": "TNFSF13B",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Joint ParticleGAN",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "MSLN",
+              "hit": false
+            },
+            {
+              "id": "MUC16",
+              "hit": false
+            },
+            {
+              "id": "PLK1",
+              "hit": false
+            },
+            {
+              "id": "SLC34A2",
+              "hit": false
+            },
+            {
+              "id": "PSCA",
+              "hit": false
+            },
+            {
+              "id": "TOP2A",
+              "hit": false
+            },
+            {
+              "id": "GPNMB",
+              "hit": false
+            },
+            {
+              "id": "C3",
+              "hit": false
+            },
+            {
+              "id": "HSD11B1",
+              "hit": false
+            },
+            {
+              "id": "KCNJ2",
+              "hit": false
+            },
+            {
+              "id": "EGR1",
+              "hit": false
+            },
+            {
+              "id": "MMP9",
+              "hit": true
+            },
+            {
+              "id": "TTK",
+              "hit": false
+            },
+            {
+              "id": "DHFR",
+              "hit": false
+            },
+            {
+              "id": "CA9",
+              "hit": false
+            },
+            {
+              "id": "TLR4",
+              "hit": false
+            },
+            {
+              "id": "MUC1",
+              "hit": false
+            },
+            {
+              "id": "TRPV4",
+              "hit": false
+            },
+            {
+              "id": "ALDH5A1",
+              "hit": false
+            },
+            {
+              "id": "TGFB2",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Measured change",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "SLAMF7",
+              "hit": false
+            },
+            {
+              "id": "GPNMB",
+              "hit": false
+            },
+            {
+              "id": "TRPV3",
+              "hit": false
+            },
+            {
+              "id": "BCL2A1",
+              "hit": false
+            },
+            {
+              "id": "MMP9",
+              "hit": true
+            },
+            {
+              "id": "KCNJ2",
+              "hit": false
+            },
+            {
+              "id": "CD40",
+              "hit": false
+            },
+            {
+              "id": "FN1",
+              "hit": false
+            },
+            {
+              "id": "SMO",
+              "hit": false
+            },
+            {
+              "id": "CDA",
+              "hit": false
+            },
+            {
+              "id": "MERTK",
+              "hit": false
+            },
+            {
+              "id": "MSLN",
+              "hit": false
+            },
+            {
+              "id": "CEACAM5",
+              "hit": false
+            },
+            {
+              "id": "HSD11B1",
+              "hit": false
+            },
+            {
+              "id": "CPS1",
+              "hit": false
+            },
+            {
+              "id": "FZD1",
+              "hit": false
+            },
+            {
+              "id": "CTSK",
+              "hit": false
+            },
+            {
+              "id": "DHFR",
+              "hit": false
+            },
+            {
+              "id": "SOAT2",
+              "hit": false
+            },
+            {
+              "id": "TNFSF13B",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Empirical reconstruction",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "SLAMF7",
+              "hit": false
+            },
+            {
+              "id": "GPNMB",
+              "hit": false
+            },
+            {
+              "id": "TRPV3",
+              "hit": false
+            },
+            {
+              "id": "BCL2A1",
+              "hit": false
+            },
+            {
+              "id": "MMP9",
+              "hit": true
+            },
+            {
+              "id": "KCNJ2",
+              "hit": false
+            },
+            {
+              "id": "CD40",
+              "hit": false
+            },
+            {
+              "id": "FN1",
+              "hit": false
+            },
+            {
+              "id": "SMO",
+              "hit": false
+            },
+            {
+              "id": "CDA",
+              "hit": false
+            },
+            {
+              "id": "MERTK",
+              "hit": false
+            },
+            {
+              "id": "MSLN",
+              "hit": false
+            },
+            {
+              "id": "CEACAM5",
+              "hit": false
+            },
+            {
+              "id": "HSD11B1",
+              "hit": false
+            },
+            {
+              "id": "CPS1",
+              "hit": false
+            },
+            {
+              "id": "FZD1",
+              "hit": false
+            },
+            {
+              "id": "CTSK",
+              "hit": false
+            },
+            {
+              "id": "DHFR",
+              "hit": false
+            },
+            {
+              "id": "SOAT2",
+              "hit": false
+            },
+            {
+              "id": "TNFSF13B",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Reference expression",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "EEF2",
+              "hit": false
+            },
+            {
+              "id": "F3",
+              "hit": false
+            },
+            {
+              "id": "CDH3",
+              "hit": false
+            },
+            {
+              "id": "DHCR24",
+              "hit": false
+            },
+            {
+              "id": "PTHLH",
+              "hit": false
+            },
+            {
+              "id": "TXN",
+              "hit": false
+            },
+            {
+              "id": "TACSTD2",
+              "hit": false
+            },
+            {
+              "id": "CEACAM5",
+              "hit": false
+            },
+            {
+              "id": "APP",
+              "hit": false
+            },
+            {
+              "id": "SLC39A6",
+              "hit": false
+            },
+            {
+              "id": "EGFR",
+              "hit": false
+            },
+            {
+              "id": "PTPN11",
+              "hit": false
+            },
+            {
+              "id": "MET",
+              "hit": false
+            },
+            {
+              "id": "BSG",
+              "hit": false
+            },
+            {
+              "id": "ITGA2",
+              "hit": false
+            },
+            {
+              "id": "ACLY",
+              "hit": false
+            },
+            {
+              "id": "ODC1",
+              "hit": false
+            },
+            {
+              "id": "NT5E",
+              "hit": false
+            },
+            {
+              "id": "ATP2A2",
+              "hit": false
+            },
+            {
+              "id": "HMGCR",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "CellGemma residual",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "ALCAM",
+              "hit": false
+            },
+            {
+              "id": "FN1",
+              "hit": false
+            },
+            {
+              "id": "VEGFA",
+              "hit": false
+            },
+            {
+              "id": "RTN4",
+              "hit": false
+            },
+            {
+              "id": "NAMPT",
+              "hit": false
+            },
+            {
+              "id": "EEF1A2",
+              "hit": false
+            },
+            {
+              "id": "EGR1",
+              "hit": false
+            },
+            {
+              "id": "FLNA",
+              "hit": false
+            },
+            {
+              "id": "APP",
+              "hit": false
+            },
+            {
+              "id": "FZD7",
+              "hit": false
+            },
+            {
+              "id": "NR3C2",
+              "hit": false
+            },
+            {
+              "id": "UGCG",
+              "hit": false
+            },
+            {
+              "id": "EEF2",
+              "hit": false
+            },
+            {
+              "id": "IL6",
+              "hit": false
+            },
+            {
+              "id": "TOP1",
+              "hit": false
+            },
+            {
+              "id": "PPARD",
+              "hit": false
+            },
+            {
+              "id": "EPCAM",
+              "hit": false
+            },
+            {
+              "id": "MAP3K8",
+              "hit": false
+            },
+            {
+              "id": "GAS6",
+              "hit": false
+            },
+            {
+              "id": "LGALS1",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-12-clinical-targets/round.json": "f99c9f44a14b492b65aafaf242aae1747b98fba972cdf312cca1a3048d6b2795",
+        "research/rounds/2026-12-12-clinical-targets/picks.json": "cca9449294406f9a897509e648535a96404a5de333163ff380b5548b043252d0",
+        "research/treatment/human_targets/PROTOCOL.md": "9176c8a57771de6d4ccf66702494d91ced3fb285e6c679462e404658413ecbcb",
+        "research/rounds/2026-12-12-clinical-targets/outcomes.csv": "7ec4e1187b3a12d15488f6c98d35717e277af35fe97d81b3790c25b44f7d92ee"
+      }
+    },
+    {
+      "id": "2026-12-12-growth",
+      "status": "Scored",
+      "title": "Growth in a second airway library",
+      "endpoint": "Growth Z above 1.96 at the selected concentration.",
+      "design": "One donor. Both structure rules picked 5 µM. A growth signal cannot establish barrier recovery. Retrospective export of ordered choices committed at 52c3d52 before scoring.",
+      "source": "research/treatment/airway/README.md",
+      "results": [
+        {
+          "method": "Nearest growth hit",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Apigenin@5uM",
+              "hit": true
+            },
+            {
+              "id": "Quercetin@5uM",
+              "hit": false
+            },
+            {
+              "id": "Genistein@5uM",
+              "hit": true
+            },
+            {
+              "id": "5-Aza-2'-deoxycytidine@5uM",
+              "hit": false
+            },
+            {
+              "id": "Daidzein@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemical kernel ridge",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Resveratrol@5uM",
+              "hit": true
+            },
+            {
+              "id": "ZM 336372@5uM",
+              "hit": false
+            },
+            {
+              "id": "Hypericin@5uM",
+              "hit": false
+            },
+            {
+              "id": "ZM 449829@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "CellGemma and measured contrasts",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "HA-1077@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "GM 6001@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "PP1@5uM",
+              "hit": true
+            },
+            {
+              "id": "ML-7@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "CA-074@0.5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma and saved v17",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Nullscript@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "5-Aza-2'-deoxycytidine@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "D-erythro-Sphingosine@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Butyrolactone 3@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Resveratrol@5uM",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "CellGemma and refitted v17",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Iso-olomoucine@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "KN-93@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Triacetylresveratrol@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-825@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 1@0.5uM",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-12-growth/round.json": "a5fba7400b0a9d619b6963cf41e801756491cea1c17384ace3f7080fe4727cb7",
+        "research/rounds/2026-12-12-growth/picks.json": "e7476af34adb3d70fd3a99e05183d96f79a97905631e8b62931a58525bf19d6a",
+        "research/treatment/airway/README.md": "456eedb9e38e962a1431c83951609a32ba45a79143969cddc2bdcd8b9dc2e752",
+        "research/rounds/2026-12-12-growth/outcomes.csv": "d2a4f708cfd0b08c0c8515a1b7599537d3e523093d7adcf3987d31902245c551"
+      }
+    },
+    {
+      "id": "2026-12-12-lincs",
+      "status": "Scored",
+      "title": "Airway growth using independent RNA profiles",
+      "endpoint": "Growth Z above 1.96 at the single selected exposure.",
+      "design": "Retrospective comparison using 24-hour LINCS profiles. Complete chemical families are held out for prediction. The original endpoint measurements are known.",
+      "source": "research/treatment/lincs/PROTOCOL.md",
+      "results": [
+        {
+          "method": "Three chemical neighbors",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "2-Aminopurine@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "SU 4312@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "LY 294002@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "PD-98059@0.5uM",
+              "hit": true
+            },
+            {
+              "id": "Epigallocatechin gallate@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "RNA kernel",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Kenpaullone@0.5uM",
+              "hit": true
+            },
+            {
+              "id": "AGK2@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Roscovitine@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Cilastatin@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@0.5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemistry plus RNA",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Kenpaullone@0.5uM",
+              "hit": true
+            },
+            {
+              "id": "GW 5074@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Roscovitine@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Mixture with measured contrast",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Kenpaullone@0.5uM",
+              "hit": true
+            },
+            {
+              "id": "Roscovitine@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "SP 600125@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 46@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Mixture with separate fits",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Kenpaullone@0.5uM",
+              "hit": true
+            },
+            {
+              "id": "SP 600125@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Roscovitine@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 46@5uM",
+              "hit": false
+            },
+            {
+              "id": "GW 5074@0.5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemistry with both RNA sources",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "SP 600125@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Kenpaullone@0.5uM",
+              "hit": true
+            },
+            {
+              "id": "GW 5074@0.5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma with measured contrast",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "HA-1077@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "GM 6001@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "PP1@5uM",
+              "hit": true
+            },
+            {
+              "id": "ML-7@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-266@0.5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Training mean",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Anacardic acid@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-126@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-494@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 51@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN AG 1288@0.5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Three RNA neighbors",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "SC-514@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Nafamostat@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "N9-isopropyl-olomoucine@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "SP 600125@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "ZM 449829@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemical kernel",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "LY 294002@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "SU 4312@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "SP 600125@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Splitomicin@0.5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Cell line count and agreement",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Gabexate@5uM",
+              "hit": false
+            },
+            {
+              "id": "DL-Thiorphan@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 46@5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-126@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 1@0.5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Mixture with ParticleGAN",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "NSC-3852@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "NCH-51@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Anacardic acid@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 25@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "N9-isopropyl-olomoucine@0.5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma response kernel",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "ITSA-1@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "MDL-28170@5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-126@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 1@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "CL-82198@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemistry plus CellGemma responses",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "LY 294002@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "ITSA-1@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "SU 4312@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "SP 600125@0.5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma with current ParticleGAN",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Iso-olomoucine@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "KN-93@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-825@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 1@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "ZM 449829@0.5uM",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-12-lincs/round.json": "3f9e3ef9b0a1c5c220a8b980e4dd4a412303a4c9943e089667a619609955cfef",
+        "research/rounds/2026-12-12-lincs/picks.json": "5c157a91ffe21ad8ca0ba8a0ec64055053a5f39aa041b75191c214b6ec17805b",
+        "research/treatment/lincs/PROTOCOL.md": "c84a9aeb9122c2871e32956f608f576cf6bdde2562e53ec0fedc2ae943391dda",
+        "research/rounds/2026-12-12-lincs/outcomes.csv": "b03ef337fd90905a72874584b138b195046c286d050f4cc31b253bbeb6774e23"
+      }
+    },
+    {
+      "id": "2026-12-12-morphology",
+      "status": "Scored",
+      "title": "Airway growth on the JUMP overlap",
+      "endpoint": "Luminescence Z above 1.96 at the selected exposure.",
+      "design": "Retrospective family-held predictions. Both concentrations were known. No evidence of barrier improvement is inferred.",
+      "source": "research/treatment/morphology/PROTOCOL.md",
+      "results": [
+        {
+          "method": "Three chemical neighbors",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "LY 294002@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "KN-93@5uM",
+              "hit": false
+            },
+            {
+              "id": "Indirubin@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "PD-98059@0.5uM",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Three image neighbors",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Indirubin-3'-monooxime@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "Resveratrol@5uM",
+              "hit": true
+            },
+            {
+              "id": "URB-597@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma with measured contrast",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "HA-1077@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "GM 6001@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "PP1@5uM",
+              "hit": true
+            },
+            {
+              "id": "ML-7@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Salermide@0.5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Training mean",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Anacardic acid@5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-126@5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-494@5uM",
+              "hit": false
+            },
+            {
+              "id": "Z-VAD-FMK@5uM",
+              "hit": false
+            },
+            {
+              "id": "MDL-28170@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemical kernel",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "LY 294002@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 23@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-126@5uM",
+              "hit": false
+            },
+            {
+              "id": "Indirubin@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Image kernel",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "PP2@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "PP1@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Indirubin-3'-monooxime@0.5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Equal kernel mixture",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "PP2@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "PP1@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Indirubin-3'-monooxime@0.5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Image response length",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Epigallocatechin gallate@5uM",
+              "hit": false
+            },
+            {
+              "id": "GM 6001@5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-126@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 23@5uM",
+              "hit": false
+            },
+            {
+              "id": "Salermide@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma with current ParticleGAN",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "KN-93@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Triacetylresveratrol@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Z-VAD-FMK@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Fumagillin@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-126@0.5uM",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-12-morphology/round.json": "92fa1c8e854eaa0987565e250677213f25621388ba0f7e1850761869ba2076f0",
+        "research/rounds/2026-12-12-morphology/picks.json": "27d41a95935328a66ec9ad0b23fadb30e625b49627d119fb7f929862c44ecc14",
+        "research/treatment/morphology/PROTOCOL.md": "a1b061ea0bb89a31d1f1d9bf88fff9a91747cbe03c83ad867aa0ce73a627fe4f",
+        "research/rounds/2026-12-12-morphology/outcomes.csv": "2c6d77f5453bc7fa29d090541656342f660e8c63f408af6fd8dbe7549769fd89"
+      }
+    },
+    {
+      "id": "2026-12-12-placebo",
+      "status": "Scored",
+      "title": "COPD · placebo comparisons by mapped target",
+      "endpoint": "Favorable active versus placebo contrast on a specified primary measure with nominal two-sided P below 0.05 or a 95% interval excluding no effect.",
+      "design": "Retrospective. ClinicalTrials.gov protocol snapshot processed 11 December 2026. One study per parent. A pass on one measure does not establish an overall benefit or tolerable safety.",
+      "source": "research/treatment/trial_effects/PROTOCOL.md",
+      "results": [
+        {
+          "method": "Number of drugs",
+          "hits": 4,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.8,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Other indications",
+          "hits": 4,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.8,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Reference abundance",
+          "hits": 3,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.6,
+            0.8
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL2108675",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL4594594",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Study enrollment",
+          "hits": 3,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.6,
+            0.6
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1194325",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL193240",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL2108675",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL2108429",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Separate ParticleGAN",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL2109607",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Measured change",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL2109607",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Empirical reconstruction",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL2109607",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Joint ParticleGAN",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL3707229",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594385",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2109607",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL193240",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-12-placebo/round.json": "b9062aa7421f0dc39b1ff4d9d93c385049e0d33f1e9b8c377b603ca282f972c0",
+        "research/rounds/2026-12-12-placebo/picks.json": "9d0b48bf7df83158825dcf2814760afe842213bff0ba090268ff6312a0856fdc",
+        "research/treatment/trial_effects/PROTOCOL.md": "114256bde3337ccdeca97cce96ec76fb9f1d854053b9394bf0d182ce42d26f06",
+        "research/rounds/2026-12-12-placebo/outcomes.csv": "b9a3020712564e419ac507278491a72aa71580000471ad1f22e9f65fad6a4f10"
+      }
+    },
+    {
+      "id": "2026-12-12-placebo-molecules",
+      "status": "Scored",
+      "title": "COPD · placebo comparisons by small molecule",
+      "endpoint": "Favorable active versus placebo contrast on a specified primary measure with nominal two-sided P below 0.05 or a 95% interval excluding no effect.",
+      "design": "Retrospective. ClinicalTrials.gov protocol snapshot processed 11 December 2026. One study per parent. A pass on one measure does not establish an overall benefit or tolerable safety.",
+      "source": "research/treatment/trial_effects/PROTOCOL.md",
+      "results": [
+        {
+          "method": "Number of drugs",
+          "hits": 3,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.75,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Other indications",
+          "hits": 3,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.75,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Study enrollment",
+          "hits": 3,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1194325",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL193240",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Separate ParticleGAN with CellGemma",
+          "hits": 3,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.75,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Separate ParticleGAN",
+          "hits": 2,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Joint ParticleGAN",
+          "hits": 2,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL193240",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL332750",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Measured change",
+          "hits": 2,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Empirical reconstruction",
+          "hits": 2,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Reference abundance",
+          "hits": 2,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Measured state with CellGemma",
+          "hits": 2,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1096896",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Joint ParticleGAN with CellGemma",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.25,
+            0.25
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1187833",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL332750",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL193240",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1096896",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-12-placebo-molecules/round.json": "03a04a7693fa7135a6694ef10929b0f281c6f0f8bd6f3c3d032d9e254d1a96b6",
+        "research/rounds/2026-12-12-placebo-molecules/picks.json": "719ec130dfec2039c9fd6faeeeef9223ce754fdcc216920ef267125e509b41df",
+        "research/treatment/trial_effects/PROTOCOL.md": "114256bde3337ccdeca97cce96ec76fb9f1d854053b9394bf0d182ce42d26f06",
+        "research/rounds/2026-12-12-placebo-molecules/outcomes.csv": "52f137c4f9b372e4c67fc14d03f4b872aae8ba8025a82d32de29de1cb8a7ba53"
+      }
+    },
+    {
+      "id": "2026-12-12-pretrained",
+      "status": "Scored",
+      "title": "COPD · transfer from two reference interventions",
+      "endpoint": "Favorable primary contrast with placebo on a fixed endpoint with two-sided P below 0.05 or a 95% interval excluding no effect.",
+      "design": "Retrospective transfer using representations of compounds and disease states. Same trials as the small molecule comparison. No credit for approval, trial phase or target annotation.",
+      "source": "research/treatment/transfer/PROTOCOL.md",
+      "results": [
+        {
+          "method": "Morgan similarity",
+          "hits": 4,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1900528",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Same target and action",
+          "hits": 4,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Shared mechanism target",
+          "hits": 4,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN with CellGemma, ChemBERTa and tau network",
+          "hits": 3,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Measured state with the same networks",
+          "hits": 3,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Joint ParticleGAN with the same networks",
+          "hits": 3,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Reference state with the same networks",
+          "hits": 3,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "ChemBERTa and tau network",
+          "hits": 3,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Separate state with ChemBERTa only",
+          "hits": 3,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Separate state with tau network only",
+          "hits": 3,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1096896",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ChemBERTa",
+          "hits": 3,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Tau and viability network",
+          "hits": 3,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1187833",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1096896",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Separate ParticleGAN with CellGemma",
+          "hits": 3,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.75,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Other indications",
+          "hits": 3,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.75,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Study enrollment",
+          "hits": 3,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1194325",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL193240",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Before cell profile with the same networks",
+          "hits": 2,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma on separate ParticleGAN",
+          "hits": 2,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma on joint ParticleGAN",
+          "hits": 2,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1096896",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma on measured state",
+          "hits": 2,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma on reference state",
+          "hits": 2,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1096896",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma before cell profile",
+          "hits": 2,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL3617964",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL193240",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Measured state with CellGemma",
+          "hits": 2,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1096896",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Separate ParticleGAN",
+          "hits": 2,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Measured change",
+          "hits": 2,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-12-pretrained/round.json": "970e58d967c78f9004cb502b0e3d15447e0f2c85ee04ef06faf9716d12a5d0f5",
+        "research/rounds/2026-12-12-pretrained/picks.json": "6c429102902dc9b3dc493741d59b1ad6741b130646cccfa1b04b015c6667d63e",
+        "research/treatment/transfer/PROTOCOL.md": "9e33d298a3b3dd323d6f29c4175f5dc303390ca098df2d181b27142c5f0bc731",
+        "research/rounds/2026-12-12-pretrained/outcomes.csv": "e6f4ac94aed7b1e52497be87af4afd47cde98c708ab0a4e2856e75438f07b4c5"
+      }
+    },
+    {
+      "id": "2026-12-12-risk-genes",
+      "status": "Scored",
+      "title": "COPD · retrieval of human genetic support",
+      "endpoint": "Direct disease GWAS evidence with Locus-to-Gene score at least 0.5.",
+      "design": "Retrospective target prioritization on Open Targets 26.09. No qualifying record counts as a retrieval miss. A hit cannot establish therapeutic benefit.",
+      "source": "research/treatment/human_targets/PROTOCOL.md",
+      "results": [
+        {
+          "method": "Joint ParticleGAN",
+          "hits": 2,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.1,
+            0.1
+          ],
+          "picks": [
+            {
+              "id": "MSLN",
+              "hit": false
+            },
+            {
+              "id": "MUC16",
+              "hit": false
+            },
+            {
+              "id": "PLK1",
+              "hit": false
+            },
+            {
+              "id": "SLC34A2",
+              "hit": false
+            },
+            {
+              "id": "PSCA",
+              "hit": false
+            },
+            {
+              "id": "TOP2A",
+              "hit": false
+            },
+            {
+              "id": "GPNMB",
+              "hit": false
+            },
+            {
+              "id": "C3",
+              "hit": false
+            },
+            {
+              "id": "HSD11B1",
+              "hit": false
+            },
+            {
+              "id": "KCNJ2",
+              "hit": false
+            },
+            {
+              "id": "EGR1",
+              "hit": false
+            },
+            {
+              "id": "MMP9",
+              "hit": false
+            },
+            {
+              "id": "TTK",
+              "hit": false
+            },
+            {
+              "id": "DHFR",
+              "hit": false
+            },
+            {
+              "id": "CA9",
+              "hit": false
+            },
+            {
+              "id": "TLR4",
+              "hit": true
+            },
+            {
+              "id": "MUC1",
+              "hit": false
+            },
+            {
+              "id": "TRPV4",
+              "hit": false
+            },
+            {
+              "id": "ALDH5A1",
+              "hit": false
+            },
+            {
+              "id": "TGFB2",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Number of drugs",
+          "hits": 2,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.1,
+            0.1
+          ],
+          "picks": [
+            {
+              "id": "HRH1",
+              "hit": false
+            },
+            {
+              "id": "SLC6A2",
+              "hit": false
+            },
+            {
+              "id": "DRD2",
+              "hit": true
+            },
+            {
+              "id": "ADRB2",
+              "hit": false
+            },
+            {
+              "id": "EGFR",
+              "hit": false
+            },
+            {
+              "id": "NR3C1",
+              "hit": true
+            },
+            {
+              "id": "OPRM1",
+              "hit": false
+            },
+            {
+              "id": "HTR2A",
+              "hit": false
+            },
+            {
+              "id": "CHRM1",
+              "hit": false
+            },
+            {
+              "id": "SLC6A4",
+              "hit": false
+            },
+            {
+              "id": "ADRB1",
+              "hit": false
+            },
+            {
+              "id": "FLT3",
+              "hit": false
+            },
+            {
+              "id": "AR",
+              "hit": false
+            },
+            {
+              "id": "MET",
+              "hit": false
+            },
+            {
+              "id": "KIT",
+              "hit": false
+            },
+            {
+              "id": "MAPK14",
+              "hit": false
+            },
+            {
+              "id": "KDR",
+              "hit": false
+            },
+            {
+              "id": "PPARG",
+              "hit": false
+            },
+            {
+              "id": "PGR",
+              "hit": false
+            },
+            {
+              "id": "ACHE",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Separate ParticleGAN",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "SLAMF7",
+              "hit": false
+            },
+            {
+              "id": "GPNMB",
+              "hit": false
+            },
+            {
+              "id": "TRPV3",
+              "hit": false
+            },
+            {
+              "id": "BCL2A1",
+              "hit": false
+            },
+            {
+              "id": "KCNJ2",
+              "hit": false
+            },
+            {
+              "id": "MMP9",
+              "hit": false
+            },
+            {
+              "id": "CD40",
+              "hit": false
+            },
+            {
+              "id": "SMO",
+              "hit": false
+            },
+            {
+              "id": "CDA",
+              "hit": false
+            },
+            {
+              "id": "MERTK",
+              "hit": false
+            },
+            {
+              "id": "CEACAM5",
+              "hit": false
+            },
+            {
+              "id": "MSLN",
+              "hit": false
+            },
+            {
+              "id": "FN1",
+              "hit": false
+            },
+            {
+              "id": "FZD1",
+              "hit": false
+            },
+            {
+              "id": "CTSK",
+              "hit": false
+            },
+            {
+              "id": "CPS1",
+              "hit": false
+            },
+            {
+              "id": "SOAT2",
+              "hit": false
+            },
+            {
+              "id": "HSD11B1",
+              "hit": false
+            },
+            {
+              "id": "AKT1",
+              "hit": false
+            },
+            {
+              "id": "TNFSF13B",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Measured change",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "SLAMF7",
+              "hit": false
+            },
+            {
+              "id": "GPNMB",
+              "hit": false
+            },
+            {
+              "id": "TRPV3",
+              "hit": false
+            },
+            {
+              "id": "BCL2A1",
+              "hit": false
+            },
+            {
+              "id": "MMP9",
+              "hit": false
+            },
+            {
+              "id": "KCNJ2",
+              "hit": false
+            },
+            {
+              "id": "CD40",
+              "hit": false
+            },
+            {
+              "id": "FN1",
+              "hit": false
+            },
+            {
+              "id": "SMO",
+              "hit": false
+            },
+            {
+              "id": "CDA",
+              "hit": false
+            },
+            {
+              "id": "MERTK",
+              "hit": false
+            },
+            {
+              "id": "MSLN",
+              "hit": false
+            },
+            {
+              "id": "CEACAM5",
+              "hit": false
+            },
+            {
+              "id": "HSD11B1",
+              "hit": false
+            },
+            {
+              "id": "CPS1",
+              "hit": false
+            },
+            {
+              "id": "FZD1",
+              "hit": false
+            },
+            {
+              "id": "CTSK",
+              "hit": false
+            },
+            {
+              "id": "DHFR",
+              "hit": false
+            },
+            {
+              "id": "SOAT2",
+              "hit": false
+            },
+            {
+              "id": "TNFSF13B",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Empirical reconstruction",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "SLAMF7",
+              "hit": false
+            },
+            {
+              "id": "GPNMB",
+              "hit": false
+            },
+            {
+              "id": "TRPV3",
+              "hit": false
+            },
+            {
+              "id": "BCL2A1",
+              "hit": false
+            },
+            {
+              "id": "MMP9",
+              "hit": false
+            },
+            {
+              "id": "KCNJ2",
+              "hit": false
+            },
+            {
+              "id": "CD40",
+              "hit": false
+            },
+            {
+              "id": "FN1",
+              "hit": false
+            },
+            {
+              "id": "SMO",
+              "hit": false
+            },
+            {
+              "id": "CDA",
+              "hit": false
+            },
+            {
+              "id": "MERTK",
+              "hit": false
+            },
+            {
+              "id": "MSLN",
+              "hit": false
+            },
+            {
+              "id": "CEACAM5",
+              "hit": false
+            },
+            {
+              "id": "HSD11B1",
+              "hit": false
+            },
+            {
+              "id": "CPS1",
+              "hit": false
+            },
+            {
+              "id": "FZD1",
+              "hit": false
+            },
+            {
+              "id": "CTSK",
+              "hit": false
+            },
+            {
+              "id": "DHFR",
+              "hit": false
+            },
+            {
+              "id": "SOAT2",
+              "hit": false
+            },
+            {
+              "id": "TNFSF13B",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Reference expression",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "EEF2",
+              "hit": false
+            },
+            {
+              "id": "F3",
+              "hit": false
+            },
+            {
+              "id": "CDH3",
+              "hit": false
+            },
+            {
+              "id": "DHCR24",
+              "hit": false
+            },
+            {
+              "id": "PTHLH",
+              "hit": false
+            },
+            {
+              "id": "TXN",
+              "hit": false
+            },
+            {
+              "id": "TACSTD2",
+              "hit": false
+            },
+            {
+              "id": "CEACAM5",
+              "hit": false
+            },
+            {
+              "id": "APP",
+              "hit": false
+            },
+            {
+              "id": "SLC39A6",
+              "hit": false
+            },
+            {
+              "id": "EGFR",
+              "hit": false
+            },
+            {
+              "id": "PTPN11",
+              "hit": false
+            },
+            {
+              "id": "MET",
+              "hit": false
+            },
+            {
+              "id": "BSG",
+              "hit": false
+            },
+            {
+              "id": "ITGA2",
+              "hit": false
+            },
+            {
+              "id": "ACLY",
+              "hit": false
+            },
+            {
+              "id": "ODC1",
+              "hit": false
+            },
+            {
+              "id": "NT5E",
+              "hit": false
+            },
+            {
+              "id": "ATP2A2",
+              "hit": false
+            },
+            {
+              "id": "HMGCR",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma residual",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "ALCAM",
+              "hit": false
+            },
+            {
+              "id": "FN1",
+              "hit": false
+            },
+            {
+              "id": "VEGFA",
+              "hit": false
+            },
+            {
+              "id": "RTN4",
+              "hit": false
+            },
+            {
+              "id": "NAMPT",
+              "hit": false
+            },
+            {
+              "id": "EEF1A2",
+              "hit": false
+            },
+            {
+              "id": "EGR1",
+              "hit": false
+            },
+            {
+              "id": "FLNA",
+              "hit": false
+            },
+            {
+              "id": "APP",
+              "hit": false
+            },
+            {
+              "id": "FZD7",
+              "hit": false
+            },
+            {
+              "id": "NR3C2",
+              "hit": false
+            },
+            {
+              "id": "UGCG",
+              "hit": false
+            },
+            {
+              "id": "EEF2",
+              "hit": false
+            },
+            {
+              "id": "IL6",
+              "hit": false
+            },
+            {
+              "id": "TOP1",
+              "hit": false
+            },
+            {
+              "id": "PPARD",
+              "hit": false
+            },
+            {
+              "id": "EPCAM",
+              "hit": false
+            },
+            {
+              "id": "MAP3K8",
+              "hit": false
+            },
+            {
+              "id": "GAS6",
+              "hit": false
+            },
+            {
+              "id": "LGALS1",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Separate ParticleGAN and CellGemma",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "FN1",
+              "hit": false
+            },
+            {
+              "id": "MAP3K8",
+              "hit": false
+            },
+            {
+              "id": "MMP9",
+              "hit": false
+            },
+            {
+              "id": "FZD7",
+              "hit": false
+            },
+            {
+              "id": "EGR1",
+              "hit": false
+            },
+            {
+              "id": "DHFR",
+              "hit": false
+            },
+            {
+              "id": "TACSTD2",
+              "hit": false
+            },
+            {
+              "id": "AKT3",
+              "hit": false
+            },
+            {
+              "id": "AKT1",
+              "hit": false
+            },
+            {
+              "id": "PPARG",
+              "hit": false
+            },
+            {
+              "id": "PPARD",
+              "hit": false
+            },
+            {
+              "id": "PIK3CD",
+              "hit": false
+            },
+            {
+              "id": "IL2RB",
+              "hit": false
+            },
+            {
+              "id": "KIT",
+              "hit": false
+            },
+            {
+              "id": "TLR3",
+              "hit": false
+            },
+            {
+              "id": "MAP3K1",
+              "hit": false
+            },
+            {
+              "id": "EPCAM",
+              "hit": false
+            },
+            {
+              "id": "PRKCD",
+              "hit": false
+            },
+            {
+              "id": "GABBR1",
+              "hit": false
+            },
+            {
+              "id": "NAMPT",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-12-risk-genes/round.json": "fd6123e375ee7f408db504cbae93f021fa9e358764790849d56de56a8f3544a9",
+        "research/rounds/2026-12-12-risk-genes/picks.json": "bb867c2516f02ae8d2828b659713f222c8bcec9c171bdbf137e8cec68dd9df12",
+        "research/treatment/human_targets/PROTOCOL.md": "9176c8a57771de6d4ccf66702494d91ced3fb285e6c679462e404658413ecbcb",
+        "research/rounds/2026-12-12-risk-genes/outcomes.csv": "2bd8ad17e0b05c8abd3668747c9599c6d39b66a7d3be4d6e94423a06198a7ce5"
+      }
+    },
+    {
+      "id": "2026-12-12-tubulin-a549",
+      "status": "Scored",
+      "title": "A549 tubulin response",
+      "endpoint": "Cellular tubulin EC50 at or below 300 nM.",
+      "design": "This tests transfer from enzyme assays. A positive result cannot establish activity in COPD donors. Retrospective export of ordered choices committed at 544b264 before scoring.",
+      "source": "research/treatment/hdac6/README.md",
+      "results": [
+        {
+          "method": "Measured enzyme",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "YWYZSTJJOZEEKF",
+              "hit": false
+            },
+            {
+              "id": "RSKIXUXUCRJFFV",
+              "hit": false
+            },
+            {
+              "id": "BVYKJJVMJBRGCE",
+              "hit": false
+            },
+            {
+              "id": "TZTDSVDQFPJDKR",
+              "hit": false
+            },
+            {
+              "id": "YOFSZHJBQOKORL",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Three neighbors, potency",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "UFWROTGTGBWIJQ",
+              "hit": false
+            },
+            {
+              "id": "XDWWBVCLAOAADA",
+              "hit": false
+            },
+            {
+              "id": "ALXBWSHZBQTFJJ",
+              "hit": false
+            },
+            {
+              "id": "RSKIXUXUCRJFFV",
+              "hit": false
+            },
+            {
+              "id": "TZTDSVDQFPJDKR",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Trees, potency",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "ALXBWSHZBQTFJJ",
+              "hit": false
+            },
+            {
+              "id": "YWYZSTJJOZEEKF",
+              "hit": false
+            },
+            {
+              "id": "RSKIXUXUCRJFFV",
+              "hit": false
+            },
+            {
+              "id": "OEOIWMTTYKVUJA",
+              "hit": false
+            },
+            {
+              "id": "WEZUWBUJRJCUNX",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge, potency",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "RSKIXUXUCRJFFV",
+              "hit": false
+            },
+            {
+              "id": "YWYZSTJJOZEEKF",
+              "hit": false
+            },
+            {
+              "id": "ALXBWSHZBQTFJJ",
+              "hit": false
+            },
+            {
+              "id": "TZTDSVDQFPJDKR",
+              "hit": false
+            },
+            {
+              "id": "OOLHXGYPFJFYFT",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Nearest selective hit",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "ALXBWSHZBQTFJJ",
+              "hit": false
+            },
+            {
+              "id": "AJLGDOFQCAKQQI",
+              "hit": false
+            },
+            {
+              "id": "OEOIWMTTYKVUJA",
+              "hit": false
+            },
+            {
+              "id": "TZTDSVDQFPJDKR",
+              "hit": false
+            },
+            {
+              "id": "UFWROTGTGBWIJQ",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Three neighbors, selectivity",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "ALXBWSHZBQTFJJ",
+              "hit": false
+            },
+            {
+              "id": "OEOIWMTTYKVUJA",
+              "hit": false
+            },
+            {
+              "id": "BVYKJJVMJBRGCE",
+              "hit": false
+            },
+            {
+              "id": "TZTDSVDQFPJDKR",
+              "hit": false
+            },
+            {
+              "id": "UFWROTGTGBWIJQ",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Trees, selectivity",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "ALXBWSHZBQTFJJ",
+              "hit": false
+            },
+            {
+              "id": "AJLGDOFQCAKQQI",
+              "hit": false
+            },
+            {
+              "id": "WEZUWBUJRJCUNX",
+              "hit": false
+            },
+            {
+              "id": "YWYZSTJJOZEEKF",
+              "hit": false
+            },
+            {
+              "id": "UFWROTGTGBWIJQ",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge, selectivity",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "ALXBWSHZBQTFJJ",
+              "hit": false
+            },
+            {
+              "id": "AJLGDOFQCAKQQI",
+              "hit": false
+            },
+            {
+              "id": "TZTDSVDQFPJDKR",
+              "hit": false
+            },
+            {
+              "id": "UFWROTGTGBWIJQ",
+              "hit": false
+            },
+            {
+              "id": "WEZUWBUJRJCUNX",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-12-tubulin-a549/round.json": "74a56f1e55b66e86a5e203476495b0df8ff76126a2f8d80a23fab9519de38409",
+        "research/rounds/2026-12-12-tubulin-a549/picks.json": "6d33fff3a5fa1c813cd5637a36e1e227c45055d992054e3f9b99eeedd16bcc48",
+        "research/treatment/hdac6/README.md": "9cfb9198ac69b312e0d4bfe24640c3a0437b37d452343bcdb9fe0255d83a110c",
+        "research/rounds/2026-12-12-tubulin-a549/outcomes.csv": "f8ab5b2e7b0e6e37c085950e02ba593bb510ca1610975b370fc9f35e58f7f79e"
+      }
+    },
+    {
+      "id": "2026-12-12-tubulin-beas-2b",
+      "status": "Scored",
+      "title": "BEAS-2B tubulin response",
+      "endpoint": "Cellular tubulin EC50 at or below 300 nM.",
+      "design": "This tests transfer from enzyme assays. A positive result cannot establish activity in COPD donors. Retrospective export of ordered choices committed at 544b264 before scoring.",
+      "source": "research/treatment/hdac6/README.md",
+      "results": [
+        {
+          "method": "Three neighbors, potency",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "NVPHDDRTCZOXBI",
+              "hit": false
+            },
+            {
+              "id": "VWXKGWSCKVDDBX",
+              "hit": false
+            },
+            {
+              "id": "RJVSECRBBVXPCQ",
+              "hit": true
+            },
+            {
+              "id": "SHHICSIFCSRFEB",
+              "hit": false
+            },
+            {
+              "id": "YNZZZGZGZGBKPB",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Trees, potency",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "NVPHDDRTCZOXBI",
+              "hit": false
+            },
+            {
+              "id": "HTIKLACDAWVQKE",
+              "hit": false
+            },
+            {
+              "id": "RJVSECRBBVXPCQ",
+              "hit": true
+            },
+            {
+              "id": "GDKMTAYROAHHCK",
+              "hit": false
+            },
+            {
+              "id": "VWXKGWSCKVDDBX",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge, potency",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "NVPHDDRTCZOXBI",
+              "hit": false
+            },
+            {
+              "id": "RJVSECRBBVXPCQ",
+              "hit": true
+            },
+            {
+              "id": "VWXKGWSCKVDDBX",
+              "hit": false
+            },
+            {
+              "id": "PNVCYLAKDWTHNK",
+              "hit": false
+            },
+            {
+              "id": "ALYHWRKMVMTOPM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Nearest selective hit",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "NVPHDDRTCZOXBI",
+              "hit": false
+            },
+            {
+              "id": "RJVSECRBBVXPCQ",
+              "hit": true
+            },
+            {
+              "id": "HTIKLACDAWVQKE",
+              "hit": false
+            },
+            {
+              "id": "VIMJAZMQMKQRKG",
+              "hit": false
+            },
+            {
+              "id": "VWXKGWSCKVDDBX",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Three neighbors, selectivity",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "NVPHDDRTCZOXBI",
+              "hit": false
+            },
+            {
+              "id": "VWXKGWSCKVDDBX",
+              "hit": false
+            },
+            {
+              "id": "RJVSECRBBVXPCQ",
+              "hit": true
+            },
+            {
+              "id": "VIMJAZMQMKQRKG",
+              "hit": false
+            },
+            {
+              "id": "HTIKLACDAWVQKE",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge, selectivity",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "HTIKLACDAWVQKE",
+              "hit": false
+            },
+            {
+              "id": "NVPHDDRTCZOXBI",
+              "hit": false
+            },
+            {
+              "id": "RJVSECRBBVXPCQ",
+              "hit": true
+            },
+            {
+              "id": "GDKMTAYROAHHCK",
+              "hit": false
+            },
+            {
+              "id": "VIMJAZMQMKQRKG",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Measured enzyme",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "GDKMTAYROAHHCK",
+              "hit": false
+            },
+            {
+              "id": "SHHICSIFCSRFEB",
+              "hit": false
+            },
+            {
+              "id": "HTIKLACDAWVQKE",
+              "hit": false
+            },
+            {
+              "id": "ZKFKTDUVNYRFNI",
+              "hit": false
+            },
+            {
+              "id": "PNVCYLAKDWTHNK",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Trees, selectivity",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "HTIKLACDAWVQKE",
+              "hit": false
+            },
+            {
+              "id": "NVPHDDRTCZOXBI",
+              "hit": false
+            },
+            {
+              "id": "GDKMTAYROAHHCK",
+              "hit": false
+            },
+            {
+              "id": "ZZOMYJFITHDCJY",
+              "hit": false
+            },
+            {
+              "id": "SHHICSIFCSRFEB",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-12-tubulin-beas-2b/round.json": "c19ce678bedf9c98a0d735694002b80838d03b8cd007c288d8f9b6bb4e64e2f0",
+        "research/rounds/2026-12-12-tubulin-beas-2b/picks.json": "2d2911b2da88188c8258e31b0e34ea2c513e36384941d2b94c94bc1393b1fc70",
+        "research/treatment/hdac6/README.md": "9cfb9198ac69b312e0d4bfe24640c3a0437b37d452343bcdb9fe0255d83a110c",
+        "research/rounds/2026-12-12-tubulin-beas-2b/outcomes.csv": "12ec7fdf4cdc6a151339d95d4c03662de0e67172acf9808f718f1e4d6149b25a"
+      }
     }
   ]
 }

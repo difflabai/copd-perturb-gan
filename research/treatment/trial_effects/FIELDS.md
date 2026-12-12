@@ -1,0 +1,14 @@
+# Check trial arms before interpreting a probability
+
+The 50 [placebo comparisons](README.md) span **849** posted outcome measures, including additional analyses beyond the selected measures. Of these, 833 had arm tables and 16 had none. We checked 1,739 outcome group entries. Eight lacked a description. The study records included 779 analyses with 749 populated `pValue` fields.
+
+[One Alzheimer’s trial](https://github.com/difflabai/alz-perturb-gan/blob/b0a7dbb/research/treatment/trial_effects/FIELDS.md) had an exact two-way description swap in one outcome and five probability fields that needed the paper for interpretation. The selected comparison used other fields. **No efficacy verdict changed.**
+
+## What was checked?
+
+* Within each trial, normalize whitespace and case. Require at least two copies and a strict majority of one description for each title. Flag an outcome where two different titles take each other’s usual descriptions. No other reciprocal swap was found by this rule. It cannot detect a consistent error, a silent column swap or a swap with rewritten text.
+* For outcome groups and adverse event groups, flag the word placebo appearing in only one of the title and description where descriptions exist. Six trials warranted manual review. Apart from the swap, these involved dummy doses, a delayed-start phase, schedule-only descriptions or an active regimen containing placebo initially. The [audit file](field_audit.csv) records the relevant outcome numbers, with SAE denoting the events module. Review the other two projects’ files for their studies.
+* Review registry fields for posterior or probability language and for one-sided tests **or intervals**. Give the five paper-verified posterior values priority. Three more fields used Bayesian language, and 209 had a one-sided signal. A one-sided confidence interval is a reason for review, without determining the sidedness of a test by itself. An unflagged field still needs source review.
+* Among the 50 selected comparisons, a posterior field for UK432097 and a one-sided value for the study [NCT00930059](https://clinicaltrials.gov/study/NCT00930059?tab=results) were already excluded from the two-sided P rule. Tezepelumab used the explicitly two-sided analysis. Among contextual measures, the UK432097 dyspnea entry carries a one-sided interval. The raw `p_field` in [secondary.csv](secondary.csv) preserves the source, and does not drive a verdict.
+
+Use the [three-checkout environment and frozen registry snapshots](REPLAY.md) and run `python -B field_check.py` then `python -B -m unittest test_field_check` here. Add `--live` to compare all ten outcome tables from the current rilapladib API response with the frozen snapshot. A change requires re-review. Counts describe these 50 selected trials only. The screen is a retrospective quality check.

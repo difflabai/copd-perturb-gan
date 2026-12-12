@@ -17,7 +17,8 @@
 </div></header>
 <main>
 <div class="intro"><div class="wrap hero">
-<div><p class="eyebrow">Research snapshot · 5 December 2026</p><h1>Smoking-related COPD treatment research</h1><p>Can a drug preserve breathing capacity and everyday activity after smoking-related lung injury? Daptomycin repeated a small predicted RNA shift. The immediate decision is whether any candidate can recover function in damaged human alveolar cells.</p>
+<div><p class="eyebrow">Research snapshot · 5 December 2026</p><h1>Smoking-related COPD treatment research</h1><p><strong>Treatment decision · 12 December 2026</strong></p>
+<p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/activity/share.md">Repeat the walking and symptom comparison with equal training time</a>. In one randomized COPD study, 17 of 25 people assigned extra training met both thresholds, versus 4 of 26 controls. <a href="https://github.com/difflabai/copd-perturb-gan/pull/56">PR 56</a> already reported those counts at 30 m in the same people. Smoking history was unavailable. For drug comparisons, <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/hdac6/share.md">test ACY-1083 against compound 21</a> using <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/basal/function/README.md">quercetin</a> as a separate barrier reference. No drug comparison here establishes relief or repair in people. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/README.md">Decisions and evidence</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/previous.csv">Earlier PRs</a></p>
 </div>
 <div class="count"><strong>355</strong><span>marketed drugs screened</span><a href="#benchmark-leaderboard">View benchmark ↓</a></div>
 </div></div>
@@ -30,6 +31,7 @@
 </section>
 <section id="candidate-leaderboard" class="level2">
 <h2>Candidate leaderboard</h2>
+<p><strong>Earlier screens.</strong> The tables preserve the original rankings and their endpoints. See the <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/README.md">Treatment decisions and model results</a> for which compounds merit follow-up now.</p>
 <p>Initial ranks use the predicted weaker-cohort cosine across 355 drugs. Positive values indicate a shift toward the smoking-exposed controls. Daptomycin was the only drug to pass the direction checks twice. The second run reused the same three donor prompts. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/results/expanded/screen_ranks.csv">All initial ranks</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/results/expanded/repeat_decisions.csv">Prespecified repeats</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/results/expanded/gate_repeat_decisions.csv">Additional repeats</a></p>
 <table>
 <thead>
@@ -121,13 +123,868 @@
 </tr>
 </tbody>
 </table>
+</section>
+<section id="copd--overlapping-tissue-comparison-on-the-same-placebo-panel" class="level3">
+<h3>COPD · overlapping tissue comparison on the same placebo panel</h3>
+<p>Favorable active versus placebo contrast on a specified primary measure with nominal two-sided P below 0.05 or a 95% interval excluding no effect. Retrospective. ClinicalTrials.gov protocol snapshot processed 11 December 2026. One study per parent. A pass on one measure does not establish an overall benefit or tolerable safety. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/trial_effects/ALVEOLAR.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-12-alveolar-placebo/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Confirmed hits / slots</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Basal · Separate ParticleGAN</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Basal · Measured change</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Basal · Empirical reconstruction</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>AT2 · Separate ParticleGAN</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>AT2 · Joint ParticleGAN</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>AT2 · Measured change</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>AT2 · Empirical reconstruction</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Basal · Joint ParticleGAN</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="airway-growth-choices-using-cellgemma-representations" class="level3">
+<h3>Airway growth choices using CellGemma representations</h3>
+<p>Growth Z above 1.96 at the single selected exposure. Retrospective family-held ranking. Drug-only text, measured and generated states use the same pool. Previous assay outcomes are known. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/cell_state/PROTOCOL.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-12-cell-state/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Confirmed hits / slots</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Three chemical neighbors</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate fit difference</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma with measured contrast</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Training mean</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemical kernel</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Drug text</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Model before cell input</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reference input</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured case input</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured difference</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Joint fit difference</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Structure and drug text</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Structure and model before cell input</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Structure and reference input</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Structure and measured case input</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Structure and measured difference</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Structure and joint fit difference</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Structure and separate fit difference</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma with current ParticleGAN</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="copd--retrieval-of-clinical-development-targets" class="level3">
+<h3>COPD · retrieval of clinical development targets</h3>
+<p>Direct clinical precedence at Phase 2 or later, including preapproval and approval. Retrospective target prioritization on Open Targets 26.09. No qualifying record counts as a retrieval miss. A hit cannot establish therapeutic benefit. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/human_targets/PROTOCOL.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-12-clinical-targets/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Confirmed hits / slots</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Number of drugs</td>
+<td style="text-align: right;">8 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Human genetics</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Number of drugs and genetics</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate ParticleGAN and genetics</td>
+<td style="text-align: right;">4 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured change and genetics</td>
+<td style="text-align: right;">4 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate ParticleGAN and CellGemma</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate ParticleGAN</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Joint ParticleGAN</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured change</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Empirical reconstruction</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reference expression</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma residual</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="growth-in-a-second-airway-library" class="level3">
+<h3>Growth in a second airway library</h3>
+<p>Growth Z above 1.96 at the selected concentration. One donor. Both structure rules picked 5 µM. A growth signal cannot establish barrier recovery. Retrospective export of ordered choices committed at 52c3d52 before scoring. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/airway/README.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-12-growth/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Confirmed hits / slots</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nearest growth hit</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemical kernel ridge</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma and measured contrasts</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma and saved v17</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma and refitted v17</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="airway-growth-using-independent-rna-profiles" class="level3">
+<h3>Airway growth using independent RNA profiles</h3>
+<p>Growth Z above 1.96 at the single selected exposure. Retrospective comparison using 24-hour LINCS profiles. Complete chemical families are held out for prediction. The original endpoint measurements are known. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/lincs/PROTOCOL.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-12-lincs/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Confirmed hits / slots</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Three chemical neighbors</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>RNA kernel</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemistry plus RNA</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Mixture with measured contrast</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Mixture with separate fits</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemistry with both RNA sources</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma with measured contrast</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Training mean</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Three RNA neighbors</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemical kernel</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Cell line count and agreement</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Mixture with ParticleGAN</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma response kernel</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemistry plus CellGemma responses</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma with current ParticleGAN</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="airway-growth-on-the-jump-overlap" class="level3">
+<h3>Airway growth on the JUMP overlap</h3>
+<p>Luminescence Z above 1.96 at the selected exposure. Retrospective family-held predictions. Both concentrations were known. No evidence of barrier improvement is inferred. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/morphology/PROTOCOL.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-12-morphology/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Confirmed hits / slots</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Three chemical neighbors</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Three image neighbors</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma with measured contrast</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Training mean</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemical kernel</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Image kernel</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Equal kernel mixture</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Image response length</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma with current ParticleGAN</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="copd--placebo-comparisons-by-mapped-target" class="level3">
+<h3>COPD · placebo comparisons by mapped target</h3>
+<p>Favorable active versus placebo contrast on a specified primary measure with nominal two-sided P below 0.05 or a 95% interval excluding no effect. Retrospective. ClinicalTrials.gov protocol snapshot processed 11 December 2026. One study per parent. A pass on one measure does not establish an overall benefit or tolerable safety. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/trial_effects/PROTOCOL.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-12-placebo/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Confirmed hits / slots</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Number of drugs</td>
+<td style="text-align: right;">4 / 5</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Other indications</td>
+<td style="text-align: right;">4 / 5</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Reference abundance</td>
+<td style="text-align: right;">3 / 5</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Study enrollment</td>
+<td style="text-align: right;">3 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate ParticleGAN</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured change</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Empirical reconstruction</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Joint ParticleGAN</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="copd--placebo-comparisons-by-small-molecule" class="level3">
+<h3>COPD · placebo comparisons by small molecule</h3>
+<p>Favorable active versus placebo contrast on a specified primary measure with nominal two-sided P below 0.05 or a 95% interval excluding no effect. Retrospective. ClinicalTrials.gov protocol snapshot processed 11 December 2026. One study per parent. A pass on one measure does not establish an overall benefit or tolerable safety. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/trial_effects/PROTOCOL.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-12-placebo-molecules/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Confirmed hits / slots</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Number of drugs</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Other indications</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Study enrollment</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate ParticleGAN with CellGemma</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Separate ParticleGAN</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Joint ParticleGAN</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured change</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Empirical reconstruction</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reference abundance</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Measured state with CellGemma</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Joint ParticleGAN with CellGemma</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="copd--transfer-from-two-reference-interventions" class="level3">
+<h3>COPD · transfer from two reference interventions</h3>
+<p>Favorable primary contrast with placebo on a fixed endpoint with two-sided P below 0.05 or a 95% interval excluding no effect. Retrospective transfer using representations of compounds and disease states. Same trials as the small molecule comparison. No credit for approval, trial phase or target annotation. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/transfer/PROTOCOL.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-12-pretrained/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Confirmed hits / slots</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Morgan similarity</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Same target and action</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Shared mechanism target</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN with CellGemma, ChemBERTa and tau network</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured state with the same networks</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Joint ParticleGAN with the same networks</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reference state with the same networks</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ChemBERTa and tau network</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate state with ChemBERTa only</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate state with tau network only</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ChemBERTa</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Tau and viability network</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate ParticleGAN with CellGemma</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Other indications</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Study enrollment</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Before cell profile with the same networks</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma on separate ParticleGAN</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma on joint ParticleGAN</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma on measured state</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma on reference state</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma before cell profile</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured state with CellGemma</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Separate ParticleGAN</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured change</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="copd--retrieval-of-human-genetic-support" class="level3">
+<h3>COPD · retrieval of human genetic support</h3>
+<p>Direct disease GWAS evidence with Locus-to-Gene score at least 0.5. Retrospective target prioritization on Open Targets 26.09. No qualifying record counts as a retrieval miss. A hit cannot establish therapeutic benefit. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/human_targets/PROTOCOL.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-12-risk-genes/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Confirmed hits / slots</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Joint ParticleGAN</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Number of drugs</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate ParticleGAN</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured change</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Empirical reconstruction</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reference expression</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma residual</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate ParticleGAN and CellGemma</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="a549-tubulin-response" class="level3">
+<h3>A549 tubulin response</h3>
+<p>Cellular tubulin EC50 at or below 300 nM. This tests transfer from enzyme assays. A positive result cannot establish activity in COPD donors. Retrospective export of ordered choices committed at 544b264 before scoring. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/hdac6/README.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-12-tubulin-a549/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Confirmed hits / slots</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Measured enzyme</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Three neighbors, potency</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Trees, potency</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge, potency</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Nearest selective hit</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Three neighbors, selectivity</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Trees, selectivity</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge, selectivity</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="beas-2b-tubulin-response" class="level3">
+<h3>BEAS-2B tubulin response</h3>
+<p>Cellular tubulin EC50 at or below 300 nM. This tests transfer from enzyme assays. A positive result cannot establish activity in COPD donors. Retrospective export of ordered choices committed at 544b264 before scoring. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/hdac6/README.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-12-tubulin-beas-2b/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Confirmed hits / slots</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Three neighbors, potency</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Trees, potency</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge, potency</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Nearest selective hit</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Three neighbors, selectivity</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge, selectivity</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured enzyme</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Trees, selectivity</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
 <!-- end follow-ups -->
 
 </section>
 </section>
 <section id="next-experiment" class="level2">
 <h2>Next experiment</h2>
-<p>First check response and active exposure in human COPD-derived epithelium. Iloprost and misoprostol supply literature-based comparators from post-smoke mouse epithelial cultures. For iloprost, include oxygenation and bronchospasm risk in the translational assessment. For daptomycin, establish activity in the alveolar environment before allocating a functional slot. Freeze model and evidence-based lists at equal budget, and evaluate on independent donors with a documented pretreatment deficit. Require recovery of epithelial function relative to vehicle, with viable cells and adequate free exposure. Test lung function, symptoms and activity in people before making a patient-benefit claim. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8942365/">Mouse organoid study</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/23300624/">Iloprost trial</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/15898002/">Daptomycin and surfactant</a></p>
+<p>Check whether the growth seen with low-concentration luteolin translates to better barrier recovery in independent COPD airway donors, while preserving cilia and viable cells. Keep the 50 µM scratch result as a warning. Evidence of alveolar repair would require a separate experiment in damaged alveolar tissue. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/README.md">Treatment decisions and model results</a></p>
 </section>
 <section id="evidence-and-reproduction" class="level2">
 <h2>Evidence and reproduction</h2>

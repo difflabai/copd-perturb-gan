@@ -1,0 +1,9 @@
+# Prevent clinically important exacerbations in people with a smoking history and persistent sputum symptoms
+
+**Focused comparison, 12 December 2026.** Does helping clear mucus or changing redox stress reduce treated exacerbations, admissions or loss of lung function? Check whether a change in the total count mostly reflects mild episodes. Record smoking and cessation, symptoms, prior exacerbations, background inhalers and tolerability. Separate the cost of an exacerbation from a change in cough.
+
+Study carbocisteine, erdosteine, acetylcysteine using exact names and verified synonyms. Compare PEACE, RESTORE and PANTHEON with the newer mild to moderate COPD acetylcysteine trial. Account for different event definitions and background inhaler use. Check any dated, independent trials reporting a patient endpoint.
+
+These examples were chosen from prior biological and study knowledge. Some outcomes are already known. This is a targeted retrospective review of interventions outside the [first patient panel](../trial_effects/README.md). It cannot supply new blinded validation. No agency decision is a criterion for inclusion. Use prior human experience from any region. Check active ingredients and complex formulations individually. Count benefits and harms at the level actually measured.
+
+Before reporting similarity from a network, verify structure, parent, target, direction and measurement coverage. Report missing representation or missing tissue exposure directly. A similar molecule cannot supply an outcome for a different material. Link to the studies and show absolute event differences where compatible units are available. Respect trial populations, statistical uncertainty and treatment history. Positive signals only justify the next decision in the population tested. None of this is an individual prescribing recommendation.

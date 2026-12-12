@@ -1,0 +1,30 @@
+# Which ParticleGAN and formulation ran?
+
+The current treatment fits in all three projects use [ParticleGAN 0.18.0](https://pypi.org/project/particlegan/0.18.0/) and the same [ALZ Unified v17 settings](formulation.json). We checked the latest published version on 12 December 2026. The active file gives the current release and wheel. We keep the [archived source](formulation.source.json) byte for byte to verify provenance. All recipe settings must match exactly. A checkpoint carries the source hash and its own actual training release. The running package version is checked separately in [the training code](current_v17/v17.py) and against each saved model. The wheel SHA-256 is `78d6c4ae71745f9da769792e64e91bab45648ea361ac895608db2e5fe930d9b8`.
+
+| Training group | Splits | Joint fits | Pairs of separate fits |
+| --- | ---: | ---: | ---: |
+| [Lung AT2](current_v17/README.md) | 3 | 6 | 6 |
+| [Airway basal](basal/README.md) | 4 | 8 | 8 |
+| [Ciliated airway](cilia/README.md) | 10 | 20 | 20 |
+| [Osteoclast maturation](https://github.com/difflabai/osteoporosis-perturb-gan/pull/120) | 3 | 6 | 6 |
+| [Cortical neurons](https://github.com/difflabai/alz-perturb-gan/pull/166) | 3 | 6 | 6 |
+| [Matched neurons and astrocytes](https://github.com/difflabai/alz-perturb-gan/blob/2c26ed2/research/treatment/human_targets/cells/README.md) | 6 | 12 | 12 |
+
+Across 29 tissue and fold combinations we reproduced the final outputs from **58 joint fits and 58 pairs of separate fits**. The same two seeds were used per split. Each pair shares the 3,000 updates between its two models. Different fits, seeds and particles add no biological replication. The paired analysis reuses neuronal donors and keeps each donor in the same fold across both cell types.
+
+We also [trained baseline outcome models in people](https://github.com/difflabai/alz-perturb-gan/blob/89456b8/research/treatment/monitoring/fit_checks.csv) using the same package and both settings from ALZ. All 54 runs record 0.18.0 and were replayed. The two variants gave identical draws at matched checkpoints. We count them as a single result.
+
+Run this check from the COPD treatment directory in the [pinned environment](requirements.txt). Set the three arguments to the roots of the treatment PR checkouts.
+
+```sh
+python -B verify_models.py "$LUNG" "$BONE" "$NEURON"
+```
+
+[The script](verify_models.py) checks the installed release, dependency pins, recipe digest, source agreement, training digests between fits, checkpoint structure and numerical replay. It uses no individual records. Rebuilding each split from the original donors is a separate check in each linked analysis. We also [refit six COPD controls](current_v17/refit.py) on 0.18.0 with the original omitted penalty label. All six matched the archived generator parameters and particle centers exactly. These six controls are additional to the table. [Google CellGemma](generate.py) supplies a separate, frozen comparator.
+
+To check the package itself, obtain the [published wheel](https://pypi.org/project/particlegan/0.18.0/#files) and run [the wheel audit](verify_wheel.py) with the interpreter used for the analysis. It checks the SHA-256, the import path and every installed Python file. All **269 files** matched in each treatment environment. The optional `--latest` flag also compares the version and hash with live PyPI metadata. A mismatch stops the check. Keep the old environment for replay and test the new release before using it for inference.
+
+```sh
+python -B verify_wheel.py /path/to/particlegan-0.18.0-py3-none-any.whl --latest
+```
