@@ -16,3 +16,12 @@ A signal at most **50% of vehicle** raises the original strong warning. Also sho
 In each original held panel and each screen, compare the continuous high-dose RNA score to growth suppression (negative relative viability), separately for the screening line and cross-line median. For PRISM primary use the original coverage requirements. Use Spearman correlation with paired resampling of whole chemical families, 2,000 percentile draws with seed 731, and report the counts. Require 20 families and variation in both variables for a coefficient. Reuse the same rule for the original lower RNA condition versus the nearest CTRP and bracketing PRISM conditions. Report missing coverage and hit fractions. These exploratory checks have multiple related endpoints, nonrandom inclusion, and shared chemistry.
 
 A positive finding would earn a check in noncancerous cells at plausible free exposure with disease-specific function and simultaneous cell counts. It could never on its own justify a patient treatment or change the [preregistered comparison](SEARCH.md). The exposure and function checks apply regardless of clinical approval anywhere.
+
+## Identity checks after inspecting file layout
+
+Before examining any matched dose results, we read a few initial records, checked column types and distributions, and identified two issues.
+
+1. The PRISM matrix includes eight lines with the suffix `_FAILED_STR`. Verify these against the manifest and exclude failed identities from secondary analysis. Confirm that the other 481 line identifiers have positive STR flags. Do not change the original primary screen rules. Show a separate STR-passing primary sensitivity where those flags exist.
+2. CTRP record 705300 is named linsitinib. Its structural string has no specified stereochemistry and its Broad ID differs from the PRISM material. Its supplier entry is [Selleck S1091](https://www.selleckchem.com/coa/OSI-906-COA-S109110.html). Show it **only as a sensitivity analysis** if the connectivity matches. Keep the strict full-key result as missing. Do the same for unambiguous one-to-one connectivity-only matches across the remaining test parents. Never allow them into the primary correlations or decision. A supplier listing cannot authenticate the historical well.
+
+These are identity checks. No drug-specific growth result from the two additional files was used to write the rules.
