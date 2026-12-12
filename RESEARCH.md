@@ -99,7 +99,21 @@ Growth Z above 1.96 at the single selected exposure. Retrospective family-held r
 
 Higher multiciliated-cell fraction within each parent compound, with unresolved or damaged pairs left unknown Retrospective. Four nasal culture pairs with reported qualitative direction. Predictions frozen before measuring heights. Each rule chooses one concentration per compound. [Source](research/treatment/cilia/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-cilia/picks.json)
 
-Awaiting outcomes.
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Tied scores | 0 / 4 | 4 |
+| Paired mean | 0 / 4 | 4 |
+| FOXJ1 only | 0 / 4 | 4 |
+| Lower concentration | 0 / 4 | 4 |
+| Differentiation 1500 | 0 / 4 | 4 |
+| Differentiation ParticleGAN | 0 / 4 | 4 |
+| Differentiation 750 | 0 / 4 | 4 |
+| Projected mean | 0 / 4 | 4 |
+| Ridge | 0 / 4 | 4 |
+| Separate differentiation fits | 0 / 4 | 4 |
+| Mean disease difference | 0 / 4 | 4 |
+| Separate disease fits | 0 / 4 | 4 |
+| Disease ParticleGAN | 0 / 4 | 4 |
 
 ### COPD · retrieval of clinical development targets
 

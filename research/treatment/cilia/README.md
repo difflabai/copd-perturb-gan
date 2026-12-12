@@ -2,6 +2,8 @@
 
 **Use the measured paired change as a cell-state reference.** It predicted differentiation about as well as two separately trained ParticleGAN models. The shared conditional model produced almost no change. None of the clinical comparisons supports using these scores to choose a treatment for COPD.
 
+In a [four-compound comparison](model/README.md), the primary ParticleGAN and CellGemma rule chose a high exposure associated with structural disruption three times. The lower exposure had the higher ciliated fraction in all four pairs.
+
 [Shareable methods note](share.md) · [Design](PROTOCOL.md) · [Second cohort and target expression](TARGETS.md) · [Patient transfer](TRANSFER.md) · [Concentration choices](model/README.md)
 
 ![The paired mean and separate models agree on all donor directions. The shared fit has almost the same error as predicting zero.](transfer.png)
