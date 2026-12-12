@@ -4,6 +4,8 @@
 
 [Trial results and serious event counts](trial_effects/TRIALS.md) · [Populations and exposures](trial_effects/populations.csv) · [Model comparison](transfer/comparison.csv)
 
+[Mucus treatments](human_use/README.md) illustrate the importance of counting severe events separately. Erdosteine reduced mild episodes. Acetylcysteine warrants a check of treated exacerbations on top of current inhaled therapy.
+
 ## Earlier follow-up priorities
 
 **First, test whether the extra breathing practice itself helps people walk farther and feel better.** The strongest lead here comes from a randomized rehabilitation study. No drug or personal treatment rule from these models has demonstrated a patient benefit.
