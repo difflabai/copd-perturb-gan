@@ -171,7 +171,39 @@ Growth Z above 1.96 at the selected concentration. One donor. Both structure rul
 
 A549 24 h RNA opposition at 10 µM above 0.060527 (full precision in predictions.csv). Exploratory reuse of measured RNA. Omit all annotated HSP90 families during fitting. Ten choices from 260. No inference of mucus transport or patient benefit. [Source](research/treatment/hsp90/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-inflamed-airway/picks.json)
 
-Awaiting outcomes.
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Training mean | 1 / 10 | 0 |
+| Fingerprint | 1 / 10 | 0 |
+| ChemBERTa | 1 / 10 | 0 |
+| Assay networks | 1 / 10 | 0 |
+| CellGemma prefix | 1 / 10 | 0 |
+| Linked with prefix | 1 / 10 | 0 |
+| Linked with measured state | 1 / 10 | 0 |
+| Linked with ParticleGAN | 1 / 10 | 0 |
+| Initial draw | 1 / 10 | 0 |
+| Controller settings | 1 / 10 | 0 |
+| Initial draw (seed 251) | 1 / 10 | 0 |
+| Three neighbors | 0 / 10 | 0 |
+| Character counts | 0 / 10 | 0 |
+| Combined chemistry | 0 / 10 | 0 |
+| CellGemma with ParticleGAN | 0 / 10 | 0 |
+| Elite mean | 0 / 10 | 0 |
+| Supervised ridge | 0 / 10 | 0 |
+| Fresh uniform | 0 / 10 | 0 |
+| Gaussian | 0 / 10 | 0 |
+| ParticleGAN 20 at 1200 | 0 / 10 | 0 |
+| State removed | 0 / 10 | 0 |
+| Measured state substitution | 0 / 10 | 0 |
+| Elite mean (seed 251) | 0 / 10 | 0 |
+| Supervised ridge (seed 251) | 0 / 10 | 0 |
+| Fresh uniform (seed 251) | 0 / 10 | 0 |
+| Gaussian (seed 251) | 0 / 10 | 0 |
+| ParticleGAN 20 at 1200 (seed 251) | 0 / 10 | 0 |
+| ParticleGAN 24 at 1200 (seed 251) | 0 / 10 | 0 |
+| Controller settings (seed 251) | 0 / 10 | 0 |
+| State removed (seed 251) | 0 / 10 | 0 |
+| Measured state substitution (seed 251) | 0 / 10 | 0 |
 
 ### Airway growth using independent RNA profiles
 

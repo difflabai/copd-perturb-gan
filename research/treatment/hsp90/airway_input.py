@@ -131,8 +131,11 @@ def matrix(root, include=False, write=False):
     check(root)
     meta = labels(root)
     translate = mapping(root)
-    records = {}
-    reference = None
+    records = {1: {}, 2: {}}
+    indices = {}
+    names = {}
+    # Same title design, two different transcript catalogues in the archive.
+    coverage = {1: (185299, 164729, 34961), 2: (180869, 164819, 34933)}
     with tarfile.open(root / DATA) as archive:
         members = archive.getmembers()
         if (
@@ -142,7 +145,8 @@ def matrix(root, include=False, write=False):
         ):
             raise ValueError("Unexpected archive")
         for r in meta.itertuples():
-            if not permitted(r.batch, r.arm, include):
+            b = r.batch
+            if not permitted(b, r.arm, include):
                 continue
             with archive.extractfile(r.file) as f, gzip.GzipFile(fileobj=f) as stream:
                 t = pd.read_csv(
@@ -152,17 +156,18 @@ def matrix(root, include=False, write=False):
                     keep_default_na=False,
                     float_precision="round_trip",
                 )
-            if reference is None:
-                reference = t.target_id
-                roots = reference.str.split(".", regex=False).str[0]
-                if not reference.is_unique:
+            if b not in indices:
+                ids = t.target_id.copy()
+                roots = ids.str.split(".", regex=False).str[0]
+                if not ids.is_unique or not roots.is_unique:
                     raise ValueError("Repeated transcripts")
                 group = roots.map(translate)
-                if group.notna().mean() < 0.9:
-                    raise ValueError("Unexpected transcript coverage")
                 good = group.notna().values
-                lut = pd.Series(pd.factorize(group[good], sort=True)[0])
-                names = np.sort(group[good].unique())
+                lut, names[b] = pd.factorize(group[good], sort=True)
+                if (len(ids), int(good.sum()), len(names[b])) != coverage[b]:
+                    raise ValueError("Unexpected transcript catalogue")
+                indices[b] = ids, good, lut
+            reference, good, lut = indices[b]
             if (
                 not t.target_id.equals(reference)
                 or not np.isfinite(t.tpm).all()
@@ -170,16 +175,19 @@ def matrix(root, include=False, write=False):
                 or not 990000 < t.tpm.sum() < 1010000
             ):
                 raise ValueError("Bad abundance " + r.file)
-            records[(r.batch, r.arm, r.donor)] = np.bincount(
-                lut, weights=t.tpm.values[good], minlength=len(names)
+            records[b][(b, r.arm, r.donor)] = np.bincount(
+                lut, weights=t.tpm.values[good], minlength=len(names[b])
             )
-    raw = pd.DataFrame(records, index=names).T
-    raw.index.names = ["batch", "arm", "donor"]
-    if len(raw) != (48 if include else 16):
-        raise ValueError("Opening rule")
-    m = raw.sum(1)
-    print("profiles", raw.shape, "mapped TPM", m.min(), m.max())
-    x = np.log2(raw + 1)
+    batches = {}
+    for b, cols in names.items():
+        z = pd.DataFrame(records[b], index=cols).T
+        z.index.names = ["batch", "arm", "donor"]
+        if len(z) != (24 if include else 16):
+            raise ValueError("Opening rule")
+        print("batch", b, z.shape, "mapped TPM", z.sum(1).min(), z.sum(1).max())
+        batches[b] = z
+    x = np.log2(batches[2] + 1)
+    reference, good, _ = indices[2]
     delta = arm(x, 2, "IL13") - arm(x, 2, "Vehicle")
     index = pd.read_csv(CORE / "direction.csv", keep_default_na=False).gene
     axis = delta.mean(axis=0).reindex(index)
@@ -194,12 +202,17 @@ def matrix(root, include=False, write=False):
         "mapping": len(translate),
         "transcripts": len(reference),
         "assigned": int(good.sum()),
-        "symbols": len(names),
+        "symbols": len(names[2]),
         "landmarks": int(axis.notna().sum()),
         "donors": 8,
     }
     save(HERE / "coverage.json", summary, write and not include)
-    return raw
+    if include:
+        # No donor link between batches. Do not impute absent symbols as zero.
+        if not set(axis.dropna().index) <= set(batches[1]):
+            raise ValueError("Missing landmarks in batch 1")
+        return pd.concat([batches[1], batches[2]], join="inner", verify_integrity=True)
+    return batches[2]
 
 
 def arm(x, batch, treat):
