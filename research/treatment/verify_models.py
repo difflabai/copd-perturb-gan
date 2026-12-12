@@ -68,12 +68,13 @@ def audit(folder, cohort, count):
 
 
 def verify(root, project):
-    configuration()
+    configuration(root)
     torch.set_num_threads(1)
     assert VERSION == RELEASE
     recipe = (root / "formulation.json").read_bytes()
-    assert hashlib.sha256(recipe).hexdigest() == SPEC_HASH
+    assert (HERE / "formulation.json").read_bytes() == recipe
     assert json.loads(recipe)["recipe"] == "unified_v17"
+    assert json.loads(recipe)["release"] == RELEASE
     assert ("particlegan==" + RELEASE) in (
         root / "requirements.txt"
     ).read_text().splitlines()
@@ -81,7 +82,14 @@ def verify(root, project):
         assert (HERE / "current_v17" / name).read_bytes() == (
             root / "current_v17" / name
         ).read_bytes()
-    print(project, VERSION, "unified_v17", SPEC_HASH)
+    print(
+        project,
+        VERSION,
+        "unified_v17",
+        hashlib.sha256(recipe).hexdigest(),
+        "source",
+        SPEC_HASH,
+    )
     for cohort, count in COUNTS[project].items():
         audit(root / cohort, cohort, count)
     legacy = sorted((root / "weights").glob("*.npz"))

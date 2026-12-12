@@ -1,7 +1,5 @@
 """Read the shared ALZ Unified v17 conditional generators on their learned particles."""
 
-import hashlib
-import json
 from importlib.metadata import version
 from pathlib import Path
 
@@ -11,6 +9,8 @@ import torch
 from particlegan import get_recipe
 from torch import nn
 
+from current_v17.v17 import SPEC_HASH, configuration
+
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 
@@ -18,8 +18,7 @@ ROOT = HERE.parents[1]
 @torch.no_grad()
 def generator_direction():
     assert version("particlegan") == "0.18.0"
-    raw = (HERE / "formulation.json").read_bytes()
-    spec = json.loads(raw)
+    spec = configuration(HERE)
     assert spec["recipe"] == "unified_v17"
     params = spec["variants"]["primary"]
     recipe = get_recipe(spec["recipe"], lr=params["lr"], **spec["settings"])
@@ -33,10 +32,7 @@ def generator_direction():
             for seed in spec["seeds"]:
                 key = f"fold{fold}-primary-{seed}"
                 with np.load(HERE / "weights" / f"{key}.npz") as saved:
-                    assert (
-                        saved["formulation_sha256"].item()
-                        == hashlib.sha256(raw).hexdigest()
-                    )
+                    assert saved["formulation_sha256"].item() == SPEC_HASH
                     if (
                         saved["release"].item() != version("particlegan")
                         or saved["native"].item()
