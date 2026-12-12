@@ -68,7 +68,7 @@ def decode(raw, mu, sd):
     return estimates, x
 
 
-def fit(training_data, fold, size, seed, train, cfg):
+def fit(training_data, fold, size, seed, train, cfg, inspect=None):
     mat = training_data[["arm", "day", "event"]].to_numpy(dtype=float)
     mu, sd = mat.mean(0), mat.std(0)
     if min(sd) <= 0 or not np.isfinite(mat).all():
@@ -109,6 +109,8 @@ def fit(training_data, fold, size, seed, train, cfg):
             checkpoint(model, cache, step, signature + f":{step}", train)
             raw = generate(model, seed, cfg)
             out[step], value = decode(raw, mu, sd)
+            if inspect is not None:
+                inspect(step, raw, value, mu, sd)
             days = value[:, 1]
             checks.append(
                 {

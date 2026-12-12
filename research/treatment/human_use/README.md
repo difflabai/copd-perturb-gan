@@ -21,6 +21,8 @@ Do not pool these rows. Background inhalers, initial risk and definitions differ
 
 In the newer trial’s [exacerbation analysis](https://www.nature.com/articles/s41467-024-51079-1/tables/1), 524/924 were current smokers and 244/924 former smokers. Only 137/924 reported COPD respiratory medication at baseline. PEACE reported no clear interaction by smoking or inhaled steroid use and described carbocisteine as well tolerated. We have no reliable severe-event estimate or detailed harm counts from the PEACE abstract alone. Nonsignificant interactions cannot establish the same effect in current and former smokers.
 
+In our [first-event reanalysis](../acetylcysteine/README.md), the two-year trial recorded 111 later treated episodes on NAC and 160 on placebo. A per-person comparison of the recurrence rate requires more information. [Questions about the counts](../acetylcysteine/CLARIFICATION.md)
+
 ## What would change the decision?
 
 Separate recurrent treated episodes, admissions, days with activity limitation, breathlessness and adverse withdrawals. Retain smoking history and cessation, baseline mucus burden, prior exacerbations, airflow limitation, inhaled therapy and adherence. Test the treatment interaction directly. A difference in statistical significance between trials cannot show who benefits.

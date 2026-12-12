@@ -4,7 +4,7 @@
 
 [Trial results and serious event counts](trial_effects/TRIALS.md) · [Populations and exposures](trial_effects/populations.csv) · [Model comparison](transfer/comparison.csv)
 
-[Mucus treatments](human_use/README.md) illustrate the importance of counting severe events separately. Erdosteine reduced mild episodes. Acetylcysteine warrants a check of treated exacerbations on top of current inhaled therapy.
+[Mucus treatments](human_use/README.md) raise a more specific question. In the [acetylcysteine analysis](acetylcysteine/README.md), later episodes accounted for 72% of the crude gap in treated flare-ups. Each arm had 41 people with a hospital admission for an attack. Verify the [two subgroup counts](acetylcysteine/CLARIFICATION.md) and test recurrent events on current inhaled therapy.
 
 ## Earlier follow-up priorities
 
