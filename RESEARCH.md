@@ -104,6 +104,12 @@ Luminescence Z above 1.96 at the selected exposure. Retrospective family-held pr
 | Image response length | 0 / 5 | 0 |
 | CellGemma with current ParticleGAN | 0 / 5 | 0 |
 
+### COPD · retrieval of human genetic support
+
+Direct disease GWAS evidence with Locus-to-Gene score at least 0.5. Retrospective target prioritization on Open Targets 26.09. No qualifying record counts as a retrieval miss. A hit cannot establish therapeutic benefit. [Source](research/treatment/human_targets/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-risk-genes/picks.json)
+
+Awaiting outcomes.
+
 ### A549 tubulin response
 
 Cellular tubulin EC50 at or below 300 nM. This tests transfer from enzyme assays. A positive result cannot establish activity in COPD donors. Retrospective export of ordered choices committed at 544b264 before scoring. [Source](research/treatment/hdac6/README.md) · [Registered lists](research/rounds/2026-12-12-tubulin-a549/picks.json)
