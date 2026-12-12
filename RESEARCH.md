@@ -167,6 +167,12 @@ Growth Z above 1.96 at the selected concentration. One donor. Both structure rul
 | CellGemma and saved v17 | 1 / 5 | 0 |
 | CellGemma and refitted v17 | 0 / 5 | 0 |
 
+### COPD · learn from the IL-13 response in primary human airway cells
+
+A549 24 h RNA opposition at 10 µM above 0.060527 (full precision in predictions.csv). Exploratory reuse of measured RNA. Omit all annotated HSP90 families during fitting. Ten choices from 260. No inference of mucus transport or patient benefit. [Source](research/treatment/hsp90/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-inflamed-airway/picks.json)
+
+Awaiting outcomes.
+
 ### Airway growth using independent RNA profiles
 
 Growth Z above 1.96 at the single selected exposure. Retrospective comparison using 24-hour LINCS profiles. Complete chemical families are held out for prediction. The original endpoint measurements are known. [Source](research/treatment/lincs/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-lincs/picks.json)

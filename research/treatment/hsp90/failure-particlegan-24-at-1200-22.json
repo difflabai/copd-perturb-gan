@@ -1,0 +1,33 @@
+{
+  "method": "ParticleGAN 24 at 1200",
+  "seed": 22,
+  "examples": "28c4eeabb0abfa4d319cdf2ea154655d33a642da7a68e6fcdd4a71930612a9e9",
+  "backend": "COMPATIBLE",
+  "torch": "2.14.1+cu130",
+  "update": 19,
+  "failed_batch": [
+    30,
+    43,
+    60
+  ],
+  "minor": [
+    16,
+    16,
+    16
+  ],
+  "eigen_min_stored": [
+    0.0006403425921940771,
+    0.0006403425921940771,
+    0.0006403425921940771
+  ],
+  "eigen_min_reformed": [
+    0.0010022257930751705,
+    0.0010022257930751705,
+    0.0010022257930751705
+  ],
+  "reformed_failures": 0,
+  "message": "linalg.cholesky: (Batch element 30): The factorization could not be completed because the input is not positive-definite (the leading minor of order 16 is not positive-definite).",
+  "retry": "default",
+  "completed": false,
+  "retry_error": "linalg.cholesky: (Batch element 40): The factorization could not be completed because the input is not positive-definite (the leading minor of order 16 is not positive-definite)."
+}
