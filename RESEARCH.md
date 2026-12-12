@@ -54,6 +54,12 @@ Positive A549 RNA cosine against both human disease contrasts. Retrospective sen
 | Measured HCC515 response | 2 / 5 | 0 |
 | Predicted AT2 response | 1 / 5 | 0 |
 
+### COPD · overlapping tissue comparison on the same placebo panel
+
+Favorable active versus placebo contrast on a specified primary measure with nominal two-sided P below 0.05 or a 95% interval excluding no effect. Retrospective. ClinicalTrials.gov protocol snapshot processed 11 December 2026. One study per parent. A pass on one measure does not establish an overall benefit or tolerable safety. [Source](research/treatment/trial_effects/ALVEOLAR.md) · [Registered lists](research/rounds/2026-12-12-alveolar-placebo/picks.json)
+
+Awaiting outcomes.
+
 ### COPD · retrieval of clinical development targets
 
 Direct clinical precedence at Phase 2 or later, including preapproval and approval. Retrospective target prioritization on Open Targets 26.09. No qualifying record counts as a retrieval miss. A hit cannot establish therapeutic benefit. [Source](research/treatment/human_targets/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-clinical-targets/picks.json)
