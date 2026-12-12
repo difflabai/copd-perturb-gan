@@ -2,7 +2,7 @@
 
 **Treatment decision · 12 December 2026**
 
-[Repeat the walking and symptom comparison with equal training time](research/treatment/activity/share.md). In one randomized COPD study, 17 of 25 people assigned extra training met both thresholds, versus 4 of 26 controls. Smoking history was unavailable. For drug comparisons, [test ACY-1083 against compound 21](research/treatment/hdac6/share.md) using [quercetin](research/treatment/basal/function/README.md) as a separate barrier reference. No drug comparison here establishes relief or repair in people. [Decisions and evidence](research/treatment/README.md) · [Earlier PRs](research/treatment/previous.csv)
+[Repeat the walking and symptom comparison with equal training time](research/treatment/activity/share.md). In one randomized COPD study, 17 of 25 people assigned extra training met both thresholds, versus 4 of 26 controls. [PR 56](https://github.com/difflabai/copd-perturb-gan/pull/56) already reported those counts at 30 m in the same people. Smoking history was unavailable. For drug comparisons, [test ACY-1083 against compound 21](research/treatment/hdac6/share.md) using [quercetin](research/treatment/basal/function/README.md) as a separate barrier reference. No drug comparison here establishes relief or repair in people. [Decisions and evidence](research/treatment/README.md) · [Earlier PRs](research/treatment/previous.csv)
 
 ## Research approach
 

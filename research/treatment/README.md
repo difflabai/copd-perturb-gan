@@ -8,7 +8,7 @@
 
 In our secondary analysis, 17 of 25 people assigned extra breathing training walked at least 25 m farther in six minutes **and** improved by two or more points on the COPD Assessment Test. Four of 26 controls did both. Counting every missing outcome against the extra training arm gives 17/29 versus 7/29. Raising the symptom threshold to three points reduces the observed result to 6/25 versus 1/26.
 
-The program added 30 minutes a day. A useful replication would keep practice time equal, specify both outcomes in advance and track harms. Verify [eligibility, smoking history and withdrawals](activity/share.md). The earlier walking analysis used the same trial. Neither of two trials supported choosing who gets the intervention from baseline models.
+The program added 30 minutes a day. A useful replication would keep practice time equal, specify both outcomes in advance and track harms. Verify [eligibility, smoking history and withdrawals](activity/share.md). [PR 56](https://github.com/difflabai/copd-perturb-gan/pull/56) already reported the same joint counts at 30 m in this trial. Neither of two trials supported choosing who gets the intervention from baseline models.
 
 ## Which compound is worth comparing?
 
