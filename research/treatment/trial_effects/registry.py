@@ -34,6 +34,7 @@ __all__ = [
 
 API = "https://clinicaltrials.gov/api/v2/"
 FIELDS = "NCTId,BriefTitle,HasResults,ConditionsModule,DesignModule,ArmsInterventionsModule,OutcomesModule,LastUpdatePostDate,ResultsFirstPostDate,StudyFirstPostDate,StartDate,PrimaryCompletionDate,CompletionDate,OverallStatus"
+CONTEXT = "NCTId,LastUpdatePostDate,HasResults,EligibilityModule"
 ROOT = Path(os.environ["TRIALS"]).resolve()
 
 
@@ -101,7 +102,7 @@ def download(url):
 
 
 def fetch(ids, fields, cache, allow_results=False):
-    if not allow_results and fields != FIELDS:
+    if not allow_results and fields not in {FIELDS, CONTEXT}:
         raise ValueError("Protocol fields only")
     cache.mkdir(exist_ok=True, parents=True)
     ordered = sorted(set(ids))
