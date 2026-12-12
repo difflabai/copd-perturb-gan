@@ -1,8 +1,8 @@
 # Smoking-related COPD treatment research
 
-**Treatment decision · 11 December 2026**
+**Treatment decision · 12 December 2026**
 
-Luteolin stayed in both model shortlists across every donor and seed omission. Each ranking recovered two growth hits in three picks in a retrospective check. Test airway function at low exposure before drawing conclusions about repair. [Treatment decisions and model results](research/treatment/README.md) · [Earlier research PRs](research/treatment/previous.csv)
+In a [second airway library](research/treatment/airway/README.md), two structure rules each picked two growth hits out of five. RNA rankings picked one or none. Compare the luteolin family with quercetin on airway barrier function. The growth assay missed quercetin despite separate functional evidence in COPD donor cells. [Decisions and model results](research/treatment/README.md) · [Earlier research PRs](research/treatment/previous.csv)
 
 ## Research approach
 

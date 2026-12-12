@@ -12,7 +12,7 @@ from rank import HERE, KNOWN, METHODS, PRIMARY, RULES, K
 
 
 def outcomes(path):
-    frame = checked_sheet(path, "ENZO")
+    frame = checked_sheet(path, "ENZO").dropna(how="all")
     entries = pd.read_csv(HERE / "registry.csv")
     assert len(frame) == 318 and frame.entry.nunique() == 159
     assert set(frame.entry) == set(entries.entry) and set(frame.um) == {0.5, 5.0}

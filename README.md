@@ -1,14 +1,14 @@
 # Smoking-related COPD and alveolar repair
 
-**Treatment decision · 11 December 2026**
+**Treatment decision · 12 December 2026**
 
-Luteolin stayed in both model shortlists across every donor and seed omission. Each ranking recovered two growth hits in three picks in a retrospective check. Test airway function at low exposure before drawing conclusions about repair. [Treatment decisions and model results](research/treatment/README.md) · [Earlier research PRs](research/treatment/previous.csv)
+In a [second airway library](research/treatment/airway/README.md), two structure rules each picked two growth hits out of five. RNA rankings picked one or none. Compare the luteolin family with quercetin on airway barrier function. The growth assay missed quercetin despite separate functional evidence in COPD donor cells. [Decisions and model results](research/treatment/README.md) · [Earlier research PRs](research/treatment/previous.csv)
 
 [Research overview](RESEARCH.md) · [Candidate leaderboard](RESEARCH.md#candidate-leaderboard) · [Benchmark leaderboard](RESEARCH.md#benchmark-leaderboard) · [Branded report](https://difflabai.github.io/copd-perturb-gan/)
 
 [Read the 355-drug research report](https://difflabai.github.io/copd-perturb-gan/screen.html) · [Download the trained models](https://github.com/difflabai/copd-perturb-gan/releases/tag/v0.1.0) · [Model card and quickstart](MODEL_CARD.md)
 
-**A 355-drug model screen found one reproducible RNA lead, the peptide antibiotic daptomycin.** Its weaker-cohort score fell from +0.014 to +0.003 on repeat. We found no matching measured lung-cell response for it, no OTC candidate passed both runs, and the screen provides no evidence of recovered lung tissue or breathing capacity. [All 355 rankings](results/expanded/screen_ranks.csv) · [Repeat decisions](results/expanded/repeat_decisions.csv)
+**Earlier 355-drug RNA screen.** The only repeat hit was daptomycin, which lost priority in later checks. Its weaker-cohort score fell from +0.014 to +0.003 on repeat. We found no matching measured lung-cell response for it, no OTC candidate passed both runs, and the screen provides no evidence of recovered lung tissue or breathing capacity. [All 355 rankings](results/expanded/screen_ranks.csv) · [Repeat decisions](results/expanded/repeat_decisions.csv)
 
 The project asks whether a drug can preserve breathing capacity and daily function after long-term smoking, and eventually recover function already lost. The project focuses on alveolar type II (AT2) cells, which maintain the lining of the air sacs. The available measurements are snapshots of human lung RNA, spirometry and a published mouse perturbation study. [Study design and amendments](protocols/pilot.md) · [Reproduction and model use](REPRODUCE.md)
 
