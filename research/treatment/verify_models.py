@@ -19,7 +19,7 @@ RELEASE = "0.18.0"
 COUNTS = {
     "lung": {"current_v17": 3, "basal": 4, "cilia": 10},
     "bone": {"current_v17": 3},
-    "brain": {"current_v17": 3},
+    "brain": {"current_v17": 3, "human_targets/cells": 6},
 }
 
 
