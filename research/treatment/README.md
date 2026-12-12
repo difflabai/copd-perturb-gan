@@ -1,4 +1,6 @@
-# COPD · Which growth hit merits an airway function check?
+# COPD · Which comparisons could establish airway function?
+
+**Compare ACY-1083 with compound 21 on airway function.** A [test of the ranking in bronchial cells](hdac6/README.md) identified a chemically different compound with similar activity on cellular tubulin. Only ACY-1083 has barrier and bead transport evidence in primary COPD cultures here. Comparing the two could tell us whether the effect follows target engagement. We lack evidence that a useful free concentration is achievable and tolerable in human airways. [Research note for an airway lab](hdac6/share.md)
 
 **Quercetin at 1 µM is the stronger functional comparator.** In a [second library](airway/README.md), two close chemical neighbors of luteolin, apigenin and genistein, cleared the growth cutoff at 5 µM. Quercetin missed at both concentrations, yet a [separate study in COPD donor cultures](https://pubmed.ncbi.nlm.nih.gov/38468259/) reported better barrier resistance and more ciliated cells. Prioritize this measured function over a growth score. Of five choices each, both chemical methods found two growth hits, the original RNA rankings found one each, and the retrained ParticleGAN ranking found none.
 

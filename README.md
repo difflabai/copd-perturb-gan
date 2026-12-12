@@ -2,7 +2,7 @@
 
 **Treatment decision · 12 December 2026**
 
-In a [second airway library](research/treatment/airway/README.md), two structure rules each picked two growth hits out of five. RNA rankings picked one or none. Compare the luteolin family with quercetin on airway barrier function. The growth assay missed quercetin despite separate functional evidence in COPD donor cells. [Decisions and model results](research/treatment/README.md) · [Earlier research PRs](research/treatment/previous.csv)
+[Compare ACY-1083 with compound 21](research/treatment/hdac6/share.md) to test what protects barrier function and particle transport in COPD donor cells. For the [separate growth screen](research/treatment/airway/README.md), use quercetin as a functional comparator for the luteolin family. No model has established repair or benefit in patients. [Treatment decisions and model results](research/treatment/README.md) · [Earlier research PRs](research/treatment/previous.csv)
 
 Install [the current environment](requirements.txt) with Python 3.11 and `python -m pip install -r requirements.txt`. The [treatment comparison](research/treatment/current_v17/README.md) uses [ParticleGAN 0.18.0](https://pypi.org/project/particlegan/0.18.0/) with the explicitly selected [ALZ Unified v17 settings](research/treatment/formulation.json). The settings retain the original release as provenance. Current fits record 0.18.0 in every checkpoint. Earlier EMPF experiments used 0.10.0. To reproduce the historical software in a separate environment, install the requirements followed by `python -m pip install --no-deps particlegan==0.10.0`.
 
