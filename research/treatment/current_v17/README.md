@@ -2,6 +2,8 @@
 
 **No reliable recovery.** Correcting the label passed to the penalty did not make the conditional generator a useful stand-alone disease reference. Retain its prespecified [airway test](../airway/PROTOCOL.md) as a separate comparison against measured growth. Do not prioritize an exposure because it points against this generator.
 
+[Training one network per class](SEPARATE.md) recovered the training contrast, but average performance on the independent cohort deteriorated. The basal-cell model improved distributional fit in all four splits and missed the held-out contrast criterion.
+
 ## What the held-out donors showed
 
 We refit all six primary models on ParticleGAN 0.18.0 with the [ALZ Unified v17 configuration](../formulation.json), including the two original seeds and 3,000 updates. The original training hashes matched. The training contrast had mean length 1.457 in the eight standardized coordinates. The new models gave 0.033. Each of the six retained only 1.2% to 4.0% of its training contrast. Repeating with jittered particles gave 1.1% to 3.6%. The archived models retained 1.1% to 4.8%. Normalizing these small differences to length one can produce a complete ranking from a weak signal. Cosines between the two seeds in the three new fits were 0.38, −0.02 and 0.22. [Before normalization](separation.csv) · [Archived](archived_separation.csv) · [Between seeds](agreement.csv)
