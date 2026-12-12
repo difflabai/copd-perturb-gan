@@ -152,6 +152,726 @@
         "results/expanded/screen_ranks.csv": "6b3aac4dbf9c387b2a9e45aa0d9fa0fd078bfcace24f42b0fcba7deacb8dc5b9",
         "research/rounds/2026-12-05-reverse-line/outcomes.csv": "453ec5ee660c69afaef3910bb978a2cb21282b5853f1b105ab59fa2988e9de10"
       }
+    },
+    {
+      "id": "2026-12-12-growth",
+      "status": "Scored",
+      "title": "Growth in a second airway library",
+      "endpoint": "Growth Z above 1.96 at the selected concentration.",
+      "design": "One donor. Both structure rules picked 5 µM. A growth signal cannot establish barrier recovery. Retrospective export of ordered choices committed at 52c3d52 before scoring.",
+      "source": "research/treatment/airway/README.md",
+      "results": [
+        {
+          "method": "Nearest growth hit",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Apigenin@5uM",
+              "hit": true
+            },
+            {
+              "id": "Quercetin@5uM",
+              "hit": false
+            },
+            {
+              "id": "Genistein@5uM",
+              "hit": true
+            },
+            {
+              "id": "5-Aza-2'-deoxycytidine@5uM",
+              "hit": false
+            },
+            {
+              "id": "Daidzein@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemical kernel ridge",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Resveratrol@5uM",
+              "hit": true
+            },
+            {
+              "id": "ZM 336372@5uM",
+              "hit": false
+            },
+            {
+              "id": "Hypericin@5uM",
+              "hit": false
+            },
+            {
+              "id": "ZM 449829@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "CellGemma and measured contrasts",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "HA-1077@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "GM 6001@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "PP1@5uM",
+              "hit": true
+            },
+            {
+              "id": "ML-7@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "CA-074@0.5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma and saved v17",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Nullscript@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "5-Aza-2'-deoxycytidine@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "D-erythro-Sphingosine@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Butyrolactone 3@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Resveratrol@5uM",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "CellGemma and refitted v17",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Iso-olomoucine@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "KN-93@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Triacetylresveratrol@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-825@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 1@0.5uM",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-12-growth/round.json": "a5fba7400b0a9d619b6963cf41e801756491cea1c17384ace3f7080fe4727cb7",
+        "research/rounds/2026-12-12-growth/picks.json": "e7476af34adb3d70fd3a99e05183d96f79a97905631e8b62931a58525bf19d6a",
+        "research/treatment/airway/README.md": "456eedb9e38e962a1431c83951609a32ba45a79143969cddc2bdcd8b9dc2e752",
+        "research/rounds/2026-12-12-growth/outcomes.csv": "d2a4f708cfd0b08c0c8515a1b7599537d3e523093d7adcf3987d31902245c551"
+      }
+    },
+    {
+      "id": "2026-12-12-tubulin-a549",
+      "status": "Scored",
+      "title": "A549 tubulin response",
+      "endpoint": "Cellular tubulin EC50 at or below 300 nM.",
+      "design": "This tests transfer from enzyme assays. A positive result cannot establish activity in COPD donors. Retrospective export of ordered choices committed at 544b264 before scoring.",
+      "source": "research/treatment/hdac6/README.md",
+      "results": [
+        {
+          "method": "Measured enzyme",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "YWYZSTJJOZEEKF",
+              "hit": false
+            },
+            {
+              "id": "RSKIXUXUCRJFFV",
+              "hit": false
+            },
+            {
+              "id": "BVYKJJVMJBRGCE",
+              "hit": false
+            },
+            {
+              "id": "TZTDSVDQFPJDKR",
+              "hit": false
+            },
+            {
+              "id": "YOFSZHJBQOKORL",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Three neighbors, potency",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "UFWROTGTGBWIJQ",
+              "hit": false
+            },
+            {
+              "id": "XDWWBVCLAOAADA",
+              "hit": false
+            },
+            {
+              "id": "ALXBWSHZBQTFJJ",
+              "hit": false
+            },
+            {
+              "id": "RSKIXUXUCRJFFV",
+              "hit": false
+            },
+            {
+              "id": "TZTDSVDQFPJDKR",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Trees, potency",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "ALXBWSHZBQTFJJ",
+              "hit": false
+            },
+            {
+              "id": "YWYZSTJJOZEEKF",
+              "hit": false
+            },
+            {
+              "id": "RSKIXUXUCRJFFV",
+              "hit": false
+            },
+            {
+              "id": "OEOIWMTTYKVUJA",
+              "hit": false
+            },
+            {
+              "id": "WEZUWBUJRJCUNX",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge, potency",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "RSKIXUXUCRJFFV",
+              "hit": false
+            },
+            {
+              "id": "YWYZSTJJOZEEKF",
+              "hit": false
+            },
+            {
+              "id": "ALXBWSHZBQTFJJ",
+              "hit": false
+            },
+            {
+              "id": "TZTDSVDQFPJDKR",
+              "hit": false
+            },
+            {
+              "id": "OOLHXGYPFJFYFT",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Nearest selective hit",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "ALXBWSHZBQTFJJ",
+              "hit": false
+            },
+            {
+              "id": "AJLGDOFQCAKQQI",
+              "hit": false
+            },
+            {
+              "id": "OEOIWMTTYKVUJA",
+              "hit": false
+            },
+            {
+              "id": "TZTDSVDQFPJDKR",
+              "hit": false
+            },
+            {
+              "id": "UFWROTGTGBWIJQ",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Three neighbors, selectivity",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "ALXBWSHZBQTFJJ",
+              "hit": false
+            },
+            {
+              "id": "OEOIWMTTYKVUJA",
+              "hit": false
+            },
+            {
+              "id": "BVYKJJVMJBRGCE",
+              "hit": false
+            },
+            {
+              "id": "TZTDSVDQFPJDKR",
+              "hit": false
+            },
+            {
+              "id": "UFWROTGTGBWIJQ",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Trees, selectivity",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "ALXBWSHZBQTFJJ",
+              "hit": false
+            },
+            {
+              "id": "AJLGDOFQCAKQQI",
+              "hit": false
+            },
+            {
+              "id": "WEZUWBUJRJCUNX",
+              "hit": false
+            },
+            {
+              "id": "YWYZSTJJOZEEKF",
+              "hit": false
+            },
+            {
+              "id": "UFWROTGTGBWIJQ",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge, selectivity",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "ALXBWSHZBQTFJJ",
+              "hit": false
+            },
+            {
+              "id": "AJLGDOFQCAKQQI",
+              "hit": false
+            },
+            {
+              "id": "TZTDSVDQFPJDKR",
+              "hit": false
+            },
+            {
+              "id": "UFWROTGTGBWIJQ",
+              "hit": false
+            },
+            {
+              "id": "WEZUWBUJRJCUNX",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-12-tubulin-a549/round.json": "74a56f1e55b66e86a5e203476495b0df8ff76126a2f8d80a23fab9519de38409",
+        "research/rounds/2026-12-12-tubulin-a549/picks.json": "6d33fff3a5fa1c813cd5637a36e1e227c45055d992054e3f9b99eeedd16bcc48",
+        "research/treatment/hdac6/README.md": "4aa0bce53098debdb1f133c0711f2aced0ed2fdf154eb4fb363df11f97d8ecc2",
+        "research/rounds/2026-12-12-tubulin-a549/outcomes.csv": "f8ab5b2e7b0e6e37c085950e02ba593bb510ca1610975b370fc9f35e58f7f79e"
+      }
+    },
+    {
+      "id": "2026-12-12-tubulin-beas-2b",
+      "status": "Scored",
+      "title": "BEAS-2B tubulin response",
+      "endpoint": "Cellular tubulin EC50 at or below 300 nM.",
+      "design": "This tests transfer from enzyme assays. A positive result cannot establish activity in COPD donors. Retrospective export of ordered choices committed at 544b264 before scoring.",
+      "source": "research/treatment/hdac6/README.md",
+      "results": [
+        {
+          "method": "Three neighbors, potency",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "NVPHDDRTCZOXBI",
+              "hit": false
+            },
+            {
+              "id": "VWXKGWSCKVDDBX",
+              "hit": false
+            },
+            {
+              "id": "RJVSECRBBVXPCQ",
+              "hit": true
+            },
+            {
+              "id": "SHHICSIFCSRFEB",
+              "hit": false
+            },
+            {
+              "id": "YNZZZGZGZGBKPB",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Trees, potency",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "NVPHDDRTCZOXBI",
+              "hit": false
+            },
+            {
+              "id": "HTIKLACDAWVQKE",
+              "hit": false
+            },
+            {
+              "id": "RJVSECRBBVXPCQ",
+              "hit": true
+            },
+            {
+              "id": "GDKMTAYROAHHCK",
+              "hit": false
+            },
+            {
+              "id": "VWXKGWSCKVDDBX",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge, potency",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "NVPHDDRTCZOXBI",
+              "hit": false
+            },
+            {
+              "id": "RJVSECRBBVXPCQ",
+              "hit": true
+            },
+            {
+              "id": "VWXKGWSCKVDDBX",
+              "hit": false
+            },
+            {
+              "id": "PNVCYLAKDWTHNK",
+              "hit": false
+            },
+            {
+              "id": "ALYHWRKMVMTOPM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Nearest selective hit",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "NVPHDDRTCZOXBI",
+              "hit": false
+            },
+            {
+              "id": "RJVSECRBBVXPCQ",
+              "hit": true
+            },
+            {
+              "id": "HTIKLACDAWVQKE",
+              "hit": false
+            },
+            {
+              "id": "VIMJAZMQMKQRKG",
+              "hit": false
+            },
+            {
+              "id": "VWXKGWSCKVDDBX",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Three neighbors, selectivity",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "NVPHDDRTCZOXBI",
+              "hit": false
+            },
+            {
+              "id": "VWXKGWSCKVDDBX",
+              "hit": false
+            },
+            {
+              "id": "RJVSECRBBVXPCQ",
+              "hit": true
+            },
+            {
+              "id": "VIMJAZMQMKQRKG",
+              "hit": false
+            },
+            {
+              "id": "HTIKLACDAWVQKE",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge, selectivity",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "HTIKLACDAWVQKE",
+              "hit": false
+            },
+            {
+              "id": "NVPHDDRTCZOXBI",
+              "hit": false
+            },
+            {
+              "id": "RJVSECRBBVXPCQ",
+              "hit": true
+            },
+            {
+              "id": "GDKMTAYROAHHCK",
+              "hit": false
+            },
+            {
+              "id": "VIMJAZMQMKQRKG",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Measured enzyme",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "GDKMTAYROAHHCK",
+              "hit": false
+            },
+            {
+              "id": "SHHICSIFCSRFEB",
+              "hit": false
+            },
+            {
+              "id": "HTIKLACDAWVQKE",
+              "hit": false
+            },
+            {
+              "id": "ZKFKTDUVNYRFNI",
+              "hit": false
+            },
+            {
+              "id": "PNVCYLAKDWTHNK",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Trees, selectivity",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "HTIKLACDAWVQKE",
+              "hit": false
+            },
+            {
+              "id": "NVPHDDRTCZOXBI",
+              "hit": false
+            },
+            {
+              "id": "GDKMTAYROAHHCK",
+              "hit": false
+            },
+            {
+              "id": "ZZOMYJFITHDCJY",
+              "hit": false
+            },
+            {
+              "id": "SHHICSIFCSRFEB",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-12-tubulin-beas-2b/round.json": "c19ce678bedf9c98a0d735694002b80838d03b8cd007c288d8f9b6bb4e64e2f0",
+        "research/rounds/2026-12-12-tubulin-beas-2b/picks.json": "2d2911b2da88188c8258e31b0e34ea2c513e36384941d2b94c94bc1393b1fc70",
+        "research/treatment/hdac6/README.md": "4aa0bce53098debdb1f133c0711f2aced0ed2fdf154eb4fb363df11f97d8ecc2",
+        "research/rounds/2026-12-12-tubulin-beas-2b/outcomes.csv": "12ec7fdf4cdc6a151339d95d4c03662de0e67172acf9808f718f1e4d6149b25a"
+      }
     }
   ]
 }

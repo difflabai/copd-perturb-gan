@@ -2,7 +2,7 @@
 
 **Treatment decision · 12 December 2026**
 
-[Compare ACY-1083 with compound 21](research/treatment/hdac6/share.md) to test what protects barrier function and particle transport in COPD donor cells. For the [separate growth screen](research/treatment/airway/README.md), use quercetin as a functional comparator for the luteolin family. No model has established repair or benefit in patients. [Treatment decisions and model results](research/treatment/README.md) · [Earlier research PRs](research/treatment/previous.csv)
+[Compare ACY-1083 with compound 21](research/treatment/hdac6/share.md) on barrier function and particle transport in COPD donor cells. Check the [quercetin brushing result](research/treatment/basal/brushing/share.md) against the original measurements. The [FEV1 analysis](research/treatment/decline/FOLLOWUP.md) needs a second cohort. None shows restored lung function in people. [Decisions and evidence](research/treatment/README.md) · [Earlier PRs](research/treatment/previous.csv)
 
 ## Research approach
 
@@ -53,6 +53,48 @@ Positive A549 RNA cosine against both human disease contrasts. Retrospective sen
 | --- | ---: | ---: |
 | Measured HCC515 response | 2 / 5 | 0 |
 | Predicted AT2 response | 1 / 5 | 0 |
+
+### Growth in a second airway library
+
+Growth Z above 1.96 at the selected concentration. One donor. Both structure rules picked 5 µM. A growth signal cannot establish barrier recovery. Retrospective export of ordered choices committed at 52c3d52 before scoring. [Source](research/treatment/airway/README.md) · [Registered lists](research/rounds/2026-12-12-growth/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Nearest growth hit | 2 / 5 | 0 |
+| Chemical kernel ridge | 2 / 5 | 0 |
+| CellGemma and measured contrasts | 1 / 5 | 0 |
+| CellGemma and saved v17 | 1 / 5 | 0 |
+| CellGemma and refitted v17 | 0 / 5 | 0 |
+
+### A549 tubulin response
+
+Cellular tubulin EC50 at or below 300 nM. This tests transfer from enzyme assays. A positive result cannot establish activity in COPD donors. Retrospective export of ordered choices committed at 544b264 before scoring. [Source](research/treatment/hdac6/README.md) · [Registered lists](research/rounds/2026-12-12-tubulin-a549/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Measured enzyme | 0 / 5 | 0 |
+| Three neighbors, potency | 0 / 5 | 0 |
+| Trees, potency | 0 / 5 | 0 |
+| Ridge, potency | 0 / 5 | 0 |
+| Nearest selective hit | 0 / 5 | 0 |
+| Three neighbors, selectivity | 0 / 5 | 0 |
+| Trees, selectivity | 0 / 5 | 0 |
+| Ridge, selectivity | 0 / 5 | 0 |
+
+### BEAS-2B tubulin response
+
+Cellular tubulin EC50 at or below 300 nM. This tests transfer from enzyme assays. A positive result cannot establish activity in COPD donors. Retrospective export of ordered choices committed at 544b264 before scoring. [Source](research/treatment/hdac6/README.md) · [Registered lists](research/rounds/2026-12-12-tubulin-beas-2b/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Three neighbors, potency | 1 / 5 | 0 |
+| Trees, potency | 1 / 5 | 0 |
+| Ridge, potency | 1 / 5 | 0 |
+| Nearest selective hit | 1 / 5 | 0 |
+| Three neighbors, selectivity | 1 / 5 | 0 |
+| Ridge, selectivity | 1 / 5 | 0 |
+| Measured enzyme | 0 / 5 | 0 |
+| Trees, selectivity | 0 / 5 | 0 |
 
 <!-- end follow-ups -->
 

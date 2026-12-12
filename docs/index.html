@@ -18,7 +18,7 @@
 <main>
 <div class="intro"><div class="wrap hero">
 <div><p class="eyebrow">Research snapshot · 5 December 2026</p><h1>Smoking-related COPD treatment research</h1><p><strong>Treatment decision · 12 December 2026</strong></p>
-<p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/hdac6/share.md">Compare ACY-1083 with compound 21</a> to test what protects barrier function and particle transport in COPD donor cells. For the <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/airway/README.md">separate growth screen</a>, use quercetin as a functional comparator for the luteolin family. No model has established repair or benefit in patients. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/README.md">Treatment decisions and model results</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/previous.csv">Earlier research PRs</a></p>
+<p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/hdac6/share.md">Compare ACY-1083 with compound 21</a> on barrier function and particle transport in COPD donor cells. Check the <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/basal/brushing/share.md">quercetin brushing result</a> against the original measurements. The <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/decline/FOLLOWUP.md">FEV1 analysis</a> needs a second cohort. None shows restored lung function in people. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/README.md">Decisions and evidence</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/previous.csv">Earlier PRs</a></p>
 </div>
 <div class="count"><strong>355</strong><span>marketed drugs screened</span><a href="#benchmark-leaderboard">View benchmark ↓</a></div>
 </div></div>
@@ -119,6 +119,156 @@
 <tr>
 <td>Predicted AT2 response</td>
 <td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="growth-in-a-second-airway-library" class="level3">
+<h3>Growth in a second airway library</h3>
+<p>Growth Z above 1.96 at the selected concentration. One donor. Both structure rules picked 5 µM. A growth signal cannot establish barrier recovery. Retrospective export of ordered choices committed at 52c3d52 before scoring. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/airway/README.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-12-growth/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Confirmed hits / slots</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nearest growth hit</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemical kernel ridge</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma and measured contrasts</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma and saved v17</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma and refitted v17</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="a549-tubulin-response" class="level3">
+<h3>A549 tubulin response</h3>
+<p>Cellular tubulin EC50 at or below 300 nM. This tests transfer from enzyme assays. A positive result cannot establish activity in COPD donors. Retrospective export of ordered choices committed at 544b264 before scoring. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/hdac6/README.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-12-tubulin-a549/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Confirmed hits / slots</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Measured enzyme</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Three neighbors, potency</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Trees, potency</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge, potency</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Nearest selective hit</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Three neighbors, selectivity</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Trees, selectivity</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge, selectivity</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="beas-2b-tubulin-response" class="level3">
+<h3>BEAS-2B tubulin response</h3>
+<p>Cellular tubulin EC50 at or below 300 nM. This tests transfer from enzyme assays. A positive result cannot establish activity in COPD donors. Retrospective export of ordered choices committed at 544b264 before scoring. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/hdac6/README.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-12-tubulin-beas-2b/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Confirmed hits / slots</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Three neighbors, potency</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Trees, potency</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge, potency</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Nearest selective hit</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Three neighbors, selectivity</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge, selectivity</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured enzyme</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Trees, selectivity</td>
+<td style="text-align: right;">0 / 5</td>
 <td style="text-align: right;">0</td>
 </tr>
 </tbody>
