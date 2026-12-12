@@ -54,6 +54,12 @@ Positive A549 RNA cosine against both human disease contrasts. Retrospective sen
 | Measured HCC515 response | 2 / 5 | 0 |
 | Predicted AT2 response | 1 / 5 | 0 |
 
+### COPD · retrieval of clinical development targets
+
+Direct clinical precedence at Phase 2 or later, including preapproval and approval. Retrospective target prioritization on Open Targets 26.09. No qualifying record counts as a retrieval miss. A hit cannot establish therapeutic benefit. [Source](research/treatment/human_targets/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-clinical-targets/picks.json)
+
+Awaiting outcomes.
+
 ### Growth in a second airway library
 
 Growth Z above 1.96 at the selected concentration. One donor. Both structure rules picked 5 µM. A growth signal cannot establish barrier recovery. Retrospective export of ordered choices committed at 52c3d52 before scoring. [Source](research/treatment/airway/README.md) · [Registered lists](research/rounds/2026-12-12-growth/picks.json)
@@ -108,7 +114,16 @@ Luminescence Z above 1.96 at the selected exposure. Retrospective family-held pr
 
 Direct disease GWAS evidence with Locus-to-Gene score at least 0.5. Retrospective target prioritization on Open Targets 26.09. No qualifying record counts as a retrieval miss. A hit cannot establish therapeutic benefit. [Source](research/treatment/human_targets/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-risk-genes/picks.json)
 
-Awaiting outcomes.
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Joint ParticleGAN | 2 / 20 | 0 |
+| Number of drugs | 2 / 20 | 0 |
+| Separate ParticleGAN | 0 / 20 | 0 |
+| Measured change | 0 / 20 | 0 |
+| Empirical reconstruction | 0 / 20 | 0 |
+| Reference expression | 0 / 20 | 0 |
+| CellGemma residual | 0 / 20 | 0 |
+| Separate ParticleGAN and CellGemma | 0 / 20 | 0 |
 
 ### A549 tubulin response
 
