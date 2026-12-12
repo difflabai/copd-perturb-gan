@@ -136,6 +136,12 @@ Direct clinical precedence at Phase 2 or later, including preapproval and approv
 | Reference expression | 1 / 20 | 0 |
 | CellGemma residual | 0 / 20 | 0 |
 
+### COPD · predict drug RNA across chemical families
+
+Measured 24 h RNA opposition in A549 at 10 µM above 0.054239 (full precision in forecast.csv). Retrospective transfer to 256 reserved compounds after fitting to 1054. One slot per compound. No evidence of functional benefit from RNA alone. [Source](research/treatment/mechanisms/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-family-transfer/picks.json)
+
+Awaiting outcomes.
+
 ### Growth in a second airway library
 
 Growth Z above 1.96 at the selected concentration. One donor. Both structure rules picked 5 µM. A growth signal cannot establish barrier recovery. Retrospective export of ordered choices committed at 52c3d52 before scoring. [Source](research/treatment/airway/README.md) · [Registered lists](research/rounds/2026-12-12-growth/picks.json)
@@ -264,6 +270,12 @@ Direct disease GWAS evidence with Locus-to-Gene score at least 0.5. Retrospectiv
 | Reference expression | 0 / 20 | 0 |
 | CellGemma residual | 0 / 20 | 0 |
 | Separate ParticleGAN and CellGemma | 0 / 20 | 0 |
+
+### COPD · ParticleGAN decision weights
+
+Same RNA outcome as the family test. Opposition above 0.054239 at 24 h in A549 at 10 µM. Full precision in forecast.csv. Retrospective. One fixed set of 16 preferences per rule. Ten slots among 256 reserved drugs. Identical family holdout to the RNA test, no independent replication. [Source](research/treatment/mechanisms/SEARCH.md) · [Registered lists](research/rounds/2026-12-12-search/picks.json)
+
+Awaiting outcomes.
 
 ### A549 tubulin response
 
