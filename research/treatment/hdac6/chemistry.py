@@ -157,6 +157,8 @@ def process(folder, table, unmask=False, isoforms=(6, 1)):
                 "key": key,
                 "smiles": smi,
                 "isoform": k,
+                "format": r["bao_label"],
+                "assay": r["assay_chembl_id"],
                 "paper": r["document_chembl_id"],
                 "year": year,
                 "relation": r["standard_relation"],
