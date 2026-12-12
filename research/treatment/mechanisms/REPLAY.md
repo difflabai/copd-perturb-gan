@@ -1,0 +1,47 @@
+# Reproduce the held-family test
+
+All three studies run from [COPD PR 120](https://github.com/difflabai/copd-perturb-gan/pull/120) with the corresponding [bone](https://github.com/difflabai/osteoporosis-perturb-gan/pull/120) and [Alzheimer’s](https://github.com/difflabai/alz-perturb-gan/pull/166) checkouts. Use Python 3.11 and the pinned [requirements](../requirements.txt). ParticleGAN 0.18.0 with the original ALZ Unified v17 formulation supplies the separate model profiles. The [source checks](../trial_effects/trial_rank.py) guard model files, version and recipe in all three repositories. The cell model supplies a tissue context. Drug-specific labels come from measured responses.
+
+## Source material
+
+1. Set `LUNG`, `BONE` and `NEURON` to the three repository roots, `GEMMA` to [google/cellgemma-e4b](https://huggingface.co/google/cellgemma-e4b) snapshot `6212145e0131d3744171739ea5232afc6aaa7c76` and `TARGETS` to the [26.09 Open Targets cache](../human_targets/REPLAY.md). Obtain the model under its terms. Use the snapshot's tokenizer and Tahoe decoder. Refer to [model provenance](../MODELS.md).
+2. Set `LINCS` to the [local data directory](../lincs/REPLAY.md#audit-the-sources) with compound, gene and signature metadata and `cp_coeff_mat.gctx` from SigCom. Allow 40 GB for these sources. We use 978 L1000 landmark genes and **characteristic direction coefficients** as the response variable. The metadata and multipart signature matrix are checked before extraction. The response loader requests only the specified rows. [Connectivity Map study](https://pubmed.ncbi.nlm.nih.gov/29195078/) · [SigCom](https://doi.org/10.1093/nar/gkac328)
+3. Set `MEDROOT` to the chemistry and inference cache, `BRIDGE` to a separate writable directory for this experiment, and `TRIALS` to a local registry directory as in [the earlier replay](../trial_effects/REPLAY.md). No registered outcome or market listing supplies a label or eligibility criterion here. The chemistry features reuse [ChemBERTa and the tau and viability models](../transfer/README.md). The latter are checked against `$NEURON/paper_watch/drug_screen/results/network.npz`. Membership of prior RNA and assay training sets is recorded before splitting. We cannot exclude pretraining overlap with large foundation models.
+4. [PRISM 19Q4 v4](https://doi.org/10.6084/m9.figshare.9393293.v4) provides the readme, collapsed treatment map, cell line map and collapsed log₂ relative viability matrix. The [screen](https://pmc.ncbi.nlm.nih.gov/articles/PMC7328899/) uses pooled cancer lines. We take the values from the public file as released. Dose, time, cell line, assay and fitted variable differ from L1000. See [viability confounding](https://academic.oup.com/nar/article/47/19/10010/5573547). Check source terms on reuse.
+
+## Fitting and inference
+
+Run in a separate checkout if regenerating files. The first command fetches the pinned ChemBERTa files. The non-GPU run creates local inputs for the kernel fits. Repeating the GPU step requires the same snapshot and hardware stack to match exactly. It generates new states only for prompt hashes missing from the inference cache, rechecks every hundredth vector including the first in each group, and stores the exact bfloat16 bits. Use an empty `MEDROOT/vectors` in a fresh cache to repeat every forward pass.
+
+```sh
+export OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
+mkdir -p "$BRIDGE" "$MEDROOT"
+cd "$LUNG/research/treatment/transfer"
+python -B artifacts.py "$MEDROOT" --source model
+cd ../mechanisms
+python -B enrol.py
+python -B growth.py
+python -B viability.py
+python -B represent.py --prepare --write
+python -B responses.py
+python -B -m unittest discover -p 'test_*.py'
+python -B forecast.py --chem-only
+python -B represent.py --forward --write --device cuda:0
+python -B represent.py
+python -B forecast.py --write
+python -B forecast.py
+```
+
+The chemistry and response fits are training only. `--chem-only` does not register any ranking and can be omitted. On a machine without the model GPU, use the committed `states.npz` and skip the two commands immediately after the chemistry-only test. The preparation step still needs the tokenizer. `forecast.py --write` builds a local file of vector forecasts, plus the three rankings and reference hashes. Run without `--write` to check them. The head has one fixed ridge penalty. Neighbors tie by ascending drug ID. For the learning curve, round the fraction of training families up. The prefix vector ends before the source-cell text, while the last vector sees the full prompt. These are experimental features, distinct from sampling a new sequence.
+
+## Reserved measurements
+
+Only proceed after the 12 ranked lists, response hashes, protocols, round definitions and picks have been committed in **all three projects**. `responses.py` rechecks family partitions, exposure, prior signatures, list coverage and order. For replay from the committed files use the following. If building the results for the first time, add `--write` to the last command.
+
+```sh
+python -B responses.py --held
+python -B growth.py --held
+python -B score_held.py
+```
+
+`score_held.py` checks hashes and the full-precision score of every primary prediction before adjudication. All outcome rows carry the original parent ID. The [rules for the secondary studies](SCORING.md) specify when coverage is incomplete. Vectors with unknown labels cannot become a pass. The shared report and machine-readable rounds use the [project convention](../../PROTOCOL.md). Rebuild from the root of each checkout with `python -B research/build.py`, then rerun with `--check`.

@@ -10,10 +10,13 @@ The current treatment fits in all three projects use [ParticleGAN 0.18.0](https:
 | [Osteoclast maturation](https://github.com/difflabai/osteoporosis-perturb-gan/pull/120) | 3 | 6 | 6 |
 | [Cortical neurons](https://github.com/difflabai/alz-perturb-gan/pull/166) | 3 | 6 | 6 |
 | [Matched neurons and astrocytes](https://github.com/difflabai/alz-perturb-gan/blob/2c26ed2/research/treatment/human_targets/cells/README.md) | 6 | 12 | 12 |
+| [Microglia paired with endothelial samples](https://github.com/difflabai/alz-perturb-gan/blob/f5a7a09/research/treatment/vascular/README.md) | 3 | 6 | 6 |
 
-Across 29 tissue and fold combinations we reproduced the final outputs from **58 joint fits and 58 pairs of separate fits**. The same two seeds were used per split. Each pair shares the 3,000 updates between its two models. Different fits, seeds and particles add no biological replication. The paired analysis reuses neuronal donors and keeps each donor in the same fold across both cell types.
+Across 32 tissue and fold combinations we reproduced the final outputs from **64 joint fits and 64 pairs of separate fits**. The same two seeds were used per split. Each pair shares the 3,000 updates between its two models. Different fits, seeds and particles add no biological replication. The neuron and astrocyte analysis reuses neuronal donors and keeps each donor in the same fold across both cell types.
 
 We also [trained baseline outcome models in people](https://github.com/difflabai/alz-perturb-gan/blob/89456b8/research/treatment/monitoring/fit_checks.csv) using the same package and both settings from ALZ. All 54 runs record 0.18.0 and were replayed. The two variants gave identical draws at matched checkpoints. We count them as a single result.
+
+The [N-acetylcysteine study](acetylcysteine/README.md) adds 12 separate participant-level runs on 0.18.0 with the primary v17 settings. These cover three folds, two training sizes and two seeds. We checked all [36 sets of draws](acetylcysteine/fit_checks.csv) from private weights. This is a time-to-first-event comparison, separate from the tissue models above.
 
 Run this check from the COPD treatment directory in the [pinned environment](requirements.txt). Set the three arguments to the roots of the treatment PR checkouts.
 
