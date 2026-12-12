@@ -1,6 +1,6 @@
 # Does the correct drug look most like a measured airway response?
 
-**The budesonide prediction ranked sixth of six in a paired human test.** A measured bronchial-cell signature matched the biopsy response better than any of these CellGemma predictions. Keep the culture measurement as an empirical benchmark. A high score against one COPD expression direction alone should not decide which compound advances to a functional study.
+**Budesonide ranked sixth of six with 320 tokens and first with 8,192.** Neither budget distinguished the correct drug from the best decoy with confidence. A measured bronchial-cell signature matched the biopsy response better than every CellGemma prediction at either budget. Keep the culture measurement as the benchmark.
 
 ## Same drug, eleven people
 
@@ -22,6 +22,12 @@ In [GLUCOLD](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE36221), 37 pe
 
 The measured change pointed toward the smoking controls under GSE173896 (+0.104, 0.032 to 0.149) and away under Adams (−0.078, −0.100 to −0.035). The current Unified v17 direction had a cosine of +0.014 (−0.008 to +0.039). These are defined on 14,970 shared gene symbols and cannot be compared numerically with an unnormalized projection. Disagreement across reference cohorts makes a claim of reversal particularly fragile. The [underlying trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC3888587/) addressed clinical questions. This expression analysis has no participant-level lung-function, adverse-event or exacerbation outcome.
 
+## Does a longer generation change the conclusion?
+
+With [8,192 tokens](../length/README.md), the cosine for budesonide rose to 0.0144 (95% interval −0.0346 to 0.0541). Daptomycin was close behind at 0.0109. Their estimated gap of 0.0034 (−0.0142 to 0.0146) includes zero after reselecting the strongest decoy in each resample. The culture signature led budesonide by 0.173 (0.074 to 0.197). The prespecified lower bounds for both positive agreement and separation from the best alternative failed.
+
+In the six-month COPD comparison with fluticasone alone, longer budesonide predictions ranked second with negative agreement (−0.0335). The culture signal was +0.0298. Daptomycin led all five secondary comparisons by rank, with negative similarity on three of them. Similarity to a steroid response does not demonstrate a therapeutic effect. The same people and contrasts were used at both budgets. [Scores](long_similarity.csv) · [Differences](long_advantage.csv) · [Counts](long_counts.csv)
+
 ## Audit and replay
 
 [Fixed design](PROTOCOL.md) · [Trial samples, ages and sex](counts.csv) · [All six comparisons](similarity.csv) · [Paired differences](advantage.csv) · [Study files](download.py) · [Harmonization](sources.py) · [Analysis](validate.py)
@@ -32,4 +38,5 @@ Use Python 3.11 and the [pinned environment](../requirements.txt). The loader ve
 python -B download.py /path/to/biopsies
 python -B -m unittest test_validate
 python -B validate.py /path/to/biopsies
+python -B validate.py /path/to/biopsies --long
 ```
