@@ -426,73 +426,137 @@
     },
     {
       "id": "2026-12-12-cell-state",
-      "status": "Awaiting outcomes",
+      "status": "Scored",
       "title": "Airway growth choices using CellGemma representations",
       "endpoint": "Growth Z above 1.96 at the single selected exposure.",
       "design": "Retrospective family-held ranking. Drug-only text, measured and generated states use the same pool. Previous assay outcomes are known.",
       "source": "research/treatment/cell_state/PROTOCOL.md",
       "results": [
         {
-          "method": "Training mean",
-          "hits": 0,
-          "budget": 5,
-          "unresolved": 5,
-          "yield_bounds": [
-            0.0,
-            1.0
-          ],
-          "picks": [
-            {
-              "id": "Anacardic acid@0.5uM",
-              "hit": null
-            },
-            {
-              "id": "AG-126@0.5uM",
-              "hit": null
-            },
-            {
-              "id": "AG-494@0.5uM",
-              "hit": null
-            },
-            {
-              "id": "NNGH@0.5uM",
-              "hit": null
-            },
-            {
-              "id": "TYRPHOSTIN 51@0.5uM",
-              "hit": null
-            }
-          ]
-        },
-        {
           "method": "Three chemical neighbors",
-          "hits": 0,
+          "hits": 1,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
-            0.0,
-            1.0
+            0.2,
+            0.2
           ],
           "picks": [
             {
               "id": "TYRPHOSTIN 1@5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "2-Aminopurine@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "SU 4312@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "LY 294002@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "PD-98059@0.5uM",
-              "hit": null
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Separate fit difference",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Indirubin@5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-825@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "NSC-3852@5uM",
+              "hit": false
+            },
+            {
+              "id": "PD-98059@0.5uM",
+              "hit": true
+            },
+            {
+              "id": "Phosphoramidon@0.5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma with measured contrast",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "HA-1077@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "GM 6001@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "PP1@5uM",
+              "hit": true
+            },
+            {
+              "id": "ML-7@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "CA-074@0.5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Training mean",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Anacardic acid@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-126@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-494@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "NNGH@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 51@0.5uM",
+              "hit": false
             }
           ]
         },
@@ -500,31 +564,31 @@
           "method": "Chemical kernel",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "LY 294002@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "TYRPHOSTIN 1@5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "SU 4312@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "SB-202190@5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "MC-1293@5uM",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -532,31 +596,31 @@
           "method": "Drug text",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "TYRPHOSTIN 1@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "Olomoucine@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "Salermide@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "TYRPHOSTIN 23@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "N9-isopropyl-olomoucine@0.5uM",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -564,31 +628,31 @@
           "method": "Model before cell input",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "AG-825@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "TYRPHOSTIN 1@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "ITSA-1@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "AG-494@5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "DL-Thiorphan@5uM",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -596,31 +660,31 @@
           "method": "Reference input",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "NSC-3852@5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "Indirubin@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "ZM 449829@5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "AG-825@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "Fumagillin@5uM",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -628,31 +692,31 @@
           "method": "Measured case input",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "NSC-3852@5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "Indirubin@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "AG-825@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "ZM 449829@5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "AG-494@5uM",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -660,31 +724,31 @@
           "method": "Measured difference",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "Indirubin@5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "AG-825@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "ZM 449829@5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "NSC-3852@5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "AG-494@5uM",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -692,63 +756,31 @@
           "method": "Joint fit difference",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "Indirubin@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "AG-825@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "Olomoucine@5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "SP 600125@5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "Indirubin-3'-monooxime@0.5uM",
-              "hit": null
-            }
-          ]
-        },
-        {
-          "method": "Separate fit difference",
-          "hits": 0,
-          "budget": 5,
-          "unresolved": 5,
-          "yield_bounds": [
-            0.0,
-            1.0
-          ],
-          "picks": [
-            {
-              "id": "Indirubin@5uM",
-              "hit": null
-            },
-            {
-              "id": "AG-825@0.5uM",
-              "hit": null
-            },
-            {
-              "id": "NSC-3852@5uM",
-              "hit": null
-            },
-            {
-              "id": "PD-98059@0.5uM",
-              "hit": null
-            },
-            {
-              "id": "Phosphoramidon@0.5uM",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -756,31 +788,31 @@
           "method": "Structure and drug text",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "LY 294002@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "SU 4312@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "TYRPHOSTIN 1@5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "SB-202190@5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "TYRPHOSTIN 23@5uM",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -788,31 +820,31 @@
           "method": "Structure and model before cell input",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "TYRPHOSTIN 1@5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "LY 294002@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "ITSA-1@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "Indirubin@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "SB-202190@5uM",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -820,31 +852,31 @@
           "method": "Structure and reference input",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "Indirubin@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "Nafamostat@5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "SU 4312@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "ZM 449829@5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "LY 294002@0.5uM",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -852,31 +884,31 @@
           "method": "Structure and measured case input",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "Indirubin@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "Nafamostat@5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "ZM 449829@5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "SB-202190@5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "LY 294002@0.5uM",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -884,31 +916,31 @@
           "method": "Structure and measured difference",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "Indirubin@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "ZM 449829@5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "SB-202190@5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "Hypericin@5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "Splitomicin@0.5uM",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -916,31 +948,31 @@
           "method": "Structure and joint fit difference",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "Indirubin@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "AG-825@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "LY 294002@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "SB-202190@5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "Hypericin@5uM",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -948,63 +980,31 @@
           "method": "Structure and separate fit difference",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "Indirubin@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "Hypericin@5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "LY 294002@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "AG-825@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "SB-202190@5uM",
-              "hit": null
-            }
-          ]
-        },
-        {
-          "method": "CellGemma with measured contrast",
-          "hits": 0,
-          "budget": 5,
-          "unresolved": 5,
-          "yield_bounds": [
-            0.0,
-            1.0
-          ],
-          "picks": [
-            {
-              "id": "HA-1077@0.5uM",
-              "hit": null
-            },
-            {
-              "id": "GM 6001@0.5uM",
-              "hit": null
-            },
-            {
-              "id": "PP1@5uM",
-              "hit": null
-            },
-            {
-              "id": "ML-7@0.5uM",
-              "hit": null
-            },
-            {
-              "id": "CA-074@0.5uM",
-              "hit": null
+              "hit": false
             }
           ]
         },
@@ -1012,31 +1012,31 @@
           "method": "CellGemma with current ParticleGAN",
           "hits": 0,
           "budget": 5,
-          "unresolved": 5,
+          "unresolved": 0,
           "yield_bounds": [
             0.0,
-            1.0
+            0.0
           ],
           "picks": [
             {
               "id": "Iso-olomoucine@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "KN-93@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "Triacetylresveratrol@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "AG-825@0.5uM",
-              "hit": null
+              "hit": false
             },
             {
               "id": "TYRPHOSTIN 1@0.5uM",
-              "hit": null
+              "hit": false
             }
           ]
         }
@@ -1044,7 +1044,8 @@
       "sha256": {
         "research/rounds/2026-12-12-cell-state/round.json": "d71b378d99522b81f24fcd75040641366438e1d8ce888f7931d63a2691cbfbdc",
         "research/rounds/2026-12-12-cell-state/picks.json": "c751b0d439f444ce5939d335ac4d8709bfe3de4a6958b04ebfc3be6a2f08a74c",
-        "research/treatment/cell_state/PROTOCOL.md": "23edeafe43cfefde70ed38bf9cc3ba70f99c1e6ab686793e401617231489f1d2"
+        "research/treatment/cell_state/PROTOCOL.md": "23edeafe43cfefde70ed38bf9cc3ba70f99c1e6ab686793e401617231489f1d2",
+        "research/rounds/2026-12-12-cell-state/outcomes.csv": "54f46e2cd0f0a293cb595ffad3d2bff5aa7b383f211698fee51b9054d9ce8de8"
       }
     },
     {

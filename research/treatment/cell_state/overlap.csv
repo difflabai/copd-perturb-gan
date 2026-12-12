@@ -1,0 +1,172 @@
+first,second,shared_parents,shared_interventions,both
+mean,prefix,1,0,
+mean,case,1,0,
+mean,observed,1,0,
+mean,structure3,0,0,
+mean,structure,0,0,
+mean,text,0,0,
+mean,chem_text,0,0,
+mean,chem_prefix,0,0,
+mean,cellgemma_gan,0,0,
+mean,conditional,0,0,
+mean,reference,0,0,
+mean,separate,0,0,
+mean,chem_reference,0,0,
+mean,chem_case,0,0,
+mean,chem_observed,0,0,
+mean,chem_conditional,0,0,
+mean,chem_separate,0,0,
+mean,cellgemma_direct,0,0,
+prefix,case,2,2,AG-494@5uM|AG-825@0.5uM
+prefix,observed,2,2,AG-494@5uM|AG-825@0.5uM
+prefix,structure3,1,0,
+prefix,structure,1,0,
+prefix,text,1,1,TYRPHOSTIN 1@0.5uM
+prefix,chem_text,1,0,
+prefix,chem_prefix,2,1,ITSA-1@0.5uM
+prefix,cellgemma_gan,2,2,AG-825@0.5uM|TYRPHOSTIN 1@0.5uM
+prefix,conditional,1,1,AG-825@0.5uM
+prefix,reference,1,1,AG-825@0.5uM
+prefix,separate,1,1,AG-825@0.5uM
+prefix,chem_reference,0,0,
+prefix,chem_case,0,0,
+prefix,chem_observed,0,0,
+prefix,chem_conditional,1,1,AG-825@0.5uM
+prefix,chem_separate,1,1,AG-825@0.5uM
+prefix,cellgemma_direct,0,0,
+case,observed,5,4,AG-494@5uM|AG-825@0.5uM|NSC-3852@5uM|ZM 449829@5uM
+case,structure3,0,0,
+case,structure,0,0,
+case,text,0,0,
+case,chem_text,0,0,
+case,chem_prefix,1,1,Indirubin@0.5uM
+case,cellgemma_gan,1,1,AG-825@0.5uM
+case,conditional,2,2,AG-825@0.5uM|Indirubin@0.5uM
+case,reference,4,4,AG-825@0.5uM|Indirubin@0.5uM|NSC-3852@5uM|ZM 449829@5uM
+case,separate,3,2,AG-825@0.5uM|NSC-3852@5uM
+case,chem_reference,2,2,Indirubin@0.5uM|ZM 449829@5uM
+case,chem_case,2,2,Indirubin@0.5uM|ZM 449829@5uM
+case,chem_observed,2,2,Indirubin@0.5uM|ZM 449829@5uM
+case,chem_conditional,2,2,AG-825@0.5uM|Indirubin@0.5uM
+case,chem_separate,2,2,AG-825@0.5uM|Indirubin@0.5uM
+case,cellgemma_direct,0,0,
+observed,structure3,0,0,
+observed,structure,0,0,
+observed,text,0,0,
+observed,chem_text,0,0,
+observed,chem_prefix,1,0,
+observed,cellgemma_gan,1,1,AG-825@0.5uM
+observed,conditional,2,1,AG-825@0.5uM
+observed,reference,4,3,AG-825@0.5uM|NSC-3852@5uM|ZM 449829@5uM
+observed,separate,3,3,AG-825@0.5uM|Indirubin@5uM|NSC-3852@5uM
+observed,chem_reference,2,1,ZM 449829@5uM
+observed,chem_case,2,1,ZM 449829@5uM
+observed,chem_observed,2,1,ZM 449829@5uM
+observed,chem_conditional,2,1,AG-825@0.5uM
+observed,chem_separate,2,1,AG-825@0.5uM
+observed,cellgemma_direct,0,0,
+structure3,structure,3,3,LY 294002@0.5uM|SU 4312@0.5uM|TYRPHOSTIN 1@5uM
+structure3,text,1,0,
+structure3,chem_text,3,3,LY 294002@0.5uM|SU 4312@0.5uM|TYRPHOSTIN 1@5uM
+structure3,chem_prefix,2,2,LY 294002@0.5uM|TYRPHOSTIN 1@5uM
+structure3,cellgemma_gan,1,0,
+structure3,conditional,0,0,
+structure3,reference,0,0,
+structure3,separate,1,1,PD-98059@0.5uM
+structure3,chem_reference,2,2,LY 294002@0.5uM|SU 4312@0.5uM
+structure3,chem_case,1,1,LY 294002@0.5uM
+structure3,chem_observed,0,0,
+structure3,chem_conditional,1,1,LY 294002@0.5uM
+structure3,chem_separate,1,1,LY 294002@0.5uM
+structure3,cellgemma_direct,0,0,
+structure,text,1,0,
+structure,chem_text,4,4,LY 294002@0.5uM|SB-202190@5uM|SU 4312@0.5uM|TYRPHOSTIN 1@5uM
+structure,chem_prefix,3,3,LY 294002@0.5uM|SB-202190@5uM|TYRPHOSTIN 1@5uM
+structure,cellgemma_gan,1,0,
+structure,conditional,0,0,
+structure,reference,0,0,
+structure,separate,0,0,
+structure,chem_reference,2,2,LY 294002@0.5uM|SU 4312@0.5uM
+structure,chem_case,2,2,LY 294002@0.5uM|SB-202190@5uM
+structure,chem_observed,1,1,SB-202190@5uM
+structure,chem_conditional,2,2,LY 294002@0.5uM|SB-202190@5uM
+structure,chem_separate,2,2,LY 294002@0.5uM|SB-202190@5uM
+structure,cellgemma_direct,0,0,
+text,chem_text,2,0,
+text,chem_prefix,1,0,
+text,cellgemma_gan,1,1,TYRPHOSTIN 1@0.5uM
+text,conditional,1,0,
+text,reference,0,0,
+text,separate,0,0,
+text,chem_reference,0,0,
+text,chem_case,0,0,
+text,chem_observed,0,0,
+text,chem_conditional,0,0,
+text,chem_separate,0,0,
+text,cellgemma_direct,0,0,
+chem_text,chem_prefix,3,3,LY 294002@0.5uM|SB-202190@5uM|TYRPHOSTIN 1@5uM
+chem_text,cellgemma_gan,1,0,
+chem_text,conditional,0,0,
+chem_text,reference,0,0,
+chem_text,separate,0,0,
+chem_text,chem_reference,2,2,LY 294002@0.5uM|SU 4312@0.5uM
+chem_text,chem_case,2,2,LY 294002@0.5uM|SB-202190@5uM
+chem_text,chem_observed,1,1,SB-202190@5uM
+chem_text,chem_conditional,2,2,LY 294002@0.5uM|SB-202190@5uM
+chem_text,chem_separate,2,2,LY 294002@0.5uM|SB-202190@5uM
+chem_text,cellgemma_direct,0,0,
+chem_prefix,cellgemma_gan,1,0,
+chem_prefix,conditional,1,1,Indirubin@0.5uM
+chem_prefix,reference,1,1,Indirubin@0.5uM
+chem_prefix,separate,1,0,
+chem_prefix,chem_reference,2,2,Indirubin@0.5uM|LY 294002@0.5uM
+chem_prefix,chem_case,3,3,Indirubin@0.5uM|LY 294002@0.5uM|SB-202190@5uM
+chem_prefix,chem_observed,2,2,Indirubin@0.5uM|SB-202190@5uM
+chem_prefix,chem_conditional,3,3,Indirubin@0.5uM|LY 294002@0.5uM|SB-202190@5uM
+chem_prefix,chem_separate,3,3,Indirubin@0.5uM|LY 294002@0.5uM|SB-202190@5uM
+chem_prefix,cellgemma_direct,0,0,
+cellgemma_gan,conditional,1,1,AG-825@0.5uM
+cellgemma_gan,reference,1,1,AG-825@0.5uM
+cellgemma_gan,separate,1,1,AG-825@0.5uM
+cellgemma_gan,chem_reference,0,0,
+cellgemma_gan,chem_case,0,0,
+cellgemma_gan,chem_observed,0,0,
+cellgemma_gan,chem_conditional,1,1,AG-825@0.5uM
+cellgemma_gan,chem_separate,1,1,AG-825@0.5uM
+cellgemma_gan,cellgemma_direct,0,0,
+conditional,reference,2,2,AG-825@0.5uM|Indirubin@0.5uM
+conditional,separate,2,1,AG-825@0.5uM
+conditional,chem_reference,1,1,Indirubin@0.5uM
+conditional,chem_case,1,1,Indirubin@0.5uM
+conditional,chem_observed,1,1,Indirubin@0.5uM
+conditional,chem_conditional,2,2,AG-825@0.5uM|Indirubin@0.5uM
+conditional,chem_separate,2,2,AG-825@0.5uM|Indirubin@0.5uM
+conditional,cellgemma_direct,0,0,
+reference,separate,3,2,AG-825@0.5uM|NSC-3852@5uM
+reference,chem_reference,2,2,Indirubin@0.5uM|ZM 449829@5uM
+reference,chem_case,2,2,Indirubin@0.5uM|ZM 449829@5uM
+reference,chem_observed,2,2,Indirubin@0.5uM|ZM 449829@5uM
+reference,chem_conditional,2,2,AG-825@0.5uM|Indirubin@0.5uM
+reference,chem_separate,2,2,AG-825@0.5uM|Indirubin@0.5uM
+reference,cellgemma_direct,0,0,
+separate,chem_reference,1,0,
+separate,chem_case,1,0,
+separate,chem_observed,1,0,
+separate,chem_conditional,2,1,AG-825@0.5uM
+separate,chem_separate,2,1,AG-825@0.5uM
+separate,cellgemma_direct,0,0,
+chem_reference,chem_case,4,4,Indirubin@0.5uM|LY 294002@0.5uM|Nafamostat@5uM|ZM 449829@5uM
+chem_reference,chem_observed,2,2,Indirubin@0.5uM|ZM 449829@5uM
+chem_reference,chem_conditional,2,2,Indirubin@0.5uM|LY 294002@0.5uM
+chem_reference,chem_separate,2,2,Indirubin@0.5uM|LY 294002@0.5uM
+chem_reference,cellgemma_direct,0,0,
+chem_case,chem_observed,3,3,Indirubin@0.5uM|SB-202190@5uM|ZM 449829@5uM
+chem_case,chem_conditional,3,3,Indirubin@0.5uM|LY 294002@0.5uM|SB-202190@5uM
+chem_case,chem_separate,3,3,Indirubin@0.5uM|LY 294002@0.5uM|SB-202190@5uM
+chem_case,cellgemma_direct,0,0,
+chem_observed,chem_conditional,3,3,Hypericin@5uM|Indirubin@0.5uM|SB-202190@5uM
+chem_observed,chem_separate,3,3,Hypericin@5uM|Indirubin@0.5uM|SB-202190@5uM
+chem_observed,cellgemma_direct,0,0,
+chem_conditional,chem_separate,5,5,AG-825@0.5uM|Hypericin@5uM|Indirubin@0.5uM|LY 294002@0.5uM|SB-202190@5uM
+chem_conditional,cellgemma_direct,0,0,
+chem_separate,cellgemma_direct,0,0,

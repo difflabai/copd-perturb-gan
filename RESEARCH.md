@@ -64,7 +64,27 @@ Awaiting outcomes.
 
 Growth Z above 1.96 at the single selected exposure. Retrospective family-held ranking. Drug-only text, measured and generated states use the same pool. Previous assay outcomes are known. [Source](research/treatment/cell_state/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-cell-state/picks.json)
 
-Awaiting outcomes.
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Three chemical neighbors | 1 / 5 | 0 |
+| Separate fit difference | 1 / 5 | 0 |
+| CellGemma with measured contrast | 1 / 5 | 0 |
+| Training mean | 0 / 5 | 0 |
+| Chemical kernel | 0 / 5 | 0 |
+| Drug text | 0 / 5 | 0 |
+| Model before cell input | 0 / 5 | 0 |
+| Reference input | 0 / 5 | 0 |
+| Measured case input | 0 / 5 | 0 |
+| Measured difference | 0 / 5 | 0 |
+| Joint fit difference | 0 / 5 | 0 |
+| Structure and drug text | 0 / 5 | 0 |
+| Structure and model before cell input | 0 / 5 | 0 |
+| Structure and reference input | 0 / 5 | 0 |
+| Structure and measured case input | 0 / 5 | 0 |
+| Structure and measured difference | 0 / 5 | 0 |
+| Structure and joint fit difference | 0 / 5 | 0 |
+| Structure and separate fit difference | 0 / 5 | 0 |
+| CellGemma with current ParticleGAN | 0 / 5 | 0 |
 
 ### COPD · retrieval of clinical development targets
 
