@@ -25,7 +25,7 @@ def registry():
 
 def batches(folder, model_dir):
     panel = [
-        dict(name=drug.name, smiles=drug.smiles, um=dose)
+        {"name": drug.name, "smiles": drug.smiles, "um": dose}
         for drug in registry().itertuples()
         for dose in DOSES
     ]
