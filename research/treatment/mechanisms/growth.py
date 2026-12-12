@@ -45,6 +45,19 @@ def download(held):
         print(k, path.name, path.stat().st_size, flush=True)
 
 
+def cell_ids(lines):
+    # The row manifest also identifies the ten assay controls absent from the collapsed matrix.
+    controls = {f"CONTROL_BARCODE_{i}" for i in range(1, 11)}
+    if not lines.index.is_unique or not controls.issubset(lines.index):
+        raise ValueError("Wrong barcode manifest")
+    if not lines.loc[sorted(controls), ["depmap_id", "ccle_name"]].eq("NA").all().all():
+        raise ValueError("Cell marked as a control barcode")
+    actual = set(lines.index) - controls
+    if len(actual) != 578 or A549 not in actual:
+        raise ValueError("Unexpected cell-line panel")
+    return actual
+
+
 def matrix():
     partition(True)
     lines = pd.read_csv(local("18"), keep_default_na=False).set_index(
@@ -61,7 +74,7 @@ def matrix():
     if not (
         x.index.is_unique
         and x.columns.is_unique
-        and set(x.index) == set(lines.index)
+        and set(x.index) == cell_ids(lines)
         and set(x.columns) == set(drugs.index)
     ):
         raise ValueError("Mismatch to PRISM identities")
