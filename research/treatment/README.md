@@ -2,6 +2,8 @@
 
 **Luteolin is the common hit.** In a retrospective comparison on 15 repurchased compounds, CellGemma scored against two measured COPD contrasts and CellGemma scored against our trained ParticleGAN generators each recovered two confirmed basal-cell growth hits in three choices. Ranking by the original two-donor growth average recovered none. Both RNA rankings selected luteolin. It also increased colony formation and bronchosphere size in the published study. The unresolved question is whether airway barrier function improves without impairing cilia or viability. Alveolar repair, breathlessness and lung function remain untested. [Human airway study](https://pmc.ncbi.nlm.nih.gov/articles/PMC12045047/) · [Prior data extraction](https://github.com/difflabai/copd-perturb-gan/pull/110)
 
+**Two checks limit the original result.** The [current conditional models](current_v17/README.md) barely separated the two diagnoses. In a [paired human biopsy comparison](bronchial/README.md), CellGemma's budesonide prediction ranked last of six for similarity to a measured budesonide response. A measured bronchial-cell signature performed better. The held-out growth screen tests a different question.
+
 ## What the models picked
 
 We used all 15 Prestwick entries repurchased by the investigators. We knew the outcomes when choosing this analysis. We recorded the [comparison](growth/design.md) before generating this panel. The endpoint was increased proliferation on repurchase across a concentration series, measured in human airway basal cells. The prompts used alveolar type II (AT2) cells and one nominal concentration, 1 µM. The [source names and assay outcomes](growth/observed.csv) retain salt forms. The [model inputs](growth/panel.json) use the corresponding parents.
