@@ -64,9 +64,18 @@ def leave_out(t):
             yield "omit_" + g, t[~drop]
 
 
-def evaluate(t, stage, k, slice_name):
-    primary = PRIMARY[stage]
-    methods = list(LABELS) if stage else MAIN
+def evaluate(t, stage, k, slice_name, *, tissue=None):
+    if tissue is None:
+        primary = PRIMARY[stage]
+        methods = list(LABELS) if stage else MAIN
+        labels = LABELS
+        controls = SIMPLE + (["cell_direct"] if stage else [])
+        direct, matched = "direct", DIRECT[stage]
+    else:
+        primary = "at2_separate"
+        methods, labels = list(tissue), tissue
+        direct, matched = "basal_direct", "at2_direct"
+        controls = [direct, matched]
     if set(t.outcome) - OUTCOMES.keys():
         raise ValueError("Outcome outside frozen vocabulary")
     y = t.outcome.map(OUTCOMES).to_numpy(float)
@@ -81,7 +90,6 @@ def evaluate(t, stage, k, slice_name):
     }
     if k > len(t):
         return [], [], [], {**common, "evaluable": False}
-    controls = SIMPLE + (["cell_direct"] if stage else [])
     ap = {key: average(y, t[key]) for key in methods}
     selections = {key: allocate(t[key], t.parent, k) for key in methods}
     selections["uniform"] = (np.full(len(t), k / len(t)),) * 2
@@ -91,7 +99,7 @@ def evaluate(t, stage, k, slice_name):
         rows = {
             **common,
             "rule": key,
-            "method": LABELS.get(key, "Uniform expectation"),
+            "method": labels.get(key, "Uniform expectation"),
             "ap": ap.get(key, np.nan),
         }
         for tag, w in [("chosen", hard), ("tie", soft)]:
@@ -152,8 +160,8 @@ def evaluate(t, stage, k, slice_name):
         "gain_two": all(comp[k]["gain_min"] >= 2 for k in controls),
         "better_tie": all(comp[k]["tie_gain_min"] > 1e-10 for k in controls),
         "better_ap": all(comp[k]["ap_gain"] > 1e-10 for k in controls),
-        "beat_direct": comp["direct"]["gain_min"] > 0,
-        "beat_matched": comp[DIRECT[stage]]["gain_min"] > 0,
+        "beat_direct": comp[direct]["gain_min"] > 0,
+        "beat_matched": comp[matched]["gain_min"] > 0,
     }
     return summaries, changes, details, result
 
