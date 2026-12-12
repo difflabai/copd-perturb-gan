@@ -1,5 +1,7 @@
 # Can Unified v17 recover the lung contrast?
 
+[Full RNA reconstruction](FULL_RNA.md) · [Held-donor errors outside the fitted genes](recon_summary.csv)
+
 **No reliable recovery.** Correcting the label passed to the penalty did not make the conditional generator a useful stand-alone disease reference. Retain its prespecified [airway test](../airway/PROTOCOL.md) as a separate comparison against measured growth. Do not prioritize an exposure because it points against this generator.
 
 [Training one network per class](SEPARATE.md) recovered the training contrast, but average performance on the independent cohort deteriorated. The basal-cell model improved distributional fit in all four splits and missed the held-out contrast criterion.
