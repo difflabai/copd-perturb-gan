@@ -25,6 +25,26 @@ def local(k):
     return path
 
 
+def resolve_field(raw):
+    # Column metadata can list a SMILES once per replicate. One column remains one observation.
+    entries = [s.strip() for s in raw.split(",")]
+    unique = set(entries)
+    if "" in unique or "NA" in unique:
+        return "", "missing"
+    keys = {catalogue.parent_key(s) for s in unique}
+    if "" in keys:
+        return "", "unreadable"
+    if len(keys) != 1:
+        return "", "conflicting"
+    if len(entries) == 1:
+        status = "single"
+    elif len(unique) == 1:
+        status = "exact repeat"
+    else:
+        status = "same standardized parent"
+    return keys.pop(), status
+
+
 def coverage():
     local("00")
     cells = pd.read_csv(local("18"))
@@ -36,10 +56,10 @@ def coverage():
     p = m[m.dose.between(2, 3) & m.smiles.ne("")].copy()
     RDLogger.DisableLog("rdApp.*")
     try:
-        p["inchikey"] = p.smiles.map(catalogue.parent_key)
+        p["inchikey"], p["parse"] = zip(*p.smiles.map(resolve_field), strict=True)
     finally:
         RDLogger.EnableLog("rdApp.*")
-    return p[p.inchikey.ne("")], cells
+    return p, cells
 
 
 def match(p, panel):
@@ -57,10 +77,17 @@ def match(p, panel):
 
 
 def main(write):
-    p, cells = coverage()
+    raw, cells = coverage()
+    counts = raw.groupby("parse", sort=True).size().rename("columns").reset_index()
+    save(place("copd") / "structure_fields.csv", counts, write)
+    p = raw[raw.inchikey.ne("")].copy()
+    reasons = p.set_index("column_name", verify_integrity=True)["parse"]
     print(p.shape, len(cells), p.dose.describe())
     for d in PROJECTS:
         r = match(p, loaded(d))
+        r["parse"] = r.column_name.map(reasons)
+        if r["parse"].isna().any() or not r.column_name.is_unique:
+            raise ValueError("Ambiguous exposure")
         save(place(d) / "viability_links.csv", r, write)
         print(d, r.groupby("test").key.nunique().to_dict())
 

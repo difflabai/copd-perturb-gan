@@ -21,7 +21,7 @@ python -B artifacts.py "$MEDROOT" --source model
 cd ../mechanisms
 python -B enrol.py
 python -B growth.py
-python -B viability.py
+python -B viability.py  # Add --write once if rebuilding the parent maps from scratch.
 python -B represent.py --prepare --write
 python -B responses.py
 python -B -m unittest discover -p 'test_*.py'
@@ -61,7 +61,7 @@ For each seed the `search/` directory records the draw coordinates, every develo
 
 ## Reserved measurements
 
-Only proceed after the 12 original rankings, policy choices, response and paired difference hashes, protocols and round definitions have been committed in **all three projects**. `responses.py` rechecks family partitions, exposure, prior signatures, list coverage and order. For replay from the committed files use the following. If building the results for the first time, add `--write` to the last command.
+Only proceed after the 12 original rankings, policy choices, response and paired difference hashes, protocols and round definitions have been committed in **all three projects**. `responses.py` rechecks family partitions, exposure, prior signatures, list coverage and order. For replay from the committed files use the following.
 
 ```sh
 python -B responses.py --held
@@ -85,4 +85,4 @@ For the original seed 22 failure on the neural training examples, see [the numer
 
 ### PRISM identifiers
 
-On first loading, the original equality check stopped before scoring because the [row description](https://ndownloader.figshare.com/files/20237718) also includes ten control barcodes. The [data description](https://ndownloader.figshare.com/files/20237700) identifies them separately. Require exactly CONTROL_BARCODE_1 through CONTROL_BARCODE_10 without cell IDs. The released aggregate contains exactly the other 578 rows and all 4,686 measurement columns. All 89, 71 and 22 linked held measurement columns respectively were present. No measurement was dropped. This changed the input check only. See [the airway concentration audit](AIRWAY.md) for the separate follow-up measurements.
+On first loading, the original equality check stopped before scoring because the [row description](https://ndownloader.figshare.com/files/20237718) also includes ten control barcodes. The [data description](https://ndownloader.figshare.com/files/20237700) identifies them separately. Require exactly CONTROL_BARCODE_1 through CONTROL_BARCODE_10 without cell IDs. The released aggregate contains exactly the other 578 rows and all 4,686 measurement columns. The original chemical links covered 89, 71 and 22 held columns. The [separate correction to repeated structures](CORRECTION.md) increases that coverage to 177, 106 and 56. See [the airway concentration audit](AIRWAY.md) for the follow-up measurements.
