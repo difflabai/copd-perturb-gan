@@ -13,6 +13,8 @@ For people still smoking, **helping them stop** directly reduces the injurious e
 
 These are existing clinical findings. Our analysis tests **which RNA measurements are useful controls**. For people already abstinent, a drug must address persistent impairment. For either group a change in a smoke marker cannot stand in for fewer major exacerbations, slower loss of lung function, easier breathing or sustained activity.
 
+The [drug-specific follow-up](PATIENTS.md) links all seven two-concentration RNA hits to smoking-matched airway comparisons and subsequent lung-function loss in 49 people with COPD. No signal cleared the planned checks.
+
 ## One positive control and one failure
 
 The [nasal study](https://pubmed.ncbi.nlm.nih.gov/31061400/) followed eight people through a quit attempt. The authors used biochemical measures of exposure and quality checks. We averaged each person's available post-cessation RNA values at 4–24 weeks and compared with their own baseline. We also checked a [separate bronchial series](https://pubmed.ncbi.nlm.nih.gov/17894889/) of 52 current and 31 former smokers, plus 21 never smokers.
