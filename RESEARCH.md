@@ -192,6 +192,12 @@ Luminescence Z above 1.96 at the selected exposure. Retrospective family-held pr
 | Image response length | 0 / 5 | 0 |
 | CellGemma with current ParticleGAN | 0 / 5 | 0 |
 
+### COPD · RNA rules applied to a cell experiment
+
+Airway growth Z above 1.96 at the selected concentration. Retrospective with known assay results. Five distinct parents among 67 eligible compounds in 62 families. No functional retraining of the RNA rules. Prior rules use additional information. [Source](research/treatment/mechanisms/FUNCTION.md) · [Registered lists](research/rounds/2026-12-12-phenotype/picks.json)
+
+Awaiting outcomes.
+
 ### COPD · placebo comparisons by mapped target
 
 Favorable active versus placebo contrast on a specified primary measure with nominal two-sided P below 0.05 or a 95% interval excluding no effect. Retrospective. ClinicalTrials.gov protocol snapshot processed 11 December 2026. One study per parent. A pass on one measure does not establish an overall benefit or tolerable safety. [Source](research/treatment/trial_effects/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-placebo/picks.json)
