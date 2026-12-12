@@ -50,3 +50,5 @@ python -B reduction.py "$DATA"
 python -B biopsy.py "$DATA"
 python -B connections.py
 ```
+
+**Clinical follow-up.** [The three-visit GLUCOLD comparison](glucold/README.md) has no exact common ID with the biopsy release. In the subset observed at 30 months, both arms lost lung function, with less loss on fluticasone. Prediction with treatment interactions failed to beat the simple arm means.
