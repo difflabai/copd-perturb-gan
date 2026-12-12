@@ -2,7 +2,7 @@
 
 **Treatment decision · 12 December 2026**
 
-[Compare ACY-1083 with compound 21](research/treatment/hdac6/share.md) on airway function. [Quercetin improved barrier development](research/treatment/basal/function/README.md) in published donor cultures while the [RNA model](research/treatment/basal/README.md) ranked it sixth of eight. Confirm the paired observations and [array layout](research/treatment/basal/checks/share.md). No finding here establishes improved breathing in people. [Decisions and evidence](research/treatment/README.md) · [Earlier PRs](research/treatment/previous.csv)
+[Compare ACY-1083 with compound 21](research/treatment/hdac6/share.md) on airway function. [Quercetin improved barrier development](research/treatment/basal/function/README.md) in donor cultures. The [paired airway study](research/treatment/cilia/share.md) recovered cell differentiation without identifying who will lose lung function. No finding establishes improved breathing in people. [Decisions and evidence](research/treatment/README.md) · [Earlier PRs](research/treatment/previous.csv)
 
 Install [the current environment](requirements.txt) with Python 3.11 and `python -m pip install -r requirements.txt`. The [treatment comparison](research/treatment/current_v17/README.md) uses [ParticleGAN 0.18.0](https://pypi.org/project/particlegan/0.18.0/) with the explicitly selected [ALZ Unified v17 settings](research/treatment/formulation.json). The settings retain the original release as provenance. Current fits record 0.18.0 in every checkpoint. Earlier EMPF experiments used 0.10.0. To reproduce the historical software in a separate environment, install the requirements followed by `python -m pip install --no-deps particlegan==0.10.0`.
 

@@ -2,7 +2,7 @@
 
 **Treatment decision · 12 December 2026**
 
-[Compare ACY-1083 with compound 21](research/treatment/hdac6/share.md) on airway function. [Quercetin improved barrier development](research/treatment/basal/function/README.md) in published donor cultures while the [RNA model](research/treatment/basal/README.md) ranked it sixth of eight. Confirm the paired observations and [array layout](research/treatment/basal/checks/share.md). No finding here establishes improved breathing in people. [Decisions and evidence](research/treatment/README.md) · [Earlier PRs](research/treatment/previous.csv)
+[Compare ACY-1083 with compound 21](research/treatment/hdac6/share.md) on airway function. [Quercetin improved barrier development](research/treatment/basal/function/README.md) in donor cultures. The [paired airway study](research/treatment/cilia/share.md) recovered cell differentiation without identifying who will lose lung function. No finding establishes improved breathing in people. [Decisions and evidence](research/treatment/README.md) · [Earlier PRs](research/treatment/previous.csv)
 
 ## Research approach
 

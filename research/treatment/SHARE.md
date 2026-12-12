@@ -4,6 +4,10 @@
 
 **Lead with a reproducible model check.** For the disease projects, send one narrow question to a research group that can resolve it. No result here supports a new treatment recommendation. Linked messages are drafts. The code, notes and figures are public in the project PRs.
 
+## First contact for a group with longitudinal clinical data
+
+Share [the two-country bone-density figure](https://github.com/difflabai/osteoporosis-perturb-gan/blob/63bbbad718319066cdd079c6ab3d8a485845ebc3/research/treatment/pharmacogenetics/share.md) with an osteoporosis investigator. A six-variant predictor trained in one country ranked spine density loss above gain in **78% of pairs in Belarus and 80% in Lithuania**. Both countries came from one study that excluded small changes. The mean predicted fraction with loss missed by about 15 percentage points in both directions. The model with clinical and genetic predictors missed its prespecified cutoff. Ask for a test in independent consecutive patients with agent, duration and scan precision recorded. The [two clarification drafts](https://github.com/difflabai/osteoporosis-perturb-gan/blob/63bbbad718319066cdd079c6ab3d8a485845ebc3/research/treatment/pharmacogenetics/clarification.md) address a different question about source labels. Send them individually to the corresponding study team.
+
 ## A short public post
 
 > Can a model recover a biological difference in training and still fail to predict it in other people? In our ParticleGAN 0.18.0 setup, separate models recovered a known synthetic difference that one conditional model largely missed. On donor data, the separate models beat a simple empirical baseline on both distribution fit and group difference in zero of six evaluations. Some cohorts overlap. We released the controls, baseline and results so others can test their own pipeline before using it to rank drugs.
@@ -11,6 +15,8 @@
 > [Figure, numbers and code](https://github.com/difflabai/alz-perturb-gan/blob/500d4fc9433df8a85ea6e8b7974575b8bdeda0f6/research/treatment/current_v17/share.md)
 
 For an ML research forum, attach [the figure](https://raw.githubusercontent.com/difflabai/alz-perturb-gan/500d4fc9433df8a85ea6e8b7974575b8bdeda0f6/research/treatment/current_v17/transfer.png) and link the note. The result covers our training setup. Other training recipes and independent datasets could behave differently.
+
+The [airway differentiation example](cilia/share.md) adds a positive control in real donors. In all four folds, the shared model with alternating labels produced an almost zero change at full training size. Training a separate model for each state recovered the change, and the measured mean predicted held cultures as well. Attach [the paired figure](cilia/transfer.png) for an audience interested in how to test generative models before using them for drug selection.
 
 ## Three questions for researchers
 

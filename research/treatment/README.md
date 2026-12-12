@@ -14,6 +14,8 @@
 
 **Check the concentration as well as the compound.** In a [62-drug comparison](morphology/README.md), image features plus chemistry selected two real growth hits at the wrong concentration and scored zero in five. CellGemma with measured contrasts selected PP1 at the working concentration. Growth alone cannot settle a functional comparison.
 
+**Use [the paired change in airway cells](cilia/README.md) for the differentiation comparison.** The mean and separate fits each got 12 of 12 directions right. The conditional fit got four. Improving cell-state prediction did not establish clinical value. [Figure and note for model developers](cilia/share.md) · [Which cells express EPHX2](cilia/TARGETS.md)
+
 **Check each model against a simpler method.** [Separate ParticleGAN fits](current_v17/SEPARATE.md) restored training separation but missed the criteria on other donors. The [shared report](../../RESEARCH.md) now includes the exact picks and results for growth and two cellular assays. [Replay those tables](export_rounds.py) with `python -B research/treatment/export_rounds.py` from the project root.
 
 **Quercetin at 1 µM is the stronger functional comparator.** In a [second library](airway/README.md), two close chemical neighbors of luteolin, apigenin and genistein, cleared the growth cutoff at 5 µM. Quercetin missed at both concentrations, yet a [separate study in COPD donor cultures](https://pubmed.ncbi.nlm.nih.gov/38468259/) reported better barrier resistance and more ciliated cells. Prioritize this measured function over a growth score. Of five choices each, both chemical methods found two growth hits, the original RNA rankings found one each, and the retrained ParticleGAN ranking found none.
