@@ -1,6 +1,6 @@
 # Does the AZD1981 signal support another COPD study?
 
-**Deprioritize a repeat of the same four-week treatment in similar patients.** The [original trial](https://doi.org/10.1016/j.rmed.2013.06.006) reported a difference of −2.7 metres on the six-minute walk test with a 95% interval from −20 to +15 m. The lung-function and overall health-status estimates were close to zero. This is a clinical check on a drug that also affected cell counts in a [different research program](https://github.com/difflabai/alz-perturb-gan/blob/98b6efd/research/treatment/glia/azd1981/PROTOCOL.md). Those experiments address separate indications.
+**Deprioritize a repeat of the same four-week treatment in similar patients.** The [original trial](https://doi.org/10.1016/j.rmed.2013.06.006) reported a difference of −2.7 metres on the six-minute walk test with a 95% interval from −20 to +15 m. The lung-function and overall health-status estimates were close to zero. This is a clinical check on a drug that also affected cell counts in a [different research program](https://github.com/difflabai/alz-perturb-gan/blob/ffb7654/research/treatment/glia/azd1981/README.md). Those experiments address separate indications.
 
 ## What did the trial resolve?
 

@@ -10,6 +10,8 @@
 
 **Check the [brushing data](basal/brushing/share.md) with the trial team.** A reconstructed ELF3 increase in 7 of 7 quercetin pairs versus 1 of 4 placebo pairs warrants checking against the raw measurements. The comparison was exploratory and missed adjustment for 13 markers. [Symptoms](basal/brushing/SYMPTOMS.md) and [agreement with RNA predictions](basal/brushing/TRANSFER.md) answer separate questions.
 
+**Set aside AZD1981 for short-term COPD improvement.** In a [four-week randomized comparison](crth2/README.md) the walking difference was −2.7 m (95% interval −20 to +15), with little shift in FEV1 or health status. [Cell-count observations in another disease](https://github.com/difflabai/alz-perturb-gan/blob/ffb7654/research/treatment/glia/azd1981/README.md) do not change that clinical result.
+
 **Keep group effects separate from individual treatment decisions.** In the [randomized GLUCOLD study subset](decline/glucold/README.md), 30-month FEV1 change favored fluticasone by an adjusted 150 mL (95% interval −3 to +302) in 42 participants. Allowing the effect to vary with clinical features worsened prediction. The data are compatible with less decline. Neither group improved on average.
 
 **Do not choose a treatment from predicted decline.** In [134 people with follow-up spirometry](decline/README.md), 49 with COPD, a model with airway RNA improved squared error by 5.6% relative to clinical linear regression but only 0.05% relative to a clinical forest. [A smaller gene set and external comparisons](decline/FOLLOWUP.md) narrow the question for replication. [Urinary genistein](https://github.com/difflabai/osteoporosis-perturb-gan/blob/ad77d31/research/treatment/genistein/README.md) did not improve prediction of contemporaneous spirometry.
