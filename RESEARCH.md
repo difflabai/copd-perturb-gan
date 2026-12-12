@@ -70,7 +70,23 @@ Growth Z above 1.96 at the selected concentration. One donor. Both structure rul
 
 Growth Z above 1.96 at the single selected exposure. Retrospective comparison using 24-hour LINCS profiles. Complete chemical families are held out for prediction. The original endpoint measurements are known. [Source](research/treatment/lincs/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-lincs/picks.json)
 
-Awaiting outcomes.
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Three chemical neighbors | 1 / 5 | 0 |
+| RNA kernel | 1 / 5 | 0 |
+| Chemistry plus RNA | 1 / 5 | 0 |
+| Mixture with measured contrast | 1 / 5 | 0 |
+| Mixture with separate fits | 1 / 5 | 0 |
+| Chemistry with both RNA sources | 1 / 5 | 0 |
+| CellGemma with measured contrast | 1 / 5 | 0 |
+| Training mean | 0 / 5 | 0 |
+| Three RNA neighbors | 0 / 5 | 0 |
+| Chemical kernel | 0 / 5 | 0 |
+| Cell line count and agreement | 0 / 5 | 0 |
+| Mixture with ParticleGAN | 0 / 5 | 0 |
+| CellGemma response kernel | 0 / 5 | 0 |
+| Chemistry plus CellGemma responses | 0 / 5 | 0 |
+| CellGemma with current ParticleGAN | 0 / 5 | 0 |
 
 ### Airway growth on the JUMP overlap
 
