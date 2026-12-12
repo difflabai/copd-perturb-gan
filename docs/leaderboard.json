@@ -3416,6 +3416,329 @@
       }
     },
     {
+      "id": "2026-12-12-placebo-molecules",
+      "status": "Awaiting outcomes",
+      "title": "COPD · placebo comparisons by small molecule",
+      "endpoint": "Favorable active versus placebo contrast on a specified primary measure with nominal two-sided P below 0.05 or a 95% interval excluding no effect.",
+      "design": "Retrospective. ClinicalTrials.gov protocol snapshot processed 11 December 2026. One study per parent. A pass on one measure does not establish an overall benefit or tolerable safety.",
+      "source": "research/treatment/trial_effects/PROTOCOL.md",
+      "results": [
+        {
+          "method": "Separate ParticleGAN",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 4,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Joint ParticleGAN",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 4,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1201335",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL193240",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL332750",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Measured change",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 4,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Empirical reconstruction",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 4,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Reference abundance",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 4,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Number of drugs",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 4,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Other indications",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 4,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1095777",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Study enrollment",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 4,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1194325",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL193240",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Separate ParticleGAN with CellGemma",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 4,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Joint ParticleGAN with CellGemma",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 4,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1187833",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL332750",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL193240",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1096896",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Measured state with CellGemma",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 4,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1096896",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-12-placebo-molecules/round.json": "03a04a7693fa7135a6694ef10929b0f281c6f0f8bd6f3c3d032d9e254d1a96b6",
+        "research/rounds/2026-12-12-placebo-molecules/picks.json": "719ec130dfec2039c9fd6faeeeef9223ce754fdcc216920ef267125e509b41df",
+        "research/treatment/trial_effects/PROTOCOL.md": "114256bde3337ccdeca97cce96ec76fb9f1d854053b9394bf0d182ce42d26f06"
+      }
+    },
+    {
       "id": "2026-12-12-risk-genes",
       "status": "Scored",
       "title": "COPD · retrieval of human genetic support",
