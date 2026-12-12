@@ -75,7 +75,7 @@ def directions():
     return full, locked.dropna().index
 
 
-def read_matrix(file, n, m):
+def read_matrix(file, n, m, *, allow_empty=False):
     with gzip.open(file, "rt") as stream:
         fields = {}
         for row in csv.reader(stream, delimiter="\t"):
@@ -86,14 +86,20 @@ def read_matrix(file, n, m):
             if row[0].startswith("!Sample_"):
                 fields.setdefault(row[0][8:], []).append(row[1:])
         x = pd.read_csv(
-            stream, sep="\t", index_col="ID_REF", comment="!", keep_default_na=False
+            stream,
+            sep="\t",
+            index_col="ID_REF",
+            comment="!",
+            keep_default_na=allow_empty,
         )
     if (
         x.shape != (n, m)
         or not x.index.is_unique
         or not x.columns.is_unique
         or list(x) != fields["geo_accession"][0]
-        or not np.isfinite(x.to_numpy(float)).all()
+        or not np.isfinite(
+            (x.dropna(axis=1, how="all") if allow_empty else x).to_numpy(float)
+        ).all()
     ):
         raise ValueError("RNA matrix mismatch")
     return fields, x.T
@@ -172,12 +178,16 @@ def bronchial(src):
         or not (m.pack.isna() == m.status.eq("never")).all()
     ):
         raise ValueError("Unexpected smoking cohorts")
-    with gzip.open(src / "GPL96.annot.gz", "rt") as stream:
+    return m, x, annotation(src / "GPL96.annot.gz")
+
+
+def annotation(path):
+    with gzip.open(path, "rt") as stream:
         skip = next(
             i + 1 for i, r in enumerate(stream) if r.strip() == "!platform_table_begin"
         )
     probes = pd.read_csv(
-        src / "GPL96.annot.gz",
+        path,
         skiprows=skip,
         sep="\t",
         comment="!",
@@ -188,7 +198,7 @@ def bronchial(src):
     )
     fetch = probes.set_index("ID", verify_integrity=True)["Gene ID"]
     fetch = fetch[fetch.str.fullmatch(r"\d+")] + "_at"
-    return m, x, fetch
+    return fetch
 
 
 def mapped(x, dictionary):

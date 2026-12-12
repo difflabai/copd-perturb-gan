@@ -6,6 +6,8 @@
 
 [Mucus treatments](human_use/README.md) raise a more specific question. In the [acetylcysteine analysis](acetylcysteine/README.md), later episodes accounted for 72% of the crude gap in treated flare-ups. Each arm had 41 people with a hospital admission for an attack. Verify the [two subgroup counts](acetylcysteine/CLARIFICATION.md) and test recurrent events on current inhaled therapy.
 
+[A smoke exposure check](cessation/README.md) found that CYP1B1 fell after quitting in eight of eight people. At fixed smoking status, the basal-cell model ranked the person with COPD higher in only 27–43% of pairs. Require a functional benefit before advancing a compound that reverses that score. [Figure](cessation/airway.png)
+
 ## Earlier follow-up priorities
 
 **First, test whether the extra breathing practice itself helps people walk farther and feel better.** The strongest lead here comes from a randomized rehabilitation study. No drug or personal treatment rule from these models has demonstrated a patient benefit.

@@ -197,13 +197,14 @@ def pairs(m, study):
         raise ValueError(study)
 
 
-def comparisons(m, x, weights, study, n=N):
+def comparisons(m, x, weights, study, n=N, custom=None):
     if not m.index.equals(x.index) or not x.index.is_unique:
         raise ValueError("Participant order")
     z = project(x, weights)
     rows = []
     gains = []
-    for label, left, right, cov, eligible in pairs(m, study):
+    groups = pairs(m, study) if custom is None else custom
+    for label, left, right, cov, eligible in groups:
         i = left.to_numpy()
         j = right.to_numpy()
         ix = i | j
