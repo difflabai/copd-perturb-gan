@@ -6,8 +6,8 @@ from unittest import TestCase
 import numpy as np
 import pandas as pd
 
-from score_context import MAIN, MEAN, RULES, boot, score, sign_score
 from preferences import ALL, Pool
+from score_context import MAIN, MEAN, RULES, boot, score, sign_score
 from xfer_assay import five
 
 
