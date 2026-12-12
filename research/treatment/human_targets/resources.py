@@ -5,6 +5,8 @@ import gzip
 import hashlib
 import json
 import os
+import shutil
+import time
 import urllib.request
 from pathlib import Path
 
@@ -78,10 +80,12 @@ def sha(file):
         return hashlib.file_digest(f, "sha256").hexdigest()
 
 
-def inputs(dataset, download=False):
-    root = Path(os.environ["TARGETS"]).resolve()
+def inputs(dataset, download=False, *, december=False):
+    root = Path(os.environ["DECEMBER" if december else "TARGETS"]).resolve()
+    index = HERE / ("december.sha256" if december else "inputs.sha256")
+    site = FTP.replace("/26.09/", "/26.12/") if december else FTP
     found = []
-    for line in (HERE / "inputs.sha256").read_text().splitlines():
+    for line in index.read_text().splitlines():
         digest, file = line.split()
         rel = Path(file)
         if len(rel.parts) != 2 or rel.suffix != ".parquet" or rel.parts[0] != dataset:
@@ -90,7 +94,18 @@ def inputs(dataset, download=False):
         if download and not path.exists():
             path.parent.mkdir(parents=True, exist_ok=True)
             temp = path.with_suffix(".tmp")
-            urllib.request.urlretrieve(FTP + file, temp)
+            for attempt in range(12):
+                try:
+                    with (
+                        urllib.request.urlopen(site + file, timeout=240) as response,
+                        temp.open("wb") as output,
+                    ):
+                        shutil.copyfileobj(response, output)
+                    break
+                except OSError:
+                    if attempt == 11:
+                        raise
+                    time.sleep((attempt + 1) * 2)
             if sha(temp) != digest:
                 raise ValueError("Download mismatch " + file)
             temp.replace(path)
@@ -179,10 +194,19 @@ def cli(doc):
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--with-loci",
+        action="store_true",
+        help="Include the larger phenotype provenance audit",
+    )
+    parser.add_argument(
+        "--december", action="store_true", help="Fetch the 26.12 check instead"
+    )
+    opts = parser.parse_args()
+    index = HERE / ("december.sha256" if opts.december else "inputs.sha256")
     for name in sorted(
-        {
-            line.split()[1].split("/")[0]
-            for line in (HERE / "inputs.sha256").read_text().splitlines()
-        }
+        {line.split()[1].split("/")[0] for line in index.read_text().splitlines()}
     ):
-        print(name, len(inputs(name, True)))
+        if name != "credible_set" or opts.with_loci or opts.december:
+            print(name, len(inputs(name, True, december=opts.december)))

@@ -2,7 +2,11 @@
 
 12 December 2026 · Secondary analyses of public data · Research use
 
-**Share the model check publicly. Send the clinical findings to research groups that can replicate them.** If there is time for one conversation, start with the COPD comparison. It is randomized and measures both walking and disease impact. The new endpoint deserves confirmation. No result supports a new treatment recommendation. All messages here are unsent drafts. The public PRs contain the code, notes and figures.
+**Share the [phenotype review](human_targets/MAPPING.md) with Open Targets first.** The source, the possible error and the effect on the shortlist can all be checked in two short queries. For a clinical collaboration, start with the COPD rehabilitation comparison. It is randomized and measures both walking and disease impact. No result supports a new treatment recommendation. The messages below are drafts. The public PRs contain the code, notes and figures.
+
+## One concrete correction to check
+
+In Open Targets 26.12, 57 of 213 targets at our direct COPD GWAS score cutoff of 0.5 qualify only through a FinnGen study of cardiac arrhythmias. We found the same mapping in 26.09. It led our screen to a heart-rhythm drug. [Ask the curators to check the phenotype](human_targets/share.md) and include the [SQL and target lists](human_targets/MAPPING.md). The count concerns one type of evidence. Do not generalize it to all COPD genes or all Open Targets associations.
 
 ## Three clinical conversations to start
 

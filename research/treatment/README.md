@@ -4,6 +4,8 @@
 
 [Clinical comparison](activity/README.md) · [Figure and replication request](activity/share.md) · [What to share across all three projects](SHARE.md)
 
+**[Request a phenotype review](human_targets/MAPPING.md).** In Open Targets 26.12, a cardiac arrhythmia study supplied the only qualifying evidence for 57 of 213 targets at our COPD GWAS cutoff. We dropped vernakalant from consideration. [Model comparison](human_targets/README.md) · [Draft for curators](human_targets/share.md)
+
 ## What could change care?
 
 In our secondary analysis, 17 of 25 people assigned extra breathing training walked at least 25 m farther in six minutes **and** improved by two or more points on the COPD Assessment Test. Four of 26 controls did both. Counting every missing outcome against the extra training arm gives 17/29 versus 7/29. Raising the symptom threshold to three points reduces the observed result to 6/25 versus 1/26.
