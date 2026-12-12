@@ -7,7 +7,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from benchmark import HERE, NAMES, directions, export, unit
+from benchmark import HERE, NAMES, alternatives, directions, export, unit
 from cohort import matrix, split, untreated
 from vehicle import EXPOSURE, EXPOSURE_HASH
 
@@ -23,12 +23,15 @@ def versions():
             "coverage.csv",
             "retrieval.csv",
             "priorities.csv",
+            "independent_priorities.csv",
         ):
             assert (root / f).is_file()
     v = {
         label: pd.read_csv(root / "predicted.csv.gz", index_col="gene")
         for label, root in [("cap_320", HERE), ("cap_8192", HERE / "extended")]
     }
+    alternatives("", v["cap_320"], False)
+    alternatives("extended/", v["cap_8192"], False)
     genes = v["cap_320"].index
     assert genes.is_unique and genes.equals(v["cap_8192"].index)
     lincs = pd.read_csv(HERE / "lincs.csv.gz", index_col="gene")
@@ -182,7 +185,7 @@ def projections(untreated_mean, case, v, q):
     complete = {}
     for name, train, test in split():
         dx = (q - v).iloc[:, test]
-        for label, t in directions(name).items():
+        for label, t in directions(name, extra=True).items():
             t = t.dropna()
             genes = t.index.intersection(dx.index)
             y = dx.loc[genes].values.T

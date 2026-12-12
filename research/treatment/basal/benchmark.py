@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import json
 import re
+import sys
 from pathlib import Path
 
 import numpy as np
@@ -95,7 +96,20 @@ def derive(folder, genes):
     return info_df, combined.rename_axis(index="gene", columns=None).reset_index()
 
 
-def directions(profile):
+def independent(profile):
+    base = HERE.parent / "current_v17"
+    sys.path.insert(0, str(base))
+    try:
+        from contrast import alternative
+    finally:
+        sys.path.pop(0)
+    d = alternative(HERE)[[profile + "-22", profile + "-251"]]
+    a = alternative(base).filter(regex="-(22|251)$")
+    assert d.shape[1] == 2 and a.shape[1] == 6
+    return {"basal_separate": d.mean(axis=1), "at2_separate": a.mean(axis=1)}
+
+
+def directions(profile, extra=False):
     d = pd.read_csv(HERE / "directions.csv", index_col="gene")
     a = pd.read_csv(HERE.parent / "current_v17/directions.csv", index_col="gene")
     older = pd.read_csv(HERE.parent / "directions.csv", index_col=0)
@@ -110,15 +124,16 @@ def directions(profile):
         "at2_empirical": a.filter(regex="-empirical$").mean(1),
         "at2_v17": a.filter(regex="-(22|251)$").mean(1),
         "at2_saved": older.mean(1),
+        **(independent(profile) if extra else {}),
     }
 
 
-def rank_forecast(frame):
+def rank_forecast(frame, extra=False):
     rows = []
     for i in range(4):
         p = "pair" + str(i)
         x = frame[[p + "_" + n for n in NAMES]]
-        for direction, v in directions(p).items():
+        for direction, v in directions(p, extra=extra).items():
             ix = x.index.intersection(v.dropna().index)
             scores = unit(x.loc[ix].values.T) @ unit(-v.loc[ix].values)
             for name, score in zip(NAMES, scores, strict=True):
@@ -141,10 +156,20 @@ def rank_forecast(frame):
     return tab.sort_values(["rule", "rank", "name"])
 
 
+def alternatives(prefix, x, write):
+    table = rank_forecast(x, extra=True)
+    new = table.rule.str.endswith("_separate")
+    assert new.sum() == 16
+    export(prefix + "priorities.csv", table[~new], False)
+    export(prefix + "independent_priorities.csv", table[new], write)
+    return table[new]
+
+
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("folder", type=Path)
     p.add_argument("--long", action="store_true")
+    p.add_argument("--separate", action="store_true")
     p.add_argument("--write", action="store_true")
     args = p.parse_args()
     prefix = "extended/" if args.long else ""
@@ -152,8 +177,11 @@ if __name__ == "__main__":
     info, mat = derive(args.folder, x.index)
     export("lincs.csv", info, args.write and not args.long)
     export("lincs.csv.gz", mat, args.write and not args.long)
-    table = rank_forecast(x)
-    export(prefix + "priorities.csv", table, args.write)
+    if args.separate:
+        table = alternatives(prefix, x, args.write)
+    else:
+        table = rank_forecast(x)
+        export(prefix + "priorities.csv", table, args.write)
     print(info.groupby("name").line.agg(["size", "nunique"]))
     print(mat.columns)
     print(table.query('name=="quercetin" or rank == 1').round(4).to_string(index=False))
