@@ -30,6 +30,41 @@ def figure():
             g.query("group=='all' and cat_reduction==3").iloc[0],
         ),
     ]
+    return render(
+        rows,
+        "Who walked farther and reported fewer symptoms?",
+        "Gain at least 25 m in six minutes and lower the COPD Assessment Test (CAT) score by at least 2 points.",
+        "The average added gain was 19.5 m and the average extra CAT reduction was 1.0 point.",
+        (-5, 85),
+        [0, 20, 40, 60, 80],
+    )
+
+
+def breath():
+    d = pd.read_csv(HERE / "concurrent.csv")
+    sub = d[(d["sample"] == "complete") & (d.missing == "available")].set_index(
+        "endpoint"
+    )
+    rows = [
+        (label, sub.loc["walk30+cat2" + suffix])
+        for label, suffix in [
+            ("Walking and CAT", ""),
+            ("Both and Dyspnoea-12 down ≥3", "+d12_3"),
+            ("Both and Dyspnoea-12 down ≥6", "+d12_6"),
+            ("Both and mMRC down ≥1 grade", "+mmrc"),
+        ]
+    ]
+    return render(
+        rows,
+        "How many also felt less breathless?",
+        "Walk at least 30 m farther in six minutes and lower the COPD Assessment Test (CAT) score by at least 2.",
+        "Only one person met both targets and improved by six points on Dyspnoea-12.",
+        (-16, 78),
+        [0, 20, 40, 60],
+    )
+
+
+def render(rows, title, target, lesson, limits, ticks):
     ink = "#142E39"
     grey = "#39596A"
     green = "#007267"
@@ -57,7 +92,7 @@ def figure():
         green,
         True,
     )
-    text(0.042, 0.861, "Who walked farther and reported fewer symptoms?", 23, ink, True)
+    text(0.042, 0.861, title, 23, ink, True)
     text(
         0.042,
         0.779,
@@ -69,7 +104,7 @@ def figure():
     text(
         0.153,
         0.694,
-        "Gain at least 25 m in six minutes and lower the COPD Assessment Test (CAT) score by at least 2 points.",
+        target,
         12,
         ink,
     )
@@ -84,7 +119,7 @@ def figure():
     ]:
         text(x, top, s, 11, grey, True, align)
     ax = fig.add_axes([0.507, top - 4.5 * step, 0.245, 4 * step], facecolor=bg)
-    ax.set(xlim=(-5, 85), ylim=(-0.5, 3.5), xticks=[0, 20, 40, 60, 80], yticks=[])
+    ax.set(xlim=limits, ylim=(-0.5, 3.5), xticks=ticks, yticks=[])
     ax.axvline(0, color=grey, lw=1, ls="--")
     ax.spines[:].set_visible(False)
     ax.tick_params(axis="x", labelsize=10, length=0, pad=3, colors=grey)
@@ -124,7 +159,7 @@ def figure():
     text(
         0.042,
         0.169,
-        "The average added gain was 19.5 m and the average extra CAT reduction was 1.0 point.",
+        lesson,
         13,
         ink,
         True,
@@ -139,7 +174,7 @@ def figure():
     text(
         0.042,
         0.052,
-        "DiffLab   /   Secondary analysis of PLOS ONE 10.1371/journal.pone.0349597.s001   /   Last two rows exploratory   /   Newcombe score intervals",
+        "DiffLab   /   Secondary analysis of PLOS ONE 10.1371/journal.pone.0349597.s001   /   Exploratory comparisons   /   Newcombe score intervals",
         9,
         grey,
     )
@@ -152,11 +187,12 @@ def figure():
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--write", action="store_true")
-    file = HERE / "walk.png"
-    payload = figure()
-    if p.parse_args().write:
-        file.write_bytes(payload)
-    else:
-        np.testing.assert_array_equal(
-            np.asarray(Image.open(file)), np.asarray(Image.open(BytesIO(payload)))
-        )
+    args = p.parse_args()
+    for path, payload in [("walk.png", figure()), ("breath.png", breath())]:
+        file = HERE / path
+        if args.write:
+            file.write_bytes(payload)
+        else:
+            np.testing.assert_array_equal(
+                np.asarray(Image.open(file)), np.asarray(Image.open(BytesIO(payload)))
+            )

@@ -4,13 +4,17 @@
 
 ![More participants in the group assigned extra exercise crossed both thresholds. The average added change on each measure fell below its individual benchmark.](walk.png)
 
+![Eleven people in the extra program versus two controls also improved at least three points on Dyspnoea-12. Only one did so at six points.](breath.png)
+
 ## Short message for a potential collaborator, unsent
 
 We reanalyzed [a randomized comparison in older adults with stable COPD](https://doi.org/10.1371/journal.pone.0349597). Both groups did whole-body breathing exercises. The group assigned an additional active cycle of breathing techniques also had 30 more minutes of training per day.
 
 At three months, 17 of 25 people in the extra training group walked at least 25 metres farther in six minutes and lowered their COPD Assessment Test score by at least two points. Four of 26 controls did both. Counting all seven dropouts against the extra training group still gives 17 of 29 versus 7 of 29. The adjusted average differences were smaller than the individual thresholds, 19.5 metres and 1.0 point.
 
-We previously [reported the same counts at 30 metres](https://github.com/difflabai/copd-perturb-gan/pull/56) for these participants. We chose the 25-metre analysis after seeing the paper. At a stricter three-point CAT threshold the counts were 6/25 and 1/26. We would like to clarify the baseline lung measurements. The workbook lacks smoking histories. Our baseline models did not reliably improve walking forecasts by allowing treatment effects to vary across people.
+We previously [reported the same counts at 30 metres](https://github.com/difflabai/copd-perturb-gan/pull/56) for these participants. We chose the 25-metre analysis after seeing the paper. At a stricter three-point CAT threshold the counts were 6/25 and 1/26. Requiring three points of improvement on Dyspnoea-12 alongside the original walking and CAT thresholds gave 11/25 versus 2/26. Requiring six points gave 1/25 versus 0/26.
+
+We would like to clarify the baseline lung measurements. The workbook lacks smoking histories. Our baseline models did not reliably improve walking forecasts by allowing treatment effects to vary across people.
 
 Is there an independent, time-matched comparison with both outcomes, measured adherence, adverse events and follow-up after supervised training ends? We would particularly value a replication in people with documented smoking-related COPD, including current and former smokers.
 

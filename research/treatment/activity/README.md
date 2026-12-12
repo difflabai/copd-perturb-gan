@@ -27,6 +27,20 @@ The authors describe a diagnostic FEV1/FVC below 70% after bronchodilation. Elev
 
 The workbook lacks age, smoking, cessation, adherence, exposure to other therapies over time and a systematic account of adverse events. It cannot settle effects specifically after smoking-related injury. We would ask for an equal-time comparator, an assessment after training ends, and measurement of exacerbations, falls and treatment burden before drawing a conclusion about lasting benefit. These measurements show neither structural repair nor a change in future decline.
 
+## Did the same people also feel less breathless?
+
+**Eleven people in the longer program met all three targets, compared with two controls.** This uses a three-point improvement on Dyspnoea-12 in addition to 30 m and two CAT points. The 17 people who met the walking and CAT targets overlapped only partly with the 17 who reported this much relief. Switching from 30 to 25 m left the same people in the joint group.
+
+![Eleven of 25 versus two of 26 reached all three targets. At six points of relief only one person did.](breath.png)
+
+The difference was +36.3 percentage points (95% interval +12.4 to +56.0). With every missing outcome assigned against the longer program it was 11/29 versus 5/29 (+20.7 points, conditional interval −2.4 to +41.2). For participants with baseline FEV1/FVC below 70% we observed 9/19 versus 2/21. These are checks on the same comparison.
+
+**The amount of relief matters.** Three points approximates an estimate in [mixed cardiorespiratory outpatients](https://pubmed.ncbi.nlm.nih.gov/32512047/). At the six points suggested by [a COPD rehabilitation study](https://pubmed.ncbi.nlm.nih.gov/33277761/), only 1/25 versus 0/26 met all three targets. Just one participant had fewer than six Dyspnoea-12 points to lose. Neither threshold is validated for identifying responders to this program.
+
+Ten people in each arm improved by at least one grade on the mMRC breathlessness scale. Requiring this alongside walking, CAT and three Dyspnoea-12 points gave 5/25 versus 1/26 (+16.2 points, interval −2.6 to +35.5). More people improving on several measures does not show an added effect on activity limitation itself. In an equal-time trial, measure time spent active outside the sessions and record how much extra training people can sustain.
+
+[Exploratory plan](BREATHE.md) at `fa62d97` · [All concurrent counts, missing outcomes and baseline room to improve](concurrent.csv)
+
 ## What else did the randomized comparisons show?
 
 In [a second trial](https://doi.org/10.1371/journal.pone.0257595), men with moderate to very severe COPD received eight weeks of endurance training with or without additional inspiratory muscle training. Among 16 versus 16 completing the program, the adjusted advantage was +12.6 m (+0.3 to +24.8). Fifteen versus eleven walked at least 25 m farther. That response difference was uncertain and no CAT comparison was available. Measures of balance and inspiratory strength favored the additional training. Actual falls were not measured in these data. Of 35 randomized, two left because of exacerbations and one for personal reasons. Smoking and cessation are unavailable in the released rows.
@@ -70,9 +84,10 @@ python -B audit.py "$R"
 python -B estimates.py "$R"
 python -B learn.py "$R"
 python -B joint.py "$R"
+python -B breathe.py "$R"
 python -B step_audit.py "$R"
 python -B figure.py
-python -B -m unittest test_activity
+python -B -m unittest test_activity test_breathe
 ```
 
 Pass `--write` to regenerate individual tables or the plot. The figure extractor uses the embedded JPEG from Poppler. No participant-level data or identifiers are committed. The statistical tests here do not validate the safety of any exercise program.
