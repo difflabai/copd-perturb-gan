@@ -2,7 +2,7 @@
 
 **Treatment decision · 12 December 2026**
 
-[Compare ACY-1083 with compound 21](research/treatment/hdac6/share.md) on barrier function and particle transport in COPD donor cells. Check the [quercetin brushing result](research/treatment/basal/brushing/share.md) against the original measurements. The [FEV1 analysis](research/treatment/decline/FOLLOWUP.md) needs a second cohort. None shows restored lung function in people. [Decisions and evidence](research/treatment/README.md) · [Earlier PRs](research/treatment/previous.csv)
+[Compare ACY-1083 with compound 21](research/treatment/hdac6/share.md) on airway function. Check [quercetin in bronchial brushings](research/treatment/basal/brushing/share.md) against raw measurements. In [GLUCOLD](research/treatment/decline/glucold/README.md), using baseline clinical features to predict who benefited from fluticasone increased error. We found no evidence of lung repair. [Decisions and evidence](research/treatment/README.md) · [Earlier PRs](research/treatment/previous.csv)
 
 ## Research approach
 
