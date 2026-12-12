@@ -21,6 +21,8 @@ Among 14 small molecules, the generated RNA ranking chose budesonide (unknown), 
 
 ## How to read the trial data
 
+[Across all 50 trials](FIELDS.md) we screened for arm descriptions that swap across outcomes and for probability fields that need manual interpretation. The efficacy verdicts were unchanged.
+
 The [study populations](populations.csv) include current and former smokers. Four protocols left smoking eligibility unclear and one allowed never smokers. Our basal disease contrast also mixes exposure and diagnosis. The comparison cannot isolate irreversible injury from smoking. For UK432097 we used the highest-dose 95% credible interval, which crossed zero. The [sponsor synopsis](https://www.clinicaltrialsregister.eu/ctr-search/trial/2006-002578-23/results) confirms that the apparent P of 0.0009 is a posterior probability of beating placebo by over 75 mL. We ignored it as a P value. The [transfer sensitivity analysis](../transfer/decision.csv) also treats the comparison as unknown. For [budesonide](https://pubmed.ncbi.nlm.nih.gov/22459771/), the available article summary describes percent predicted FEV1 and the registry lists litres without a usable test. We left it unresolved.
 
 ## What was fixed and what was added later?
