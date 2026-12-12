@@ -1,14 +1,17 @@
 """Apply the same condition-aware ALZ engine and compare complete held-out donors."""
 
 import argparse
+import sys
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
-from diagnose import centers, empirical, measure, mix, norm
-from v17 import SEEDS, STEPS, configuration, fit, replay
 
 from cohort import HERE, spaces, untreated
+
+sys.path.insert(0, str(HERE.parent / "current_v17"))
+from diagnose import centers, empirical, measure, mix, norm
+from v17 import SEEDS, STEPS, configuration, fit, replay
 
 
 def trained(space, seed, train=False):
