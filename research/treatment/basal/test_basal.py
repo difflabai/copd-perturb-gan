@@ -9,6 +9,7 @@ import pandas as pd
 from benchmark import NAMES
 from evaluate import (
     Q,
+    checked_probes,
     compare,
     learned,
     match_arrays,
@@ -84,6 +85,14 @@ class Checks(unittest.TestCase):
         self.assertEqual(result.signflip_count.tolist(), [2, 2])
         self.assertTrue((df["mean"] > 0).all())
         self.assertEqual(closer.donor_wins.tolist(), [8, 0])
+
+    def test_common_probes(self):
+        a, b = pd.Index(["one", "two"]), pd.Index(["extra", "two", "one"])
+        self.assertEqual(checked_probes(a, b, a), 1)
+        with self.assertRaises(ValueError):
+            checked_probes(a, b, b)
+        with self.assertRaises(ValueError):
+            checked_probes(a, b[:-1], a[:0])
 
     def test_fingerprint(self):
         a = pd.DataFrame(self.v.T, index=self.genes)

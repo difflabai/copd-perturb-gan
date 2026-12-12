@@ -8,7 +8,7 @@ import numpy as np
 import pandas as pd
 
 from benchmark import HERE, NAMES, alternatives, directions, export, unit
-from cohort import matrix, split, untreated
+from cohort import annotations, matrix, split, untreated
 from vehicle import EXPOSURE, EXPOSURE_HASH
 
 Q = "quercetin"
@@ -62,13 +62,24 @@ def match_arrays(first, second):
     }
 
 
+def checked_probes(earlier, later, assigned):
+    """The larger series also reports rows without a unique symbol assignment."""
+    if not earlier.is_unique or not later.is_unique or not assigned.is_unique:
+        raise ValueError("Duplicate probe identifiers")
+    if len(earlier.difference(later)) or len(assigned.difference(earlier)):
+        raise ValueError("Every original probe and every assigned probe must be shared")
+    return len(later.difference(earlier))
+
+
 def experiment(folder):
     ids, x, probe = untreated(folder)
     mapping, y, test = matrix(folder, EXPOSURE, EXPOSURE_HASH)
     order = list(ids.index[8:])
     t = [name + "-Q" for name in order]
     assert len(order) == 8 and sorted(order + t) == sorted(mapping.index)
-    assert set(x.index) == set(y.index) and set(probe.index) == set(test.index)
+    assert set(x.index) == set(y.index)
+    extra = checked_probes(probe.index, test.index, annotations(folder).index)
+    assert (len(probe), len(test), len(x), extra) == (48226, 53617, 23623, 5391)
     old = x.iloc[:, :8]
     cases = x.loc[:, order]
     v = y.loc[x.index, order]
@@ -78,7 +89,8 @@ def experiment(folder):
     shared = hashes.same.to_numpy()
     assert np.array_equal(shared, hashes.earlier.eq(hashes.later).values)
     assert len(set(hashes.earlier) & set(hashes.later)) == int(shared.sum())
-    info = match_arrays(probe[order], test[order])
+    info = match_arrays(probe[order], test.loc[probe.index, order])
+    info["extra_unassigned_probes"] = extra
     info.update(
         {
             "same_accessions": len(set(ids) & set(mapping)),
