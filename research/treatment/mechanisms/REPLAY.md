@@ -43,7 +43,9 @@ python -B same_drug.py --write
 python -B same_drug.py
 python -B preferences.py --write
 python -B preferences.py
-python -B controllers.py --train --write
+python -B controllers.py --project copd osteo --train --write
+python -B controllers.py --project alz --seed 251 --train --write
+MKL_CBWR=COMPATIBLE python -B controllers.py --project alz --seed 22 --train --write
 python -B controllers.py
 python -B variation.py --train --write
 python -B variation.py
@@ -53,7 +55,7 @@ python -B choose_policy.py --write
 python -B choose_policy.py
 ```
 
-In an existing checkout replay from the stored proposals by omitting both `--train --write` lines. The two preference steps build local arrays, including an external candidate pool with **no outcome field**. Check all changes to committed files before further work. To regenerate the generator training stream and verify against the archived samples, include the two `--train` commands without `--write`. Use one CPU thread for each process. The policy and comparison routines use the same stage definitions and seeds. The large-pool controller changes the number of particles and recipe settings only in the secondary study.
+In an existing checkout replay from the stored proposals by omitting all `--train --write` lines. The two preference steps build local arrays, including an external candidate pool with **no outcome field**. Check all changes to committed files before further work. To regenerate the generator training stream and verify against the archived samples, include the `--train` commands without `--write`. Use one CPU thread for each process. The policy and comparison routines use the same stage definitions and seeds. The large-pool controller changes the number of particles and recipe settings only in the secondary study.
 
 For each seed the `search/` directory records the draw coordinates, every development score and selected list, weight dispersion, selected rules and per-slot contributions. The development winner is chosen only from methods named in the protocol. A fixed linked controller must restore the exact original list. The external search and family rounds register separate lists because they answer different questions on the same responses. For each matched pair, the prediction digest is made from the full 978-gene difference in compound order, before the target matrix is read.
 
@@ -78,3 +80,5 @@ For a fresh run add `--write` on the first call to each of the three scoring scr
 Only after freezing the search weights, in the same environment, retain the [earlier states](../cell_state/REPLAY.md) from each checkout. All selection inputs are either the original prompts and chemical data, earlier forecasts, the one measured six-margin comparator, or the RNA training set. Run `python -B xfer_assay.py` here. This reconstructs the joint chemical graph and only the response layers from the training partition. It verifies both CellGemma blanks and both prefix and final stored vectors via the original hashes. Distinct choices always cost one slot. The earlier bone forecasts were used to flag low ALP, so the ordering is reversed for the new high-ALP question, breaking ties by parent. The fixed chemical predictors ignore airway concentration. After checking paired values to 1e−12, use identical scores at both anchors. Use `--project copd`, `osteo` or `alz` for a single panel.
 
 For an initial registration add `--write` and commit all lists and their sources before scoring. Run `python -B phenotype.py` to replay the separate historical scoring stage. A new score file requires an initial `--write` run. The exact uniform distribution chooses five distinct parents without replacement, then gives every anchor of the chosen parent equal probability. Counts use only confirmed responses. For upper bounds an indeterminate slot counts as a possible success. The leave-one-family calculation gives zero credit to that family's slots without replacements. The developmental winner is an alias of another comparator and has no extra vote. We count both additional generator settings among challengers as a conservative check. All these exercises reuse historical studies and overlap in molecules. No pooled success rate has a patient-level interpretation.
+
+For the original seed 22 failure on the neural training examples, see [the numerical check](GENERATOR.md#numerical-exception-during-the-neural-search). To reproduce the diagnostic on the original math backend run `env -u MKL_CBWR python -B diagnose.py`. The script checks stored measurements on this system. Other backends may not exhibit the same failure.
