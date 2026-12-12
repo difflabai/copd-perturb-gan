@@ -17,6 +17,8 @@ Among the [original 20 selections per rule](fixed_lists.csv), 0 of the first Par
 
 ### ALDH2 and disulfiram
 
+[What happened in a second lung cohort and in participants with later spirometry](cells/README.md)
+
 RARB, MAPKAPK5, TGFB2 and ALDH2 survived both times. Only MAPKAPK5 and ALDH2 survived at 0.8. KCND3 and ERBB3 fell out. ALDH2 was outside the first 20 separate ParticleGAN predictions.
 
 The ALDH2 records [GCST90399697](https://www.ebi.ac.uk/gwas/studies/GCST90399697) and [GCST90399693](https://www.ebi.ac.uk/gwas/studies/GCST90399693) are analyses from the [same biobank initiative](https://pmc.ncbi.nlm.nih.gov/articles/PMC9903716/). One is a male analysis across ancestries and the other concerns East Asian ancestry. Do not sum participants. These labels do not isolate injury persisting after smoking cessation.

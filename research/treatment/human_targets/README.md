@@ -2,6 +2,8 @@
 
 **The stricter check leaves one drug link and no repurposing lead.** The [two-release check](VINTAGES.md) retained four genes. Only ALDH2 had an approval flag without an exact COPD clinical record. The genetics and expression data offer no clear reason to inhibit it with disulfiram.
 
+[Follow-up in 134 people](cells/README.md) found a small ALDH2 difference in former smokers. The four-gene ParticleGAN score tracked faster loss in training and failed to improve prediction in held COPD participants.
+
 **Drop vernakalant and patritumab deruxtecan from this search.** The [phenotype audit](MAPPING.md) traced the only qualifying KCND3 result to a cardiac arrhythmia study. In the 776-target model universe that source alone accounted for 8 of 24 targets above the cutoff. In the full December data it accounted for 57 of 213. [Reproducible report for curators](share.md)
 
 ## What changes for the airway work?
