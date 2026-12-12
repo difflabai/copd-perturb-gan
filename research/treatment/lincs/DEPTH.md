@@ -1,0 +1,7 @@
+# Gene coverage before reading the expression values
+
+12 December 2026, after the [original plan](PROTOCOL.md). The 978 directly profiled landmark symbols intersect just **30** of 346 COPD symbols, **35** of 318 bone symbols and **4** of 280 Alzheimer’s symbols in the fitted conditional directions. All 978 names are present. Adding inferred genes gives 287, 281 and 92 overlaps, respectively. Counts use unique names, including the union of selected genes over folds. These are ceilings before taking nonzero weights. The symbol check uses the index of the public matrix and stored directions only. We have not run the new rankings.
+
+Keep exactly the planned landmark test. A sensitivity marked **expanded** uses all matching symbols for the three projections only. Use identical signature IDs and the same normalization on each full vector before averaging. Keep the RNA similarity kernel on the 978 landmarks. This isolates dependence on estimated genes for the direction. Keep the primary rankings and promotion decision fixed. Compare zero-weight or unmatched directions against the mixture itself. A gain from expanded symbols alone would require independent expression measurement in a relevant cell type.
+
+Registration preceded corrected duplicate counting. The two tofacitinib forms in the bone training study share a parent. As in the original comparison, train on one mean for that parent and hold out its entire family.
