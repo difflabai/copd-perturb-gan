@@ -2250,6 +2250,277 @@
       }
     },
     {
+      "id": "2026-12-12-placebo",
+      "status": "Awaiting outcomes",
+      "title": "COPD · placebo comparisons by mapped target",
+      "endpoint": "Favorable active versus placebo contrast on a specified primary measure with nominal two-sided P below 0.05 or a 95% interval excluding no effect.",
+      "design": "Retrospective. ClinicalTrials.gov protocol snapshot processed 11 December 2026. One study per parent. A pass on one measure does not establish an overall benefit or tolerable safety.",
+      "source": "research/treatment/trial_effects/PROTOCOL.md",
+      "results": [
+        {
+          "method": "Separate ParticleGAN",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL2109607",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Joint ParticleGAN",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL3707229",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL4594385",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL2109607",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL193240",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Measured change",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL2109607",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Empirical reconstruction",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL2109607",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Reference abundance",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL2108675",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL4594594",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Number of drugs",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Other indications",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1095777",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Study enrollment",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1194325",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL193240",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL2108675",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL2108429",
+              "hit": null
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-12-placebo/round.json": "b9062aa7421f0dc39b1ff4d9d93c385049e0d33f1e9b8c377b603ca282f972c0",
+        "research/rounds/2026-12-12-placebo/picks.json": "9d0b48bf7df83158825dcf2814760afe842213bff0ba090268ff6312a0856fdc",
+        "research/treatment/trial_effects/PROTOCOL.md": "114256bde3337ccdeca97cce96ec76fb9f1d854053b9394bf0d182ce42d26f06"
+      }
+    },
+    {
       "id": "2026-12-12-risk-genes",
       "status": "Scored",
       "title": "COPD · retrieval of human genetic support",
