@@ -156,18 +156,21 @@ def matrix(root, include=False, write=False):
                     keep_default_na=False,
                     float_precision="round_trip",
                 )
-            if b not in indices:
+            catalogue = 2 if r.id == "GSM3264359" else b
+            if catalogue not in indices:
                 ids = t.target_id.copy()
                 roots = ids.str.split(".", regex=False).str[0]
                 if not ids.is_unique or not roots.is_unique:
                     raise ValueError("Repeated transcripts")
                 group = roots.map(translate)
                 good = group.notna().values
-                lut, names[b] = pd.factorize(group[good], sort=True)
-                if (len(ids), int(good.sum()), len(names[b])) != coverage[b]:
+                lut, names[catalogue] = pd.factorize(group[good], sort=True)
+                if (len(ids), int(good.sum()), len(names[catalogue])) != coverage[
+                    catalogue
+                ]:
                     raise ValueError("Unexpected transcript catalogue")
-                indices[b] = ids, good, lut
-            reference, good, lut = indices[b]
+                indices[catalogue] = ids, good, lut
+            reference, good, lut = indices[catalogue]
             if (
                 not t.target_id.equals(reference)
                 or not np.isfinite(t.tpm).all()
@@ -175,17 +178,23 @@ def matrix(root, include=False, write=False):
                 or not 990000 < t.tpm.sum() < 1010000
             ):
                 raise ValueError("Bad abundance " + r.file)
-            records[b][(b, r.arm, r.donor)] = np.bincount(
-                lut, weights=t.tpm.values[good], minlength=len(names[b])
+            records[catalogue][(b, r.arm, r.donor)] = np.bincount(
+                lut, weights=t.tpm.values[good], minlength=len(names[catalogue])
             )
-    batches = {}
-    for b, cols in names.items():
-        z = pd.DataFrame(records[b], index=cols).T
+    axes = {}
+    for cat, cols in names.items():
+        z = pd.DataFrame(records[cat], index=cols).T
         z.index.names = ["batch", "arm", "donor"]
-        if len(z) != (24 if include else 16):
+        if len(z) != ({1: 23, 2: 25}[cat] if include else 16):
             raise ValueError("Opening rule")
-        print("batch", b, z.shape, "mapped TPM", z.sum(1).min(), z.sum(1).max())
-        batches[b] = z
+        print("catalogue", cat, z.shape, "mapped TPM", z.sum(1).min(), z.sum(1).max())
+        axes[cat] = z
+    batches = {2: axes[2].loc[axes[2].index.get_level_values("batch") == 2]}
+    if include:
+        special = axes[2].loc[axes[2].index.get_level_values("batch") == 1]
+        if special.index.tolist() != [(1, "Geldanamycin", 5)]:
+            raise ValueError("Changed catalogue exception")
+        batches[1] = pd.concat([axes[1], special], join="inner", verify_integrity=True)
     x = np.log2(batches[2] + 1)
     reference, good, _ = indices[2]
     delta = arm(x, 2, "IL13") - arm(x, 2, "Vehicle")
