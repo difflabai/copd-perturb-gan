@@ -10,7 +10,7 @@ We reanalyzed [a randomized comparison in older adults with stable COPD](https:/
 
 At three months, 17 of 25 people in the extra training group walked at least 25 metres farther in six minutes and lowered their COPD Assessment Test score by at least two points. Four of 26 controls did both. Counting all seven dropouts against the extra training group still gives 17 of 29 versus 7 of 29. The adjusted average differences were smaller than the individual thresholds, 19.5 metres and 1.0 point.
 
-We set the combined outcome before reading the participant values, after seeing the paper. The published baseline lung measurements need clarification, and the data lack smoking histories. Baseline models did not reliably improve prediction of who would benefit from the extra time.
+This is an exploratory analysis of the same trial we [previously analyzed for walking](https://github.com/difflabai/copd-perturb-gan/pull/19). We set the combined outcome after seeing the paper. We would like to clarify the baseline lung measurements. The workbook lacks smoking histories. Our baseline models did not reliably improve prediction of walking distance by allowing treatment effects to vary across participants.
 
 Is there an independent, time-matched comparison with both outcomes, measured adherence, adverse events and follow-up after supervised training ends? We would particularly value a replication in people with documented smoking-related COPD, including current and former smokers.
 
