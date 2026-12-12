@@ -12,6 +12,7 @@ import torch
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE / "current_v17"))
 from independent import replay as replay_separate
+from refit import replay_control
 from v17 import SEEDS, SPEC_HASH, VERSION, configuration, replay
 
 RELEASE = "0.18.0"
@@ -86,10 +87,16 @@ def verify(root, project):
     legacy = sorted((root / "weights").glob("*.npz"))
     assert len(legacy) == (6 if project == "lung" else 0)
     for path in legacy:
-        with np.load(path, allow_pickle=False) as f:
-            assert f["formulation_sha256"].item() == SPEC_HASH
+        fold, seed = path.stem.split("-primary-")
+        with (
+            np.load(
+                root / "current_v17" / "fit" / f"{fold}-{seed}.npz", allow_pickle=False
+            ) as native,
+            np.load(path, allow_pickle=False) as f,
+        ):
+            replay_control(f, int(seed), native["training_sha256"].item())
     if legacy:
-        print(len(legacy), "historical fits excluded from current release count")
+        print(len(legacy), "rebuilt no-label comparators on", VERSION)
 
 
 if __name__ == "__main__":

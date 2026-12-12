@@ -6,13 +6,14 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 import torch
+
 from diagnose import centers, empirical, report
 from inputs import spaces
+from refit import replay_control
 from v17 import (
     DIM,
     HERE,
     SEEDS,
-    SPEC_HASH,
     STEPS,
     Conditional,
     configuration,
@@ -33,25 +34,15 @@ def observed(space, ids):
     )
 
 
-def particles(state, legacy):
+def particles(state, legacy, seed, signature):
     if legacy:
-        assert state["formulation_sha256"].item() == SPEC_HASH
-        net = Conditional(16, DIM)
-        net.net.load_state_dict(
-            {
-                k: torch.from_numpy(state["generator.net." + k])
-                for k in net.net.state_dict()
-            }
-        )
-        z = state["prior.base.z"]
-    else:
-        replay(state)
-        net = Conditional(16, DIM)
-        net.net.load_state_dict(
-            {k: torch.from_numpy(state["net." + k]) for k in net.net.state_dict()}
-        )
-        z = state["centers"]
-    return net.eval(), torch.from_numpy(z)
+        return replay_control(state, seed, signature)
+    replay(state)
+    net = Conditional(16, DIM)
+    net.net.load_state_dict(
+        {k: torch.from_numpy(state["net." + k]) for k in net.net.state_dict()}
+    )
+    return net.eval(), torch.from_numpy(state["centers"])
 
 
 def size(x):
@@ -76,7 +67,7 @@ def sensitivity(folder, historical=False):
             with np.load(path) as saved:
                 if not historical:
                     assert saved["training_sha256"].item() == space.signature()
-                model, z = particles(saved, historical)
+                model, z = particles(saved, historical, seed, space.signature())
                 support = paired(model, z).astype(float)
                 if not historical:
                     np.testing.assert_allclose(support, saved[f"support_{STEPS[-1]}"])

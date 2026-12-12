@@ -32,4 +32,13 @@ python -B diagnose.py /path/to/data/processed
 python -B separation.py /path/to/data/processed
 ```
 
-To refit, run `python -B v17.py /path/to/data/processed` in a clean copy with the [fit directory](fit/) moved aside, then repeat the checks. The original [weights](../weights/) stay separate. The [training input check](inputs.py) compares the source hash for each fold and seed. The [training code](v17.py) retains the ALZ formulation, feeds one group per update, and routes the label to the critic and the penalty. This does not turn the released scalar trainer into a disease-specific loss. The [gene directions](directions.csv) average within model over common latent particles, then normalize the projected contrast separately for each model. The airway analysis averages the six resulting directions.
+To refit, run `python -B v17.py /path/to/data/processed` in a clean copy with the [fit directory](fit/) moved aside, then repeat the checks. The comparison [weights](../weights/) stay separate. The [training input check](inputs.py) compares the source hash for each fold and seed. The [training code](v17.py) retains the ALZ formulation, feeds one group per update, and routes the label to the critic and the penalty. This does not turn the released scalar trainer into a disease-specific loss. The [gene directions](directions.csv) average within model over common latent particles, then normalize the projected contrast separately for each model. The airway analysis averages the six resulting directions.
+
+We also rebuilt the [six no-label controls](../weights/) from the source training matrices under **ParticleGAN 0.18.0**. The [independent refit](refit.py) bypasses the saved weights while it trains. After training it checks every generator parameter, particle center, training hash, donor ID and original formulation digest against the [older 0.16.2 comparison](https://github.com/difflabai/copd-perturb-gan/tree/895ff4ac83d053ccffdc77631636ea4b33a08daf/research/treatment/weights). All six matched exactly. The missing penalty label is intentional for this check. The generator receives the group. The comparison tells us the software upgrade alone leaves this result unchanged.
+
+To check the archived controls from scratch, run the following in this directory. The historical comparison requires that Git commit locally. Omit the flag to verify the new fits alone. To stage new fits outside the checkout add `--output /path/to/new-directory`.
+
+```sh
+python -B refit.py /path/to/data/processed --compare-original
+python -B -m unittest test_control
+```

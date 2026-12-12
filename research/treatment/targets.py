@@ -37,6 +37,13 @@ def generator_direction():
                         saved["formulation_sha256"].item()
                         == hashlib.sha256(raw).hexdigest()
                     )
+                    if (
+                        saved["release"].item() != version("particlegan")
+                        or saved["native"].item()
+                        or saved["seed"].item() != seed
+                        or saved["steps"][-1] != spec["updates"]
+                    ):
+                        raise ValueError("Wrong ParticleGAN control or step")
                     np.testing.assert_array_equal(saved["training"], p["training"])
                     prior.base.load_state_dict(
                         {"z": torch.from_numpy(saved["prior.base.z"])}
@@ -49,10 +56,17 @@ def generator_direction():
                     )
                     # Integrate over all 64 learned centers, using the same z for both groups.
                     z = prior.base.z
-                    control, case = [
-                        net(torch.cat([z, c.expand(len(z), -1)], dim=1)).mean(0)
+                    support = [
+                        net(torch.cat([z, c.expand(len(z), -1)], dim=1))
                         for c in torch.eye(2)
                     ]
+                    np.testing.assert_allclose(
+                        torch.stack(support).numpy(),
+                        saved["support_3000"],
+                        rtol=1e-6,
+                        atol=1e-6,
+                    )
+                    control, case = [y.mean(0) for y in support]
                     # Dual of the training transform, for scoring an RNA change.
                     weights = p["axes"].T @ ((case - control).numpy() / p["sd"])
                     directions[key] = pd.Series(

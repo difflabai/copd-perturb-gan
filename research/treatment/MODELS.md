@@ -18,4 +18,10 @@ Run this check from the COPD treatment directory in the [pinned environment](req
 python -B verify_models.py "$LUNG" "$BONE" "$NEURON"
 ```
 
-[The script](verify_models.py) checks the installed release, dependency pins, recipe digest, source agreement, training digests between fits, checkpoint structure and numerical replay. It uses no individual records. Rebuilding each split from the original donors is a separate check in each linked analysis. The six [earlier COPD generator archives](EVIDENCE.md#inputs) retain their original 0.16.2 training history. We used them for legacy comparisons only. They are excluded from the table. [Google CellGemma](generate.py) is a separate frozen model.
+[The script](verify_models.py) checks the installed release, dependency pins, recipe digest, source agreement, training digests between fits, checkpoint structure and numerical replay. It uses no individual records. Rebuilding each split from the original donors is a separate check in each linked analysis. We also [refit six COPD controls](current_v17/refit.py) on 0.18.0 with the original omitted penalty label. All six matched the archived generator parameters and particle centers exactly. These six controls are additional to the table. [Google CellGemma](generate.py) supplies a separate, frozen comparator.
+
+To check the package itself, obtain the [published wheel](https://pypi.org/project/particlegan/0.18.0/#files) and run [the wheel audit](verify_wheel.py) with the interpreter used for the analysis. It checks the SHA-256, the import path and every installed Python file. All **269 files** matched in each treatment environment.
+
+```sh
+python -B verify_wheel.py /path/to/particlegan-0.18.0-py3-none-any.whl
+```

@@ -7,7 +7,7 @@ import numpy as np
 import pandas as pd
 from scipy import sparse
 
-from v17 import Space
+from v17 import VERSION, Space
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
@@ -27,7 +27,7 @@ def basis(fold):
     return np.load(ROOT / f"models/at2/fold{fold}-projection.npz")
 
 
-def spaces(folder):
+def spaces(folder, *, check_control=True):
     normalized, genes, cells = expression(folder)
     donors = cells.donor_id.to_numpy(dtype=str)
     meta = pd.read_csv(ROOT / "results/cohort.csv").query("included").set_index("donor")
@@ -65,11 +65,19 @@ def spaces(folder):
             h = hashlib.sha256()
             for arr in [space.coord[idx], labels[idx], donors[idx]]:
                 h.update(np.ascontiguousarray(arr).tobytes())
-            for seed in (22, 251):
-                with np.load(
-                    HERE.parent / "weights" / f"fold{fold}-primary-{seed}.npz"
-                ) as archived:
-                    assert archived["training_sha256"].item() == h.hexdigest()
+            if check_control:
+                for seed in (22, 251):
+                    with np.load(
+                        HERE.parent / "weights" / f"fold{fold}-primary-{seed}.npz",
+                        allow_pickle=False,
+                    ) as rebuilt:
+                        assert rebuilt["training_sha256"].item() == h.hexdigest()
+                        assert rebuilt["space_sha256"].item() == space.signature()
+                        assert (
+                            rebuilt["release"].item() == VERSION
+                            and not rebuilt["native"].item()
+                            and rebuilt["seed"].item() == seed
+                        )
             yield space
     assert sorted(tested) == sorted(set(donors))
 
