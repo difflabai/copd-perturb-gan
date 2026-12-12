@@ -1,0 +1,31 @@
+# Can Unified v17 recover the lung contrast?
+
+**No reliable recovery.** Correcting the label passed to the penalty did not make the conditional generator a useful stand-alone disease reference. Retain its prespecified [airway test](../airway/PROTOCOL.md) as a separate comparison against measured growth. Do not prioritize an exposure because it points against this generator.
+
+## What the held-out donors showed
+
+We refit all six primary models on ParticleGAN 0.18.0 with the [ALZ Unified v17 configuration](../formulation.json), including the two original seeds and 3,000 updates. The original training hashes matched. The training contrast had mean length 1.457 in the eight standardized coordinates. The new models gave 0.033. Each of the six retained only 1.2% to 4.0% of its training contrast. Repeating with jittered particles gave 1.1% to 3.6%. The archived models retained 1.1% to 4.8%. Normalizing these small differences to length one can produce a complete ranking from a weak signal. Cosines between the two seeds in the three new fits were 0.38, −0.02 and 0.22. [Before normalization](separation.csv) · [Archived](archived_separation.csv) · [Between seeds](agreement.csv)
+
+| Reference | Held-out energy score | External energy score | Cosine with held-out difference | Cosine with external difference |
+| --- | ---: | ---: | ---: | ---: |
+| Pool the two groups with equal weights | 1.616 | 2.406 | Undefined | Undefined |
+| Use measured training cells by diagnosis | 1.627 | 2.536 | 0.467 | −0.254 |
+| Unified v17, 750 updates | 1.682 | 2.573 | 0.120 | −0.044 |
+| Unified v17, 1,500 updates | 1.712 | 2.611 | 0.142 | −0.002 |
+| Unified v17, 3,000 updates | 1.682 | 2.606 | 0.086 | −0.224 |
+
+Energy score averages distance to an observation minus half the expected distance between two independent draws from the same prediction. Lower is better. Weight diagnosis groups equally, donors equally within diagnosis and cells equally within donor. Average folds equally and, for v17, average both seeds. A direction with a cosine near zero tells us little about the direction of a measured difference. The empirical direction transferred poorly too.
+
+The three held-out folds reuse 12 people in GSE173896, eight with COPD and four smoking controls, as training or test donors according to the split. The four independent smoking-exposed people in GSE171541, two per group, are evaluated with each projection. Repeated evaluations yield no extra people. The small cohorts and possible effects of sampling and disease severity limit interpretation. This is a diagnostic on previously examined cohorts. [Coverage](coverage.csv) · [Learning curves](learning.csv) · [All fold results](diagnostics.csv) · [Design](PROTOCOL.md)
+
+## Replay
+
+Use the [pinned environment](../requirements.txt) with the [project's processed AT2 files](../../../protocols/pilot.md). From this directory, the saved fits suffice to verify every table. The tests observe the label inside the penalty during training, check paired inference and verify donor weighting on unbalanced synthetic data.
+
+```sh
+python -B -m unittest test_condition
+python -B diagnose.py /path/to/data/processed
+python -B separation.py /path/to/data/processed
+```
+
+To refit, run `python -B v17.py /path/to/data/processed` in a clean copy with the [fit directory](fit/) moved aside, then repeat the checks. The original [weights](../weights/) stay separate. The [training input check](inputs.py) compares the source hash for each fold and seed. The [training code](v17.py) retains the ALZ formulation, feeds one group per update, and routes the label to the critic and the penalty. This does not turn the released scalar trainer into a disease-specific loss. The [gene directions](directions.csv) average within model over common latent particles, then normalize the projected contrast separately for each model. The airway analysis averages the six resulting directions.

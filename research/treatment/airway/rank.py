@@ -8,7 +8,6 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 import torch
-
 from screen import BLOCKS, DOSES, batches, registry
 
 HERE = Path(__file__).resolve().parent
@@ -18,8 +17,9 @@ from score import decode, decoder, unit
 from targets import references
 
 K = 5
-RULES = ("prior_growth", "ridge", "measured", "v17")
-METHODS = RULES[-2:]
+PRIMARY = ("prior_growth", "ridge", "measured", "v17")
+RULES = (*PRIMARY, "v17_current")
+METHODS = RULES[2:]
 KNOWN = {
     "TYRPHOSTIN AG 1295",
     "Triacetylresveratrol",
@@ -27,7 +27,17 @@ KNOWN = {
     "Indirubin-3'-monooxime",
     "Y-27632",
 }
-REFS = ["primary", "adams", "v17"]
+REFS = ["primary", "adams", "v17", "v17_current"]
+
+
+def directions():
+    refs, _ = references()
+    fits = pd.read_csv(HERE.parent / "current_v17/directions.csv", index_col="gene")
+    keys = [f"fold{fold}-{seed}" for fold in range(3) for seed in (22, 251)]
+    np.testing.assert_allclose(np.linalg.norm(fits[keys], axis=0), 1.0)
+    refs["v17_current"] = fits[keys].mean(axis=1)
+    assert set(refs) == set(REFS)
+    return refs
 
 
 @torch.inference_mode()
@@ -35,8 +45,7 @@ def projections():
     torch.set_num_threads(1)
     sd = snapshot()
     net = decoder(sd)
-    refs, _ = references()
-    assert set(refs) == set(REFS)
+    refs = directions()
     expected = set()
     table = []
     weights = None
