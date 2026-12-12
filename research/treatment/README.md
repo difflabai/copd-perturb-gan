@@ -1,5 +1,11 @@
 # COPD treatment decisions
 
+**Separate prevention of attacks from everyday activity.** In [21 placebo comparisons](trial_effects/README.md), two of nine exacerbation outcomes and seven of twelve lung-function outcomes favored treatment. The clearest population-specific question concerns persistent exacerbations with elevated blood eosinophils despite maintenance therapy. [The linked networks](transfer/README.md) recovered three favorable comparisons in four choices. Fingerprints and pharmacology each found four.
+
+[Trial results and serious event counts](trial_effects/TRIALS.md) · [Populations and exposures](trial_effects/populations.csv) · [Model comparison](transfer/comparison.csv)
+
+## Earlier follow-up priorities
+
 **First, test whether the extra breathing practice itself helps people walk farther and feel better.** The strongest lead here comes from a randomized rehabilitation study. No drug or personal treatment rule from these models has demonstrated a patient benefit.
 
 [Clinical comparison](activity/README.md) · [Figure and replication request](activity/share.md) · [What to share across all three projects](SHARE.md)

@@ -58,7 +58,16 @@ Positive A549 RNA cosine against both human disease contrasts. Retrospective sen
 
 Favorable active versus placebo contrast on a specified primary measure with nominal two-sided P below 0.05 or a 95% interval excluding no effect. Retrospective. ClinicalTrials.gov protocol snapshot processed 11 December 2026. One study per parent. A pass on one measure does not establish an overall benefit or tolerable safety. [Source](research/treatment/trial_effects/ALVEOLAR.md) · [Registered lists](research/rounds/2026-12-12-alveolar-placebo/picks.json)
 
-Awaiting outcomes.
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Basal · Separate ParticleGAN | 2 / 5 | 0 |
+| Basal · Measured change | 2 / 5 | 0 |
+| Basal · Empirical reconstruction | 2 / 5 | 0 |
+| AT2 · Separate ParticleGAN | 1 / 5 | 1 |
+| AT2 · Joint ParticleGAN | 1 / 5 | 0 |
+| AT2 · Measured change | 1 / 5 | 0 |
+| AT2 · Empirical reconstruction | 1 / 5 | 1 |
+| Basal · Joint ParticleGAN | 1 / 5 | 0 |
 
 ### Airway growth choices using CellGemma representations
 
@@ -159,19 +168,65 @@ Luminescence Z above 1.96 at the selected exposure. Retrospective family-held pr
 
 Favorable active versus placebo contrast on a specified primary measure with nominal two-sided P below 0.05 or a 95% interval excluding no effect. Retrospective. ClinicalTrials.gov protocol snapshot processed 11 December 2026. One study per parent. A pass on one measure does not establish an overall benefit or tolerable safety. [Source](research/treatment/trial_effects/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-placebo/picks.json)
 
-Awaiting outcomes.
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Number of drugs | 4 / 5 | 1 |
+| Other indications | 4 / 5 | 1 |
+| Reference abundance | 3 / 5 | 1 |
+| Study enrollment | 3 / 5 | 0 |
+| Separate ParticleGAN | 2 / 5 | 0 |
+| Measured change | 2 / 5 | 0 |
+| Empirical reconstruction | 2 / 5 | 0 |
+| Joint ParticleGAN | 1 / 5 | 0 |
 
 ### COPD · placebo comparisons by small molecule
 
 Favorable active versus placebo contrast on a specified primary measure with nominal two-sided P below 0.05 or a 95% interval excluding no effect. Retrospective. ClinicalTrials.gov protocol snapshot processed 11 December 2026. One study per parent. A pass on one measure does not establish an overall benefit or tolerable safety. [Source](research/treatment/trial_effects/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-placebo-molecules/picks.json)
 
-Awaiting outcomes.
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Number of drugs | 3 / 4 | 1 |
+| Other indications | 3 / 4 | 1 |
+| Study enrollment | 3 / 4 | 0 |
+| Separate ParticleGAN with CellGemma | 3 / 4 | 1 |
+| Separate ParticleGAN | 2 / 4 | 0 |
+| Joint ParticleGAN | 2 / 4 | 0 |
+| Measured change | 2 / 4 | 0 |
+| Empirical reconstruction | 2 / 4 | 0 |
+| Reference abundance | 2 / 4 | 1 |
+| Measured state with CellGemma | 2 / 4 | 1 |
+| Joint ParticleGAN with CellGemma | 1 / 4 | 0 |
 
 ### COPD · transfer from two reference interventions
 
 Favorable primary contrast with placebo on a fixed endpoint with two-sided P below 0.05 or a 95% interval excluding no effect. Retrospective transfer using representations of compounds and disease states. Same trials as the small molecule comparison. No credit for approval, trial phase or target annotation. [Source](research/treatment/transfer/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-pretrained/picks.json)
 
-Awaiting outcomes.
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Morgan similarity | 4 / 4 | 0 |
+| Same target and action | 4 / 4 | 0 |
+| Shared mechanism target | 4 / 4 | 0 |
+| ParticleGAN with CellGemma, ChemBERTa and tau network | 3 / 4 | 0 |
+| Measured state with the same networks | 3 / 4 | 0 |
+| Joint ParticleGAN with the same networks | 3 / 4 | 0 |
+| Reference state with the same networks | 3 / 4 | 0 |
+| ChemBERTa and tau network | 3 / 4 | 0 |
+| Separate state with ChemBERTa only | 3 / 4 | 0 |
+| Separate state with tau network only | 3 / 4 | 0 |
+| ChemBERTa | 3 / 4 | 0 |
+| Tau and viability network | 3 / 4 | 0 |
+| Separate ParticleGAN with CellGemma | 3 / 4 | 1 |
+| Other indications | 3 / 4 | 1 |
+| Study enrollment | 3 / 4 | 0 |
+| Before cell profile with the same networks | 2 / 4 | 0 |
+| CellGemma on separate ParticleGAN | 2 / 4 | 1 |
+| CellGemma on joint ParticleGAN | 2 / 4 | 1 |
+| CellGemma on measured state | 2 / 4 | 1 |
+| CellGemma on reference state | 2 / 4 | 1 |
+| CellGemma before cell profile | 2 / 4 | 0 |
+| Measured state with CellGemma | 2 / 4 | 1 |
+| Separate ParticleGAN | 2 / 4 | 0 |
+| Measured change | 2 / 4 | 0 |
 
 ### COPD · retrieval of human genetic support
 
