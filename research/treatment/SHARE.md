@@ -33,7 +33,17 @@ For an ML research forum, attach [the figure](https://raw.githubusercontent.com/
 
 Use the first example for groups developing cell models. Use the second for groups predicting treatment response in people. Link the analysis and original data with each figure. Describe these results as our secondary analyses.
 
+## A screening result for a methods discussion
+
+Ask colleagues how they handle exposure selection and absent readouts. An equal-weight model combining chemical similarity and independent Cell Painting images missed all five chosen slots in each of three comparisons. Keep the denominators separate.
+
+* In [62 airway compounds](morphology/README.md) the list contained PP1 and indirubin-3′-monooxime. The model chose the wrong concentration for both. CellGemma with measured contrasts selected PP1 at 5 µM.
+* In [133 rat neuron and glia comparisons](https://github.com/difflabai/alz-perturb-gan/blob/be5af47/research/treatment/morphology/README.md), the weakest of six measured margins ranked subsequent joint confirmations best. The image-neighbor and chemical-kernel lists both included saxagliptin. Exposure and tolerability remain limiting.
+* In [50 external bone predictions](https://github.com/difflabai/osteoporosis-perturb-gan/blob/9ecd2ee/research/treatment/morphology/README.md), only two of 48 readable measurements showed a large loss of the formation marker. The authors highlighted both examples. The data are too sparse to recommend a model.
+
 ## Resolve discrepancies with the data owners first
+
+Start with the [bone study figure and draft](https://github.com/difflabai/osteoporosis-perturb-gan/blob/9ecd2ee/research/treatment/morphology/share.md). All five identifiable compounds missing an ALP bar had low MTS at least once. Among the 77 compounds with both measures, eight had above-control ALP despite low MTS. Seven remained below threshold after allowing for reading error. Ask how the bars were selected and whether raw counts and exposures are available. Low metabolic activity alone cannot establish why the readout changed.
 
 Ask the [PRI-002 study team](https://github.com/difflabai/alz-perturb-gan/blob/97686063052a03e3ae88e719b38893d964fdc589/research/treatment/pri002/clarification.md) to reconcile the reported exposure correlation with the source tables. In [our reconstruction of the small trial](https://github.com/difflabai/alz-perturb-gan/blob/97686063052a03e3ae88e719b38893d964fdc589/research/treatment/pri002/README.md), word learning and delayed recall pointed in different directions. This analysis followed the sponsor's report of a missed 48-week primary efficacy endpoint in the larger trial. It cannot count as a prediction.
 
