@@ -13,7 +13,8 @@ python -B clinical.py
 python -B provenance.py
 python -B resources.py --december
 python -B check_mapping.py
-python -B -m unittest test_targets
+python -B vintages.py
+python -B -m unittest test_targets test_vintages
 ```
 
 The normal commands verify the tables and frozen selections. Use `--write` only to regenerate a comparison in a separate checkout. The [independent SQL queries](MAPPING.md) use DuckDB 1.4.4. They do not need Python packages or any of the model results.
