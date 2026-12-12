@@ -24,6 +24,21 @@ The [companion clinical report](https://pmc.ncbi.nlm.nih.gov/articles/PMC1215125
 * For each other marker we permuted all 330 assignments of seven and four paired changes using the absolute arm difference. This assumes exchangeability among complete pairs. Selective follow-up can violate that assumption. Separately we displaced all endpoints independently by up to three pixels in 10,000 draws. For ELF3 the middle 95% of these readings gave raw P from 0.003 to 0.018. This describes reading error alone. It can change the multiplicity decision, strengthening the case for checking the original data.
 * Mixed airway brushings, basal cultures from people with end-stage disease and the clinical trial participants can differ in cell composition, cessation history, disease severity and exposure. The [clinical study](https://pmc.ncbi.nlm.nih.gov/articles/PMC12151252/) measured plasma after hydrolyzing conjugates. The [99.1% protein binding estimate](https://pubmed.ncbi.nlm.nih.gov/9530994/) came from five human plasma samples and a higher concentration range. The apparent numerical match between 1 µM in a dish and the reported six-month mean does not establish a comparable amount of active drug at the airway.
 
+## Did people feel or breathe better?
+
+There is no clear signal in either outcome. The [companion paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC12151252/) reports these same study arms at six months. We [specified this check](SYMPTOMS.md) after reading the group improvement counts. [Figure 3](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b308/12151252/449f294b5206/nihms-2084102-f0003.jpg) gives individual **relative percentage changes**. We show the difference in these percentages with positive values favoring quercetin. These are neither absolute CAT points nor liters. FEV1/FVC was described as unchanged and has no plotted panel. We had no explicit linkage between participants across panels.
+
+| Outcome | Improved on quercetin vs placebo | Mean advantage | Median advantage | Omit one person, range of mean advantages | Raw P for mean |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Fewer symptoms (CAT) | 7/9 vs 1/4 | +4.2 | +20.1 | −4.5 to +19.9 | 0.878 |
+| Higher FEV1 % predicted | 7/9 vs 2/4 | +3.0 | −2.2 | −1.6 to +5.5 | 0.498 |
+
+Both mean differences could reverse with one omission. Unadjusted two-sided Fisher P values for any improvement were 0.217 and 0.530. Counting the fifth placebo recipient either way would give 0.091–0.266 and 0.266–0.580 respectively. The symptom panel has [one blank placebo slot](slot.csv). We treated this as zero because the authors count four placebo participants. Removing the slot gave a +1.5 symptom advantage (P = 0.959). Even setting it to the worst marked value on the axis yielded P = 0.362. The patient groups are small and unbalanced in smoking status. No subgroup comparison is justified.
+
+We hid one observation per arm in turn. Separate arm means raised the equally weighted mean squared error over the pooled training mean from 1,580 to 1,863 for symptoms and 62.6 to 81.8 for lung function. Predicting zero change did best on both (1,422 and 54.4). We repeated the calculations for all 715 ways to allocate the 13 observed changes, assuming exchangeability among completers. The Holm P for each mean was 0.996. Neither arm label improved held-out predictions. The [table](symptoms.csv) includes 10,000 perturbations of the bar endpoints by up to two pixels, a check of reading precision only. [Bar locations and edge checks](readbars.csv)
+
+These data do not show whether the people with the largest ELF3 increases benefited. Aggregate confirmation of the paired marker measurement would still be useful before asking that question.
+
 ## Replay
 
 Download the PDF as `PMC10926630.1.pdf`. Use the [project environment](../../requirements.txt), Poppler pdfimages, Pillow 13.0.0 and Matplotlib 3.10.9 for the chart. The first command checks the PDF hash and samples the interior of all 143 proposed connectors against the original images. The weakest mean darkness on these center lines exceeds 0.93, where 1 is black. The final command generates our chart.
@@ -33,4 +48,7 @@ python -B brush.py /path/to/PMC10926630.1.pdf
 python -B robustness.py
 python -B -m unittest test_brush
 python -B elf3.py
+# Save the linked Figure 3 JPEG unchanged as CAT.jpg.
+python -B symptoms.py /path/to/CAT.jpg
+python -B -m unittest test_symptoms
 ```
