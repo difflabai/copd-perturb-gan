@@ -4,6 +4,8 @@
 
 **[A check across all possible donor pairings](functional/README.md)** supports asking for replication. At the highest tested level, normalized transport rose from 8.7% to 72.7% of unchallenged control. The two lower levels delivered 9.6% and 24.7% of the largest gain, well below predictions based on the cell-line tubulin EC50. [Figure](functional/transport.png) · [Reading limits](functional/effects.csv)
 
+The [CellGemma and ParticleGAN comparison](model/README.md) missed the largest step in transport. The measured cell contrast and simply ranking by increasing concentration both recovered the ordering. The predictions give no reliable way to choose a concentration for compound 21.
+
 ## What has actually been measured?
 
 In [primary cultures from people with COPD](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0266310), ACY-1083 at nominal 10 µM reduced permeability in four donors and protected bead transport under TNF challenge in three. The whole-smoke permeability experiment used one donor. Bead speed, ciliary beat and the amount of mucus are different outcomes. The study does not establish that lost lung function was restored.
