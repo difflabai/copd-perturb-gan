@@ -24,6 +24,8 @@ For the [RNA search](mechanisms/README.md) and the [cross-study screen](feedback
 
 Of six full cross-study primary fits, three completed. Both bone-target fits and the second neural-target fit failed. The six game configurations finished. The [reproducer and import-order checks](feedback/NUMERICS.md) document the precision issue and changes in winning choices. No local patch was used for predictions. [Replay the ranking and test the archived draws](feedback/REPLAY.md).
 
+The [same-assay comparison](feedback/within/README.md) trained six additional primary controllers and six with the game settings. Five primary fits produced lists. The first neural fit failed on both math backends, and the second required the specified retry. All six game runs completed. The [regression checks](feedback/within/INPUTS.md) distinguish fixed settings with inputs removed from a new regression fitted without them. They reuse the original tissue and RNA forecasts.
+
 ## Verification
 
 Run this check from the COPD treatment directory in the [pinned environment](requirements.txt). Set the three arguments to the roots of the treatment PR checkouts.

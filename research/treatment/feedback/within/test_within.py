@@ -177,3 +177,103 @@ class Within(unittest.TestCase):
         self.assertFalse(res["matching_helped"])
         frame.loc[frame.method.eq(EARLY), "upper"] = 4
         self.assertFalse(decisions(t, picks, frame)["methods"][k]["replicate"])
+
+    def test_equal_budgets_fill_from_ridge_without_replacing_first_five(self):
+        from more_slots import union
+
+        base = list("abcdefghij")
+        self.assertEqual(union(base, list("adklm")), list("abcdeklmfg"))
+        self.assertEqual(union(base, list("abcde")), base)
+        self.assertEqual(union(base, list("klmno")), list("abcdeklmno"))
+        with self.assertRaises(ValueError):
+            union(base, list("jjxyz"))
+
+    def test_incremental_family_count_and_unknown(self):
+        from more_results import evaluate
+        from within_choose import RIDGE
+
+        labels = list("abcdefghijk")
+        t = pd.DataFrame(
+            {
+                "outcome": ["pass"]
+                + ["fail"] * 6
+                + ["pass", "fail", "unknown", "pass"],
+                "warning": False,
+                "group": list("abcdefghija"),
+            },
+            index=labels,
+        )
+        base = labels[:10]
+        x = evaluate(t, {RIDGE: base, EARLY: base, "pair": list("abcdekhijf")})
+        result = x[(x.method == "pair") & x.n.eq(10)].iloc[0]
+        self.assertEqual(
+            (result.hits, result.upper, result.new_hit_families), (3, 4, 1)
+        )
+        self.assertEqual(result.min_delta_ridge, 0)
+        with self.assertRaises(ValueError):
+            evaluate(t, {RIDGE: base, EARLY: base, "pair": base[::-1]})
+
+    def test_without_neural_forecasts_drops_combined_inputs_and_recomputes_spread(self):
+        from input_checks import restrict
+
+        p = sample()
+        w = np.arange(16, dtype=float)
+        x = np.arange(90, dtype=float).reshape(6, 15)
+        q = replace(p, y=None, x=x)
+        v, weights = restrict(q, w, "no_neural_forecasts")
+        np.testing.assert_array_equal(v.x[:, :3], x[:, :3])
+        np.testing.assert_array_equal(v.x[:, 3:11], 0)
+        np.testing.assert_allclose(v.x[:, 13], x[:, :3].std(1))
+        np.testing.assert_array_equal(v.x[:, [11, 12, 14]], x[:, [11, 12, 14]])
+        np.testing.assert_array_equal(weights, w)
+        np.testing.assert_array_equal(q.x, np.arange(90).reshape(6, 15))
+        with self.assertRaises(ValueError):
+            restrict(p, w, "no_cellgemma")
+
+    def test_reduced_refit_blocks_label_and_feature_leakage(self):
+        from refit_lists import rank
+
+        train = sample()
+        q = replace(sample("t"), y=None)
+        with self.assertRaises(ValueError):
+            rank(train, train, "full")
+        with self.assertRaises(ValueError):
+            rank(train, replace(train, y=None), "full")
+        a, w = rank(train, q, "no_neural_forecasts")
+        x = train.x.copy()
+        x[:, 3:11] = np.arange(48).reshape(6, 8)
+        b, v = rank(replace(train, x=x), replace(q, x=x), "no_neural_forecasts")
+        self.assertEqual(a, b)
+        np.testing.assert_array_equal(w, v)
+        np.testing.assert_array_equal(v[3:11], 0.0)
+
+    def test_uncertain_slots_and_concentration_in_a_family_block_gain(self):
+        from refit_results import evaluate, REDUCTIONS, SIZES
+
+        t = pd.DataFrame(
+            {
+                "outcome": ["fail"] * 9 + ["unknown", "pass", "pass"],
+                "warning": False,
+                "group": list("abcdefghijkl"),
+            },
+            index=list("abcdefghijkl"),
+        )
+        lists = {
+            name + " / " + label: list("abcdefghij")
+            for name in SIZES
+            for label in REDUCTIONS.values()
+        }
+        lists[EARLY] = list("abcdefghij")
+        full = "Ridge / all forecasts"
+        lists[full] = list("abcdefghkl")
+
+        def flag():
+            a = evaluate(t, lists)
+            return bool(a.loc[(a.method == full) & a.n.eq(10), "passes"].item())
+
+        self.assertTrue(flag())
+        t.loc["l", "group"] = "k"
+        self.assertFalse(flag())
+        t.loc["l", "group"] = "l"
+        t.loc["i", "outcome"] = "unknown"
+        self.assertFalse(flag())

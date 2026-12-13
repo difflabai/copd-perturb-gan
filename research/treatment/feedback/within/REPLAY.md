@@ -12,6 +12,11 @@ python -B -m unittest test_within
 python -B within_choose.py --controls
 python -B within_choose.py
 python -B within_results.py
+python -B more_slots.py
+python -B more_results.py
+python -B input_checks.py
+python -B refit_lists.py
+python -B refit_results.py
 ```
 
 The scripts verify the stored values by default. To produce a separate set of artifacts use a fresh working tree and `--write`. Never write with `--controls`, which only tests the comparison workflow. Commit participant-free lists and their locks before scoring. This is a historical comparison. All biological outcomes had been examined before the protocol.
@@ -34,3 +39,6 @@ done
 
 * [Selection](within_choose.py) verifies each draw against the hash of the corresponding 20 input vectors. The search table reports the number of distinct unordered sets of five on the selection and test panels. History records all initial and selection rewards. Loss of a generated input in a sensitivity row changes coordinates **after** selection. The `Other assays` rows reuse [earlier weights](../settings.csv) on the same refitted test features, wherever those fits succeeded.
 * [Adjudication](within_results.py) refuses changes in the nomination tables, committed weights or inputs. A failed fit has no nominated list. Confirmed yield credits only measured hits. We use hits plus unresolved slots for a comparator's best possible total. Family sensitivity removes hit credit for each family in turn without replacing the compounds. The decision uses the highest comparator upper count across both populations. The separate distribution table includes the mean across **all** proposals for the same sampler, including the selected one. None was selected again on these outcomes.
+* The [ten-slot lists](more_slots.py) append the original five choices to the first five of regression, skipping duplicates and filling from the original regression order. There is no new search. [Scoring](more_results.py) verifies the locked lists and reports all budgets from five through ten.
+* [Input checks](input_checks.py) change one group at a time on a previously chosen rule. Removing an encoder also removes every mixed forecast containing it. Recalculate the spread on the retained forecasts. Keep the preferences fixed and verify that all original choices and the two original sensitivities replay exactly.
+* [Refit the regression](refit_lists.py) with the specified groups removed on both training and test inputs. The previously published choices must still match with all inputs. The [outcome join](refit_results.py) checks the list, weights and design hashes. The columns beginning with `original`, `matched_full`, `simple` and `early` compare with the original full-data regression, the same training size with all forecasts, the same training size without neural forecasts, and the first measurement. Family sensitivity removes credit for one hit family. The paired tail uses [family sign reversals](../adjudicate_feedback.py). This describes the observed sets and does not correct for multiple comparisons. The `passes` flag is for an individual ten-slot row. The [follow-up criterion](INPUTS.md) requires all three training comparisons to agree.

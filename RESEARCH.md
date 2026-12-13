@@ -10,6 +10,8 @@ We separate ongoing smoke exposure, impaired mucus clearance, airway inflammatio
 
 [ParticleGAN, Google CellGemma and other pretrained networks](research/treatment/mechanisms/README.md) supplied inputs to a [search over 16 continuous preferences](research/treatment/feedback/README.md). The primary list recovered the same two related compounds as the first measurement. On [51 additional compounds](research/treatment/feedback/extension/README.md), the first measurement recovered four of six later growth hits and the primary lists recovered three each. Growth alone cannot establish better airway function. [Human exposure and measured RNA](research/treatment/reach/README.md) narrow the follow-up further.
 
+[Training on the same airway assay](research/treatment/feedback/within/README.md) did not improve on the initial measurement. The two game controllers missed all three growth hits. Regression found the same two related compounds even without the neural forecasts.
+
 [An earlier linked model](research/treatment/transfer/README.md) compared RNA forecasts with pharmacology. Symptoms, walking, serious attacks and harms still require patient comparisons.
 
 **How the earlier screen worked.** It evaluated 355 marketed drugs in three emphysema donor profiles. This was one finite model test. The [current search](research/PROTOCOL.md) includes drugs used anywhere, experimental compounds, behavior and devices. [Original study](protocols/expanded.md) · [Ingredients and routes](data/expanded_compounds.csv)
@@ -432,6 +434,44 @@ Cellular tubulin EC50 at or below 300 nM. This tests transfer from enzyme assays
 | Measured enzyme | 0 / 5 | 0 |
 | Trees, selectivity | 0 / 5 | 0 |
 
+### COPD · Five more measurements
+
+Four-day airway growth Z > 1.96 at 5 µM. Exploratory after seeing the five-slot results. Add a second list to the first five regression choices. Skip duplicates and fill to ten from the regression list. Same historical outcomes. [Source](research/treatment/feedback/within/COVERAGE.md) · [Registered lists](research/rounds/2026-12-13-coverage/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Ridge + Gaussian (251) | 3 / 10 | 0 |
+| Supervised ridge | 2 / 10 | 0 |
+| Initial measurement | 2 / 10 | 0 |
+| Ridge + Initial measurement | 2 / 10 | 0 |
+| Ridge + Fixed linked | 2 / 10 | 0 |
+| Ridge + Half initial families, Supervised ridge | 2 / 10 | 0 |
+| Ridge + Other assays, ParticleGAN | 2 / 10 | 0 |
+| Ridge + Other assays, ParticleGAN controller settings | 2 / 10 | 0 |
+| Ridge + Elite mean | 2 / 10 | 0 |
+| Ridge + Initial draws | 2 / 10 | 0 |
+| Ridge + Fresh uniform | 2 / 10 | 0 |
+| Ridge + Gaussian | 2 / 10 | 0 |
+| Ridge + Half initial families, Elite mean | 2 / 10 | 0 |
+| Ridge + ParticleGAN within assay | 2 / 10 | 0 |
+| Ridge + ParticleGAN within assay / no_state | 2 / 10 | 0 |
+| Ridge + ParticleGAN within assay / no_early | 2 / 10 | 0 |
+| Ridge + Game settings within assay | 2 / 10 | 0 |
+| Ridge + Game settings within assay / no_state | 2 / 10 | 0 |
+| Ridge + Game settings within assay / no_early | 2 / 10 | 0 |
+| Ridge + Other assays, ParticleGAN (251) | 2 / 10 | 0 |
+| Ridge + Other assays, ParticleGAN controller settings (251) | 2 / 10 | 0 |
+| Ridge + Elite mean (251) | 2 / 10 | 0 |
+| Ridge + Initial draws (251) | 2 / 10 | 0 |
+| Ridge + Fresh uniform (251) | 2 / 10 | 0 |
+| Ridge + Half initial families, Elite mean (251) | 2 / 10 | 0 |
+| Ridge + ParticleGAN within assay (251) | 2 / 10 | 0 |
+| Ridge + ParticleGAN within assay (251) / no_state | 2 / 10 | 0 |
+| Ridge + ParticleGAN within assay (251) / no_early | 2 / 10 | 0 |
+| Ridge + Game settings within assay (251) | 2 / 10 | 0 |
+| Ridge + Game settings within assay (251) / no_state | 2 / 10 | 0 |
+| Ridge + Game settings within assay (251) / no_early | 2 / 10 | 0 |
+
 ### COPD · Follow-up after an initial assay
 
 Four-day airway growth Z > 1.96 at 5 µM. Retrospective. Five of 64 parents in 59 families. Fit on two other assays without overlapping families. Known historical results. Numerical failures omitted and recorded. [Source](research/treatment/feedback/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-13-feedback/picks.json)
@@ -460,6 +500,63 @@ Four-day airway growth Z > 1.96 at 5 µM. Retrospective. Five of 64 parents in 5
 | Fresh uniform (251) | 0 / 5 | 0 |
 | ParticleGAN controller settings (251) | 0 / 5 | 0 |
 | Refit without initial measurement (251) | 0 / 5 | 0 |
+
+### COPD · Does regression need the neural forecasts?
+
+Four-day airway growth Z > 1.96 at 5 µM. Historical diagnostic. Refit ridge on the same families after removing forecast groups. Ten slots, including a pair of rankings trained on full and smaller development sets. [Source](research/treatment/feedback/within/INPUTS.md) · [Registered lists](research/rounds/2026-12-13-inputs/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Initial measurement | 2 / 10 | 0 |
+| Ridge / all forecasts | 2 / 10 | 0 |
+| Smaller ridge / all forecasts | 2 / 10 | 0 |
+| Paired ridge / all forecasts | 2 / 10 | 0 |
+| Ridge / no generated profiles | 2 / 10 | 0 |
+| Smaller ridge / no generated profiles | 2 / 10 | 0 |
+| Paired ridge / no generated profiles | 2 / 10 | 0 |
+| Ridge / no CellGemma | 2 / 10 | 0 |
+| Smaller ridge / no CellGemma | 2 / 10 | 0 |
+| Paired ridge / no CellGemma | 2 / 10 | 0 |
+| Ridge / no neural forecasts | 2 / 10 | 0 |
+| Smaller ridge / no neural forecasts | 2 / 10 | 0 |
+| Paired ridge / no neural forecasts | 2 / 10 | 0 |
+
+### COPD · Learn from the same assay
+
+Four-day airway growth Z > 1.96 at 5 µM. Historical outcomes known. Choose five from 64 held parents in 59 families. Fit on 35, select on 16 from the same assay. Failed fits recorded separately. [Source](research/treatment/feedback/within/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-13-within/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Gaussian (251) | 3 / 5 | 0 |
+| Initial measurement | 2 / 5 | 0 |
+| Supervised ridge | 2 / 5 | 0 |
+| Half initial families, Supervised ridge | 2 / 5 | 0 |
+| Other assays, ParticleGAN | 2 / 5 | 0 |
+| Initial draws | 2 / 5 | 0 |
+| Fresh uniform | 2 / 5 | 0 |
+| Half initial families, Elite mean | 2 / 5 | 0 |
+| ParticleGAN within assay / no_state | 2 / 5 | 0 |
+| Other assays, ParticleGAN (251) | 2 / 5 | 0 |
+| Elite mean (251) | 2 / 5 | 0 |
+| Fresh uniform (251) | 2 / 5 | 0 |
+| Half initial families, Elite mean (251) | 2 / 5 | 0 |
+| ParticleGAN within assay (251) | 2 / 5 | 0 |
+| ParticleGAN within assay (251) / no_state | 2 / 5 | 0 |
+| ParticleGAN within assay (251) / no_early | 2 / 5 | 0 |
+| Elite mean | 1 / 5 | 0 |
+| ParticleGAN within assay | 1 / 5 | 0 |
+| Initial draws (251) | 1 / 5 | 0 |
+| Game settings within assay (251) / no_state | 1 / 5 | 0 |
+| Fixed linked | 0 / 5 | 0 |
+| Other assays, ParticleGAN controller settings | 0 / 5 | 0 |
+| Gaussian | 0 / 5 | 0 |
+| ParticleGAN within assay / no_early | 0 / 5 | 0 |
+| Game settings within assay | 0 / 5 | 0 |
+| Game settings within assay / no_state | 0 / 5 | 0 |
+| Game settings within assay / no_early | 0 / 5 | 0 |
+| Other assays, ParticleGAN controller settings (251) | 0 / 5 | 0 |
+| Game settings within assay (251) | 0 / 5 | 0 |
+| Game settings within assay (251) / no_early | 0 / 5 | 0 |
 
 <!-- end follow-ups -->
 

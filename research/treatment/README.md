@@ -14,6 +14,8 @@
 
 We [linked our networks to CellGemma](mechanisms/README.md) and used ParticleGAN twice. It created cell profiles and [proposed 16 preferences](feedback/README.md) that rank follow-up experiments. Different preferences often led to the same choices. Using the game settings increased the variety of choices, but the initial measurement did as well or better in the airway growth test. [Another 51 compounds](feedback/extension/README.md) supported keeping that benchmark.
 
+[Training on the same airway assay](feedback/within/README.md) did not improve on the initial measurement. The two game controllers missed all three growth hits. Regression found the same two related compounds even without the neural forecasts.
+
 The [human exposure check](reach/README.md) traced the only two-level airway RNA hit to a single project series. [Diazoxide](reach/diazoxide/README.md) lacks convincing human ciliary evidence. [BIIB021](hsp90/README.md) needs a credible separation of mucus transport from growth suppression. For established treatment questions, keep patient outcomes first.
 
 ## Earlier follow-up priorities

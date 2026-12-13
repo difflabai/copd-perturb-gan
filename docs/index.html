@@ -28,6 +28,7 @@
 <h2>Research approach</h2>
 <p>We separate ongoing smoke exposure, impaired mucus clearance, airway inflammation and loss of everyday activity. Each needs its own test. In <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/cessation/README.md">human airway data</a> a smoking marker tracked quitting better than the broad disease model. In a <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/cilia/model/README.md">concentration test</a> simply choosing the lower exposure more often preserved a higher fraction of ciliated cells than the model did. Tissue damage confounded those comparisons.</p>
 <p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/mechanisms/README.md">ParticleGAN, Google CellGemma and other pretrained networks</a> supplied inputs to a <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/feedback/README.md">search over 16 continuous preferences</a>. The primary list recovered the same two related compounds as the first measurement. On <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/feedback/extension/README.md">51 additional compounds</a>, the first measurement recovered four of six later growth hits and the primary lists recovered three each. Growth alone cannot establish better airway function. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/reach/README.md">Human exposure and measured RNA</a> narrow the follow-up further.</p>
+<p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/feedback/within/README.md">Training on the same airway assay</a> did not improve on the initial measurement. The two game controllers missed all three growth hits. Regression found the same two related compounds even without the neural forecasts.</p>
 <p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/transfer/README.md">An earlier linked model</a> compared RNA forecasts with pharmacology. Symptoms, walking, serious attacks and harms still require patient comparisons.</p>
 <p><strong>How the earlier screen worked.</strong> It evaluated 355 marketed drugs in three emphysema donor profiles. This was one finite model test. The <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/PROTOCOL.md">current search</a> includes drugs used anywhere, experimental compounds, behavior and devices. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/protocols/expanded.md">Original study</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/data/expanded_compounds.csv">Ingredients and routes</a></p>
 </section>
@@ -1656,6 +1657,176 @@
 </tbody>
 </table>
 </section>
+<section id="copd--five-more-measurements" class="level3">
+<h3>COPD · Five more measurements</h3>
+<p>Four-day airway growth Z &gt; 1.96 at 5 µM. Exploratory after seeing the five-slot results. Add a second list to the first five regression choices. Skip duplicates and fill to ten from the regression list. Same historical outcomes. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/feedback/within/COVERAGE.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-13-coverage/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Confirmed hits / slots</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ridge + Gaussian (251)</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Supervised ridge</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Initial measurement</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Initial measurement</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Fixed linked</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Half initial families, Supervised ridge</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Other assays, ParticleGAN</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Other assays, ParticleGAN controller settings</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Elite mean</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Initial draws</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Fresh uniform</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Gaussian</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Half initial families, Elite mean</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + ParticleGAN within assay</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + ParticleGAN within assay / no_state</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + ParticleGAN within assay / no_early</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Game settings within assay</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Game settings within assay / no_state</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Game settings within assay / no_early</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Other assays, ParticleGAN (251)</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Other assays, ParticleGAN controller settings (251)</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Elite mean (251)</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Initial draws (251)</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Fresh uniform (251)</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Half initial families, Elite mean (251)</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + ParticleGAN within assay (251)</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + ParticleGAN within assay (251) / no_state</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + ParticleGAN within assay (251) / no_early</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Game settings within assay (251)</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Game settings within assay (251) / no_state</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge + Game settings within assay (251) / no_early</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
 <section id="copd--follow-up-after-an-initial-assay" class="level3">
 <h3>COPD · Follow-up after an initial assay</h3>
 <p>Four-day airway growth Z &gt; 1.96 at 5 µM. Retrospective. Five of 64 parents in 59 families. Fit on two other assays without overlapping families. Known historical results. Numerical failures omitted and recorded. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/feedback/PROTOCOL.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-13-feedback/picks.json">Registered lists</a></p>
@@ -1775,6 +1946,251 @@
 </tr>
 <tr>
 <td>Refit without initial measurement (251)</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="copd--does-regression-need-the-neural-forecasts" class="level3">
+<h3>COPD · Does regression need the neural forecasts?</h3>
+<p>Four-day airway growth Z &gt; 1.96 at 5 µM. Historical diagnostic. Refit ridge on the same families after removing forecast groups. Ten slots, including a pair of rankings trained on full and smaller development sets. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/feedback/within/INPUTS.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-13-inputs/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Confirmed hits / slots</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Initial measurement</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge / all forecasts</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Smaller ridge / all forecasts</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Paired ridge / all forecasts</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge / no generated profiles</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Smaller ridge / no generated profiles</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Paired ridge / no generated profiles</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge / no CellGemma</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Smaller ridge / no CellGemma</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Paired ridge / no CellGemma</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ridge / no neural forecasts</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Smaller ridge / no neural forecasts</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Paired ridge / no neural forecasts</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="copd--learn-from-the-same-assay" class="level3">
+<h3>COPD · Learn from the same assay</h3>
+<p>Four-day airway growth Z &gt; 1.96 at 5 µM. Historical outcomes known. Choose five from 64 held parents in 59 families. Fit on 35, select on 16 from the same assay. Failed fits recorded separately. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/feedback/within/PROTOCOL.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-13-within/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Confirmed hits / slots</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gaussian (251)</td>
+<td style="text-align: right;">3 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Initial measurement</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Supervised ridge</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Half initial families, Supervised ridge</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Other assays, ParticleGAN</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Initial draws</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Fresh uniform</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Half initial families, Elite mean</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN within assay / no_state</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Other assays, ParticleGAN (251)</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Elite mean (251)</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Fresh uniform (251)</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Half initial families, Elite mean (251)</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN within assay (251)</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN within assay (251) / no_state</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN within assay (251) / no_early</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Elite mean</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN within assay</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Initial draws (251)</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Game settings within assay (251) / no_state</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Fixed linked</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Other assays, ParticleGAN controller settings</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Gaussian</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN within assay / no_early</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Game settings within assay</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Game settings within assay / no_state</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Game settings within assay / no_early</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Other assays, ParticleGAN controller settings (251)</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Game settings within assay (251)</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Game settings within assay (251) / no_early</td>
 <td style="text-align: right;">0 / 5</td>
 <td style="text-align: right;">0</td>
 </tr>

@@ -11194,6 +11194,1634 @@
       }
     },
     {
+      "id": "2026-12-13-coverage",
+      "status": "Scored",
+      "title": "COPD · Five more measurements",
+      "endpoint": "Four-day airway growth Z > 1.96 at 5 µM.",
+      "design": "Exploratory after seeing the five-slot results. Add a second list to the first five regression choices. Skip duplicates and fill to ten from the regression list. Same historical outcomes.",
+      "source": "research/treatment/feedback/within/COVERAGE.md",
+      "results": [
+        {
+          "method": "Ridge + Gaussian (251)",
+          "hits": 3,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.3,
+            0.3
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "Dec-RVKR-CMK@5uM",
+              "hit": false
+            },
+            {
+              "id": "PPACK@5uM",
+              "hit": false
+            },
+            {
+              "id": "Indirubin-3'-monooxime@5uM",
+              "hit": true
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Supervised ridge",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-266@5uM",
+              "hit": false
+            },
+            {
+              "id": "CA-074@5uM",
+              "hit": false
+            },
+            {
+              "id": "Hypericin@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Initial measurement",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "CA-074@5uM",
+              "hit": false
+            },
+            {
+              "id": "PPACK@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-244@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 23@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge + Initial measurement",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-266@5uM",
+              "hit": false
+            },
+            {
+              "id": "CA-074@5uM",
+              "hit": false
+            },
+            {
+              "id": "Hypericin@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge + Fixed linked",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "Z-VAD-FMK@5uM",
+              "hit": false
+            },
+            {
+              "id": "Apicidin@5uM",
+              "hit": false
+            },
+            {
+              "id": "ITSA-1@5uM",
+              "hit": false
+            },
+            {
+              "id": "KN-62@5uM",
+              "hit": false
+            },
+            {
+              "id": "Phosphoramidon@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge + Half initial families, Supervised ridge",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-266@5uM",
+              "hit": false
+            },
+            {
+              "id": "CA-074@5uM",
+              "hit": false
+            },
+            {
+              "id": "Hypericin@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge + Other assays, ParticleGAN",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-266@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "CA-074@5uM",
+              "hit": false
+            },
+            {
+              "id": "Hypericin@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge + Other assays, ParticleGAN controller settings",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "Suberoyl bis-hydroxamic acid@5uM",
+              "hit": false
+            },
+            {
+              "id": "5-Nitroisatin@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 47@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 46@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge + Elite mean",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-266@5uM",
+              "hit": false
+            },
+            {
+              "id": "CA-074@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge + Initial draws",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "PPACK@5uM",
+              "hit": false
+            },
+            {
+              "id": "TPCK@5uM",
+              "hit": false
+            },
+            {
+              "id": "KN-93@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge + Fresh uniform",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "AAF-CMK@5uM",
+              "hit": false
+            },
+            {
+              "id": "NapSul-Ile-Trp-CHO@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-266@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge + Gaussian",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "5-Nitroisatin@5uM",
+              "hit": false
+            },
+            {
+              "id": "Isonicotinamide@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-259@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 51@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 47@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge + Half initial families, Elite mean",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-266@5uM",
+              "hit": false
+            },
+            {
+              "id": "CA-074@5uM",
+              "hit": false
+            },
+            {
+              "id": "Hypericin@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge + ParticleGAN within assay",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-266@5uM",
+              "hit": false
+            },
+            {
+              "id": "CA-074@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge + ParticleGAN within assay / no_state",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-266@5uM",
+              "hit": false
+            },
+            {
+              "id": "CA-074@5uM",
+              "hit": false
+            },
+            {
+              "id": "Hypericin@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge + ParticleGAN within assay / no_early",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "Z-VAD-FMK@5uM",
+              "hit": false
+            },
+            {
+              "id": "Apicidin@5uM",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372@5uM",
+              "hit": false
+            },
+            {
+              "id": "NapSul-Ile-Trp-CHO@5uM",
+              "hit": false
+            },
+            {
+              "id": "Phosphoramidon@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge + Game settings within assay",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "LFM-A13@5uM",
+              "hit": false
+            },
+            {
+              "id": "SU 4312@5uM",
+              "hit": false
+            },
+            {
+              "id": "Hypericin@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 23@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge + Game settings within assay / no_state",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "LFM-A13@5uM",
+              "hit": false
+            },
+            {
+              "id": "KN-62@5uM",
+              "hit": false
+            },
+            {
+              "id": "Phosphoramidon@5uM",
+              "hit": false
+            },
+            {
+              "id": "AAF-CMK@5uM",
+              "hit": false
+            },
+            {
+              "id": "SU 4312@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge + Game settings within assay / no_early",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "LFM-A13@5uM",
+              "hit": false
+            },
+            {
+              "id": "SU 4312@5uM",
+              "hit": false
+            },
+            {
+              "id": "Hypericin@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 23@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge + Other assays, ParticleGAN (251)",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "Hypericin@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-259@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-266@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge + Other assays, ParticleGAN controller settings (251)",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "Dec-RVKR-CMK@5uM",
+              "hit": false
+            },
+            {
+              "id": "Suberoyl bis-hydroxamic acid@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-244@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-266@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge + Elite mean (251)",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-266@5uM",
+              "hit": false
+            },
+            {
+              "id": "CA-074@5uM",
+              "hit": false
+            },
+            {
+              "id": "Hypericin@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge + Initial draws (251)",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "Dec-RVKR-CMK@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-259@5uM",
+              "hit": false
+            },
+            {
+              "id": "SC-514@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge + Fresh uniform (251)",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "NCH-51@5uM",
+              "hit": false
+            },
+            {
+              "id": "CA-074@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-266@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge + Half initial families, Elite mean (251)",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-266@5uM",
+              "hit": false
+            },
+            {
+              "id": "CA-074@5uM",
+              "hit": false
+            },
+            {
+              "id": "Hypericin@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge + ParticleGAN within assay (251)",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-266@5uM",
+              "hit": false
+            },
+            {
+              "id": "CA-074@5uM",
+              "hit": false
+            },
+            {
+              "id": "Hypericin@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge + ParticleGAN within assay (251) / no_state",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-266@5uM",
+              "hit": false
+            },
+            {
+              "id": "CA-074@5uM",
+              "hit": false
+            },
+            {
+              "id": "Hypericin@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge + ParticleGAN within assay (251) / no_early",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "Sirtinol@5uM",
+              "hit": false
+            },
+            {
+              "id": "TPCK@5uM",
+              "hit": false
+            },
+            {
+              "id": "KN-62@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge + Game settings within assay (251)",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "Hypericin@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-259@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 23@5uM",
+              "hit": false
+            },
+            {
+              "id": "5-Nitroisatin@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 1@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge + Game settings within assay (251) / no_state",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-259@5uM",
+              "hit": false
+            },
+            {
+              "id": "Hypericin@5uM",
+              "hit": false
+            },
+            {
+              "id": "SC-514@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge + Game settings within assay (251) / no_early",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "Hypericin@5uM",
+              "hit": false
+            },
+            {
+              "id": "SC-514@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-259@5uM",
+              "hit": false
+            },
+            {
+              "id": "5-Nitroisatin@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 23@5uM",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-13-coverage/round.json": "9ec43b9c2709a80c373b9a468aeca53d0f264a6980b80abaae32531bca28eebe",
+        "research/rounds/2026-12-13-coverage/picks.json": "f103682752660a3c076ed261b9696c28a80e286ac44b894a70dffcaecd53e92f",
+        "research/treatment/feedback/within/COVERAGE.md": "d3346c0e2f17ee7dedae30ed70cc537c0c1e299c6da770e8d7c467cee4951f6e",
+        "research/rounds/2026-12-13-coverage/outcomes.csv": "2942898f7460a471acf82f562b1c21e80a6e5c2a856bdd5d22e8e9f98ab4fcc0"
+      }
+    },
+    {
       "id": "2026-12-13-feedback",
       "status": "Scored",
       "title": "COPD · Follow-up after an initial assay",
@@ -11911,6 +13539,1674 @@
         "research/rounds/2026-12-13-feedback/picks.json": "ca6aea5dfafef83371236e7c36b520ebc279d1a6f29484a7cbc7b5c89c9b92bc",
         "research/treatment/feedback/PROTOCOL.md": "c603089f85a3c7f84f86070751c2c06e6cee81890214cb3d2d7df93e20389c2f",
         "research/rounds/2026-12-13-feedback/outcomes.csv": "2942898f7460a471acf82f562b1c21e80a6e5c2a856bdd5d22e8e9f98ab4fcc0"
+      }
+    },
+    {
+      "id": "2026-12-13-inputs",
+      "status": "Scored",
+      "title": "COPD · Does regression need the neural forecasts?",
+      "endpoint": "Four-day airway growth Z > 1.96 at 5 µM.",
+      "design": "Historical diagnostic. Refit ridge on the same families after removing forecast groups. Ten slots, including a pair of rankings trained on full and smaller development sets.",
+      "source": "research/treatment/feedback/within/INPUTS.md",
+      "results": [
+        {
+          "method": "Initial measurement",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "CA-074@5uM",
+              "hit": false
+            },
+            {
+              "id": "PPACK@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-244@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 23@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge / all forecasts",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-266@5uM",
+              "hit": false
+            },
+            {
+              "id": "CA-074@5uM",
+              "hit": false
+            },
+            {
+              "id": "Hypericin@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Smaller ridge / all forecasts",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "CA-074@5uM",
+              "hit": false
+            },
+            {
+              "id": "PPACK@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-266@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Paired ridge / all forecasts",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-266@5uM",
+              "hit": false
+            },
+            {
+              "id": "CA-074@5uM",
+              "hit": false
+            },
+            {
+              "id": "Hypericin@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge / no generated profiles",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-266@5uM",
+              "hit": false
+            },
+            {
+              "id": "CA-074@5uM",
+              "hit": false
+            },
+            {
+              "id": "Hypericin@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Smaller ridge / no generated profiles",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            },
+            {
+              "id": "CA-074@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-266@5uM",
+              "hit": false
+            },
+            {
+              "id": "PPACK@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Paired ridge / no generated profiles",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-266@5uM",
+              "hit": false
+            },
+            {
+              "id": "CA-074@5uM",
+              "hit": false
+            },
+            {
+              "id": "Hypericin@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge / no CellGemma",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            },
+            {
+              "id": "CA-074@5uM",
+              "hit": false
+            },
+            {
+              "id": "Hypericin@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-244@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Smaller ridge / no CellGemma",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            },
+            {
+              "id": "CA-074@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-244@5uM",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Paired ridge / no CellGemma",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            },
+            {
+              "id": "CA-074@5uM",
+              "hit": false
+            },
+            {
+              "id": "Hypericin@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-244@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge / no neural forecasts",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-244@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 23@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Smaller ridge / no neural forecasts",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-244@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372@5uM",
+              "hit": false
+            },
+            {
+              "id": "CA-074@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Paired ridge / no neural forecasts",
+          "hits": 2,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-244@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 23@5uM",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-13-inputs/round.json": "0ad22f6f5dc3365aaa929bee59f556aed75a3f1494e006f6a3e42265a83f42ac",
+        "research/rounds/2026-12-13-inputs/picks.json": "03f58130f3880ecf9d19534c3cc21ff205c4d895faf85dbc9e212f02951f605c",
+        "research/treatment/feedback/within/INPUTS.md": "da83b8b2269569350de2cc5eb2274d663438f6f9d20a4881976c7786568bdc00",
+        "research/rounds/2026-12-13-inputs/outcomes.csv": "2942898f7460a471acf82f562b1c21e80a6e5c2a856bdd5d22e8e9f98ab4fcc0"
+      }
+    },
+    {
+      "id": "2026-12-13-within",
+      "status": "Scored",
+      "title": "COPD · Learn from the same assay",
+      "endpoint": "Four-day airway growth Z > 1.96 at 5 µM.",
+      "design": "Historical outcomes known. Choose five from 64 held parents in 59 families. Fit on 35, select on 16 from the same assay. Failed fits recorded separately.",
+      "source": "research/treatment/feedback/within/PROTOCOL.md",
+      "results": [
+        {
+          "method": "Gaussian (251)",
+          "hits": 3,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.6,
+            0.6
+          ],
+          "picks": [
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Dec-RVKR-CMK@5uM",
+              "hit": false
+            },
+            {
+              "id": "PPACK@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "Indirubin-3'-monooxime@5uM",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Initial measurement",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Supervised ridge",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Half initial families, Supervised ridge",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Other assays, ParticleGAN",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "BML-266@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Initial draws",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "PPACK@5uM",
+              "hit": false
+            },
+            {
+              "id": "TPCK@5uM",
+              "hit": false
+            },
+            {
+              "id": "KN-93@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Fresh uniform",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "AAF-CMK@5uM",
+              "hit": false
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "NapSul-Ile-Trp-CHO@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Half initial families, Elite mean",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN within assay / no_state",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Other assays, ParticleGAN (251)",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "Hypericin@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-259@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Elite mean (251)",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Fresh uniform (251)",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "NCH-51@5uM",
+              "hit": false
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "CA-074@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Half initial families, Elite mean (251)",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN within assay (251)",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN within assay (251) / no_state",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN within assay (251) / no_early",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Sirtinol@5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "TPCK@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "KN-62@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Elite mean",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN within assay",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": true
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Initial draws (251)",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "Dec-RVKR-CMK@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-259@5uM",
+              "hit": false
+            },
+            {
+              "id": "SC-514@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Game settings within assay (251) / no_state",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "AG-1296@5uM",
+              "hit": true
+            },
+            {
+              "id": "BML-259@5uM",
+              "hit": false
+            },
+            {
+              "id": "Hypericin@5uM",
+              "hit": false
+            },
+            {
+              "id": "SC-514@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Fixed linked",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Z-VAD-FMK@5uM",
+              "hit": false
+            },
+            {
+              "id": "Apicidin@5uM",
+              "hit": false
+            },
+            {
+              "id": "ITSA-1@5uM",
+              "hit": false
+            },
+            {
+              "id": "KN-62@5uM",
+              "hit": false
+            },
+            {
+              "id": "Phosphoramidon@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Other assays, ParticleGAN controller settings",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Suberoyl bis-hydroxamic acid@5uM",
+              "hit": false
+            },
+            {
+              "id": "5-Nitroisatin@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 47@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 46@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Gaussian",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "5-Nitroisatin@5uM",
+              "hit": false
+            },
+            {
+              "id": "Isonicotinamide@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-259@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 51@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 47@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN within assay / no_early",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Z-VAD-FMK@5uM",
+              "hit": false
+            },
+            {
+              "id": "Apicidin@5uM",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372@5uM",
+              "hit": false
+            },
+            {
+              "id": "NapSul-Ile-Trp-CHO@5uM",
+              "hit": false
+            },
+            {
+              "id": "Phosphoramidon@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Game settings within assay",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "LFM-A13@5uM",
+              "hit": false
+            },
+            {
+              "id": "SU 4312@5uM",
+              "hit": false
+            },
+            {
+              "id": "Hypericin@5uM",
+              "hit": false
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 23@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Game settings within assay / no_state",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "LFM-A13@5uM",
+              "hit": false
+            },
+            {
+              "id": "KN-62@5uM",
+              "hit": false
+            },
+            {
+              "id": "Phosphoramidon@5uM",
+              "hit": false
+            },
+            {
+              "id": "AAF-CMK@5uM",
+              "hit": false
+            },
+            {
+              "id": "SU 4312@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Game settings within assay / no_early",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "LFM-A13@5uM",
+              "hit": false
+            },
+            {
+              "id": "SU 4312@5uM",
+              "hit": false
+            },
+            {
+              "id": "Hypericin@5uM",
+              "hit": false
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 23@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Other assays, ParticleGAN controller settings (251)",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Dec-RVKR-CMK@5uM",
+              "hit": false
+            },
+            {
+              "id": "Suberoyl bis-hydroxamic acid@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-244@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-266@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Game settings within assay (251)",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Hypericin@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-259@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 23@5uM",
+              "hit": false
+            },
+            {
+              "id": "5-Nitroisatin@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 1@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Game settings within assay (251) / no_early",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Hypericin@5uM",
+              "hit": false
+            },
+            {
+              "id": "SC-514@5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-259@5uM",
+              "hit": false
+            },
+            {
+              "id": "5-Nitroisatin@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 23@5uM",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-13-within/round.json": "3dd39e75e8beca79d5b810e04748665cd7b52cbf9ded02421c826181438dad7c",
+        "research/rounds/2026-12-13-within/picks.json": "9f799c81b0eb3845019f9c0f131ce4c944b9c36fdafffdec7283e462136da902",
+        "research/treatment/feedback/within/PROTOCOL.md": "dee1c813ba96039597322f8ef4b3ad75e756297bbf1f94c8a976d94d18724615",
+        "research/rounds/2026-12-13-within/outcomes.csv": "2942898f7460a471acf82f562b1c21e80a6e5c2a856bdd5d22e8e9f98ab4fcc0"
       }
     }
   ]

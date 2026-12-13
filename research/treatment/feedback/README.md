@@ -2,6 +2,8 @@
 
 **Keep the first measurement as the benchmark.** The controller settings that worked in a game produced substantially more distinct choices here. That helped exploration. We found no reliable improvement in later cell results over simpler ways of choosing five compounds.
 
+[Training on the same airway assay](within/README.md) did not improve on the initial measurement. The two game controllers missed all three growth hits. Regression found the same two related compounds even without the neural forecasts.
+
 ![Twenty-four proposals led to very different numbers of choices, with limited gains on the held study.](feedback.png)
 
 [Design](PROTOCOL.md) · [Controller settings](ADDITION.md) · [Numerical reproduction](NUMERICS.md) · [Replay](REPLAY.md) · [Human exposure](../reach/README.md)
