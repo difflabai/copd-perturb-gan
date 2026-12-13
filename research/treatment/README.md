@@ -10,6 +10,12 @@
 
 [Inhaled tanimilast](pde4/CLINICAL.md) reached high total sputum concentrations in one trial. Neither dose reduced attacks clearly in the later 3,024-person main comparison. The [severe episode rate](pde4/attacks.png) warrants an independent check. The two doses share one comparator. [Questions about event counts](pde4/COUNTS.md) · [Airway RNA test](pde4/PROTOCOL.md)
 
+## Can the models make a better short list?
+
+We [linked our networks to CellGemma](mechanisms/README.md) and used ParticleGAN twice. It created cell profiles and [proposed 16 preferences](feedback/README.md) that rank follow-up experiments. Different preferences often led to the same choices. Using the game settings increased the variety of choices, but the initial measurement did as well or better in the airway growth test. [Another 51 compounds](feedback/extension/README.md) supported keeping that benchmark.
+
+The [human exposure check](reach/README.md) traced the only two-level airway RNA hit to a single project series. [Diazoxide](reach/diazoxide/README.md) lacks convincing human ciliary evidence. [BIIB021](hsp90/README.md) needs a credible separation of mucus transport from growth suppression. For established treatment questions, keep patient outcomes first.
+
 ## Earlier follow-up priorities
 
 **First, test whether the extra breathing practice itself helps people walk farther and feel better.** The strongest lead here comes from a randomized rehabilitation study. No drug or personal treatment rule from these models has demonstrated a patient benefit.

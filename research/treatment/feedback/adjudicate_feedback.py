@@ -36,11 +36,24 @@ def targets(d):
         cols += ["z"]
     elif d == "osteo":
         np.testing.assert_allclose(t.initial_value, q.mts0, rtol=0, atol=1e-14)
+        q["alp"] = pd.to_numeric(q.alp.replace("", np.nan), errors="raise")
+        q["day14_unknown"] = q.alp.isna() & q.mts14.ge(0.8)
         q["day14"] = q.alp.ge(1.0) & q.mts14.ge(0.8)
-        cols += ["alp", "mts0", "mts14", "bound_low", "bound_low_both", "day14"]
+        cols += [
+            "alp",
+            "mts0",
+            "mts14",
+            "bound_low",
+            "bound_low_both",
+            "day14",
+            "day14_unknown",
+        ]
     elif d == "alz":
         cols += ["neurons", "available", "n_pass", "all_three", "interaction"]
     t = t.join(q[cols], validate="1:1")
+    if d == "osteo":
+        # The epigenetic panel lacks per-parent concentrations.
+        t = t.rename(columns={"um": "prompt_um"})
     t["reward"] = rewards(t)
     return t
 
@@ -111,6 +124,7 @@ def score(t, picks):
             "bound_low_both",
             "all_three",
             "day14",
+            "day14_unknown",
             "neurons",
             "interaction",
         ):

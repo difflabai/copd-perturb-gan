@@ -1,0 +1,130 @@
+{
+  "first": "torch",
+  "probe": "primary",
+  "torch": "2.14.1+cu130",
+  "numpy": "1.26.4",
+  "particlegan": "0.18.0",
+  "threads": 1,
+  "mkl": [
+    "Intel(R) oneAPI Math Kernel Library Version 2024.2-Product Build 20240605 for Intel(R) 64 architecture applications"
+  ],
+  "runs": [
+    {
+      "population": 22,
+      "examples": "d435eed11d4851014be0b502f68486d66cdfe84ad007cb8aaa2f1507d026541d",
+      "failure": {
+        "message": "linalg.cholesky: (Batch element 7): The factorization could not be completed because the input is not positive-definite (the leading minor of order 16 is not positive-definite).",
+        "update": 3,
+        "batch": [
+          7,
+          8,
+          37,
+          53
+        ],
+        "minor": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "fp32": {
+          "failed": 4,
+          "min_eigenvalue": [
+            -0.0021187542664078424,
+            -0.0021187542664078424,
+            -0.0021187542664078424,
+            -0.0021187542664078424
+          ],
+          "max_eigenvalue": [
+            233341.21606485298,
+            233341.21606485298,
+            233341.21606485298,
+            233341.21606485298
+          ]
+        },
+        "stored_cast_fp64": {
+          "failed": 4,
+          "min_eigenvalue": [
+            -0.0021187542664078424,
+            -0.0021187542664078424,
+            -0.0021187542664078424,
+            -0.0021187542664078424
+          ],
+          "max_eigenvalue": [
+            233341.21606485298,
+            233341.21606485298,
+            233341.21606485298,
+            233341.21606485298
+          ]
+        },
+        "rebuilt_fp64": {
+          "failed": 0,
+          "min_eigenvalue": [
+            0.0010020414682245776,
+            0.0010020414682245776,
+            0.0010020414682245776,
+            0.0010020414682245776
+          ],
+          "max_eigenvalue": [
+            233341.21139951385,
+            233341.21139951385,
+            233341.21139951385,
+            233341.21139951385
+          ]
+        },
+        "max_abs_difference_by_failed_matrix": [
+          0.010225265330518596,
+          0.010225265330518596,
+          0.010225265330518596,
+          0.010225265330518596
+        ]
+      },
+      "complete": false
+    },
+    {
+      "population": 251,
+      "examples": "4d45926c10cc88b786053eb5f9c45380bb1c1d04923fae339462488bc3ecc044",
+      "failure": {
+        "message": "linalg.cholesky: (Batch element 15): The factorization could not be completed because the input is not positive-definite (the leading minor of order 16 is not positive-definite).",
+        "update": 10,
+        "batch": [
+          15
+        ],
+        "minor": [
+          16
+        ],
+        "fp32": {
+          "failed": 1,
+          "min_eigenvalue": [
+            -0.00013565334063009825
+          ],
+          "max_eigenvalue": [
+            151330.85683439832
+          ]
+        },
+        "stored_cast_fp64": {
+          "failed": 1,
+          "min_eigenvalue": [
+            -0.00013565334063009825
+          ],
+          "max_eigenvalue": [
+            151330.85683439832
+          ]
+        },
+        "rebuilt_fp64": {
+          "failed": 0,
+          "min_eigenvalue": [
+            0.0015118595671992003
+          ],
+          "max_eigenvalue": [
+            151330.85800480077
+          ]
+        },
+        "max_abs_difference_by_failed_matrix": [
+          0.005359932212741114
+        ]
+      },
+      "complete": false
+    }
+  ]
+}

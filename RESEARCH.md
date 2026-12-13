@@ -8,7 +8,9 @@
 
 We separate ongoing smoke exposure, impaired mucus clearance, airway inflammation and loss of everyday activity. Each needs its own test. In [human airway data](research/treatment/cessation/README.md) a smoking marker tracked quitting better than the broad disease model. In a [concentration test](research/treatment/cilia/model/README.md) simply choosing the lower exposure more often preserved a higher fraction of ciliated cells than the model did. Tissue damage confounded those comparisons.
 
-[ParticleGAN, CellGemma and the other pretrained networks](research/treatment/transfer/README.md) test whether RNA forecasts improve selection over ordinary pharmacology. The [new test with unrelated chemical families](research/treatment/mechanisms/PROTOCOL.md) uses cell-line measurements. Symptoms, walking, serious attacks and harms still require patient comparisons.
+[ParticleGAN, Google CellGemma and other pretrained networks](research/treatment/mechanisms/README.md) supplied inputs to a [search over 16 continuous preferences](research/treatment/feedback/README.md). The primary list recovered the same two related compounds as the first measurement. On [51 additional compounds](research/treatment/feedback/extension/README.md), the first measurement recovered four of six later growth hits and the primary lists recovered three each. Growth alone cannot establish better airway function. [Human exposure and measured RNA](research/treatment/reach/README.md) narrow the follow-up further.
+
+[An earlier linked model](research/treatment/transfer/README.md) compared RNA forecasts with pharmacology. Symptoms, walking, serious attacks and harms still require patient comparisons.
 
 **How the earlier screen worked.** It evaluated 355 marketed drugs in three emphysema donor profiles. This was one finite model test. The [current search](research/PROTOCOL.md) includes drugs used anywhere, experimental compounds, behavior and devices. [Original study](protocols/expanded.md) · [Ingredients and routes](data/expanded_compounds.csv)
 
@@ -434,7 +436,30 @@ Cellular tubulin EC50 at or below 300 nM. This tests transfer from enzyme assays
 
 Four-day airway growth Z > 1.96 at 5 µM. Retrospective. Five of 64 parents in 59 families. Fit on two other assays without overlapping families. Known historical results. Numerical failures omitted and recorded. [Source](research/treatment/feedback/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-13-feedback/picks.json)
 
-Awaiting outcomes.
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Initial measurement | 2 / 5 | 0 |
+| ParticleGAN | 2 / 5 | 0 |
+| Elite mean | 2 / 5 | 0 |
+| Supervised ridge | 2 / 5 | 0 |
+| Refit without generated profiles | 2 / 5 | 0 |
+| ParticleGAN (251) | 2 / 5 | 0 |
+| Elite mean (251) | 2 / 5 | 0 |
+| Supervised ridge (251) | 2 / 5 | 0 |
+| Refit without generated profiles (251) | 2 / 5 | 0 |
+| RNA preferences | 1 / 5 | 0 |
+| Refit without initial measurement | 1 / 5 | 0 |
+| Gaussian (251) | 1 / 5 | 0 |
+| Fixed linked | 0 / 5 | 0 |
+| Initial draws | 0 / 5 | 0 |
+| Fresh uniform | 0 / 5 | 0 |
+| Gaussian | 0 / 5 | 0 |
+| ParticleGAN controller settings | 0 / 5 | 0 |
+| RNA preferences (251) | 0 / 5 | 0 |
+| Initial draws (251) | 0 / 5 | 0 |
+| Fresh uniform (251) | 0 / 5 | 0 |
+| ParticleGAN controller settings (251) | 0 / 5 | 0 |
+| Refit without initial measurement (251) | 0 / 5 | 0 |
 
 <!-- end follow-ups -->
 

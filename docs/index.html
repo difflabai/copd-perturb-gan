@@ -27,7 +27,8 @@
 <article><section id="research-approach" class="level2">
 <h2>Research approach</h2>
 <p>We separate ongoing smoke exposure, impaired mucus clearance, airway inflammation and loss of everyday activity. Each needs its own test. In <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/cessation/README.md">human airway data</a> a smoking marker tracked quitting better than the broad disease model. In a <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/cilia/model/README.md">concentration test</a> simply choosing the lower exposure more often preserved a higher fraction of ciliated cells than the model did. Tissue damage confounded those comparisons.</p>
-<p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/transfer/README.md">ParticleGAN, CellGemma and the other pretrained networks</a> test whether RNA forecasts improve selection over ordinary pharmacology. The <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/mechanisms/PROTOCOL.md">new test with unrelated chemical families</a> uses cell-line measurements. Symptoms, walking, serious attacks and harms still require patient comparisons.</p>
+<p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/mechanisms/README.md">ParticleGAN, Google CellGemma and other pretrained networks</a> supplied inputs to a <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/feedback/README.md">search over 16 continuous preferences</a>. The primary list recovered the same two related compounds as the first measurement. On <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/feedback/extension/README.md">51 additional compounds</a>, the first measurement recovered four of six later growth hits and the primary lists recovered three each. Growth alone cannot establish better airway function. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/reach/README.md">Human exposure and measured RNA</a> narrow the follow-up further.</p>
+<p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/transfer/README.md">An earlier linked model</a> compared RNA forecasts with pharmacology. Symptoms, walking, serious attacks and harms still require patient comparisons.</p>
 <p><strong>How the earlier screen worked.</strong> It evaluated 355 marketed drugs in three emphysema donor profiles. This was one finite model test. The <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/PROTOCOL.md">current search</a> includes drugs used anywhere, experimental compounds, behavior and devices. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/protocols/expanded.md">Original study</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/data/expanded_compounds.csv">Ingredients and routes</a></p>
 </section>
 <section id="candidate-leaderboard" class="level2">
@@ -1658,7 +1659,127 @@
 <section id="copd--follow-up-after-an-initial-assay" class="level3">
 <h3>COPD · Follow-up after an initial assay</h3>
 <p>Four-day airway growth Z &gt; 1.96 at 5 µM. Retrospective. Five of 64 parents in 59 families. Fit on two other assays without overlapping families. Known historical results. Numerical failures omitted and recorded. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/feedback/PROTOCOL.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-13-feedback/picks.json">Registered lists</a></p>
-<p>Awaiting outcomes.</p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Confirmed hits / slots</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Initial measurement</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Elite mean</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Supervised ridge</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Refit without generated profiles</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN (251)</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Elite mean (251)</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Supervised ridge (251)</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Refit without generated profiles (251)</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>RNA preferences</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Refit without initial measurement</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Gaussian (251)</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Fixed linked</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Initial draws</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Fresh uniform</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Gaussian</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN controller settings</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>RNA preferences (251)</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Initial draws (251)</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Fresh uniform (251)</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN controller settings (251)</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Refit without initial measurement (251)</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
 <!-- end follow-ups -->
 
 </section>
