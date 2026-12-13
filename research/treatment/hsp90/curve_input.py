@@ -36,7 +36,7 @@ def panel():
     return q
 
 
-def selected(q):
+def selected(q, extra=False):
     lib = catalogue.library().rename(columns={"key": "inchikey"})
     ids = q[["key", "name", "inchikey"]].merge(lib, on="inchikey", validate="1:m")
     a = catalogue.info()
@@ -45,10 +45,15 @@ def selected(q):
         & (a.pert_time == 24)
         & a.cell_iname.eq("A549")
         & a.pert_dose.gt(0)
-        & a.pert_dose.le(1.2)
+        & a.pert_dose.le(3.36 if extra else 1.2)
     ]
     b = a.merge(ids, on="pert_id", validate="m:1")
-    part = b[b.key.isin(SERIES) | b.pert_dose.ge(START)]
+    if extra == "windows":
+        part = b[b.pert_dose.between(0.040, 0.042) | b.pert_dose.between(0.120, 0.125)]
+    elif extra:
+        part = b[b.pert_dose.between(0.36, 0.38) | b.pert_dose.between(3.30, 3.36)]
+    else:
+        part = b[b.key.isin(SERIES) | b.pert_dose.ge(START)]
     return (
         part[
             [
@@ -67,10 +72,15 @@ def selected(q):
     )
 
 
-def raw_curve(q, rebuild, write):
+def raw_curve(q, rebuild, write, extra=False):
+    tag, cached = {
+        False: ("curve", CACHE_FILE),
+        True: ("additional", CACHE / "harmine_extra.npz"),
+        "windows": ("windows", CACHE / "airway_windows.npz"),
+    }[extra]
     genes = pd.read_csv(CORE / "direction.csv", keep_default_na=False).gene
     if rebuild:
-        frame = selected(q)
+        frame = selected(q, extra)
         verify(MATRIX)
         with h5py.File(MATRIX, "r") as h:
             ids = pd.Index(h["0/META/COL/id"][:].astype(str).ravel())
@@ -89,26 +99,26 @@ def raw_curve(q, rebuild, write):
             frame["in_matrix"] = pos >= 0
             take = pos[pos >= 0]
             order = np.argsort(take)
-            if min(j) < 0 or len(take) < 150:
+            if min(j) < 0 or len(take) < (2 if extra else 150):
                 raise ValueError("Matrix coverage")
             arr = select(h["0/DATA/0/matrix"], take[order])[:, j][np.argsort(order)]
-        save(HERE / "curve_source.csv", frame, write)
+        save(HERE / (tag + "_source.csv"), frame, write)
         np.savez_compressed(
-            CACHE_FILE,
+            cached,
             ids=np.asarray(frame.sig_id[frame.in_matrix], dtype=str),
             genes=np.asarray(genes, dtype=str),
             values=arr,
         )
-    frame = pd.read_csv(HERE / "curve_source.csv", float_precision="round_trip")
+    frame = pd.read_csv(HERE / (tag + "_source.csv"), float_precision="round_trip")
     f = frame[frame.in_matrix].copy()
-    with np.load(CACHE_FILE, allow_pickle=False) as a:
+    with np.load(cached, allow_pickle=False) as a:
         np.testing.assert_array_equal(f.sig_id, a["ids"])
         np.testing.assert_array_equal(genes, a["genes"])
         x = pd.DataFrame(a["values"].astype(float), index=f.sig_id, columns=genes)
     if not f.sig_id.is_unique or len(genes) != 978 or not np.isfinite(x).all().all():
         raise ValueError("Bad profiles")
     save(
-        HERE / "curve_hash.json",
+        HERE / (tag + "_hash.json"),
         {"signatures": len(x), "sha256": tensor_digest(x.values)},
         write,
     )
@@ -197,8 +207,14 @@ if __name__ == "__main__":
     p.add_argument("root", type=Path)
     p.add_argument("--source", action="store_true")
     p.add_argument("--write", action="store_true")
+    subset = p.add_mutually_exclusive_group()
+    subset.add_argument("--additional", action="store_true")
+    subset.add_argument("--windows", action="store_true")
     args = p.parse_args()
     main = panel()
+    if args.additional or args.windows:
+        raw_curve(main, args.source, args.write, "windows" if args.windows else True)
+        raise SystemExit(0)
     growth(args.root / "independent", main, args.write)
     info, values = raw_curve(main, args.source, args.write)
     rounded(info, values, main, args.write)

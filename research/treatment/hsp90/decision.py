@@ -252,7 +252,7 @@ def freeze(write=False, train=False):
             .to_list()
         )
     cache = CACHE / "inflamed.npz"
-    if write:
+    if write or not cache.is_file():
         np.savez_compressed(cache, **pred)
     with np.load(cache, allow_pickle=False) as archive:
         for k in FULL:
