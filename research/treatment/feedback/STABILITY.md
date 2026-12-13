@@ -1,0 +1,5 @@
+# How much do the exact controller proposals matter?
+
+13 December 2026 · Stability check only. While verifying the secondary configuration we fed its 20 bone examples for population 22 to an independent standalone implementation of the same search. Both runs completed all 1,200 updates and produced 24 settings. The ordered inputs had identical hashes and the resulting weights differed. We had not scored these lists against any later outcomes. The [registered settings](ADDITION.md) remain the scored comparison. Never substitute a more favorable result.
+
+Repeat the standalone check on both example populations in all three scenarios. Record the first standalone draws, each input hash, exact vector agreement, support on the two source screens and overlap of the selected target IDs. Show any changes in yield after committing the lists. Keep the seeds, data, candidate order and reward fixed. Inspect interim generator, critic, prior and minibatch traces for the original bone discrepancy. A matching trace on one rerun does not prove portability. A different selection undermines a claim of reproducibility, regardless of its yield.
