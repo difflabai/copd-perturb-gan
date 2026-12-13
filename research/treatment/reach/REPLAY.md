@@ -9,6 +9,7 @@ cd "$LUNG/research/treatment/reach"
 unset PYTHONPATH
 export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_CBWR=COMPATIBLE
 export BRIDGE="${BRIDGE:-$PWD}" LINCS="${LINCS:-$PWD}"
+export TRIALS="${TRIALS:-$PWD}" MEDROOT="${MEDROOT:-$PWD}"
 python -B -m unittest test_review
 python -B review.py
 ```

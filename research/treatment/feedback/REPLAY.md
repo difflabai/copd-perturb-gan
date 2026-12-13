@@ -7,13 +7,14 @@ cd "$LUNG/research/treatment/feedback"
 unset PYTHONPATH
 export MKL_CBWR=COMPATIBLE MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
 export LINCS="${LINCS:-$PWD}" BRIDGE="${BRIDGE:-$PWD}"
+export TRIALS="${TRIALS:-$PWD}" MEDROOT="${MEDROOT:-$PWD}"
 python -B membership.py
 python -B -m unittest discover -v
 python -B choose.py
 python -B adjudicate_feedback.py
 ```
 
-The two cache variables are needed when importing the shared forecast code. The replay above uses neither set of raw expression files. [Recreate the model inputs](../mechanisms/REPLAY.md) first to run fresh neural inference.
+The cache variables are needed when importing the shared code. For the committed results they may point to empty directories. [Recreate the model inputs](../mechanisms/REPLAY.md) first to run fresh neural inference.
 
 ## Retraining and auditing
 
