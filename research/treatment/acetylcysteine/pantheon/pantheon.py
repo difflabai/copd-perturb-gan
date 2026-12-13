@@ -135,6 +135,7 @@ def points_at(path, axis, arm, event, days):
         "x_0": xs[0],
         "x_360": xs[-1],
         "x_end": edge[-1],
+        "end_risk": risk[-1],
     }
 
 
@@ -180,6 +181,10 @@ def aggregate(rows):
         v = {}
         for a in ARM:
             items = [lookup[t, a, i] for i in (1, 2, 3)]
+            require(
+                all(0 <= p["low"] <= p["risk"] <= p["high"] <= 1 for p in items),
+                "Invalid range",
+            )
             require(
                 all(p["risk"] >= q["risk"] for p, q in itertools.pairwise(items)),
                 "Unordered risks",
