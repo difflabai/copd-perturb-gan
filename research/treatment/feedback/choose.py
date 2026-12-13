@@ -8,7 +8,8 @@ import pandas as pd
 # isort: off
 from membership import TASKS, directory, panel, round_dir, save
 from fitness import MODES, W, compare, held, initial, ridge, sources
-from generate import archive
+from feedback_train import archive
+from controller import retrieve
 from choose_policy import winner_data
 from controllers import PRIMARY
 from forecast import TITLE
@@ -26,6 +27,7 @@ BEST = "Initial draws"
 FRESH = "Fresh uniform"
 NORMAL = "Gaussian"
 RIDGE = "Supervised ridge"
+CONTROL = "ParticleGAN controller settings"
 END = {
     "copd": "Four-day airway growth Z > 1.96 at 5 µM.",
     "osteo": "Day 14 ALP/DNA at least control and MTS at least 80% at both times.",
@@ -99,6 +101,8 @@ def run(d, mode, seed):
         NORMAL: gaussian(elites, seed),
         RIDGE: ridge(a["initial"])[None, :],
     }
+    if mode == "full":
+        candidates[CONTROL] = retrieve(d, seed, elites)
     for method, weights in candidates.items():
         if weights is None:
             stats.append(
