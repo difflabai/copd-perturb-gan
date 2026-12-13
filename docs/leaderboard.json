@@ -11192,6 +11192,725 @@
         "research/treatment/hdac6/README.md": "c6da4bf951238640ad1f61f635d75e0496129513c5143d0213456ed17281fd88",
         "research/rounds/2026-12-12-tubulin-beas-2b/outcomes.csv": "12ec7fdf4cdc6a151339d95d4c03662de0e67172acf9808f718f1e4d6149b25a"
       }
+    },
+    {
+      "id": "2026-12-13-feedback",
+      "status": "Awaiting outcomes",
+      "title": "COPD · Follow-up after an initial assay",
+      "endpoint": "Four-day airway growth Z > 1.96 at 5 µM.",
+      "design": "Retrospective. Five of 64 parents in 59 families. Fit on two other assays without overlapping families. Known historical results. Numerical failures omitted and recorded.",
+      "source": "research/treatment/feedback/PROTOCOL.md",
+      "results": [
+        {
+          "method": "Initial measurement",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": null
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": null
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": null
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": null
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Fixed linked",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "Z-VAD-FMK@5uM",
+              "hit": null
+            },
+            {
+              "id": "ITSA-1@5uM",
+              "hit": null
+            },
+            {
+              "id": "Phosphoramidon@5uM",
+              "hit": null
+            },
+            {
+              "id": "AAF-CMK@5uM",
+              "hit": null
+            },
+            {
+              "id": "KN-62@5uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "RNA preferences",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "Calpeptin@5uM",
+              "hit": null
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": null
+            },
+            {
+              "id": "TPCK@5uM",
+              "hit": null
+            },
+            {
+              "id": "MC-1293@5uM",
+              "hit": null
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": null
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": null
+            },
+            {
+              "id": "Terreic acid@5uM",
+              "hit": null
+            },
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": null
+            },
+            {
+              "id": "BML-266@5uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Elite mean",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": null
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": null
+            },
+            {
+              "id": "Terreic acid@5uM",
+              "hit": null
+            },
+            {
+              "id": "BML-266@5uM",
+              "hit": null
+            },
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Initial draws",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "SB-202190@5uM",
+              "hit": null
+            },
+            {
+              "id": "BML-266@5uM",
+              "hit": null
+            },
+            {
+              "id": "Butyrolactone 3@5uM",
+              "hit": null
+            },
+            {
+              "id": "Dec-RVKR-CMK@5uM",
+              "hit": null
+            },
+            {
+              "id": "Suberoyl bis-hydroxamic acid@5uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Fresh uniform",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "Terreic acid@5uM",
+              "hit": null
+            },
+            {
+              "id": "Acivicin@5uM",
+              "hit": null
+            },
+            {
+              "id": "AAF-CMK@5uM",
+              "hit": null
+            },
+            {
+              "id": "5-Nitroisatin@5uM",
+              "hit": null
+            },
+            {
+              "id": "BML-244@5uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Gaussian",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "5-Nitroisatin@5uM",
+              "hit": null
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": null
+            },
+            {
+              "id": "Dec-RVKR-CMK@5uM",
+              "hit": null
+            },
+            {
+              "id": "BML-266@5uM",
+              "hit": null
+            },
+            {
+              "id": "Acivicin@5uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Supervised ridge",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": null
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": null
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": null
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": null
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN controller settings",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "SB-202190@5uM",
+              "hit": null
+            },
+            {
+              "id": "BML-266@5uM",
+              "hit": null
+            },
+            {
+              "id": "Butyrolactone 3@5uM",
+              "hit": null
+            },
+            {
+              "id": "Dec-RVKR-CMK@5uM",
+              "hit": null
+            },
+            {
+              "id": "Suberoyl bis-hydroxamic acid@5uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Refit without generated profiles",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": null
+            },
+            {
+              "id": "Terreic acid@5uM",
+              "hit": null
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": null
+            },
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": null
+            },
+            {
+              "id": "5-Nitroisatin@5uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Refit without initial measurement",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "Terreic acid@5uM",
+              "hit": null
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": null
+            },
+            {
+              "id": "SC-514@5uM",
+              "hit": null
+            },
+            {
+              "id": "SU 4312@5uM",
+              "hit": null
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "RNA preferences (251)",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "MC-1293@5uM",
+              "hit": null
+            },
+            {
+              "id": "Suberoyl bis-hydroxamic acid@5uM",
+              "hit": null
+            },
+            {
+              "id": "Valproic acid hydroxamate@5uM",
+              "hit": null
+            },
+            {
+              "id": "ML-7@5uM",
+              "hit": null
+            },
+            {
+              "id": "5-Nitroisatin@5uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN (251)",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": null
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": null
+            },
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": null
+            },
+            {
+              "id": "Hypericin@5uM",
+              "hit": null
+            },
+            {
+              "id": "Terreic acid@5uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Elite mean (251)",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": null
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": null
+            },
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": null
+            },
+            {
+              "id": "Hypericin@5uM",
+              "hit": null
+            },
+            {
+              "id": "5-Nitroisatin@5uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Initial draws (251)",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "Dec-RVKR-CMK@5uM",
+              "hit": null
+            },
+            {
+              "id": "BML-266@5uM",
+              "hit": null
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": null
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": null
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Fresh uniform (251)",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "SB-202190@5uM",
+              "hit": null
+            },
+            {
+              "id": "Butyrolactone 3@5uM",
+              "hit": null
+            },
+            {
+              "id": "BML-266@5uM",
+              "hit": null
+            },
+            {
+              "id": "Dec-RVKR-CMK@5uM",
+              "hit": null
+            },
+            {
+              "id": "BML-244@5uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Gaussian (251)",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "AG-1296@5uM",
+              "hit": null
+            },
+            {
+              "id": "NCH-51@5uM",
+              "hit": null
+            },
+            {
+              "id": "Isonicotinamide@5uM",
+              "hit": null
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": null
+            },
+            {
+              "id": "SC-514@5uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Supervised ridge (251)",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": null
+            },
+            {
+              "id": "AG-1296@5uM",
+              "hit": null
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": null
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": null
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN controller settings (251)",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "Dec-RVKR-CMK@5uM",
+              "hit": null
+            },
+            {
+              "id": "BML-266@5uM",
+              "hit": null
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": null
+            },
+            {
+              "id": "SB-203580@5uM",
+              "hit": null
+            },
+            {
+              "id": "BML-278@5uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Refit without generated profiles (251)",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "AG-1296@5uM",
+              "hit": null
+            },
+            {
+              "id": "TYRPHOSTIN AG 1295@5uM",
+              "hit": null
+            },
+            {
+              "id": "Kenpaullone@5uM",
+              "hit": null
+            },
+            {
+              "id": "AGK2@5uM",
+              "hit": null
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Refit without initial measurement (251)",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 5,
+          "yield_bounds": [
+            0.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "Acivicin@5uM",
+              "hit": null
+            },
+            {
+              "id": "Butyrolactone 3@5uM",
+              "hit": null
+            },
+            {
+              "id": "SC-514@5uM",
+              "hit": null
+            },
+            {
+              "id": "Terreic acid@5uM",
+              "hit": null
+            },
+            {
+              "id": "CL-82198@5uM",
+              "hit": null
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-13-feedback/round.json": "9146876c9caebcb8463f8d75fa8c99c05967c513efb066d125f0560a5276ad76",
+        "research/rounds/2026-12-13-feedback/picks.json": "ca6aea5dfafef83371236e7c36b520ebc279d1a6f29484a7cbc7b5c89c9b92bc",
+        "research/treatment/feedback/PROTOCOL.md": "c603089f85a3c7f84f86070751c2c06e6cee81890214cb3d2d7df93e20389c2f"
+      }
     }
   ]
 }

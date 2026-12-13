@@ -430,6 +430,12 @@ Cellular tubulin EC50 at or below 300 nM. This tests transfer from enzyme assays
 | Measured enzyme | 0 / 5 | 0 |
 | Trees, selectivity | 0 / 5 | 0 |
 
+### COPD · Follow-up after an initial assay
+
+Four-day airway growth Z > 1.96 at 5 µM. Retrospective. Five of 64 parents in 59 families. Fit on two other assays without overlapping families. Known historical results. Numerical failures omitted and recorded. [Source](research/treatment/feedback/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-13-feedback/picks.json)
+
+Awaiting outcomes.
+
 <!-- end follow-ups -->
 
 ## Next experiment
