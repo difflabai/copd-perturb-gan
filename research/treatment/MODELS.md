@@ -1,6 +1,6 @@
 # Which ParticleGAN and formulation ran?
 
-The current treatment fits in all three projects use [ParticleGAN 0.18.0](https://pypi.org/project/particlegan/0.18.0/) and the same [ALZ Unified v17 settings](formulation.json). We checked the latest published version on 12 December 2026. The active file gives the current release and wheel. We keep the [archived source](formulation.source.json) byte for byte to verify provenance. All recipe settings must match exactly. A checkpoint carries the source hash and its own actual training release. The running package version is checked separately in [the training code](current_v17/v17.py) and against each saved model. The wheel SHA-256 is `78d6c4ae71745f9da769792e64e91bab45648ea361ac895608db2e5fe930d9b8`.
+The current treatment cell-profile fits in all three projects use [ParticleGAN 0.18.0](https://pypi.org/project/particlegan/0.18.0/) and the same [ALZ Unified v17 settings](formulation.json). We checked the latest published version on 13 December 2026. The active file gives the current release and wheel. We keep the [archived source](formulation.source.json) byte for byte to verify provenance. All recipe settings must match exactly. A checkpoint carries the source hash and its own actual training release. The running package version is checked separately in [the training code](current_v17/v17.py) and against each saved model. The wheel SHA-256 is `78d6c4ae71745f9da769792e64e91bab45648ea361ac895608db2e5fe930d9b8`.
 
 | Training group | Splits | Joint fits | Pairs of separate fits |
 | --- | ---: | ---: | ---: |
@@ -17,6 +17,14 @@ Across 32 tissue and fold combinations we reproduced the final outputs from **64
 We also [trained baseline outcome models in people](https://github.com/difflabai/alz-perturb-gan/blob/89456b8/research/treatment/monitoring/fit_checks.csv) using the same package and both settings from ALZ. All 54 runs record 0.18.0 and were replayed. The two variants gave identical draws at matched checkpoints. We count them as a single result.
 
 The [N-acetylcysteine study](acetylcysteine/README.md) adds 12 separate participant-level runs on 0.18.0 with the primary v17 settings. These cover three folds, two training sizes and two seeds. We checked all [36 sets of draws](acetylcysteine/fit_checks.csv) from private weights. This is a time-to-first-event comparison, separate from the tissue models above.
+
+## Separate uses of the generator
+
+For the [RNA search](mechanisms/README.md) and the [cross-study screen](feedback/README.md), the installed library also proposed vectors of 16 decision preferences. The primary controller used the ALZ recipe with 1,200 preference updates. The [secondary game settings](feedback/ADDITION.md) used the same release and Unified v17 family with 256 particles, 12 latent values and batches of 128. These settings apply only to the second controller comparison. Cell-state training retained the ALZ settings.
+
+Of six full cross-study primary fits, three completed. Both bone-target fits and the second neural-target fit failed. The six game configurations finished. The [reproducer and import-order checks](feedback/NUMERICS.md) document the precision issue and changes in winning choices. No local patch was used for predictions. [Replay the ranking and test the archived draws](feedback/REPLAY.md).
+
+## Verification
 
 Run this check from the COPD treatment directory in the [pinned environment](requirements.txt). Set the three arguments to the roots of the treatment PR checkouts.
 
