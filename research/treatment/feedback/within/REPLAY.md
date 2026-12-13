@@ -17,6 +17,7 @@ python -B more_results.py
 python -B input_checks.py
 python -B refit_lists.py
 python -B refit_results.py
+python -B proposal_summary.py
 ```
 
 The scripts verify the stored values by default. To produce a separate set of artifacts use a fresh working tree and `--write`. Never write with `--controls`, which only tests the comparison workflow. Commit participant-free lists and their locks before scoring. This is a historical comparison. All biological outcomes had been examined before the protocol.
@@ -42,3 +43,4 @@ done
 * The [ten-slot lists](more_slots.py) append the original five choices to the first five of regression, skipping duplicates and filling from the original regression order. There is no new search. [Scoring](more_results.py) verifies the locked lists and reports all budgets from five through ten.
 * [Input checks](input_checks.py) change one group at a time on a previously chosen rule. Removing an encoder also removes every mixed forecast containing it. Recalculate the spread on the retained forecasts. Keep the preferences fixed and verify that all original choices and the two original sensitivities replay exactly.
 * [Refit the regression](refit_lists.py) with the specified groups removed on both training and test inputs. The previously published choices must still match with all inputs. The [outcome join](refit_results.py) checks the list, weights and design hashes. The columns beginning with `original`, `matched_full`, `simple` and `early` compare with the original full-data regression, the same training size with all forecasts, the same training size without neural forecasts, and the first measurement. Family sensitivity removes credit for one hit family. The paired tail uses [family sign reversals](../adjudicate_feedback.py). This describes the observed sets and does not correct for multiple comparisons. The `passes` flag is for an individual ten-slot row. The [follow-up criterion](INPUTS.md) requires all three training comparisons to agree.
+* [Check the proposal populations](proposal_summary.py) using the three frozen histories, nominations and corresponding measurements. Reconstruct the choice from the original selection scores and index tie-break before counting test hits in each population. These are repeated uses of the same outcomes.

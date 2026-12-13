@@ -26,7 +26,9 @@ Numbers give hits / assay warnings. An airway hit is a growth response, a bone h
 
 We used the [released ParticleGAN 0.18.0](../../MODELS.md) generator twice. The tissue models used the ALZ Unified v17 formulation. For the separate controller search, 14 weights combine the [linked RNA forecasts](../../mechanisms/README.md), chemical neighbors and disagreement. Weight 15 controls the initial measurement. Weight 16 changes the score as similar compounds enter the list. The underlying models include Google CellGemma E4B, ChemBERTa and three neuronal networks. They contribute predictions through a common scoring rule.
 
-Each controller keeps the same settings during a round. We kept 20 of 64 initial controllers using hits minus warnings on training families. Each completed ParticleGAN run proposed 24 new controllers after 1,200 updates. We chose one on separate selection families and held its settings fixed on test families. The game used 24 examples. Our comparison used 20 to keep the same training set size as the earlier RNA search. We compared the ALZ controller recipe with a separate [game configuration](../ADDITION.md). We also tested much cheaper ways to propose or combine preferences.
+The [v22 knight search](https://github.com/mikkel/grimpack/blob/1a6d06639e0133aae655bd664a90ff4297fd75d4/tools/learn.py#L20-L21) kept **20 of 64** examples and generated **24** proposals. The [player report](https://github.com/mikkel/grimpack/blob/1a6d06639e0133aae655bd664a90ff4297fd75d4/docs/BALANCE.md#L224-L256) distinguishes the best ParticleGAN player, `particle6`, from the overall validation winner, `uniform23`. The [separate pack search](https://github.com/mikkel/grimpack/blob/bbe97f17d21fa91090c446d38eef8943a8c71607/docs/HUNT.md#L389-L393) used 24 examples.
+
+Our runs kept 20 of 64 starting preference vectors by hits minus warnings on training families. Each completed run proposed 24 controllers after 1,200 updates. We chose one on separate selection families and held its settings fixed on test families. The [game configuration](../ADDITION.md) uses the knight’s generator and trainer settings. The medical decisions, reward and validation scheme differ. We also used the ALZ controller recipe and several inexpensive controls.
 
 | Study | Training entries (families) | Selection entries (families) | Test entries (families) | Test hits / warnings |
 |---|---:|---:|---:|---:|
@@ -37,6 +39,25 @@ Each controller keeps the same settings during a round. We kept 20 of 64 initial
 The [RNA refit](../extension/README.md) excluded relatives of all 419 entries. Some development families had been used to train a neuronal network. No test family had this known overlap. Exposure during foundation-model pretraining remains uncertain. The smaller regression trained on half of each study’s initial families found the same number of hits as the full regression in all three studies.
 
 **The selection step mattered.** Each of five completed ALZ-setting runs offered just one distinct selection set from 24 proposals. The first primary neural fit failed numerically. The six game runs offered 15–22 different selection sets and 18–21 distinct test sets each. The rule for selecting among those options did not consistently identify which ones would work on different chemical families. Neither controller met the [replication criteria](PROTOCOL.md) in any study. A more useful result would have to persist in independent data and reach the relevant function at tolerable exposure.
+
+## Did the generator propose good lists that selection discarded?
+
+**Yes in the airway screen.** The game settings put at least one hit in more lists than fresh uniform sampling in both populations. Yet the one controller chosen on separate families missed all three test hits both times. Neither winning selection score was tied. Most of the apparent enrichment comes from repeatedly proposing two related chemicals. In the second population a simple Gaussian sampler did even better, including on the selected list.
+
+Each entry counts how many of the **24** proposals had a confirmed hit among their five choices. The last column shows the hit count among the five choices from the selected game controller. No controller was reselected after seeing these outcomes.
+
+| Assay and seed | Game settings | Fresh uniform | Matched Gaussian | Selected game hits out of five |
+|---|---:|---:|---:|---:|
+| Airway 22 | 9 | 6 | 4 | 0 |
+| Airway 251 | 16 | 7 | 21 | 0 |
+| Bone 22 | 22 | 18 | 19 | 4 |
+| Bone 251 | 21 | 24 | 23 | 2 |
+| Neuron–glia 22 | 3 | 3 | 8 | 0 |
+| Neuron–glia 251 | 6 | 6 | 5 | 1 |
+
+These are repeated nominations on the same compounds. A randomly chosen five in bone has more opportunities for a hit than in the neuronal screen. A list can contain both hits and warnings. Across the two game runs in bone, the 120 slots per run included 50 hits each time but 30 and 40 warnings. In the neuronal screen the initial game run also filled six slots across proposals with the same unresolved compound. No patient or donor sample size increases.
+
+[Full counts by method and compound](proposal_summary.csv) · [Recheck 432 lists and the original selection decisions](proposal_summary.py)
 
 ## Did the networks help?
 
