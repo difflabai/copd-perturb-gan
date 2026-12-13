@@ -95,6 +95,30 @@ class Review(unittest.TestCase):
         self.assertEqual(s.loc["total", "other_warning"], 1)
         self.assertEqual(s.loc["unbound", "within"], 0)
 
+    def test_model_anchor_is_not_exposure(self):
+        a = pd.DataFrame(
+            [
+                {
+                    "study": "osteo",
+                    "um": 3.0,
+                    "key": "a",
+                    "outcome": "pass",
+                    "warning": False,
+                    "unbound": 20,
+                    "third": 6,
+                    "triple": 20,
+                    "total": 20,
+                }
+            ]
+        )
+        v, summary = cell(a)
+        self.assertEqual(v.prompt_um.item(), 3)
+        self.assertTrue(v.um.isna().all() and v.over_free.isna().all())
+        self.assertEqual(summary.with_level.sum(), 0)
+        self.assertEqual(summary.within.sum(), 1)
+        self.assertTrue(v.any_candidate.item())
+        self.assertFalse(v.unbound_candidate.item())
+
     def test_two_clear_levels(self):
         q = pd.DataFrame(
             [

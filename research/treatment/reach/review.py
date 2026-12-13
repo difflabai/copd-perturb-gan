@@ -59,19 +59,25 @@ def cell(v):
     }:
         raise ValueError("Ambiguous functional outcomes")
     q["pass_clear"] = q.outcome.eq("pass") & ~q.warning
+    # In the epigenetic library 3 µM is the model anchor only. The article
+    # refers to manufacturer-specific concentrations without tabulating them.
+    q["prompt_um"] = q.um
+    q.loc[q.study.eq("osteo"), "um"] = np.nan
+    q["dose_known"] = q.um.notna()
     q["over_free"] = q.um / q.unbound
     rows = []
     for limit in LIMITS:
         mask = covered(q, "um", limit)
         q[limit + "_candidate"] = mask & q.pass_clear
         s = q.assign(
-            level=mask,
+            level=mask & q.dose_known,
             hit=q.pass_clear,
             pass_level=q[limit + "_candidate"],
             alert=q.warning,
         )
         parents = s.groupby(BY).agg(
             level=("level", "max"),
+            known=("dose_known", "max"),
             pass_any=("hit", "max"),
             hit=("pass_level", "max"),
             alert=("alert", "max"),
@@ -84,6 +90,7 @@ def cell(v):
                     "reference": limit,
                     "parents": len(g),
                     "clinical": g.clinical.notna().sum(),
+                    "dose_known": g.known.sum(),
                     "with_level": g.level.sum(),
                     "pass_any": g.pass_any.sum(),
                     "within": g.hit.sum(),
