@@ -3,38 +3,110 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Smoking-related COPD treatment research · DiffLab</title>
+<title>Preventing repeat COPD flare-ups · DiffLab</title>
 <link rel="icon" href="brand/favicon-32.png">
 <link rel="stylesheet" href="brand/tokens.css">
 <link rel="stylesheet" href="brand/fonts.css">
 <link rel="stylesheet" href="research.css">
 </head>
 <body>
-<a class="skip" href="#research-approach">Skip to research</a>
-<header><div class="wrap mast">
-<a href="https://difflab.ai/" aria-label="DiffLab home"><img class="logo" src="brand/lockup-dark.png" alt="difflab.ai"></a>
-<nav class="programs" aria-label="Research programs"><a href="https://difflabai.github.io/alz-perturb-gan/">Alzheimer’s</a><a href="https://difflabai.github.io/osteoporosis-perturb-gan/">Osteoporosis</a><a href="./" aria-current="page">COPD</a></nav>
-</div></header>
-<main>
-<div class="intro"><div class="wrap hero">
-<div><p class="eyebrow">Research snapshot · 12 December 2026</p><h1>Smoking-related COPD treatment research</h1><p><strong>For people still having flare-ups, identify which attacks the treatment can prevent.</strong> In <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/trial_effects/README.md">two trials of dupilumab</a>, people with frequent attacks and high eosinophils despite maintenance treatment had fewer moderate or severe flare-ups. A quality-of-life difference was less consistent. For someone still smoking, <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/cessation/README.md">help with quitting</a> addresses the ongoing injury. Neither comparison establishes repair.</p>
-<p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/acetylcysteine/README.md">What to investigate next</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/trial_effects/TRIALS.md">All 21 placebo comparisons</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/activity/share.md">Walking and breathlessness</a></p>
+<a class="skip" href="#findings">Skip to findings</a>
+<header>
+  <div class="wrap mast">
+    <a class="brand" href="https://difflab.ai/" aria-label="DiffLab home"><img src="brand/lockup-dark.png" alt="difflab.ai"></a>
+    <nav class="programs" aria-label="Research programs"><a href="https://difflabai.github.io/alz-perturb-gan/">Alzheimer’s</a><a href="https://difflabai.github.io/osteoporosis-perturb-gan/">Osteoporosis</a><a href="./" aria-current="page">COPD</a></nav>
+  </div>
+</header>
+<main id="findings">
+  <div class="section-bar"><nav class="wrap contents" aria-label="Report sections">
+    <a href="#in-people">In people</a><a href="#in-the-lab">In the lab</a>
+    <a href="#next-experiment">Next tests</a>
+    <a href="#what-did-the-models-add">Models</a>
+    <a href="#archive">Archive</a>
+  </nav></div>
+
+<section class="feature lead" id="in-people">
+  <div class="wrap comparison">
+    <div class="finding">
+      <p class="eyebrow">COPD <span>/</span> In people</p>
+      <h1>Most of the difference came from repeat flare-ups</h1>
+      <p>In PANTHEON, the acetylcysteine group had an estimated <strong>23 fewer flare-ups per 100 people</strong> than the placebo group by day 360. Second and third attacks accounted for <strong>18 of those 23</strong>.</p>
+
+    </div>
+    <figure>
+      <a class="enlarge" href="people.svg" aria-label="Open full-size chart. From the trial curves, an estimated 5.1 fewer first, 10.4 fewer second and 7.7 fewer third flare-ups per 100 people with acetylcysteine.">
+        <img src="people.svg" width="540" height="297" alt="From the trial curves, an estimated 5.1 fewer first, 10.4 fewer second and 7.7 fewer third flare-ups per 100 people with acetylcysteine.">
+      </a>
+      <figcaption>
+        <details><summary>View as a table</summary><table><caption>Fewer flare-ups per 100 people</caption><thead><tr><th scope="col">Flare-up</th><th scope="col">Estimated difference per 100</th></tr></thead><tbody><tr><th scope="row">First flare-up</th><td>5.1</td></tr><tr><th scope="row">Second flare-up</th><td>10.4</td></tr><tr><th scope="row">Third flare-up</th><td>7.7</td></tr></tbody></table></details>
+        <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/acetylcysteine/pantheon/burden.csv">Source data</a>
+      </figcaption>
+    </figure>
+    <div class="context">
+      <p>We counted up to three attacks per person from published curves. A <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/acetylcysteine/README.md">second trial</a> found no clear benefit for total flare-ups or lung function.</p>
+
+      <div class="question"><p><strong>For people using daily inhalers, can acetylcysteine prevent repeat attacks that need medical care?</strong></p>
 </div>
-<div class="count"><strong>355</strong><span>marketed drugs screened</span><a href="#benchmark-leaderboard">View benchmark ↓</a></div>
-</div></div>
-<div class="wrap layout">
-<nav class="contents" aria-label="Report sections"><a href="#research-approach">Research approach</a><a href="#candidate-leaderboard">Candidate leaderboard</a><a href="#benchmark-leaderboard">Benchmark leaderboard</a><a href="#next-experiment">Next experiment</a><a href="#evidence-and-reproduction">Evidence and reproduction</a></nav>
-<article><section id="research-approach" class="level2">
-<h2>Research approach</h2>
+      <div class="sources"><p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/acetylcysteine/pantheon/README.md">How we counted</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/24621680/">Original trial</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/trial_effects/TRIALS.md">21 placebo comparisons and harms</a></p>
+</div>
+    </div>
+  </div>
+</section>
+<section class="feature" id="in-the-lab">
+  <div class="wrap comparison">
+    <div class="finding">
+      <p class="eyebrow">COPD <span>/</span> In the lab</p>
+      <h2>Two compounds cleared the growth cutoff</h2>
+      <p><strong>Apigenin and genistein</strong> stood out among five compounds chosen for their chemical similarity to earlier leads. The growth test used airway cells from one donor.</p>
+
+    </div>
+    <figure>
+      <a class="enlarge" href="candidates.svg" aria-label="Open full-size chart. Apigenin scored 3.23 and genistein 2.14, above the study cutoff of 1.96. Quercetin, 5-aza-2′-deoxycytidine and daidzein fell below it.">
+        <img src="candidates.svg" width="540" height="399" alt="Apigenin scored 3.23 and genistein 2.14, above the study cutoff of 1.96. Quercetin, 5-aza-2′-deoxycytidine and daidzein fell below it.">
+      </a>
+      <figcaption>
+        <details><summary>View as a table</summary><table><caption>Airway cell growth after four days</caption><thead><tr><th scope="col">Compound</th><th scope="col">Growth score (Z)</th></tr></thead><tbody><tr><th scope="row">Apigenin</th><td>+3.23</td></tr><tr><th scope="row">Quercetin</th><td>+0.27</td></tr><tr><th scope="row">Genistein</th><td>+2.14</td></tr><tr><th scope="row">5-Aza-2′-deoxycytidine</th><td>−0.30</td></tr><tr><th scope="row">Daidzein</th><td>+1.72</td></tr></tbody></table></details>
+        <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/airway/results.csv">Source data</a>
+      </figcaption>
+    </figure>
+    <div class="context">
+      <p>Growth alone tells us little about mucus clearance. <strong>Quercetin</strong> missed the cutoff, yet <a href="https://pubmed.ncbi.nlm.nih.gov/38468259/">another study</a> found a stronger airway barrier in cells from people with COPD.</p>
+
+      <div class="question"><p><strong>Do the cells move mucus more effectively at exposures the airways can tolerate?</strong></p>
+</div>
+      <div class="sources"><p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/airway/README.md">How we chose the five</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/40065746/">Original screen</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/reach/README.md">Exposure limits</a></p>
+</div>
+    </div>
+  </div>
+</section>
+  <div class="wrap follow-up">
+    <section id="next-experiment">
+      <h2>What to test next</h2>
+      <ul>
+<li><strong>Acetylcysteine.</strong> <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/acetylcysteine/CLARIFICATION.md">Verify the repeat counts</a> with individual follow-up times and prior attacks. In the two-year trial, 41 people in each group went to hospital for a flare-up.</li>
+<li><strong>ACY-1083.</strong> <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/hdac6/share.md">Compare transport and cell health</a> in airway samples from more donors. Beads moved faster in the original cultures, but the clearest difference was at a high concentration. A tolerable lung exposure remains unknown.</li>
+</ul>
+<p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/README.md">All treatment decisions</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/activity/share.md">Walking and breathlessness</a></p>
+
+    </section>
+    <section id="what-did-the-models-add">
+      <h2>What did the models add?</h2>
+      <p>Choosing by <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/airway/README.md">chemical similarity</a> found two growth signals in five picks. Each main CellGemma list found one. In a <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/feedback/within/README.md">separate comparison</a>, ParticleGAN found zero to two in five. The first measurement alone found two.</p>
+
+    </section>
+  </div>
+  <section class="wrap archive" id="archive">
+    <h2>Study archive</h2>
+    <p>Earlier rankings, model comparisons and methods. Each study defines its own measure of success.</p>
+    <details id="research-approach"><summary>How we chose what to test</summary><div class="record"><p><strong>For people still having flare-ups, identify which attacks the treatment can prevent.</strong> In <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/trial_effects/README.md">two trials of dupilumab</a>, people with frequent attacks and high eosinophils despite maintenance treatment had fewer moderate or severe flare-ups. A quality-of-life difference was less consistent. For someone still smoking, <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/cessation/README.md">help with quitting</a> addresses the ongoing injury. Neither comparison establishes repair.</p>
+<p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/acetylcysteine/README.md">What to investigate next</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/trial_effects/TRIALS.md">All 21 placebo comparisons</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/activity/share.md">Walking and breathlessness</a></p>
 <p>We separate ongoing smoke exposure, impaired mucus clearance, airway inflammation and loss of everyday activity. Each needs its own test. In <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/cessation/README.md">human airway data</a> a smoking marker tracked quitting better than the broad disease model. In a <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/cilia/model/README.md">concentration test</a> simply choosing the lower exposure more often preserved a higher fraction of ciliated cells than the model did. Tissue damage confounded those comparisons.</p>
 <p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/mechanisms/README.md">ParticleGAN, Google CellGemma and other pretrained networks</a> supplied inputs to a <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/feedback/README.md">search over 16 continuous preferences</a>. The primary list recovered the same two related compounds as the first measurement. On <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/feedback/extension/README.md">51 additional compounds</a>, the first measurement recovered four of six later growth hits and the primary lists recovered three each. Growth alone cannot establish better airway function. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/reach/README.md">Human exposure and measured RNA</a> narrow the follow-up further.</p>
 <p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/feedback/within/README.md">Training on the same airway assay</a> did not improve on the initial measurement. The two game controllers missed all three growth hits. Regression found the same two related compounds even without the neural forecasts.</p>
 <p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/transfer/README.md">An earlier linked model</a> compared RNA forecasts with pharmacology. Symptoms, walking, serious attacks and harms still require patient comparisons.</p>
 <p><strong>How the earlier screen worked.</strong> It evaluated 355 marketed drugs in three emphysema donor profiles. This was one finite model test. The <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/PROTOCOL.md">current search</a> includes drugs used anywhere, experimental compounds, behavior and devices. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/protocols/expanded.md">Original study</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/data/expanded_compounds.csv">Ingredients and routes</a></p>
-</section>
-<section id="candidate-leaderboard" class="level2">
-<h2>Candidate leaderboard</h2>
-<p><strong>Earlier screens.</strong> The tables preserve the original rankings and their endpoints. See the <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/README.md">Treatment decisions and model results</a> for which compounds merit follow-up now.</p>
+</div></details>
+<details id="candidate-leaderboard"><summary>Earlier candidate rankings · 355 marketed drugs screened</summary><div class="record"><p><strong>Earlier screens.</strong> These are the original model rankings. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/README.md">Current follow-up decisions</a> use the later measurements.</p>
 <p>Initial ranks use the predicted weaker-cohort cosine across 355 drugs. Positive values indicate a shift toward the smoking-exposed controls. Daptomycin was the only drug to pass the direction checks twice. The second run reused the same three donor prompts. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/results/expanded/screen_ranks.csv">All initial ranks</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/results/expanded/repeat_decisions.csv">Prespecified repeats</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/results/expanded/gate_repeat_decisions.csv">Additional repeats</a></p>
 <table>
 <thead>
@@ -70,10 +142,8 @@
 <li><strong>Supplement and nutrition evidence.</strong> In a 45-person COPD trial involving low weight or involuntary weight loss, a defined nutrition formulation yielded secondary signals on exercise-related fatigue and dyspnea against an isocaloric comparator. The product contained several ingredients. Vitamin D alone gave an exacerbation rate ratio of 0.90 (95% CI 0.67–1.21) in a separate trial among people with low vitamin D. Carry forward the population and the whole formulation for a symptom study. <a href="https://pubmed.ncbi.nlm.nih.gov/28891198/">Nutrition trial</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9348978/">Vitamin D trial</a></li>
 </ul>
 </section>
-</section>
-<section id="benchmark-leaderboard" class="level2">
-<h2>Benchmark leaderboard</h2>
-<p>This retrospective comparison asks which five drugs to pick if the goal is a <strong>measured RNA shift</strong> in the HCC515 lung cancer cell line. Of the 355 drugs, 55 had measurements in both A549 and HCC515. Rank these 55 by either the predicted AT2 response or the measured A549 response, using each drug’s weaker cosine across the two human disease signatures. Break ties by drug name. Score a pick as a hit if <em>both</em> HCC515 cosines are positive. HCC515 values enter the scoring step only. The source outcomes were public before this comparison. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/results/expanded/screen_ranks.csv">Compound-level data</a></p>
+</div></details>
+<details id="benchmark-leaderboard"><summary>All model comparisons</summary><div class="record"><p>This retrospective comparison asks which five drugs to pick if the goal is a <strong>measured RNA shift</strong> in the HCC515 lung cancer cell line. Of the 355 drugs, 55 had measurements in both A549 and HCC515. Rank these 55 by either the predicted AT2 response or the measured A549 response, using each drug’s weaker cosine across the two human disease signatures. Break ties by drug name. Score a pick as a hit if <em>both</em> HCC515 cosines are positive. HCC515 values enter the scoring step only. The source outcomes were public before this comparison. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/results/expanded/screen_ranks.csv">Compound-level data</a></p>
 <!-- begin scored round -->
 
 <table>
@@ -2199,18 +2269,29 @@
 <!-- end follow-ups -->
 
 </section>
-</section>
-<section id="next-experiment" class="level2">
-<h2>Next experiment</h2>
-<p>Verify <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/acetylcysteine/CLARIFICATION.md">the repeated-attack counts</a> in the Chinese acetylcysteine trial. Episodes after the first account for 72% of the crude gap in treated attacks. Both primary outcomes missed, and 41 people per arm had a hospitalization for an attack. Reanalyze recurrence with prior history, observation time and withdrawal. Separately compare <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/hdac6/share.md">transport in viable airway cells</a> at plausible airway exposure. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/README.md">All treatment decisions</a></p>
-</section>
-<section id="evidence-and-reproduction" class="level2">
-<h2>Evidence and reproduction</h2>
-<p>Run <code>python3 -B research/build.py --check</code> from the repository root to verify the scored round and report. The JSON includes each selected identity, outcome and input hash. <a href="leaderboard.json">Machine-readable leaderboard</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/round.py">Round adapter</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/PROTOCOL.md#replay-or-open-a-round">How to score the next round</a></p>
+</div></details>
+<details id="evidence-and-reproduction"><summary>Sources and reproduction</summary><div class="record"><p>Run <code>python3 -B research/build.py --check</code> from the repository root to verify the scored round and report. The JSON includes each selected identity, outcome and input hash. <a href="leaderboard.json">Machine-readable leaderboard</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/round.py">Round adapter</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/PROTOCOL.md#replay-or-open-a-round">How to score the next round</a></p>
 <p><a href="screen.html">Full 355-drug study</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/MODEL_CARD.md">Model card and weights</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/REPRODUCE.md">Reproduce the underlying screens</a></p>
-</section>
-</article>
-</div></main>
-<footer><div class="wrap"><a href="https://github.com/difflabai/copd-perturb-gan">Project repository ↗</a><a href="https://branding.difflab.ai/">DiffLab brand guide ↗</a></div></footer>
+</div></details>
+  </section>
+</main>
+<footer><div class="wrap">
+  <span>Report updated · 14 December 2026</span>
+  <a href="https://github.com/difflabai/copd-perturb-gan">Project repository ↗</a>
+  <a href="#findings">Back to top ↑</a>
+</div></footer>
+<script>
+// Open the right section for existing study bookmarks. The disclosures also work offline without JS.
+function revealRecord() {
+  const target = document.getElementById(location.hash.slice(1));
+  const section = target && target.closest('details');
+  if (section && !section.open) {
+    section.open = true;
+    target.scrollIntoView();
+  }
+}
+addEventListener('hashchange', revealRecord);
+revealRecord();
+</script>
 <script>function followStudyBookmark() { if (["how-much-confidence-does-the-screen-warrant", "screening-355-marketed-drugs-for-smoking-related-copd", "what-the-models-saw", "what-the-peptide-result-means", "which-signals-survived-a-second-run"].includes(location.hash.slice(1))) location.replace("screen.html" + location.search + location.hash); } addEventListener('hashchange', followStudyBookmark); followStudyBookmark();</script>
 </body></html>
