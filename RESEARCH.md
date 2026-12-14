@@ -1,10 +1,49 @@
-# Smoking-related COPD treatment research
+# Preventing repeat COPD flare-ups
+
+## In people
+
+### Most of the difference came from repeat flare-ups
+
+In PANTHEON, the acetylcysteine group had an estimated **23 fewer flare-ups per 100 people** than the placebo group by day 360. Second and third attacks accounted for **18 of those 23**.
+
+![From the trial curves, an estimated 5.1 fewer first, 10.4 fewer second and 7.7 fewer third flare-ups per 100 people with acetylcysteine.](docs/people.svg)
+
+We counted up to three attacks per person from published curves. A [second trial](research/treatment/acetylcysteine/README.md) found no clear benefit for total flare-ups or lung function.
+
+**For people using daily inhalers, can acetylcysteine prevent repeat attacks that need medical care?**
+
+[How we counted](research/treatment/acetylcysteine/pantheon/README.md) · [Original trial](https://pubmed.ncbi.nlm.nih.gov/24621680/) · [21 placebo comparisons and harms](research/treatment/trial_effects/TRIALS.md)
+
+## In the lab
+
+### Two compounds cleared the growth cutoff
+
+**Apigenin and genistein** stood out among five compounds chosen for their chemical similarity to earlier leads. The growth test used airway cells from one donor.
+
+![Apigenin scored 3.23 and genistein 2.14, above the study cutoff of 1.96. Quercetin, 5-aza-2′-deoxycytidine and daidzein fell below it.](docs/candidates.svg)
+
+Growth alone tells us little about mucus clearance. **Quercetin** missed the cutoff, yet [another study](https://pubmed.ncbi.nlm.nih.gov/38468259/) found a stronger airway barrier in cells from people with COPD.
+
+**Do the cells move mucus more effectively at exposures the airways can tolerate?**
+
+[How we chose the five](research/treatment/airway/README.md) · [Original screen](https://pubmed.ncbi.nlm.nih.gov/40065746/) · [Exposure limits](research/treatment/reach/README.md)
+
+## What did the models add?
+
+Choosing by [chemical similarity](research/treatment/airway/README.md) found two growth signals in five picks. Each main CellGemma list found one. In a [separate comparison](research/treatment/feedback/within/README.md), ParticleGAN found zero to two in five. The first measurement alone found two.
+
+## Next experiment
+
+- **Acetylcysteine.** [Verify the repeat counts](research/treatment/acetylcysteine/CLARIFICATION.md) with individual follow-up times and prior attacks. In the two-year trial, 41 people in each group went to hospital for a flare-up.
+- **ACY-1083.** [Compare transport and cell health](research/treatment/hdac6/share.md) in airway samples from more donors. Beads moved faster in the original cultures, but the clearest difference was at a high concentration. A tolerable lung exposure remains unknown.
+
+[All treatment decisions](research/treatment/README.md) · [Walking and breathlessness](research/treatment/activity/share.md)
+
+## Research approach
 
 **For people still having flare-ups, identify which attacks the treatment can prevent.** In [two trials of dupilumab](research/treatment/trial_effects/README.md), people with frequent attacks and high eosinophils despite maintenance treatment had fewer moderate or severe flare-ups. A quality-of-life difference was less consistent. For someone still smoking, [help with quitting](research/treatment/cessation/README.md) addresses the ongoing injury. Neither comparison establishes repair.
 
 [What to investigate next](research/treatment/acetylcysteine/README.md) · [All 21 placebo comparisons](research/treatment/trial_effects/TRIALS.md) · [Walking and breathlessness](research/treatment/activity/share.md)
-
-## Research approach
 
 We separate ongoing smoke exposure, impaired mucus clearance, airway inflammation and loss of everyday activity. Each needs its own test. In [human airway data](research/treatment/cessation/README.md) a smoking marker tracked quitting better than the broad disease model. In a [concentration test](research/treatment/cilia/model/README.md) simply choosing the lower exposure more often preserved a higher fraction of ciliated cells than the model did. Tissue damage confounded those comparisons.
 
@@ -18,7 +57,7 @@ We separate ongoing smoke exposure, impaired mucus clearance, airway inflammatio
 
 ## Candidate leaderboard
 
-**Earlier screens.** The tables preserve the original rankings and their endpoints. See the [Treatment decisions and model results](research/treatment/README.md) for which compounds merit follow-up now.
+**Earlier screens.** These are the original model rankings. [Current follow-up decisions](research/treatment/README.md) use the later measurements.
 
 Initial ranks use the predicted weaker-cohort cosine across 355 drugs. Positive values indicate a shift toward the smoking-exposed controls. Daptomycin was the only drug to pass the direction checks twice. The second run reused the same three donor prompts. [All initial ranks](results/expanded/screen_ranks.csv) · [Prespecified repeats](results/expanded/repeat_decisions.csv) · [Additional repeats](results/expanded/gate_repeat_decisions.csv)
 
@@ -559,10 +598,6 @@ Four-day airway growth Z > 1.96 at 5 µM. Historical outcomes known. Choose five
 | Game settings within assay (251) / no_early | 0 / 5 | 0 |
 
 <!-- end follow-ups -->
-
-## Next experiment
-
-Verify [the repeated-attack counts](research/treatment/acetylcysteine/CLARIFICATION.md) in the Chinese acetylcysteine trial. Episodes after the first account for 72% of the crude gap in treated attacks. Both primary outcomes missed, and 41 people per arm had a hospitalization for an attack. Reanalyze recurrence with prior history, observation time and withdrawal. Separately compare [transport in viable airway cells](research/treatment/hdac6/share.md) at plausible airway exposure. [All treatment decisions](research/treatment/README.md)
 
 ## Evidence and reproduction
 
