@@ -1,0 +1,45 @@
+seed,mode,stage,method,draws,unique_weights,unique_sets,mean_sd,mean_signed,best_signed
+22,full,initial,Initial draws,64,64,62,0.56462842073223751,-0.40625,3
+22,full,selection,ParticleGAN,24,24,1,0.001825943317795232,2,2
+22,full,selection,Elite mean,1,1,1,0,2,2
+22,full,selection,Initial draws,20,20,20,0.52490053197234587,1.6000000000000001,3
+22,full,selection,Fresh uniform,24,24,23,0.57177819544635378,0.66666666666666663,2
+22,full,selection,Gaussian,24,24,24,0.47732322243262604,1.5833333333333333,3
+22,full,selection,Supervised ridge,1,1,1,0,1,1
+22,full,selection,ParticleGAN controller settings,24,23,20,0.37960340058564923,1.4166666666666667,3
+22,no_state,initial,Initial draws,64,64,64,0.56462842073223751,-0.390625,4
+22,no_state,selection,Refit without generated profiles,24,24,1,0.0024835797776001267,3,3
+22,no_state,selection,Elite mean,1,1,1,0,3,3
+22,no_state,selection,Initial draws,20,20,20,0.53474637559202032,1.6000000000000001,3
+22,no_state,selection,Fresh uniform,24,24,23,0.57177819544635378,0.83333333333333337,3
+22,no_state,selection,Gaussian,24,24,24,0.49803543232813097,1.5,3
+22,no_state,selection,Supervised ridge,1,1,1,0,1,1
+22,no_early,initial,Initial draws,64,64,62,0.56462842073223751,0.234375,3
+22,no_early,selection,Refit without initial measurement,24,24,1,0.0016018036651348809,2,2
+22,no_early,selection,Elite mean,1,1,1,0,2,2
+22,no_early,selection,Initial draws,20,20,19,0.53959085041873001,1.3500000000000001,3
+22,no_early,selection,Fresh uniform,24,24,23,0.57177819544635378,0.75,2
+22,no_early,selection,Gaussian,24,24,24,0.51609149141416633,1.2916666666666667,4
+22,no_early,selection,Supervised ridge,1,1,1,0,1,1
+251,full,initial,Initial draws,64,64,64,0.5761104483354158,-0.21875,4
+251,full,selection,ParticleGAN,24,24,1,0.0023623464502237567,2,2
+251,full,selection,Elite mean,1,1,1,0,2,2
+251,full,selection,Initial draws,20,20,18,0.54137055930832712,1.55,4
+251,full,selection,Fresh uniform,24,24,24,0.56250578335455748,1.5833333333333333,3
+251,full,selection,Gaussian,24,24,24,0.50308662753201483,1.5416666666666667,3
+251,full,selection,Supervised ridge,1,1,1,0,1,1
+251,full,selection,ParticleGAN controller settings,24,23,19,0.43865856657350555,1.3333333333333333,4
+251,no_state,initial,Initial draws,64,64,64,0.5761104483354158,-0.296875,4
+251,no_state,selection,Refit without generated profiles,24,24,1,0.0029528420440646363,2,2
+251,no_state,selection,Elite mean,1,1,1,0,2,2
+251,no_state,selection,Initial draws,20,20,20,0.55149139172527295,1.45,4
+251,no_state,selection,Fresh uniform,24,24,23,0.56250578335455748,1.4166666666666667,3
+251,no_state,selection,Gaussian,24,24,24,0.49458828741294258,1.625,3
+251,no_state,selection,Supervised ridge,1,1,1,0,1,1
+251,no_early,initial,Initial draws,64,64,63,0.5761104483354158,-0.03125,3
+251,no_early,selection,Refit without initial measurement,24,24,2,0.0035233103465010431,2,2
+251,no_early,selection,Elite mean,1,1,1,0,2,2
+251,no_early,selection,Initial draws,20,20,20,0.53798843900742854,1.3,3
+251,no_early,selection,Fresh uniform,24,24,24,0.56250578335455748,1.625,4
+251,no_early,selection,Gaussian,24,24,23,0.48501774559088423,1.375,3
+251,no_early,selection,Supervised ridge,1,1,1,0,1,1

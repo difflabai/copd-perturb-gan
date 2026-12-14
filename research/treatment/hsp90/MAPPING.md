@@ -1,0 +1,9 @@
+## Batch annotation amendment before human comparisons
+
+The first attempt stopped while mapping the first batch 1 sample. An input check required at least 90% mapped transcripts and an identical catalogue for all samples. The first sample had 185,299 distinct stable IDs and 164,729 with unambiguous names (88.9%, 34,961 symbols). Batch 2 had 180,869 IDs, 164,819 with unambiguous names (91.1%, 34,933 symbols). The representative files share 180,585 stable IDs. Both use the same [GEO annotation statement](https://ftp.ncbi.nlm.nih.gov/geo/series/GSE116nnn/GSE116927/matrix/GSE116927_series_matrix.txt.gz) and both cover all 971 locked genes.
+
+We had seen all the A549 ranking results. We had read the first file during the failed load, with no drug contrast calculated. Our first amendment required each batch to match its own exact catalogue and counts, retain the identical Ensembl mapping and normalization, verify the original challenge byte for byte, and use only shared symbols for the comparisons. No cross-batch pairing. The [publication](https://www.jci.org/articles/view/123524) describes 25 µM geldanamycin as a general condition, while GEO explicitly describes 10 µM for batch 2 RNA. Retain the GEO labels, flag the disagreement and avoid inferring a concentration effect.
+
+## An exception within batch 1
+
+That check stopped at [GSM3264359](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM3264359), the fifth paired geldanamycin sample in batch 1. We checked the IDs and total TPM of all 48 files. The other 23 batch 1 samples use the first catalogue. This file and all 24 batch 2 samples use the second. All pass finite, nonnegative and total checks. The sample retains its original arm, batch and pair, but use the verified second transcript list for conversion. Confirm the comparisons with this pair omitted. This discrepancy does not affect the primary batch 2 comparison. No human drug contrasts had been computed at the time of this correction.

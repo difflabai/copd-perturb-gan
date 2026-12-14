@@ -1,0 +1,25 @@
+"""Target panel shared between collection environments."""
+
+GENES = [
+    "FOXJ1",
+    "TP63",
+    "KRT5",
+    "DNAI1",
+    "MUC5AC",
+    "SCGB1A1",
+    "ELF3",
+    "NOTCH1",
+    "NOTCH2",
+    "NOTCH3",
+    "PSEN1",
+    "PSEN2",
+    "NCSTN",
+    "HDAC6",
+    "HDAC5",
+    "HDAC7",
+    "HDAC8",
+    "SLC6A3",
+    "PTGS2",
+    "SIGMAR1",
+    "EPHX2",
+]

@@ -1,0 +1,57 @@
+rule,comparator,delta,low,high,better,dose,tissue
+Linked with ParticleGAN|1|centered,RNO add,-0.0588235294117647,-0.352941176470588,0.235294117647059,False,High dose,Sputum
+Linked with ParticleGAN|1|centered,GSK add 2h,0.176470588235294,-0.176470588235294,0.529411764705882,False,High dose,Sputum
+Linked with ParticleGAN|1|centered,two measured add-ons,0,-0.352941176470588,0.352941176470588,False,High dose,Sputum
+Linked with ParticleGAN|1|centered,Fingerprint|1|centered,-0.117647058823529,-0.411764705882353,0.176470588235294,False,High dose,Sputum
+Linked with ParticleGAN|1|centered,Linked with measured state|1|centered,0,0,0,False,High dose,Sputum
+Linked with ParticleGAN|1|centered,oppose direct,0,-0.294117647058824,0.352941176470588,False,High dose,Sputum
+consensus with linked model,RNO add,0,0,0,False,High dose,Sputum
+consensus with linked model,GSK add 2h,0.235294117647059,-0.0588235294117647,0.529411764705882,False,High dose,Sputum
+consensus with linked model,two measured add-ons,0.0588235294117647,0,0.176470588235294,False,High dose,Sputum
+consensus with linked model,Fingerprint|1|centered,-0.0588235294117647,-0.235294117647059,0.117647058823529,False,High dose,Sputum
+consensus with linked model,Linked with measured state|1|centered,0.0588235294117647,-0.235294117647059,0.352941176470588,False,High dose,Sputum
+consensus with linked model,oppose direct,0.0588235294117647,-0.117647058823529,0.294117647058824,False,High dose,Sputum
+consensus with linked model,consensus with fingerprint,-0.0588235294117647,-0.176470588235294,0,False,High dose,Sputum
+consensus with linked model,consensus with measured context,0,0,0,False,High dose,Sputum
+Linked with ParticleGAN|1|centered,RNO add,0.032258064516129,-0.225806451612903,0.290322580645161,False,High dose,Blood
+Linked with ParticleGAN|1|centered,GSK add 2h,0.032258064516129,-0.225806451612903,0.290322580645161,False,High dose,Blood
+Linked with ParticleGAN|1|centered,two measured add-ons,0.032258064516129,-0.225806451612903,0.290322580645161,False,High dose,Blood
+Linked with ParticleGAN|1|centered,Fingerprint|1|centered,-0.0645161290322581,-0.258064516129032,0.129032258064516,False,High dose,Blood
+Linked with ParticleGAN|1|centered,Linked with measured state|1|centered,0,0,0,False,High dose,Blood
+Linked with ParticleGAN|1|centered,oppose direct,-0.129032258064516,-0.354838709677419,0.0967741935483871,False,High dose,Blood
+consensus with linked model,RNO add,-0.032258064516129,-0.161290322580645,0.0967741935483871,False,High dose,Blood
+consensus with linked model,GSK add 2h,-0.032258064516129,-0.193548387096774,0.129032258064516,False,High dose,Blood
+consensus with linked model,two measured add-ons,-0.032258064516129,-0.129032258064516,0.0645161290322581,False,High dose,Blood
+consensus with linked model,Fingerprint|1|centered,-0.129032258064516,-0.387096774193548,0.129032258064516,False,High dose,Blood
+consensus with linked model,Linked with measured state|1|centered,-0.0645161290322581,-0.290322580645161,0.161290322580645,False,High dose,Blood
+consensus with linked model,oppose direct,-0.193548387096774,-0.451612903225806,0.0645161290322581,False,High dose,Blood
+consensus with linked model,consensus with fingerprint,-0.032258064516129,-0.161290322580645,0.0967741935483871,False,High dose,Blood
+consensus with linked model,consensus with measured context,0,0,0,False,High dose,Blood
+Linked with ParticleGAN|1|centered,RNO add,-0.3125,-0.5625,0,False,Mid dose,Sputum
+Linked with ParticleGAN|1|centered,GSK add 2h,-0.1875,-0.5,0.1875,False,Mid dose,Sputum
+Linked with ParticleGAN|1|centered,two measured add-ons,-0.1875,-0.5,0.125,False,Mid dose,Sputum
+Linked with ParticleGAN|1|centered,Fingerprint|1|centered,-0.3125,-0.625,0,False,Mid dose,Sputum
+Linked with ParticleGAN|1|centered,Linked with measured state|1|centered,0,0,0,False,Mid dose,Sputum
+Linked with ParticleGAN|1|centered,oppose direct,0.1875,-0.1875,0.5625,False,Mid dose,Sputum
+consensus with linked model,RNO add,-0.125,-0.3125,0,False,Mid dose,Sputum
+consensus with linked model,GSK add 2h,0,-0.3125,0.375,False,Mid dose,Sputum
+consensus with linked model,two measured add-ons,0,-0.1875,0.1875,False,Mid dose,Sputum
+consensus with linked model,Fingerprint|1|centered,-0.125,-0.375,0.125,False,Mid dose,Sputum
+consensus with linked model,Linked with measured state|1|centered,0.1875,-0.0625,0.4375,False,Mid dose,Sputum
+consensus with linked model,oppose direct,0.375,0.0625,0.6875,True,Mid dose,Sputum
+consensus with linked model,consensus with fingerprint,-0.0625,-0.1875,0,False,Mid dose,Sputum
+consensus with linked model,consensus with measured context,0,0,0,False,Mid dose,Sputum
+Linked with ParticleGAN|1|centered,RNO add,0.0606060606060606,-0.181818181818182,0.303030303030303,False,Mid dose,Blood
+Linked with ParticleGAN|1|centered,GSK add 2h,0.242424242424242,0,0.484848484848485,False,Mid dose,Blood
+Linked with ParticleGAN|1|centered,two measured add-ons,0.181818181818182,-0.0909090909090909,0.454545454545454,False,Mid dose,Blood
+Linked with ParticleGAN|1|centered,Fingerprint|1|centered,-0.0606060606060606,-0.212121212121212,0.0606060606060606,False,Mid dose,Blood
+Linked with ParticleGAN|1|centered,Linked with measured state|1|centered,0,0,0,False,Mid dose,Blood
+Linked with ParticleGAN|1|centered,oppose direct,-0.121212121212121,-0.303030303030303,0.0606060606060606,False,Mid dose,Blood
+consensus with linked model,RNO add,-0.121212121212121,-0.242424242424242,-0.0303030303030303,False,Mid dose,Blood
+consensus with linked model,GSK add 2h,0.0606060606060606,-0.0909090909090909,0.242424242424242,False,Mid dose,Blood
+consensus with linked model,two measured add-ons,0,-0.121212121212121,0.121212121212121,False,Mid dose,Blood
+consensus with linked model,Fingerprint|1|centered,-0.242424242424242,-0.515151515151515,0.0303030303030303,False,Mid dose,Blood
+consensus with linked model,Linked with measured state|1|centered,-0.181818181818182,-0.424242424242424,0.0606060606060606,False,Mid dose,Blood
+consensus with linked model,oppose direct,-0.303030303030303,-0.545454545454545,-0.0303030303030303,False,Mid dose,Blood
+consensus with linked model,consensus with fingerprint,-0.0303030303030303,-0.181818181818182,0.0909090909090909,False,Mid dose,Blood
+consensus with linked model,consensus with measured context,-0.0606060606060606,-0.151515151515152,0,False,Mid dose,Blood

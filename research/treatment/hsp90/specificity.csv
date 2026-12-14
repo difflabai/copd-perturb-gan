@@ -1,0 +1,301 @@
+source,level,adjustment,compound,background,n,higher,tied,percentile,warning_fraction,warning_among_higher,unknown_fraction,unknown_among_higher,state,scale
+A549,target,direct,tanespimycin,parents,256,3,0,98.828125,0.12890625,1,0.3203125,0,drug during IL13,cosine
+A549,target,direct,pu-h71,parents,256,170,0,33.59375,0.12890625,0.14705882352941177,0.3203125,0.35882352941176471,drug during IL13,cosine
+A549,target,direct,ganetespib,parents,256,2,0,99.21875,0.12890625,1,0.3203125,0,drug during IL13,cosine
+A549,target,direct,luminespib,parents,255,8,0,96.862745098039213,0.12549019607843137,0.75,0.32156862745098042,0.25,drug during IL13,cosine
+A549,target,direct,geldanamycin,parents,256,10,0,96.09375,0.12890625,0.69999999999999996,0.3203125,0.29999999999999999,drug during IL13,cosine
+A549,target,direct,chembl399530,parents,255,10,0,96.078431372549019,0.12941176470588237,0.69999999999999996,0.32156862745098042,0.29999999999999999,drug during IL13,cosine
+A549,target,direct,biib021,parents,255,2,0,99.215686274509807,0.12549019607843137,1,0.32156862745098042,0,drug during IL13,cosine
+A549,target,direct,luminespib and BIIB021,matched warning pairs,465,51,0,89.032258064516128,,,,,drug during IL13,cosine
+A549,target,direct,luminespib and BIIB021,warning pairs at both doses,351,42,0,88.034188034188034,,,,,drug during IL13,cosine
+Training mean,target,direct,geldanamycin,parents,256,0,256,50,0.12890625,,0.3203125,,drug during IL13,cosine
+Three neighbors,target,direct,geldanamycin,parents,256,80,0,68.75,0.12890625,0.1875,0.3203125,0.25,drug during IL13,cosine
+Fingerprint,target,direct,geldanamycin,parents,256,41,0,83.984375,0.12890625,0.097560975609756101,0.3203125,0.36585365853658536,drug during IL13,cosine
+Character counts,target,direct,geldanamycin,parents,256,113,0,55.859375,0.12890625,0.10619469026548672,0.3203125,0.34513274336283184,drug during IL13,cosine
+ChemBERTa,target,direct,geldanamycin,parents,256,218,0,14.84375,0.12890625,0.12385321100917432,0.3203125,0.33486238532110091,drug during IL13,cosine
+Assay networks,target,direct,geldanamycin,parents,256,194,0,24.21875,0.12890625,0.12371134020618557,0.3203125,0.32989690721649484,drug during IL13,cosine
+CellGemma prefix,target,direct,geldanamycin,parents,256,139,0,45.703125,0.12890625,0.1079136690647482,0.3203125,0.33093525179856115,drug during IL13,cosine
+Combined chemistry,target,direct,geldanamycin,parents,256,174,0,32.03125,0.12890625,0.11494252873563218,0.3203125,0.35057471264367818,drug during IL13,cosine
+Linked with prefix,target,direct,geldanamycin,parents,256,167,0,34.765625,0.12890625,0.11377245508982035,0.3203125,0.3712574850299401,drug during IL13,cosine
+CellGemma with ParticleGAN,target,direct,geldanamycin,parents,256,200,0,21.875,0.12890625,0.14000000000000001,0.3203125,0.315,drug during IL13,cosine
+Linked with measured state,target,direct,geldanamycin,parents,256,186,0,27.34375,0.12890625,0.13978494623655913,0.3203125,0.36021505376344087,drug during IL13,cosine
+Linked with ParticleGAN,target,direct,geldanamycin,parents,256,191,0,25.390625,0.12890625,0.13612565445026178,0.3203125,0.35602094240837695,drug during IL13,cosine
+A549,target,growth residual,tanespimycin,parents,256,3,0,98.828125,0.12890625,1,0.3203125,0,drug during IL13,cosine
+A549,target,growth residual,pu-h71,parents,256,159,0,37.890625,0.12890625,0.13207547169811321,0.3203125,0.37735849056603776,drug during IL13,cosine
+A549,target,growth residual,ganetespib,parents,256,2,0,99.21875,0.12890625,1,0.3203125,0,drug during IL13,cosine
+A549,target,growth residual,luminespib,parents,255,6,0,97.647058823529406,0.12549019607843137,0.83333333333333337,0.32156862745098042,0.16666666666666666,drug during IL13,cosine
+A549,target,growth residual,geldanamycin,parents,256,9,0,96.484375,0.12890625,0.66666666666666663,0.3203125,0.22222222222222221,drug during IL13,cosine
+A549,target,growth residual,chembl399530,parents,255,8,0,96.862745098039213,0.12941176470588237,0.75,0.32156862745098042,0.25,drug during IL13,cosine
+A549,target,growth residual,biib021,parents,255,2,0,99.215686274509807,0.12549019607843137,1,0.32156862745098042,0,drug during IL13,cosine
+A549,target,growth residual,luminespib and BIIB021,matched warning pairs,465,35,0,92.473118279569889,,,,,drug during IL13,cosine
+A549,target,growth residual,luminespib and BIIB021,warning pairs at both doses,351,29,0,91.737891737891744,,,,,drug during IL13,cosine
+Training mean,target,growth residual,geldanamycin,parents,256,0,256,50,0.12890625,,0.3203125,,drug during IL13,cosine
+Three neighbors,target,growth residual,geldanamycin,parents,256,86,0,66.40625,0.12890625,0.18604651162790697,0.3203125,0.2441860465116279,drug during IL13,cosine
+Fingerprint,target,growth residual,geldanamycin,parents,256,42,0,83.59375,0.12890625,0.071428571428571425,0.3203125,0.42857142857142855,drug during IL13,cosine
+Character counts,target,growth residual,geldanamycin,parents,256,113,0,55.859375,0.12890625,0.097345132743362831,0.3203125,0.36283185840707965,drug during IL13,cosine
+ChemBERTa,target,growth residual,geldanamycin,parents,256,205,0,19.921875,0.12890625,0.12682926829268293,0.3203125,0.34634146341463412,drug during IL13,cosine
+Assay networks,target,growth residual,geldanamycin,parents,256,185,0,27.734375,0.12890625,0.11891891891891893,0.3203125,0.34054054054054056,drug during IL13,cosine
+CellGemma prefix,target,growth residual,geldanamycin,parents,256,150,0,41.40625,0.12890625,0.10666666666666667,0.3203125,0.32666666666666666,drug during IL13,cosine
+Combined chemistry,target,growth residual,geldanamycin,parents,256,170,0,33.59375,0.12890625,0.10588235294117647,0.3203125,0.37058823529411766,drug during IL13,cosine
+Linked with prefix,target,growth residual,geldanamycin,parents,256,172,0,32.8125,0.12890625,0.11627906976744186,0.3203125,0.38372093023255816,drug during IL13,cosine
+CellGemma with ParticleGAN,target,growth residual,geldanamycin,parents,256,219,0,14.453125,0.12890625,0.13698630136986301,0.3203125,0.32876712328767121,drug during IL13,cosine
+Linked with measured state,target,growth residual,geldanamycin,parents,256,189,0,26.171875,0.12890625,0.12698412698412698,0.3203125,0.36507936507936506,drug during IL13,cosine
+Linked with ParticleGAN,target,growth residual,geldanamycin,parents,256,191,0,25.390625,0.12890625,0.1256544502617801,0.3203125,0.36649214659685864,drug during IL13,cosine
+A549,lower,direct,luminespib,parents,154,16,0,89.610389610389603,0.18181818181818182,0.4375,0.14935064935064934,0,drug during IL13,cosine
+A549,lower,direct,biib021,parents,154,1,0,99.350649350649363,0.18181818181818182,1,0.14935064935064934,0,drug during IL13,cosine
+A549,lower,direct,luminespib and BIIB021,matched warning pairs,351,43,0,87.749287749287745,,,,,drug during IL13,cosine
+A549,lower,direct,luminespib and BIIB021,warning pairs at both doses,351,43,0,87.749287749287745,,,,,drug during IL13,cosine
+A549,lower,growth residual,luminespib,parents,154,10,0,93.506493506493499,0.18181818181818182,0.40000000000000002,0.14935064935064934,0,drug during IL13,cosine
+A549,lower,growth residual,biib021,parents,154,1,0,99.350649350649363,0.18181818181818182,1,0.14935064935064934,0,drug during IL13,cosine
+A549,lower,growth residual,luminespib and BIIB021,matched warning pairs,351,24,0,93.162393162393158,,,,,drug during IL13,cosine
+A549,lower,growth residual,luminespib and BIIB021,warning pairs at both doses,351,24,0,93.162393162393158,,,,,drug during IL13,cosine
+A549,target,direct,tanespimycin,parents,256,4,0,98.4375,0.12890625,1,0.3203125,0,drug during IL13,projection
+A549,target,direct,pu-h71,parents,256,172,0,32.8125,0.12890625,0.14534883720930233,0.3203125,0.34883720930232559,drug during IL13,projection
+A549,target,direct,ganetespib,parents,256,2,0,99.21875,0.12890625,1,0.3203125,0,drug during IL13,projection
+A549,target,direct,luminespib,parents,255,9,0,96.470588235294116,0.12549019607843137,0.66666666666666663,0.32156862745098042,0.1111111111111111,drug during IL13,projection
+A549,target,direct,geldanamycin,parents,256,15,0,94.140625,0.12890625,0.59999999999999998,0.3203125,0.20000000000000001,drug during IL13,projection
+A549,target,direct,chembl399530,parents,255,12,0,95.294117647058812,0.12941176470588237,0.66666666666666663,0.32156862745098042,0.16666666666666666,drug during IL13,projection
+A549,target,direct,biib021,parents,255,3,0,98.82352941176471,0.12549019607843137,1,0.32156862745098042,0,drug during IL13,projection
+A549,target,direct,luminespib and BIIB021,matched warning pairs,465,55,0,88.172043010752688,,,,,drug during IL13,projection
+A549,target,direct,luminespib and BIIB021,warning pairs at both doses,351,47,0,86.609686609686605,,,,,drug during IL13,projection
+Training mean,target,direct,geldanamycin,parents,256,0,256,50,0.12890625,,0.3203125,,drug during IL13,projection
+Three neighbors,target,direct,geldanamycin,parents,256,82,0,67.96875,0.12890625,0.1951219512195122,0.3203125,0.24390243902439024,drug during IL13,projection
+Fingerprint,target,direct,geldanamycin,parents,256,43,0,83.203125,0.12890625,0.093023255813953487,0.3203125,0.39534883720930231,drug during IL13,projection
+Character counts,target,direct,geldanamycin,parents,256,116,0,54.6875,0.12890625,0.13793103448275862,0.3203125,0.31896551724137934,drug during IL13,projection
+ChemBERTa,target,direct,geldanamycin,parents,256,211,0,17.578125,0.12890625,0.12796208530805686,0.3203125,0.33649289099526064,drug during IL13,projection
+Assay networks,target,direct,geldanamycin,parents,256,195,0,23.828125,0.12890625,0.12307692307692308,0.3203125,0.33333333333333331,drug during IL13,projection
+CellGemma prefix,target,direct,geldanamycin,parents,256,138,0,46.09375,0.12890625,0.10869565217391304,0.3203125,0.33333333333333331,drug during IL13,projection
+Combined chemistry,target,direct,geldanamycin,parents,256,176,0,31.25,0.12890625,0.11363636363636363,0.3203125,0.35227272727272729,drug during IL13,projection
+Linked with prefix,target,direct,geldanamycin,parents,256,170,0,33.59375,0.12890625,0.11176470588235295,0.3203125,0.36470588235294116,drug during IL13,projection
+CellGemma with ParticleGAN,target,direct,geldanamycin,parents,256,206,0,19.53125,0.12890625,0.13592233009708737,0.3203125,0.32524271844660196,drug during IL13,projection
+Linked with measured state,target,direct,geldanamycin,parents,256,195,0,23.828125,0.12890625,0.13846153846153847,0.3203125,0.35384615384615387,drug during IL13,projection
+Linked with ParticleGAN,target,direct,geldanamycin,parents,256,199,0,22.265625,0.12890625,0.135678391959799,0.3203125,0.35175879396984927,drug during IL13,projection
+A549,target,growth residual,tanespimycin,parents,256,3,0,98.828125,0.12890625,1,0.3203125,0,drug during IL13,projection
+A549,target,growth residual,pu-h71,parents,256,167,0,34.765625,0.12890625,0.1317365269461078,0.3203125,0.3652694610778443,drug during IL13,projection
+A549,target,growth residual,ganetespib,parents,256,2,0,99.21875,0.12890625,1,0.3203125,0,drug during IL13,projection
+A549,target,growth residual,luminespib,parents,255,6,0,97.647058823529406,0.12549019607843137,0.83333333333333337,0.32156862745098042,0.16666666666666666,drug during IL13,projection
+A549,target,growth residual,geldanamycin,parents,256,11,0,95.703125,0.12890625,0.54545454545454541,0.3203125,0.18181818181818182,drug during IL13,projection
+A549,target,growth residual,chembl399530,parents,255,8,0,96.862745098039213,0.12941176470588237,0.75,0.32156862745098042,0.125,drug during IL13,projection
+A549,target,growth residual,biib021,parents,255,2,0,99.215686274509807,0.12549019607843137,1,0.32156862745098042,0,drug during IL13,projection
+A549,target,growth residual,luminespib and BIIB021,matched warning pairs,465,36,0,92.258064516129039,,,,,drug during IL13,projection
+A549,target,growth residual,luminespib and BIIB021,warning pairs at both doses,351,30,0,91.452991452991455,,,,,drug during IL13,projection
+Training mean,target,growth residual,geldanamycin,parents,256,0,256,50,0.12890625,,0.3203125,,drug during IL13,projection
+Three neighbors,target,growth residual,geldanamycin,parents,256,88,0,65.625,0.12890625,0.18181818181818182,0.3203125,0.23863636363636365,drug during IL13,projection
+Fingerprint,target,growth residual,geldanamycin,parents,256,50,0,80.46875,0.12890625,0.080000000000000002,0.3203125,0.44,drug during IL13,projection
+Character counts,target,growth residual,geldanamycin,parents,256,114,0,55.46875,0.12890625,0.10526315789473684,0.3203125,0.35964912280701755,drug during IL13,projection
+ChemBERTa,target,growth residual,geldanamycin,parents,256,205,0,19.921875,0.12890625,0.12682926829268293,0.3203125,0.34634146341463412,drug during IL13,projection
+Assay networks,target,growth residual,geldanamycin,parents,256,185,0,27.734375,0.12890625,0.11891891891891893,0.3203125,0.34054054054054056,drug during IL13,projection
+CellGemma prefix,target,growth residual,geldanamycin,parents,256,146,0,42.96875,0.12890625,0.1095890410958904,0.3203125,0.32876712328767121,drug during IL13,projection
+Combined chemistry,target,growth residual,geldanamycin,parents,256,172,0,32.8125,0.12890625,0.11046511627906977,0.3203125,0.36627906976744184,drug during IL13,projection
+Linked with prefix,target,growth residual,geldanamycin,parents,256,174,0,32.03125,0.12890625,0.1206896551724138,0.3203125,0.37931034482758619,drug during IL13,projection
+CellGemma with ParticleGAN,target,growth residual,geldanamycin,parents,256,225,0,12.109375,0.12890625,0.13333333333333333,0.3203125,0.33333333333333331,drug during IL13,projection
+Linked with measured state,target,growth residual,geldanamycin,parents,256,197,0,23.046875,0.12890625,0.13197969543147209,0.3203125,0.36548223350253806,drug during IL13,projection
+Linked with ParticleGAN,target,growth residual,geldanamycin,parents,256,198,0,22.65625,0.12890625,0.13131313131313133,0.3203125,0.35858585858585856,drug during IL13,projection
+A549,lower,direct,luminespib,parents,154,15,0,90.259740259740255,0.18181818181818182,0.46666666666666667,0.14935064935064934,0,drug during IL13,projection
+A549,lower,direct,biib021,parents,154,1,0,99.350649350649363,0.18181818181818182,1,0.14935064935064934,0,drug during IL13,projection
+A549,lower,direct,luminespib and BIIB021,matched warning pairs,351,40,0,88.603988603988597,,,,,drug during IL13,projection
+A549,lower,direct,luminespib and BIIB021,warning pairs at both doses,351,40,0,88.603988603988597,,,,,drug during IL13,projection
+A549,lower,growth residual,luminespib,parents,154,10,0,93.506493506493499,0.18181818181818182,0.40000000000000002,0.14935064935064934,0,drug during IL13,projection
+A549,lower,growth residual,biib021,parents,154,1,0,99.350649350649363,0.18181818181818182,1,0.14935064935064934,0,drug during IL13,projection
+A549,lower,growth residual,luminespib and BIIB021,matched warning pairs,351,24,0,93.162393162393158,,,,,drug during IL13,projection
+A549,lower,growth residual,luminespib and BIIB021,warning pairs at both doses,351,24,0,93.162393162393158,,,,,drug during IL13,projection
+A549,target,direct,tanespimycin,parents,256,17,0,93.359375,0.12890625,0.6470588235294118,0.3203125,0.058823529411764705,drug alone,cosine
+A549,target,direct,pu-h71,parents,256,106,0,58.59375,0.12890625,0.17924528301886791,0.3203125,0.28301886792452829,drug alone,cosine
+A549,target,direct,ganetespib,parents,256,39,0,84.765625,0.12890625,0.30769230769230771,0.3203125,0.25641025641025639,drug alone,cosine
+A549,target,direct,luminespib,parents,255,44,0,82.745098039215677,0.12549019607843137,0.27272727272727271,0.32156862745098042,0.27272727272727271,drug alone,cosine
+A549,target,direct,geldanamycin,parents,256,92,0,64.0625,0.12890625,0.19565217391304349,0.3203125,0.28260869565217389,drug alone,cosine
+A549,target,direct,chembl399530,parents,255,61,0,76.078431372549019,0.12941176470588237,0.22950819672131148,0.32156862745098042,0.29508196721311475,drug alone,cosine
+A549,target,direct,biib021,parents,255,13,0,94.901960784313715,0.12549019607843137,0.76923076923076927,0.32156862745098042,0.076923076923076927,drug alone,cosine
+A549,target,direct,luminespib and BIIB021,matched warning pairs,465,164,0,64.731182795698928,,,,,drug alone,cosine
+A549,target,direct,luminespib and BIIB021,warning pairs at both doses,351,130,0,62.962962962962962,,,,,drug alone,cosine
+Training mean,target,direct,geldanamycin,parents,256,0,256,50,0.12890625,,0.3203125,,drug alone,cosine
+Three neighbors,target,direct,geldanamycin,parents,256,50,0,80.46875,0.12890625,0.16,0.3203125,0.29999999999999999,drug alone,cosine
+Fingerprint,target,direct,geldanamycin,parents,256,31,0,87.890625,0.12890625,0.12903225806451613,0.3203125,0.29032258064516131,drug alone,cosine
+Character counts,target,direct,geldanamycin,parents,256,91,0,64.453125,0.12890625,0.2087912087912088,0.3203125,0.2967032967032967,drug alone,cosine
+ChemBERTa,target,direct,geldanamycin,parents,256,212,0,17.1875,0.12890625,0.13679245283018868,0.3203125,0.33490566037735847,drug alone,cosine
+Assay networks,target,direct,geldanamycin,parents,256,224,0,12.5,0.12890625,0.125,0.3203125,0.33482142857142855,drug alone,cosine
+CellGemma prefix,target,direct,geldanamycin,parents,256,124,0,51.5625,0.12890625,0.13709677419354838,0.3203125,0.34677419354838712,drug alone,cosine
+Combined chemistry,target,direct,geldanamycin,parents,256,162,0,36.71875,0.12890625,0.12962962962962962,0.3203125,0.35802469135802467,drug alone,cosine
+Linked with prefix,target,direct,geldanamycin,parents,256,147,0,42.578125,0.12890625,0.14285714285714285,0.3203125,0.3401360544217687,drug alone,cosine
+CellGemma with ParticleGAN,target,direct,geldanamycin,parents,256,97,0,62.109375,0.12890625,0.15463917525773196,0.3203125,0.32989690721649484,drug alone,cosine
+Linked with measured state,target,direct,geldanamycin,parents,256,118,0,53.90625,0.12890625,0.13559322033898305,0.3203125,0.38135593220338981,drug alone,cosine
+Linked with ParticleGAN,target,direct,geldanamycin,parents,256,116,0,54.6875,0.12890625,0.12931034482758622,0.3203125,0.37931034482758619,drug alone,cosine
+A549,target,growth residual,tanespimycin,parents,256,8,0,96.875,0.12890625,0.625,0.3203125,0,drug alone,cosine
+A549,target,growth residual,pu-h71,parents,256,90,0,64.84375,0.12890625,0.16666666666666666,0.3203125,0.28888888888888886,drug alone,cosine
+A549,target,growth residual,ganetespib,parents,256,9,0,96.484375,0.12890625,0.55555555555555558,0.3203125,0,drug alone,cosine
+A549,target,growth residual,luminespib,parents,255,23,0,90.980392156862749,0.12549019607843137,0.2608695652173913,0.32156862745098042,0.2608695652173913,drug alone,cosine
+A549,target,growth residual,geldanamycin,parents,256,79,0,69.140625,0.12890625,0.17721518987341772,0.3203125,0.29113924050632911,drug alone,cosine
+A549,target,growth residual,chembl399530,parents,255,36,0,85.882352941176478,0.12941176470588237,0.27777777777777779,0.32156862745098042,0.25,drug alone,cosine
+A549,target,growth residual,biib021,parents,255,4,0,98.431372549019613,0.12549019607843137,0.75,0.32156862745098042,0,drug alone,cosine
+A549,target,growth residual,luminespib and BIIB021,matched warning pairs,465,83,0,82.150537634408607,,,,,drug alone,cosine
+A549,target,growth residual,luminespib and BIIB021,warning pairs at both doses,351,70,0,80.056980056980052,,,,,drug alone,cosine
+Training mean,target,growth residual,geldanamycin,parents,256,0,256,50,0.12890625,,0.3203125,,drug alone,cosine
+Three neighbors,target,growth residual,geldanamycin,parents,256,62,0,75.78125,0.12890625,0.17741935483870969,0.3203125,0.25806451612903225,drug alone,cosine
+Fingerprint,target,growth residual,geldanamycin,parents,256,39,0,84.765625,0.12890625,0.10256410256410256,0.3203125,0.33333333333333331,drug alone,cosine
+Character counts,target,growth residual,geldanamycin,parents,256,102,0,60.15625,0.12890625,0.14705882352941177,0.3203125,0.33333333333333331,drug alone,cosine
+ChemBERTa,target,growth residual,geldanamycin,parents,256,194,0,24.21875,0.12890625,0.12371134020618557,0.3203125,0.35051546391752575,drug alone,cosine
+Assay networks,target,growth residual,geldanamycin,parents,256,206,0,19.53125,0.12890625,0.12135922330097088,0.3203125,0.33495145631067963,drug alone,cosine
+CellGemma prefix,target,growth residual,geldanamycin,parents,256,145,0,43.359375,0.12890625,0.1310344827586207,0.3203125,0.34482758620689657,drug alone,cosine
+Combined chemistry,target,growth residual,geldanamycin,parents,256,170,0,33.59375,0.12890625,0.10588235294117647,0.3203125,0.38823529411764707,drug alone,cosine
+Linked with prefix,target,growth residual,geldanamycin,parents,256,169,0,33.984375,0.12890625,0.11834319526627218,0.3203125,0.38461538461538464,drug alone,cosine
+CellGemma with ParticleGAN,target,growth residual,geldanamycin,parents,256,154,0,39.84375,0.12890625,0.14935064935064934,0.3203125,0.35064935064935066,drug alone,cosine
+Linked with measured state,target,growth residual,geldanamycin,parents,256,159,0,37.890625,0.12890625,0.12578616352201258,0.3203125,0.37735849056603776,drug alone,cosine
+Linked with ParticleGAN,target,growth residual,geldanamycin,parents,256,151,0,41.015625,0.12890625,0.12582781456953643,0.3203125,0.37086092715231789,drug alone,cosine
+A549,lower,direct,luminespib,parents,154,51,0,66.883116883116884,0.18181818181818182,0.27450980392156865,0.14935064935064934,0.11764705882352941,drug alone,cosine
+A549,lower,direct,biib021,parents,154,27,0,82.467532467532465,0.18181818181818182,0.33333333333333331,0.14935064935064934,0.037037037037037035,drug alone,cosine
+A549,lower,direct,luminespib and BIIB021,matched warning pairs,351,161,0,54.131054131054121,,,,,drug alone,cosine
+A549,lower,direct,luminespib and BIIB021,warning pairs at both doses,351,161,0,54.131054131054121,,,,,drug alone,cosine
+A549,lower,growth residual,luminespib,parents,154,36,0,76.623376623376629,0.18181818181818182,0.25,0.14935064935064934,0.083333333333333329,drug alone,cosine
+A549,lower,growth residual,biib021,parents,154,25,0,83.766233766233768,0.18181818181818182,0.23999999999999999,0.14935064935064934,0.040000000000000001,drug alone,cosine
+A549,lower,growth residual,luminespib and BIIB021,matched warning pairs,351,87,0,75.213675213675216,,,,,drug alone,cosine
+A549,lower,growth residual,luminespib and BIIB021,warning pairs at both doses,351,87,0,75.213675213675216,,,,,drug alone,cosine
+A549,target,direct,tanespimycin,parents,256,16,0,93.75,0.12890625,0.6875,0.3203125,0.0625,drug alone,projection
+A549,target,direct,pu-h71,parents,256,114,0,55.46875,0.12890625,0.17543859649122806,0.3203125,0.2982456140350877,drug alone,projection
+A549,target,direct,ganetespib,parents,256,40,0,84.375,0.12890625,0.29999999999999999,0.3203125,0.29999999999999999,drug alone,projection
+A549,target,direct,luminespib,parents,255,43,0,83.137254901960773,0.12549019607843137,0.27906976744186046,0.32156862745098042,0.27906976744186046,drug alone,projection
+A549,target,direct,geldanamycin,parents,256,91,0,64.453125,0.12890625,0.18681318681318682,0.3203125,0.27472527472527475,drug alone,projection
+A549,target,direct,chembl399530,parents,255,58,0,77.254901960784323,0.12941176470588237,0.2413793103448276,0.32156862745098042,0.31034482758620691,drug alone,projection
+A549,target,direct,biib021,parents,255,12,0,95.294117647058812,0.12549019607843137,0.75,0.32156862745098042,0.083333333333333329,drug alone,projection
+A549,target,direct,luminespib and BIIB021,matched warning pairs,465,166,0,64.301075268817215,,,,,drug alone,projection
+A549,target,direct,luminespib and BIIB021,warning pairs at both doses,351,132,0,62.393162393162392,,,,,drug alone,projection
+Training mean,target,direct,geldanamycin,parents,256,0,256,50,0.12890625,,0.3203125,,drug alone,projection
+Three neighbors,target,direct,geldanamycin,parents,256,48,0,81.25,0.12890625,0.16666666666666666,0.3203125,0.29166666666666669,drug alone,projection
+Fingerprint,target,direct,geldanamycin,parents,256,33,0,87.109375,0.12890625,0.12121212121212122,0.3203125,0.27272727272727271,drug alone,projection
+Character counts,target,direct,geldanamycin,parents,256,102,0,60.15625,0.12890625,0.20588235294117646,0.3203125,0.29411764705882354,drug alone,projection
+ChemBERTa,target,direct,geldanamycin,parents,256,213,0,16.796875,0.12890625,0.13615023474178403,0.3203125,0.3380281690140845,drug alone,projection
+Assay networks,target,direct,geldanamycin,parents,256,225,0,12.109375,0.12890625,0.12888888888888889,0.3203125,0.33777777777777779,drug alone,projection
+CellGemma prefix,target,direct,geldanamycin,parents,256,123,0,51.953125,0.12890625,0.13821138211382114,0.3203125,0.34146341463414637,drug alone,projection
+Combined chemistry,target,direct,geldanamycin,parents,256,156,0,39.0625,0.12890625,0.12179487179487179,0.3203125,0.34615384615384615,drug alone,projection
+Linked with prefix,target,direct,geldanamycin,parents,256,148,0,42.1875,0.12890625,0.14189189189189189,0.3203125,0.35135135135135137,drug alone,projection
+CellGemma with ParticleGAN,target,direct,geldanamycin,parents,256,97,0,62.109375,0.12890625,0.15463917525773196,0.3203125,0.34020618556701032,drug alone,projection
+Linked with measured state,target,direct,geldanamycin,parents,256,117,0,54.296875,0.12890625,0.12820512820512819,0.3203125,0.38461538461538464,drug alone,projection
+Linked with ParticleGAN,target,direct,geldanamycin,parents,256,115,0,55.078125,0.12890625,0.13043478260869565,0.3203125,0.38260869565217392,drug alone,projection
+A549,target,growth residual,tanespimycin,parents,256,7,0,97.265625,0.12890625,0.7142857142857143,0.3203125,0,drug alone,projection
+A549,target,growth residual,pu-h71,parents,256,100,0,60.9375,0.12890625,0.14999999999999999,0.3203125,0.31,drug alone,projection
+A549,target,growth residual,ganetespib,parents,256,10,0,96.09375,0.12890625,0.5,0.3203125,0,drug alone,projection
+A549,target,growth residual,luminespib,parents,255,23,0,90.980392156862749,0.12549019607843137,0.2608695652173913,0.32156862745098042,0.2608695652173913,drug alone,projection
+A549,target,growth residual,geldanamycin,parents,256,78,0,69.53125,0.12890625,0.17948717948717949,0.3203125,0.28205128205128205,drug alone,projection
+A549,target,growth residual,chembl399530,parents,255,32,0,87.450980392156865,0.12941176470588237,0.25,0.32156862745098042,0.28125,drug alone,projection
+A549,target,growth residual,biib021,parents,255,4,0,98.431372549019613,0.12549019607843137,0.75,0.32156862745098042,0,drug alone,projection
+A549,target,growth residual,luminespib and BIIB021,matched warning pairs,465,83,0,82.150537634408607,,,,,drug alone,projection
+A549,target,growth residual,luminespib and BIIB021,warning pairs at both doses,351,70,0,80.056980056980052,,,,,drug alone,projection
+Training mean,target,growth residual,geldanamycin,parents,256,0,256,50,0.12890625,,0.3203125,,drug alone,projection
+Three neighbors,target,growth residual,geldanamycin,parents,256,63,0,75.390625,0.12890625,0.17460317460317459,0.3203125,0.25396825396825395,drug alone,projection
+Fingerprint,target,growth residual,geldanamycin,parents,256,39,0,84.765625,0.12890625,0.10256410256410256,0.3203125,0.33333333333333331,drug alone,projection
+Character counts,target,growth residual,geldanamycin,parents,256,110,0,57.03125,0.12890625,0.14545454545454545,0.3203125,0.31818181818181818,drug alone,projection
+ChemBERTa,target,growth residual,geldanamycin,parents,256,193,0,24.609375,0.12890625,0.12435233160621761,0.3203125,0.35233160621761656,drug alone,projection
+Assay networks,target,growth residual,geldanamycin,parents,256,208,0,18.75,0.12890625,0.1201923076923077,0.3203125,0.33173076923076922,drug alone,projection
+CellGemma prefix,target,growth residual,geldanamycin,parents,256,146,0,42.96875,0.12890625,0.13013698630136986,0.3203125,0.34931506849315069,drug alone,projection
+Combined chemistry,target,growth residual,geldanamycin,parents,256,165,0,35.546875,0.12890625,0.10303030303030303,0.3203125,0.38181818181818183,drug alone,projection
+Linked with prefix,target,growth residual,geldanamycin,parents,256,166,0,35.15625,0.12890625,0.10843373493975904,0.3203125,0.39156626506024095,drug alone,projection
+CellGemma with ParticleGAN,target,growth residual,geldanamycin,parents,256,151,0,41.015625,0.12890625,0.15231788079470199,0.3203125,0.35099337748344372,drug alone,projection
+Linked with measured state,target,growth residual,geldanamycin,parents,256,155,0,39.453125,0.12890625,0.12258064516129032,0.3203125,0.38064516129032255,drug alone,projection
+Linked with ParticleGAN,target,growth residual,geldanamycin,parents,256,148,0,42.1875,0.12890625,0.12162162162162163,0.3203125,0.3716216216216216,drug alone,projection
+A549,lower,direct,luminespib,parents,154,51,0,66.883116883116884,0.18181818181818182,0.29411764705882354,0.14935064935064934,0.11764705882352941,drug alone,projection
+A549,lower,direct,biib021,parents,154,29,0,81.168831168831161,0.18181818181818182,0.34482758620689657,0.14935064935064934,0.034482758620689655,drug alone,projection
+A549,lower,direct,luminespib and BIIB021,matched warning pairs,351,159,0,54.700854700854705,,,,,drug alone,projection
+A549,lower,direct,luminespib and BIIB021,warning pairs at both doses,351,159,0,54.700854700854705,,,,,drug alone,projection
+A549,lower,growth residual,luminespib,parents,154,37,0,75.974025974025977,0.18181818181818182,0.27027027027027029,0.14935064935064934,0.081081081081081086,drug alone,projection
+A549,lower,growth residual,biib021,parents,154,26,0,83.116883116883116,0.18181818181818182,0.23076923076923078,0.14935064935064934,0.038461538461538464,drug alone,projection
+A549,lower,growth residual,luminespib and BIIB021,matched warning pairs,351,90,0,74.358974358974365,,,,,drug alone,projection
+A549,lower,growth residual,luminespib and BIIB021,warning pairs at both doses,351,90,0,74.358974358974365,,,,,drug alone,projection
+A549,target,direct,tanespimycin,parents,256,247,0,3.515625,0.12890625,0.11740890688259109,0.3203125,0.31983805668016196,ISOX,cosine
+A549,target,direct,pu-h71,parents,256,101,0,60.546875,0.12890625,0.099009900990099015,0.3203125,0.29702970297029702,ISOX,cosine
+A549,target,direct,ganetespib,parents,256,213,0,16.796875,0.12890625,0.098591549295774641,0.3203125,0.31924882629107981,ISOX,cosine
+A549,target,direct,luminespib,parents,255,243,0,4.705882352941182,0.12549019607843137,0.11522633744855967,0.32156862745098042,0.3168724279835391,ISOX,cosine
+A549,target,direct,geldanamycin,parents,256,207,0,19.140625,0.12890625,0.091787439613526575,0.3203125,0.3188405797101449,ISOX,cosine
+A549,target,direct,chembl399530,parents,255,135,0,47.058823529411761,0.12941176470588237,0.088888888888888892,0.32156862745098042,0.2814814814814815,ISOX,cosine
+A549,target,direct,biib021,parents,255,225,0,11.764705882352944,0.12549019607843137,0.10222222222222223,0.32156862745098042,0.31111111111111112,ISOX,cosine
+A549,target,direct,luminespib and BIIB021,matched warning pairs,465,359,0,22.795698924731177,,,,,ISOX,cosine
+A549,target,direct,luminespib and BIIB021,warning pairs at both doses,351,257,0,26.780626780626783,,,,,ISOX,cosine
+Training mean,target,direct,geldanamycin,parents,256,0,256,50,0.12890625,,0.3203125,,ISOX,cosine
+Three neighbors,target,direct,geldanamycin,parents,256,243,0,5.078125,0.12890625,0.12345679012345678,0.3203125,0.3168724279835391,ISOX,cosine
+Fingerprint,target,direct,geldanamycin,parents,256,125,0,51.171875,0.12890625,0.112,0.3203125,0.312,ISOX,cosine
+Character counts,target,direct,geldanamycin,parents,256,139,0,45.703125,0.12890625,0.15107913669064749,0.3203125,0.2733812949640288,ISOX,cosine
+ChemBERTa,target,direct,geldanamycin,parents,256,145,0,43.359375,0.12890625,0.15172413793103448,0.3203125,0.27586206896551724,ISOX,cosine
+Assay networks,target,direct,geldanamycin,parents,256,29,0,88.671875,0.12890625,0.13793103448275862,0.3203125,0.2413793103448276,ISOX,cosine
+CellGemma prefix,target,direct,geldanamycin,parents,256,36,0,85.9375,0.12890625,0.1388888888888889,0.3203125,0.27777777777777779,ISOX,cosine
+Combined chemistry,target,direct,geldanamycin,parents,256,137,0,46.484375,0.12890625,0.13868613138686131,0.3203125,0.28467153284671531,ISOX,cosine
+Linked with prefix,target,direct,geldanamycin,parents,256,70,0,72.65625,0.12890625,0.12857142857142856,0.3203125,0.22857142857142856,ISOX,cosine
+CellGemma with ParticleGAN,target,direct,geldanamycin,parents,256,37,0,85.546875,0.12890625,0.1891891891891892,0.3203125,0.21621621621621623,ISOX,cosine
+Linked with measured state,target,direct,geldanamycin,parents,256,64,0,75,0.12890625,0.15625,0.3203125,0.28125,ISOX,cosine
+Linked with ParticleGAN,target,direct,geldanamycin,parents,256,53,0,79.296875,0.12890625,0.15094339622641509,0.3203125,0.26415094339622641,ISOX,cosine
+A549,target,growth residual,tanespimycin,parents,256,248,0,3.125,0.12890625,0.12096774193548387,0.3203125,0.31854838709677419,ISOX,cosine
+A549,target,growth residual,pu-h71,parents,256,103,0,59.765625,0.12890625,0.11650485436893204,0.3203125,0.27184466019417475,ISOX,cosine
+A549,target,growth residual,ganetespib,parents,256,225,0,12.109375,0.12890625,0.1111111111111111,0.3203125,0.31111111111111112,ISOX,cosine
+A549,target,growth residual,luminespib,parents,255,247,0,3.1372549019607843,0.12549019607843137,0.11740890688259109,0.32156862745098042,0.31983805668016196,ISOX,cosine
+A549,target,growth residual,geldanamycin,parents,256,213,0,16.796875,0.12890625,0.107981220657277,0.3203125,0.31455399061032863,ISOX,cosine
+A549,target,growth residual,chembl399530,parents,255,147,0,42.352941176470594,0.12941176470588237,0.11564625850340136,0.32156862745098042,0.27210884353741499,ISOX,cosine
+A549,target,growth residual,biib021,parents,255,226,0,11.372549019607847,0.12549019607843137,0.11061946902654868,0.32156862745098042,0.31415929203539822,ISOX,cosine
+A549,target,growth residual,luminespib and BIIB021,matched warning pairs,465,390,0,16.129032258064512,,,,,ISOX,cosine
+A549,target,growth residual,luminespib and BIIB021,warning pairs at both doses,351,284,0,19.088319088319082,,,,,ISOX,cosine
+Training mean,target,growth residual,geldanamycin,parents,256,0,256,50,0.12890625,,0.3203125,,ISOX,cosine
+Three neighbors,target,growth residual,geldanamycin,parents,256,245,0,4.296875,0.12890625,0.12653061224489795,0.3203125,0.3183673469387755,ISOX,cosine
+Fingerprint,target,growth residual,geldanamycin,parents,256,123,0,51.953125,0.12890625,0.11382113821138211,0.3203125,0.30894308943089432,ISOX,cosine
+Character counts,target,growth residual,geldanamycin,parents,256,135,0,47.265625,0.12890625,0.17037037037037037,0.3203125,0.25925925925925924,ISOX,cosine
+ChemBERTa,target,growth residual,geldanamycin,parents,256,151,0,41.015625,0.12890625,0.15894039735099338,0.3203125,0.27152317880794702,ISOX,cosine
+Assay networks,target,growth residual,geldanamycin,parents,256,44,0,82.8125,0.12890625,0.15909090909090909,0.3203125,0.22727272727272727,ISOX,cosine
+CellGemma prefix,target,growth residual,geldanamycin,parents,256,29,0,88.671875,0.12890625,0.17241379310344829,0.3203125,0.2413793103448276,ISOX,cosine
+Combined chemistry,target,growth residual,geldanamycin,parents,256,133,0,48.046875,0.12890625,0.15037593984962405,0.3203125,0.2781954887218045,ISOX,cosine
+Linked with prefix,target,growth residual,geldanamycin,parents,256,62,0,75.78125,0.12890625,0.16129032258064516,0.3203125,0.24193548387096775,ISOX,cosine
+CellGemma with ParticleGAN,target,growth residual,geldanamycin,parents,256,27,0,89.453125,0.12890625,0.25925925925925924,0.3203125,0.22222222222222221,ISOX,cosine
+Linked with measured state,target,growth residual,geldanamycin,parents,256,57,0,77.734375,0.12890625,0.15789473684210525,0.3203125,0.26315789473684209,ISOX,cosine
+Linked with ParticleGAN,target,growth residual,geldanamycin,parents,256,46,0,82.03125,0.12890625,0.19565217391304349,0.3203125,0.21739130434782608,ISOX,cosine
+A549,lower,direct,luminespib,parents,154,146,0,5.1948051948051965,0.18181818181818182,0.17123287671232876,0.14935064935064934,0.13013698630136986,ISOX,cosine
+A549,lower,direct,biib021,parents,154,145,0,5.844155844155841,0.18181818181818182,0.16551724137931034,0.14935064935064934,0.1310344827586207,ISOX,cosine
+A549,lower,direct,luminespib and BIIB021,matched warning pairs,351,311,0,11.396011396011396,,,,,ISOX,cosine
+A549,lower,direct,luminespib and BIIB021,warning pairs at both doses,351,311,0,11.396011396011396,,,,,ISOX,cosine
+A549,lower,growth residual,luminespib,parents,154,147,0,4.5454545454545414,0.18181818181818182,0.17687074829931973,0.14935064935064934,0.12925170068027211,ISOX,cosine
+A549,lower,growth residual,biib021,parents,154,144,0,6.4935064935064961,0.18181818181818182,0.16666666666666666,0.14935064935064934,0.13194444444444445,ISOX,cosine
+A549,lower,growth residual,luminespib and BIIB021,matched warning pairs,351,331,0,5.6980056980056926,,,,,ISOX,cosine
+A549,lower,growth residual,luminespib and BIIB021,warning pairs at both doses,351,331,0,5.6980056980056926,,,,,ISOX,cosine
+A549,target,direct,tanespimycin,parents,256,247,0,3.515625,0.12890625,0.11740890688259109,0.3203125,0.31983805668016196,ISOX,projection
+A549,target,direct,pu-h71,parents,256,101,0,60.546875,0.12890625,0.099009900990099015,0.3203125,0.29702970297029702,ISOX,projection
+A549,target,direct,ganetespib,parents,256,211,0,17.578125,0.12890625,0.099526066350710901,0.3203125,0.32227488151658767,ISOX,projection
+A549,target,direct,luminespib,parents,255,242,0,5.0980392156862786,0.12549019607843137,0.11570247933884298,0.32156862745098042,0.31404958677685951,ISOX,projection
+A549,target,direct,geldanamycin,parents,256,207,0,19.140625,0.12890625,0.091787439613526575,0.3203125,0.3188405797101449,ISOX,projection
+A549,target,direct,chembl399530,parents,255,135,0,47.058823529411761,0.12941176470588237,0.088888888888888892,0.32156862745098042,0.2814814814814815,ISOX,projection
+A549,target,direct,biib021,parents,255,225,0,11.764705882352944,0.12549019607843137,0.10222222222222223,0.32156862745098042,0.31111111111111112,ISOX,projection
+A549,target,direct,luminespib and BIIB021,matched warning pairs,465,358,0,23.010752688172044,,,,,ISOX,projection
+A549,target,direct,luminespib and BIIB021,warning pairs at both doses,351,256,0,27.065527065527061,,,,,ISOX,projection
+Training mean,target,direct,geldanamycin,parents,256,0,256,50,0.12890625,,0.3203125,,ISOX,projection
+Three neighbors,target,direct,geldanamycin,parents,256,243,0,5.078125,0.12890625,0.12345679012345678,0.3203125,0.3168724279835391,ISOX,projection
+Fingerprint,target,direct,geldanamycin,parents,256,124,0,51.5625,0.12890625,0.11290322580645161,0.3203125,0.31451612903225806,ISOX,projection
+Character counts,target,direct,geldanamycin,parents,256,139,0,45.703125,0.12890625,0.15107913669064749,0.3203125,0.2733812949640288,ISOX,projection
+ChemBERTa,target,direct,geldanamycin,parents,256,145,0,43.359375,0.12890625,0.15172413793103448,0.3203125,0.27586206896551724,ISOX,projection
+Assay networks,target,direct,geldanamycin,parents,256,28,0,89.0625,0.12890625,0.14285714285714285,0.3203125,0.21428571428571427,ISOX,projection
+CellGemma prefix,target,direct,geldanamycin,parents,256,36,0,85.9375,0.12890625,0.1388888888888889,0.3203125,0.27777777777777779,ISOX,projection
+Combined chemistry,target,direct,geldanamycin,parents,256,137,0,46.484375,0.12890625,0.13868613138686131,0.3203125,0.28467153284671531,ISOX,projection
+Linked with prefix,target,direct,geldanamycin,parents,256,70,0,72.65625,0.12890625,0.12857142857142856,0.3203125,0.22857142857142856,ISOX,projection
+CellGemma with ParticleGAN,target,direct,geldanamycin,parents,256,37,0,85.546875,0.12890625,0.1891891891891892,0.3203125,0.21621621621621623,ISOX,projection
+Linked with measured state,target,direct,geldanamycin,parents,256,64,0,75,0.12890625,0.15625,0.3203125,0.28125,ISOX,projection
+Linked with ParticleGAN,target,direct,geldanamycin,parents,256,54,0,78.90625,0.12890625,0.16666666666666666,0.3203125,0.25925925925925924,ISOX,projection
+A549,target,growth residual,tanespimycin,parents,256,248,0,3.125,0.12890625,0.12096774193548387,0.3203125,0.31854838709677419,ISOX,projection
+A549,target,growth residual,pu-h71,parents,256,102,0,60.15625,0.12890625,0.11764705882352941,0.3203125,0.26470588235294118,ISOX,projection
+A549,target,growth residual,ganetespib,parents,256,225,0,12.109375,0.12890625,0.1111111111111111,0.3203125,0.31111111111111112,ISOX,projection
+A549,target,growth residual,luminespib,parents,255,247,0,3.1372549019607843,0.12549019607843137,0.11740890688259109,0.32156862745098042,0.31983805668016196,ISOX,projection
+A549,target,growth residual,geldanamycin,parents,256,213,0,16.796875,0.12890625,0.107981220657277,0.3203125,0.31455399061032863,ISOX,projection
+A549,target,growth residual,chembl399530,parents,255,147,0,42.352941176470594,0.12941176470588237,0.11564625850340136,0.32156862745098042,0.27210884353741499,ISOX,projection
+A549,target,growth residual,biib021,parents,255,226,0,11.372549019607847,0.12549019607843137,0.11061946902654868,0.32156862745098042,0.31415929203539822,ISOX,projection
+A549,target,growth residual,luminespib and BIIB021,matched warning pairs,465,390,0,16.129032258064512,,,,,ISOX,projection
+A549,target,growth residual,luminespib and BIIB021,warning pairs at both doses,351,284,0,19.088319088319082,,,,,ISOX,projection
+Training mean,target,growth residual,geldanamycin,parents,256,0,256,50,0.12890625,,0.3203125,,ISOX,projection
+Three neighbors,target,growth residual,geldanamycin,parents,256,245,0,4.296875,0.12890625,0.12653061224489795,0.3203125,0.3183673469387755,ISOX,projection
+Fingerprint,target,growth residual,geldanamycin,parents,256,123,0,51.953125,0.12890625,0.11382113821138211,0.3203125,0.30894308943089432,ISOX,projection
+Character counts,target,growth residual,geldanamycin,parents,256,135,0,47.265625,0.12890625,0.17037037037037037,0.3203125,0.25925925925925924,ISOX,projection
+ChemBERTa,target,growth residual,geldanamycin,parents,256,151,0,41.015625,0.12890625,0.15894039735099338,0.3203125,0.27152317880794702,ISOX,projection
+Assay networks,target,growth residual,geldanamycin,parents,256,44,0,82.8125,0.12890625,0.15909090909090909,0.3203125,0.22727272727272727,ISOX,projection
+CellGemma prefix,target,growth residual,geldanamycin,parents,256,29,0,88.671875,0.12890625,0.17241379310344829,0.3203125,0.2413793103448276,ISOX,projection
+Combined chemistry,target,growth residual,geldanamycin,parents,256,133,0,48.046875,0.12890625,0.15037593984962405,0.3203125,0.2781954887218045,ISOX,projection
+Linked with prefix,target,growth residual,geldanamycin,parents,256,63,0,75.390625,0.12890625,0.15873015873015872,0.3203125,0.23809523809523808,ISOX,projection
+CellGemma with ParticleGAN,target,growth residual,geldanamycin,parents,256,27,0,89.453125,0.12890625,0.25925925925925924,0.3203125,0.22222222222222221,ISOX,projection
+Linked with measured state,target,growth residual,geldanamycin,parents,256,57,0,77.734375,0.12890625,0.15789473684210525,0.3203125,0.26315789473684209,ISOX,projection
+Linked with ParticleGAN,target,growth residual,geldanamycin,parents,256,46,0,82.03125,0.12890625,0.19565217391304349,0.3203125,0.21739130434782608,ISOX,projection
+A549,lower,direct,luminespib,parents,154,146,0,5.1948051948051965,0.18181818181818182,0.17123287671232876,0.14935064935064934,0.13013698630136986,ISOX,projection
+A549,lower,direct,biib021,parents,154,145,0,5.844155844155841,0.18181818181818182,0.16551724137931034,0.14935064935064934,0.1310344827586207,ISOX,projection
+A549,lower,direct,luminespib and BIIB021,matched warning pairs,351,310,0,11.680911680911677,,,,,ISOX,projection
+A549,lower,direct,luminespib and BIIB021,warning pairs at both doses,351,310,0,11.680911680911677,,,,,ISOX,projection
+A549,lower,growth residual,luminespib,parents,154,147,0,4.5454545454545414,0.18181818181818182,0.17687074829931973,0.14935064935064934,0.12925170068027211,ISOX,projection
+A549,lower,growth residual,biib021,parents,154,144,0,6.4935064935064961,0.18181818181818182,0.16666666666666666,0.14935064935064934,0.13194444444444445,ISOX,projection
+A549,lower,growth residual,luminespib and BIIB021,matched warning pairs,351,331,0,5.6980056980056926,,,,,ISOX,projection
+A549,lower,growth residual,luminespib and BIIB021,warning pairs at both doses,351,331,0,5.6980056980056926,,,,,ISOX,projection

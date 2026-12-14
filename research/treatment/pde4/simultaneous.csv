@@ -1,0 +1,261 @@
+rule,n,positive,ties,assignments,max_sign_p,both_doses_bound,dose
+RNO add,17,11,0,131072,1,1,High dose
+RNO alone,17,12,0,131072,0.999099731445312,1,High dose
+Salmeterol,17,14,0,131072,0.506942749023438,1,High dose
+RNO added to Salmeterol 0.3 nM,17,12,0,131072,0.999099731445312,1,High dose
+RNO added to Salmeterol 0.5 nM,17,11,0,131072,1,1,High dose
+GSK add 1h,17,8,0,131072,1,1,High dose
+GSK alone 1h,17,10,0,131072,1,1,High dose
+Indacaterol 1h,17,12,0,131072,0.999099731445312,1,High dose
+GSK add 2h,17,7,0,131072,1,1,High dose
+GSK alone 2h,17,11,0,131072,1,1,High dose
+Indacaterol 2h,17,14,0,131072,0.506942749023438,1,High dose
+GSK add 6h,17,11,0,131072,1,1,High dose
+GSK alone 6h,17,11,0,131072,1,1,High dose
+Indacaterol 6h,17,14,0,131072,0.506942749023438,1,High dose
+GSK add 18h,17,9,0,131072,1,1,High dose
+GSK alone 18h,17,13,0,131072,0.905258178710938,1,High dose
+Indacaterol 18h,17,9,0,131072,1,1,High dose
+Skin Roflumilast,17,13,0,131072,0.905258178710938,1,High dose
+Skin Rolipram,17,9,0,131072,1,1,High dose
+Skin Cilostazol,17,7,0,131072,1,1,High dose
+Skin Milrinone,17,10,0,131072,1,1,High dose
+oppose separate,17,10,0,131072,1,1,High dose
+oppose conditional,17,11,0,131072,1,1,High dose
+oppose direct,17,10,0,131072,1,1,High dose
+oppose empirical,17,10,0,131072,1,1,High dose
+Training mean|0.25|full,17,9,0,131072,1,1,High dose
+Training mean|0.25|centered,17,0,17,131072,1,1,High dose
+Three neighbors|0.25|full,17,3,0,131072,0.506942749023438,1,High dose
+Three neighbors|0.25|centered,17,3,0,131072,0.506942749023438,1,High dose
+Fingerprint|0.25|full,17,12,0,131072,0.999099731445312,1,High dose
+Fingerprint|0.25|centered,17,11,0,131072,1,1,High dose
+ChemBERTa|0.25|full,17,8,0,131072,1,1,High dose
+ChemBERTa|0.25|centered,17,7,0,131072,1,1,High dose
+Assay networks|0.25|full,17,9,0,131072,1,1,High dose
+Assay networks|0.25|centered,17,8,0,131072,1,1,High dose
+Character counts|0.25|full,17,5,0,131072,0.999099731445312,1,High dose
+Character counts|0.25|centered,17,4,0,131072,0.905258178710938,1,High dose
+Combined chemistry|0.25|full,17,9,0,131072,1,1,High dose
+Combined chemistry|0.25|centered,17,9,0,131072,1,1,High dose
+CellGemma prefix|0.25|full,17,11,0,131072,1,1,High dose
+CellGemma prefix|0.25|centered,17,11,0,131072,1,1,High dose
+CellGemma with ParticleGAN|0.25|full,17,6,0,131072,1,1,High dose
+CellGemma with ParticleGAN|0.25|centered,17,6,0,131072,1,1,High dose
+Linked with prefix|0.25|full,17,12,0,131072,0.999099731445312,1,High dose
+Linked with prefix|0.25|centered,17,11,0,131072,1,1,High dose
+Linked with ParticleGAN|0.25|full,17,8,0,131072,1,1,High dose
+Linked with ParticleGAN|0.25|centered,17,7,0,131072,1,1,High dose
+Linked with measured state|0.25|full,17,7,0,131072,1,1,High dose
+Linked with measured state|0.25|centered,17,7,0,131072,1,1,High dose
+Training mean|0.5|full,17,6,0,131072,1,1,High dose
+Training mean|0.5|centered,17,0,17,131072,1,1,High dose
+Three neighbors|0.5|full,17,5,0,131072,0.999099731445312,1,High dose
+Three neighbors|0.5|centered,17,6,0,131072,1,1,High dose
+Fingerprint|0.5|full,17,11,0,131072,1,1,High dose
+Fingerprint|0.5|centered,17,11,0,131072,1,1,High dose
+ChemBERTa|0.5|full,17,4,0,131072,0.905258178710938,1,High dose
+ChemBERTa|0.5|centered,17,7,0,131072,1,1,High dose
+Assay networks|0.5|full,17,7,0,131072,1,1,High dose
+Assay networks|0.5|centered,17,10,0,131072,1,1,High dose
+Character counts|0.5|full,17,9,0,131072,1,1,High dose
+Character counts|0.5|centered,17,10,0,131072,1,1,High dose
+Combined chemistry|0.5|full,17,12,0,131072,0.999099731445312,1,High dose
+Combined chemistry|0.5|centered,17,11,0,131072,1,1,High dose
+CellGemma prefix|0.5|full,17,10,0,131072,1,1,High dose
+CellGemma prefix|0.5|centered,17,10,0,131072,1,1,High dose
+CellGemma with ParticleGAN|0.5|full,17,10,0,131072,1,1,High dose
+CellGemma with ParticleGAN|0.5|centered,17,11,0,131072,1,1,High dose
+Linked with prefix|0.5|full,17,10,0,131072,1,1,High dose
+Linked with prefix|0.5|centered,17,10,0,131072,1,1,High dose
+Linked with ParticleGAN|0.5|full,17,11,0,131072,1,1,High dose
+Linked with ParticleGAN|0.5|centered,17,11,0,131072,1,1,High dose
+Linked with measured state|0.5|full,17,9,0,131072,1,1,High dose
+Linked with measured state|0.5|centered,17,10,0,131072,1,1,High dose
+Training mean|1|full,17,7,0,131072,1,1,High dose
+Training mean|1|centered,17,0,17,131072,1,1,High dose
+Three neighbors|1|full,17,5,0,131072,0.999099731445312,1,High dose
+Three neighbors|1|centered,17,7,0,131072,1,1,High dose
+Fingerprint|1|full,17,13,0,131072,0.905258178710938,1,High dose
+Fingerprint|1|centered,17,12,0,131072,0.999099731445312,1,High dose
+ChemBERTa|1|full,17,4,0,131072,0.905258178710938,1,High dose
+ChemBERTa|1|centered,17,5,0,131072,0.999099731445312,1,High dose
+Assay networks|1|full,17,10,0,131072,1,1,High dose
+Assay networks|1|centered,17,13,0,131072,0.905258178710938,1,High dose
+Character counts|1|full,17,7,0,131072,1,1,High dose
+Character counts|1|centered,17,7,0,131072,1,1,High dose
+Combined chemistry|1|full,17,13,0,131072,0.905258178710938,1,High dose
+Combined chemistry|1|centered,17,12,0,131072,0.999099731445312,1,High dose
+CellGemma prefix|1|full,17,11,0,131072,1,1,High dose
+CellGemma prefix|1|centered,17,9,0,131072,1,1,High dose
+CellGemma with ParticleGAN|1|full,17,11,0,131072,1,1,High dose
+CellGemma with ParticleGAN|1|centered,17,11,0,131072,1,1,High dose
+Linked with prefix|1|full,17,14,0,131072,0.506942749023438,1,High dose
+Linked with prefix|1|centered,17,13,0,131072,0.905258178710938,1,High dose
+Linked with ParticleGAN|1|full,17,11,0,131072,1,1,High dose
+Linked with ParticleGAN|1|centered,17,10,0,131072,1,1,High dose
+Linked with measured state|1|full,17,11,0,131072,1,1,High dose
+Linked with measured state|1|centered,17,10,0,131072,1,1,High dose
+two measured add-ons,17,10,0,131072,1,1,High dose
+consensus with linked model,17,11,0,131072,1,1,High dose
+consensus with measured context,17,11,0,131072,1,1,High dose
+consensus with fingerprint,17,12,0,131072,0.999099731445312,1,High dose
+wide RNO add,17,10,0,131072,1,1,High dose
+wide RNO alone,17,12,0,131072,0.999099731445312,1,High dose
+wide Salmeterol,17,14,0,131072,0.506942749023438,1,High dose
+wide RNO added to Salmeterol 0.3 nM,17,12,0,131072,0.999099731445312,1,High dose
+wide RNO added to Salmeterol 0.5 nM,17,10,0,131072,1,1,High dose
+wide GSK add 1h,17,11,0,131072,1,1,High dose
+wide GSK alone 1h,17,13,0,131072,0.905258178710938,1,High dose
+wide Indacaterol 1h,17,12,0,131072,0.999099731445312,1,High dose
+wide GSK add 2h,17,9,0,131072,1,1,High dose
+wide GSK alone 2h,17,12,0,131072,0.999099731445312,1,High dose
+wide Indacaterol 2h,17,13,0,131072,0.905258178710938,1,High dose
+wide GSK add 6h,17,12,0,131072,0.999099731445312,1,High dose
+wide GSK alone 6h,17,12,0,131072,0.999099731445312,1,High dose
+wide Indacaterol 6h,17,12,0,131072,0.999099731445312,1,High dose
+wide GSK add 18h,17,9,0,131072,1,1,High dose
+wide GSK alone 18h,17,11,0,131072,1,1,High dose
+wide Indacaterol 18h,17,11,0,131072,1,1,High dose
+wide Skin Roflumilast,17,14,0,131072,0.506942749023438,1,High dose
+wide Skin Rolipram,17,11,0,131072,1,1,High dose
+wide Skin Cilostazol,17,9,0,131072,1,1,High dose
+wide Skin Milrinone,17,7,0,131072,1,1,High dose
+wide oppose separate,17,11,0,131072,1,1,High dose
+wide oppose conditional,17,12,0,131072,0.999099731445312,1,High dose
+wide oppose direct,17,11,0,131072,1,1,High dose
+wide oppose empirical,17,11,0,131072,1,1,High dose
+published TNF,17,8,0,131072,1,1,High dose
+published PDGFA,17,10,0,131072,1,1,High dose
+published IL12B,17,12,0,131072,0.999099731445312,1,High dose
+published markers,17,9,0,131072,1,1,High dose
+RNO add,16,11,0,65536,1,1,Mid dose
+RNO alone,16,12,0,65536,0.973358154296875,1,Mid dose
+Salmeterol,16,11,0,65536,1,1,Mid dose
+RNO added to Salmeterol 0.3 nM,16,10,0,65536,1,1,Mid dose
+RNO added to Salmeterol 0.5 nM,16,12,0,65536,0.973358154296875,1,Mid dose
+GSK add 1h,16,8,0,65536,1,1,Mid dose
+GSK alone 1h,16,10,0,65536,1,1,Mid dose
+Indacaterol 1h,16,9,0,65536,1,1,Mid dose
+GSK add 2h,16,9,0,65536,1,1,Mid dose
+GSK alone 2h,16,11,0,65536,1,1,Mid dose
+Indacaterol 2h,16,13,0,65536,0.691436767578125,1,Mid dose
+GSK add 6h,16,10,0,65536,1,1,Mid dose
+GSK alone 6h,16,10,0,65536,1,1,Mid dose
+Indacaterol 6h,16,12,0,65536,0.973358154296875,1,Mid dose
+GSK add 18h,16,8,0,65536,1,1,Mid dose
+GSK alone 18h,16,12,0,65536,0.973358154296875,1,Mid dose
+Indacaterol 18h,16,10,0,65536,1,1,Mid dose
+Skin Roflumilast,16,11,0,65536,1,1,Mid dose
+Skin Rolipram,16,7,0,65536,1,1,Mid dose
+Skin Cilostazol,16,6,0,65536,1,1,Mid dose
+Skin Milrinone,16,5,0,65536,1,1,Mid dose
+oppose separate,16,4,0,65536,0.973358154296875,1,Mid dose
+oppose conditional,16,11,0,65536,1,1,Mid dose
+oppose direct,16,3,0,65536,0.691436767578125,1,Mid dose
+oppose empirical,16,3,0,65536,0.691436767578125,1,Mid dose
+Training mean|0.25|full,16,8,0,65536,1,1,Mid dose
+Training mean|0.25|centered,16,0,16,65536,1,1,Mid dose
+Three neighbors|0.25|full,16,5,0,65536,1,1,Mid dose
+Three neighbors|0.25|centered,16,5,0,65536,1,1,Mid dose
+Fingerprint|0.25|full,16,8,0,65536,1,1,Mid dose
+Fingerprint|0.25|centered,16,9,0,65536,1,1,Mid dose
+ChemBERTa|0.25|full,16,6,0,65536,1,1,Mid dose
+ChemBERTa|0.25|centered,16,8,0,65536,1,1,Mid dose
+Assay networks|0.25|full,16,6,0,65536,1,1,Mid dose
+Assay networks|0.25|centered,16,7,0,65536,1,1,Mid dose
+Character counts|0.25|full,16,6,0,65536,1,1,Mid dose
+Character counts|0.25|centered,16,7,0,65536,1,1,Mid dose
+Combined chemistry|0.25|full,16,7,0,65536,1,1,Mid dose
+Combined chemistry|0.25|centered,16,8,0,65536,1,1,Mid dose
+CellGemma prefix|0.25|full,16,8,0,65536,1,1,Mid dose
+CellGemma prefix|0.25|centered,16,8,0,65536,1,1,Mid dose
+CellGemma with ParticleGAN|0.25|full,16,7,0,65536,1,1,Mid dose
+CellGemma with ParticleGAN|0.25|centered,16,7,0,65536,1,1,Mid dose
+Linked with prefix|0.25|full,16,8,0,65536,1,1,Mid dose
+Linked with prefix|0.25|centered,16,9,0,65536,1,1,Mid dose
+Linked with ParticleGAN|0.25|full,16,8,0,65536,1,1,Mid dose
+Linked with ParticleGAN|0.25|centered,16,9,0,65536,1,1,Mid dose
+Linked with measured state|0.25|full,16,9,0,65536,1,1,Mid dose
+Linked with measured state|0.25|centered,16,9,0,65536,1,1,Mid dose
+Training mean|0.5|full,16,4,0,65536,0.973358154296875,1,Mid dose
+Training mean|0.5|centered,16,0,16,65536,1,1,Mid dose
+Three neighbors|0.5|full,16,7,0,65536,1,1,Mid dose
+Three neighbors|0.5|centered,16,5,0,65536,1,1,Mid dose
+Fingerprint|0.5|full,16,8,0,65536,1,1,Mid dose
+Fingerprint|0.5|centered,16,9,0,65536,1,1,Mid dose
+ChemBERTa|0.5|full,16,6,0,65536,1,1,Mid dose
+ChemBERTa|0.5|centered,16,8,0,65536,1,1,Mid dose
+Assay networks|0.5|full,16,6,0,65536,1,1,Mid dose
+Assay networks|0.5|centered,16,6,0,65536,1,1,Mid dose
+Character counts|0.5|full,16,6,0,65536,1,1,Mid dose
+Character counts|0.5|centered,16,7,0,65536,1,1,Mid dose
+Combined chemistry|0.5|full,16,4,0,65536,0.973358154296875,1,Mid dose
+Combined chemistry|0.5|centered,16,6,0,65536,1,1,Mid dose
+CellGemma prefix|0.5|full,16,6,0,65536,1,1,Mid dose
+CellGemma prefix|0.5|centered,16,6,0,65536,1,1,Mid dose
+CellGemma with ParticleGAN|0.5|full,16,6,0,65536,1,1,Mid dose
+CellGemma with ParticleGAN|0.5|centered,16,8,0,65536,1,1,Mid dose
+Linked with prefix|0.5|full,16,6,0,65536,1,1,Mid dose
+Linked with prefix|0.5|centered,16,8,0,65536,1,1,Mid dose
+Linked with ParticleGAN|0.5|full,16,4,0,65536,0.973358154296875,1,Mid dose
+Linked with ParticleGAN|0.5|centered,16,5,0,65536,1,1,Mid dose
+Linked with measured state|0.5|full,16,4,0,65536,0.973358154296875,1,Mid dose
+Linked with measured state|0.5|centered,16,5,0,65536,1,1,Mid dose
+Training mean|1|full,16,5,0,65536,1,1,Mid dose
+Training mean|1|centered,16,0,16,65536,1,1,Mid dose
+Three neighbors|1|full,16,8,0,65536,1,1,Mid dose
+Three neighbors|1|centered,16,10,0,65536,1,1,Mid dose
+Fingerprint|1|full,16,8,0,65536,1,1,Mid dose
+Fingerprint|1|centered,16,11,0,65536,1,1,Mid dose
+ChemBERTa|1|full,16,6,0,65536,1,1,Mid dose
+ChemBERTa|1|centered,16,6,0,65536,1,1,Mid dose
+Assay networks|1|full,16,6,0,65536,1,1,Mid dose
+Assay networks|1|centered,16,6,0,65536,1,1,Mid dose
+Character counts|1|full,16,5,0,65536,1,1,Mid dose
+Character counts|1|centered,16,6,0,65536,1,1,Mid dose
+Combined chemistry|1|full,16,5,0,65536,1,1,Mid dose
+Combined chemistry|1|centered,16,4,0,65536,0.973358154296875,1,Mid dose
+CellGemma prefix|1|full,16,13,0,65536,0.691436767578125,1,Mid dose
+CellGemma prefix|1|centered,16,14,0,65536,0.254608154296875,0.50921630859375,Mid dose
+CellGemma with ParticleGAN|1|full,16,9,0,65536,1,1,Mid dose
+CellGemma with ParticleGAN|1|centered,16,10,0,65536,1,1,Mid dose
+Linked with prefix|1|full,16,9,0,65536,1,1,Mid dose
+Linked with prefix|1|centered,16,7,0,65536,1,1,Mid dose
+Linked with ParticleGAN|1|full,16,5,0,65536,1,1,Mid dose
+Linked with ParticleGAN|1|centered,16,6,0,65536,1,1,Mid dose
+Linked with measured state|1|full,16,5,0,65536,1,1,Mid dose
+Linked with measured state|1|centered,16,6,0,65536,1,1,Mid dose
+two measured add-ons,16,9,0,65536,1,1,Mid dose
+consensus with linked model,16,9,0,65536,1,1,Mid dose
+consensus with measured context,16,9,0,65536,1,1,Mid dose
+consensus with fingerprint,16,10,0,65536,1,1,Mid dose
+wide RNO add,16,10,0,65536,1,1,Mid dose
+wide RNO alone,16,11,0,65536,1,1,Mid dose
+wide Salmeterol,16,12,0,65536,0.973358154296875,1,Mid dose
+wide RNO added to Salmeterol 0.3 nM,16,10,0,65536,1,1,Mid dose
+wide RNO added to Salmeterol 0.5 nM,16,10,0,65536,1,1,Mid dose
+wide GSK add 1h,16,8,0,65536,1,1,Mid dose
+wide GSK alone 1h,16,10,0,65536,1,1,Mid dose
+wide Indacaterol 1h,16,9,0,65536,1,1,Mid dose
+wide GSK add 2h,16,6,0,65536,1,1,Mid dose
+wide GSK alone 2h,16,10,0,65536,1,1,Mid dose
+wide Indacaterol 2h,16,12,0,65536,0.973358154296875,1,Mid dose
+wide GSK add 6h,16,10,0,65536,1,1,Mid dose
+wide GSK alone 6h,16,10,0,65536,1,1,Mid dose
+wide Indacaterol 6h,16,13,0,65536,0.691436767578125,1,Mid dose
+wide GSK add 18h,16,8,0,65536,1,1,Mid dose
+wide GSK alone 18h,16,8,0,65536,1,1,Mid dose
+wide Indacaterol 18h,16,10,0,65536,1,1,Mid dose
+wide Skin Roflumilast,16,11,0,65536,1,1,Mid dose
+wide Skin Rolipram,16,8,0,65536,1,1,Mid dose
+wide Skin Cilostazol,16,7,0,65536,1,1,Mid dose
+wide Skin Milrinone,16,4,0,65536,0.973358154296875,1,Mid dose
+wide oppose separate,16,9,0,65536,1,1,Mid dose
+wide oppose conditional,16,12,0,65536,0.973358154296875,1,Mid dose
+wide oppose direct,16,9,0,65536,1,1,Mid dose
+wide oppose empirical,16,9,0,65536,1,1,Mid dose
+published TNF,16,12,0,65536,0.973358154296875,1,Mid dose
+published PDGFA,16,13,0,65536,0.691436767578125,1,Mid dose
+published IL12B,16,14,0,65536,0.254608154296875,0.50921630859375,Mid dose
+published markers,16,14,0,65536,0.254608154296875,0.50921630859375,Mid dose

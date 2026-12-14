@@ -1,14 +1,24 @@
 # Smoking-related COPD treatment research
 
-Can a drug preserve breathing capacity and everyday activity after smoking-related lung injury? Daptomycin repeated a small predicted RNA shift. The immediate decision is whether any candidate can recover function in damaged human alveolar cells.
+**For people still having flare-ups, identify which attacks the treatment can prevent.** In [two trials of dupilumab](research/treatment/trial_effects/README.md), people with frequent attacks and high eosinophils despite maintenance treatment had fewer moderate or severe flare-ups. A quality-of-life difference was less consistent. For someone still smoking, [help with quitting](research/treatment/cessation/README.md) addresses the ongoing injury. Neither comparison establishes repair.
+
+[What to investigate next](research/treatment/acetylcysteine/README.md) · [All 21 placebo comparisons](research/treatment/trial_effects/TRIALS.md) · [Walking and breathlessness](research/treatment/activity/share.md)
 
 ## Research approach
 
-Build a route-specific catalogue of marketed drugs, including prescription, OTC and peptide products. Predict their RNA responses in alveolar type II (AT2) cells from three emphysema donors. Rank against two human comparisons of COPD with smoking-exposed controls, using the weaker of the two scores. Cross-check the leaders against measured drug responses, donor-balanced baselines and functional literature. The 355-drug catalogue contained 43 peptide or peptide-derived drugs. Its 63 OTC entries came from a drug registry, which leaves the dietary supplement market unsurveyed. [Frozen screen](protocols/expanded.md) · [Ingredients and routes](data/expanded_compounds.csv)
+We separate ongoing smoke exposure, impaired mucus clearance, airway inflammation and loss of everyday activity. Each needs its own test. In [human airway data](research/treatment/cessation/README.md) a smoking marker tracked quitting better than the broad disease model. In a [concentration test](research/treatment/cilia/model/README.md) simply choosing the lower exposure more often preserved a higher fraction of ciliated cells than the model did. Tissue damage confounded those comparisons.
 
-For repurposing, match the active ingredient and route to an achievable lung exposure. Search post-injury functional studies for a custom peptide parent and nutrition trials for defined formulations. Record smoking and cessation history, severity, donor identity and source tissue. [Shared candidate search and ranking protocol](research/PROTOCOL.md) · [Study design and amendments](protocols/pilot.md)
+[ParticleGAN, Google CellGemma and other pretrained networks](research/treatment/mechanisms/README.md) supplied inputs to a [search over 16 continuous preferences](research/treatment/feedback/README.md). The primary list recovered the same two related compounds as the first measurement. On [51 additional compounds](research/treatment/feedback/extension/README.md), the first measurement recovered four of six later growth hits and the primary lists recovered three each. Growth alone cannot establish better airway function. [Human exposure and measured RNA](research/treatment/reach/README.md) narrow the follow-up further.
+
+[Training on the same airway assay](research/treatment/feedback/within/README.md) did not improve on the initial measurement. The two game controllers missed all three growth hits. Regression found the same two related compounds even without the neural forecasts.
+
+[An earlier linked model](research/treatment/transfer/README.md) compared RNA forecasts with pharmacology. Symptoms, walking, serious attacks and harms still require patient comparisons.
+
+**How the earlier screen worked.** It evaluated 355 marketed drugs in three emphysema donor profiles. This was one finite model test. The [current search](research/PROTOCOL.md) includes drugs used anywhere, experimental compounds, behavior and devices. [Original study](protocols/expanded.md) · [Ingredients and routes](data/expanded_compounds.csv)
 
 ## Candidate leaderboard
+
+**Earlier screens.** The tables preserve the original rankings and their endpoints. See the [Treatment decisions and model results](research/treatment/README.md) for which compounds merit follow-up now.
 
 Initial ranks use the predicted weaker-cohort cosine across 355 drugs. Positive values indicate a shift toward the smoking-exposed controls. Daptomycin was the only drug to pass the direction checks twice. The second run reused the same three donor prompts. [All initial ranks](results/expanded/screen_ranks.csv) · [Prespecified repeats](results/expanded/repeat_decisions.csv) · [Additional repeats](results/expanded/gate_repeat_decisions.csv)
 
@@ -50,11 +60,509 @@ Positive A549 RNA cosine against both human disease contrasts. Retrospective sen
 | Measured HCC515 response | 2 / 5 | 0 |
 | Predicted AT2 response | 1 / 5 | 0 |
 
+### COPD · overlapping tissue comparison on the same placebo panel
+
+Favorable active versus placebo contrast on a specified primary measure with nominal two-sided P below 0.05 or a 95% interval excluding no effect. Retrospective. ClinicalTrials.gov protocol snapshot processed 11 December 2026. One study per parent. A pass on one measure does not establish an overall benefit or tolerable safety. [Source](research/treatment/trial_effects/ALVEOLAR.md) · [Registered lists](research/rounds/2026-12-12-alveolar-placebo/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Basal · Separate ParticleGAN | 2 / 5 | 0 |
+| Basal · Measured change | 2 / 5 | 0 |
+| Basal · Empirical reconstruction | 2 / 5 | 0 |
+| AT2 · Separate ParticleGAN | 1 / 5 | 1 |
+| AT2 · Joint ParticleGAN | 1 / 5 | 0 |
+| AT2 · Measured change | 1 / 5 | 0 |
+| AT2 · Empirical reconstruction | 1 / 5 | 1 |
+| Basal · Joint ParticleGAN | 1 / 5 | 0 |
+
+### Airway growth choices using CellGemma representations
+
+Growth Z above 1.96 at the single selected exposure. Retrospective family-held ranking. Drug-only text, measured and generated states use the same pool. Previous assay outcomes are known. [Source](research/treatment/cell_state/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-cell-state/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Three chemical neighbors | 1 / 5 | 0 |
+| Separate fit difference | 1 / 5 | 0 |
+| CellGemma with measured contrast | 1 / 5 | 0 |
+| Training mean | 0 / 5 | 0 |
+| Chemical kernel | 0 / 5 | 0 |
+| Drug text | 0 / 5 | 0 |
+| Model before cell input | 0 / 5 | 0 |
+| Reference input | 0 / 5 | 0 |
+| Measured case input | 0 / 5 | 0 |
+| Measured difference | 0 / 5 | 0 |
+| Joint fit difference | 0 / 5 | 0 |
+| Structure and drug text | 0 / 5 | 0 |
+| Structure and model before cell input | 0 / 5 | 0 |
+| Structure and reference input | 0 / 5 | 0 |
+| Structure and measured case input | 0 / 5 | 0 |
+| Structure and measured difference | 0 / 5 | 0 |
+| Structure and joint fit difference | 0 / 5 | 0 |
+| Structure and separate fit difference | 0 / 5 | 0 |
+| CellGemma with current ParticleGAN | 0 / 5 | 0 |
+
+### Four concentration choices for ciliated cells
+
+Higher multiciliated-cell fraction within each parent compound, with unresolved or damaged pairs left unknown Retrospective. Four nasal culture pairs with reported qualitative direction. Predictions frozen before measuring heights. Each rule chooses one concentration per compound. [Source](research/treatment/cilia/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-cilia/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Tied scores | 0 / 4 | 4 |
+| Paired mean | 0 / 4 | 4 |
+| FOXJ1 only | 0 / 4 | 4 |
+| Lower concentration | 0 / 4 | 4 |
+| Differentiation 1500 | 0 / 4 | 4 |
+| Differentiation ParticleGAN | 0 / 4 | 4 |
+| Differentiation 750 | 0 / 4 | 4 |
+| Projected mean | 0 / 4 | 4 |
+| Ridge | 0 / 4 | 4 |
+| Separate differentiation fits | 0 / 4 | 4 |
+| Mean disease difference | 0 / 4 | 4 |
+| Separate disease fits | 0 / 4 | 4 |
+| Disease ParticleGAN | 0 / 4 | 4 |
+
+### COPD · retrieval of clinical development targets
+
+Direct clinical precedence at Phase 2 or later, including preapproval and approval. Retrospective target prioritization on Open Targets 26.09. No qualifying record counts as a retrieval miss. A hit cannot establish therapeutic benefit. [Source](research/treatment/human_targets/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-clinical-targets/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Number of drugs | 8 / 20 | 0 |
+| Human genetics | 6 / 20 | 0 |
+| Number of drugs and genetics | 6 / 20 | 0 |
+| Separate ParticleGAN and genetics | 4 / 20 | 0 |
+| Measured change and genetics | 4 / 20 | 0 |
+| Separate ParticleGAN and CellGemma | 2 / 20 | 0 |
+| Separate ParticleGAN | 1 / 20 | 0 |
+| Joint ParticleGAN | 1 / 20 | 0 |
+| Measured change | 1 / 20 | 0 |
+| Empirical reconstruction | 1 / 20 | 0 |
+| Reference expression | 1 / 20 | 0 |
+| CellGemma residual | 0 / 20 | 0 |
+
+### COPD · predict drug RNA across chemical families
+
+Measured 24 h RNA opposition in A549 at 10 µM above 0.054239 (full precision in forecast.csv). Retrospective transfer to 256 reserved compounds after fitting to 1054. One slot per compound. No evidence of functional benefit from RNA alone. [Source](research/treatment/mechanisms/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-family-transfer/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Three neighbors | 3 / 10 | 0 |
+| Character counts | 3 / 10 | 0 |
+| Training mean | 2 / 10 | 0 |
+| Fingerprint | 2 / 10 | 0 |
+| CellGemma prefix | 2 / 10 | 0 |
+| CellGemma with ParticleGAN | 2 / 10 | 0 |
+| Assay networks | 1 / 10 | 0 |
+| Linked with measured state | 1 / 10 | 0 |
+| Linked with ParticleGAN | 1 / 10 | 0 |
+| ChemBERTa | 0 / 10 | 0 |
+| Combined chemistry | 0 / 10 | 0 |
+| Linked with prefix | 0 / 10 | 0 |
+
+### Growth in a second airway library
+
+Growth Z above 1.96 at the selected concentration. One donor. Both structure rules picked 5 µM. A growth signal cannot establish barrier recovery. Retrospective export of ordered choices committed at 52c3d52 before scoring. [Source](research/treatment/airway/README.md) · [Registered lists](research/rounds/2026-12-12-growth/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Nearest growth hit | 2 / 5 | 0 |
+| Chemical kernel ridge | 2 / 5 | 0 |
+| CellGemma and measured contrasts | 1 / 5 | 0 |
+| CellGemma and saved v17 | 1 / 5 | 0 |
+| CellGemma and refitted v17 | 0 / 5 | 0 |
+
+### COPD · learn from the IL-13 response in primary human airway cells
+
+A549 24 h RNA opposition at 10 µM above 0.060527 (full precision in predictions.csv). Exploratory reuse of measured RNA. Omit all annotated HSP90 families during fitting. Ten choices from 260. No inference of mucus transport or patient benefit. [Source](research/treatment/hsp90/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-inflamed-airway/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Training mean | 1 / 10 | 0 |
+| Fingerprint | 1 / 10 | 0 |
+| ChemBERTa | 1 / 10 | 0 |
+| Assay networks | 1 / 10 | 0 |
+| CellGemma prefix | 1 / 10 | 0 |
+| Linked with prefix | 1 / 10 | 0 |
+| Linked with measured state | 1 / 10 | 0 |
+| Linked with ParticleGAN | 1 / 10 | 0 |
+| Initial draw | 1 / 10 | 0 |
+| Controller settings | 1 / 10 | 0 |
+| Initial draw (seed 251) | 1 / 10 | 0 |
+| Three neighbors | 0 / 10 | 0 |
+| Character counts | 0 / 10 | 0 |
+| Combined chemistry | 0 / 10 | 0 |
+| CellGemma with ParticleGAN | 0 / 10 | 0 |
+| Elite mean | 0 / 10 | 0 |
+| Supervised ridge | 0 / 10 | 0 |
+| Fresh uniform | 0 / 10 | 0 |
+| Gaussian | 0 / 10 | 0 |
+| ParticleGAN 20 at 1200 | 0 / 10 | 0 |
+| State removed | 0 / 10 | 0 |
+| Measured state substitution | 0 / 10 | 0 |
+| Elite mean (seed 251) | 0 / 10 | 0 |
+| Supervised ridge (seed 251) | 0 / 10 | 0 |
+| Fresh uniform (seed 251) | 0 / 10 | 0 |
+| Gaussian (seed 251) | 0 / 10 | 0 |
+| ParticleGAN 20 at 1200 (seed 251) | 0 / 10 | 0 |
+| ParticleGAN 24 at 1200 (seed 251) | 0 / 10 | 0 |
+| Controller settings (seed 251) | 0 / 10 | 0 |
+| State removed (seed 251) | 0 / 10 | 0 |
+| Measured state substitution (seed 251) | 0 / 10 | 0 |
+
+### Airway growth using independent RNA profiles
+
+Growth Z above 1.96 at the single selected exposure. Retrospective comparison using 24-hour LINCS profiles. Complete chemical families are held out for prediction. The original endpoint measurements are known. [Source](research/treatment/lincs/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-lincs/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Three chemical neighbors | 1 / 5 | 0 |
+| RNA kernel | 1 / 5 | 0 |
+| Chemistry plus RNA | 1 / 5 | 0 |
+| Mixture with measured contrast | 1 / 5 | 0 |
+| Mixture with separate fits | 1 / 5 | 0 |
+| Chemistry with both RNA sources | 1 / 5 | 0 |
+| CellGemma with measured contrast | 1 / 5 | 0 |
+| Training mean | 0 / 5 | 0 |
+| Three RNA neighbors | 0 / 5 | 0 |
+| Chemical kernel | 0 / 5 | 0 |
+| Cell line count and agreement | 0 / 5 | 0 |
+| Mixture with ParticleGAN | 0 / 5 | 0 |
+| CellGemma response kernel | 0 / 5 | 0 |
+| Chemistry plus CellGemma responses | 0 / 5 | 0 |
+| CellGemma with current ParticleGAN | 0 / 5 | 0 |
+
+### Airway growth on the JUMP overlap
+
+Luminescence Z above 1.96 at the selected exposure. Retrospective family-held predictions. Both concentrations were known. No evidence of barrier improvement is inferred. [Source](research/treatment/morphology/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-morphology/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Three chemical neighbors | 1 / 5 | 0 |
+| Three image neighbors | 1 / 5 | 0 |
+| CellGemma with measured contrast | 1 / 5 | 0 |
+| Training mean | 0 / 5 | 0 |
+| Chemical kernel | 0 / 5 | 0 |
+| Image kernel | 0 / 5 | 0 |
+| Equal kernel mixture | 0 / 5 | 0 |
+| Image response length | 0 / 5 | 0 |
+| CellGemma with current ParticleGAN | 0 / 5 | 0 |
+
+### COPD · RNA rules applied to a cell experiment
+
+Airway growth Z above 1.96 at the selected concentration. Retrospective with known assay results. Five distinct parents among 67 eligible compounds in 62 families. No functional retraining of the RNA rules. Prior rules use additional information. [Source](research/treatment/mechanisms/FUNCTION.md) · [Registered lists](research/rounds/2026-12-12-phenotype/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| ParticleGAN 20 at 1200 | 1 / 5 | 0 |
+| Elite mean | 1 / 5 | 0 |
+| Linked with ParticleGAN | 0 / 5 | 0 |
+| Fingerprint | 0 / 5 | 0 |
+| Three neighbors | 0 / 5 | 0 |
+| Combined chemistry | 0 / 5 | 0 |
+| Linked with measured state | 0 / 5 | 0 |
+| Initial draw | 0 / 5 | 0 |
+| Supervised ridge | 0 / 5 | 0 |
+| Fresh uniform | 0 / 5 | 0 |
+| Gaussian | 0 / 5 | 0 |
+| Controller settings | 0 / 5 | 0 |
+| Restore variation | 0 / 5 | 0 |
+| Development winner | 0 / 5 | 0 |
+| ParticleGAN 20 at 1200 (seed 251) | 0 / 5 | 0 |
+| Initial draw (seed 251) | 0 / 5 | 0 |
+| Elite mean (seed 251) | 0 / 5 | 0 |
+| Supervised ridge (seed 251) | 0 / 5 | 0 |
+| Fresh uniform (seed 251) | 0 / 5 | 0 |
+| Gaussian (seed 251) | 0 / 5 | 0 |
+| Controller settings (seed 251) | 0 / 5 | 0 |
+| Restore variation (seed 251) | 0 / 5 | 0 |
+| Development winner (seed 251) | 0 / 5 | 0 |
+| Prior chemical fit | 0 / 5 | 0 |
+| Prior linked fit | 0 / 5 | 0 |
+| Prior measured fit | 0 / 5 | 0 |
+| Prior reference state | 0 / 5 | 0 |
+
+### COPD · placebo comparisons by mapped target
+
+Favorable active versus placebo contrast on a specified primary measure with nominal two-sided P below 0.05 or a 95% interval excluding no effect. Retrospective. ClinicalTrials.gov protocol snapshot processed 11 December 2026. One study per parent. A pass on one measure does not establish an overall benefit or tolerable safety. [Source](research/treatment/trial_effects/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-placebo/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Number of drugs | 4 / 5 | 1 |
+| Other indications | 4 / 5 | 1 |
+| Reference abundance | 3 / 5 | 1 |
+| Study enrollment | 3 / 5 | 0 |
+| Separate ParticleGAN | 2 / 5 | 0 |
+| Measured change | 2 / 5 | 0 |
+| Empirical reconstruction | 2 / 5 | 0 |
+| Joint ParticleGAN | 1 / 5 | 0 |
+
+### COPD · placebo comparisons by small molecule
+
+Favorable active versus placebo contrast on a specified primary measure with nominal two-sided P below 0.05 or a 95% interval excluding no effect. Retrospective. ClinicalTrials.gov protocol snapshot processed 11 December 2026. One study per parent. A pass on one measure does not establish an overall benefit or tolerable safety. [Source](research/treatment/trial_effects/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-placebo-molecules/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Number of drugs | 3 / 4 | 1 |
+| Other indications | 3 / 4 | 1 |
+| Study enrollment | 3 / 4 | 0 |
+| Separate ParticleGAN with CellGemma | 3 / 4 | 1 |
+| Separate ParticleGAN | 2 / 4 | 0 |
+| Joint ParticleGAN | 2 / 4 | 0 |
+| Measured change | 2 / 4 | 0 |
+| Empirical reconstruction | 2 / 4 | 0 |
+| Reference abundance | 2 / 4 | 1 |
+| Measured state with CellGemma | 2 / 4 | 1 |
+| Joint ParticleGAN with CellGemma | 1 / 4 | 0 |
+
+### COPD · transfer from two reference interventions
+
+Favorable primary contrast with placebo on a fixed endpoint with two-sided P below 0.05 or a 95% interval excluding no effect. Retrospective transfer using representations of compounds and disease states. Same trials as the small molecule comparison. No credit for approval, trial phase or target annotation. [Source](research/treatment/transfer/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-pretrained/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Morgan similarity | 4 / 4 | 0 |
+| Same target and action | 4 / 4 | 0 |
+| Shared mechanism target | 4 / 4 | 0 |
+| ParticleGAN with CellGemma, ChemBERTa and tau network | 3 / 4 | 0 |
+| Measured state with the same networks | 3 / 4 | 0 |
+| Joint ParticleGAN with the same networks | 3 / 4 | 0 |
+| Reference state with the same networks | 3 / 4 | 0 |
+| ChemBERTa and tau network | 3 / 4 | 0 |
+| Separate state with ChemBERTa only | 3 / 4 | 0 |
+| Separate state with tau network only | 3 / 4 | 0 |
+| ChemBERTa | 3 / 4 | 0 |
+| Tau and viability network | 3 / 4 | 0 |
+| Separate ParticleGAN with CellGemma | 3 / 4 | 1 |
+| Other indications | 3 / 4 | 1 |
+| Study enrollment | 3 / 4 | 0 |
+| Before cell profile with the same networks | 2 / 4 | 0 |
+| CellGemma on separate ParticleGAN | 2 / 4 | 1 |
+| CellGemma on joint ParticleGAN | 2 / 4 | 1 |
+| CellGemma on measured state | 2 / 4 | 1 |
+| CellGemma on reference state | 2 / 4 | 1 |
+| CellGemma before cell profile | 2 / 4 | 0 |
+| Measured state with CellGemma | 2 / 4 | 1 |
+| Separate ParticleGAN | 2 / 4 | 0 |
+| Measured change | 2 / 4 | 0 |
+
+### COPD · retrieval of human genetic support
+
+Direct disease GWAS evidence with Locus-to-Gene score at least 0.5. Retrospective target prioritization on Open Targets 26.09. No qualifying record counts as a retrieval miss. A hit cannot establish therapeutic benefit. [Source](research/treatment/human_targets/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-risk-genes/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Joint ParticleGAN | 2 / 20 | 0 |
+| Number of drugs | 2 / 20 | 0 |
+| Separate ParticleGAN | 0 / 20 | 0 |
+| Measured change | 0 / 20 | 0 |
+| Empirical reconstruction | 0 / 20 | 0 |
+| Reference expression | 0 / 20 | 0 |
+| CellGemma residual | 0 / 20 | 0 |
+| Separate ParticleGAN and CellGemma | 0 / 20 | 0 |
+
+### COPD · ParticleGAN decision weights
+
+Same RNA outcome as the family test. Opposition above 0.054239 at 24 h in A549 at 10 µM. Full precision in forecast.csv. Retrospective. One fixed set of 16 preferences per rule. Ten slots among 256 reserved drugs. Identical family holdout to the RNA test, no independent replication. [Source](research/treatment/mechanisms/SEARCH.md) · [Registered lists](research/rounds/2026-12-12-search/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| ParticleGAN 20 at 3000 | 4 / 10 | 0 |
+| ParticleGAN 24 at 1200 | 4 / 10 | 0 |
+| Elite mean | 4 / 10 | 0 |
+| Measured state substitution | 4 / 10 | 0 |
+| Three neighbors | 3 / 10 | 0 |
+| ParticleGAN 20 at 750 | 3 / 10 | 0 |
+| ParticleGAN 20 at 1200 | 3 / 10 | 0 |
+| ParticleGAN 24 at 750 | 3 / 10 | 0 |
+| State removed | 3 / 10 | 0 |
+| Controller settings (seed 251) | 3 / 10 | 0 |
+| Fingerprint | 2 / 10 | 0 |
+| ParticleGAN 24 at 3000 | 2 / 10 | 0 |
+| Fresh uniform | 2 / 10 | 0 |
+| Gaussian | 2 / 10 | 0 |
+| Controller settings | 2 / 10 | 0 |
+| Gaussian (seed 251) | 2 / 10 | 0 |
+| Linked with ParticleGAN | 1 / 10 | 0 |
+| Linked with measured state | 1 / 10 | 0 |
+| Restore variation | 1 / 10 | 0 |
+| Initial draw (seed 251) | 1 / 10 | 0 |
+| ParticleGAN 20 at 1200 (seed 251) | 1 / 10 | 0 |
+| ParticleGAN 24 at 1200 (seed 251) | 1 / 10 | 0 |
+| ParticleGAN 24 at 3000 (seed 251) | 1 / 10 | 0 |
+| Restore variation (seed 251) | 1 / 10 | 0 |
+| Measured state substitution (seed 251) | 1 / 10 | 0 |
+| Combined chemistry | 0 / 10 | 0 |
+| Initial draw | 0 / 10 | 0 |
+| Supervised ridge | 0 / 10 | 0 |
+| Development winner | 0 / 10 | 0 |
+| ParticleGAN 20 at 750 (seed 251) | 0 / 10 | 0 |
+| ParticleGAN 20 at 3000 (seed 251) | 0 / 10 | 0 |
+| ParticleGAN 24 at 750 (seed 251) | 0 / 10 | 0 |
+| Fresh uniform (seed 251) | 0 / 10 | 0 |
+| Supervised ridge (seed 251) | 0 / 10 | 0 |
+| Elite mean (seed 251) | 0 / 10 | 0 |
+| State removed (seed 251) | 0 / 10 | 0 |
+| Development winner (seed 251) | 0 / 10 | 0 |
+
+### A549 tubulin response
+
+Cellular tubulin EC50 at or below 300 nM. This tests transfer from enzyme assays. A positive result cannot establish activity in COPD donors. Retrospective export of ordered choices committed at 544b264 before scoring. [Source](research/treatment/hdac6/README.md) · [Registered lists](research/rounds/2026-12-12-tubulin-a549/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Measured enzyme | 0 / 5 | 0 |
+| Three neighbors, potency | 0 / 5 | 0 |
+| Trees, potency | 0 / 5 | 0 |
+| Ridge, potency | 0 / 5 | 0 |
+| Nearest selective hit | 0 / 5 | 0 |
+| Three neighbors, selectivity | 0 / 5 | 0 |
+| Trees, selectivity | 0 / 5 | 0 |
+| Ridge, selectivity | 0 / 5 | 0 |
+
+### BEAS-2B tubulin response
+
+Cellular tubulin EC50 at or below 300 nM. This tests transfer from enzyme assays. A positive result cannot establish activity in COPD donors. Retrospective export of ordered choices committed at 544b264 before scoring. [Source](research/treatment/hdac6/README.md) · [Registered lists](research/rounds/2026-12-12-tubulin-beas-2b/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Three neighbors, potency | 1 / 5 | 0 |
+| Trees, potency | 1 / 5 | 0 |
+| Ridge, potency | 1 / 5 | 0 |
+| Nearest selective hit | 1 / 5 | 0 |
+| Three neighbors, selectivity | 1 / 5 | 0 |
+| Ridge, selectivity | 1 / 5 | 0 |
+| Measured enzyme | 0 / 5 | 0 |
+| Trees, selectivity | 0 / 5 | 0 |
+
+### COPD · Five more measurements
+
+Four-day airway growth Z > 1.96 at 5 µM. Exploratory after seeing the five-slot results. Add a second list to the first five regression choices. Skip duplicates and fill to ten from the regression list. Same historical outcomes. [Source](research/treatment/feedback/within/COVERAGE.md) · [Registered lists](research/rounds/2026-12-13-coverage/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Ridge + Gaussian (251) | 3 / 10 | 0 |
+| Supervised ridge | 2 / 10 | 0 |
+| Initial measurement | 2 / 10 | 0 |
+| Ridge + Initial measurement | 2 / 10 | 0 |
+| Ridge + Fixed linked | 2 / 10 | 0 |
+| Ridge + Half initial families, Supervised ridge | 2 / 10 | 0 |
+| Ridge + Other assays, ParticleGAN | 2 / 10 | 0 |
+| Ridge + Other assays, ParticleGAN controller settings | 2 / 10 | 0 |
+| Ridge + Elite mean | 2 / 10 | 0 |
+| Ridge + Initial draws | 2 / 10 | 0 |
+| Ridge + Fresh uniform | 2 / 10 | 0 |
+| Ridge + Gaussian | 2 / 10 | 0 |
+| Ridge + Half initial families, Elite mean | 2 / 10 | 0 |
+| Ridge + ParticleGAN within assay | 2 / 10 | 0 |
+| Ridge + ParticleGAN within assay / no_state | 2 / 10 | 0 |
+| Ridge + ParticleGAN within assay / no_early | 2 / 10 | 0 |
+| Ridge + Game settings within assay | 2 / 10 | 0 |
+| Ridge + Game settings within assay / no_state | 2 / 10 | 0 |
+| Ridge + Game settings within assay / no_early | 2 / 10 | 0 |
+| Ridge + Other assays, ParticleGAN (251) | 2 / 10 | 0 |
+| Ridge + Other assays, ParticleGAN controller settings (251) | 2 / 10 | 0 |
+| Ridge + Elite mean (251) | 2 / 10 | 0 |
+| Ridge + Initial draws (251) | 2 / 10 | 0 |
+| Ridge + Fresh uniform (251) | 2 / 10 | 0 |
+| Ridge + Half initial families, Elite mean (251) | 2 / 10 | 0 |
+| Ridge + ParticleGAN within assay (251) | 2 / 10 | 0 |
+| Ridge + ParticleGAN within assay (251) / no_state | 2 / 10 | 0 |
+| Ridge + ParticleGAN within assay (251) / no_early | 2 / 10 | 0 |
+| Ridge + Game settings within assay (251) | 2 / 10 | 0 |
+| Ridge + Game settings within assay (251) / no_state | 2 / 10 | 0 |
+| Ridge + Game settings within assay (251) / no_early | 2 / 10 | 0 |
+
+### COPD · Follow-up after an initial assay
+
+Four-day airway growth Z > 1.96 at 5 µM. Retrospective. Five of 64 parents in 59 families. Fit on two other assays without overlapping families. Known historical results. Numerical failures omitted and recorded. [Source](research/treatment/feedback/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-13-feedback/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Initial measurement | 2 / 5 | 0 |
+| ParticleGAN | 2 / 5 | 0 |
+| Elite mean | 2 / 5 | 0 |
+| Supervised ridge | 2 / 5 | 0 |
+| Refit without generated profiles | 2 / 5 | 0 |
+| ParticleGAN (251) | 2 / 5 | 0 |
+| Elite mean (251) | 2 / 5 | 0 |
+| Supervised ridge (251) | 2 / 5 | 0 |
+| Refit without generated profiles (251) | 2 / 5 | 0 |
+| RNA preferences | 1 / 5 | 0 |
+| Refit without initial measurement | 1 / 5 | 0 |
+| Gaussian (251) | 1 / 5 | 0 |
+| Fixed linked | 0 / 5 | 0 |
+| Initial draws | 0 / 5 | 0 |
+| Fresh uniform | 0 / 5 | 0 |
+| Gaussian | 0 / 5 | 0 |
+| ParticleGAN controller settings | 0 / 5 | 0 |
+| RNA preferences (251) | 0 / 5 | 0 |
+| Initial draws (251) | 0 / 5 | 0 |
+| Fresh uniform (251) | 0 / 5 | 0 |
+| ParticleGAN controller settings (251) | 0 / 5 | 0 |
+| Refit without initial measurement (251) | 0 / 5 | 0 |
+
+### COPD · Does regression need the neural forecasts?
+
+Four-day airway growth Z > 1.96 at 5 µM. Historical diagnostic. Refit ridge on the same families after removing forecast groups. Ten slots, including a pair of rankings trained on full and smaller development sets. [Source](research/treatment/feedback/within/INPUTS.md) · [Registered lists](research/rounds/2026-12-13-inputs/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Initial measurement | 2 / 10 | 0 |
+| Ridge / all forecasts | 2 / 10 | 0 |
+| Smaller ridge / all forecasts | 2 / 10 | 0 |
+| Paired ridge / all forecasts | 2 / 10 | 0 |
+| Ridge / no generated profiles | 2 / 10 | 0 |
+| Smaller ridge / no generated profiles | 2 / 10 | 0 |
+| Paired ridge / no generated profiles | 2 / 10 | 0 |
+| Ridge / no CellGemma | 2 / 10 | 0 |
+| Smaller ridge / no CellGemma | 2 / 10 | 0 |
+| Paired ridge / no CellGemma | 2 / 10 | 0 |
+| Ridge / no neural forecasts | 2 / 10 | 0 |
+| Smaller ridge / no neural forecasts | 2 / 10 | 0 |
+| Paired ridge / no neural forecasts | 2 / 10 | 0 |
+
+### COPD · Learn from the same assay
+
+Four-day airway growth Z > 1.96 at 5 µM. Historical outcomes known. Choose five from 64 held parents in 59 families. Fit on 35, select on 16 from the same assay. Failed fits recorded separately. [Source](research/treatment/feedback/within/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-13-within/picks.json)
+
+| Ranking method | Confirmed hits / slots | Unresolved |
+| --- | ---: | ---: |
+| Gaussian (251) | 3 / 5 | 0 |
+| Initial measurement | 2 / 5 | 0 |
+| Supervised ridge | 2 / 5 | 0 |
+| Half initial families, Supervised ridge | 2 / 5 | 0 |
+| Other assays, ParticleGAN | 2 / 5 | 0 |
+| Initial draws | 2 / 5 | 0 |
+| Fresh uniform | 2 / 5 | 0 |
+| Half initial families, Elite mean | 2 / 5 | 0 |
+| ParticleGAN within assay / no_state | 2 / 5 | 0 |
+| Other assays, ParticleGAN (251) | 2 / 5 | 0 |
+| Elite mean (251) | 2 / 5 | 0 |
+| Fresh uniform (251) | 2 / 5 | 0 |
+| Half initial families, Elite mean (251) | 2 / 5 | 0 |
+| ParticleGAN within assay (251) | 2 / 5 | 0 |
+| ParticleGAN within assay (251) / no_state | 2 / 5 | 0 |
+| ParticleGAN within assay (251) / no_early | 2 / 5 | 0 |
+| Elite mean | 1 / 5 | 0 |
+| ParticleGAN within assay | 1 / 5 | 0 |
+| Initial draws (251) | 1 / 5 | 0 |
+| Game settings within assay (251) / no_state | 1 / 5 | 0 |
+| Fixed linked | 0 / 5 | 0 |
+| Other assays, ParticleGAN controller settings | 0 / 5 | 0 |
+| Gaussian | 0 / 5 | 0 |
+| ParticleGAN within assay / no_early | 0 / 5 | 0 |
+| Game settings within assay | 0 / 5 | 0 |
+| Game settings within assay / no_state | 0 / 5 | 0 |
+| Game settings within assay / no_early | 0 / 5 | 0 |
+| Other assays, ParticleGAN controller settings (251) | 0 / 5 | 0 |
+| Game settings within assay (251) | 0 / 5 | 0 |
+| Game settings within assay (251) / no_early | 0 / 5 | 0 |
+
 <!-- end follow-ups -->
 
 ## Next experiment
 
-First check response and active exposure in human COPD-derived epithelium. Iloprost and misoprostol supply literature-based comparators from post-smoke mouse epithelial cultures. For iloprost, include oxygenation and bronchospasm risk in the translational assessment. For daptomycin, establish activity in the alveolar environment before allocating a functional slot. Freeze model and evidence-based lists at equal budget, and evaluate on independent donors with a documented pretreatment deficit. Require recovery of epithelial function relative to vehicle, with viable cells and adequate free exposure. Test lung function, symptoms and activity in people before making a patient-benefit claim. [Mouse organoid study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8942365/) · [Iloprost trial](https://pubmed.ncbi.nlm.nih.gov/23300624/) · [Daptomycin and surfactant](https://pubmed.ncbi.nlm.nih.gov/15898002/)
+Verify [the repeated-attack counts](research/treatment/acetylcysteine/CLARIFICATION.md) in the Chinese acetylcysteine trial. Episodes after the first account for 72% of the crude gap in treated attacks. Both primary outcomes missed, and 41 people per arm had a hospitalization for an attack. Reanalyze recurrence with prior history, observation time and withdrawal. Separately compare [transport in viable airway cells](research/treatment/hdac6/share.md) at plausible airway exposure. [All treatment decisions](research/treatment/README.md)
 
 ## Evidence and reproduction
 
