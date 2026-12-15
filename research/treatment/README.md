@@ -4,7 +4,7 @@
 
 ![COPD. Of 529 medicines, 0 passed both checks, 166 fell short and 363 had too little data.](../../docs/decision.svg)
 
-**One missing lab reading doesn’t mean no one has tested the drug.** We linked 12 of the 363 open cases to randomized studies. Ivacaftor did not improve mucus clearance in a small COPD trial. [What happened in people?](clinical_overlap/README.md)
+**A second lab had results for six medicines we couldn’t compare.** None moved gene activity in the desired direction at both levels. [See the six results](tahoe/README.md) · [What happened in people?](clinical_overlap/README.md)
 
 ## What’s worth testing next in the lab?
 

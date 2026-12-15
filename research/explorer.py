@@ -174,6 +174,24 @@ def evidence():
 
 
 TRIALS, NOTES, CHANGES = evidence()
+SECOND = {r["key"]: r for r in read("tahoe/results.csv") if r["primary"] == "1"}
+
+
+def second_note(key):
+    r = SECOND.get(key)
+    if not r:
+        return ""
+    if r["direct"] == "1":
+        if r["sensitivity"] == "1":
+            why = "The change did not hold in comparisons matched for smoking."
+        else:
+            why = "Other ways of checking the data weakened this result."
+        meaning = f"Both levels went in the desired direction. {why}"
+    elif any(float(r[c + "_direct_min"]) > 0 for c in ["low", "high"]):
+        meaning = "Only one level went in the desired direction."
+    else:
+        meaning = "The desired direction did not hold at both levels."
+    return f'<span class="human-note"><strong>Separate study.</strong> {meaning}</span>'
 
 
 def study_note(key, name):
@@ -209,7 +227,7 @@ def row(r):
     result, why = decision.outcome(r)
     key = r["key"]
     link = int(TRIALS.get(key, {}).get("parallel_with_results", 0)) > 0
-    text = study_note(key, name)
+    text = second_note(key) + study_note(key, name)
     reviewed = r.get("audit", {}).get("source") in {
         "clinical study",
         "total upper bound",
@@ -227,6 +245,7 @@ def row(r):
         f'<tr id="drug-{escape(r["key"])}" data-ranks="{ranks}" '
         f'data-follow="{int(r.get("can_check", False))}" '
         f'data-needed="{r.get("needs", "")}" data-gap="{decision.gap(r)}" data-reviewed="{int(reviewed)}" '
+        f'data-second="{int(key in SECOND)}" data-extra="{int(SECOND.get(key, {}).get("lab") == "Too little data")}" '
         f'data-trial="{int(link)}" data-changes="{int(key in CHANGES)}" '
         f'data-main="{r["target_call"]}" data-growth="{r["growth_10"]}" '
         f'data-dose="{r["two_doses"]}" data-peak="{r["pair"]}">'
@@ -276,6 +295,17 @@ def panel(rows, url):
 <section id="medicines" class="wrap medicines" aria-labelledby="browse-title">
   <h2 id="browse-title">Look up a medicine</h2>
   <p>See why a medicine fell short or what evidence is missing. Each result below is from the lab screen. A linked trial may test a combination or a different outcome.</p>
+  <details id="second-study">
+    <summary>Which six medicines could another lab help us compare?</summary>
+    <div class="data-plan">
+      <div>
+        <p>We found two drug levels for each of six medicines in a separate experiment with lung cancer cells. <strong>None moved gene activity the way we wanted at both levels.</strong></p>
+        <p>Each result came from one plate. The experiment used a different test, so the original gaps stay open. We checked 35 medicines in all, including these six.</p>
+        <p><a href="{url}/blob/main/research/treatment/tahoe/README.md">See what held up</a> · <a href="second-study.csv" download>All forms and levels (CSV)</a></p>
+      </div>
+      <img src="six.svg" width="432" height="409" alt="Only the higher level went in the desired direction for esmolol, nevirapine and voriconazole. Only the lower level did for zileuton. Neither level did for methotrexate or ranolazine.">
+    </div>
+  </details>
   <details id="people">
     <summary>Which medicines have results in people?</summary>
     <p>Our lab screen left 363 medicines open. We linked 12 to randomized studies. One example is ivacaftor. The small study found no improvement in mucus clearance, lung function or symptoms over 12 weeks.</p>
@@ -300,6 +330,8 @@ def panel(rows, url):
         <option value="all">All medicines</option>
         <option value="added">Added medicines ({added})</option>
         <option value="follow">Growth data for follow-up ({sum(r.get("can_check", False) for r in rows)})</option>
+        <option value="extra">New pairs from a second study ({sum(r["lab"] == "Too little data" for r in SECOND.values())})</option>
+        <option value="second">All pairs in a second study ({len(SECOND)})</option>
         <option value="trial">Linked randomized trials ({trials})</option>
         <option value="changes">Blood source changes coverage ({changes})</option>
         <option value="reviewed">New blood studies ({reviewed})</option>
