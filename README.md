@@ -4,7 +4,7 @@
 
 ![COPD. Of 529 medicines, 0 passed both checks, 166 fell short and 363 had too little data.](docs/decision.svg)
 
-**The biggest gap is lower drug levels.** For 215 medicines, even the lowest gene test was above the estimated blood level. We found 41 medicines where growth tests are already available for a new comparison. [What would help most?](research/treatment/common_levels/README.md)
+**One missing lab reading doesn’t mean no one has tested the drug.** We linked 12 of the 363 open cases to randomized studies. Ivacaftor did not improve mucus clearance in a small COPD trial. [What happened in people?](research/treatment/clinical_overlap/README.md)
 
 ## What’s worth testing next in the lab?
 
