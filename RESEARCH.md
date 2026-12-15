@@ -51,6 +51,8 @@ Switching to measured profiles left the first ten unchanged and replaced just on
 
 **Can we predict what’s missing?** We hid 2,063 lower readings for 303 medicines. In ten picks, ParticleGAN found two positive readings. A simpler method found three. A second lung cell study let us check four more medicines separately. None gave a reliable lead. [See the comparison](research/treatment/levels/README.md)
 
+**Can other cells fill the gap?** We tried using other cells to estimate the missing gene readings. They missed the only two-level gene result among 148 medicines we could check. [Check the evidence](research/treatment/paired_cells/README.md)
+
 [How we combined the models](research/treatment/repurpose/README.md#what-particlegan-did)
 
 ## Earlier results

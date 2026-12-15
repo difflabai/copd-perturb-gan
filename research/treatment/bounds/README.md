@@ -29,6 +29,8 @@ For 263 of the 372, we have a specific estimate to use for planning. We checked 
 
 We then looked for separate growth tests already in the archive. **41 medicines** have enough growth data for a plausible comparison if we can obtain the missing gene readings. Each needs two new gene readings. Select **Growth data for follow-up** in the [lookup](https://difflabai.github.io/copd-perturb-gan/#medicines) to see them. This filter shows which questions cost fewer measurements to answer. It does not predict a benefit.
 
+**Can readings from other cells help?** We tried using other cells to estimate the missing gene readings. They missed the only two-level gene result among 148 medicines we could check. [See how we checked](../paired_cells/README.md)
+
 ## Where the 13 additional comparisons came from
 
 | Source | New comparisons |
