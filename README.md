@@ -1,10 +1,10 @@
 # Did we find a drug worth trying for COPD?
 
-**No drug passed both lab checks.** We could assess **117 of 440 medicines**, up from 99. The extra 18 all fell short on gene activity. We still lack enough data for **323**.
+**No drug passed both lab checks.** We could assess **144 of 529 medicines**. All 144 fell short. For the other **385**, we still need more data.
 
-![COPD. Of 440 medicines, 0 passed both checks, 117 fell short and 323 had too little data.](docs/decision.svg)
+![COPD. Of 529 medicines, 0 passed both checks, 144 fell short and 385 had too little data.](docs/decision.svg)
 
-These cell studies can’t tell us whether a drug would help people breathe more easily. [What did the new data change?](research/treatment/coverage/README.md)
+We found 27 more medicines we could assess by including tests at lower levels. The closest new result, pyrimethamine, weakened when we compared people with similar smoking histories. [What changed?](research/treatment/extended/README.md)
 
 ## What’s worth testing next in the lab?
 

@@ -1,8 +1,10 @@
 # What our COPD search found
 
-**No drug passed both lab checks.** We could assess **117 of 440 medicines**, up from 99. The extra 18 all fell short on gene activity. We still lack enough data for **323**. [What did the new data change?](../coverage/README.md)
+**No drug passed both lab checks.** We could assess **144 of 529 medicines**. All 144 fell short. For the other **385**, we still need more data. [Expanded results](../extended/README.md)
 
-[Search all 440 medicines](https://difflabai.github.io/copd-perturb-gan/#medicines) · [Product IDs and routes](products.csv) · [All measurements and ranks](assays.csv)
+[Search all 529 medicines](https://difflabai.github.io/copd-perturb-gan/#medicines) · [Product IDs and routes](products.csv) · [Original measurements and ranks](assays.csv)
+
+This page describes the original 440-medicine model test. The wider search includes 89 more medicines that lacked a result at the level needed for ranking.
 
 ## The four hits
 
