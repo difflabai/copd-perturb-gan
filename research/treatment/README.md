@@ -1,32 +1,44 @@
-# Can an existing medicine help people with COPD?
+# Did we find a drug worth trying for COPD?
 
-## Three drugs point to the same target
+**No drug passed both lab checks.** We could assess **99 of 440 existing medicines**. None changed gene activity enough at both drug levels. For the other **341**, we lacked data.
 
-We used ParticleGAN to help rank **440 medicines listed in the US or Canada**. When we checked the targets afterward, **three of five** drugs that block MEK had shifted gene activity away from the COPD pattern at two concentrations. Only **one of the other 236** tested at both levels did.
+![COPD. Of 440 medicines, 0 passed both checks, 99 fell short and 341 had too little data.](../../docs/decision.svg)
+
+These cell studies can’t tell us whether a drug would help people breathe more easily. We found no reason to change treatment based on these results.
+
+## What’s worth testing next in the lab?
+
+Four drugs looked interesting in a separate test, but all four sharply slowed cell growth. Three block the same two proteins, MEK1 and MEK2. Could blocking them help airway cells clear mucus without harming them?
+
+Check mucus clearance in airway cells from people with similar smoking histories. The original comparison could reflect smoking as well as COPD.
+
+[Look up a medicine](https://difflabai.github.io/copd-perturb-gan/#medicines) · [View the report](https://difflabai.github.io/copd-perturb-gan/) · [Data and methods](repurpose/README.md)
+
+<details>
+<summary>What were the two checks?</summary>
+
+1. **Gene activity.** Did the drug move gene activity away from the pattern we saw in damaged airways? We required a clear change at two drug levels within the estimated range in blood.
+2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
+
+All 99 medicines we could assess fell short on gene activity. We checked medicines listed in the US or Canada. We needed two lab readings and an estimate of the highest level of free drug in the blood. If either was missing, we couldn’t judge the drug. Levels in the lungs may differ.
+
+[See the separate lab comparison](repurpose/README.md#the-four-hits)
 
 ![At 10 µM the growth signal was 1.0% of control for mirdametinib, 0.6% for binimetinib, 21.8% for trametinib and 11.0% for midostaurin. All were below our 80% minimum.](../../docs/search.svg)
 
-**Mirdametinib ranked fourth, then 80th.** All four hits reduced the growth signal in lung cancer cells. Slower growth alone can change gene activity. This screen cannot tell us whether breathing improves.
+</details>
 
-Only **99 of 440** medicines had two measured concentrations within the estimated free blood peak. None passed at both. Exposure in blood can differ from exposure in the airways.
+<details>
+<summary>Did ParticleGAN improve the search?</summary>
 
-## What to test next
+**No.** We asked each method to pick ten drugs. ParticleGAN picked **one** with the gene change we wanted in an early test. A simpler method based on chemical similarity picked **four**.
 
-- **Check the MEK signal in airway cells.** Mirdametinib passed in only one of eight individual lower-dose RNA readings. Look for better mucus transport or barrier function in smoking-matched donor cells with preserved growth and plausible airway exposure.
-- **Set alogliptin aside.** It was the only one of 30 main RNA hits to meet our [smoking-matched check](repurpose/README.md#smoking-history) at 10 µM. It missed at 1 µM and pointed the other way after six hours.
+This comparison counted gene changes at a single level. ParticleGAN found one early gene change again on the second try. The two lists had no medicines in common. Choosing by chemical similarity found three of the four drugs that changed gene activity at both fixed levels.
 
-Of 440 medicines, just two also appeared in our [earlier airway cell panel](repurpose/README.md#what-about-growth-in-airway-cells). Neither passed the RNA test. We still need a direct test of the four hits in airway cells.
+![Early gene changes in ten picks. Chemical neighbors found four, the two CellGemma profiles two each, average weights one and each ParticleGAN run one.](../../docs/methods.svg)
 
-## How the models compared
+[How we combined the models](repurpose/README.md#what-particlegan-did) · [All model results](repurpose/performance.csv)
 
-Chemical neighbors found four RNA hits in ten picks at 10 µM. Each ParticleGAN run found one. The two runs shared no picks.
-
-![RNA passes in ten picks. Chemical neighbors found four, the two CellGemma profiles two each, average weights one and each ParticleGAN run one.](../../docs/methods.svg)
-
-Switching to measured profiles left the first ten unchanged and replaced just one drug on the repeat. The repeat still found only one hit.
-
-[How we searched](repurpose/PROTOCOL.md) · [Model scores](repurpose/performance.csv) · [Saved picks](../rounds/2026-12-15-products/picks.json)
-
-[Explore all medicines](https://difflabai.github.io/copd-perturb-gan/#medicines) · [Decisions and data](repurpose/README.md)
+</details>
 
 [Full report](../../RESEARCH.md) · [21 placebo comparisons](trial_effects/TRIALS.md) · [Study notes](NOTES.md) · [Data and methods](EVIDENCE.md) · [Questions for investigators](SHARE.md)

@@ -1,30 +1,42 @@
-# Can an existing medicine help people with COPD?
+# Did we find a drug worth trying for COPD?
 
-## Three drugs point to the same target
+**No drug passed both lab checks.** We could assess **99 of 440 existing medicines**. None changed gene activity enough at both drug levels. For the other **341**, we lacked data.
 
-We used ParticleGAN to help rank **440 medicines listed in the US or Canada**. When we checked the targets afterward, **three of five** drugs that block MEK had shifted gene activity away from the COPD pattern at two concentrations. Only **one of the other 236** tested at both levels did.
+![COPD. Of 440 medicines, 0 passed both checks, 99 fell short and 341 had too little data.](docs/decision.svg)
+
+These cell studies can’t tell us whether a drug would help people breathe more easily. We found no reason to change treatment based on these results.
+
+## What’s worth testing next in the lab?
+
+Four drugs looked interesting in a separate test, but all four sharply slowed cell growth. Three block the same two proteins, MEK1 and MEK2. Could blocking them help airway cells clear mucus without harming them?
+
+[Look up a medicine](https://difflabai.github.io/copd-perturb-gan/#medicines) · [View the report](https://difflabai.github.io/copd-perturb-gan/) · [Data and methods](research/treatment/repurpose/README.md)
+
+<details>
+<summary>What were the two checks?</summary>
+
+1. **Gene activity.** Did the drug move gene activity away from the pattern we saw in damaged airways? We required a clear change at two drug levels within the estimated range in blood.
+2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
+
+All 99 medicines we could assess fell short on gene activity. We checked medicines listed in the US or Canada. We needed two lab readings and an estimate of the highest level of free drug in the blood. If either was missing, we couldn’t judge the drug. Levels in the lungs may differ.
+
+[See the separate lab comparison](research/treatment/repurpose/README.md#the-four-hits)
 
 ![At 10 µM the growth signal was 1.0% of control for mirdametinib, 0.6% for binimetinib, 21.8% for trametinib and 11.0% for midostaurin. All were below our 80% minimum.](docs/search.svg)
 
-**Mirdametinib ranked fourth, then 80th.** All four hits reduced the growth signal in lung cancer cells. Slower growth alone can change gene activity. This screen cannot tell us whether breathing improves.
-
-## What did ParticleGAN add?
-
-Chemical neighbors found four RNA hits in ten picks at 10 µM. Each ParticleGAN run found one. The two runs shared no picks.
+</details>
 
 <details>
-<summary>Compare the ten-pick lists</summary>
+<summary>Did ParticleGAN improve the search?</summary>
 
-![RNA passes in ten picks. Chemical neighbors found four, the two CellGemma profiles two each, average weights one and each ParticleGAN run one.](docs/methods.svg)
+**No.** We asked each method to pick ten drugs. ParticleGAN picked **one** with the gene change we wanted in an early test. A simpler method based on chemical similarity picked **four**.
 
-We compared how drugs look to a chemistry model, our trained assay networks and Google’s CellGemma. We also used gene activity measured in other cells. ParticleGAN 0.18.1 generated cell profiles for CellGemma and learned how to combine those signals. We saved each method’s ten picks before checking them against published measurements.
+This comparison counted gene changes at a single level. ParticleGAN found one early gene change again on the second try. The two lists had no medicines in common. Choosing by chemical similarity found three of the four drugs that changed gene activity at both fixed levels.
+
+![Early gene changes in ten picks. Chemical neighbors found four, the two CellGemma profiles two each, average weights one and each ParticleGAN run one.](docs/methods.svg)
+
+[How we combined the models](research/treatment/repurpose/README.md#what-particlegan-did) · [All model results](research/treatment/repurpose/performance.csv)
 
 </details>
 
-## What to test next
-
-Can blocking MEK help airway cells clear mucus without harming them?
-
-[Explore all 440 medicines](https://difflabai.github.io/copd-perturb-gan/#medicines) · [Search results](research/treatment/repurpose/README.md) · [Full report](RESEARCH.md) · [Methods and models](STUDY_GUIDE.md)
-
-[Treatment decisions](research/treatment/README.md) · [How we combined the models](research/treatment/repurpose/README.md#what-particlegan-did)
+[Full report](RESEARCH.md) · [Treatment decisions](research/treatment/README.md) · [Study guide](STUDY_GUIDE.md)

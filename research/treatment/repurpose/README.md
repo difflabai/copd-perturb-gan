@@ -1,6 +1,6 @@
 # What our COPD search found
 
-**Three of the four drugs with a signal at two concentrations block MEK.** Every one of the four raised a growth warning. Our search suggests a pathway to investigate. None of these drugs cleared our checks for further testing.
+**No drug passed both lab checks.** We could assess **99 of 440 existing medicines**. None changed gene activity enough at both drug levels. For the other **341**, we lacked data. These cell studies can’t tell us whether a drug would help people breathe more easily.
 
 [Search all 440 medicines](https://difflabai.github.io/copd-perturb-gan/#medicines) · [Product IDs and routes](products.csv) · [All measurements and ranks](assays.csv)
 
