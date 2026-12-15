@@ -41,6 +41,8 @@ This comparison counted gene changes at a single level. ParticleGAN found one ea
 
 **Can a lower reading fill the gap?** For 51 medicines, the higher reading already missed the gene target. Adding only a lower reading cannot make that pair pass. [See which tests matter](research/treatment/first_result/README.md)
 
+**Did the results hold up when we required repeat measurements?** 122 of 166 medicines still fell short. We could recheck 115 at the original levels and 7 at other measured levels. The remaining 44 need more data. [Check the repeats](research/treatment/quality/README.md)
+
 [How we combined the models](research/treatment/repurpose/README.md#what-particlegan-did) · [All model results](research/treatment/repurpose/performance.csv)
 
 </details>
