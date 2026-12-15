@@ -49,6 +49,8 @@ ParticleGAN 0.18.1 helped us combine four clues about each drug. We used its che
 
 Switching to measured profiles left the first ten unchanged and replaced just one drug on the repeat. The repeat still found only one hit.
 
+**Can we predict what’s missing?** We hid 2,063 lower readings for 303 medicines. In ten picks, ParticleGAN found two positive readings. A simpler method found three. A second lung cell study let us check four more medicines separately. None gave a reliable lead. [See the comparison](research/treatment/levels/README.md)
+
 [How we combined the models](research/treatment/repurpose/README.md#what-particlegan-did)
 
 ## Earlier results
@@ -640,6 +642,46 @@ Four-day airway growth Z > 1.96 at 5 µM. Historical outcomes known. Choose five
 | Other assays, ParticleGAN controller settings (251) | 0 / 5 | 0 |
 | Game settings within assay (251) | 0 / 5 | 0 |
 | Game settings within assay (251) / no_early | 0 / 5 | 0 |
+
+### COPD · predicting a missing concentration
+
+Measured 24-hour RNA opposition in A549 above 0.062040 at the available lower level nearest 1 µM. Full precision in the freeze. Retrospective masking of 303 listed drugs. Every method sees the same 10 µM reading and chooses ten drugs to measure. These are single laboratory readings. [Source](research/treatment/levels/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-15-levels/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Random search | 4 / 10 | 0 |
+| Gaussian search | 4 / 10 | 0 |
+| Fingerprint | 3 / 10 | 0 |
+| Combined neighbors | 3 / 10 | 0 |
+| Best component | 3 / 10 | 0 |
+| Example mean repeat | 3 / 10 | 0 |
+| Random search repeat | 3 / 10 | 0 |
+| ParticleGAN repeat 300 | 3 / 10 | 0 |
+| ParticleGAN repeat | 3 / 10 | 0 |
+| Other cells | 2 / 10 | 0 |
+| Change in other cells | 2 / 10 | 0 |
+| Regression | 2 / 10 | 0 |
+| Trees | 2 / 10 | 0 |
+| ChemBERTa | 2 / 10 | 0 |
+| CellGemma drug | 2 / 10 | 0 |
+| CellGemma measured | 2 / 10 | 0 |
+| CellGemma generated | 2 / 10 | 0 |
+| Ridge stack | 2 / 10 | 0 |
+| Stack without generated cells | 2 / 10 | 0 |
+| Best initial | 2 / 10 | 0 |
+| Example mean | 2 / 10 | 0 |
+| ParticleGAN 300 | 2 / 10 | 0 |
+| ParticleGAN 750 | 2 / 10 | 0 |
+| ParticleGAN | 2 / 10 | 0 |
+| Best initial repeat | 2 / 10 | 0 |
+| Gaussian search repeat | 2 / 10 | 0 |
+| Copy 10 µM | 1 / 10 | 0 |
+| Dose trend | 1 / 10 | 0 |
+| PC3 | 1 / 10 | 0 |
+| ParticleGAN repeat 750 | 1 / 10 | 0 |
+| Mean | 0 / 10 | 0 |
+| MCF7 | 0 / 10 | 0 |
+| Assay networks | 0 / 10 | 0 |
 
 ### COPD · finding listed medicines
 
