@@ -13,6 +13,10 @@
     extra: tr.dataset.extra === '1',
     second: tr.dataset.second === '1',
     matched: tr.dataset.matched === '1',
+    repeated: tr.dataset.repeated === '1',
+    replaced: tr.dataset.replaced === '1',
+    recheck: tr.dataset.recheck === '1',
+    nearby: tr.dataset.nearby === '1',
     fixed: tr.dataset.fixed === '1',
     trial: tr.dataset.trial === '1',
     changes: tr.dataset.changes === '1',
@@ -79,7 +83,7 @@
     query.focus();
   });
   function locate() {
-    if (location.hash === '#first-result' || location.hash === '#second-study' || location.hash === '#people' || location.hash === '#compare') {
+    if (location.hash === '#repeats' || location.hash === '#first-result' || location.hash === '#second-study' || location.hash === '#people' || location.hash === '#compare') {
       document.getElementById(location.hash.slice(1)).open = true;
       return;
     }
