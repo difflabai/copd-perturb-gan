@@ -4,16 +4,16 @@
 
 ### No drug passed both lab checks.
 
-We could assess **117 of 440 medicines**, up from 99. The extra 18 all fell short on gene activity. We still lack enough data for **323**.
+We could assess **144 of 529 medicines**. All 144 fell short. For the other **385**, we still need more data.
 
-![COPD. Of 440 medicines, 0 passed both checks, 117 fell short and 323 had too little data.](docs/decision.svg)
+![COPD. Of 529 medicines, 0 passed both checks, 144 fell short and 385 had too little data.](docs/decision.svg)
 
-These cell studies can’t tell us whether a drug would help people breathe more easily. [What did the new data change?](research/treatment/coverage/README.md)
+We found 27 more medicines we could assess by including tests at lower levels. The closest new result, pyrimethamine, weakened when we compared people with similar smoking histories. [What changed?](research/treatment/extended/README.md)
 
 1. **Gene activity.** Did the drug move gene activity away from the pattern we saw in damaged airways? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
 
-A second source supplied 34 missing estimates of blood levels. Only 18 gave us two lab measurements in range. These estimates can vary across studies and products. We checked medicines listed in the US or Canada. We needed two lab readings and an estimate of the highest level of free drug in the blood. If either was missing, we couldn’t judge the drug. Levels in the lungs may differ.
+We checked medicines listed in the US or Canada. We needed a blood level estimate and two reliable lab readings within that range. These lab tests can’t tell us whether a drug would make breathing easier. Drug levels in blood can differ from those in the lungs. [How we checked blood levels](research/treatment/coverage/README.md)
 
 ## Next experiment
 
@@ -27,7 +27,7 @@ Of 241 medicines tested at the same two levels, four changed gene activity enoug
 
 ![At 10 µM the growth signal was 1.0% of control for mirdametinib, 0.6% for binimetinib, 21.8% for trametinib and 11.0% for midostaurin. All were below our 80% minimum.](docs/search.svg)
 
-[How we decided](research/treatment/repurpose/README.md#the-four-hits) · [All measurements](research/treatment/repurpose/assays.csv)
+[How we decided](research/treatment/repurpose/README.md#the-four-hits) · [Original measurements](research/treatment/repurpose/assays.csv)
 
 ## Model test
 
