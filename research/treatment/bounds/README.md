@@ -1,5 +1,7 @@
 # What would help most in the COPD search?
 
+**Earlier comparison.** See the [updated counts and blood studies](../clinical_levels/README.md) for the latest results.
+
 **We resolved 13 more comparisons. All 13 fell short.** The main constraint is where the lab measurements were taken. Many tests used more drug than we expect to find in blood.
 
 [Look up 529 medicines](https://difflabai.github.io/copd-perturb-gan/#medicines) · [Every result and reason](current.csv) · [Which readings are missing?](opportunities.csv)

@@ -4,16 +4,16 @@
 
 ### No drug passed both lab checks.
 
-We could assess **157 of 529 medicines**. All 157 fell short. We still need more data for **372**.
+We could assess **166 of 529 medicines**. All 166 fell short. We still need more data for **363**.
 
-![COPD. Of 529 medicines, 0 passed both checks, 157 fell short and 372 had too little data.](docs/decision.svg)
+![COPD. Of 529 medicines, 0 passed both checks, 166 fell short and 363 had too little data.](docs/decision.svg)
 
-**The biggest gap is lower drug levels.** For 212 medicines, even the lowest gene test was above the estimated blood level. We found 41 medicines where growth tests are already available for a new comparison. [What would help most?](research/treatment/bounds/README.md)
+**The biggest gap is lower drug levels.** For 215 medicines, even the lowest gene test was above the estimated blood level. We found 41 medicines where growth tests are already available for a new comparison. [What would help most?](research/treatment/clinical_levels/README.md)
 
 1. **Gene activity.** Did the drug move gene activity away from the pattern we saw in damaged airways? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
 
-We checked medicines listed in the US or Canada. We needed two reliable lab readings within the estimated blood range. The lower level had to be at most half the higher one. These lab tests can’t tell us whether a drug would make breathing easier. Drug levels in blood can differ from those in the lungs. [How we compared medicines](research/treatment/bounds/REPLAY.md)
+We checked medicines listed in the US or Canada. We needed two reliable lab readings within the estimated blood range. The lower level had to be at most half the higher one. These lab tests can’t tell us whether a drug would make breathing easier. Drug levels in blood can differ from those in the lungs. [How we compared medicines](research/treatment/clinical_levels/PLAN.md)
 
 ## Next experiment
 
