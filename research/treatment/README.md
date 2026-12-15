@@ -1,10 +1,10 @@
 # Did we find a drug worth trying for COPD?
 
-**No drug passed both lab checks.** We could assess **157 of 529 medicines**. All 157 fell short. We still need more data for **372**.
+**No drug passed both lab checks.** We could assess **166 of 529 medicines**. All 166 fell short. We still need more data for **363**.
 
-![COPD. Of 529 medicines, 0 passed both checks, 157 fell short and 372 had too little data.](../../docs/decision.svg)
+![COPD. Of 529 medicines, 0 passed both checks, 166 fell short and 363 had too little data.](../../docs/decision.svg)
 
-**The biggest gap is lower drug levels.** For 212 medicines, even the lowest gene test was above the estimated blood level. We found 41 medicines where growth tests are already available for a new comparison. [What would help most?](bounds/README.md)
+**The biggest gap is lower drug levels.** For 215 medicines, even the lowest gene test was above the estimated blood level. We found 41 medicines where growth tests are already available for a new comparison. [What would help most?](clinical_levels/README.md)
 
 ## What’s worth testing next in the lab?
 
