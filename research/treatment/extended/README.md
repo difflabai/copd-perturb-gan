@@ -52,3 +52,7 @@ We [saved the plan and eligible records](https://github.com/difflabai/copd-pertu
 - [Enrollment and exposure sources](enrolled.csv) · [Two levels and both estimates](results.csv) · [Counts](summary.json)
 - [Individual scores](single.csv.gz) · [Scores at each level](concentrations.csv.gz) · [Other reference patterns](signals.csv.gz)
 - [All 828 listed readings in range](in_range.csv) out of 3,088 measured combinations for listed medicines. We keep repeated records and shared growth measurements separate from biological sample counts.
+
+## What did we find beyond the product lists?
+
+BIIB021 still needs a repeat and a reliable estimate of how much free drug reaches the airway. [Review all 4 compounds](../other_exposures/README.md)

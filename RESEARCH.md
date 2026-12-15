@@ -55,6 +55,10 @@ Switching to measured profiles left the first ten unchanged and replaced just on
 
 [How we combined the models](research/treatment/repurpose/README.md#what-particlegan-did)
 
+### What did we find beyond the product lists?
+
+BIIB021 still needs a repeat and a reliable estimate of how much free drug reaches the airway. [Review all 4 compounds](research/treatment/other_exposures/README.md)
+
 ## Earlier results
 
 These earlier analyses used different outcomes and candidate sets. Their results did not determine the order of medicines in the current search.
