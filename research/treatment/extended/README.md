@@ -4,6 +4,8 @@
 
 [Look up all 529 medicines](https://difflabai.github.io/copd-perturb-gan/#medicines) · [Results with reasons](current.csv) · [How to reproduce this](REPLAY.md)
 
+This is the earlier comparison. [See which missing results we later resolved.](../bounds/README.md)
+
 ## We removed a requirement that was getting in the way
 
 Our original model needed a measurement at one fixed drug level (10 µM). Some experiments had tested lower levels only. We went back to the original archive and kept the same rules for drug identity, cells, timing and quality. That brought in **89 more listed medicines** without guessing any missing results.
@@ -29,7 +31,7 @@ Across 828 in-range readings, 11 met our gene and growth targets at one level. *
 
 ## Where the gap remains
 
-Across all 529 listed medicines, 202 have no reading in the estimated range and 47 have just one. 136 lack a usable peak in the two reference databases. Even if the blood estimate were known, **none of the 29 additions without one** has an existing pair that could pass the gene check. See [all possible blood ranges](windows.csv).
+Across all 529 listed medicines, 202 have no reading in the estimated range and 47 lack a second reading far enough apart. 136 lack a usable peak in the two reference databases. Even if the blood estimate were known, **none of the 29 additions without one** has an existing pair that could pass the gene check. See [all possible blood ranges](windows.csv).
 
 ## Did the models change the answer?
 
