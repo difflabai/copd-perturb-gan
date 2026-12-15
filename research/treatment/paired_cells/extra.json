@@ -1,0 +1,73 @@
+{
+  "cell": "A549",
+  "GSE70138": {
+    "all_rows": 1771,
+    "linked_rows": 113,
+    "rows_in_range": 2,
+    "drugs_in_range": 2,
+    "pairs": 0
+  },
+  "GSE92742": {
+    "all_rows": 13772,
+    "linked_rows": 332,
+    "rows_in_range": 17,
+    "drugs_in_range": 13,
+    "pairs": 0
+  },
+  "sciplex_added": [
+    {
+      "name": "ramelteon",
+      "id": "CHEMBL1218",
+      "material": "Ramelteon",
+      "product": "S1259",
+      "deposited_parent": "YLXDSYKOBKBWJQ-UHFFFAOYSA-N",
+      "requested_parent": "YLXDSYKOBKBWJQ-LBPRGKRZSA-N",
+      "unique": true,
+      "line": "A549",
+      "levels": [
+        0.01,
+        0.1,
+        1.0,
+        10.0
+      ],
+      "missing_target_comparison": false,
+      "new_pair": false
+    },
+    {
+      "name": "ofloxacin",
+      "id": "CHEMBL4",
+      "material": "Ofloxacin",
+      "product": "S1463",
+      "deposited_parent": "GSDSWSVVBLHKDQ-UHFFFAOYSA-N",
+      "requested_parent": "GSDSWSVVBLHKDQ-UHFFFAOYSA-N",
+      "unique": true,
+      "line": "A549",
+      "levels": [
+        0.01,
+        0.1,
+        1.0,
+        10.0
+      ],
+      "missing_target_comparison": false,
+      "new_pair": false
+    },
+    {
+      "name": "prednisone",
+      "id": "CHEMBL635",
+      "material": "Prednisone ",
+      "product": "S1622",
+      "deposited_parent": "XOFYZVNMUHMLCC-UHFFFAOYSA-N",
+      "requested_parent": "XOFYZVNMUHMLCC-ZPOLXVRWSA-N",
+      "unique": true,
+      "line": "A549",
+      "levels": [
+        0.01,
+        0.1,
+        1.0,
+        10.0
+      ],
+      "missing_target_comparison": true,
+      "new_pair": false
+    }
+  ]
+}
