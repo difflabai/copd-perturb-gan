@@ -1,0 +1,38 @@
+{
+  "study": "copd",
+  "target_line": "A549",
+  "signatures": 6306,
+  "files": {
+    "inputs.csv": "c0b77cff7c5c8c80f15228daa38f41f14380e1c857023bc76f703a5ff5cf033c",
+    "inputs_ids.csv.gz": "c6816571b51a0a6a623001e2c7d938b9d9b91bff5c4e2f98d3afbf340969558c"
+  },
+  "release": "0.18.1",
+  "recipe": "unified_v17",
+  "seeds": [
+    22,
+    251
+  ],
+  "cutoff": 0.06203955765236627,
+  "setting": "MKL_CBWR=COMPATIBLE for weight search",
+  "example_order": {
+    "22": "original",
+    "251": "original"
+  },
+  "checkpoints": [
+    300,
+    750,
+    1200
+  ],
+  "forecast_sha256": "341a08f14f21cc7ae04c7fb20350c3ff4df46b04ac1a780bcb52cb478904a366",
+  "hashes": {
+    "products.csv": "630312ae02d2689d8bab7b63c53107489230bb587f9adf578ab79b8739354d5a",
+    "universe.csv": "6e27a392fecee0b3790e331db8cd4d70847593617fdcd4e5a6df1898812138f5",
+    "inputs.csv": "c0b77cff7c5c8c80f15228daa38f41f14380e1c857023bc76f703a5ff5cf033c",
+    "refits.csv": "a2cd9208b998f26dc8d53061c13e5c72873b89f6945fad8ec651c0f2f7bf2c54",
+    "rankings.csv": "dacd3468b4229eb300212c4c5fab5627610f049295bbfd80a7e7959b764a5695",
+    "weights.csv": "b1f851ac64359d4f388220a7b3522e7c991441ef5c38a0195a423f4200754875",
+    "search.csv": "0de70af2d0bc9f00415617cba5335a1ef61d39292adb966a10d8f06fdc60266a",
+    "development.csv": "7c3044351670d704154a24dbc6010cf104b8508cd326fce1733c2e8082f3056e"
+  },
+  "picks_sha256": "bbecb27efa6ef5c1354cb841f8e5ebc8ce5d0adc75068659e986f26b4035bb5a"
+}
