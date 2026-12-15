@@ -1,5 +1,7 @@
 # What is still missing for COPD?
 
+**Earlier report.** See the [comparison at the same drug levels](../common_levels/README.md).
+
 **We could compare nine more drugs. None changed gene activity enough at both levels.** That brings us to 166 of 529 medicines, all of which fell short. We still lack enough evidence for 363.
 
 [Look up a medicine](https://difflabai.github.io/copd-perturb-gan/#medicines) · [Every result](current.csv) · [New comparisons](updates.csv) · [Study sources](sources.csv)

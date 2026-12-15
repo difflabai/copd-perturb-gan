@@ -1,6 +1,6 @@
 # What our COPD search found
 
-**No drug passed both lab checks.** We could assess **166 of 529 medicines**. All 166 fell short. We still need more data for **363**. [Current results](../clinical_levels/README.md)
+**No drug passed both lab checks.** We could assess **166 of 529 medicines**. All 166 fell short. We still need more data for **363**. [Current results](../common_levels/README.md)
 
 [Search all 529 medicines](https://difflabai.github.io/copd-perturb-gan/#medicines) · [Product IDs and routes](products.csv) · [Original measurements and ranks](assays.csv)
 
