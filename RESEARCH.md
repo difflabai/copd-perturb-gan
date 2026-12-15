@@ -55,6 +55,10 @@ Switching to measured profiles left the first ten unchanged and replaced just on
 
 [How we combined the models](research/treatment/repurpose/README.md#what-particlegan-did)
 
+### Could one reading save a second test?
+
+**Can a lower reading fill the gap?** For 51 medicines, the higher reading already missed the gene target. Adding only a lower reading cannot make that pair pass. [See which tests matter](research/treatment/first_result/README.md)
+
 ### What did we find beyond the product lists?
 
 BIIB021 still needs a repeat and a reliable estimate of how much free drug reaches the airway. [Review all 4 compounds](research/treatment/other_exposures/README.md)
