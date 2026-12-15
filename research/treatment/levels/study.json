@@ -1,0 +1,54 @@
+{
+  "genes": 899,
+  "A549": {
+    "medicines": 21,
+    "conditions": 84,
+    "both_positive": 25,
+    "both_negative": 21,
+    "mixed": 38,
+    "score_r": 0.23926293408929836,
+    "median_genes_r": 0.01559867133746851,
+    "eligible_pairs": 10,
+    "new_pairs": 4,
+    "four_positive": 1,
+    "lincs": {
+      "conditions": 59,
+      "medicines": 21,
+      "both_agree": 18,
+      "1": {
+        "score_r": -0.024137931034482762,
+        "median_genes_r": 0.02825862261200865,
+        "sign_agree": 32
+      },
+      "2": {
+        "score_r": 0.19602571595558155,
+        "median_genes_r": 0.022689140197217038,
+        "sign_agree": 30
+      }
+    }
+  },
+  "K562": {
+    "medicines": 21,
+    "conditions": 84,
+    "both_positive": 28,
+    "both_negative": 15,
+    "mixed": 41,
+    "score_r": 0.12937126657892073,
+    "median_genes_r": 0.02621007492793025,
+    "eligible_pairs": 10,
+    "new_pairs": 4,
+    "four_positive": 1
+  },
+  "MCF7": {
+    "medicines": 21,
+    "conditions": 84,
+    "both_positive": 19,
+    "both_negative": 25,
+    "mixed": 40,
+    "score_r": 0.22188923762275997,
+    "median_genes_r": 0.04313681541785546,
+    "eligible_pairs": 10,
+    "new_pairs": 4,
+    "four_positive": 0
+  }
+}
