@@ -10,8 +10,8 @@ from zipfile import ZipFile
 
 import particlegan
 
-RELEASE = "0.18.0"
-WHEEL_SHA256 = "78d6c4ae71745f9da769792e64e91bab45648ea361ac895608db2e5fe930d9b8"
+RELEASE = "0.18.1"
+WHEEL_SHA256 = "6376c5f4698f4a7979edca83673beae8c64060eb024c1145489747b0e6128385"
 
 
 def published(data):

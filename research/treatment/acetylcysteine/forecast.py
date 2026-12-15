@@ -14,9 +14,11 @@ from survival import ARMS, HORIZONS, SHA, km, metrics, read_time, save, training
 
 sys.path.insert(0, str(Path(os.environ["AD"]) / "research/treatment/monitoring"))
 from fit import (
+    ARCHIVE_RELEASE,
     HARNESS,
     SPEC_HASH,
     STEPS,
+    VERSION,
     ConditionalPGAN,
     TrainingSettings,
     checkpoint,
@@ -68,6 +70,25 @@ def decode(raw, mu, sd):
     return estimates, x
 
 
+def checkpoint_config(cfg, cache, train):
+    # The original signatures bind the entire formulation, including the wheel SHA.
+    # Select the historical metadata only for replay of existing historical states.
+    complete = all((cache / f"{step}.npz").is_file() for step in STEPS)
+    if train or not complete or (cache / "release.txt").exists():
+        if (
+            not train
+            and complete
+            and (cache / "release.txt").read_text().strip() != cfg["release"]
+        ):
+            raise ValueError("Unexpected training release")
+        return cfg
+    return {
+        **cfg,
+        "release": ARCHIVE_RELEASE,
+        "wheel_sha256": "78d6c4ae71745f9da769792e64e91bab45648ea361ac895608db2e5fe930d9b8",
+    }
+
+
 def fit(training_data, fold, size, seed, train, cfg, inspect=None):
     mat = training_data[["arm", "day", "event"]].to_numpy(dtype=float)
     mu, sd = mat.mean(0), mat.std(0)
@@ -75,6 +96,16 @@ def fit(training_data, fold, size, seed, train, cfg, inspect=None):
         raise ValueError("Degenerate training data")
     joint = (mat - mu) / sd
     cache = Path(os.environ["NAC"]) / "private" / f"{fold}-{size}-{seed}"
+    # Never resume into or overwrite the historical training cache.
+    if (
+        train
+        and any((cache / f"{step}.npz").exists() for step in STEPS)
+        and not (cache / "release.txt").exists()
+    ):
+        raise ValueError(
+            "Use a fresh NAC cache for training. Omit --train to replay archived runs."
+        )
+    cfg = checkpoint_config(cfg, cache, train)
     signature = hashlib.sha256(
         (
             SHA
@@ -90,6 +121,10 @@ def fit(training_data, fold, size, seed, train, cfg, inspect=None):
     ).hexdigest()
     if train:
         cache.mkdir(parents=True, mode=0o700, exist_ok=True)
+        marker = cache / "release.txt"
+        if marker.exists() and marker.read_text().strip() != cfg["release"]:
+            raise ValueError("Cache release mismatch")
+        marker.write_text(cfg["release"] + "\n")
     elif not cache.is_dir():
         raise FileNotFoundError("Use --train in a local data directory first")
     opts = cfg["variants"]["primary"].copy()
@@ -150,6 +185,31 @@ def fit(training_data, fold, size, seed, train, cfg, inspect=None):
     return out, checks
 
 
+def verify_fits(rows, write):
+    releases = set(rows.release)
+    if releases == {ARCHIVE_RELEASE}:
+        save("fit_checks.csv", rows, False)
+        return
+    if releases != {VERSION}:
+        raise ValueError("Mixed or unrecognized releases")
+    # The training signature includes package and wheel. Compare each new signature
+    # on replay, keeping the original signed file and all matched draws intact.
+    old = pd.read_csv(Path(__file__).with_name("fit_checks.csv"), dtype=str)
+    if (
+        set(old.release) != {ARCHIVE_RELEASE}
+        or (rows.training.to_numpy() == old.training.to_numpy()).any()
+    ):
+        raise ValueError("Expected a distinct training signature for each new run")
+    from io import StringIO
+
+    now = pd.read_csv(
+        StringIO(rows.to_csv(index=False, float_format="%.17g")), dtype=str
+    )
+    skip = ["training", "release"]
+    pd.testing.assert_frame_equal(old.drop(columns=skip), now.drop(columns=skip))
+    save("fit_checks_181.csv", rows, write)
+
+
 def predictions(data, folds, train, write):
     torch.set_num_threads(1)
     cfg = config()
@@ -180,8 +240,8 @@ def predictions(data, folds, train, write):
     if sorted(folds) == list(range(3)):
         if len(checks) != 36 or len(rows) != 84:
             raise ValueError("Incomplete forecasts")
-        save("forecasts.csv", pd.DataFrame(rows), write)
-        save("fit_checks.csv", pd.DataFrame(checks), write)
+        save("forecasts.csv", pd.DataFrame(rows), False)
+        verify_fits(pd.DataFrame(checks), write)
 
 
 if __name__ == "__main__":

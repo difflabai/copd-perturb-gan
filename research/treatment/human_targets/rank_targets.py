@@ -27,6 +27,8 @@ from generate import REVISION, batches
 from score import decode, decoder
 from v17 import VERSION, configuration
 
+# The frozen human-target panel predates the current runtime pin. Preserve its provenance.
+PANEL_RELEASE = "0.18.0"
 AXES = ("direct", "empirical", "conditional", "separate")
 
 
@@ -154,7 +156,7 @@ def prepare(study, genes, medicine, write):
             {
                 "file": f.relative_to(area).as_posix(),
                 "sha256": sha(f),
-                "release": VERSION,
+                "release": PANEL_RELEASE,
                 "recipe": "unified_v17",
                 "decoder": REVISION,
             }
@@ -177,7 +179,7 @@ def prepare(study, genes, medicine, write):
 if __name__ == "__main__":
     write = cli(__doc__)
     torch.set_num_threads(1)
-    if configuration()["recipe"] != "unified_v17" or VERSION != "0.18.0":
+    if configuration()["recipe"] != "unified_v17" or VERSION != "0.18.1":
         raise RuntimeError("Require current ALZ formulation")
     g, m = symbols(), mechanisms()
     for name in PROJECTS:

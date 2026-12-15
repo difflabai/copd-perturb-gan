@@ -10,7 +10,7 @@ from check_mapping import files
 from clinical import approved_mechanisms, novel
 from genetics import combine
 from provenance import flat, narrow
-from rank_targets import VERSION, configuration
+from rank_targets import PANEL_RELEASE, VERSION, configuration
 from resources import PROJECTS, TRAITS, cli, folder, save, sha
 
 DEC = "26.12"
@@ -21,7 +21,7 @@ def original(study):
     root = folder(study)
     for m in pd.read_csv(root / "model_inputs.csv").itertuples():
         if (
-            m.release != VERSION
+            m.release != PANEL_RELEASE
             or m.recipe != "unified_v17"
             or sha(root.parent / m.file) != m.sha256
         ):
@@ -254,7 +254,7 @@ def review(study, d, t, labels, ev, meds, write):
 
 
 def run(write):
-    if configuration()["recipe"] != "unified_v17" or VERSION != "0.18.0":
+    if configuration()["recipe"] != "unified_v17" or VERSION != "0.18.1":
         raise ValueError("Expected ALZ settings")
     inputs = {s: original(s) for s in PROJECTS}
     ids = set().union(*(set(x.target) for x, _ in inputs.values()))
