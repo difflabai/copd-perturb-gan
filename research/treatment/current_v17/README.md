@@ -1,6 +1,6 @@
 # Can Unified v17 recover the lung contrast?
 
-[Full RNA reconstruction](FULL_RNA.md) · [Held-donor errors outside the fitted genes](recon_summary.csv)
+[ParticleGAN 0.18.1 refit](RELEASE.md) · [Full RNA reconstruction](FULL_RNA.md) · [Held-donor errors outside the fitted genes](recon_summary.csv)
 
 **No reliable recovery.** Correcting the label passed to the penalty did not make the conditional generator a useful stand-alone disease reference. Retain its prespecified [airway test](../airway/PROTOCOL.md) as a separate comparison against measured growth. Do not prioritize an exposure because it points against this generator.
 
@@ -8,7 +8,7 @@
 
 ## What the held-out donors showed
 
-We refit all six primary models on ParticleGAN 0.18.0 with the [ALZ Unified v17 configuration](../formulation.json), including the two original seeds and 3,000 updates. The original training hashes matched. The training contrast had mean length 1.457 in the eight standardized coordinates. The new models gave 0.033. Each of the six retained only 1.2% to 4.0% of its training contrast. Repeating with jittered particles gave 1.1% to 3.6%. The archived models retained 1.1% to 4.8%. Normalizing these small differences to length one can produce a complete ranking from a weak signal. Cosines between the two seeds in the three new fits were 0.38, −0.02 and 0.22. [Before normalization](separation.csv) · [Archived](archived_separation.csv) · [Between seeds](agreement.csv)
+We refit all six primary models on ParticleGAN 0.18.1 with the [ALZ Unified v17 configuration](../formulation.json), including the two original seeds and 3,000 updates. The original training hashes matched. The training contrast had mean length 1.457 in the eight standardized coordinates. The new models gave 0.033. Each of the six retained only 1.2% to 4.0% of its training contrast. Repeating with jittered particles gave 1.1% to 3.6%. The archived models retained 1.1% to 4.8%. Normalizing these small differences to length one can produce a complete ranking from a weak signal. Cosines between the two seeds in the three new fits were 0.38, −0.02 and 0.22. [Before normalization](separation.csv) · [Archived](archived_separation.csv) · [Between seeds](agreement.csv)
 
 | Reference | Held-out energy score | External energy score | Cosine with held-out difference | Cosine with external difference |
 | --- | ---: | ---: | ---: | ---: |
@@ -34,7 +34,7 @@ python -B separation.py /path/to/data/processed
 
 To refit, run `python -B v17.py /path/to/data/processed` in a clean copy with the [fit directory](fit/) moved aside, then repeat the checks. The comparison [weights](../weights/) stay separate. The [training input check](inputs.py) compares the source hash for each fold and seed. The [training code](v17.py) retains the ALZ formulation, feeds one group per update, and routes the label to the critic and the penalty. This does not turn the released scalar trainer into a disease-specific loss. The [gene directions](directions.csv) average within model over common latent particles, then normalize the projected contrast separately for each model. The airway analysis averages the six resulting directions.
 
-We also rebuilt the [six no-label controls](../weights/) from the source training matrices under **ParticleGAN 0.18.0**. The [independent refit](refit.py) bypasses the saved weights while it trains. After training it checks every generator parameter, particle center, training hash, donor ID and original formulation digest against the [older 0.16.2 comparison](https://github.com/difflabai/copd-perturb-gan/tree/895ff4ac83d053ccffdc77631636ea4b33a08daf/research/treatment/weights). All six matched exactly. The missing penalty label is intentional for this check. The generator receives the group. The comparison tells us the software upgrade alone leaves this result unchanged.
+We also rebuilt the [six no-label controls](../weights/) from the source training matrices under **ParticleGAN 0.18.1**. The [independent refit](refit.py) bypasses the saved weights while it trains. After training it checks every generator parameter, particle center, training hash, donor ID and original formulation digest against the [older 0.16.2 comparison](https://github.com/difflabai/copd-perturb-gan/tree/895ff4ac83d053ccffdc77631636ea4b33a08daf/research/treatment/weights). All six matched exactly. The missing penalty label is intentional for this check. The generator receives the group. The comparison tells us the software upgrade alone leaves this result unchanged.
 
 To check the archived controls from scratch, run the following in this directory. The historical comparison requires that Git commit locally. Omit the flag to verify the new fits alone. To stage new fits outside the checkout add `--output /path/to/new-directory`.
 

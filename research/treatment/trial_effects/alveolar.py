@@ -138,7 +138,7 @@ def freeze(scores, write):
 
 def run(folder, write):
     torch.set_num_threads(1)
-    if VERSION != "0.18.0" or configuration()["recipe"] != "unified_v17":
+    if VERSION != "0.18.1" or configuration()["recipe"] != "unified_v17":
         raise ValueError("Wrong release")
     links = pd.read_csv(HERE / "genes.csv", keep_default_na=False)
     basal = pd.read_csv(HERE / "targets.csv", float_precision="round_trip")

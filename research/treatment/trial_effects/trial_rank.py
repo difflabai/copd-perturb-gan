@@ -11,7 +11,7 @@ from registry import HERE, PROJECTS, TRAITS, cli, read, save, sha, therapy
 
 sys.path.insert(0, str(HERE.parent / "current_v17"))
 sys.path.insert(0, str(HERE.parent))
-from rank_targets import AXES, collapse, mechanisms, symbols
+from rank_targets import AXES, PANEL_RELEASE, collapse, mechanisms, symbols
 from v17 import VERSION, configuration
 
 LABELS = {
@@ -97,11 +97,11 @@ def structures(d, drugs):
 
 def model_tables(s):
     source = therapy(s).parent
-    if VERSION != "0.18.0" or configuration()["recipe"] != "unified_v17":
+    if VERSION != "0.18.1" or configuration()["recipe"] != "unified_v17":
         raise ValueError("ParticleGAN release or formulation mismatch")
     for ref in pd.read_csv(source / "human_targets/model_inputs.csv").itertuples():
         if (
-            ref.release != VERSION
+            ref.release != PANEL_RELEASE
             or ref.recipe != "unified_v17"
             or sha(source / ref.file) != ref.sha256
         ):
