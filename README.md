@@ -1,10 +1,10 @@
 # Did we find a drug worth trying for COPD?
 
-**No drug passed both lab checks.** We could assess **99 of 440 existing medicines**. None changed gene activity enough at both drug levels. For the other **341**, we lacked data.
+**No drug passed both lab checks.** We could assess **117 of 440 medicines**, up from 99. The extra 18 all fell short on gene activity. We still lack enough data for **323**.
 
-![COPD. Of 440 medicines, 0 passed both checks, 99 fell short and 341 had too little data.](docs/decision.svg)
+![COPD. Of 440 medicines, 0 passed both checks, 117 fell short and 323 had too little data.](docs/decision.svg)
 
-These cell studies can’t tell us whether a drug would help people breathe more easily. We found no reason to change treatment based on these results.
+These cell studies can’t tell us whether a drug would help people breathe more easily. [What did the new data change?](research/treatment/coverage/README.md)
 
 ## What’s worth testing next in the lab?
 
@@ -18,7 +18,7 @@ Four drugs looked interesting in a separate test, but all four sharply slowed ce
 1. **Gene activity.** Did the drug move gene activity away from the pattern we saw in damaged airways? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
 
-All 99 medicines we could assess fell short on gene activity. We checked medicines listed in the US or Canada. We needed two lab readings and an estimate of the highest level of free drug in the blood. If either was missing, we couldn’t judge the drug. Levels in the lungs may differ.
+In the first search, all 99 medicines we could assess fell short on gene activity. We checked medicines listed in the US or Canada. We needed two lab readings and an estimate of the highest level of free drug in the blood. If either was missing, we couldn’t judge the drug. Levels in the lungs may differ.
 
 [See the separate lab comparison](research/treatment/repurpose/README.md#the-four-hits)
 
