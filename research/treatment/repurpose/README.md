@@ -1,6 +1,6 @@
 # What our COPD search found
 
-**No drug passed both lab checks.** We could assess **99 of 440 existing medicines**. None changed gene activity enough at both drug levels. For the other **341**, we lacked data. These cell studies can’t tell us whether a drug would help people breathe more easily.
+**No drug passed both lab checks.** We could assess **117 of 440 medicines**, up from 99. The extra 18 all fell short on gene activity. We still lack enough data for **323**. [What did the new data change?](../coverage/README.md)
 
 [Search all 440 medicines](https://difflabai.github.io/copd-perturb-gan/#medicines) · [Product IDs and routes](products.csv) · [All measurements and ranks](assays.csv)
 
