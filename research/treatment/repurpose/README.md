@@ -45,6 +45,12 @@ We compared nearby concentrations across experiment series. We required at least
 
 [Every concentration within the reference](in_range.csv) · [Nearby readings](nearby.csv) · [Individual series](series.csv.gz) · [Comparison rules](FOLLOWUP.md)
 
+## What about growth in airway cells?
+
+Only **two of 440** listed medicines also appeared in the 115-compound panel we analyzed for [growth in airway cells](../airway/README.md). Neither sirolimus nor decitabine passed the main RNA cutoff. Both also fell below the earlier growth cutoff at 5 µM. None of the four two-concentration hits had a match, so the earlier screen cannot settle whether blocking MEK helps airway cells. Growth in one donor would still leave mucus clearance untested.
+
+[Both structural matches](other_cells.csv) · [Our earlier measurements](../airway/complete.csv) · [Source screen](https://pubmed.ncbi.nlm.nih.gov/40065746/)
+
 ## What would change the decision?
 
 A more useful lead would preserve mucus transport or barrier function in viable airway cells at plausible free exposure across smoking-matched donors. We would still need evidence about breathing, everyday activity and exacerbations. A change in RNA alone cannot show repair.

@@ -41,6 +41,8 @@ Switching to measured profiles left the first ten unchanged and replaced just on
 - **Check the MEK signal in airway cells.** Mirdametinib passed in only one of eight individual lower-dose RNA readings. Look for better mucus transport or barrier function in smoking-matched donor cells with preserved growth and plausible airway exposure.
 - **Set alogliptin aside.** It was the only one of 30 main RNA hits to meet our [smoking-matched check](research/treatment/repurpose/README.md#smoking-history) at 10 µM. It missed at 1 µM and pointed the other way after six hours.
 
+Of 440 medicines, just two also appeared in our [earlier airway cell panel](research/treatment/repurpose/README.md#what-about-growth-in-airway-cells). Neither passed the RNA test. We still need a direct test of the four hits in airway cells.
+
 Only **99 of 440** medicines had two measured concentrations within the estimated free blood peak. None passed at both. Exposure in blood can differ from exposure in the airways.
 
 [Lower-dose checks](research/treatment/repurpose/README.md#do-lower-readings-hold-up) · [Search decisions](research/treatment/repurpose/README.md) · [Treatment notes](research/treatment/README.md)
