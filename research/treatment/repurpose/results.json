@@ -1,0 +1,43 @@
+{
+  "study": "copd",
+  "listed": 440,
+  "families": 360,
+  "prior_rna": 36,
+  "prior_tau": 277,
+  "observed": 440,
+  "passes": 30,
+  "lower_measured": 241,
+  "two_doses": 4,
+  "early_measured": 296,
+  "two_times": 2,
+  "estimated_peak": 299,
+  "two_levels_within_peak": 99,
+  "two_passes_within_peak": 0,
+  "exposure_review": {
+    "no level": 164,
+    "no peak": 141,
+    "RNA miss": 99,
+    "one level": 36
+  },
+  "first": 1,
+  "repeat": 1,
+  "common_picks": 0,
+  "best_comparator": 4,
+  "comparison_methods": [
+    "Three neighbors"
+  ],
+  "smallest_advantage": -3,
+  "smallest_lower_bound": -7.0,
+  "advance_ranker": false,
+  "cleared_rna_and_growth_at_peak": 0,
+  "checks": {
+    "study": "copd",
+    "target_line": "A549",
+    "signatures": 2605,
+    "files": {
+      "checks.csv": "daa0322cde99ad92c1657f21231bdeb71d3b01eea90867c7cf1e66733f7dc297",
+      "checks_ids.csv.gz": "7c9d160bc5cc7493aa2a460bbdceec902e439a43c52b79b53e632219e0451d4f"
+    }
+  },
+  "freeze_sha256": "25ca747aa27a226e9ad00cf937a560be1e8ec50dd7dca7fc8826d4443244646a"
+}

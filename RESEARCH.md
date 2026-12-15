@@ -1,8 +1,59 @@
-# Preventing repeat COPD flare-ups
+# Can an existing medicine help people with COPD?
 
-## In people
+## Drug search
 
-### Most of the difference came from repeat flare-ups
+### Three drugs point to the same target
+
+We used ParticleGAN to help rank **440 medicines listed in the US or Canada**. When we checked the targets afterward, **three of five** drugs that block MEK had shifted gene activity away from the COPD pattern at two concentrations. Only **one of the other 236** tested at both levels did.
+
+![At 10 µM the growth signal was 1.0% of control for mirdametinib, 0.6% for binimetinib, 21.8% for trametinib and 11.0% for midostaurin. All were below our 80% minimum.](docs/search.svg)
+
+**Mirdametinib ranked fourth, then 80th.** All four hits reduced the growth signal in lung cancer cells. Slower growth alone can change gene activity. This screen cannot tell us whether breathing improves.
+
+**Can blocking MEK help airway cells clear mucus without harming them?**
+
+[The four hits](research/treatment/repurpose/README.md#the-four-hits) · [Growth readings](research/treatment/repurpose/concentrations.csv) · [Smoking history](research/treatment/repurpose/README.md#smoking-history)
+
+## Model test
+
+### Chemical neighbors found four hits in ten
+
+Choosing by the responses of three chemically similar compounds found **four** RNA hits at the main concentration. Both ParticleGAN runs found **one**. They chose entirely different drugs.
+
+![RNA passes in ten picks. Chemical neighbors found four, the two CellGemma profiles two each, average weights one and each ParticleGAN run one.](docs/methods.svg)
+
+The first ParticleGAN run found **mirdametinib**. The repeat found **crizotinib**, which missed at the lower concentration. Chemical neighbors caught three of the four two-dose hits.
+
+**Use chemical neighbors as the starting point for the next screen. Check cell growth before promoting an RNA signal.**
+
+[How we searched](research/treatment/repurpose/PROTOCOL.md) · [Model scores](research/treatment/repurpose/performance.csv) · [Saved picks](research/rounds/2026-12-15-products/picks.json)
+
+## What did the models add?
+
+We compared how drugs look to a chemistry model, our trained assay networks and Google’s CellGemma. We also used gene activity measured in other cells. ParticleGAN 0.18.1 generated cell profiles for CellGemma and learned how to combine those signals. We saved each method’s ten picks before checking them against published measurements.
+
+Switching to measured profiles left the first ten unchanged and replaced just one drug on the repeat. The repeat still found only one hit.
+
+[How the drug representations fit together](research/treatment/repurpose/README.md#what-particlegan-did)
+
+## Next experiment
+
+- **Check the MEK signal in airway cells.** Mirdametinib passed in only one of eight individual lower-dose RNA readings. Look for better mucus transport or barrier function in smoking-matched donor cells with preserved growth and plausible airway exposure.
+- **Set alogliptin aside.** It was the only one of 30 main RNA hits to meet our [smoking-matched check](research/treatment/repurpose/README.md#smoking-history) at 10 µM. It missed at 1 µM and pointed the other way after six hours.
+
+Of 440 medicines, just two also appeared in our [earlier airway cell panel](research/treatment/repurpose/README.md#what-about-growth-in-airway-cells). Neither passed the RNA test. We still need a direct test of the four hits in airway cells.
+
+Only **99 of 440** medicines had two measured concentrations within the estimated free blood peak. None passed at both. Exposure in blood can differ from exposure in the airways.
+
+[Lower-dose checks](research/treatment/repurpose/README.md#do-lower-readings-hold-up) · [Search decisions](research/treatment/repurpose/README.md) · [Treatment notes](research/treatment/README.md)
+
+## Earlier results
+
+These earlier analyses used different outcomes and candidate sets. Their results did not determine the order of medicines in the current search.
+
+### In people
+
+**Most of the difference came from repeat flare-ups**
 
 In PANTHEON, the acetylcysteine group had an estimated **23 fewer flare-ups per 100 people** than the placebo group by day 360. Second and third attacks accounted for **18 of those 23**.
 
@@ -14,9 +65,9 @@ We counted up to three attacks per person from published curves. A [second trial
 
 [How we counted](research/treatment/acetylcysteine/pantheon/README.md) · [Original trial](https://pubmed.ncbi.nlm.nih.gov/24621680/) · [21 placebo comparisons and harms](research/treatment/trial_effects/TRIALS.md)
 
-## In the lab
+### In the lab
 
-### Two compounds cleared the growth cutoff
+**Two compounds cleared the growth cutoff**
 
 **Apigenin and genistein** stood out among five compounds chosen for their chemical similarity to earlier leads. The growth test used airway cells from one donor.
 
@@ -27,17 +78,6 @@ Growth alone tells us little about mucus clearance. **Quercetin** missed the cut
 **Do the cells move mucus more effectively at exposures the airways can tolerate?**
 
 [How we chose the five](research/treatment/airway/README.md) · [Original screen](https://pubmed.ncbi.nlm.nih.gov/40065746/) · [Exposure limits](research/treatment/reach/README.md)
-
-## What did the models add?
-
-Choosing by [chemical similarity](research/treatment/airway/README.md) found two growth signals in five picks. Each main CellGemma list found one. In a [separate comparison](research/treatment/feedback/within/README.md), ParticleGAN found zero to two in five. The first measurement alone found two.
-
-## Next experiment
-
-- **Acetylcysteine.** [Verify the repeat counts](research/treatment/acetylcysteine/CLARIFICATION.md) with individual follow-up times and prior attacks. In the two-year trial, 41 people in each group went to hospital for a flare-up.
-- **ACY-1083.** [Compare transport and cell health](research/treatment/hdac6/share.md) in airway samples from more donors. Beads moved faster in the original cultures, but the clearest difference was at a high concentration. A tolerable lung exposure remains unknown.
-
-[All treatment decisions](research/treatment/README.md) · [Walking and breathlessness](research/treatment/activity/share.md)
 
 ## Research approach
 
@@ -79,7 +119,7 @@ This retrospective comparison asks which five drugs to pick if the goal is a **m
 
 <!-- begin scored round -->
 
-| Ranking method | Confirmed hits / slots | Unresolved |
+| Ranking method | Passed / picks | Unresolved |
 | --- | ---: | ---: |
 | Measured A549 response | 4 / 5 | 0 |
 | Predicted AT2 response | 3 / 5 | 0 |
@@ -94,7 +134,7 @@ In the HCC515 evaluation, 17 of 55 eligible drugs were positive and the two shor
 
 Positive A549 RNA cosine against both human disease contrasts. Retrospective sensitivity analysis on the same 55 drugs. Rank by measured HCC515 or predicted AT2 response, then evaluate the first five in A549. Both directions reuse the original measurements. [Source](results/expanded/screen_ranks.csv) · [Registered lists](research/rounds/2026-12-05-reverse-line/picks.json)
 
-| Ranking method | Confirmed hits / slots | Unresolved |
+| Ranking method | Passed / picks | Unresolved |
 | --- | ---: | ---: |
 | Measured HCC515 response | 2 / 5 | 0 |
 | Predicted AT2 response | 1 / 5 | 0 |
@@ -103,7 +143,7 @@ Positive A549 RNA cosine against both human disease contrasts. Retrospective sen
 
 Favorable active versus placebo contrast on a specified primary measure with nominal two-sided P below 0.05 or a 95% interval excluding no effect. Retrospective. ClinicalTrials.gov protocol snapshot processed 11 December 2026. One study per parent. A pass on one measure does not establish an overall benefit or tolerable safety. [Source](research/treatment/trial_effects/ALVEOLAR.md) · [Registered lists](research/rounds/2026-12-12-alveolar-placebo/picks.json)
 
-| Ranking method | Confirmed hits / slots | Unresolved |
+| Ranking method | Passed / picks | Unresolved |
 | --- | ---: | ---: |
 | Basal · Separate ParticleGAN | 2 / 5 | 0 |
 | Basal · Measured change | 2 / 5 | 0 |
@@ -118,7 +158,7 @@ Favorable active versus placebo contrast on a specified primary measure with nom
 
 Growth Z above 1.96 at the single selected exposure. Retrospective family-held ranking. Drug-only text, measured and generated states use the same pool. Previous assay outcomes are known. [Source](research/treatment/cell_state/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-cell-state/picks.json)
 
-| Ranking method | Confirmed hits / slots | Unresolved |
+| Ranking method | Passed / picks | Unresolved |
 | --- | ---: | ---: |
 | Three chemical neighbors | 1 / 5 | 0 |
 | Separate fit difference | 1 / 5 | 0 |
@@ -144,7 +184,7 @@ Growth Z above 1.96 at the single selected exposure. Retrospective family-held r
 
 Higher multiciliated-cell fraction within each parent compound, with unresolved or damaged pairs left unknown Retrospective. Four nasal culture pairs with reported qualitative direction. Predictions frozen before measuring heights. Each rule chooses one concentration per compound. [Source](research/treatment/cilia/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-cilia/picks.json)
 
-| Ranking method | Confirmed hits / slots | Unresolved |
+| Ranking method | Passed / picks | Unresolved |
 | --- | ---: | ---: |
 | Tied scores | 0 / 4 | 4 |
 | Paired mean | 0 / 4 | 4 |
@@ -164,7 +204,7 @@ Higher multiciliated-cell fraction within each parent compound, with unresolved 
 
 Direct clinical precedence at Phase 2 or later, including preapproval and approval. Retrospective target prioritization on Open Targets 26.09. No qualifying record counts as a retrieval miss. A hit cannot establish therapeutic benefit. [Source](research/treatment/human_targets/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-clinical-targets/picks.json)
 
-| Ranking method | Confirmed hits / slots | Unresolved |
+| Ranking method | Passed / picks | Unresolved |
 | --- | ---: | ---: |
 | Number of drugs | 8 / 20 | 0 |
 | Human genetics | 6 / 20 | 0 |
@@ -183,7 +223,7 @@ Direct clinical precedence at Phase 2 or later, including preapproval and approv
 
 Measured 24 h RNA opposition in A549 at 10 µM above 0.054239 (full precision in forecast.csv). Retrospective transfer to 256 reserved compounds after fitting to 1054. One slot per compound. No evidence of functional benefit from RNA alone. [Source](research/treatment/mechanisms/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-family-transfer/picks.json)
 
-| Ranking method | Confirmed hits / slots | Unresolved |
+| Ranking method | Passed / picks | Unresolved |
 | --- | ---: | ---: |
 | Three neighbors | 3 / 10 | 0 |
 | Character counts | 3 / 10 | 0 |
@@ -202,7 +242,7 @@ Measured 24 h RNA opposition in A549 at 10 µM above 0.054239 (full precision in
 
 Growth Z above 1.96 at the selected concentration. One donor. Both structure rules picked 5 µM. A growth signal cannot establish barrier recovery. Retrospective export of ordered choices committed at 52c3d52 before scoring. [Source](research/treatment/airway/README.md) · [Registered lists](research/rounds/2026-12-12-growth/picks.json)
 
-| Ranking method | Confirmed hits / slots | Unresolved |
+| Ranking method | Passed / picks | Unresolved |
 | --- | ---: | ---: |
 | Nearest growth hit | 2 / 5 | 0 |
 | Chemical kernel ridge | 2 / 5 | 0 |
@@ -214,7 +254,7 @@ Growth Z above 1.96 at the selected concentration. One donor. Both structure rul
 
 A549 24 h RNA opposition at 10 µM above 0.060527 (full precision in predictions.csv). Exploratory reuse of measured RNA. Omit all annotated HSP90 families during fitting. Ten choices from 260. No inference of mucus transport or patient benefit. [Source](research/treatment/hsp90/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-inflamed-airway/picks.json)
 
-| Ranking method | Confirmed hits / slots | Unresolved |
+| Ranking method | Passed / picks | Unresolved |
 | --- | ---: | ---: |
 | Training mean | 1 / 10 | 0 |
 | Fingerprint | 1 / 10 | 0 |
@@ -252,7 +292,7 @@ A549 24 h RNA opposition at 10 µM above 0.060527 (full precision in predictions
 
 Growth Z above 1.96 at the single selected exposure. Retrospective comparison using 24-hour LINCS profiles. Complete chemical families are held out for prediction. The original endpoint measurements are known. [Source](research/treatment/lincs/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-lincs/picks.json)
 
-| Ranking method | Confirmed hits / slots | Unresolved |
+| Ranking method | Passed / picks | Unresolved |
 | --- | ---: | ---: |
 | Three chemical neighbors | 1 / 5 | 0 |
 | RNA kernel | 1 / 5 | 0 |
@@ -274,7 +314,7 @@ Growth Z above 1.96 at the single selected exposure. Retrospective comparison us
 
 Luminescence Z above 1.96 at the selected exposure. Retrospective family-held predictions. Both concentrations were known. No evidence of barrier improvement is inferred. [Source](research/treatment/morphology/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-morphology/picks.json)
 
-| Ranking method | Confirmed hits / slots | Unresolved |
+| Ranking method | Passed / picks | Unresolved |
 | --- | ---: | ---: |
 | Three chemical neighbors | 1 / 5 | 0 |
 | Three image neighbors | 1 / 5 | 0 |
@@ -290,7 +330,7 @@ Luminescence Z above 1.96 at the selected exposure. Retrospective family-held pr
 
 Airway growth Z above 1.96 at the selected concentration. Retrospective with known assay results. Five distinct parents among 67 eligible compounds in 62 families. No functional retraining of the RNA rules. Prior rules use additional information. [Source](research/treatment/mechanisms/FUNCTION.md) · [Registered lists](research/rounds/2026-12-12-phenotype/picks.json)
 
-| Ranking method | Confirmed hits / slots | Unresolved |
+| Ranking method | Passed / picks | Unresolved |
 | --- | ---: | ---: |
 | ParticleGAN 20 at 1200 | 1 / 5 | 0 |
 | Elite mean | 1 / 5 | 0 |
@@ -324,7 +364,7 @@ Airway growth Z above 1.96 at the selected concentration. Retrospective with kno
 
 Favorable active versus placebo contrast on a specified primary measure with nominal two-sided P below 0.05 or a 95% interval excluding no effect. Retrospective. ClinicalTrials.gov protocol snapshot processed 11 December 2026. One study per parent. A pass on one measure does not establish an overall benefit or tolerable safety. [Source](research/treatment/trial_effects/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-placebo/picks.json)
 
-| Ranking method | Confirmed hits / slots | Unresolved |
+| Ranking method | Passed / picks | Unresolved |
 | --- | ---: | ---: |
 | Number of drugs | 4 / 5 | 1 |
 | Other indications | 4 / 5 | 1 |
@@ -339,7 +379,7 @@ Favorable active versus placebo contrast on a specified primary measure with nom
 
 Favorable active versus placebo contrast on a specified primary measure with nominal two-sided P below 0.05 or a 95% interval excluding no effect. Retrospective. ClinicalTrials.gov protocol snapshot processed 11 December 2026. One study per parent. A pass on one measure does not establish an overall benefit or tolerable safety. [Source](research/treatment/trial_effects/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-placebo-molecules/picks.json)
 
-| Ranking method | Confirmed hits / slots | Unresolved |
+| Ranking method | Passed / picks | Unresolved |
 | --- | ---: | ---: |
 | Number of drugs | 3 / 4 | 1 |
 | Other indications | 3 / 4 | 1 |
@@ -357,7 +397,7 @@ Favorable active versus placebo contrast on a specified primary measure with nom
 
 Favorable primary contrast with placebo on a fixed endpoint with two-sided P below 0.05 or a 95% interval excluding no effect. Retrospective transfer using representations of compounds and disease states. Same trials as the small molecule comparison. No credit for approval, trial phase or target annotation. [Source](research/treatment/transfer/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-pretrained/picks.json)
 
-| Ranking method | Confirmed hits / slots | Unresolved |
+| Ranking method | Passed / picks | Unresolved |
 | --- | ---: | ---: |
 | Morgan similarity | 4 / 4 | 0 |
 | Same target and action | 4 / 4 | 0 |
@@ -388,7 +428,7 @@ Favorable primary contrast with placebo on a fixed endpoint with two-sided P bel
 
 Direct disease GWAS evidence with Locus-to-Gene score at least 0.5. Retrospective target prioritization on Open Targets 26.09. No qualifying record counts as a retrieval miss. A hit cannot establish therapeutic benefit. [Source](research/treatment/human_targets/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-12-risk-genes/picks.json)
 
-| Ranking method | Confirmed hits / slots | Unresolved |
+| Ranking method | Passed / picks | Unresolved |
 | --- | ---: | ---: |
 | Joint ParticleGAN | 2 / 20 | 0 |
 | Number of drugs | 2 / 20 | 0 |
@@ -403,7 +443,7 @@ Direct disease GWAS evidence with Locus-to-Gene score at least 0.5. Retrospectiv
 
 Same RNA outcome as the family test. Opposition above 0.054239 at 24 h in A549 at 10 µM. Full precision in forecast.csv. Retrospective. One fixed set of 16 preferences per rule. Ten slots among 256 reserved drugs. Identical family holdout to the RNA test, no independent replication. [Source](research/treatment/mechanisms/SEARCH.md) · [Registered lists](research/rounds/2026-12-12-search/picks.json)
 
-| Ranking method | Confirmed hits / slots | Unresolved |
+| Ranking method | Passed / picks | Unresolved |
 | --- | ---: | ---: |
 | ParticleGAN 20 at 3000 | 4 / 10 | 0 |
 | ParticleGAN 24 at 1200 | 4 / 10 | 0 |
@@ -447,7 +487,7 @@ Same RNA outcome as the family test. Opposition above 0.054239 at 24 h in A549 a
 
 Cellular tubulin EC50 at or below 300 nM. This tests transfer from enzyme assays. A positive result cannot establish activity in COPD donors. Retrospective export of ordered choices committed at 544b264 before scoring. [Source](research/treatment/hdac6/README.md) · [Registered lists](research/rounds/2026-12-12-tubulin-a549/picks.json)
 
-| Ranking method | Confirmed hits / slots | Unresolved |
+| Ranking method | Passed / picks | Unresolved |
 | --- | ---: | ---: |
 | Measured enzyme | 0 / 5 | 0 |
 | Three neighbors, potency | 0 / 5 | 0 |
@@ -462,7 +502,7 @@ Cellular tubulin EC50 at or below 300 nM. This tests transfer from enzyme assays
 
 Cellular tubulin EC50 at or below 300 nM. This tests transfer from enzyme assays. A positive result cannot establish activity in COPD donors. Retrospective export of ordered choices committed at 544b264 before scoring. [Source](research/treatment/hdac6/README.md) · [Registered lists](research/rounds/2026-12-12-tubulin-beas-2b/picks.json)
 
-| Ranking method | Confirmed hits / slots | Unresolved |
+| Ranking method | Passed / picks | Unresolved |
 | --- | ---: | ---: |
 | Three neighbors, potency | 1 / 5 | 0 |
 | Trees, potency | 1 / 5 | 0 |
@@ -477,7 +517,7 @@ Cellular tubulin EC50 at or below 300 nM. This tests transfer from enzyme assays
 
 Four-day airway growth Z > 1.96 at 5 µM. Exploratory after seeing the five-slot results. Add a second list to the first five regression choices. Skip duplicates and fill to ten from the regression list. Same historical outcomes. [Source](research/treatment/feedback/within/COVERAGE.md) · [Registered lists](research/rounds/2026-12-13-coverage/picks.json)
 
-| Ranking method | Confirmed hits / slots | Unresolved |
+| Ranking method | Passed / picks | Unresolved |
 | --- | ---: | ---: |
 | Ridge + Gaussian (251) | 3 / 10 | 0 |
 | Supervised ridge | 2 / 10 | 0 |
@@ -515,7 +555,7 @@ Four-day airway growth Z > 1.96 at 5 µM. Exploratory after seeing the five-slot
 
 Four-day airway growth Z > 1.96 at 5 µM. Retrospective. Five of 64 parents in 59 families. Fit on two other assays without overlapping families. Known historical results. Numerical failures omitted and recorded. [Source](research/treatment/feedback/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-13-feedback/picks.json)
 
-| Ranking method | Confirmed hits / slots | Unresolved |
+| Ranking method | Passed / picks | Unresolved |
 | --- | ---: | ---: |
 | Initial measurement | 2 / 5 | 0 |
 | ParticleGAN | 2 / 5 | 0 |
@@ -544,7 +584,7 @@ Four-day airway growth Z > 1.96 at 5 µM. Retrospective. Five of 64 parents in 5
 
 Four-day airway growth Z > 1.96 at 5 µM. Historical diagnostic. Refit ridge on the same families after removing forecast groups. Ten slots, including a pair of rankings trained on full and smaller development sets. [Source](research/treatment/feedback/within/INPUTS.md) · [Registered lists](research/rounds/2026-12-13-inputs/picks.json)
 
-| Ranking method | Confirmed hits / slots | Unresolved |
+| Ranking method | Passed / picks | Unresolved |
 | --- | ---: | ---: |
 | Initial measurement | 2 / 10 | 0 |
 | Ridge / all forecasts | 2 / 10 | 0 |
@@ -564,7 +604,7 @@ Four-day airway growth Z > 1.96 at 5 µM. Historical diagnostic. Refit ridge on 
 
 Four-day airway growth Z > 1.96 at 5 µM. Historical outcomes known. Choose five from 64 held parents in 59 families. Fit on 35, select on 16 from the same assay. Failed fits recorded separately. [Source](research/treatment/feedback/within/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-13-within/picks.json)
 
-| Ranking method | Confirmed hits / slots | Unresolved |
+| Ranking method | Passed / picks | Unresolved |
 | --- | ---: | ---: |
 | Gaussian (251) | 3 / 5 | 0 |
 | Initial measurement | 2 / 5 | 0 |
@@ -596,6 +636,46 @@ Four-day airway growth Z > 1.96 at 5 µM. Historical outcomes known. Choose five
 | Other assays, ParticleGAN controller settings (251) | 0 / 5 | 0 |
 | Game settings within assay (251) | 0 / 5 | 0 |
 | Game settings within assay (251) / no_early | 0 / 5 | 0 |
+
+### COPD · finding listed medicines
+
+Measured RNA opposition above 0.062040 at 24 hours in A549 at 10 µM. Full precision in freeze.json. Retrospective ranking of 440 listed drugs. All listed families excluded from fitting. Each method chooses ten. An RNA change alone cannot establish benefit. [Source](research/treatment/repurpose/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-15-products/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Three neighbors | 4 / 10 | 0 |
+| Fingerprint | 2 / 10 | 0 |
+| CellGemma measured | 2 / 10 | 0 |
+| CellGemma generated | 2 / 10 | 0 |
+| Linked measured | 2 / 10 | 0 |
+| Linked generated | 2 / 10 | 0 |
+| MCF7 transfer | 2 / 10 | 0 |
+| Joint transfer | 2 / 10 | 0 |
+| Full measured | 2 / 10 | 0 |
+| Full generated | 2 / 10 | 0 |
+| ParticleGAN 300 | 2 / 10 | 0 |
+| Gaussian search repeat | 2 / 10 | 0 |
+| ParticleGAN 300 repeat | 2 / 10 | 0 |
+| ChemBERTa | 1 / 10 | 0 |
+| CellGemma drug | 1 / 10 | 0 |
+| PC3 | 1 / 10 | 0 |
+| MCF7 | 1 / 10 | 0 |
+| PC3 transfer | 1 / 10 | 0 |
+| Other cells | 1 / 10 | 0 |
+| Regression | 1 / 10 | 0 |
+| Regression without ParticleGAN | 1 / 10 | 0 |
+| Example mean | 1 / 10 | 0 |
+| Gaussian search | 1 / 10 | 0 |
+| Random search | 1 / 10 | 0 |
+| ParticleGAN 750 | 1 / 10 | 0 |
+| ParticleGAN | 1 / 10 | 0 |
+| Example mean repeat | 1 / 10 | 0 |
+| Random search repeat | 1 / 10 | 0 |
+| ParticleGAN 750 repeat | 1 / 10 | 0 |
+| ParticleGAN repeat | 1 / 10 | 0 |
+| Measured substitute | 1 / 10 | 0 |
+| Measured substitute repeat | 1 / 10 | 0 |
+| Assay networks | 0 / 10 | 0 |
 
 <!-- end follow-ups -->
 

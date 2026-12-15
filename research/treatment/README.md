@@ -1,20 +1,32 @@
-# Which COPD treatments deserve a closer look?
+# Can an existing medicine help people with COPD?
 
-**Our first question is whether acetylcysteine can prevent repeat flare-ups.** In our [reading of the PANTHEON trial](acetylcysteine/pantheon/README.md), second and third attacks accounted for an estimated 18 of the 23 fewer symptom-defined attacks per 100 people through day 360.
+## Three drugs point to the same target
 
-## In people
+We used ParticleGAN to help rank **440 medicines listed in the US or Canada**. When we checked the targets afterward, **three of five** drugs that block MEK had shifted gene activity away from the COPD pattern at two concentrations. Only **one of the other 236** tested at both levels did.
 
-- **Acetylcysteine.** In [another trial](acetylcysteine/README.md), repeat attacks accounted for 72% of the difference in episodes needing treatment. Neither total flare-ups nor lung function clearly improved. In each group, 41 people went to hospital for an attack. Check the individual records before assuming fewer admissions.
-- **Breathing exercises.** In a [small study](activity/README.md), 17 of 25 people assigned extra practice met both walking and symptom targets, compared with 4 of 26 controls. An equal-time comparison would help isolate the effect of the technique.
+![At 10 µM the growth signal was 1.0% of control for mirdametinib, 0.6% for binimetinib, 21.8% for trametinib and 11.0% for midostaurin. All were below our 80% minimum.](../../docs/search.svg)
 
-## In the lab
+**Mirdametinib ranked fourth, then 80th.** All four hits reduced the growth signal in lung cancer cells. Slower growth alone can change gene activity. This screen cannot tell us whether breathing improves.
 
-**Apigenin and genistein** cleared the [airway growth cutoff](airway/README.md). The five compounds below were chosen by chemical similarity. All readings came from one donor.
-
-![Growth scores above 1.96 met the cutoff. Apigenin scored 3.23 and genistein 2.14. The other three compounds missed it.](../../docs/candidates.svg)
+Only **99 of 440** medicines had two measured concentrations within the estimated free blood peak. None passed at both. Exposure in blood can differ from exposure in the airways.
 
 ## What to test next
 
-[ACY-1083](hdac6/share.md) improved particle transport in airway cultures at a high concentration. Can the compounds help living cells move mucus at [levels people could tolerate](reach/README.md)?
+- **Check the MEK signal in airway cells.** Mirdametinib passed in only one of eight individual lower-dose RNA readings. Look for better mucus transport or barrier function in smoking-matched donor cells with preserved growth and plausible airway exposure.
+- **Set alogliptin aside.** It was the only one of 30 main RNA hits to meet our [smoking-matched check](repurpose/README.md#smoking-history) at 10 µM. It missed at 1 µM and pointed the other way after six hours.
+
+Of 440 medicines, just two also appeared in our [earlier airway cell panel](repurpose/README.md#what-about-growth-in-airway-cells). Neither passed the RNA test. We still need a direct test of the four hits in airway cells.
+
+## How the models compared
+
+Chemical neighbors found four RNA hits in ten picks at 10 µM. Each ParticleGAN run found one. The two runs shared no picks.
+
+![RNA passes in ten picks. Chemical neighbors found four, the two CellGemma profiles two each, average weights one and each ParticleGAN run one.](../../docs/methods.svg)
+
+Switching to measured profiles left the first ten unchanged and replaced just one drug on the repeat. The repeat still found only one hit.
+
+[How we searched](repurpose/PROTOCOL.md) · [Model scores](repurpose/performance.csv) · [Saved picks](../rounds/2026-12-15-products/picks.json)
+
+[Explore all medicines](https://difflabai.github.io/copd-perturb-gan/#medicines) · [Decisions and data](repurpose/README.md)
 
 [Full report](../../RESEARCH.md) · [21 placebo comparisons](trial_effects/TRIALS.md) · [Study notes](NOTES.md) · [Data and methods](EVIDENCE.md) · [Questions for investigators](SHARE.md)
