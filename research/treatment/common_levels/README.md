@@ -2,7 +2,7 @@
 
 **41 medicines could get a fairer test at lower levels.** Growth has been measured there. What’s missing is the change in gene activity in lung cells. We need two new readings for each. None has passed both checks.
 
-[Find a medicine](https://difflabai.github.io/copd-perturb-gan/#medicines) · [41 follow-ups with the exact missing levels](measurements.csv) · [All 529 decisions](current.csv) · [Methods and sources](REPLAY.md)
+[What the results in people tell us](../clinical_overlap/README.md) · [Find a medicine](https://difflabai.github.io/copd-perturb-gan/#medicines) · [41 follow-ups with the exact missing levels](measurements.csv) · [All 529 decisions](current.csv) · [Methods and sources](REPLAY.md)
 
 **Belinostat** shows why the choice of levels matters. At two matched levels it changed gene activity enough, but growth fell below our limit. We could find a better looking pair only by skipping four gene readings that missed the target. It was also less convincing when we compared people with similar smoking histories. [See the individual pairs](any_pair.csv) and [smoking comparison](../extended/FOLLOWUP.md).
 
