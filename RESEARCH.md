@@ -4,16 +4,16 @@
 
 ### No drug passed both lab checks.
 
-We could assess **144 of 529 medicines**. All 144 fell short. For the other **385**, we still need more data.
+We could assess **157 of 529 medicines**. All 157 fell short. We still need more data for **372**.
 
-![COPD. Of 529 medicines, 0 passed both checks, 144 fell short and 385 had too little data.](docs/decision.svg)
+![COPD. Of 529 medicines, 0 passed both checks, 157 fell short and 372 had too little data.](docs/decision.svg)
 
-We found 27 more medicines we could assess by including tests at lower levels. The closest new result, pyrimethamine, weakened when we compared people with similar smoking histories. [What changed?](research/treatment/extended/README.md)
+**The biggest gap is lower drug levels.** For 212 medicines, even the lowest gene test was above the estimated blood level. We found 41 medicines where growth tests are already available for a new comparison. [What would help most?](research/treatment/bounds/README.md)
 
 1. **Gene activity.** Did the drug move gene activity away from the pattern we saw in damaged airways? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
 
-We checked medicines listed in the US or Canada. We needed a blood level estimate and two reliable lab readings within that range. These lab tests can’t tell us whether a drug would make breathing easier. Drug levels in blood can differ from those in the lungs. [How we checked blood levels](research/treatment/coverage/README.md)
+We checked medicines listed in the US or Canada. We needed two reliable lab readings within the estimated blood range. The lower level had to be at most half the higher one. These lab tests can’t tell us whether a drug would make breathing easier. Drug levels in blood can differ from those in the lungs. [How we compared medicines](research/treatment/bounds/REPLAY.md)
 
 ## Next experiment
 
