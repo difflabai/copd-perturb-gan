@@ -220,6 +220,37 @@ def study_note(key, name):
     return f'<span class="human-note">{" ".join(links)}</span>' if links else ""
 
 
+PARTIAL = {r["key"]: r for r in read("first_result/partial.csv")}
+STAGES = {r["key"]: r for r in read("first_result/stages.csv")}
+FIXED = {k for k, r in PARTIAL.items() if r["current"] == "fixed miss"}
+MATCHED = {k for k, r in STAGES.items() if int(r["early_lists"]) > 0}
+
+
+def measurement_note(key):
+    extra = []
+    if key in FIXED:
+        extra.append(
+            "The higher reading missed the gene target. A lower reading alone cannot change that."
+        )
+        if PARTIAL[key]["both_estimates"] == "different coverage":
+            extra.append("Another blood estimate changes which readings count.")
+    if key in STAGES:
+        t = STAGES[key]
+        if t["needed"] == "2":
+            extra.append(
+                "A new pair would change both levels."
+                if key in FIXED
+                else "Growth data cover two proposed lab levels."
+            )
+            if t["sensitivity"] == "pair changes":
+                extra.append("The pair does not work with both blood estimates.")
+            elif t["sensitivity"] == "use lower levels":
+                extra.append("Another blood estimate calls for lower levels.")
+        if key in MATCHED:
+            extra.append("At least one model picked this medicine in its first ten.")
+    return f'<span class="human-note">{" ".join(extra)}</span>' if extra else ""
+
+
 def row(r):
     ranks = "" if r.get("added") else " ".join(str(int(r[k])) for k in RANKS)
     places = escape(r["listing"].replace("|", " · "))
@@ -227,7 +258,7 @@ def row(r):
     result, why = decision.outcome(r)
     key = r["key"]
     link = int(TRIALS.get(key, {}).get("parallel_with_results", 0)) > 0
-    text = second_note(key) + study_note(key, name)
+    text = second_note(key) + study_note(key, name) + measurement_note(key)
     reviewed = r.get("audit", {}).get("source") in {
         "clinical study",
         "total upper bound",
@@ -246,6 +277,7 @@ def row(r):
         f'data-follow="{int(r.get("can_check", False))}" '
         f'data-needed="{r.get("needs", "")}" data-gap="{decision.gap(r)}" data-reviewed="{int(reviewed)}" '
         f'data-second="{int(key in SECOND)}" data-extra="{int(SECOND.get(key, {}).get("lab") == "Too little data")}" '
+        f'data-fixed="{int(key in FIXED)}" data-matched="{int(key in MATCHED)}" '
         f'data-trial="{int(link)}" data-changes="{int(key in CHANGES)}" '
         f'data-main="{r["target_call"]}" data-growth="{r["growth_10"]}" '
         f'data-dose="{r["two_doses"]}" data-peak="{r["pair"]}">'
@@ -287,6 +319,10 @@ def panel(rows, url):
     )
     more = sum(r.get("needs") == "1" for r in rows)
     cheapest = f'<option value="one">One more level ({more})</option>' if more else ""
+    if set(STAGES) != {r["key"] for r in rows if r.get("can_check", False)} or set(
+        PARTIAL
+    ) != {r["key"] for r in rows if decision.gap(r) in {"single", "close"}}:
+        raise ValueError("Stale measurement plan")
     added = sum(bool(r.get("added")) for r in rows)
     trials = sum(int(r["parallel_with_results"]) > 0 for r in TRIALS.values())
     changes = len(CHANGES)
@@ -323,6 +359,14 @@ def panel(rows, url):
       <img src="coverage.svg" alt="Two levels cover 92 of the 96 comparisons that need two readings. Five cover 96, with 81 reaching at least a quarter of the estimated blood peak." width="432" height="432">
     </div>
   </details>
+  <details id="first-result">
+    <summary>Can one lab result save a second test?</summary>
+    <p>Both levels must change gene activity enough. If one misses, we can stop for that pair.</p>
+    <p><strong>In a replay of 166 complete comparisons, checking the lower level first saved 156 second readings.</strong> These all fell short in the end. We don’t know how many tests we would save on new drugs.</p>
+    <p>For 51 medicines, the higher reading already missed the gene target. Adding only a lower reading cannot make that pair pass. These medicines still count as incomplete.</p>
+    <p>Choose <strong>Follow-ups from a top ten</strong> below to see {len(MATCHED)} medicines that could help us compare model predictions. Each needs two new gene readings. We already have the growth results.</p>
+    <p><a href="{url}/blob/main/research/treatment/first_result/README.md">How the models compared</a> · <a href="first-result.csv" download>Test order (CSV)</a> · <a href="partial.csv" download>Partial results (CSV)</a></p>
+  </details>
   <details id="panel"><summary>Explore all {len(rows)} medicines</summary>
     <div class="filters" hidden>
       <label>Medicine name or ID<input type="search" id="query" autocomplete="off" placeholder="Name or ChEMBL ID"></label>
@@ -332,6 +376,8 @@ def panel(rows, url):
         <option value="follow">Growth data for follow-up ({sum(r.get("can_check", False) for r in rows)})</option>
         <option value="extra">New pairs from a second study ({sum(r["lab"] == "Too little data" for r in SECOND.values())})</option>
         <option value="second">All pairs in a second study ({len(SECOND)})</option>
+        <option value="matched">Follow-ups from a top ten ({len(MATCHED)})</option>
+        <option value="fixed">Lower reading alone won’t help ({len(FIXED)})</option>
         <option value="trial">Linked randomized trials ({trials})</option>
         <option value="changes">Blood source changes coverage ({changes})</option>
         <option value="reviewed">New blood studies ({reviewed})</option>
