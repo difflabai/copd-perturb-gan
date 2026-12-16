@@ -6,6 +6,8 @@
 
 **For 209 of the 359, we need different lab tests.** Even if we changed the blood estimate, every available pair missed the gene target or raised a growth warning. [See what’s missing](research/treatment/what_changes/README.md)
 
+**Can we use a six-hour test to fill a gap?** It spotted 6 of 23 gene changes we saw at 24 hours. It also flagged 10 that fell short later. [Compare the same drug levels](research/treatment/other_times/README.md)
+
 **We can plan better tests for 8 medicines.** Two labs measured cell health near both levels. Riluzole is one of the eight. We still need both gene readings for each medicine. [See the 8 medicines](research/treatment/outside_growth/README.md)
 
 **Two early hits didn’t repeat.** Vorinostat and nadolol cleared our gene target at six hours in one lab. Both missed at 24 hours in another. Neither test measured breathing. [See the chart](research/treatment/donor_check/README.md)
