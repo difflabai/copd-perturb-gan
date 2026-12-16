@@ -454,6 +454,33 @@ def measurement_note(key):
     return f'<span class="human-note">{" ".join(extra)}</span>' if extra else ""
 
 
+
+DONORS = {}
+for record in read("donor_check/levels.csv"):
+    if record["primary"] == "True" and record["enough"] == "True":
+        DONORS.setdefault(record["key"], []).append(record)
+
+
+def donor_note(key):
+    notes = []
+    for item in sorted(DONORS.get(key, []), key=lambda row: float(row["level"])):
+        level = float(item["level"])
+        passed, units = int(item["above"]), int(item["units"])
+        verb = "cleared" if passed else "missed"
+        note = f"In a separate six-hour test, this drug {verb} our gene target in one lung cell line at {level} µM."
+        if item["under_high"] == "False":
+            note += " That level exceeded our blood estimates."
+        elif item["under_low"] != "True":
+            note += " We couldn’t place that level within the lower blood estimate."
+        notes.append(note)
+    if not notes:
+        return ""
+    return (
+        f'<span class="human-note">{" ".join(notes)} '
+        '<a href="#donor-check">See the separate test</a></span>'
+    )
+
+
 def row(r):
     ranks = "" if r.get("added") else " ".join(str(int(r[k])) for k in RANKS)
     places = escape(r["listing"].replace("|", " · "))
@@ -464,6 +491,7 @@ def row(r):
     text = second_note(key) + study_note(key, name) + measurement_note(key) + external_note(key) + individual_note(key) + flag_note(key)
     text += publish.drug_note(WIDER[key])
     text += cell_tests.note(key)
+    text = donor_note(key) + text
     if key in SOURCE_CHECK:
         caution = SOURCE_MESSAGES[SOURCE_CHECK[key]]
         text = (
@@ -516,6 +544,7 @@ def row(r):
         f'data-firsttrial="{int(key in FIRST_GAP)}" data-wider="{int(key in ADDITIONAL)}" '
         f'data-seriousterms="{int(key in SERIOUS_TERMS)}" '
         f'data-comparable="{int(key in COMPARABLE)}" data-open-pair="{int(key in OPEN_COMPARABLE)}" '
+        f'data-donors="{int(key in DONORS)}" '
         f'data-sourcecheck="{int(key in SOURCE_CHECK)}" '
         f'data-trial="{int(link)}" data-changes="{int(key in CHANGES)}" '
         f'data-main="{r["target_call"]}" data-growth="{r["growth_10"]}" '
@@ -627,6 +656,19 @@ def panel(rows, url):
     <p><strong>Growth data cover two levels we could use for {len(NEW_PAIRS)} medicines.</strong> We still need {len(NEW_PAIRS)*2} gene readings before repeats. Those levels fit both versions of the lab data, even with a lower blood limit. We don’t yet know whether any would help people.</p>
     <p>We also looked at 52 medicines with a missing lower reading. The higher reading already missed the target. A lower reading alone can’t change that. We set warfarin aside because of the trial concern.</p>
     <p><a href="#next-pairs">See the {len(NEW_PAIRS)} medicines</a> · <a href="{url}/blob/main/research/treatment/missing_levels/README.md">How we checked the gaps</a> · <a href="next-pairs.csv" download>Lab levels (CSV)</a> · <a href="gaps.csv" download>All {len(LEVEL_GAPS)} gaps (CSV)</a></p>
+  </details>
+  <span id="other-lab"></span>
+  <details id="donor-check">
+    <summary>Did any COPD result hold at both six and 24 hours?</summary>
+    <p><strong>Two drugs cleared the target at six hours. Both missed at 24 hours.</strong> We could compare 21 of the 25 with a 24-hour reading at a similar level. None cleared the gene target both times. The two labs used one lung cancer cell line. We can’t tell whether time or the lab explains the difference.</p>
+    <figure style="max-width:34rem;margin:1rem 0">
+      <img src="donors.svg" alt="Vorinostat and nadolol passed at six hours only. Lansoprazole and quetiapine passed at 24 hours only. Primidone missed both times.">
+      <figcaption>Five examples at the same concentration in both labs. A “yes” means the change in gene activity passed our cutoff. Only primidone was within our earlier estimate of free drug in blood among these five.</figcaption>
+    </figure>
+    <p>Three medicines were tested within our earlier lower estimates of free drug in blood. Amoxapine, isoniazid and primidone all missed the six-hour target.</p>
+    <p>These separate measurements cover 19 medicines that lacked data in the first search. We still need two readings under the original conditions.</p>
+    <p>Of 18 medicines all models could rank, the first ten from ParticleGAN included one of the two early hits. Regression found both. No model supplied a missing lab reading.</p>
+    <p><a href="#other-lab">See all {len(DONORS)} medicines</a> · <a href="{url}/blob/main/research/treatment/donor_check/README.md">Donor results and methods</a> · <a href="donors.csv" download>Measurements by level (CSV)</a> · <a href="donor-models.csv" download>Model comparison (CSV)</a></p>
   </details>
   <details id="source-check">
     <summary>Would a different blood study change the answer?</summary>
@@ -787,6 +829,7 @@ def panel(rows, url):
           <option value="comparable">Earlier comparable groups ({len(COMPARABLE)})</option>
           <option value="trial">Earlier trial mentions ({trials})</option>
         </optgroup>
+        <option value="donors">Separate gene test ({len(DONORS)})</option>
         <option value="sourcecheck">Blood studies we checked ({len(SOURCE_CHECK)})</option>
         <option value="changes">Earlier blood estimates disagree ({changes})</option>
         <option value="newtests">New pairs to test ({len(EXTRA_TESTS)})</option>
