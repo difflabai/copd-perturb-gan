@@ -39,6 +39,8 @@ This comparison counted gene changes at a single level. ParticleGAN found one ea
 
 **Can we predict what’s missing?** We hid 2,063 lower readings for 303 medicines. In ten picks, ParticleGAN found two positive readings. A simpler method found three. A second lung cell study let us check four more medicines separately. None gave a reliable lead. [See the comparison](research/treatment/levels/README.md)
 
+**Can we catch a bad growth reading?** Across the three searches, ParticleGAN and a simpler model each caught six warnings in ten checks. Picking by one reading caught two. In another lab only two medicines raised warnings and both models caught them. [How we checked the models](research/treatment/growth_transfer/README.md)
+
 **Can other cells fill the gap?** We tried using other cells to estimate the missing gene readings. They missed the only two-level gene result among 148 medicines we could check. [Check the evidence](research/treatment/paired_cells/README.md)
 
 **Can a lower reading fill the gap?** For 52 medicines, the higher reading already missed the gene target. Adding only a lower reading cannot make that pair pass. [See which tests matter](research/treatment/exposure_gaps/README.md#which-level-first)

@@ -7,6 +7,7 @@ from collections import Counter
 from html import escape
 
 import decision
+import figures
 from charts import read
 
 GROWTH = {"clear": "At least 80%", "warning": "Below 80%", "unknown": "No data"}
@@ -285,8 +286,29 @@ COVERED = {
 }
 
 
+SANGER = {r["key"]: r for r in read("growth_transfer/followups.csv")}
+MORE_SANGER = {r["key"] for r in read("growth_transfer/additional_checks.csv") if r["eligible"] == "1"}
+
+
+def lab_note(key):
+    r = SANGER.get(key)
+    if key in MORE_SANGER:
+        msg = "Sanger measured two more levels to consider for a gene test."
+    elif r and "warning" in (r["solvent"], r["untreated"]):
+        msg = "A separate test near the higher level gave less than 80% in lung cells. Check again at the planned level."
+    elif r and r["solvent"] == "both levels":
+        msg = "Sanger also measured growth near both levels without a warning."
+    elif r and r["solvent"] == "partial":
+        msg = "Sanger could only check part of this plan."
+    else:
+        return ""
+    return f'<span class="human-note">{escape(msg)} <a href="#growth-model">Sanger results</a></span>'
+
+
 def external_note(key):
     r = GROWTH_CHECKS[key]
+    if key in SANGER and SANGER[key]["solvent"] == "both levels" and key not in EXTRA_TESTS:
+        return lab_note(key)
     if key in CONFLICTS:
         msg = "Put this plan on hold. Another growth test fell below 80% near a proposed level."
     elif key in EXTRA_TESTS:
@@ -306,8 +328,8 @@ def external_note(key):
     elif r["lab"] == "Depends on the study":
         msg = "Two growth tests also raised warnings at the higher level. We’d set this aside."
     else:
-        return ""
-    return f'<span class="human-note">{escape(msg)} <a href="#growth-data">Growth checks</a></span>'
+        return lab_note(key)
+    return f'<span class="human-note">{escape(msg)} <a href="#growth-data">Growth checks</a></span>' + lab_note(key)
 
 
 def measurement_note(key):
@@ -471,7 +493,23 @@ def panel(rows, url):
     <p>We checked 42 earlier plans, including an older run of the original study. <strong>We’d put {len(CONFLICTS)} on hold.</strong> For ibrutinib, everolimus and sunitinib, at least one test fell below 80% of the untreated signal near a planned level.</p>
     <p>Of the 39 plans left, only 3 had support at both levels from another screen. For the other 36, one or both levels were missing elsewhere. Tofacitinib was the only new one with growth results covering both levels in two screens. In a separate lung cell study, only two of four gene changes went in the right direction.</p>
     <p>Use <strong>New pairs to test</strong> or <strong>Growth warnings on earlier plans</strong> below. The lab levels are for research only.</p>
+    <p><a href="#growth-model">See what a fourth study found at Sanger</a></p>
     <p><a href="{url}/blob/main/research/treatment/growth_panels/README.md">How we compared studies</a> · <a href="growth.csv" download>All medicines (CSV)</a> · <a href="new-tests.csv" download>New pairs (CSV)</a></p>
+  </details>
+  <details id="growth-model">
+    <summary>Can we spot a misleading growth test?</summary>
+    <div class="data-plan">
+      <div>
+        <p><strong>Look at growth across several drug levels.</strong> A simple model and ParticleGAN each found six warnings in ten checks. A single reading found two.</p>
+        <p>We checked all three searches together. We counted a warning if the first study found at least 80% of the normal signal and another lab found less than 80% at a similar level. This can make gene changes hard to interpret.</p>
+        <p>At Sanger only two of 26 medicines raised warnings in this range. Several methods found both. These numbers tell us which tests to repeat. They cannot tell us if a drug helps people.</p>
+      </div>
+      <img src="warnings.svg" width="540" height="454" alt="Warnings in ten checks at levels within blood estimates. For NCI and CTRP, one reading found two, the growth curve and ParticleGAN found six each, and other models combined found seven. At Sanger they found one, two, two and two.">
+    </div>
+    <p>In lung cells, an older experiment raised a concern about palbociclib and selumetinib. We’d recheck those levels first.</p>
+    <p>We filtered for estimated blood levels after scoring the original lists. The last row combines models without generated cell profiles. The chart shows the ParticleGAN run that finished without a restart.</p>
+    <details><summary>See the numbers</summary><div class="table-scroll">{figures.warnings().table()}</div></details>
+    <p><a href="{url}/blob/main/research/treatment/growth_transfer/README.md">Which tests could change?</a> · <a href="{url}/blob/main/research/treatment/growth_transfer/scores.csv">Source data</a> · <a href="warning-data.csv" download>All scores (CSV)</a></p>
   </details>
   <details id="blood-data">
     <summary>What did the new blood measurements tell us?</summary>

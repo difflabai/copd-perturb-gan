@@ -53,6 +53,8 @@ Switching to measured profiles left the first ten unchanged and replaced just on
 
 **Can we predict what’s missing?** We hid 2,063 lower readings for 303 medicines. In ten picks, ParticleGAN found two positive readings. A simpler method found three. A second lung cell study let us check four more medicines separately. None gave a reliable lead. [See the comparison](research/treatment/levels/README.md)
 
+**Can we catch a bad growth reading?** Across the three searches, ParticleGAN and a simpler model each caught six warnings in ten checks. Picking by one reading caught two. In another lab only two medicines raised warnings and both models caught them. [How we checked the models](research/treatment/growth_transfer/README.md)
+
 **Can other cells fill the gap?** We tried using other cells to estimate the missing gene readings. They missed the only two-level gene result among 148 medicines we could check. [Check the evidence](research/treatment/paired_cells/README.md)
 
 [How we combined the models](research/treatment/repurpose/README.md#what-particlegan-did)
@@ -741,13 +743,103 @@ Measured RNA opposition above 0.062040 at 24 hours in A549 at 10 µM. Full preci
 
 A hit means the other lab’s median signal was below 80% of control when the preferred PRISM run was at least 80%. A high count finds problems, not treatments. Each list names ten of 104 held medicines, one level each. These same cross-project results appear in all three reports. The reordered run is a diagnostic. [Source](research/treatment/growth_transfer/PLAN.md) · [Registered lists](research/rounds/2026-12-16-growth/picks.json)
 
-Awaiting outcomes.
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Fingerprint | 10 / 10 | 0 |
+| Assay networks | 10 / 10 | 0 |
+| CellGemma measured | 10 / 10 | 0 |
+| CellGemma generated | 10 / 10 | 0 |
+| All representations | 10 / 10 | 0 |
+| Uniform | 10 / 10 | 0 |
+| Stack without generated | 10 / 10 | 0 |
+| Initial | 10 / 10 | 0 |
+| Example mean | 10 / 10 | 0 |
+| Random search 300 | 10 / 10 | 0 |
+| Gaussian search 300 | 10 / 10 | 0 |
+| Random search | 10 / 10 | 0 |
+| Gaussian search | 10 / 10 | 0 |
+| Reordered diagnostic 300 | 10 / 10 | 0 |
+| Reordered diagnostic 750 | 10 / 10 | 0 |
+| Reordered diagnostic | 10 / 10 | 0 |
+| Initial repeat | 10 / 10 | 0 |
+| Example mean repeat | 10 / 10 | 0 |
+| Random search repeat 300 | 10 / 10 | 0 |
+| Gaussian search repeat 300 | 10 / 10 | 0 |
+| Gaussian search repeat | 10 / 10 | 0 |
+| ParticleGAN repeat 300 | 10 / 10 | 0 |
+| ParticleGAN repeat 750 | 10 / 10 | 0 |
+| ParticleGAN repeat | 10 / 10 | 0 |
+| Distribution | 9 / 10 | 0 |
+| Curve | 9 / 10 | 0 |
+| Trees | 9 / 10 | 0 |
+| ChemBERTa | 9 / 10 | 0 |
+| CellGemma drug | 9 / 10 | 0 |
+| Best component | 9 / 10 | 0 |
+| Stack | 9 / 10 | 0 |
+| Random search 750 | 9 / 10 | 0 |
+| Gaussian search 750 | 9 / 10 | 0 |
+| Random search repeat 750 | 9 / 10 | 0 |
+| Gaussian search repeat 750 | 9 / 10 | 0 |
+| Random search repeat | 9 / 10 | 0 |
+| Ridge | 8 / 10 | 0 |
+| Fraction low | 6 / 10 | 0 |
+| Concentration | 4 / 10 | 0 |
+| Concentration and source | 4 / 10 | 0 |
+| Median | 4 / 10 | 0 |
+| Highest level | 4 / 10 | 0 |
+| Lowest PRISM median | 4 / 10 | 0 |
+| Prevalence | 0 / 10 | 0 |
 
 ### Can we spot growth warnings in another lab? Sanger
 
 A hit means the other lab’s median signal was below 80% of control when the preferred PRISM run was at least 80%. A high count finds problems, not treatments. Each list names ten of 34 held medicines, one level each. These same cross-project results appear in all three reports. The reordered run is a diagnostic. [Source](research/treatment/growth_transfer/PLAN.md) · [Registered lists](research/rounds/2026-12-16-sanger/picks.json)
 
-Awaiting outcomes.
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| All representations | 10 / 10 | 0 |
+| ChemBERTa | 8 / 10 | 0 |
+| Uniform | 8 / 10 | 0 |
+| Initial | 8 / 10 | 0 |
+| Random search | 8 / 10 | 0 |
+| Reordered diagnostic 300 | 8 / 10 | 0 |
+| Example mean repeat | 8 / 10 | 0 |
+| Gaussian search repeat 300 | 8 / 10 | 0 |
+| ParticleGAN repeat | 8 / 10 | 0 |
+| Distribution | 7 / 10 | 0 |
+| Curve | 7 / 10 | 0 |
+| Ridge | 7 / 10 | 0 |
+| Assay networks | 7 / 10 | 0 |
+| CellGemma drug | 7 / 10 | 0 |
+| CellGemma measured | 7 / 10 | 0 |
+| CellGemma generated | 7 / 10 | 0 |
+| Example mean | 7 / 10 | 0 |
+| Random search 300 | 7 / 10 | 0 |
+| Gaussian search 750 | 7 / 10 | 0 |
+| Gaussian search | 7 / 10 | 0 |
+| Reordered diagnostic 750 | 7 / 10 | 0 |
+| Reordered diagnostic | 7 / 10 | 0 |
+| Random search repeat 300 | 7 / 10 | 0 |
+| Random search repeat 750 | 7 / 10 | 0 |
+| ParticleGAN repeat 300 | 7 / 10 | 0 |
+| Fingerprint | 6 / 10 | 0 |
+| Stack | 6 / 10 | 0 |
+| Gaussian search 300 | 6 / 10 | 0 |
+| Random search 750 | 6 / 10 | 0 |
+| Initial repeat | 6 / 10 | 0 |
+| Gaussian search repeat 750 | 6 / 10 | 0 |
+| Random search repeat | 6 / 10 | 0 |
+| Gaussian search repeat | 6 / 10 | 0 |
+| ParticleGAN repeat 750 | 6 / 10 | 0 |
+| Fraction low | 5 / 10 | 0 |
+| Stack without generated | 5 / 10 | 0 |
+| Concentration | 4 / 10 | 0 |
+| Concentration and source | 4 / 10 | 0 |
+| Highest level | 4 / 10 | 0 |
+| Median | 3 / 10 | 0 |
+| Trees | 3 / 10 | 0 |
+| Best component | 3 / 10 | 0 |
+| Lowest PRISM median | 3 / 10 | 0 |
+| Prevalence | 0 / 10 | 0 |
 
 <!-- end follow-ups -->
 
