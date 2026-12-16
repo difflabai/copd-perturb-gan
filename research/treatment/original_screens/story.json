@@ -1,0 +1,20 @@
+{
+  "lead": "Vorinostat gave a signal in airway cells. It’s a weak lead for COPD.",
+  "why": "The cells had an inherited defect. We don’t know if the drug helps airways damaged by smoking. Growth slowed in a separate cell test.",
+  "short": "We found another lab result for 260 of the 359 medicines missing data. We still need a test of mucus clearance after smoke exposure.",
+  "explain": "We looked for medicines that help a channel called CFTR move salt across airway cells. That could matter for clearing mucus. The test used cells with the F508del mutation found in cystic fibrosis.",
+  "chartTitle": "What level did vorinostat need?",
+  "alt": "The estimated free peak in blood was 0.35 µM. A repeat airway test gave a half-response at 0.93 µM. In another test both readings met the protein target at 3.13 µM. Rat cells reached a different target at 14.17 µM.",
+  "chartNote": "The blood estimate is about 0.35 µM. A repeat airway test reached half its fitted response at 0.93 µM. An older blood estimate was 0.92 µM. Neither tells us how much drug reached these cells. A separate growth test raised a warning near the airway result.",
+  "next": "Before pursuing this drug, we would need to see mucus move better in smoke-damaged human airways at an amount that leaves cells healthy.",
+  "model": "Of 163 ranked drugs in the airway test, six lacked the second reading needed to confirm an early signal. Both ParticleGAN lists of ten missed all six. Other rankings picked olanzapine or disulfiram. Neither drug repeated its signal.",
+  "title": "Did another airway test turn up a COPD treatment?",
+  "tip": {
+    "CHEMBL98": "Vorinostat had no second reading in the first airway test. It did respond in two follow-ups. The inherited defect and a growth warning limit what we can conclude.",
+    "CHEMBL1055": "The first airway follow-up showed a response. The second didn’t.",
+    "CHEMBL964": "An early airway signal failed in both follow-ups.",
+    "CHEMBL715": "Both follow-ups missed the early signal.",
+    "CHEMBL532": "The airway signal has a single reading and no matched follow-up.",
+    "CHEMBL178": "A salt gave a signal in both follow-ups. The airway result required much more drug than the earlier blood estimates."
+  }
+}
