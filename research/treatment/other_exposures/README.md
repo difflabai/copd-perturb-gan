@@ -1,6 +1,10 @@
 # Did going beyond the product lists help with COPD?
 
-**BIIB021 is the one to recheck in the data.** Its two readings agreed with our ParticleGAN profile and with the smoking comparisons. Each level had only one gene measurement. We cannot tell if enough free drug reaches damaged airways or whether it would help clear mucus.
+**We’d set BIIB021 aside.** At the two levels that first looked promising, only one of six plates met the gene target. At higher levels the gene change repeated, but cell growth fell and the smoking comparison disagreed. [Check the separate plates](../wider_plates/README.md)
+
+## What the original combined readings showed
+
+The earlier analysis had one combined result at each level. We found the separate plates behind those results.
 
 We screened 4,034 additional compounds outside the two product lists. **4** could pass both checks at some assumed blood level. None had consistent repeats at both levels. Some may be sold elsewhere or under another name. Our screen cannot establish availability.
 

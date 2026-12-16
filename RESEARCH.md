@@ -81,7 +81,7 @@ Using measured cell profiles in place of the generated ones left the repeat coun
 
 ### What did we find beyond the product lists?
 
-BIIB021 still needs a repeat and a reliable estimate of how much free drug reaches the airway. [Review all 4 compounds](research/treatment/other_exposures/README.md)
+**We’d set BIIB021 aside.** At the two levels that first looked promising, only one of six plates met the gene target. At higher levels the gene change repeated, but cell growth fell and the smoking comparison disagreed. Of 72 compounds we could check at two levels within the blood estimate, none met the gene target twice. Six of the 72 had too little data before. [See the repeat measurements](research/treatment/wider_plates/README.md)
 
 ## Earlier results
 
@@ -1006,6 +1006,46 @@ A hit means the other lab’s median signal was below 80% of control when the pr
 | Best component | 3 / 10 | 0 |
 | Lowest PRISM median | 3 / 10 | 0 |
 | Prevalence | 0 / 10 | 0 |
+
+### COPD · beyond two product directories
+
+First and remaining plates both exceed the gene cutoff at 10 µM after 24 hours in A549. Missing or held repeats remain unknown. Retrospective. Ten picks per method among 305 previously ranked compounds with a catalog approval history but no product match in the two databases. This does not test current supply or clinical benefit. [Source](research/treatment/wider_plates/PLAN.md) · [Registered lists](research/rounds/2026-12-16-wider/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Fingerprint | 0 / 10 | 1 |
+| Three neighbors | 0 / 10 | 0 |
+| ChemBERTa | 0 / 10 | 1 |
+| Assay networks | 0 / 10 | 0 |
+| CellGemma drug | 0 / 10 | 1 |
+| CellGemma measured | 0 / 10 | 0 |
+| CellGemma generated | 0 / 10 | 0 |
+| Linked measured | 0 / 10 | 0 |
+| Linked generated | 0 / 10 | 0 |
+| PC3 | 0 / 10 | 0 |
+| MCF7 | 0 / 10 | 0 |
+| PC3 transfer | 0 / 10 | 0 |
+| MCF7 transfer | 0 / 10 | 0 |
+| Joint transfer | 0 / 10 | 0 |
+| Full measured | 0 / 10 | 0 |
+| Full generated | 0 / 10 | 0 |
+| Other cells | 0 / 10 | 0 |
+| Regression | 0 / 10 | 0 |
+| Regression without ParticleGAN | 0 / 10 | 0 |
+| Example mean | 0 / 10 | 0 |
+| Gaussian search | 0 / 10 | 0 |
+| Random search | 0 / 10 | 0 |
+| ParticleGAN 300 | 0 / 10 | 0 |
+| ParticleGAN 750 | 0 / 10 | 0 |
+| ParticleGAN | 0 / 10 | 0 |
+| Example mean repeat | 0 / 10 | 0 |
+| Gaussian search repeat | 0 / 10 | 0 |
+| Random search repeat | 0 / 10 | 0 |
+| ParticleGAN 300 repeat | 0 / 10 | 0 |
+| ParticleGAN 750 repeat | 0 / 10 | 0 |
+| ParticleGAN repeat | 0 / 10 | 0 |
+| Measured substitute | 0 / 10 | 0 |
+| Measured substitute repeat | 0 / 10 | 0 |
 
 <!-- end follow-ups -->
 
