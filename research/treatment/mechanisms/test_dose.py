@@ -132,6 +132,41 @@ class TestWells(TestCase):
         self.assertEqual(points.median_signal.notna().sum(), 2)
         self.assertEqual(set(points.anchor[points.median_signal.notna()]), {1.0})
 
+    def test_solvent_identifiers_and_concentrations(self):
+        x = self.experiment()
+        x.loc[1:6, "DRUG_ID"] = 4000
+        row = gdsc.summarize_plate(x, [153])[0]
+        self.assertEqual(row["n_control"], 6)
+        self.assertEqual(row["n_blank"], 3)
+        self.assertAlmostEqual(row["relative"], 0.5)
+        for position, field, value, reason in (
+            (1, "DRUG_ID", 153, "few controls"),
+            (1, "CONC", 0.2, "few controls"),
+            (8, "DRUG_ID", 4000, "few blanks"),
+            (8, "CONC", 1, "few blanks"),
+        ):
+            with self.subTest(position=position, field=field):
+                y = x.copy()
+                y.loc[position, field] = value
+                self.assertEqual(gdsc.summarize_plate(y, [153])[0]["missing"], reason)
+        x.loc[1:6, "TAG"] = "NC-0"
+        self.assertEqual(gdsc.summarize_plate(x, [153])[2]["missing"], "few controls")
+
+    def test_public_control_counts(self):
+        from pathlib import Path
+
+        root = Path(__file__).resolve().parent / "dose"
+        raw = pd.read_csv(root / "sanger_plates.csv")
+        solvent = raw[raw.control.eq("NC-1") & raw["subtract"]]
+        self.assertEqual(solvent[solvent.series.eq(1)].relative.count(), 0)
+        second = solvent[solvent.series.eq(2)]
+        self.assertEqual(second.relative.count(), 721)
+        self.assertEqual(second.BARCODE.nunique(), 44)
+        self.assertEqual(second.n_control.min(), 110)
+        targets = pd.read_csv(root / "sanger_one.csv").dropna(subset=["median_signal"])
+        self.assertCountEqual(targets.name, ["linsitinib", "luminespib"])
+        self.assertFalse(targets.match.eq("full").any())
+
     def test_missing(self):
         x = self.experiment()
         self.assertEqual(

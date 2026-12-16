@@ -29,7 +29,20 @@ Positive means higher RNA opposition tended to accompany less growth. Only 44 of
 
 ## Sanger raw wells
 
-The [separate plan](GDSC_PLAN.md) required six solvent controls. None of the included plates supplied NC-1, so the [primary comparison is missing](dose/sanger_one.csv). The planned sensitivity with untreated NC-0 wells and medium blanks gave the following [observations](dose/sanger_points.csv). All counts refer to technical plates. The two studies have different assays and durations.
+**Correction, 16 December 2026.** We incorrectly reported missing solvent controls. The [file guide](https://cog.sanger.ac.uk/cancerrxgene/GDSC_release8.5/GDSC_Raw_Data_Description.pdf) shows a valid NC-1 control with ID 4000. Our reader required an empty ID. The corrected reader recovered 10,098 solvent-control records in the two cell lines. That restored 721 plate measurements from 44 plates, covering 79 drug, cell and concentration combinations. GDSC1 still had no solvent controls in these lines. [Correction details](GDSC_AMENDMENT.md) · [Original plan](GDSC_PLAN.md)
+
+**No exact match filled the primary gap near 1 µM.** Of the two restored A549 comparisons in the [primary table](dose/sanger_one.csv), linsitinib lacked stereochemical detail and the deposited luminespib key differed. Vistusertib had a reading in the wrong cell line. The corrected comparisons with [solvent controls](dose/sanger_points.csv) are shown separately from untreated controls. Technical plates do not add donors.
+
+| A549 parent | GDSC2 level in µM | Relative to solvent | Plates | Identity |
+|---|---:|---:|---:|---|
+| Linsitinib | 1.0002 | 84.5% | 40 | Stereochemistry unknown |
+| Luminespib | 1 | 15.7% | 17 | Different deposited key |
+| AZD8055 | 0.6325 | 16.8% | 2 | Full, below the primary window |
+| TW-37 | 0.5001 | 29.5% | 3 | Full, below the primary window |
+
+### Sensitivity check with untreated cells
+
+Every untreated-control result and every GDSC1 result stayed the same after the correction. The following readings are relative to NC-0 cells after subtracting the medium blank. The studies had different assays and durations.
 
 | A549 parent | Study | µM | Relative signal | Plates | Identity |
 |---|---|---:|---:|---:|---|
