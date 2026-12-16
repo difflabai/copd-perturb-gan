@@ -1,0 +1,75 @@
+key,name,gap,lists,first,repeat,differences,ref_count,other_count,equal_cost_order,fixed_high,growth_covered,smallest,high_uM,low_uM,growth,in_methods
+CHEMBL1017,telmisartan,lower,3,1,0,33,30,3,1,,0,0,,,,ParticleGAN 750|ParticleGAN|Measured substitute
+CHEMBL1064,simvastatin,lower,10,0,1,33,23,10,2,,0,0,,,,PC3|Joint transfer|Other cells|Regression|Regression without ParticleGAN|Random search|Example mean repeat|ParticleGAN 750 repeat|ParticleGAN repeat|Measured substitute repeat
+CHEMBL1123,dicyclomine,blood,3,1,0,33,30,3,3,,0,0,,,,ParticleGAN 750|ParticleGAN|Measured substitute
+CHEMBL1200666,calcipotriene,lower,6,0,1,33,27,6,4,,0,0,,,,ChemBERTa|PC3|Other cells|Random search|Example mean repeat|ParticleGAN repeat
+CHEMBL1237021,lurasidone,lower,4,1,0,33,29,4,5,,0,0,,,,Assay networks|ParticleGAN 750|ParticleGAN|Measured substitute
+CHEMBL1276308,mifepristone,lower,3,1,0,33,30,3,6,,0,0,,,,ParticleGAN 750|ParticleGAN|Measured substitute
+CHEMBL1289494,tivozanib,lower,2,1,0,33,31,2,7,,0,0,,,,ParticleGAN|Measured substitute
+CHEMBL1401,nitazoxanide,lower,15,0,1,33,18,15,8,,0,0,,,,MCF7|Joint transfer|Full generated|Other cells|Regression|Regression without ParticleGAN|Gaussian search|Random search|ParticleGAN 300|Example mean repeat|Gaussian search repeat|Random search repeat|ParticleGAN 750 repeat|ParticleGAN repeat|Measured substitute repeat
+CHEMBL1413,ciclopirox,uncertain,12,0,1,33,21,12,9,,0,0,,,,MCF7 transfer|Joint transfer|Full measured|Full generated|Regression|Regression without ParticleGAN|Example mean|ParticleGAN 300|Example mean repeat|ParticleGAN 750 repeat|ParticleGAN repeat|Measured substitute repeat
+CHEMBL1487,atorvastatin,lower,9,0,1,33,24,9,10,,0,0,,,,Full measured|Regression|Regression without ParticleGAN|Example mean|Gaussian search|Example mean repeat|ParticleGAN 750 repeat|ParticleGAN repeat|Measured substitute repeat
+CHEMBL2105717,cabozantinib,lower,8,0,1,33,25,8,11,,0,0,,,,Regression|Regression without ParticleGAN|Example mean|ParticleGAN 300|Example mean repeat|ParticleGAN 750 repeat|ParticleGAN repeat|Measured substitute repeat
+CHEMBL507361,mirdametinib,lower,11,1,0,33,22,11,12,,0,0,,,,Fingerprint|Three neighbors|CellGemma measured|CellGemma generated|Linked measured|Linked generated|Full measured|Full generated|ParticleGAN 750|ParticleGAN|Measured substitute
+CHEMBL726,fluphenazine,lower,7,0,1,33,26,7,13,,0,0,,,,Full measured|Full generated|Random search|Example mean repeat|ParticleGAN 750 repeat|ParticleGAN repeat|Measured substitute repeat
+CHEMBL744,riluzole,lower,3,1,0,33,30,3,14,,1,1,0.00244140625,0.0006103515625,PRISM,ParticleGAN 750|ParticleGAN|Measured substitute
+CHEMBL83,tamoxifen,lower,15,0,1,33,18,15,15,,0,0,,,,MCF7|MCF7 transfer|Joint transfer|Other cells|Regression|Regression without ParticleGAN|Example mean|Gaussian search|Random search|ParticleGAN 300|Example mean repeat|Random search repeat|ParticleGAN 750 repeat|ParticleGAN repeat|Measured substitute repeat
+CHEMBL86304,moclobemide,lower,3,1,0,33,30,3,16,,0,0,,,,ParticleGAN 750|ParticleGAN|Measured substitute
+CHEMBL1172,desloratadine,lower,11,0,0,22,0,22,17,,0,0,,,,MCF7|MCF7 transfer|Joint transfer|Other cells|Regression|Regression without ParticleGAN|Gaussian search|Random search|ParticleGAN 300|Gaussian search repeat|Random search repeat
+CHEMBL2146883,cobimetinib,lower,8,0,0,16,0,16,18,,0,0,,,,Fingerprint|Three neighbors|ChemBERTa|Linked measured|Linked generated|Full measured|Full generated|ParticleGAN 300 repeat
+CHEMBL81,raloxifene,lower,8,0,0,16,0,16,19,,0,0,,,,MCF7|MCF7 transfer|Joint transfer|Full measured|Full generated|ParticleGAN 300|Gaussian search repeat|ParticleGAN 300 repeat
+CHEMBL2103875,trametinib,lower,7,0,0,14,0,14,20,,0,0,,,,Fingerprint|Three neighbors|CellGemma measured|CellGemma generated|Linked measured|Linked generated|ParticleGAN 300 repeat
+CHEMBL576982,quizartinib,lower,6,0,0,12,0,12,21,,0,0,,,,Fingerprint|CellGemma drug|CellGemma measured|CellGemma generated|Linked measured|Linked generated
+CHEMBL611,terazosin,lower,6,0,0,12,0,12,22,,0,0,,,,Fingerprint|CellGemma drug|CellGemma measured|CellGemma generated|Linked measured|Linked generated
+CHEMBL846,calcitriol,lower,5,0,0,10,0,10,23,,0,0,,,,PC3|PC3 transfer|Other cells|Example mean|Random search
+CHEMBL1200845,halcinonide,blood,4,0,0,8,0,8,24,,0,0,,,,CellGemma measured|CellGemma generated|Linked measured|Linked generated
+CHEMBL2111101,pimavanserin,lower,4,0,0,8,0,8,25,,0,0,,,,Three neighbors|PC3|Other cells|Example mean
+CHEMBL422,trifluoperazine,lower,4,0,0,8,0,8,26,,0,0,,,,CellGemma generated|PC3|Full measured|Full generated
+CHEMBL490,paroxetine,single,4,0,0,8,0,8,27,fixed miss,0,0,,,,MCF7 transfer|Gaussian search|Gaussian search repeat|Random search repeat
+CHEMBL2,prazosin,lower,3,0,0,6,0,6,28,,0,0,,,,Fingerprint|CellGemma drug|CellGemma measured
+CHEMBL480,lansoprazole,lower,3,0,0,6,0,6,29,,0,0,,,,MCF7 transfer|ParticleGAN 300|Gaussian search repeat
+CHEMBL709,alfuzosin,lower,3,0,0,6,0,6,30,,0,0,,,,CellGemma drug|Linked measured|Linked generated
+CHEMBL723,carvedilol,lower,3,0,0,6,0,6,31,,0,0,,,,MCF7|Gaussian search|Random search repeat
+CHEMBL809,sertraline,lower,3,0,0,6,0,6,32,,0,0,,,,Gaussian search|Random search|Random search repeat
+CHEMBL1111,ambrisentan,single,2,0,0,4,0,4,33,fixed miss,0,0,,,,CellGemma measured|CellGemma generated
+CHEMBL1501,fluocinonide,blood,2,0,0,4,0,4,34,,0,0,,,,ChemBERTa|Assay networks
+CHEMBL3137309,venetoclax,lower,2,0,0,4,0,4,35,,0,0,,,,MCF7|Example mean
+CHEMBL3353410,osimertinib,lower,2,0,0,4,0,4,36,,0,0,,,,Joint transfer|Gaussian search repeat
+CHEMBL413,sirolimus,lower,2,0,0,4,0,4,37,,1,1,1e-05,1e-06,legacy,ChemBERTa|PC3 transfer
+CHEMBL503,lovastatin,lower,2,0,0,4,0,4,38,,0,0,,,,PC3|PC3 transfer
+CHEMBL515,chlorambucil,single,2,0,0,4,0,4,39,fixed miss,0,0,,,,MCF7|ParticleGAN 750
+CHEMBL707,doxazosin,lower,2,0,0,4,0,4,40,,0,0,,,,Fingerprint|Three neighbors
+CHEMBL849,triclosan,blood,2,0,0,4,0,4,41,,0,0,,,,Regression|Regression without ParticleGAN
+CHEMBL92,docetaxel anhydrous,lower,2,0,0,4,0,4,42,,0,0,,,,CellGemma measured|CellGemma generated
+CHEMBL1014,candesartan cilexetil,lower,1,0,0,2,0,2,43,,0,0,,,,ChemBERTa
+CHEMBL1023,bexarotene,lower,1,0,0,2,0,2,44,,0,0,,,,Example mean
+CHEMBL104,clotrimazole,lower,1,0,0,2,0,2,45,,1,0,0.00244140625,0.0006103515625,PRISM,PC3 transfer
+CHEMBL1140,niacinamide,blood,1,0,0,2,0,2,46,,0,0,,,,Random search repeat
+CHEMBL1161,mometasone furoate,lower,1,0,0,2,0,2,47,,0,0,,,,CellGemma drug
+CHEMBL1200622,paricalcitol,lower,1,0,0,2,0,2,48,,0,0,,,,ChemBERTa
+CHEMBL1201191,levocetirizine,lower,1,0,0,2,0,2,49,,0,0,,,,Assay networks
+CHEMBL1289926,axitinib,lower,1,0,0,2,0,2,50,,0,0,,,,ParticleGAN 300 repeat
+CHEMBL1336,sorafenib,lower,1,0,0,2,0,2,51,,0,0,,,,ParticleGAN 300 repeat
+CHEMBL1370,budesonide,lower,1,0,0,2,0,2,52,,0,0,,,,Assay networks
+CHEMBL1480,felodipine,lower,1,0,0,2,0,2,53,,0,0,,,,Assay networks
+CHEMBL1614701,selumetinib,lower,1,0,0,2,0,2,54,,1,1,0.00244140625,0.0006103515625,PRISM,Three neighbors
+CHEMBL1738,dexrazoxane,blood,1,0,0,2,0,2,55,,0,0,,,,PC3 transfer
+CHEMBL175247,orlistat,lower,1,0,0,2,0,2,56,,0,0,,,,Random search repeat
+CHEMBL1908360,everolimus,lower,1,0,0,2,0,2,57,,0,0,,,,ChemBERTa
+CHEMBL19224,papaverine,single,1,0,0,2,0,2,58,fixed miss,0,0,,,,PC3 transfer
+CHEMBL1963681,avanafil,lower,1,0,0,2,0,2,59,,0,0,,,,Three neighbors
+CHEMBL198362,rivaroxaban,lower,1,0,0,2,0,2,60,,0,0,,,,ChemBERTa
+CHEMBL2010601,ivacaftor,single,1,0,0,2,0,2,61,fixed miss,0,0,,,,PC3
+CHEMBL2028663,dabrafenib,single,1,0,0,2,0,2,62,fixed miss,0,0,,,,Three neighbors
+CHEMBL240597,chenodiol,lower,1,0,0,2,0,2,63,,0,0,,,,MCF7 transfer
+CHEMBL314854,fingolimod,blood,1,0,0,2,0,2,64,,0,0,,,,PC3 transfer
+CHEMBL376359,alogliptin,single,1,0,0,2,0,2,65,fixed miss,0,0,,,,CellGemma drug
+CHEMBL406393,deoxycholic acid,single,1,0,0,2,0,2,66,fixed miss,0,0,,,,Assay networks
+CHEMBL633,amiodarone,lower,1,0,0,2,0,2,67,,0,0,,,,Random search
+CHEMBL638,voriconazole,lower,1,0,0,2,0,2,68,,0,0,,,,Three neighbors
+CHEMBL64391,itraconazole,lower,1,0,0,2,0,2,69,,0,0,,,,PC3 transfer
+CHEMBL71,chlorpromazine,single,1,0,0,2,0,2,70,fixed miss,0,0,,,,Random search repeat
+CHEMBL855,triprolidine,lower,1,0,0,2,0,2,71,,0,0,,,,CellGemma drug
+CHEMBL93,zileuton,lower,1,0,0,2,0,2,72,,0,0,,,,Fingerprint
+CHEMBL932,dipyridamole,lower,1,0,0,2,0,2,73,,0,0,,,,CellGemma drug
+CHEMBL960,leflunomide,blood,1,0,0,2,0,2,74,,0,0,,,,Fingerprint

@@ -1,0 +1,34 @@
+method,pass,fail,unknown,missing,first_minus_low,first_minus_high,repeat_minus_low,repeat_minus_high
+Fingerprint,0,10,0,,0,0,1,1
+Three neighbors,0,10,0,,0,0,1,1
+ChemBERTa,0,8,2,fluocinonide|paricalcitol,-2,0,-1,1
+Assay networks,0,7,3,alpelisib|fluocinonide|maribavir,-3,0,-2,1
+CellGemma drug,0,9,1,alpelisib,-1,0,0,1
+CellGemma measured,0,8,2,alpelisib|docetaxel anhydrous,-2,0,-1,1
+CellGemma generated,0,8,2,alpelisib|docetaxel anhydrous,-2,0,-1,1
+Linked measured,0,9,1,alpelisib,-1,0,0,1
+Linked generated,0,9,1,alpelisib,-1,0,0,1
+PC3,1,9,0,,-1,-1,0,0
+MCF7,1,9,0,,-1,-1,0,0
+PC3 transfer,0,9,1,fingolimod,-1,0,0,1
+MCF7 transfer,1,9,0,,-1,-1,0,0
+Joint transfer,1,9,0,,-1,-1,0,0
+Full measured,1,8,1,alpelisib,-2,-1,-1,0
+Full generated,1,8,1,alpelisib,-2,-1,-1,0
+Other cells,1,9,0,,-1,-1,0,0
+Regression,1,9,0,,-1,-1,0,0
+Regression without ParticleGAN,1,9,0,,-1,-1,0,0
+Example mean,1,9,0,,-1,-1,0,0
+Gaussian search,1,9,0,,-1,-1,0,0
+Random search,1,9,0,,-1,-1,0,0
+ParticleGAN 300,1,9,0,,-1,-1,0,0
+ParticleGAN 750,0,10,0,,0,0,1,1
+ParticleGAN,0,10,0,,0,0,1,1
+Example mean repeat,1,9,0,,-1,-1,0,0
+Gaussian search repeat,1,9,0,,-1,-1,0,0
+Random search repeat,1,9,0,,-1,-1,0,0
+ParticleGAN 300 repeat,0,9,1,alpelisib,-1,0,0,1
+ParticleGAN 750 repeat,1,9,0,,-1,-1,0,0
+ParticleGAN repeat,1,9,0,,-1,-1,0,0
+Measured substitute,0,10,0,,0,0,1,1
+Measured substitute repeat,1,9,0,,-1,-1,0,0

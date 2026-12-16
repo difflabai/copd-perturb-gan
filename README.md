@@ -31,11 +31,15 @@ In the first search, all 99 medicines we could assess fell short on gene activit
 <details>
 <summary>Did ParticleGAN improve the search?</summary>
 
-**No.** We asked each method to pick ten drugs. ParticleGAN picked **one** with the gene change we wanted in an early test. A simpler method based on chemical similarity picked **four**.
+**We found no consistent advantage for ParticleGAN.** Its first ten picks had no repeat gene changes. Its second ten had one, crizotinib. Cell growth was also low.
 
-This comparison counted gene changes at a single level. ParticleGAN found one early gene change again on the second try. The two lists had no medicines in common. Choosing by chemical similarity found three of the four drugs that changed gene activity at both fixed levels.
+Only four of 428 medicines showed a repeat gene change in this test. All four had growth warnings. At two levels within the blood estimates, none of 85 medicines repeated the change at both.
 
-![Early gene changes in ten picks. Chemical neighbors found four, the two CellGemma profiles two each, average weights one and each ParticleGAN run one.](docs/methods.svg)
+We gave 33 methods the same 428 medicines. For each of their ten picks, we compared the first lab plate with the remaining plates together. Crizotinib also missed the check that accounts for smoking history.
+
+![Among ten picks each, ParticleGAN found zero repeat signals and then one. A model using two other cell types found one. Both found crizotinib, which had a growth warning.](docs/methods.svg)
+
+[Check all 33 methods](research/treatment/shared_tests/README.md) · [Earlier single-reading chart](research/treatment/shared_tests/original.svg)
 
 **Can we predict what’s missing?** We hid 2,063 lower readings for 303 medicines. In ten picks, ParticleGAN found two positive readings. A simpler method found three. A second lung cell study let us check four more medicines separately. None gave a reliable lead. [See the comparison](research/treatment/levels/README.md)
 
