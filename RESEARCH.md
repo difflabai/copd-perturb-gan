@@ -10,7 +10,7 @@ We could assess **170 of 529 medicines**. All 170 fell short. We still need more
 
 **240 of 359 incomplete comparisons need a new drug level.** For 31 more, we found two levels but need repeat tests. Every reading at those levels fell short. [Count the missing tests](#repeat-cost) · [What if the blood estimate changes?](#missing-tests)
 
-**We can plan better tests for 8 medicines.** Two labs measured cell health near both levels. Riluzole is one of the eight. We still need both gene readings for each medicine. [See the 8 medicines](#paired-checks)
+**Five of eight two-lab plans still fit the blood evidence.** Riluzole is one of the five. It still needs both gene readings. For fenofibrate, the blood study could only detect what the body turns it into. [Which tests still fit?](#blood-fit)
 
 1. **Gene activity.** Did the drug move gene activity away from the pattern we saw in damaged airways? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
