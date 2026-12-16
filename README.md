@@ -8,6 +8,8 @@
 
 **For 52 medicines, one more reading would finish a comparison we already know would fall short.** We found 27 medicines where a fresh pair of gene readings could use growth data we already have. [Which measurements could help?](research/treatment/missing_levels/README.md)
 
+**We could compare lung function for three pairs of medicines.** We found no clear reason to favor one. Most people in the survey didn’t have a test confirming persistent obstruction. [See the comparisons](https://difflabai.github.io/copd-perturb-gan/exams.html) · [Methods and limits](research/treatment/survey_exams/README.md)
+
 ## What’s worth testing next in the lab?
 
 Four drugs looked interesting in a separate test, but all four sharply slowed cell growth. Three block the same two proteins, MEK1 and MEK2. Could blocking them help airway cells clear mucus without harming them?

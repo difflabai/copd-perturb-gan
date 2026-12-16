@@ -95,6 +95,8 @@ Using measured cell profiles in place of the generated ones left the repeat coun
 
 ## Earlier results
 
+**We could compare lung function for three pairs of medicines.** We found no clear reason to favor one. Most people in the survey didn’t have a test confirming persistent obstruction. [See the comparisons](https://difflabai.github.io/copd-perturb-gan/exams.html) · [Methods and limits](research/treatment/survey_exams/README.md)
+
 These earlier analyses used different outcomes and candidate sets. Their results did not determine the order of medicines in the current search.
 
 ### In people

@@ -1,0 +1,61 @@
+group,first,second,primary,check,first_n,second_n,first_clusters,second_clusters,df,first_effective,second_effective,before,after,least_balanced,decision,unadjusted,first_mean,second_mean,difference,low,high,se,p,second_measure
+statin,atorvastatin,simvastatin,1,all,159,257,67,74,45,77.328612,115.02761,0.55611102,0.011290802,quit_years,comparable,131.51718,2761.1489,2757.681,3.4679043,-90.911403,97.847211,46.859217,0.94133291,-0.049240704
+statin,atorvastatin,simvastatin,1,year,151,241,65,73,45,74.369206,110.90545,0.58036958,0.012623769,quit_years,comparable,111.75948,2744.0907,2775.9301,-31.83944,-127.70964,64.030764,47.599445,0.50697422,-0.4407955
+statin,atorvastatin,simvastatin,1,earlier,125,166,47,47,29,64.885875,76.359171,0.55666814,0.02203156,height,comparable,39.87801,2633.0958,2744.6565,-111.5607,-190.04087,-33.080534,38.372301,0.0069203405,-2.6498676
+statin,atorvastatin,simvastatin,1,later,34,91,20,27,16,19.817714,38.475749,0.66574128,0.27827083,MCQ160G_unknown,groups differ,,,,,,,,,
+statin,pravastatin,simvastatin,0,all,56,257,35,74,37,31.227532,84.641225,0.47929094,0.039927264,uses_ppi,comparable,-150.06295,2581.4069,2712.2821,-130.8752,-272.52854,10.778152,69.911102,0.069124116,-2.6349164
+statin,pravastatin,simvastatin,0,year,49,241,29,73,37,26.795576,78.516541,0.54248876,0.0453785,other_medicines,little overlap,,,,,,,,,
+statin,pravastatin,simvastatin,0,earlier,34,166,22,47,22,19.786993,55.284114,0.58984728,0.13116897,MCQ160F,comparable,190.06916,2809.0314,2724.7362,84.295111,-91.437082,260.0273,84.736234,0.33065281,-0.71471492
+statin,pravastatin,simvastatin,0,later,22,91,13,27,15,15.665078,33.66023,0.69207108,0.36633165,uses_h2,groups differ,,,,,,,,,
+statin,lovastatin,simvastatin,0,all,66,257,44,74,38,29.795656,83.686758,0.67981559,0.033587815,smoking_2.0,little overlap,,,,,,,,,
+statin,lovastatin,simvastatin,0,year,63,241,43,73,38,28.370774,72.688297,0.7017118,0.034886018,smoking_2.0,little overlap,,,,,,,,,
+statin,lovastatin,simvastatin,0,earlier,44,166,31,47,21,24.438399,42.716595,0.46638049,0.043511153,quit_years_missing,comparable,73.660008,2788.1774,2791.1702,-2.992753,-166.48035,160.49485,78.614403,0.96999244,-0.63600522
+statin,lovastatin,simvastatin,0,later,22,91,13,27,17,8.2962892,30.087299,1.2006733,0.32504554,uses_glitazone,little overlap,,,,,,,,,
+statin,rosuvastatin,simvastatin,0,all,54,257,42,74,37,32.490256,76.907865,0.60909154,0.046242069,other_medicines,comparable,-60.583641,2458.3418,2646.2517,-187.90992,-307.31508,-68.504763,58.930807,0.0029068632,-0.19572684
+statin,rosuvastatin,simvastatin,0,year,49,241,40,73,37,30.152709,80.509944,0.57913702,0.065530259,log_days,comparable,-123.24313,2356.4377,2662.3771,-305.93939,-440.01302,-171.86576,66.170234,4.4848299e-05,-1.4458077
+statin,rosuvastatin,simvastatin,0,earlier,33,166,25,47,21,23.000179,38.81638,0.5817275,0.092383427,MCQ160K,comparable,166.6466,2544.3405,2773.6247,-229.28416,-369.54138,-89.026936,67.443877,0.0027004092,-2.0354367
+statin,rosuvastatin,simvastatin,0,later,21,91,17,27,16,13.919695,36.331116,0.65589184,0.20703287,uses_h2,groups differ,,,,,,,,,
+beta,carvedilol,atenolol,0,all,48,123,33,59,30,22.879458,39.373411,1.1303156,0.21566241,log_days,little overlap,,,,,,,,,
+beta,carvedilol,atenolol,0,year,46,117,32,57,30,22.142371,32.692528,1.141773,0.23513117,log_days,little overlap,,,,,,,,,
+beta,carvedilol,atenolol,0,earlier,33,96,22,45,24,14.22181,31.159171,0.99662558,0.28320333,uses_benzodiazepine,groups differ,,,,,,,,,
+beta,carvedilol,atenolol,0,later,15,27,,,,,,,,,few exams,,,,,,,,,
+arb,losartan,valsartan,0,all,56,64,42,40,20,25.783031,30.325647,0.67830056,0.12805998,DIQ010,little overlap,,,,,,,,,
+arb,losartan,valsartan,0,year,53,61,40,40,20,22.727744,26.205528,0.59663531,0.13951003,income_missing,little overlap,,,,,,,,,
+arb,losartan,valsartan,0,earlier,37,51,28,30,14,20.966324,22.026623,0.70233776,0.25950019,DIQ010,groups differ,,,,,,,,,
+arb,losartan,valsartan,0,later,19,13,,,,,,,,,few exams,,,,,,,,,
+sulfonylurea,glyburide,glipizide,0,all,47,91,37,56,27,27.323914,33.328596,0.5092994,0.082637679,female,little overlap,,,,,,,,,
+sulfonylurea,glyburide,glipizide,0,year,45,84,35,53,25,24.848434,31.408587,0.55080787,0.10411968,MCQ160B,little overlap,,,,,,,,,
+sulfonylurea,glyburide,glipizide,0,earlier,35,67,26,40,17,19.830353,25.811509,0.63955693,0.17172704,start,groups differ,,,,,,,,,
+sulfonylurea,glyburide,glipizide,0,later,12,24,,,,,,,,,few exams,,,,,,,,,
+ppi,pantoprazole,omeprazole,0,all,38,183,,,,,,,,,few exams,,,,,,,,,
+ppi,pantoprazole,omeprazole,0,year,34,172,,,,,,,,,few exams,,,,,,,,,
+ppi,pantoprazole,omeprazole,0,earlier,28,134,20,44,21,15.451737,37.813429,0.82010207,0.14617043,uses_benzodiazepine,comparable,17.843565,2638.8717,2731.9947,-93.123002,-165.88236,-20.363641,34.986957,0.01459718,-1.4106435
+ppi,pantoprazole,omeprazole,0,later,10,49,,,,,,,,,few exams,,,,,,,,,
+ppi,lansoprazole,omeprazole,0,all,47,183,33,64,33,28.105054,65.322739,0.40665832,0.040127719,other_medicines,little overlap,,,,,,,,,
+ppi,lansoprazole,omeprazole,0,year,47,172,33,62,31,28.626616,62.170097,0.40708273,0.052916901,uses_h2,little overlap,,,,,,,,,
+ppi,lansoprazole,omeprazole,0,earlier,35,134,23,44,22,20.149745,50.561235,0.45626106,0.063229237,uses_snri,comparable,145.30906,2981.3437,2824.2654,157.07828,54.293644,259.86292,49.561683,0.0044411296,2.0082476
+ppi,lansoprazole,omeprazole,0,later,12,49,,,,,,,,,few exams,,,,,,,,,
+ssri,citalopram,sertraline,0,all,52,72,35,43,21,31.233849,29.529692,1.0065204,0.10567062,uses_fibrate,little overlap,,,,,,,,,
+ssri,citalopram,sertraline,0,year,48,69,33,42,20,29.48107,30.970089,0.98073252,0.12049042,uses_fibrate,little overlap,,,,,,,,,
+ssri,citalopram,sertraline,0,earlier,27,54,20,31,13,17.072799,27.149939,0.77935633,0.247098,age_squared,groups differ,,,,,,,,,
+ssri,citalopram,sertraline,0,later,25,18,,,,,,,,,few exams,,,,,,,,,
+ssri,paroxetine,sertraline,0,all,37,72,,,,,,,,,few exams,,,,,,,,,
+ssri,paroxetine,sertraline,0,year,34,69,,,,,,,,,few exams,,,,,,,,,
+ssri,paroxetine,sertraline,0,earlier,25,54,21,31,12,15.819332,25.778393,0.84419192,0.24186877,borderline,groups differ,,,,,,,,,
+ssri,paroxetine,sertraline,0,later,12,18,,,,,,,,,few exams,,,,,,,,,
+ssri,fluoxetine,sertraline,0,all,46,72,35,43,21,22.683455,27.904359,0.6827287,0.11236635,MCQ010,little overlap,,,,,,,,,
+ssri,fluoxetine,sertraline,0,year,45,69,34,42,21,22.02059,27.608746,0.70372635,0.12738663,age_squared,little overlap,,,,,,,,,
+ssri,fluoxetine,sertraline,0,earlier,31,54,21,31,13,17.604804,29.489363,0.50799525,0.19170371,MCQ220,groups differ,,,,,,,,,
+ssri,fluoxetine,sertraline,0,later,15,18,,,,,,,,,few exams,,,,,,,,,
+ssri,escitalopram,sertraline,0,all,44,72,32,43,20,24.634118,32.338523,0.59033089,0.14527088,race_ethnicity_1.0,little overlap,,,,,,,,,
+ssri,escitalopram,sertraline,0,year,40,69,30,42,19,23.218692,29.285074,0.65262595,0.15823693,start,little overlap,,,,,,,,,
+ssri,escitalopram,sertraline,0,earlier,36,54,24,31,14,20.937804,25.132785,0.51524584,0.18040413,start,groups differ,,,,,,,,,
+ssri,escitalopram,sertraline,0,later,<10,18,,,,,,,,,few exams,,,,,,,,,
+benzodiazepine,clonazepam,alprazolam,0,all,31,49,,,,,,,,,few exams,,,,,,,,,
+benzodiazepine,clonazepam,alprazolam,0,year,29,48,,,,,,,,,few exams,,,,,,,,,
+benzodiazepine,clonazepam,alprazolam,0,earlier,24,36,18,24,11,14.833968,20.548529,0.92990346,0.28837762,uses_arb,groups differ,,,,,,,,,
+benzodiazepine,clonazepam,alprazolam,0,later,<10,13,,,,,,,,,few exams,,,,,,,,,
+nsaid,ibuprofen,naproxen,0,all,31,31,,,,,,,,,few exams,,,,,,,,,
+nsaid,ibuprofen,naproxen,0,year,28,31,,,,,,,,,few exams,,,,,,,,,
+nsaid,ibuprofen,naproxen,0,earlier,21,21,16,18,6,,,,,,few clusters,,,,,,,,,
+nsaid,ibuprofen,naproxen,0,later,10,10,,,,,,,,,few exams,,,,,,,,,
