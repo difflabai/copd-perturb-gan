@@ -4,16 +4,18 @@
 
 ### No drug passed both lab checks.
 
-We could assess **166 of 529 medicines**. All 166 fell short. We still need more data for **363**.
+We could assess **169 of 529 medicines**. All 169 fell short. We still need more data for **360**.
 
-![COPD. Of 529 medicines, 0 passed both checks, 166 fell short and 363 had too little data.](docs/decision.svg)
+![COPD. Of 529 medicines, 0 passed both checks, 169 fell short and 360 had too little data.](docs/decision.svg)
 
-**We could compare patient groups for 14 of the 363 medicines missing lab data.** In the larger lung scan study, losartan didn’t slow emphysema. Simvastatin didn’t reduce flare-ups. [Why these two moved down the list](research/treatment/direct_trials/README.md) · [Six results from another lab](research/treatment/tahoe/README.md)
+**We could compare patient groups for 14 of the 360 medicines missing lab data.** In the larger lung scan study, losartan didn’t slow emphysema. Simvastatin didn’t reduce flare-ups. [Why these two moved down the list](research/treatment/direct_trials/README.md) · [Six results from another lab](research/treatment/tahoe/README.md)
+
+[Three more drugs fell short](research/treatment/exposure_gaps/README.md). For avanafil, we found two lower levels to test.
 
 1. **Gene activity.** Did the drug move gene activity away from the pattern we saw in damaged airways? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
 
-We checked medicines listed in the US or Canada. We needed two reliable lab readings within the estimated blood range. The lower level had to be at most half the higher one. These lab tests can’t tell us whether a drug would make breathing easier. Drug levels in blood can differ from those in the lungs. [How we compared medicines](research/treatment/clinical_levels/PLAN.md)
+We checked medicines listed in the US or Canada. We needed two reliable lab readings within the estimated blood range. The lower level had to be at most half the higher one. These lab tests can’t tell us whether a drug would make breathing easier. Drug levels in blood can differ from those in the lungs. [How we compared medicines](research/treatment/exposure_gaps/PLAN.md)
 
 ## Next experiment
 
@@ -57,9 +59,9 @@ Switching to measured profiles left the first ten unchanged and replaced just on
 
 ### Could one reading save a second test?
 
-**Can a lower reading fill the gap?** For 51 medicines, the higher reading already missed the gene target. Adding only a lower reading cannot make that pair pass. [See which tests matter](research/treatment/first_result/README.md)
+**Can a lower reading fill the gap?** For 52 medicines, the higher reading already missed the gene target. Adding only a lower reading cannot make that pair pass. [See which tests matter](research/treatment/exposure_gaps/README.md#which-level-first)
 
-**Did the results hold up when we required repeat measurements?** 122 of 166 medicines still fell short. We could recheck 115 at the original levels and 7 at other measured levels. The remaining 44 need more data. [Check the repeats](research/treatment/quality/README.md)
+**Did the results hold up when we required repeat measurements?** 124 of 169 medicines still fell short. We could recheck 117 at the original levels and 7 at other measured levels. The remaining 45 need more data. [Check the repeats](research/treatment/exposure_gaps/README.md#repeat-measurements)
 
 ### What did we find beyond the product lists?
 

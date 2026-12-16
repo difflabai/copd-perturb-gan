@@ -1,5 +1,7 @@
 # What can trials tell us about the gaps in our COPD search?
 
+**Earlier lab counts.** [See the updated blood measurements and lab decisions](../exposure_gaps/README.md).
+
 **The small losartan result did not hold up.** The larger trial found no slowing of emphysema. Simvastatin did not reduce flare-ups in the large trial we found. These findings apply to the questions and populations below.
 
 ## Two checks that change the next decision

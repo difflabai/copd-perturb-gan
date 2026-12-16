@@ -1,5 +1,7 @@
 # What can we compare next for COPD?
 
+**Earlier lab counts.** [See the updated blood measurements and lab decisions](../exposure_gaps/README.md).
+
 **41 medicines could get a fairer test at lower levels.** Growth has been measured there. What’s missing is the change in gene activity in lung cells. We need two new readings for each. None has passed both checks.
 
 [What the results in people tell us](../clinical_overlap/README.md) · [Find a medicine](https://difflabai.github.io/copd-perturb-gan/#medicines) · [41 follow-ups with the exact missing levels](measurements.csv) · [All 529 decisions](current.csv) · [Methods and sources](REPLAY.md)

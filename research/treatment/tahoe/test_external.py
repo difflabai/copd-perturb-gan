@@ -103,7 +103,7 @@ class Checks(unittest.TestCase):
             set(self.new.key).isdisjoint(read("../common_levels/measurements.csv").key)
         )
         self.assertEqual(
-            (ROOT / "common_levels/current.csv").read_bytes(),
+            (ROOT / "exposure_gaps/current.csv").read_bytes(),
             (ROOT.parents[1] / "docs/decisions.csv").read_bytes(),
         )
 
