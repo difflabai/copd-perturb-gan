@@ -4,7 +4,7 @@
 
 ![COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.](../../docs/decision.svg)
 
-**We could check benzydamine. It fell short.** A small study gave us a blood level to compare with the lab tests. Both gene readings missed the target. Each needs a repeat. [Which studies changed the comparison?](parent_levels/README.md)
+**Four earlier results need a second look.** Other blood studies put amoxapine, imiquimod, risperidone and sitagliptin below the levels needed for two readings. Their earlier results don’t tell us what happens at lower levels. [Which tests can we compare?](source_check/README.md) · [Earlier blood studies](parent_levels/README.md)
 
 **For 52 medicines, one more reading would finish a comparison we already know would fall short.** We found 27 medicines where a fresh pair of gene readings could use growth data we already have. [Which measurements could help?](missing_levels/README.md)
 
