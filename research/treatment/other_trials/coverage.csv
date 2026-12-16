@@ -1,0 +1,37 @@
+group,medicines,prior,titles,additional,primary,followup,eligible_events,event_groups,reported_terms,first,combined,additional_names
+All,529,15,105,52,26,0,90,45,21,42,57,acetaminophen|albuterol|ambrisentan|aspirin|belumosudil|bortezomib|bosentan|budesonide|bupivacaine|buspirone|clarithromycin|cyclophosphamide anhydrous|dopamine|etoposide|fingolimod|fluticasone propionate|gabapentin|glycopyrronium|ibuprofen|imatinib|irbesartan|itraconazole|ivacaftor|lenvatinib|letrozole|losartan|macitentan|mesalamine|metformin|metolazone|mometasone furoate|montelukast|nalbuphine|nicotine|nintedanib|olaparib|pioglitazone|pirfenidone|pomalidomide|repaglinide|riociguat|salmeterol|sildenafil|sirolimus|sitagliptin|sorafenib|sunitinib|tadalafil|tobramycin|tolvaptan|vorinostat|warfarin
+Too little data,360,14,61,30,17,0,58,27,13,21,35,albuterol|ambrisentan|belumosudil|budesonide|buspirone|clarithromycin|fingolimod|fluticasone propionate|glycopyrronium|ibuprofen|itraconazole|ivacaftor|lenvatinib|losartan|macitentan|mesalamine|metolazone|mometasone furoate|montelukast|nalbuphine|nicotine|nintedanib|repaglinide|riociguat|salmeterol|sirolimus|sorafenib|sunitinib|tolvaptan|warfarin
+Planned lab,53,3,11,4,3,0,13,5,2,3,6,belumosudil|ibuprofen|sirolimus|warfarin
+Fingerprint,10,1,0,0,0,0,0,0,0,0,1,
+Three neighbors,10,0,0,0,0,0,0,0,0,0,0,
+ChemBERTa,10,0,2,1,1,0,2,2,1,1,1,sirolimus
+Assay networks,10,1,2,2,1,0,0,0,0,1,2,budesonide|bupivacaine
+CellGemma drug,10,1,1,1,1,0,1,0,0,0,1,mometasone furoate
+CellGemma measured,10,0,2,1,0,0,1,0,0,1,1,ambrisentan
+CellGemma generated,10,0,2,1,0,0,1,0,0,1,1,ambrisentan
+Linked measured,10,0,0,0,0,0,1,1,1,0,0,
+Linked generated,10,0,0,0,0,0,1,1,1,0,0,
+PC3,10,2,2,1,1,0,1,0,0,0,2,ivacaftor
+MCF7,10,0,4,0,0,0,2,1,0,0,0,
+PC3 transfer,10,0,3,3,3,0,0,0,0,3,3,fingolimod|itraconazole|sirolimus
+MCF7 transfer,10,0,4,0,0,0,2,0,0,0,0,
+Joint transfer,10,1,3,0,0,0,3,1,0,0,1,
+Full measured,10,0,2,0,0,0,0,0,0,0,0,
+Full generated,10,0,2,0,0,0,1,1,0,0,0,
+Other cells,10,1,3,0,0,0,3,1,0,0,1,
+Regression,10,1,4,0,0,0,4,1,0,0,1,
+Regression without ParticleGAN,10,1,4,0,0,0,4,1,0,0,1,
+Example mean,10,0,3,0,0,0,1,0,0,0,0,
+Gaussian search,10,1,4,0,0,0,3,1,0,0,1,
+Random search,10,2,3,0,0,0,4,1,0,0,2,
+ParticleGAN 300,10,0,3,0,0,0,2,1,0,0,0,
+ParticleGAN 750,10,0,2,0,0,0,0,0,0,0,0,
+ParticleGAN,10,0,1,0,0,0,0,0,0,0,0,
+Example mean repeat,10,1,4,0,0,0,3,1,0,0,1,
+Gaussian search repeat,10,0,3,0,0,0,3,1,0,0,0,
+Random search repeat,10,1,3,0,0,0,3,1,0,0,1,
+ParticleGAN 300 repeat,10,0,3,1,0,0,4,2,2,1,1,sorafenib
+ParticleGAN 750 repeat,10,1,4,0,0,0,3,1,0,0,1,
+ParticleGAN repeat,10,1,4,0,0,0,3,1,0,0,1,
+Measured substitute,10,0,1,0,0,0,0,0,0,0,0,
+Measured substitute repeat,10,1,4,0,0,0,3,1,0,0,1,

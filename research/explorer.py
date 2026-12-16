@@ -9,6 +9,7 @@ from html import escape
 import decision
 import figures
 from charts import read
+from treatment.other_trials import publish
 
 GROWTH = {"clear": "At least 80%", "warning": "Below 80%", "unknown": "No data"}
 ROLES = {"pass": "Yes", "fail": "No", "unknown": "No data"}
@@ -176,6 +177,12 @@ def evidence():
 
 
 TRIALS, NOTES, CHANGES = evidence()
+WIDER = {r["key"]: r for r in read("other_trials/medicines.csv")}
+ADDITIONAL = {k for k, r in WIDER.items() if int(r["additional"])}
+ALL_COMPARISONS = ADDITIONAL | {k for k, r in WIDER.items() if int(r["prior"])}
+GAP_COMPARISONS = {k for k in ALL_COMPARISONS if WIDER[k]["lab"] == "Too little data"}
+FIRST_GAP = {k for k in GAP_COMPARISONS if not int(WIDER[k]["prior"])}
+SERIOUS_TERMS = {k for k, r in WIDER.items() if int(r["reported_terms"])}
 SECOND = {r["key"]: r for r in read("tahoe/results.csv") if r["primary"] == "1"}
 
 
@@ -411,6 +418,7 @@ def row(r):
     key = r["key"]
     link = int(TRIALS.get(key, {}).get("records", 0)) > 0
     text = second_note(key) + study_note(key, name) + measurement_note(key) + external_note(key) + individual_note(key) + flag_note(key)
+    text += publish.drug_note(WIDER[key])
     if key in RECOVERED:
         why = "The original study lacked two reliable levels within the blood estimate."
     reviewed = r.get("audit", {}).get("source") in {
@@ -441,6 +449,9 @@ def row(r):
         f'data-repeated="{int(key in REPEATED)}" data-recheck="{int(key in RECHECK)}" '
         f'data-replaced="{int(key in OTHER_LEVELS)}" data-nearby="{int(key in NEARBY)}" '
         f'data-fixed="{int(key in FIXED)}" data-matched="{int(key in MATCHED)}" '
+        f'data-anytrial="{int(key in ALL_COMPARISONS)}" data-gaptrial="{int(key in GAP_COMPARISONS)}" '
+        f'data-firsttrial="{int(key in FIRST_GAP)}" data-wider="{int(key in ADDITIONAL)}" '
+        f'data-seriousterms="{int(key in SERIOUS_TERMS)}" '
         f'data-comparable="{int(key in COMPARABLE)}" data-open-pair="{int(key in OPEN_COMPARABLE)}" '
         f'data-trial="{int(link)}" data-changes="{int(key in CHANGES)}" '
         f'data-main="{r["target_call"]}" data-growth="{r["growth_10"]}" '
@@ -603,12 +614,15 @@ def panel(rows, url):
     <p><a href="{url}/blob/main/research/treatment/media_limits/README.md">What could change the result</a> · <a href="binding.csv" download>All comparisons (CSV)</a></p>
   </details>
   <details id="people">
-    <summary>What did the trials tell us about the 360 gaps?</summary>
-    <p>We found 16 medicines mentioned in trials. For 14, we could compare people who received the drug with people who didn’t. Some studies looked at a different condition, a side effect or a lab measurement.</p>
+    <summary>What did we learn from trials in people?</summary>
+    <p><strong>We can now compare groups for {len(GAP_COMPARISONS)} of 360 medicines with missing lab data.</strong> We found {len(FIRST_GAP)} more by looking at the tests researchers used across all conditions.</p>
+    <p>A study in pulmonary fibrosis stopped early after more deaths with warfarin. We’d put that COPD experiment on hold. Salmeterol was the only extra comparison we found directly in smoking-related COPD. We had four trials for it already.</p>
+    <p><a href="trials.html">See the people, treatments and results</a> · <a href="{url}/blob/main/research/treatment/other_trials/README.md">How we checked them</a></p>
+    <h3>Earlier trial search</h3>
     <p><strong>Losartan.</strong> A small study looked promising. A larger one found no slowing of emphysema on lung scans.</p>
     <p><strong>Simvastatin.</strong> People in both groups had about the same number of flare-ups. A separate trial of <strong>ivacaftor</strong> found no clear improvement in breathing or mucus clearance.</p>
     <p>Trial results don’t fill the missing lab measurements. We checked the groups and summarized records from ClinicalTrials.gov, processed 15 December 2026.</p>
-    <p><a href="{url}/blob/main/research/treatment/direct_trials/README.md">Read the findings</a> · <a href="{url}/blob/main/research/treatment/direct_trials/GUIDE.md">Check each trial</a> · <a href="comparisons.csv" download>All comparisons (CSV)</a> · <a href="{url}/blob/main/research/treatment/clinical_overlap/README.md">Earlier review</a></p>
+    <p><a href="{url}/blob/main/research/treatment/direct_trials/README.md">Read the earlier findings</a> · <a href="{url}/blob/main/research/treatment/direct_trials/GUIDE.md">Check each trial</a> · <a href="comparisons.csv" download>Earlier comparisons (CSV)</a> · <a href="{url}/blob/main/research/treatment/clinical_overlap/README.md">Earlier review</a></p>
   </details>
   <details id="compare">
     <summary>Which 42 drugs could we check with more data?</summary>
@@ -646,10 +660,17 @@ def panel(rows, url):
         <option value="second">All pairs in a second study ({len(SECOND)})</option>
         <option value="matched">Follow-ups from a top ten ({len(MATCHED)})</option>
         <option value="fixed">Lower reading alone won’t help ({len(FIXED)})</option>
-        <optgroup label="Trial evidence">
-          <option value="openPair">Lab gap with trial comparison ({len(OPEN_COMPARABLE)})</option>
-          <option value="comparable">Comparable trial groups ({len(COMPARABLE)})</option>
-          <option value="trial">All trial mentions ({trials})</option>
+        <optgroup label="Trials across conditions">
+          <option value="gaptrial">Lab gap with a comparison ({len(GAP_COMPARISONS)})</option>
+          <option value="firsttrial">First comparison for a gap ({len(FIRST_GAP)})</option>
+          <option value="anytrial">Either trial search ({len(ALL_COMPARISONS)})</option>
+          <option value="wider">Wider search ({len(ADDITIONAL)})</option>
+          <option value="seriousterms">Serious events reported ({len(SERIOUS_TERMS)})</option>
+        </optgroup>
+        <optgroup label="Earlier trial search">
+          <option value="openPair">Earlier comparisons for gaps ({len(OPEN_COMPARABLE)})</option>
+          <option value="comparable">Earlier comparable groups ({len(COMPARABLE)})</option>
+          <option value="trial">Earlier trial mentions ({trials})</option>
         </optgroup>
         <option value="changes">Blood source changes coverage ({changes})</option>
         <option value="newtests">New pairs to test ({len(EXTRA_TESTS)})</option>
@@ -686,6 +707,6 @@ def panel(rows, url):
         <tbody>{"".join(row(r) for r in ordered)}</tbody>
       </table>
     </div>
-    <p class="downloads"><a href="decisions.csv" download>Download all {len(rows)} results (CSV)</a> · <a href="medicines.csv" download>Original lab data and rankings</a> · <a href="{url}/blob/main/research/treatment/extended/products.csv">Product IDs and routes</a> · <a href="{url}/blob/main/research/treatment/common_levels/README.md">Which measurements are missing?</a> · <a href="measurements.csv" download>Follow-up measurements (CSV)</a> · <a href="comparisons.csv" download>Trial comparisons (CSV)</a> · <a href="trials.csv" download>Earlier trial links (CSV)</a> · <a href="estimates.csv" download>Compare blood estimates (CSV)</a> · <a href="{url}/blob/main/research/treatment/clinical_levels/sources.csv">New blood studies</a> · <a href="{url}/blob/main/research/treatment/bounds/ranges.csv">Earlier estimates</a></p>
+    <p class="downloads"><a href="decisions.csv" download>Download all {len(rows)} results (CSV)</a> · <a href="medicines.csv" download>Original lab data and rankings</a> · <a href="{url}/blob/main/research/treatment/extended/products.csv">Product IDs and routes</a> · <a href="{url}/blob/main/research/treatment/common_levels/README.md">Which measurements are missing?</a> · <a href="measurements.csv" download>Follow-up measurements (CSV)</a> · <a href="comparisons.csv" download>Earlier comparisons (CSV)</a> · <a href="trials.csv" download>Earlier trial links (CSV)</a> · <a href="estimates.csv" download>Compare blood estimates (CSV)</a> · <a href="{url}/blob/main/research/treatment/clinical_levels/sources.csv">New blood studies</a> · <a href="{url}/blob/main/research/treatment/bounds/ranges.csv">Earlier estimates</a></p>
   </details>
 </section>"""

@@ -4,7 +4,7 @@
 
 ![COPD. Of 529 medicines, 0 passed both checks, 169 fell short and 360 had too little data.](docs/decision.svg)
 
-**We could compare patient groups for 14 of the 360 medicines missing lab data.** In the larger lung scan study, losartan didn’t slow emphysema. Simvastatin didn’t reduce flare-ups. [Why these two moved down the list](research/treatment/direct_trials/README.md) · [Six results from another lab](research/treatment/tahoe/README.md)
+**We found comparisons in people for 35 of the 360 medicines missing lab data, up from 14.** None of the 21 additions showed a new benefit for smoking-related COPD. We’d set warfarin aside after a study in a different lung disease found more deaths. [Why we’d set warfarin aside](https://difflabai.github.io/copd-perturb-gan/trials.html) · [Earlier trials](research/treatment/direct_trials/README.md)
 
 **We recovered 125 gene readings.** None of the 31 medicines we could recheck met the target at both levels. Bupropion’s one favorable reading weakened when we accounted for smoking history. [See the 31 pairs](research/treatment/individual_wells/README.md)
 
