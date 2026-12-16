@@ -53,6 +53,8 @@ This comparison counted gene changes at a single level. ParticleGAN found one ea
 
 **Did the individual plates agree?** For the 169 medicines that had an original pair, 116 still missed on repeated plates at the same levels. One had mixed readings. The other 52 lacked repeats at one or more originally selected levels. This time we recalculated the gene change on each plate. [Compare the readings](individual_wells/README.md)
 
+**Can we use the rejected measurements?** We checked 496 lung samples the lab had flagged. Including them would let us compare 23 more medicines. None would meet the gene target twice. [Check the evidence](flagged_samples/README.md)
+
 [How we combined the models](repurpose/README.md#what-particlegan-did) · [All model results](repurpose/performance.csv)
 
 </details>
