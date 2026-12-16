@@ -8,7 +8,7 @@ We could assess **166 of 529 medicines**. All 166 fell short. We still need more
 
 ![COPD. Of 529 medicines, 0 passed both checks, 166 fell short and 363 had too little data.](docs/decision.svg)
 
-**A second lab had results for six medicines we couldn’t compare.** None moved gene activity in the desired direction at both levels. [See the six results](research/treatment/tahoe/README.md) · [What happened in people?](research/treatment/clinical_overlap/README.md)
+**We could compare patient groups for 14 of the 363 medicines missing lab data.** In the larger lung scan study, losartan didn’t slow emphysema. Simvastatin didn’t reduce flare-ups. [Why these two moved down the list](research/treatment/direct_trials/README.md) · [Six results from another lab](research/treatment/tahoe/README.md)
 
 1. **Gene activity.** Did the drug move gene activity away from the pattern we saw in damaged airways? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?

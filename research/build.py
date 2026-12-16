@@ -300,6 +300,9 @@ def build():
         ROOT / "docs/second-study.csv": (
             HERE / "treatment/tahoe/results.csv"
         ).read_text(),
+        ROOT / "docs/comparisons.csv": (
+            HERE / "treatment/direct_trials/comparisons.csv"
+        ).read_text(),
         ROOT / "docs/trials.csv": (
             HERE / "treatment/clinical_overlap/protocols.csv"
         ).read_text(),

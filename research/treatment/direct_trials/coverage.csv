@@ -1,0 +1,36 @@
+method,medicines,earlier_link,any_link,comparison,names
+Fingerprint,10,1,1,1,zileuton
+Three neighbors,10,0,0,0,
+ChemBERTa,10,0,0,0,
+Assay networks,10,1,1,1,budesonide
+CellGemma drug,10,1,1,1,mometasone furoate
+CellGemma measured,10,0,0,0,
+CellGemma generated,10,0,0,0,
+Linked measured,10,0,0,0,
+Linked generated,10,0,0,0,
+PC3,10,1,2,2,ivacaftor|simvastatin
+MCF7,10,0,0,0,
+PC3 transfer,10,0,0,0,
+MCF7 transfer,10,0,0,0,
+Joint transfer,10,0,1,1,simvastatin
+Full measured,10,0,0,0,
+Full generated,10,0,0,0,
+Other cells,10,0,1,1,simvastatin
+Regression,10,0,1,1,simvastatin
+Regression without ParticleGAN,10,0,1,1,simvastatin
+Example mean,10,0,0,0,
+Gaussian search,10,0,1,1,sertraline
+Random search,10,0,2,2,sertraline|simvastatin
+ParticleGAN 300,10,0,0,0,
+ParticleGAN 750,10,0,0,0,
+ParticleGAN,10,0,0,0,
+Example mean repeat,10,0,1,1,simvastatin
+Gaussian search repeat,10,0,0,0,
+Random search repeat,10,0,1,1,sertraline
+ParticleGAN 300 repeat,10,0,0,0,
+ParticleGAN 750 repeat,10,0,1,1,simvastatin
+ParticleGAN repeat,10,0,1,1,simvastatin
+Measured substitute,10,0,0,0,
+Measured substitute repeat,10,0,1,1,simvastatin
+All distinct picks,97,4,6,6,budesonide|ivacaftor|mometasone furoate|sertraline|simvastatin|zileuton
+Full medicine list,529,13,19,15,albuterol|budesonide|fluticasone propionate|glycopyrronium|ibuprofen|ivacaftor|losartan|mometasone furoate|prednisone|roflumilast|salmeterol|sertraline|simvastatin|tadalafil|zileuton
