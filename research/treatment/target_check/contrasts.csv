@@ -1,0 +1,88 @@
+group,method,reference,overlap,difference,lower,upper,strongest,only_here,only_there,error_reduction,error_low,error_high
+all,Ridge all,Ridge original,4,0,0,0,0,,,-0.00018077039615417754,-0.00031917549594963872,-5.0503020547848132e-05
+all,Ridge all,Ridge coverage,6,0,0,0,0,,,-5.7747784909862286e-05,-0.00014184738636751216,2.2481638124500642e-05
+all,Ridge all,Training mean,0,1,0,3,0,crizotinib,,0.00017623593866104018,-0.00016336436541376678,0.00048614184155120578
+all,Ridge all,Same action,0,1,0,3,0,crizotinib,,3.5556984210849758e-05,-0.00029633888418871557,0.00032996177276685011
+all,Ridge all,Original Example mean,4,0,0,0,1,,,,,
+all,Ridge all,Original ParticleGAN,1,1,0,3,0,crizotinib,,,,
+all,Ridge all,Original ParticleGAN repeat,5,0,0,0,0,,,,,
+all,Target ParticleGAN repeat,Ridge original,1,-1,-3,0,0,,crizotinib,-5.5067616026574613e-05,-0.00021576011406781453,0.00011492544334390506
+all,Target ParticleGAN repeat,Ridge coverage,4,-1,-3,0,0,,crizotinib,6.7954995217740677e-05,-0.00011520137996854575,0.000265137648403056
+all,Target ParticleGAN repeat,Training mean,0,0,0,0,0,,,0.00030193871878864321,6.5166963106508681e-05,0.00054262549921044515
+all,Target ParticleGAN repeat,Same action,2,0,0,0,0,,,0.00016125976433845271,-7.4982084301884031e-05,0.00039566751610778367
+all,Target ParticleGAN repeat,Original Example mean,1,-1,-3,0,1,,crizotinib,,,
+all,Target ParticleGAN repeat,Original ParticleGAN,2,0,0,0,0,,,,,
+all,Target ParticleGAN repeat,Original ParticleGAN repeat,1,-1,-3,0,0,,crizotinib,,,
+all,Target ParticleGAN repeat,Ridge all,4,-1,-3,0,0,,crizotinib,0.000125702780127603,-7.6414333781367485e-05,0.00035152275012219927
+all,Target ParticleGAN repeat,Target measured repeat,10,0,0,0,0,,,-2.0641506991276611e-06,-1.3021363199386801e-05,9.1917736864974475e-06
+all,Target ParticleGAN repeat,Target omitted repeat,8,0,0,0,0,,,-2.8910848362437408e-05,-6.5938772837916714e-05,5.5745677237046949e-06
+all,Target ParticleGAN repeat,Earlier ParticleGAN repeat,0,-1,-3,0,0,,crizotinib,2.0629854743290545e-05,-0.00020632432524368566,0.00024572166046889058
+all,Target ParticleGAN retry,Ridge original,1,-1,-3,0,0,,crizotinib,-1.3949639456943651e-05,-0.00016988606729296743,0.00015657472247305304
+all,Target ParticleGAN retry,Ridge coverage,4,-1,-3,0,0,,crizotinib,0.00010907297178737163,-6.3332143137920905e-05,0.00030278484288337487
+all,Target ParticleGAN retry,Training mean,0,0,0,0,0,,,0.00034305669535827406,0.00010130630118556346,0.00058876411882696864
+all,Target ParticleGAN retry,Same action,2,0,0,0,0,,,0.00020237774090808364,-2.6740250274874696e-05,0.00043044841620713218
+all,Target ParticleGAN retry,Original Example mean,1,-1,-3,0,1,,crizotinib,,,
+all,Target ParticleGAN retry,Original ParticleGAN,1,0,0,0,0,,,,,
+all,Target ParticleGAN retry,Original ParticleGAN repeat,2,-1,-3,0,0,,crizotinib,,,
+all,Target ParticleGAN retry,Ridge all,3,-1,-3,0,0,,crizotinib,0.00016682075669723393,-3.9249858240107342e-05,0.0004030237978728461
+all,Target ParticleGAN retry,Target measured retry,9,0,0,0,0,,,2.2173574458466851e-07,-6.7909961650288214e-06,7.0409395154026152e-06
+all,Target ParticleGAN retry,Target omitted retry,8,0,0,0,0,,,-3.3225281201416476e-05,-8.4576408866736432e-05,1.625520014111742e-05
+all,Target ParticleGAN retry,Earlier ParticleGAN retry,7,0,0,0,0,,,-1.9264642370380488e-05,-8.4428382791739535e-05,4.452727696830215e-05
+with proxy,Ridge all,Ridge original,8,0,0,0,0,,,-0.0004388173591361358,-0.00070935663520699439,-0.00018705323686892341
+with proxy,Ridge all,Ridge coverage,7,0,0,0,0,,,-0.00011452692698587418,-0.00027967893373955616,4.4927526806001971e-05
+with proxy,Ridge all,Training mean,1,1,0,3,0,crizotinib,,-6.2318988737372258e-05,-0.00067143674763161674,0.0004497185903107586
+with proxy,Ridge all,Same action,0,1,0,3,0,crizotinib,,-0.00033349575977500144,-0.00092720244685641289,0.00016434512325103586
+with proxy,Ridge all,Original Example mean,6,0,0,0,1,,,,,
+with proxy,Ridge all,Original ParticleGAN,2,1,0,3,0,crizotinib,,,,
+with proxy,Ridge all,Original ParticleGAN repeat,6,0,0,0,0,,,,,
+with proxy,Target ParticleGAN repeat,Ridge original,4,-1,-3,0,0,,crizotinib,1.6362765553145786e-05,-0.00024535263564601516,0.0002926048263811417
+with proxy,Target ParticleGAN repeat,Ridge coverage,5,-1,-3,0,0,,crizotinib,0.00034065319770340731,4.5171109876360741e-05,0.00066941752340442078
+with proxy,Target ParticleGAN repeat,Training mean,1,0,0,0,0,,,0.00039286113595190923,-2.797140565877831e-06,0.00076503287259185068
+with proxy,Target ParticleGAN repeat,Same action,2,0,0,0,0,,,0.00012168436491428002,-0.00026506547484043518,0.00050246943280158295
+with proxy,Target ParticleGAN repeat,Original Example mean,2,-1,-3,0,1,,crizotinib,,,
+with proxy,Target ParticleGAN repeat,Original ParticleGAN,3,0,0,0,0,,,,,
+with proxy,Target ParticleGAN repeat,Original ParticleGAN repeat,2,-1,-3,0,0,,crizotinib,,,
+with proxy,Target ParticleGAN repeat,Ridge all,4,-1,-3,0,0,,crizotinib,0.00045518012468928154,0.00012051768621319794,0.00085799006597266807
+with proxy,Target ParticleGAN repeat,Target measured repeat,10,0,0,0,0,,,-7.5746931039349776e-06,-2.3983866149128803e-05,8.3591846089319764e-06
+with proxy,Target ParticleGAN repeat,Target omitted repeat,10,0,0,0,0,,,-7.7395344388379373e-05,-0.00014813219047972052,-1.1817164349764387e-05
+with proxy,Target ParticleGAN repeat,Earlier ParticleGAN repeat,0,-2,-5,0,0,,crizotinib|midostaurin,0.00010529655322320863,-0.00025578481993341858,0.00047191672662669519
+with proxy,Target ParticleGAN retry,Ridge original,4,-1,-3,0,0,,crizotinib,2.2594087955281785e-05,-0.00023602299110224572,0.00031164629800015673
+with proxy,Target ParticleGAN retry,Ridge coverage,4,-1,-3,0,0,,crizotinib,0.00034688452010554343,7.8449795260089261e-05,0.00067978935838482971
+with proxy,Target ParticleGAN retry,Training mean,1,0,0,0,0,,,0.00039909245835404529,2.1232024391206878e-05,0.00076738771366910387
+with proxy,Target ParticleGAN retry,Same action,2,0,0,0,0,,,0.00012791568731641606,-0.00023447710303298554,0.00049058803115618356
+with proxy,Target ParticleGAN retry,Original Example mean,3,-1,-3,0,1,,crizotinib,,,
+with proxy,Target ParticleGAN retry,Original ParticleGAN,2,0,0,0,0,,,,,
+with proxy,Target ParticleGAN retry,Original ParticleGAN repeat,3,-1,-3,0,0,,crizotinib,,,
+with proxy,Target ParticleGAN retry,Ridge all,3,-1,-3,0,0,,crizotinib,0.00046141144709141744,0.0001091732104288682,0.00089658041191426269
+with proxy,Target ParticleGAN retry,Target measured retry,9,0,0,0,0,,,-9.7971281568864914e-07,-1.3416752495037996e-05,1.1041105792213638e-05
+with proxy,Target ParticleGAN retry,Target omitted retry,8,0,0,0,0,,,-0.00010458253381626781,-0.00020480040112560736,-9.1099212978473263e-06
+with proxy,Target ParticleGAN retry,Earlier ParticleGAN retry,8,0,0,0,0,,,-0.00011897656742599124,-0.00023482886372887192,-1.0598402223986039e-05
+unseen targets,Ridge all,Ridge original,8,0,0,0,0,,,-0.00064015164233966978,-0.00092053880437361377,-0.00036709848653181104
+unseen targets,Ridge all,Ridge coverage,8,0,0,0,0,,,-0.00015470002859621637,-0.00032632534248991179,1.4983584100154453e-05
+unseen targets,Ridge all,Training mean,1,0,0,0,0,,,-0.00064910635922709066,-0.0012807585676937717,-0.00015148311801483537
+unseen targets,Ridge all,Same action,1,0,0,0,0,,,-0.00064910635922709066,-0.0012807585676937717,-0.00015148311801483537
+unseen targets,Ridge all,Original Assay networks,2,0,0,0,1,,,,,
+unseen targets,Ridge all,Original ParticleGAN,2,0,0,0,0,,,,,
+unseen targets,Ridge all,Original ParticleGAN repeat,7,0,0,0,0,,,,,
+unseen targets,Target ParticleGAN repeat,Ridge original,4,0,0,0,0,,,9.7329223611417065e-05,-0.00018651384426786156,0.00040521239320457324
+unseen targets,Target ParticleGAN repeat,Ridge coverage,4,0,0,0,0,,,0.00058278083735487053,0.00027582779582939682,0.00093934434335460738
+unseen targets,Target ParticleGAN repeat,Training mean,1,0,0,0,0,,,8.8374506723996142e-05,-0.00028857288717384926,0.00043942374788105384
+unseen targets,Target ParticleGAN repeat,Same action,1,0,0,0,0,,,8.8374506723996142e-05,-0.00028857288717384926,0.00043942374788105384
+unseen targets,Target ParticleGAN repeat,Original Assay networks,2,0,0,0,1,,,,,
+unseen targets,Target ParticleGAN repeat,Original ParticleGAN,2,0,0,0,0,,,,,
+unseen targets,Target ParticleGAN repeat,Original ParticleGAN repeat,4,0,0,0,0,,,,,
+unseen targets,Target ParticleGAN repeat,Ridge all,6,0,0,0,0,,,0.00073748086595108687,0.00036889810751512754,0.0011670902871412094
+unseen targets,Target ParticleGAN repeat,Target measured repeat,10,0,0,0,0,,,-1.3199276350264633e-05,-3.0368890117537127e-05,2.8968963693158954e-06
+unseen targets,Target ParticleGAN repeat,Target omitted repeat,9,0,0,0,0,,,-0.00013747367020613033,-0.00020810305526767513,-6.9376496174810271e-05
+unseen targets,Target ParticleGAN repeat,Earlier ParticleGAN repeat,2,0,0,0,0,,,0.00014538055373892008,-0.00022046968767497845,0.00052504006511572949
+unseen targets,Target ParticleGAN retry,Ridge original,3,0,0,0,0,,,7.8982449718534788e-05,-0.00018722232354368749,0.0003871864966675764
+unseen targets,Target ParticleGAN retry,Ridge coverage,3,0,0,0,0,,,0.00056443406346198821,0.00027012548653497064,0.00092420057773997611
+unseen targets,Target ParticleGAN retry,Training mean,0,0,0,0,0,,,7.0027732831113825e-05,-0.00026914972045121013,0.0003964555529051432
+unseen targets,Target ParticleGAN retry,Same action,0,0,0,0,0,,,7.0027732831113825e-05,-0.00026914972045121013,0.0003964555529051432
+unseen targets,Target ParticleGAN retry,Original Assay networks,1,0,0,0,1,,,,,
+unseen targets,Target ParticleGAN retry,Original ParticleGAN,2,0,0,0,0,,,,,
+unseen targets,Target ParticleGAN retry,Original ParticleGAN repeat,4,0,0,0,0,,,,,
+unseen targets,Target ParticleGAN retry,Ridge all,4,0,0,0,0,,,0.00071913409205820455,0.00033615246294229191,0.001187651361027559
+unseen targets,Target ParticleGAN retry,Target measured retry,9,0,0,0,0,,,-2.8667184848896791e-06,-1.5851850382645338e-05,9.7357070955900904e-06
+unseen targets,Target ParticleGAN retry,Target omitted retry,9,0,0,0,0,,,-0.00014929389471707993,-0.00022960295924051997,-7.4619900583270147e-05
+unseen targets,Target ParticleGAN retry,Earlier ParticleGAN retry,9,0,0,0,0,,,-0.00015980229833565456,-0.00025718550354858347,-7.1778995620871679e-05
