@@ -737,6 +737,18 @@ Measured RNA opposition above 0.062040 at 24 hours in A549 at 10 µM. Full preci
 | Measured substitute repeat | 1 / 10 | 0 |
 | Assay networks | 0 / 10 | 0 |
 
+### Can we spot growth warnings in another lab? NCI and CTRP
+
+A hit means the other lab’s median signal was below 80% of control when the preferred PRISM run was at least 80%. A high count finds problems, not treatments. Each list names ten of 104 held medicines, one level each. These same cross-project results appear in all three reports. The reordered run is a diagnostic. [Source](research/treatment/growth_transfer/PLAN.md) · [Registered lists](research/rounds/2026-12-16-growth/picks.json)
+
+Awaiting outcomes.
+
+### Can we spot growth warnings in another lab? Sanger
+
+A hit means the other lab’s median signal was below 80% of control when the preferred PRISM run was at least 80%. A high count finds problems, not treatments. Each list names ten of 34 held medicines, one level each. These same cross-project results appear in all three reports. The reordered run is a diagnostic. [Source](research/treatment/growth_transfer/PLAN.md) · [Registered lists](research/rounds/2026-12-16-sanger/picks.json)
+
+Awaiting outcomes.
+
 <!-- end follow-ups -->
 
 ## Evidence and reproduction
