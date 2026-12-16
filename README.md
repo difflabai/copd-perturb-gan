@@ -1,12 +1,14 @@
 # Did we find a drug worth trying for COPD?
 
-**No drug passed both lab checks.** We could assess **169 of 529 medicines**. All 169 fell short. We still need more data for **360**.
+**No drug passed both lab checks.** We could assess **168 of 529 medicines**. All 168 fell short. We still need more data for **361**.
 
-![COPD. Of 529 medicines, 0 passed both checks, 169 fell short and 360 had too little data.](docs/decision.svg)
+![COPD. Of 529 medicines, 0 passed both checks, 168 fell short and 361 had too little data.](docs/decision.svg)
 
-**We found comparisons in people for 35 of the 360 medicines missing lab data, up from 14.** None of the 21 additions showed a new benefit for smoking-related COPD. We’d set warfarin aside after a study in a different lung disease found more deaths. [Why we’d set warfarin aside](https://difflabai.github.io/copd-perturb-gan/trials.html) · [Earlier trials](research/treatment/direct_trials/README.md)
+**We found comparisons in people for 35 of the 361 medicines missing lab data, up from 14.** None of the 21 additions showed a new benefit for smoking-related COPD. We’d set warfarin aside after a study in a different lung disease found more deaths. [Why we’d set warfarin aside](https://difflabai.github.io/copd-perturb-gan/trials.html) · [Earlier trials](research/treatment/direct_trials/README.md)
 
 **We recovered 125 gene readings.** None of the 31 medicines we could recheck met the target at both levels. Bupropion’s one favorable reading weakened when we accounted for smoking history. [See the 31 pairs](research/treatment/individual_wells/README.md)
+
+We moved ranitidine to “too little data.” The lab and blood records may describe different forms of the drug. [Check drug identities](research/treatment/available_peaks/README.md)
 
 ## What’s worth testing next in the lab?
 
@@ -49,9 +51,9 @@ This comparison counted gene changes at a single level. ParticleGAN found one ea
 
 **We can plan gene tests for 14 more medicines.** We’d put 3 earlier plans on hold after conflicting growth tests. [Which tests are still worth doing?](research/treatment/growth_panels/README.md) · [Blood levels](research/treatment/exposure_gaps/README.md)
 
-**Did the original results hold up if we required two usable plates?** 124 of 169 medicines still fell short. We could recheck 117 at the original levels and 7 at other measured levels. The remaining 45 need more data. [Check the repeats](research/treatment/exposure_gaps/README.md#repeat-measurements)
+**Did the original results hold up if we required two usable plates?** 123 of 168 medicines still fell short. We could recheck 116 at the original levels and 7 at other measured levels. The remaining 45 need more data. [Check the repeats](research/treatment/exposure_gaps/README.md#repeat-measurements)
 
-**Did the individual plates agree?** For the 169 medicines that had an original pair, 116 still missed on repeated plates at the same levels. One had mixed readings. The other 52 lacked repeats at one or more originally selected levels. This time we recalculated the gene change on each plate. [Compare the readings](research/treatment/individual_wells/README.md)
+**Did the individual plates agree?** For the 168 medicines with a comparable pair, 115 still missed on repeated plates at the same levels. One had mixed readings. The other 52 lacked repeats at one or more originally selected levels. This time we recalculated the gene change on each plate. [Compare the readings](research/treatment/individual_wells/README.md)
 
 **Can we use the rejected measurements?** We checked 496 lung samples the lab had flagged. Including them would let us compare 23 more medicines. None would meet the gene target twice. [Check the evidence](research/treatment/flagged_samples/README.md)
 
