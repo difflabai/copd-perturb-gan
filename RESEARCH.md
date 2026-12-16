@@ -10,7 +10,7 @@ We could assess **168 of 529 medicines**. All 168 fell short. We still need more
 
 **We found comparisons in people for 35 of the 361 medicines missing lab data, up from 14.** None of the 21 additions showed a new benefit for smoking-related COPD. We’d set warfarin aside after a study in a different lung disease found more deaths. [Why we’d set warfarin aside](docs/trials.html) · [Earlier trials](research/treatment/direct_trials/README.md)
 
-**We recovered 125 gene readings.** None of the 31 medicines we could recheck met the target at both levels. Bupropion’s one favorable reading weakened when we accounted for smoking history. [See the 31 pairs](#individual)
+**For 52 medicines, one more reading would finish a comparison we already know would fall short.** We found 27 medicines where a fresh pair of gene readings could use growth data we already have. [Which measurements could help?](#needed)
 
 1. **Gene activity.** Did the drug move gene activity away from the pattern we saw in damaged airways? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
