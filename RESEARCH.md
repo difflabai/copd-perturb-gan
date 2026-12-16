@@ -10,7 +10,7 @@ We could assess **170 of 529 medicines**. All 170 fell short. We still need more
 
 **Two early hits didn’t repeat.** Vorinostat and nadolol cleared our gene target at six hours in one lab. Both missed at 24 hours in another. Neither test measured breathing. [See the chart](#donor-check)
 
-**For 52 medicines, one more reading would finish a comparison we already know would fall short.** We found 27 medicines where a fresh pair of gene readings could use growth data we already have. [Which measurements could help?](#needed)
+**We can plan better tests for 8 medicines.** Two labs measured cell health near both levels. Riluzole is one of the eight. We still need both gene readings for each medicine. [See the 8 medicines](#paired-checks)
 
 1. **Gene activity.** Did the drug move gene activity away from the pattern we saw in damaged airways? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
