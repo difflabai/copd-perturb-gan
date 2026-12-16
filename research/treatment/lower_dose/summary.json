@@ -1,0 +1,47 @@
+{
+  "study": "copd",
+  "train": 277,
+  "all": 428,
+  "measured": 229,
+  "families": 198,
+  "covered": 222,
+  "full_families": 191,
+  "covered_rate": 0.9646464646464646,
+  "repeats": 0,
+  "hits": 4,
+  "high": 14,
+  "both": 2,
+  "missed": [
+    "diazoxide"
+  ],
+  "missed_by_high": [
+    "diazoxide",
+    "sirolimus"
+  ],
+  "skipped": 182,
+  "lost_repeats": 0,
+  "repeat_names": [],
+  "estimated": 45,
+  "plausible_repeats": 0,
+  "incomplete": 132,
+  "no_level": 166,
+  "missing_below": 155,
+  "missing_fit": 28,
+  "projected": 26,
+  "unknown_peak": 30,
+  "plate_overlap": 227,
+  "disjoint": 227,
+  "particle": {
+    "Dose ParticleGAN": {
+      "better": false,
+      "shared": 10,
+      "repeats": 0
+    },
+    "Dose ParticleGAN retry repeat": {
+      "better": false,
+      "shared": 10,
+      "repeats": 0
+    }
+  },
+  "adopt": false
+}
