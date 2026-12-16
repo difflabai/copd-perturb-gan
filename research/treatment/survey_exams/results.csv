@@ -1,0 +1,29 @@
+group,first,second,primary,first_n,second_n,first_clusters,second_clusters,df,first_effective,second_effective,before,after,least_balanced,decision,unadjusted,first_mean,second_mean,difference,low,high,se,p,second_measure,first_closer,second_closer,missing_low,missing_high,year,earlier,later,direction_holds,holm,follow
+statin,atorvastatin,simvastatin,1,159,257,67,74,45,77.328612,115.02761,0.55611102,0.011290802,quit_years,comparable,131.51718,2761.1489,2757.681,3.4679043,-90.911403,97.847211,46.859217,0.94133291,-0.049240704,13,27,-217.03939,286.38716,-31.839440079445012,-111.5607,,0,1,0
+statin,pravastatin,simvastatin,0,56,257,35,74,37,31.227532,84.641225,0.47929094,0.039927264,uses_ppi,comparable,-150.06295,2581.4069,2712.2821,-130.8752,-272.52854,10.778152,69.911102,0.069124116,-2.6349164,<10,27,-424.62798,69.472309,,84.295111,,0,1,0
+statin,lovastatin,simvastatin,0,66,257,44,74,38,29.795656,83.686758,0.67981559,0.033587815,smoking_2.0,little overlap,,,,,,,,,,<10,27,,,,,,,,0
+statin,rosuvastatin,simvastatin,0,54,257,42,74,37,32.490256,76.907865,0.60909154,0.046242069,other_medicines,comparable,-60.583641,2458.3418,2646.2517,-187.90992,-307.31508,-68.504763,58.930807,0.0029068632,-0.19572684,<10,27,-249.29084,186.70554,-305.939394373655,-229.28416,,0,0.081392168,0
+fibrate,fenofibrate,gemfibrozil,0,,,,,,,,,,,few users,,,,,,,,,,,,,,,,,,,0
+beta,carvedilol,atenolol,0,48,123,33,59,30,22.879458,39.373411,1.1303156,0.21566241,log_days,little overlap,,,,,,,,,,<10,<10,,,,,,,,0
+calcium,nifedipine,amlodipine,0,,,,,,,,,,,few users,,,,,,,,,,,,,,,,,,,0
+calcium,felodipine,amlodipine,0,,,,,,,,,,,few users,,,,,,,,,,,,,,,,,,,0
+ace,benazepril,lisinopril,0,,,,,,,,,,,few users,,,,,,,,,,,,,,,,,,,0
+ace,quinapril,lisinopril,0,,,,,,,,,,,few users,,,,,,,,,,,,,,,,,,,0
+arb,losartan,valsartan,0,56,64,42,40,20,25.783031,30.325647,0.67830056,0.12805998,DIQ010,little overlap,,,,,,,,,,<10,<10,,,,,,,,0
+arb,telmisartan,valsartan,0,,,,,,,,,,,few users,,,,,,,,,,,,,,,,,,,0
+sulfonylurea,glyburide,glipizide,0,47,91,37,56,27,27.323914,33.328596,0.5092994,0.082637679,female,little overlap,,,,,,,,,,<10,<10,,,,,,,,0
+sulfonylurea,glimepiride,glipizide,0,,,,,,,,,,,few users,,,,,,,,,,,,,,,,,,,0
+glitazone,rosiglitazone,pioglitazone,0,,,,,,,,,,,few users,,,,,,,,,,,,,,,,,,,0
+ppi,pantoprazole,omeprazole,0,38,183,,,,,,,,,few exams,,,,,,,,,,<10,12,,,,,,,,0
+ppi,lansoprazole,omeprazole,0,47,183,33,64,33,28.105054,65.322739,0.40665832,0.040127719,other_medicines,little overlap,,,,,,,,,,<10,12,,,,,,,,0
+h2,ranitidine,famotidine,0,,,,,,,,,,,few users,,,,,,,,,,,,,,,,,,,0
+ssri,citalopram,sertraline,0,52,72,35,43,21,31.233849,29.529692,1.0065204,0.10567062,uses_fibrate,little overlap,,,,,,,,,,<10,<10,,,,,,,,0
+ssri,paroxetine,sertraline,0,37,72,,,,,,,,,few exams,,,,,,,,,,<10,<10,,,,,,,,0
+ssri,fluoxetine,sertraline,0,46,72,35,43,21,22.683455,27.904359,0.6827287,0.11236635,MCQ010,little overlap,,,,,,,,,,<10,<10,,,,,,,,0
+ssri,escitalopram,sertraline,0,44,72,32,43,20,24.634118,32.338523,0.59033089,0.14527088,race_ethnicity_1.0,little overlap,,,,,,,,,,<10,<10,,,,,,,,0
+snri,duloxetine,venlafaxine,0,,,,,,,,,,,few users,,,,,,,,,,,,,,,,,,,0
+benzodiazepine,lorazepam,alprazolam,0,,,,,,,,,,,few users,,,,,,,,,,,,,,,,,,,0
+benzodiazepine,clonazepam,alprazolam,0,31,49,,,,,,,,,few exams,,,,,,,,,,<10,<10,,,,,,,,0
+benzodiazepine,diazepam,alprazolam,0,,,,,,,,,,,few users,,,,,,,,,,,,,,,,,,,0
+nsaid,ibuprofen,naproxen,0,31,31,,,,,,,,,few exams,,,,,,,,,,<10,<10,,,,,,,,0
+nsaid,celecoxib,naproxen,0,,,,,,,,,,,few users,,,,,,,,,,,,,,,,,,,0
