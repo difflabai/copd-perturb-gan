@@ -8,7 +8,7 @@ We could assess **170 of 529 medicines**. All 170 fell short. We still need more
 
 ![COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.](docs/decision.svg)
 
-**Two early hits didn’t repeat.** Vorinostat and nadolol cleared our gene target at six hours in one lab. Both missed at 24 hours in another. Neither test measured breathing. [See the chart](#donor-check)
+**For 209 of the 359, we need different lab tests.** Even if we changed the blood estimate, every available pair missed the gene target or raised a growth warning. [See what’s missing](#missing-tests)
 
 **We can plan better tests for 8 medicines.** Two labs measured cell health near both levels. Riluzole is one of the eight. We still need both gene readings for each medicine. [See the 8 medicines](#paired-checks)
 
@@ -53,13 +53,17 @@ We gave 33 methods the same 428 medicines. For each of their ten picks, we compa
 
 ![At the high level the first and later plates agreed 64% of the time. At lower levels they agreed 57%. Both ParticleGAN retries matched 57% of the high-level comparisons.](docs/order.svg)
 
+**Could more data show that ParticleGAN chose better medicines?** Both runs picked the same ten as at least one comparison method. Across all 440 medicines, neither run ranked the gene changes as well as chemical similarity did. [Compare all rankings](research/treatment/what_changes/MODELS.md)
+
+**Two early hits didn’t repeat.** Vorinostat and nadolol cleared our gene target at six hours in one lab. Both missed at 24 hours in another. Neither test measured breathing. [See the chart](#donor-check)
+
 ParticleGAN 0.18.1 helped us combine four clues about each drug. We used its chemical structure, predictions from our trained models, Google’s CellGemma results and measurements in other cells. ParticleGAN also generated cell profiles for CellGemma. We saved each method’s ten choices before checking them against the lab results.
 
 The earlier test counted a single gene result. Chemical similarity found four in ten and ParticleGAN found one in ten in each run. [Original scores](research/treatment/repurpose/performance.csv)
 
 Using measured cell profiles in place of the generated ones left the repeat counts unchanged. [See the runs](research/treatment/shared_tests/methods.csv)
 
-**How much testing could we save?** We can reuse growth data for 27 pairs. Just 3 pairs would check at least one drug on every side of a model disagreement those 27 could reach. Even all 27 would leave too many missing results to settle a new comparison. [See the minimum set](research/treatment/shared_tests/README.md#which-gaps-should-we-close-first)
+**What could we settle with one complete result?** Calcipotriene is the last unknown in four comparisons. We’d need new gene and growth measurements. [Which comparisons?](research/treatment/what_changes/README.md)
 
 **Can we predict what’s missing?** We hid 2,063 lower readings for 303 medicines. In ten picks, ParticleGAN found two positive readings. A simpler method found three. A second lung cell study let us check four more medicines separately. None gave a reliable lead. [See the comparison](research/treatment/levels/README.md)
 
