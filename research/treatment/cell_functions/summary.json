@@ -1,0 +1,116 @@
+{
+  "study": "copd",
+  "broad": 2704,
+  "overlap": 259,
+  "broad_list": 51,
+  "chosen": 13,
+  "all_substances": 461,
+  "unknown": 83,
+  "warn": 130,
+  "retained": 272,
+  "lost_warnings": 71,
+  "present": 37,
+  "matched": 59,
+  "extra": 22,
+  "verified": 35,
+  "assessed": 50,
+  "unresolved": 9,
+  "added_assessed": 14,
+  "both_targets": 7,
+  "gaps": 33,
+  "gaps_tested": 28,
+  "new": 15,
+  "missing_added": 13,
+  "flags": 18,
+  "missing_flags": 11,
+  "extra_flags": 9,
+  "flag_sensitivity": 19,
+  "within_flags": [
+    "bortezomib",
+    "doxorubicin"
+  ],
+  "within_unknown": 8,
+  "within_no": 8,
+  "ten": {
+    "ranked": 58,
+    "known": 49,
+    "reported": 17,
+    "compared": 230,
+    "choices": [
+      {
+        "method": "CellGemma drug",
+        "warnings": 1,
+        "unknown": 0
+      },
+      {
+        "method": "ParticleGAN",
+        "warnings": 3,
+        "unknown": 1
+      },
+      {
+        "method": "ParticleGAN repeat",
+        "warnings": 5,
+        "unknown": 0
+      },
+      {
+        "method": "Measured substitute",
+        "warnings": 3,
+        "unknown": 1
+      },
+      {
+        "method": "Measured substitute repeat",
+        "warnings": 5,
+        "unknown": 0
+      }
+    ],
+    "shared": 20
+  },
+  "salts": {
+    "ranked": 59,
+    "known": 50,
+    "reported": 17,
+    "compared": 230,
+    "choices": [
+      {
+        "method": "CellGemma drug",
+        "warnings": 1,
+        "unknown": 0
+      },
+      {
+        "method": "ParticleGAN",
+        "warnings": 3,
+        "unknown": 1
+      },
+      {
+        "method": "ParticleGAN repeat",
+        "warnings": 5,
+        "unknown": 0
+      },
+      {
+        "method": "Measured substitute",
+        "warnings": 3,
+        "unknown": 1
+      },
+      {
+        "method": "Measured substitute repeat",
+        "warnings": 5,
+        "unknown": 0
+      }
+    ],
+    "shared": 20
+  },
+  "nearby": {
+    "medicines": 43,
+    "pairs": 133,
+    "different": 16,
+    "within": 53,
+    "disagree_within": 5
+  },
+  "wide": {
+    "medicines": 43,
+    "pairs": 337,
+    "different": 47,
+    "within": 131,
+    "disagree_within": 13
+  }
+}
