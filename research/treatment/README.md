@@ -4,7 +4,7 @@
 
 ![COPD. Of 529 medicines, 0 passed both checks, 166 fell short and 363 had too little data.](../../docs/decision.svg)
 
-**A second lab had results for six medicines we couldn’t compare.** None moved gene activity in the desired direction at both levels. [See the six results](tahoe/README.md) · [What happened in people?](clinical_overlap/README.md)
+**We could compare patient groups for 14 of the 363 medicines missing lab data.** In the larger lung scan study, losartan didn’t slow emphysema. Simvastatin didn’t reduce flare-ups. [Why these two moved down the list](direct_trials/README.md) · [Six results from another lab](tahoe/README.md)
 
 ## What’s worth testing next in the lab?
 
