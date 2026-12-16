@@ -31,7 +31,6 @@ azelastine,CHEMBL639,lower,0.00246,0.00246,first reference,,0,0,0,two to compare
 baricitinib,CHEMBL2105759,lower,0.132616,0.132616,first reference,earlier plan,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
 belumosudil,CHEMBL2005186,lower,0.005199999999999705,0.005199999999999705,second reference,earlier plan,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
 benazepril,CHEMBL838,lower,0.015179999999999989,0.015179999999999989,first reference,,0,0,0,two to compare,2,2,2,0,2,2,1,2,2
-benzydamine,CHEMBL12610,blood,,,none,,0,0,0,no peak,,,,,,,,,
 benzyl alcohol,CHEMBL720,blood,,,none,,0,0,0,no peak,,,,,,,,,
 betahistine,CHEMBL24441,blood,,,none,,0,0,0,no peak,,,,,,,,,
 betaxolol,CHEMBL423,blood,,,none,,0,0,0,no peak,,,,,,,,,
@@ -83,7 +82,7 @@ cyclopentolate,CHEMBL1201338,blood,,,none,,0,0,0,no peak,,,,,,,,,
 cycloserine,CHEMBL771,single,266.40000000000003,266.40000000000003,first reference,,0,0,0,top reading fixed,1,blocked,blocked,1,blocked,2,1,blocked,blocked
 cyproheptadine,CHEMBL516,uncertain,0.0,0.10438195444771507,total upper bound,,0,0,0,no positive lower estimate,,,,,,,,,
 dabrafenib,CHEMBL2028663,single,0.014580000000000013,0.014580000000000013,product table,,1,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
-danazol,CHEMBL1479,blood,,,none,,0,0,0,no peak,,,,,,,,,
+danazol,CHEMBL1479,lower,0.0,0.7517861217377905,total upper bound,,0,0,0,no positive lower estimate,,,,,,,,,
 daunorubicin,CHEMBL178,uncertain,0.03131220072565144,0.2132518586761601,adult study,,0,0,0,different pairs by estimate,blocked,blocked,blocked,0,blocked,blocked,blocked,blocked,blocked
 deferiprone,CHEMBL70927,single,129.42000000000002,129.42000000000002,second reference,,0,0,0,top reading fixed,1,blocked,blocked,1,blocked,2,0,blocked,blocked
 deoxycholic acid,CHEMBL406393,single,0.052000000000000005,0.052000000000000005,second reference,,1,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
@@ -93,7 +92,7 @@ dexbrompheniramine,CHEMBL1201287,blood,,,none,,0,0,0,no peak,,,,,,,,,
 dexrazoxane,CHEMBL1738,blood,,,none,,1,0,0,no peak,,,,,,,,,
 dextromethorphan,CHEMBL52440,lower,0.27299999999999996,0.27299999999999996,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
 diazepam,CHEMBL12,lower,0.0244,0.0244,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
-dicyclomine,CHEMBL1123,blood,,,none,,3,1,0,no peak,,,,,,,,,
+dicyclomine,CHEMBL1123,lower,0.0,0.163072628225426,total upper bound,,3,1,0,no positive lower estimate,,,,,,,,,
 digoxin,CHEMBL1751,lower,0.0024000000000000002,0.0024000000000000002,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
 dihydroergotamine,CHEMBL1732,lower,0.00025900000000000006,0.00025900000000000006,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
 dinoprostone,CHEMBL548,blood,,,none,,0,0,0,no peak,,,,,,,,,
@@ -197,12 +196,12 @@ mebendazole,CHEMBL685,lower,0.006500000000000001,0.006500000000000001,first refe
 mecamylamine,CHEMBL267936,uncertain,0.0,0.3855441851568478,total upper bound,,0,0,0,no positive lower estimate,,,,,,,,,
 meclizine,CHEMBL1623,lower,0.0003839999999999782,0.0003839999999999782,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
 mefloquine,CHEMBL416956,blood,,,none,,0,0,0,no peak,,,,,,,,,
-megestrol acetate,CHEMBL1201139,blood,,,none,,0,0,0,no peak,,,,,,,,,
+megestrol acetate,CHEMBL1201139,lower,0.0,4.207887318082992,total upper bound,,0,0,0,no positive lower estimate,,,,,,,,,
 melatonin,CHEMBL45,lower,0.0029352999999999996,0.0029352999999999996,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
 melphalan,CHEMBL852,lower,0.0603,0.0603,first reference,earlier plan,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
 meropenem,CHEMBL127,single,128.412,128.412,first reference,,0,0,0,top reading fixed,1,blocked,blocked,1,blocked,2,1,blocked,blocked
 mesalamine,CHEMBL704,lower,7.808999999999999,7.808999999999999,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
-metaxalone,CHEMBL1079604,blood,,,none,,0,0,0,no peak,,,,,,,,,
+metaxalone,CHEMBL1079604,uncertain,0.0,16.632317315688617,total upper bound,,0,0,0,no positive lower estimate,,,,,,,,,
 methotrexate,CHEMBL34259,lower,2.3499999999999996,2.3499999999999996,first reference,new plan,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
 methylergonovine,CHEMBL1201356,lower,0.005017,0.005017,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
 methyltestosterone,CHEMBL1395,blood,,,none,,0,0,0,no peak,,,,,,,,,
@@ -265,7 +264,7 @@ paroxetine,CHEMBL490,single,0.015,0.015,first reference,,4,0,0,"one to compare, 
 penciclovir,CHEMBL1540,single,11.373999999999999,11.373999999999999,first reference,,0,0,0,top reading fixed,1,blocked,blocked,1,blocked,2,0,blocked,blocked
 pentobarbital,CHEMBL448,single,21.5254,21.5254,first reference,,0,0,0,top reading fixed,1,blocked,blocked,1,blocked,2,1,blocked,blocked
 phenelzine,CHEMBL1089,blood,,,none,,0,0,0,no peak,,,,,,,,,
-phenylephrine,CHEMBL1215,blood,,,none,,0,0,0,no peak,,,,,,,,,
+phenylephrine,CHEMBL1215,lower,0.0,0.02686474331371705,total upper bound,,0,0,0,no positive lower estimate,,,,,,,,,
 pimavanserin,CHEMBL2111101,lower,0.011664099999999995,0.011664099999999995,first reference,,4,0,0,two to compare,2,2,2,0,2,2,1,2,2
 pimozide,CHEMBL1423,lower,0.0055000000000000005,0.0055000000000000005,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
 pindolol,CHEMBL500,lower,0.07447999999999999,0.07447999999999999,first reference,earlier plan,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
@@ -276,7 +275,7 @@ pravastatin,CHEMBL1144,lower,0.05,0.05,first reference,,0,0,0,two to compare,2,2
 prazosin,CHEMBL2,lower,0.00255,0.00255,first reference,earlier plan,3,0,0,two to compare,2,2,2,0,2,2,2,2,2
 prednisone,CHEMBL635,single,0.10175,0.10175,first reference,new plan,0,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
 primidone,CHEMBL856,single,18.630000000000003,18.630000000000003,first reference,,0,0,0,top reading fixed,1,blocked,blocked,1,blocked,2,1,blocked,blocked
-procarbazine,CHEMBL1321,blood,,,none,,0,0,0,no peak,,,,,,,,,
+procarbazine,CHEMBL1321,uncertain,0.0,3.126920435238405,total upper bound,,0,0,0,no positive lower estimate,,,,,,,,,
 prochlorperazine,CHEMBL728,lower,0.0026030447761194037,0.0026030447761194037,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
 progesterone,CHEMBL103,lower,0.00579,0.00579,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
 promethazine,CHEMBL643,lower,0.07069999999999996,0.07069999999999996,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
@@ -314,7 +313,7 @@ suvorexant,CHEMBL1083659,lower,0.0068000000000000005,0.0068000000000000005,first
 talazoparib,CHEMBL3137320,single,0.01118,0.01118,second reference,,0,0,0,"one to compare, two to pursue a match",1,2,2,1,2,2,1,2,2
 tamoxifen,CHEMBL83,lower,0.0017000000000000001,0.0017000000000000001,first reference,,15,0,1,two to compare,2,2,2,0,2,2,2,2,2
 tamsulosin,CHEMBL836,lower,0.0017000000000000001,0.0017000000000000001,first reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
-tazarotene,CHEMBL1657,blood,,,none,,0,0,0,no peak,,,,,,,,,
+tazarotene,CHEMBL1657,lower,0.0,3.596313778377163e-05,total upper bound,,0,0,0,no positive lower estimate,,,,,,,,,
 telmisartan,CHEMBL1017,lower,0.00585,0.00585,first reference,,3,1,0,two to compare,2,2,2,0,2,2,2,2,2
 terazosin,CHEMBL611,lower,0.022900000000000004,0.022900000000000004,first reference,,6,0,0,two to compare,2,2,2,0,2,2,2,2,2
 terbinafine,CHEMBL822,lower,0.000235,0.000235,second reference,,0,0,0,two to compare,2,2,2,0,2,2,2,2,2
