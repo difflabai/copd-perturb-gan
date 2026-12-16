@@ -139,6 +139,14 @@ def read_inputs(root, fetch):
         x[col] = pd.to_numeric(
             x[col].replace({"NA": np.nan, "": np.nan}), errors="raise"
         )
+    controls = x[x.TAG.isin(["NC-0", "NC-1", "B"])]
+    print(
+        "Control codes",
+        controls.groupby(["series", "TAG", "DRUG_ID", "CONC"], dropna=False)
+        .size()
+        .to_dict(),
+        flush=True,
+    )
     print(
         "Matching wells",
         x[x.DRUG_ID.isin(table.DRUG_ID.dropna())]
@@ -160,7 +168,12 @@ def summarize_plate(g, drug_ids):
         raise ValueError("Conflicting plate context")
     controls = {}
     for k in ["NC-0", "NC-1", "B"]:
-        keep = ~multiple & data.TAG.eq(k) & data.DRUG_ID.isna()
+        # The example NC-1 control on page 1 of the GDSC guide has ID 4000.
+        # A DMSO tag at a drugged position is an auxiliary label, not a control.
+        identity = data.DRUG_ID.isna()
+        if k == "NC-1":
+            identity |= data.DRUG_ID.eq(4000)
+        keep = ~multiple & data.TAG.eq(k) & identity & data.CONC.isna()
         values = data.loc[keep, "INTENSITY"].dropna().to_numpy()
         if not np.isfinite(values).all():
             raise ValueError("Bad controls")
