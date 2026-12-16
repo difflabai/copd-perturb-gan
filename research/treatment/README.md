@@ -6,7 +6,7 @@
 
 **We could compare patient groups for 14 of the 360 medicines missing lab data.** In the larger lung scan study, losartan didn’t slow emphysema. Simvastatin didn’t reduce flare-ups. [Why these two moved down the list](direct_trials/README.md) · [Six results from another lab](tahoe/README.md)
 
-Blood studies let us check three more medicines. All three fell short. For avanafil, we found two lower levels worth measuring in lung cells. [What changed](exposure_gaps/README.md)
+**We can plan gene tests for 14 more medicines.** We’d put 3 earlier plans on hold after conflicting growth tests. [Which tests are still worth doing?](growth_panels/README.md) · [Blood levels](exposure_gaps/README.md)
 
 ## What’s worth testing next in the lab?
 

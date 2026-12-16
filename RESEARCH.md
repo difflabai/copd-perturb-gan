@@ -10,7 +10,7 @@ We could assess **169 of 529 medicines**. All 169 fell short. We still need more
 
 **We could compare patient groups for 14 of the 360 medicines missing lab data.** In the larger lung scan study, losartan didn’t slow emphysema. Simvastatin didn’t reduce flare-ups. [Why these two moved down the list](research/treatment/direct_trials/README.md) · [Six results from another lab](research/treatment/tahoe/README.md)
 
-[Three more drugs fell short](research/treatment/exposure_gaps/README.md). For avanafil, we found two lower levels to test. [Could drug binding explain the gaps?](research/treatment/media_limits/README.md)
+**We found two levels to test for 14 more medicines.** Another growth test raised concerns about 3 earlier plans. [Which tests are still worth doing?](#growth-data) · [Blood levels](research/treatment/exposure_gaps/README.md) · [Drug binding](research/treatment/media_limits/README.md)
 
 1. **Gene activity.** Did the drug move gene activity away from the pattern we saw in damaged airways? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
