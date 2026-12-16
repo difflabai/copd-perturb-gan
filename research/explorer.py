@@ -431,6 +431,13 @@ def panel(rows, url):
     <p>Some studies measured all of the drug in blood. Only part may be free. If even the total is below the lowest lab level, we know to look for a lower test. That still counts as missing data.</p>
     <p><a href="{url}/blob/main/research/treatment/exposure_gaps/README.md">What changed for each medicine</a> · <a href="blood.csv" download>Measurements and sources (CSV)</a></p>
   </details>
+  <details id="binding">
+    <summary>Could the cells have received less drug than we thought?</summary>
+    <p>Yes. Some drug can stick to proteins in the dish. We checked every pair the same rules would select if less of the drug reached the cells.</p>
+    <p><strong>For 101 of the 360 open cases, that could bring two readings into range.</strong> Every possible pair still missed the gene target for 100. Midostaurin failed a separate check for smoking history.</p>
+    <p>Even without a blood limit, 146 of the 360 need more lab readings. Only two drugs could pass both checks at any cutoff. Neither held up. We don’t know how much was free in these experiments. The results above haven’t changed.</p>
+    <p><a href="{url}/blob/main/research/treatment/media_limits/README.md">What could change the result</a> · <a href="binding.csv" download>All comparisons (CSV)</a></p>
+  </details>
   <details id="people">
     <summary>What did the trials tell us about the 360 gaps?</summary>
     <p>We found 16 medicines mentioned in trials. For 14, we could compare people who received the drug with people who didn’t. Some studies looked at a different condition, a side effect or a lab measurement.</p>

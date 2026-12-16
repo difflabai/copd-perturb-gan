@@ -47,7 +47,7 @@
     </figure>
     <div class="context">
       <p><strong>We could compare patient groups for 14 of the 360 medicines missing lab data.</strong> In the larger lung scan study, losartan didn’t slow emphysema. Simvastatin didn’t reduce flare-ups. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/direct_trials/README.md">Why these two moved down the list</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/tahoe/README.md">Six results from another lab</a></p>
-<p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/exposure_gaps/README.md">Three more drugs fell short</a>. For avanafil, we found two lower levels to test.</p>
+<p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/exposure_gaps/README.md">Three more drugs fell short</a>. For avanafil, we found two lower levels to test. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/media_limits/README.md">Could drug binding explain the gaps?</a></p>
 
       <details id="checks">
         <summary>What were the two checks?</summary>
@@ -149,6 +149,13 @@
     <p>Of 23 medicines with new blood data, we could compare three. Azelaic acid, clofarabine and tryptophan fell short on gene activity. For 13 others, even the lowest lab level was too high. The other seven lacked a clear pair.</p>
     <p>Some studies measured all of the drug in blood. Only part may be free. If even the total is below the lowest lab level, we know to look for a lower test. That still counts as missing data.</p>
     <p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/exposure_gaps/README.md">What changed for each medicine</a> · <a href="blood.csv" download>Measurements and sources (CSV)</a></p>
+  </details>
+  <details id="binding">
+    <summary>Could the cells have received less drug than we thought?</summary>
+    <p>Yes. Some drug can stick to proteins in the dish. We checked every pair the same rules would select if less of the drug reached the cells.</p>
+    <p><strong>For 101 of the 360 open cases, that could bring two readings into range.</strong> Every possible pair still missed the gene target for 100. Midostaurin failed a separate check for smoking history.</p>
+    <p>Even without a blood limit, 146 of the 360 need more lab readings. Only two drugs could pass both checks at any cutoff. Neither held up. We don’t know how much was free in these experiments. The results above haven’t changed.</p>
+    <p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/media_limits/README.md">What could change the result</a> · <a href="binding.csv" download>All comparisons (CSV)</a></p>
   </details>
   <details id="people">
     <summary>What did the trials tell us about the 360 gaps?</summary>
