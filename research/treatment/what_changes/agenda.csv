@@ -1,0 +1,75 @@
+study,key,name,result,gap,held_readings,levels,wells_levels,exclude_primary,exclude_consistent,with_checks,question,methods,top_tens,cell,screen,matched_pair,strict,status,tissue_caution,original,high_uM,low_uM,lowest_estimate_uM,planning_limit_uM,gene_readings,all_touched,all_fully_covered,distinct_touched,distinct_fully_covered,pg_touched,pg_fully_covered
+copd,CHEMBL709,alfuzosin,Too little data,lower,need another level,1,1,0,0,2,two to compare,3,CellGemma drug|Linked measured|Linked generated,,,,,,,,,,,,,90,0,52,0,6,0
+copd,CHEMBL376359,alogliptin,Too little data,single,gene target missed,3,3,1,1,2,"one to compare, two to pursue a match",1,CellGemma drug,,,,,,,,,,,,,32,0,27,0,2,0
+copd,CHEMBL1111,ambrisentan,Too little data,single,gene target missed,12,12,1,1,2,"one to compare, two to pursue a match",2,CellGemma measured|CellGemma generated,,,,,,,,,,,,,62,0,52,0,4,0
+copd,CHEMBL633,amiodarone,Too little data,lower,need another level,1,1,0,0,2,two to compare,1,Random search,,,,,,,,,,,,,32,0,27,0,2,0
+copd,CHEMBL1487,atorvastatin,Too little data,lower,gene target missed,9,12,1,0,2,two to compare,9,Full measured|Regression|Regression without ParticleGAN|Example mean|Gaussian search|Example mean repeat|ParticleGAN 750 repeat|ParticleGAN repeat|Measured substitute repeat,,,,,,,,,,,,,216,0,132,0,32,0
+copd,CHEMBL1963681,avanafil,Too little data,lower,gene target missed,6,14,1,0,2,two to compare,1,Three neighbors,,,,,,,,,,,,,32,0,27,0,2,0
+copd,CHEMBL1289926,axitinib,Too little data,lower,gene target missed,8,8,1,0,2,two to compare,1,ParticleGAN 300 repeat,,,,,,,,,,,,,32,0,27,0,2,0
+copd,CHEMBL1023,bexarotene,Too little data,lower,gene target missed,12,12,1,0,2,two to compare,1,Example mean,,,,,,,,,,,,,32,0,27,0,2,0
+copd,CHEMBL1370,budesonide,Too little data,lower,need another level,1,1,0,0,2,two to compare,1,Assay networks,,,,,,,,,,,,,32,0,27,0,2,0
+copd,CHEMBL2105717,cabozantinib,Too little data,lower,gene target missed,15,15,1,0,2,two to compare,8,Regression|Regression without ParticleGAN|Example mean|ParticleGAN 300|Example mean repeat|ParticleGAN 750 repeat|ParticleGAN repeat|Measured substitute repeat,,,,,,,,,,,,,200,0,115,0,32,0
+copd,CHEMBL1200666,calcipotriene,Too little data,lower,gene target missed,5,5,1,1,2,two to compare,6,ChemBERTa|PC3|Other cells|Random search|Example mean repeat|ParticleGAN repeat,,,,,,,,,,,,,162,4,115,1,32,2
+copd,CHEMBL846,calcitriol,Too little data,lower,gene target missed,3,3,1,1,2,two to compare,5,PC3|PC3 transfer|Other cells|Example mean|Random search,,,,,,,,,,,,,140,0,115,0,10,0
+copd,CHEMBL1014,candesartan cilexetil,Too little data,lower,need another level,1,1,0,0,2,two to compare,1,ChemBERTa,,,,,,,,,,,,,32,0,27,0,2,0
+copd,CHEMBL723,carvedilol,Too little data,lower,gene target missed,3,3,1,0,,no positive lower estimate,3,MCF7|Gaussian search|Random search repeat,,,,,,,,,,,,,90,0,75,0,6,0
+copd,CHEMBL240597,chenodiol,Too little data,lower,need another level,1,1,0,0,2,two to compare,1,MCF7 transfer,,,,,,,,,,,,,32,0,27,0,2,0
+copd,CHEMBL515,chlorambucil,Too little data,single,gene target missed,12,12,1,0,2,"one to compare, two to pursue a match",2,MCF7|ParticleGAN 750,,,,,,,,,,,,,62,0,52,0,4,0
+copd,CHEMBL71,chlorpromazine,Too little data,single,gene target missed,6,9,1,0,2,"one to compare, two to pursue a match",1,Random search repeat,,,,,,,,,,,,,32,0,27,0,2,0
+copd,CHEMBL1413,ciclopirox,Too little data,uncertain,gene target missed,6,6,1,0,,no positive lower estimate,12,MCF7 transfer|Joint transfer|Full measured|Full generated|Regression|Regression without ParticleGAN|Example mean|ParticleGAN 300|Example mean repeat|ParticleGAN 750 repeat|ParticleGAN repeat|Measured substitute repeat,,,,,,,,,,,,,252,0,171,0,32,0
+copd,CHEMBL104,clotrimazole,Too little data,lower,need another level,1,1,0,0,2,two to compare,1,PC3 transfer,A549,PRISM,True,False,limited documentation,,False,0.009765625,0.00244140625,0.0436,0.0218,2,32,0,27,0,2,0
+copd,CHEMBL2146883,cobimetinib,Too little data,lower,gene target missed,8,14,1,0,2,two to compare,8,Fingerprint|Three neighbors|ChemBERTa|Linked measured|Linked generated|Full measured|Full generated|ParticleGAN 300 repeat,,,,,,,,,,,,,200,0,147,0,16,0
+copd,CHEMBL2028663,dabrafenib,Too little data,single,gene target missed,15,17,1,0,2,"one to compare, two to pursue a match",1,Three neighbors,,,,,,,,,,,,,32,0,27,0,2,0
+copd,CHEMBL406393,deoxycholic acid,Too little data,single,gene target missed,7,7,1,0,2,"one to compare, two to pursue a match",1,Assay networks,,,,,,,,,,,,,32,0,27,0,2,0
+copd,CHEMBL1172,desloratadine,Too little data,lower,need another level,1,1,0,0,2,two to compare,11,MCF7|MCF7 transfer|Joint transfer|Other cells|Regression|Regression without ParticleGAN|Gaussian search|Random search|ParticleGAN 300|Gaussian search repeat|Random search repeat,,,,,,,,,,,,,242,0,180,0,22,0
+copd,CHEMBL1738,dexrazoxane,Too little data,blood,need another level,1,1,0,0,,no peak,1,PC3 transfer,,,,,,,,,,,,,32,0,27,0,2,0
+copd,CHEMBL1123,dicyclomine,Too little data,lower,need another level,1,1,0,0,,no positive lower estimate,3,ParticleGAN 750|ParticleGAN|Measured substitute,,,,,,,,,,,,,90,0,52,0,32,0
+copd,CHEMBL932,dipyridamole,Too little data,lower,gene target missed,6,6,1,1,2,two to compare,1,CellGemma drug,,,,,,,,,,,,,32,0,27,0,2,0
+copd,CHEMBL92,docetaxel anhydrous,Too little data,lower,need another level,1,1,0,0,2,two to compare,2,CellGemma measured|CellGemma generated,A549,GDSC2-Glo-4-NC-0-1007,False,False,Sanger only,,False,3.95458290847463e-05,1.2506587313328999e-05,0.1784,0.089200000000000002,2,62,0,52,0,4,0
+copd,CHEMBL707,doxazosin,Too little data,lower,gene target missed,12,12,1,1,2,two to compare,2,Fingerprint|Three neighbors,,,,,,,,,,,,,62,0,52,0,4,0
+copd,CHEMBL1908360,everolimus,Too little data,lower,need another level,1,1,0,0,2,two to compare,1,ChemBERTa,,,,,,,,,,,,,32,0,27,0,2,0
+copd,CHEMBL1480,felodipine,Too little data,lower,gene target missed,12,12,1,1,2,two to compare,1,Assay networks,,,,,,,,,,,,,32,0,27,0,2,0
+copd,CHEMBL314854,fingolimod,Too little data,blood,gene target missed,14,14,1,0,,no peak,1,PC3 transfer,,,,,,,,,,,,,32,0,27,0,2,0
+copd,CHEMBL1501,fluocinonide,Too little data,blood,need another level,1,1,0,0,,no peak,2,ChemBERTa|Assay networks,,,,,,,,,,,,,62,0,52,0,4,0
+copd,CHEMBL726,fluphenazine,Too little data,lower,gene target missed,6,6,1,1,2,two to compare,7,Full measured|Full generated|Random search|Example mean repeat|ParticleGAN 750 repeat|ParticleGAN repeat|Measured substitute repeat,,,,,,,,,,,,,182,0,115,0,32,0
+copd,CHEMBL1200845,halcinonide,Too little data,blood,gene target missed,3,3,1,1,,no peak,4,CellGemma measured|CellGemma generated|Linked measured|Linked generated,,,,,,,,,,,,,116,0,75,0,8,0
+copd,CHEMBL64391,itraconazole,Too little data,lower,gene target missed,6,6,1,1,2,two to compare,1,PC3 transfer,,,,,,,,,,,,,32,0,27,0,2,0
+copd,CHEMBL2010601,ivacaftor,Too little data,single,gene target missed,6,6,1,1,2,"one to compare, two to pursue a match",1,PC3,,,,,,,,,,,,,32,0,27,0,2,0
+copd,CHEMBL480,lansoprazole,Too little data,lower,need another level,1,1,0,0,2,two to compare,3,MCF7 transfer|ParticleGAN 300|Gaussian search repeat,,,,,,,,,,,,,90,0,75,0,6,0
+copd,CHEMBL960,leflunomide,Too little data,blood,gene target missed,6,7,1,0,,no peak,1,Fingerprint,,,,,,,,,,,,,32,0,27,0,2,0
+copd,CHEMBL1201191,levocetirizine,Too little data,lower,gene target missed,2,6,1,0,2,two to compare,1,Assay networks,,,,,,,,,,,,,32,0,27,0,2,0
+copd,CHEMBL503,lovastatin,Too little data,lower,need another level,1,1,0,0,2,two to compare,2,PC3|PC3 transfer,,,,,,,,,,,,,62,0,52,0,4,0
+copd,CHEMBL1237021,lurasidone,Too little data,lower,gene target missed,6,6,1,0,2,two to compare,4,Assay networks|ParticleGAN 750|ParticleGAN|Measured substitute,,,,,,,,,,,,,116,0,75,0,32,0
+copd,CHEMBL1276308,mifepristone,Too little data,lower,need another level,1,1,0,0,2,two to compare,3,ParticleGAN 750|ParticleGAN|Measured substitute,,,,,,,,,,,,,90,0,52,0,32,0
+copd,CHEMBL507361,mirdametinib,Too little data,lower,gene target missed,13,18,1,0,,no positive lower estimate,11,Fingerprint|Three neighbors|CellGemma measured|CellGemma generated|Linked measured|Linked generated|Full measured|Full generated|ParticleGAN 750|ParticleGAN|Measured substitute,,,,,,,,,,,,,242,0,171,0,32,0
+copd,CHEMBL86304,moclobemide,Too little data,lower,need another level,1,6,0,0,2,two to compare,3,ParticleGAN 750|ParticleGAN|Measured substitute,,,,,,,,,,,,,90,0,52,0,32,0
+copd,CHEMBL1161,mometasone furoate,Too little data,lower,need another level,1,1,0,0,2,two to compare,1,CellGemma drug,,,,,,,,,,,,,32,0,27,0,2,0
+copd,CHEMBL1140,niacinamide,Too little data,blood,gene target missed,12,12,1,1,,no peak,1,Random search repeat,,,,,,,,,,,,,32,0,27,0,2,0
+copd,CHEMBL1401,nitazoxanide,Too little data,lower,need another level,1,1,0,0,2,two to compare,15,MCF7|Joint transfer|Full generated|Other cells|Regression|Regression without ParticleGAN|Gaussian search|Random search|ParticleGAN 300|Example mean repeat|Gaussian search repeat|Random search repeat|ParticleGAN 750 repeat|ParticleGAN repeat|Measured substitute repeat,,,,,,,,,,,,,270,0,192,0,32,0
+copd,CHEMBL175247,orlistat,Too little data,lower,gene target missed,2,12,1,0,2,two to compare,1,Random search repeat,,,,,,,,,,,,,32,0,27,0,2,0
+copd,CHEMBL3353410,osimertinib,Too little data,lower,gene target missed,9,10,1,0,2,two to compare,2,Joint transfer|Gaussian search repeat,,,,,,,,,,,,,62,0,52,0,4,0
+copd,CHEMBL19224,papaverine,Too little data,single,gene target missed,3,3,1,1,2,"one to compare, two to pursue a match",1,PC3 transfer,,,,,,,,,,,,,32,0,27,0,2,0
+copd,CHEMBL1200622,paricalcitol,Too little data,lower,gene target missed,7,7,1,0,,no positive lower estimate,1,ChemBERTa,,,,,,,,,,,,,32,0,27,0,2,0
+copd,CHEMBL490,paroxetine,Too little data,single,gene target missed,13,14,1,0,2,"one to compare, two to pursue a match",4,MCF7 transfer|Gaussian search|Gaussian search repeat|Random search repeat,,,,,,,,,,,,,116,0,96,0,8,0
+copd,CHEMBL2111101,pimavanserin,Too little data,lower,gene target missed,8,12,1,0,2,two to compare,4,Three neighbors|PC3|Other cells|Example mean,,,,,,,,,,,,,116,0,96,0,8,0
+copd,CHEMBL2,prazosin,Too little data,lower,gene target missed,7,7,1,0,2,two to compare,3,Fingerprint|CellGemma drug|CellGemma measured,,,,,,,,,,,,,90,0,75,0,6,0
+copd,CHEMBL576982,quizartinib,Too little data,lower,gene target missed,19,19,1,0,2,two to compare,6,Fingerprint|CellGemma drug|CellGemma measured|CellGemma generated|Linked measured|Linked generated,,,,,,,,,,,,,162,0,115,0,12,0
+copd,CHEMBL81,raloxifene,Too little data,lower,gene target missed,11,19,1,0,2,two to compare,8,MCF7|MCF7 transfer|Joint transfer|Full measured|Full generated|ParticleGAN 300|Gaussian search repeat|ParticleGAN 300 repeat,,,,,,,,,,,,,200,0,160,0,16,0
+copd,CHEMBL744,riluzole,Too little data,lower,need another level,1,1,0,0,2,two to compare,3,ParticleGAN 750|ParticleGAN|Measured substitute,A549,PRISM,True,True,exact and reviewed,,True,0.00244140625,0.0006103515625,0.029559999999999999,0.029559999999999999,2,90,0,52,0,32,0
+copd,CHEMBL198362,rivaroxaban,Too little data,lower,need another level,1,1,0,0,2,two to compare,1,ChemBERTa,,,,,,,,,,,,,32,0,27,0,2,0
+copd,CHEMBL1614701,selumetinib,Too little data,lower,gene target missed,13,13,1,0,2,two to compare,1,Three neighbors,,,,,,,,,,,,,32,0,27,0,2,0
+copd,CHEMBL809,sertraline,Too little data,lower,need another level,1,1,0,0,2,two to compare,3,Gaussian search|Random search|Random search repeat,,,,,,,,,,,,,90,0,75,0,6,0
+copd,CHEMBL1064,simvastatin,Too little data,lower,gene target missed,12,14,1,0,2,two to compare,10,PC3|Joint transfer|Other cells|Regression|Regression without ParticleGAN|Random search|Example mean repeat|ParticleGAN 750 repeat|ParticleGAN repeat|Measured substitute repeat,,,,,,,,,,,,,230,0,147,0,32,0
+copd,CHEMBL413,sirolimus,Too little data,lower,gene target missed,5,6,1,0,2,two to compare,2,ChemBERTa|PC3 transfer,A549,legacy,False,False,earlier screen only,,True,1.0000000000000001e-05,9.9999999999999995e-07,0.001256,0.001256,2,62,0,52,0,4,0
+copd,CHEMBL1336,sorafenib,Too little data,lower,gene target missed,11,12,1,0,2,two to compare,1,ParticleGAN 300 repeat,,,,,,,,,,,,,32,0,27,0,2,0
+copd,CHEMBL83,tamoxifen,Too little data,lower,gene target missed,19,19,1,0,2,two to compare,15,MCF7|MCF7 transfer|Joint transfer|Other cells|Regression|Regression without ParticleGAN|Example mean|Gaussian search|Random search|ParticleGAN 300|Example mean repeat|Random search repeat|ParticleGAN 750 repeat|ParticleGAN repeat|Measured substitute repeat,,,,,,,,,,,,,270,0,192,0,32,0
+copd,CHEMBL1017,telmisartan,Too little data,lower,gene target missed,5,6,1,0,2,two to compare,3,ParticleGAN 750|ParticleGAN|Measured substitute,,,,,,,,,,,,,90,0,52,0,32,0
+copd,CHEMBL611,terazosin,Too little data,lower,need another level,1,1,0,0,2,two to compare,6,Fingerprint|CellGemma drug|CellGemma measured|CellGemma generated|Linked measured|Linked generated,,,,,,,,,,,,,162,0,115,0,12,0
+copd,CHEMBL1289494,tivozanib,Too little data,lower,gene target missed,13,13,1,0,2,two to compare,2,ParticleGAN|Measured substitute,,,,,,,,,,,,,62,0,27,0,32,0
+copd,CHEMBL2103875,trametinib,Too little data,lower,growth warning,16,16,1,0,2,two to compare,7,Fingerprint|Three neighbors|CellGemma measured|CellGemma generated|Linked measured|Linked generated|ParticleGAN 300 repeat,,,,,,,,,,,,,182,0,132,0,14,0
+copd,CHEMBL849,triclosan,Too little data,blood,gene target missed,8,8,1,0,,no peak,2,Regression|Regression without ParticleGAN,,,,,,,,,,,,,62,0,27,0,4,0
+copd,CHEMBL422,trifluoperazine,Too little data,lower,gene target missed,10,10,1,1,2,two to compare,4,CellGemma generated|PC3|Full measured|Full generated,,,,,,,,,,,,,116,0,96,0,8,0
+copd,CHEMBL855,triprolidine,Too little data,lower,need another level,1,1,0,0,2,two to compare,1,CellGemma drug,,,,,,,,,,,,,32,0,27,0,2,0
+copd,CHEMBL3137309,venetoclax,Too little data,lower,gene target missed,9,9,1,0,2,two to compare,2,MCF7|Example mean,,,,,,,,,,,,,62,0,52,0,4,0
+copd,CHEMBL638,voriconazole,Too little data,lower,need another level,1,6,0,0,2,two to compare,1,Three neighbors,,,,,,,,,,,,,32,0,27,0,2,0
+copd,CHEMBL93,zileuton,Too little data,lower,need another level,1,1,0,0,2,two to compare,1,Fingerprint,,,,,,,,,,,,,32,0,27,0,2,0
