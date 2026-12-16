@@ -4,7 +4,14 @@
 
 ![COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.](../../docs/decision.svg)
 
+**240 of 359 incomplete comparisons need a new drug level.** For 31 more, we found two levels but need repeat tests. Every reading at those levels fell short. [Count the missing tests](equal_repeats/README.md)
+
+<details>
+<summary>What if the blood estimate changes?</summary>
+
 **For 209 of the 359, we need different lab tests.** Even if we changed the blood estimate, every available pair missed the gene target or raised a growth warning. [See what’s missing](what_changes/README.md)
+
+</details>
 
 **Can we use a six-hour test to fill a gap?** It spotted 6 of 23 gene changes we saw at 24 hours. It also flagged 10 that fell short later. [Compare the same drug levels](other_times/README.md)
 

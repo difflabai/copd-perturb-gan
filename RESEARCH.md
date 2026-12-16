@@ -8,7 +8,7 @@ We could assess **170 of 529 medicines**. All 170 fell short. We still need more
 
 ![COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.](docs/decision.svg)
 
-**For 209 of the 359, we need different lab tests.** Even if we changed the blood estimate, every available pair missed the gene target or raised a growth warning. [See what’s missing](#missing-tests)
+**240 of 359 incomplete comparisons need a new drug level.** For 31 more, we found two levels but need repeat tests. Every reading at those levels fell short. [Count the missing tests](#repeat-cost) · [What if the blood estimate changes?](#missing-tests)
 
 **We can plan better tests for 8 medicines.** Two labs measured cell health near both levels. Riluzole is one of the eight. We still need both gene readings for each medicine. [See the 8 medicines](#paired-checks)
 
@@ -52,6 +52,8 @@ We gave 33 methods the same 428 medicines. For each of their ten picks, we compa
 **How reliable are the rankings?** We put two medicines side by side at the same level and asked which moved gene activity further in the desired direction. The first row shows how often the lab repeated the order. The others show how often each model matched the lab.
 
 ![At the high level the first and later plates agreed 64% of the time. At lower levels they agreed 57%. Both ParticleGAN retries matched 57% of the high-level comparisons.](docs/order.svg)
+
+**For 209 of the 359, we need different lab tests.** Even if we changed the blood estimate, every available pair missed the gene target or raised a growth warning. [See what’s missing](#missing-tests)
 
 **Can we use a six-hour test to fill a gap?** It spotted 6 of 23 gene changes we saw at 24 hours. It also flagged 10 that fell short later. [Compare the same drug levels](#time-check)
 
