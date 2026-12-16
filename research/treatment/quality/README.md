@@ -1,5 +1,7 @@
 # Which COPD results have repeat measurements?
 
+**Earlier lab counts.** [See the updated blood measurements and lab decisions](../exposure_gaps/README.md).
+
 **122 of the 166 medicines still fell short with repeated measurements.** That includes 115 at the original levels and 7 at other measured levels. **44** need more data to repeat the full comparison.
 
 For six of those 44, one level already has a repeated gene result that fell short. Repeating only its partner cannot make that original pair pass. All 44 still need more measurements for a complete comparison.

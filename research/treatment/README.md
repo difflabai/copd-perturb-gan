@@ -1,10 +1,12 @@
 # Did we find a drug worth trying for COPD?
 
-**No drug passed both lab checks.** We could assess **166 of 529 medicines**. All 166 fell short. We still need more data for **363**.
+**No drug passed both lab checks.** We could assess **169 of 529 medicines**. All 169 fell short. We still need more data for **360**.
 
-![COPD. Of 529 medicines, 0 passed both checks, 166 fell short and 363 had too little data.](../../docs/decision.svg)
+![COPD. Of 529 medicines, 0 passed both checks, 169 fell short and 360 had too little data.](../../docs/decision.svg)
 
-**We could compare patient groups for 14 of the 363 medicines missing lab data.** In the larger lung scan study, losartan didn’t slow emphysema. Simvastatin didn’t reduce flare-ups. [Why these two moved down the list](direct_trials/README.md) · [Six results from another lab](tahoe/README.md)
+**We could compare patient groups for 14 of the 360 medicines missing lab data.** In the larger lung scan study, losartan didn’t slow emphysema. Simvastatin didn’t reduce flare-ups. [Why these two moved down the list](direct_trials/README.md) · [Six results from another lab](tahoe/README.md)
+
+Blood studies let us check three more medicines. All three fell short. For avanafil, we found two lower levels worth measuring in lung cells. [What changed](exposure_gaps/README.md)
 
 ## What’s worth testing next in the lab?
 
@@ -39,9 +41,9 @@ This comparison counted gene changes at a single level. ParticleGAN found one ea
 
 **Can other cells fill the gap?** We tried using other cells to estimate the missing gene readings. They missed the only two-level gene result among 148 medicines we could check. [Check the evidence](paired_cells/README.md)
 
-**Can a lower reading fill the gap?** For 51 medicines, the higher reading already missed the gene target. Adding only a lower reading cannot make that pair pass. [See which tests matter](first_result/README.md)
+**Can a lower reading fill the gap?** For 52 medicines, the higher reading already missed the gene target. Adding only a lower reading cannot make that pair pass. [See which tests matter](exposure_gaps/README.md#which-level-first)
 
-**Did the results hold up when we required repeat measurements?** 122 of 166 medicines still fell short. We could recheck 115 at the original levels and 7 at other measured levels. The remaining 44 need more data. [Check the repeats](quality/README.md)
+**Did the results hold up when we required repeat measurements?** 124 of 169 medicines still fell short. We could recheck 117 at the original levels and 7 at other measured levels. The remaining 45 need more data. [Check the repeats](exposure_gaps/README.md#repeat-measurements)
 
 [How we combined the models](repurpose/README.md#what-particlegan-did) · [All model results](repurpose/performance.csv)
 

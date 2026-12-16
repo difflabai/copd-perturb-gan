@@ -9,6 +9,7 @@
     follow: tr.dataset.follow === '1',
     gap: tr.dataset.gap,
     one: tr.dataset.needed === '1',
+    recent: tr.dataset.recent === '1',
     reviewed: tr.dataset.reviewed === '1',
     extra: tr.dataset.extra === '1',
     second: tr.dataset.second === '1',
@@ -85,7 +86,7 @@
     query.focus();
   });
   function locate() {
-    if (location.hash === '#repeats' || location.hash === '#first-result' || location.hash === '#second-study' || location.hash === '#people' || location.hash === '#compare') {
+    if (location.hash === '#blood-data' || location.hash === '#repeats' || location.hash === '#first-result' || location.hash === '#second-study' || location.hash === '#people' || location.hash === '#compare') {
       document.getElementById(location.hash.slice(1)).open = true;
       return;
     }
