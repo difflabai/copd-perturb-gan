@@ -8,6 +8,8 @@ We could assess **170 of 529 medicines**. All 170 fell short. We still need more
 
 ![COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.](docs/decision.svg)
 
+**Neither naloxone nor ketoconazole eased breathlessness in these short COPD tests.** People rated breathing as harder with naloxone. Ketoconazole made almost no difference. [See the trial results](#more-trials)
+
 **240 of 359 incomplete comparisons need a new drug level.** For 31 more, we found two levels but need repeat tests. Every reading at those levels fell short. [Count the missing tests](#repeat-cost) · [What if the blood estimate changes?](#missing-tests)
 
 **Five of eight two-lab plans still fit the blood evidence.** Riluzole is one of the five. It still needs both gene readings. For fenofibrate, the blood study could only detect what the body turns it into. [Which tests still fit?](#blood-fit)
@@ -79,7 +81,7 @@ Using measured cell profiles in place of the generated ones left the repeat coun
 
 ### Could one reading save a second test?
 
-**We found comparisons in people for 35 of the 359 medicines missing lab data, up from 14.** None of the 21 additions showed a new benefit for smoking-related COPD. We’d set warfarin aside after a study in a different lung disease found more deaths. [Why we’d set warfarin aside](docs/trials.html) · [Earlier trials](research/treatment/direct_trials/README.md)
+**We found comparisons in people for 40 of 359 medicines missing lab data, up from 35.** Five additional medicines had a first comparison. Only naloxone and ketoconazole were tested in people with smoking-related COPD. A trial in a different lung disease raised a safety concern about warfarin. We’d keep that experiment on hold. [Find a medicine](https://difflabai.github.io/copd-perturb-gan/trials.html) · [Methods and sources](research/treatment/paired_trials/README.md)
 
 **Did the lab test the same drug?** We moved ranitidine to “too little data.” The lab and blood records may describe different forms of the drug. [Check drug identities](#drug-form)
 
