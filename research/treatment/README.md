@@ -8,6 +8,8 @@
 
 **260 of the 359 medicines missing data had a result in a different lab test.** 80 had no clear result in our earlier cell search. Those results can help us decide what to measure next. [Look up the medicines](https://difflabai.github.io/copd-perturb-gan/#screenknown)
 
+**We recovered 22 growth tests from the original experiment.** 9 raised a warning at two neighboring drug levels. Bortezomib and doxorubicin raised warnings within our earlier blood estimates. Both had already fallen short. [See what changed](cell_functions/README.md)
+
 **Neither naloxone nor ketoconazole eased breathlessness in these short COPD tests.** People rated breathing as harder with naloxone. Ketoconazole made almost no difference. [See the trial results](paired_trials/README.md)
 
 <details>
