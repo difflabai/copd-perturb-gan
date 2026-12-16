@@ -63,6 +63,8 @@ We moved ranitidine to “too little data.” The lab and blood records may desc
 
 **Can we use the rejected measurements?** We checked 496 lung samples the lab had flagged. Including them would let us compare 23 more medicines. None would meet the gene target twice. [Check the evidence](flagged_samples/README.md)
 
+**We’d set BIIB021 aside.** At the two levels that first looked promising, only one of six plates met the gene target. At higher levels the gene change repeated, but cell growth fell and the smoking comparison disagreed. [What changed beyond the product lists](wider_plates/README.md)
+
 [How we combined the models](repurpose/README.md#what-particlegan-did) · [All model results](repurpose/performance.csv)
 
 </details>
