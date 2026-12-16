@@ -248,6 +248,30 @@ RECHECK = {k for k, r in QUALITY.items() if r["repeat_check"] == "Needs more rea
 NEARBY = {k for k, r in QUALITY.items() if r["well_near_request"] == "1"}
 
 
+WELLS = {r["key"]: r for r in read("individual_wells/review.csv")}
+RECOVERED = {
+    key for key, row in WELLS.items()
+    if row["original"] == "Too little data" and int(row["added"] or 0)
+}
+WITH_PAIR = {key for key in RECOVERED if WELLS[key]["paired"] == "1"}
+WELL_NOTES = {
+    "CHEMBL894": "One recovered sample looked promising. Only one of six smoking comparisons agreed. We’d set this aside for lung repair.",
+    "CHEMBL408513": "The average looked promising but the plates disagreed. The smoking check failed."
+}
+
+
+def individual_note(key):
+    note = WELL_NOTES.get(key, "")
+    if key in RECOVERED:
+        n = int(WELLS[key]["added"])
+        extra = "one extra reading" if n == 1 else f"{n} extra readings"
+        pair = "We can now compare two levels, but need repeats." if key in WITH_PAIR else "We still lack a second level."
+        note = f"We recovered {extra}. {pair} {note}".strip()
+    if not note:
+        return ""
+    return f'<span class="human-note">{escape(note)} <a href="#individual">Individual samples</a></span>'
+
+
 def plate_note(key):
     r = QUALITY[key]
     if key in REPEATED:
@@ -367,7 +391,9 @@ def row(r):
     result, why = decision.outcome(r)
     key = r["key"]
     link = int(TRIALS.get(key, {}).get("records", 0)) > 0
-    text = second_note(key) + study_note(key, name) + measurement_note(key) + external_note(key)
+    text = second_note(key) + study_note(key, name) + measurement_note(key) + external_note(key) + individual_note(key)
+    if key in RECOVERED:
+        why = "The original study lacked two reliable levels within the blood estimate."
     reviewed = r.get("audit", {}).get("source") in {
         "clinical study",
         "adult study",
@@ -385,6 +411,7 @@ def row(r):
     )
     return (
         f'<tr id="drug-{escape(r["key"])}" data-ranks="{ranks}" '
+        f'data-recovered="{int(key in RECOVERED)}" data-twoadded="{int(key in WITH_PAIR)}" '
         f'data-newtests="{int(key in EXTRA_TESTS)}" data-caution="{int(key in CONFLICTS)}" '
         f'data-backed="{int(key in COVERED)}" '
         f'data-recent="{int(key in ADDED_BLOOD)}" '
@@ -441,6 +468,12 @@ def panel(rows, url):
         PARTIAL
     ) != {r["key"] for r in rows if decision.gap(r) in {"single", "close"}}:
         raise ValueError("Stale measurement plan")
+    if (
+        set(WELLS) != set(QUALITY) or not set(WELL_NOTES) <= set(WELLS)
+        or any(WELLS[k]["original"] != QUALITY[k]["original"] for k in WELLS)
+        or (len(RECOVERED), len(WITH_PAIR)) != (45, 31)
+    ):
+        raise ValueError("Stale individual readings")
     if len(QUALITY) != len(rows) or any(
         QUALITY[r["key"]]["original"] != decision.outcome(r)[0]
         or QUALITY[r["key"]]["name"] != r["name"]
@@ -450,6 +483,8 @@ def panel(rows, url):
     quality_filters = "".join(
         f'<option value="{code}">{text} ({len(ids)})</option>'
         for code, text, ids in [
+            ("recovered", "Recovered individual readings", RECOVERED),
+            ("twoadded", "Two levels to recheck", WITH_PAIR),
             ("repeated", "Fell short with repeat samples", REPEATED),
             ("replaced", "Rechecked at other levels", OTHER_LEVELS),
             ("recheck", "Needs repeat samples", RECHECK),
@@ -486,6 +521,20 @@ def panel(rows, url):
       </div>
       <img src="six.svg" width="432" height="409" alt="Only the higher level went in the desired direction for esmolol, nevirapine and voriconazole. Only the lower level did for zileuton. Neither level did for methotrexate or ranolazine.">
     </div>
+  </details>
+  <details id="individual">
+    <summary>Did the extra readings change the answer?</summary>
+    <div class="data-plan">
+      <div>
+        <p><strong>We recovered 125 gene readings for 45 medicines. For 31 we could look at two levels. None met the target twice.</strong> Each extra level came from just one usable lab plate. We kept these results separate from the main count.</p>
+        <p>Bupropion cleared the target in one sample. Two other samples at that level failed quality checks. The result also weakened when we compared people with similar smoking histories. We’d put it aside as a lead for lung repair.</p>
+      </div>
+      <img src="plates.svg" width="540" height="249" alt="Of the first readings above the gene target, 8 of 19 repeated for lung, 23 of 36 for bone and 3 of 24 for brain.">
+    </div>
+    <p><strong>Can we trust one reading?</strong> We checked every drug level with usable samples on at least two lab plates, including levels above the estimated blood range. We chose one plate by its ID. When it met the gene target, we asked if the average on the remaining plates did too. Each bar counts drug levels, so one medicine can appear several times.</p>
+    <p>Two of 4,087 solvent wells also crossed the threshold. A <a href="https://pubmed.ncbi.nlm.nih.gov/11377644/">trial of bupropion in COPD</a> measured smoking cessation. It leaves lung repair unanswered.</p>
+    <details><summary>See the numbers</summary><div class="table-scroll">{figures.plates().table()}</div></details>
+    <p><a href="{url}/blob/main/research/treatment/individual_wells/README.md">Which results changed?</a> · <a href="{url}/blob/main/research/treatment/individual_wells/overview.csv">Chart data</a> · <a href="individual.csv" download>By medicine (CSV)</a> · <a href="individual-levels.csv" download>By level (CSV)</a></p>
   </details>
   <details id="growth-data">
     <summary>Which lab tests could we do next?</summary>
