@@ -1,10 +1,10 @@
 # Did we find a drug worth trying for COPD?
 
-**No drug passed both lab checks.** We could assess **169 of 529 medicines**. All 169 fell short. We still need more data for **360**.
+**No drug passed both lab checks.** We could assess **170 of 529 medicines**. All 170 fell short. We still need more data for **359**.
 
-![COPD. Of 529 medicines, 0 passed both checks, 169 fell short and 360 had too little data.](../../docs/decision.svg)
+![COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.](../../docs/decision.svg)
 
-**We could finally check pritelivir.** One of two readings met the gene target. Each came from a single plate. [What we learned from blood studies](plasma_review/README.md)
+**We could check benzydamine. It fell short.** A small study gave us a blood level to compare with the lab tests. Both gene readings missed the target. Each needs a repeat. [Which studies changed the comparison?](parent_levels/README.md)
 
 **For 52 medicines, one more reading would finish a comparison we already know would fall short.** We found 27 medicines where a fresh pair of gene readings could use growth data we already have. [Which measurements could help?](missing_levels/README.md)
 
@@ -55,7 +55,7 @@ We gave 33 methods the same 428 medicines. For each of their ten picks, we compa
 
 We moved ranitidine to “too little data.” The lab and blood records may describe different forms of the drug. [Check drug identities](available_peaks/README.md)
 
-**We found comparisons in people for 35 of the 360 medicines missing lab data, up from 14.** None of the 21 additions showed a new benefit for smoking-related COPD. We’d set warfarin aside after a study in a different lung disease found more deaths. [Why we’d set warfarin aside](https://difflabai.github.io/copd-perturb-gan/trials.html) · [Earlier trials](direct_trials/README.md)
+**We found comparisons in people for 35 of the 359 medicines missing lab data, up from 14.** None of the 21 additions showed a new benefit for smoking-related COPD. We’d set warfarin aside after a study in a different lung disease found more deaths. [Why we’d set warfarin aside](https://difflabai.github.io/copd-perturb-gan/trials.html) · [Earlier trials](direct_trials/README.md)
 
 **Can a lower reading fill the gap?** For 52 medicines, the higher reading already missed the gene target. Adding only a lower reading cannot make that pair pass. [See which tests matter](exposure_gaps/README.md#which-level-first)
 
@@ -63,7 +63,7 @@ We moved ranitidine to “too little data.” The lab and blood records may desc
 
 **We can plan gene tests for 14 more medicines.** We’d put 3 earlier plans on hold after conflicting growth tests. [Which tests are still worth doing?](growth_panels/README.md) · [Blood levels](exposure_gaps/README.md)
 
-**Did the original results hold up if we required two usable plates?** 123 of 169 medicines still fell short. We could recheck 116 at the original levels and 7 at other measured levels. The remaining 46 need more data, including pritelivir. [Check the repeats](exposure_gaps/README.md#repeat-measurements)
+**Did the original results hold up if we required two usable plates?** 123 of 170 medicines still fell short. We could recheck 116 at the original levels and 7 at other measured levels. The remaining 47 need more data, including pritelivir and benzydamine. [Check the repeats](exposure_gaps/README.md#repeat-measurements)
 
 **Did the individual plates agree?** In the earlier review of 168 medicines, 115 still missed on repeated plates at the same levels. One had mixed readings. The other 52 lacked repeats at one or more originally selected levels. This time we recalculated the gene change on each plate. [Compare the readings](individual_wells/README.md)
 

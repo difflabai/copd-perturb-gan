@@ -4,11 +4,11 @@
 
 ### No drug passed both lab checks.
 
-We could assess **169 of 529 medicines**. All 169 fell short. We still need more data for **360**.
+We could assess **170 of 529 medicines**. All 170 fell short. We still need more data for **359**.
 
-![COPD. Of 529 medicines, 0 passed both checks, 169 fell short and 360 had too little data.](docs/decision.svg)
+![COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.](docs/decision.svg)
 
-**We could finally check pritelivir.** One of two readings met the gene target. Each came from a single plate. [What we learned from blood studies](#blood-studies)
+**We could check benzydamine. It fell short.** A small study gave us a blood level to compare with the lab tests. Both gene readings missed the target. Each needs a repeat. [Which studies changed the comparison?](research/treatment/parent_levels/README.md)
 
 **For 52 medicines, one more reading would finish a comparison we already know would fall short.** We found 27 medicines where a fresh pair of gene readings could use growth data we already have. [Which measurements could help?](#needed)
 
@@ -71,7 +71,7 @@ Using measured cell profiles in place of the generated ones left the repeat coun
 
 ### Could one reading save a second test?
 
-**We found comparisons in people for 35 of the 360 medicines missing lab data, up from 14.** None of the 21 additions showed a new benefit for smoking-related COPD. We’d set warfarin aside after a study in a different lung disease found more deaths. [Why we’d set warfarin aside](docs/trials.html) · [Earlier trials](research/treatment/direct_trials/README.md)
+**We found comparisons in people for 35 of the 359 medicines missing lab data, up from 14.** None of the 21 additions showed a new benefit for smoking-related COPD. We’d set warfarin aside after a study in a different lung disease found more deaths. [Why we’d set warfarin aside](docs/trials.html) · [Earlier trials](research/treatment/direct_trials/README.md)
 
 **Did the lab test the same drug?** We moved ranitidine to “too little data.” The lab and blood records may describe different forms of the drug. [Check drug identities](#drug-form)
 
@@ -79,7 +79,7 @@ Using measured cell profiles in place of the generated ones left the repeat coun
 
 **We found two levels to test for 14 more medicines.** Another growth test raised concerns about 3 earlier plans. [Which tests are still worth doing?](#growth-data) · [Blood levels](research/treatment/exposure_gaps/README.md) · [Drug binding](research/treatment/media_limits/README.md)
 
-**Did the original results hold up if we required two usable plates?** 123 of 169 medicines still fell short. We could recheck 116 at the original levels and 7 at other measured levels. The remaining 46 need more data, including pritelivir. [Check the repeats](research/treatment/exposure_gaps/README.md#repeat-measurements)
+**Did the original results hold up if we required two usable plates?** 123 of 170 medicines still fell short. We could recheck 116 at the original levels and 7 at other measured levels. The remaining 47 need more data, including pritelivir and benzydamine. [Check the repeats](research/treatment/exposure_gaps/README.md#repeat-measurements)
 
 **Did the individual plates agree?** In the earlier review of 168 medicines, 115 still missed on repeated plates at the same levels. One had mixed readings. The other 52 lacked repeats at one or more originally selected levels. This time we recalculated the gene change on each plate. [Compare the readings](#individual)
 

@@ -247,7 +247,9 @@ OPEN_COMPARABLE = {k for k in COMPARABLE if TRIALS[k]["lab"] == "Too little data
 FORMS = {r["key"]: r for r in read("available_peaks/adjustments.csv")}
 HELD = {k for k, r in FORMS.items() if r["review"]}
 PLASMA = {r["key"]: r for r in read("plasma_review/updates.csv")}
-ADDED_BLOOD = set(PLASMA) | {r["key"] for r in read("exposure_gaps/updates.csv")}
+PARENT = {r["key"]: r for r in read("parent_levels/updates.csv")}
+ALTERNATIVES = {r["key"] for r in read("parent_levels/alternatives.csv") if r["some_pair"] == "1"}
+ADDED_BLOOD = set(PARENT) | set(PLASMA) | {r["key"] for r in read("exposure_gaps/updates.csv")}
 QUALITY = {r["key"]: r for r in read("exposure_gaps/quality.csv")}
 REPEATED = {
     k
@@ -257,7 +259,7 @@ REPEATED = {
 OTHER_LEVELS = {
     k for k, r in QUALITY.items() if r["repeat_check"] == "Other levels fell short"
 }
-RECHECK = {r["key"] for r in read("plasma_review/repeat_status.csv") if r["repeat_check"] == "Needs more readings"}
+RECHECK = {r["key"] for r in read("parent_levels/repeat_status.csv") if r["repeat_check"] == "Needs more readings"}
 NEARBY = {k for k, r in QUALITY.items() if r["well_near_request"] == "1"}
 
 
@@ -307,6 +309,8 @@ def individual_note(key):
 
 
 def plate_note(key):
+    if key in PARENT:
+        return ""
     r = QUALITY[key]
     if key in PLASMA:
         if PLASMA[key]["priority"] == "one reading throughout range":
@@ -333,7 +337,7 @@ def plate_note(key):
     return ""
 
 
-PARTIAL = {r["key"]: r for r in read("plasma_review/single_status.csv")}
+PARTIAL = {r["key"]: r for r in read("parent_levels/single_status.csv")}
 STAGES = {r["key"]: r for r in read("exposure_gaps/stages.csv")}
 FIXED = {k for k, r in PARTIAL.items() if k not in HELD and r["current"] == "fixed miss"}
 MATCHED = {k for k, r in STAGES.items() if int(r["early_lists"]) > 0}
@@ -394,7 +398,7 @@ def external_note(key):
     return f'<span class="human-note">{escape(msg)} <a href="#growth-data">Growth checks</a></span>' + lab_note(key)
 
 
-LEVEL_GAPS = {r["key"]: r for r in read("plasma_review/gaps.csv")}
+LEVEL_GAPS = {r["key"]: r for r in read("parent_levels/gaps.csv")}
 NEW_PAIRS = {r["key"]: r for r in read("missing_levels/comparisons.csv")}
 LOWER_PAIRS = {k for k, r in NEW_PAIRS.items() if r["changed"] == "1"}
 
@@ -450,6 +454,10 @@ def row(r):
     text = second_note(key) + study_note(key, name) + measurement_note(key) + external_note(key) + individual_note(key) + flag_note(key)
     text += publish.drug_note(WIDER[key])
     text += cell_tests.note(key)
+    if key in PARENT:
+        text += '<span class="human-note"><a href="#parent-levels">What the blood study showed</a></span>'
+    elif key in ALTERNATIVES:
+        text += '<span class="human-note">Two readings fit in some study groups. The gene change fell short. <a href="#parent-levels">Why we still need data</a></span>'
     if key in PLASMA:
         text += '<span class="human-note"><a href="#blood-studies">What the new blood study tells us</a></span>'
     if key in HELD:
@@ -603,8 +611,15 @@ def panel(rows, url):
     <p>We also looked at 52 medicines with a missing lower reading. The higher reading already missed the target. A lower reading alone can’t change that. We set warfarin aside because of the trial concern.</p>
     <p><a href="#next-pairs">See the {len(NEW_PAIRS)} medicines</a> · <a href="{url}/blob/main/research/treatment/missing_levels/README.md">How we checked the gaps</a> · <a href="next-pairs.csv" download>Lab levels (CSV)</a> · <a href="gaps.csv" download>All {len(LEVEL_GAPS)} gaps (CSV)</a></p>
   </details>
+  <details id="parent-levels">
+    <summary>Did more blood studies help us compare medicines?</summary>
+    <p><strong>We could check benzydamine. It fell short.</strong> A small study gave us a blood level to compare with the lab tests. Both gene readings missed the target. Each needs a repeat.</p>
+    <p>We found blood measurements for eight medicines. For five of them, even the total amount in blood was below every lab test. Metaxalone had just one test. For procarbazine we still need to know how much was free in blood.</p>
+    <p>For five other medicines, two readings fit under some study conditions. Every pair missed the target. The earlier studies still leave gaps, so these five stay in the incomplete count.</p>
+    <p><a href="{url}/blob/main/research/treatment/parent_levels/README.md">Which medicines and why</a> · <a href="parent-blood.csv" download>Blood levels (CSV)</a> · <a href="other-peaks.csv" download>Other study groups (CSV)</a></p>
+  </details>
   <details id="blood-studies">
-    <summary>Did human blood studies fill the gaps?</summary>
+    <summary>What did the earlier blood studies show?</summary>
     <p>We found a usable blood range for pritelivir. Two lab levels fit. Only one moved gene activity far enough, and neither reading met it in the individual samples. We still need a repeat at each level.</p>
     <p>Two sources gave different answers about whether we could compare 8 of 118 medicines. Neither source revealed a medicine that passed. We kept the original source for existing comparisons.</p>
     <p><a href="{url}/blob/main/research/treatment/plasma_review/README.md">See the studies and limits</a> · <a href="blood-studies.csv" download>Peak levels (CSV)</a> · <a href="blood-sources.csv" download>Compare the two sources (CSV)</a></p>
@@ -686,7 +701,7 @@ def panel(rows, url):
   </details>
   <details id="people">
     <summary>What did we learn from trials in people?</summary>
-    <p><strong>We can now compare groups for {len(GAP_COMPARISONS)} of 360 medicines with missing lab data.</strong> We found {len(FIRST_GAP)} more by looking at the tests researchers used across all conditions.</p>
+    <p><strong>We can now compare groups for {len(GAP_COMPARISONS)} of 359 medicines with missing lab data.</strong> We found {len(FIRST_GAP)} more by looking at the tests researchers used across all conditions.</p>
     <p>A study in pulmonary fibrosis stopped early after more deaths with warfarin. We’d put that COPD experiment on hold. Salmeterol was the only extra comparison we found directly in smoking-related COPD. We had four trials for it already.</p>
     <p><a href="trials.html">See the people, treatments and results</a> · <a href="{url}/blob/main/research/treatment/other_trials/README.md">How we checked them</a></p>
     <h3>Earlier trial search</h3>
@@ -708,14 +723,14 @@ def panel(rows, url):
   </details>
   <details id="repeats">
     <summary>Which results had repeat measurements?</summary>
-    <p><strong>123 of 169 medicines still fell short.</strong> We could recheck 116 at the original levels and 7 at other measured levels. The remaining 46 need more data, including pritelivir.</p>
+    <p><strong>123 of 170 medicines still fell short.</strong> We could recheck 116 at the original levels and 7 at other measured levels. The remaining 47 need more data, including pritelivir and benzydamine.</p>
     <p>We looked for a usable sample on at least two separate lab plates at each level. A quality check can’t tell us whether the samples agreed. For six of those 45, the repeated reading already fell short. Repeating just the other level can’t make the original pair pass.</p>
     <p><a href="{url}/blob/main/research/treatment/exposure_gaps/README.md#repeat-measurements">How we checked the repeats</a> · <a href="repeats.csv" download>Repeat counts (CSV)</a></p>
   </details>
   <details id="first-result">
     <summary>Can one lab result save a second test?</summary>
     <p>Both levels must change gene activity enough. If one misses, we can stop for that pair.</p>
-    <p><strong>In a replay of 169 complete comparisons, checking the lower level first saved 158 second readings.</strong> These all fell short in the end. We don’t know how many tests we would save on new drugs.</p>
+    <p><strong>In a replay of 170 complete comparisons, checking the lower level first saved 159 second readings.</strong> These all fell short in the end. We don’t know how many tests we would save on new drugs.</p>
     <p>For 52 medicines, the higher reading already missed the gene target. Adding only a lower reading cannot make that pair pass. These medicines still count as incomplete.</p>
     <p>Choose <strong>Follow-ups from a top ten</strong> below to see {len(MATCHED)} medicines that could help us compare model predictions. Each needs two new gene readings. We already have the growth results.</p>
     <p><a href="{url}/blob/main/research/treatment/first_result/README.md">How the models compared</a> · <a href="first-result.csv" download>Test order (CSV)</a> · <a href="partial.csv" download>Partial results (CSV)</a></p>
@@ -752,7 +767,7 @@ def panel(rows, url):
         <option value="newtests">New pairs to test ({len(EXTRA_TESTS)})</option>
         <option value="caution">Growth warnings on earlier plans ({len(CONFLICTS)})</option>
         <option value="backed">Earlier plans with growth data in two screens ({len(COVERED)})</option>
-        <option value="recent">Both blood study searches ({len(ADDED_BLOOD)})</option>
+        <option value="recent">Recent blood studies ({len(ADDED_BLOOD)})</option>
         <option value="reviewed">Blood studies we added ({reviewed})</option>
         {cheapest}{groups}
         <optgroup label="Repeat measurements">{quality_filters}</optgroup>
