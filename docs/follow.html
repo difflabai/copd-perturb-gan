@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>New difficulty climbing ten steps · DiffLab</title><link rel="icon" href="brand/favicon-32.png">
+<link rel="stylesheet" href="brand/tokens.css"><link rel="stylesheet" href="brand/fonts.css">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f9fb;color:#1b2b43;font:1.04rem/1.5 var(--dl-font-family-sans,system-ui,sans-serif)}
+a{color:#0a5694;text-underline-offset:.18em}a:focus-visible,summary:focus-visible{outline:3px solid #bc6a00;outline-offset:4px}
+.wrap{max-width:70rem;margin:auto;padding:0 clamp(1rem,4vw,2.8rem)}
+header{background:#1a2b44;color:#fff;margin:0 0 2rem;padding:1.2rem 0 1.8rem}
+nav{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.98rem}
+nav a{color:#fff}h1,h2,h3{font-family:var(--dl-font-family-display,system-ui);line-height:1.13;text-wrap:balance}
+h1{font-size:clamp(1.8rem,4.6vw,3.3rem);max-width:29ch;margin:1.6rem 0 .7rem;letter-spacing:-.024em}
+header p{font-size:1.15rem;color:#e4eef8;margin:.6rem 0;max-width:64ch}
+h2{font-size:clamp(1.38rem,3vw,1.96rem);margin:1.4rem 0 .6rem}
+p{max-width:72ch;margin:.65rem 0}
+.intro{display:grid;grid-template-columns:1.28fr 1fr;gap:2.1rem;align-items:start}
+.note{border-left:4px solid #b9710c;background:#fff3d7;padding:.85rem 1rem}
+figure{margin:1.5rem 0;background:white;border:1px solid #c9d5df;border-radius:.6rem;padding:.8rem 1.2rem}
+figcaption h2{margin:.5rem 0}figcaption p{font-size:.99rem;color:#455a72}
+ul{list-style:none;margin:0;padding:0}
+.row{display:grid;grid-template-columns:1fr 1.34fr .64fr;gap:1rem;align-items:center;border-top:1px solid #dbe3eb;padding:.8rem 0}
+.axis{padding:.5rem 0;font-size:.85rem;color:#42526a;border-top:none}
+.axis>div:nth-child(2){position:relative;display:flex;justify-content:space-between;text-align:center;gap:.4rem}
+.number{text-align:right;font-variant-numeric:tabular-nums}
+small{display:block;font-size:.88rem;color:#465a73}
+.drug span{display:block;font-size:.82rem;font-weight:700;color:#845108}
+.plot{position:relative;height:2.35rem;background:linear-gradient(to right,#f5f8fb 49.85%,#637589 49.85% 50.15%,#f5f8fb 50.15%)}
+.bar,i{position:absolute;top:50%;background:#145c90}
+.bar{height:3px;transform:translateY(-50%)}
+i{width:.88rem;height:.88rem;border-radius:50%;transform:translate(-50%,-50%);box-shadow:0 0 0 2px #fff}
+details{border-top:1px solid #c0cddc;padding:.9rem 0}
+summary{font-weight:650;cursor:pointer;color:#124e7d}
+#omitted li{display:inline-block;font-size:.93rem;margin:0 .65rem .45rem 0}
+#omitted h3{font-size:1.04rem;margin-bottom:.6rem}
+footer{padding:1.2rem 0 3.5rem;color:#425269;border-top:1px solid #c0cddc;margin-top:1rem;font-size:.96rem}
+.sr{position:absolute;overflow:hidden;width:1px;height:1px;clip-path:inset(50%)}
+:target{scroll-margin:1rem;background:#fff6df}
+@media(max-width:850px){.intro{display:block}figure{padding:1rem}
+.row{grid-template-columns:1fr auto;gap:.65rem}.plot,.axis>div:nth-child(2){grid-column:1/-1;grid-row:2}
+.axis>div:first-child,.axis>div:last-child{display:none}.number,.drug{font-size:.95rem}small{font-size:.82rem}}
+@media(max-width:490px){body{font-size:1rem}header p{font-size:1.05rem}figure{padding:.8rem}.row{display:block}
+.axis>div:nth-child(2){font-size:.78rem}.number{display:flex;align-items:baseline;justify-content:space-between;gap:.4rem;text-align:left;flex-wrap:wrap}
+.plot{height:1.75rem;margin:.6rem 0}nav{font-size:.92rem;gap:.5rem}.drug{font-size:1rem}}
+@media print{.row{break-inside:avoid}header{color:black;background:white}header p{color:black}nav{display:none}*{print-color-adjust:exact}}
+
+.item{display:grid;grid-template-columns:9.5rem 1fr 4.4rem;align-items:center;padding:.55rem 0;gap:.75rem}
+.item b{text-align:right;font-variant-numeric:tabular-nums}
+.scale{height:1.25rem;background:#e5ebf4}
+.scale div{height:100%;background:#145c90}
+.item+.item .scale div{background:#536782}
+@media(max-width:540px){.item{grid-template-columns:1fr auto;gap:.3rem}.scale{grid-column:1/-1;grid-row:2}.axis>div:nth-child(2){font-size:.75rem}}
+</style></head>
+<body><header><div class="wrap"><nav><a href="index.html#medicines">← COPD report</a><a href="exams.html">Earlier exam results</a></nav>
+<h1>One group reported less trouble on stairs. The walking results were different.</h1><p>After adjustment, about 9 in 100 people taking atorvastatin reported new trouble climbing ten steps, compared with 18 in 100 taking simvastatin.</p></div></header><main class="wrap">
+<div class="intro"><div><strong>Who took part?</strong><p>We followed 233 people taking atorvastatin and 183 taking simvastatin. They were 40 or older and reported emphysema or chronic bronchitis. All could climb ten steps without difficulty at the first interview.</p></div>
+<p class="note"><strong>Why we’re cautious</strong><br>We don’t know how many had COPD confirmed by a breathing test. Smoking history was incomplete. Heart, lung or joint problems could affect either activity. We can’t tell whether a medicine caused a difference.</p></div>
+<figure class="summary"><figcaption><h2>Who reported new trouble on stairs?</h2><p>Share of people in each group after adjusting for measured differences. Both bars run from 0% to 20%.</p></figcaption><div class="item"><div>Atorvastatin</div><div class="scale"><div style="width:43.675%"></div></div><b>8.7%</b></div><div class="item"><div>Simvastatin</div><div class="scale"><div style="width:91.812%"></div></div><b>18.4%</b></div></figure>
+<h2>What else did we check?</h2><p>Only this pair had enough people. It fell just short of our rule after accounting for 28 planned comparisons. We also lacked enough simvastatin users in the later years to repeat the check.</p><p>When we looked at walking three blocks, the gap was less than one percentage point. Among the same 340 people eligible for both checks, the stair gap shrank to four points and the walking result went the other way.</p><p><strong>This gives us a specific question to test with repeat measurements of breathing and walking in confirmed COPD. It gives us no reason to prefer either statin for COPD.</strong></p>
+<figure><figcaption><h2>How big was the difference?</h2><p>The dot is the first group’s percentage minus the second’s. The line shows a 95% interval. When it crosses zero, the data also fit no difference. These intervals describe one comparison at a time.</p></figcaption>
+<div class="row axis" aria-hidden="true"><div>First group vs second</div><div><span>← Less trouble</span><b style="position:absolute;left:50%;transform:translateX(-50%)">0</b><span>More trouble →</span></div><div>Percentage points</div></div>
+<ul><li id="atorvastatin" class="row">
+    <div class="drug"><span>First question</span><b>Atorvastatin</b> vs simvastatin
+    <small>233 vs 183 people</small></div>
+    <div class="plot" aria-hidden="true"><div style="left:6.6524%;width:33.2097%" class="bar"></div><i style="left:23.2573%"></i></div>
+    <div class="number"><b>−9.6 points</b>
+    <small><span class="sr">95% interval </span>−15.6 to −3.6</small></div></li></ul></figure>
+<details id="omitted"><summary>Why we left out 27 of 28 comparisons</summary>
+<p>Here is the first check each pair missed. Too little information can’t tell us which drug is better.</p><h3>Fewer than 100 people in one group at the start</h3><ul><li id="pravastatin"><b>Pravastatin</b> vs simvastatin</li><li id="lovastatin"><b>Lovastatin</b> vs simvastatin</li><li id="rosuvastatin"><b>Rosuvastatin</b> vs simvastatin</li><li id="fenofibrate"><b>Fenofibrate</b> vs gemfibrozil</li><li id="carvedilol"><b>Carvedilol</b> vs atenolol</li><li id="nifedipine"><b>Nifedipine</b> vs amlodipine</li><li id="felodipine"><b>Felodipine</b> vs amlodipine</li><li id="benazepril"><b>Benazepril</b> vs lisinopril</li><li id="quinapril"><b>Quinapril</b> vs lisinopril</li><li id="losartan"><b>Losartan</b> vs valsartan</li><li id="telmisartan"><b>Telmisartan</b> vs valsartan</li><li id="glyburide"><b>Glyburide</b> vs glipizide</li><li id="glimepiride"><b>Glimepiride</b> vs glipizide</li><li id="rosiglitazone"><b>Rosiglitazone</b> vs pioglitazone</li><li id="pantoprazole"><b>Pantoprazole</b> vs omeprazole</li><li id="lansoprazole"><b>Lansoprazole</b> vs omeprazole</li><li id="ranitidine"><b>Ranitidine</b> vs famotidine</li><li id="citalopram"><b>Citalopram</b> vs sertraline</li><li id="paroxetine"><b>Paroxetine</b> vs sertraline</li><li id="fluoxetine"><b>Fluoxetine</b> vs sertraline</li><li id="escitalopram"><b>Escitalopram</b> vs sertraline</li><li id="duloxetine"><b>Duloxetine</b> vs venlafaxine</li><li id="lorazepam"><b>Lorazepam</b> vs alprazolam</li><li id="clonazepam"><b>Clonazepam</b> vs alprazolam</li><li id="diazepam"><b>Diazepam</b> vs alprazolam</li><li id="ibuprofen"><b>Ibuprofen</b> vs naproxen</li><li id="celecoxib"><b>Celecoxib</b> vs naproxen</li></ul></details>
+<details id="method"><summary>How did we choose what to follow up?</summary>
+<p>We used 16 groups in a US household survey that started from 2008 through 2023. Each person counted once per comparison. We used an early prescription purchase to define each group. We don’t know whether people took the medicine as prescribed, changed drugs or stopped.</p>
+<p>We gave more weight to people who were alike on measured factors. Differences in why the drugs were prescribed and who remained in the study could still matter.</p>
+<p>We allowed for all 28 planned comparisons, including pairs we couldn’t assess. We also required a consistent direction across periods, a second measure and a check on longer use. No comparison passed all those checks. These findings give no reason to start, stop or switch a medicine.</p>
+</details>
+<footer><p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/daily_function/README.md">Research notes</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/daily_function/PLAN.md">Plan</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/daily_function/sources.csv">Survey files</a> · <a href="follow.csv" download>All comparisons (CSV)</a></p><a href="index.html#medicines">Look up a medicine</a></footer></main></body></html>
