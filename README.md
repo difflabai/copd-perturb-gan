@@ -43,6 +43,8 @@ This comparison counted gene changes at a single level. ParticleGAN found one ea
 
 **Can a lower reading fill the gap?** For 52 medicines, the higher reading already missed the gene target. Adding only a lower reading cannot make that pair pass. [See which tests matter](research/treatment/exposure_gaps/README.md#which-level-first)
 
+**Could a better estimate change the result?** For 100 of 101 medicines, even more generous estimates of what reached cells could only select pairs that missed the gene target. Midostaurin failed the smoking-history check. [What binding could explain](research/treatment/media_limits/README.md)
+
 **Did the results hold up when we required repeat measurements?** 124 of 169 medicines still fell short. We could recheck 117 at the original levels and 7 at other measured levels. The remaining 45 need more data. [Check the repeats](research/treatment/exposure_gaps/README.md#repeat-measurements)
 
 [How we combined the models](research/treatment/repurpose/README.md#what-particlegan-did) · [All model results](research/treatment/repurpose/performance.csv)

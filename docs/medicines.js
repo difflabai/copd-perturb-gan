@@ -86,7 +86,7 @@
     query.focus();
   });
   function locate() {
-    if (location.hash === '#blood-data' || location.hash === '#repeats' || location.hash === '#first-result' || location.hash === '#second-study' || location.hash === '#people' || location.hash === '#compare') {
+    if (location.hash === '#binding' || location.hash === '#blood-data' || location.hash === '#repeats' || location.hash === '#first-result' || location.hash === '#second-study' || location.hash === '#people' || location.hash === '#compare') {
       document.getElementById(location.hash.slice(1)).open = true;
       return;
     }
