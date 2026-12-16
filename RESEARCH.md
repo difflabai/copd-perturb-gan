@@ -8,7 +8,7 @@ We could assess **170 of 529 medicines**. All 170 fell short. We still need more
 
 ![COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.](docs/decision.svg)
 
-**Four earlier results need a second look.** Other blood studies put amoxapine, imiquimod, risperidone and sitagliptin below the levels needed for two readings. Their earlier results don’t tell us what happens at lower levels. [Which tests can we compare?](research/treatment/source_check/README.md) · [Earlier blood studies](research/treatment/parent_levels/README.md)
+**Two early hits didn’t repeat.** Vorinostat and nadolol cleared our gene target at six hours in one lab. Both missed at 24 hours in another. Neither test measured breathing. [See the chart](#donor-check)
 
 **For 52 medicines, one more reading would finish a comparison we already know would fall short.** We found 27 medicines where a fresh pair of gene readings could use growth data we already have. [Which measurements could help?](#needed)
 
@@ -94,6 +94,8 @@ Using measured cell profiles in place of the generated ones left the repeat coun
 **We’d set BIIB021 aside.** At the two levels that first looked promising, only one of six plates met the gene target. At higher levels the gene change repeated, but cell growth fell and the smoking comparison disagreed. Of 72 compounds we could check at two levels within the blood estimate, none met the gene target twice. Six of the 72 had too little data before. [See the repeat measurements](research/treatment/wider_plates/README.md)
 
 ## Earlier results
+
+**Four earlier results need a second look.** Other blood studies put amoxapine, imiquimod, risperidone and sitagliptin below the levels needed for two readings. Their earlier results don’t tell us what happens at lower levels. [Which tests can we compare?](research/treatment/source_check/README.md) · [Earlier blood studies](research/treatment/parent_levels/README.md)
 
 **One group reported less trouble climbing stairs.** The difference between atorvastatin and simvastatin users shrank when we checked the same people for walking difficulty. We can’t tell whether either medicine helped. [Follow-up results](https://difflabai.github.io/copd-perturb-gan/follow.html) · [Exam comparisons](https://difflabai.github.io/copd-perturb-gan/exams.html) · [Methods and limits](research/treatment/daily_function/README.md)
 

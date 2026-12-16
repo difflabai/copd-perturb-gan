@@ -4,11 +4,18 @@
 
 ![COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.](../../docs/decision.svg)
 
-**Four earlier results need a second look.** Other blood studies put amoxapine, imiquimod, risperidone and sitagliptin below the levels needed for two readings. Their earlier results don’t tell us what happens at lower levels. [Which tests can we compare?](source_check/README.md) · [Earlier blood studies](parent_levels/README.md)
+**Two early hits didn’t repeat.** Vorinostat and nadolol cleared our gene target at six hours in one lab. Both missed at 24 hours in another. Neither test measured breathing. [See the chart](donor_check/README.md)
 
 **For 52 medicines, one more reading would finish a comparison we already know would fall short.** We found 27 medicines where a fresh pair of gene readings could use growth data we already have. [Which measurements could help?](missing_levels/README.md)
 
 **One group reported less trouble climbing stairs.** The difference between atorvastatin and simvastatin users shrank when we checked the same people for walking difficulty. We can’t tell whether either medicine helped. [Follow-up results](https://difflabai.github.io/copd-perturb-gan/follow.html) · [Exam comparisons](https://difflabai.github.io/copd-perturb-gan/exams.html) · [Methods and limits](daily_function/README.md)
+
+<details>
+<summary>Which results depend on the blood study?</summary>
+
+**Four earlier results need a second look.** Other blood studies put amoxapine, imiquimod, risperidone and sitagliptin below the levels needed for two readings. Their earlier results don’t tell us what happens at lower levels. [Which tests can we compare?](source_check/README.md) · [Earlier blood studies](parent_levels/README.md)
+
+</details>
 
 ## What’s worth testing next in the lab?
 
