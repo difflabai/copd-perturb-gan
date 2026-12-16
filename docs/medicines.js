@@ -98,7 +98,7 @@
     query.focus();
   });
   function locate() {
-    if (location.hash === '#flags' || location.hash === '#individual' || location.hash === '#growth-model' || location.hash === '#growth-data' || location.hash === '#binding' || location.hash === '#blood-data' || location.hash === '#repeats' || location.hash === '#first-result' || location.hash === '#second-study' || location.hash === '#people' || location.hash === '#compare') {
+    if (location.hash === '#drug-form' || location.hash === '#flags' || location.hash === '#individual' || location.hash === '#growth-model' || location.hash === '#growth-data' || location.hash === '#binding' || location.hash === '#blood-data' || location.hash === '#repeats' || location.hash === '#first-result' || location.hash === '#second-study' || location.hash === '#people' || location.hash === '#compare') {
       document.getElementById(location.hash.slice(1)).open = true;
       return;
     }
