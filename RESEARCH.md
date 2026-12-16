@@ -10,7 +10,7 @@ We could assess **169 of 529 medicines**. All 169 fell short. We still need more
 
 **We could compare patient groups for 14 of the 360 medicines missing lab data.** In the larger lung scan study, losartan didn’t slow emphysema. Simvastatin didn’t reduce flare-ups. [Why these two moved down the list](research/treatment/direct_trials/README.md) · [Six results from another lab](research/treatment/tahoe/README.md)
 
-**We found two levels to test for 14 more medicines.** Another growth test raised concerns about 3 earlier plans. [Which tests are still worth doing?](#growth-data) · [Blood levels](research/treatment/exposure_gaps/README.md) · [Drug binding](research/treatment/media_limits/README.md)
+**We recovered 125 gene readings.** None of the 31 medicines we could recheck met the target at both levels. Bupropion’s one favorable reading weakened when we accounted for smoking history. [See the 31 pairs](#individual)
 
 1. **Gene activity.** Did the drug move gene activity away from the pattern we saw in damaged airways? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
@@ -63,7 +63,11 @@ Switching to measured profiles left the first ten unchanged and replaced just on
 
 **Can a lower reading fill the gap?** For 52 medicines, the higher reading already missed the gene target. Adding only a lower reading cannot make that pair pass. [See which tests matter](research/treatment/exposure_gaps/README.md#which-level-first)
 
-**Did the results hold up when we required repeat measurements?** 124 of 169 medicines still fell short. We could recheck 117 at the original levels and 7 at other measured levels. The remaining 45 need more data. [Check the repeats](research/treatment/exposure_gaps/README.md#repeat-measurements)
+**We found two levels to test for 14 more medicines.** Another growth test raised concerns about 3 earlier plans. [Which tests are still worth doing?](#growth-data) · [Blood levels](research/treatment/exposure_gaps/README.md) · [Drug binding](research/treatment/media_limits/README.md)
+
+**Did the original results hold up if we required two usable plates?** 124 of 169 medicines still fell short. We could recheck 117 at the original levels and 7 at other measured levels. The remaining 45 need more data. [Check the repeats](research/treatment/exposure_gaps/README.md#repeat-measurements)
+
+**Did the individual plates agree?** For the 169 medicines that had an original pair, 116 still missed on repeated plates at the same levels. One had mixed readings. The other 52 lacked repeats at one or more originally selected levels. This time we recalculated the gene change on each plate. [Compare the readings](#individual)
 
 ### What did we find beyond the product lists?
 

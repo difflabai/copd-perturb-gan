@@ -9,6 +9,8 @@
     follow: tr.dataset.follow === '1',
     gap: tr.dataset.gap,
     one: tr.dataset.needed === '1',
+    recovered: tr.dataset.recovered === '1',
+    twoadded: tr.dataset.twoadded === '1',
     newtests: tr.dataset.newtests === '1',
     caution: tr.dataset.caution === '1',
     backed: tr.dataset.backed === '1',
@@ -89,7 +91,7 @@
     query.focus();
   });
   function locate() {
-    if (location.hash === '#growth-model' || location.hash === '#growth-data' || location.hash === '#binding' || location.hash === '#blood-data' || location.hash === '#repeats' || location.hash === '#first-result' || location.hash === '#second-study' || location.hash === '#people' || location.hash === '#compare') {
+    if (location.hash === '#individual' || location.hash === '#growth-model' || location.hash === '#growth-data' || location.hash === '#binding' || location.hash === '#blood-data' || location.hash === '#repeats' || location.hash === '#first-result' || location.hash === '#second-study' || location.hash === '#people' || location.hash === '#compare') {
       document.getElementById(location.hash.slice(1)).open = true;
       return;
     }
