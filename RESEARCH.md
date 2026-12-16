@@ -53,6 +53,8 @@ We gave 33 methods the same 428 medicines. For each of their ten picks, we compa
 
 ![At the high level the first and later plates agreed 64% of the time. At lower levels they agreed 57%. Both ParticleGAN retries matched 57% of the high-level comparisons.](docs/order.svg)
 
+**Can we use a six-hour test to fill a gap?** It spotted 6 of 23 gene changes we saw at 24 hours. It also flagged 10 that fell short later. [Compare the same drug levels](#time-check)
+
 **Could more data show that ParticleGAN chose better medicines?** Both runs picked the same ten as at least one comparison method. Across all 440 medicines, neither run ranked the gene changes as well as chemical similarity did. [Compare all rankings](research/treatment/what_changes/MODELS.md)
 
 **Two early hits didn’t repeat.** Vorinostat and nadolol cleared our gene target at six hours in one lab. Both missed at 24 hours in another. Neither test measured breathing. [See the chart](#donor-check)
