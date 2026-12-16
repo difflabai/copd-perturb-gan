@@ -41,6 +41,10 @@ We gave 33 methods the same 428 medicines. For each of their ten picks, we compa
 
 [Check all 33 methods](research/treatment/shared_tests/README.md) · [Earlier single-reading chart](research/treatment/shared_tests/original.svg)
 
+**Repeat tests agreed on which drug had the stronger gene effect 64% of the time.** At lower concentrations that fell to 57%. Both ParticleGAN retries found crizotinib. The growth reading was low and the drug missed the comparison that accounted for smoking history. [Did the order repeat?](research/treatment/plate_order/README.md)
+
+![At the high level the first and later plates agreed 64% of the time. At lower levels they agreed 57%. Both ParticleGAN retries matched 57% of the high-level comparisons.](docs/order.svg)
+
 **Can we predict what’s missing?** We hid 2,063 lower readings for 303 medicines. In ten picks, ParticleGAN found two positive readings. A simpler method found three. A second lung cell study let us check four more medicines separately. None gave a reliable lead. [See the comparison](research/treatment/levels/README.md)
 
 **Can we catch a bad growth reading?** Across the three searches, ParticleGAN and a simpler model each caught six warnings in ten checks. Picking by one reading caught two. In another lab only two medicines raised warnings and both models caught them. [How we checked the models](research/treatment/growth_transfer/README.md)
