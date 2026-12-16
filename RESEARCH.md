@@ -79,6 +79,10 @@ Using measured cell profiles in place of the generated ones left the repeat coun
 
 **Can we use the rejected measurements?** We checked 496 lung samples the lab had flagged. Including them would let us compare 23 more medicines. None would meet the gene target twice. [Check the evidence](#flags)
 
+### Did other cell tests find a lead?
+
+**Five medicines increased the airway growth signal in both donors.** Three repeated with a fresh supply. Of those three, only leflunomide also gave larger cell clusters. We couldn’t verify that the form tested reaches those levels in people. [Review the measurements](research/treatment/cell_checks/README.md)
+
 ### What did we find beyond the product lists?
 
 **We’d set BIIB021 aside.** At the two levels that first looked promising, only one of six plates met the gene target. At higher levels the gene change repeated, but cell growth fell and the smoking comparison disagreed. Of 72 compounds we could check at two levels within the blood estimate, none met the gene target twice. Six of the 72 had too little data before. [See the repeat measurements](research/treatment/wider_plates/README.md)
@@ -752,6 +756,46 @@ Measured RNA opposition above 0.062040 at 24 hours in A549 at 10 µM. Full preci
 | Measured substitute | 1 / 10 | 0 |
 | Measured substitute repeat | 1 / 10 | 0 |
 | Assay networks | 0 / 10 | 0 |
+
+### COPD · Prestwick cell measurement
+
+Four-day airway growth signal above 1.96 in each of two donor columns at 5 µM. Retrospective. Ten choices per method among 268 compounds with archived gene predictions and a parent match. An earlier study used some of these compounds. This does not measure clinical benefit. [Source](research/treatment/cell_checks/PLAN.md) · [Registered lists](research/rounds/2026-12-16-cells-prestwick/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Fingerprint | 1 / 10 | 0 |
+| Three neighbors | 1 / 10 | 0 |
+| PC3 | 1 / 10 | 0 |
+| Other cells | 1 / 10 | 0 |
+| Regression | 1 / 10 | 0 |
+| Regression without ParticleGAN | 1 / 10 | 0 |
+| Example mean | 1 / 10 | 0 |
+| Gaussian search | 1 / 10 | 0 |
+| Random search | 1 / 10 | 0 |
+| ParticleGAN 300 | 1 / 10 | 0 |
+| Example mean repeat | 1 / 10 | 0 |
+| Random search repeat | 1 / 10 | 0 |
+| ParticleGAN 750 repeat | 1 / 10 | 0 |
+| ParticleGAN repeat | 1 / 10 | 0 |
+| Measured substitute repeat | 1 / 10 | 0 |
+| ChemBERTa | 0 / 10 | 0 |
+| Assay networks | 0 / 10 | 0 |
+| CellGemma drug | 0 / 10 | 0 |
+| CellGemma measured | 0 / 10 | 0 |
+| CellGemma generated | 0 / 10 | 0 |
+| Linked measured | 0 / 10 | 0 |
+| Linked generated | 0 / 10 | 0 |
+| MCF7 | 0 / 10 | 0 |
+| PC3 transfer | 0 / 10 | 0 |
+| MCF7 transfer | 0 / 10 | 0 |
+| Joint transfer | 0 / 10 | 0 |
+| Full measured | 0 / 10 | 0 |
+| Full generated | 0 / 10 | 0 |
+| ParticleGAN 750 | 0 / 10 | 0 |
+| ParticleGAN | 0 / 10 | 0 |
+| Gaussian search repeat | 0 / 10 | 0 |
+| ParticleGAN 300 repeat | 0 / 10 | 0 |
+| Measured substitute | 0 / 10 | 0 |
 
 ### Can a flagged bone sample predict a passing plate?
 
