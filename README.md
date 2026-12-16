@@ -28,6 +28,8 @@
 
 </details>
 
+**Did knowing the proteins a drug acts on help?** We found no new lead for COPD. Crizotinib was one of the four. It also fell short when we took smoking history into account. [See the protein check](research/treatment/target_check/README.md)
+
 **Could we skip a lower drug level?** Four drugs looked promising when we combined readings. None passed the repeat check. [See the repeat check](research/treatment/lower_dose/README.md)
 
 **Can we use a six-hour test to fill a gap?** It spotted 6 of 23 gene changes we saw at 24 hours. It also flagged 10 that fell short later. [Compare the same drug levels](research/treatment/other_times/README.md)

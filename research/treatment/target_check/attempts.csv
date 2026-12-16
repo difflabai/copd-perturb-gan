@@ -1,0 +1,39 @@
+seed,method,fold,drugs,proposals,distinct,flat,best_mse,keep,failure,search
+22,Initial,0-2,270,64,64,33,0.0028977595856152878,24,,all
+22,Target ParticleGAN,0-2,,,,,,,Numerical failure at step 9,all
+22,Target Gaussian,3,88,24,24,3,0.0030667991940189318,4,,all
+22,Target Gaussian,4,88,4,4,0,0.0031092805877614362,1,,all
+22,Target random,3,88,24,24,13,0.0035628995356455752,4,,all
+22,Target random,4,88,4,4,0,0.0034316464000107667,1,,all
+22,Target ParticleGAN retry 300,3,88,24,24,0,0.0036902324050997466,4,,all
+22,Target ParticleGAN retry 300,4,88,4,4,0,0.0036508682827757293,1,,all
+22,Target ParticleGAN retry 750,3,88,24,24,0,0.0029960520609445163,4,,all
+22,Target ParticleGAN retry 750,4,88,4,4,0,0.0032305829163524636,1,,all
+22,Target ParticleGAN retry,3,88,24,24,0,0.0029781219010834078,4,,all
+22,Target ParticleGAN retry,4,88,4,4,0,0.0032363280876018348,1,,all
+22,Initial,0-2,270,64,64,31,0.0028469946918589168,24,,original signals
+22,Earlier ParticleGAN,0-2,,,,,,,Numerical failure at step 2,original signals
+22,Earlier ParticleGAN retry 300,3,88,24,24,24,0.0039778301496234325,4,,original signals
+22,Earlier ParticleGAN retry 300,4,88,4,4,4,0.003803557798945219,1,,original signals
+22,Earlier ParticleGAN retry 750,3,88,24,24,0,0.0029901542253917765,4,,original signals
+22,Earlier ParticleGAN retry 750,4,88,4,4,0,0.0033343333303278819,1,,original signals
+22,Earlier ParticleGAN retry,3,88,24,24,0,0.003005727412893261,4,,original signals
+22,Earlier ParticleGAN retry,4,88,4,4,0,0.0033351678802566328,1,,original signals
+251,Initial,0-2,270,64,64,29,0.0030071719271873051,24,,all
+251,Target Gaussian,3,88,24,24,1,0.0030587301440600317,4,,all
+251,Target Gaussian,4,88,4,4,0,0.0031489288436610282,1,,all
+251,Target random,3,88,24,24,14,0.0033643540587288867,4,,all
+251,Target random,4,88,4,4,0,0.0032875897625889174,1,,all
+251,Target ParticleGAN 300,3,88,24,24,0,0.0030713266542635748,4,,all
+251,Target ParticleGAN 300,4,88,4,4,0,0.0032971912275178514,1,,all
+251,Target ParticleGAN 750,3,88,24,24,0,0.0031081520051841091,4,,all
+251,Target ParticleGAN 750,4,88,4,4,0,0.00322285536002791,1,,all
+251,Target ParticleGAN,3,88,24,24,0,0.0030999982237546854,4,,all
+251,Target ParticleGAN,4,88,4,4,0,0.0032179410571570931,1,,all
+251,Initial,0-2,270,64,64,28,0.0030150109095710351,24,,original signals
+251,Earlier ParticleGAN 300,3,88,24,24,0,0.0030238186717297835,4,,original signals
+251,Earlier ParticleGAN 300,4,88,4,4,0,0.003452563011285761,1,,original signals
+251,Earlier ParticleGAN 750,3,88,24,24,0,0.00310699357500087,4,,original signals
+251,Earlier ParticleGAN 750,4,88,4,4,0,0.00370655859251969,1,,original signals
+251,Earlier ParticleGAN,3,88,24,24,0,0.0029722528965441387,4,,original signals
+251,Earlier ParticleGAN,4,88,4,4,0,0.0033392602068687146,1,,original signals
