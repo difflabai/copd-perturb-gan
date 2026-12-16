@@ -28,6 +28,8 @@
 
 </details>
 
+**Could we skip a lower drug level?** Four drugs looked promising when we combined readings. None passed the repeat check. [See the repeat check](lower_dose/README.md)
+
 **Can we use a six-hour test to fill a gap?** It spotted 6 of 23 gene changes we saw at 24 hours. It also flagged 10 that fell short later. [Compare the same drug levels](other_times/README.md)
 
 **Two early hits didn’t repeat.** Vorinostat and nadolol cleared our gene target at six hours in one lab. Both missed at 24 hours in another. Neither test measured breathing. [See the chart](donor_check/README.md)
