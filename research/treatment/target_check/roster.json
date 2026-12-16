@@ -1,0 +1,40 @@
+{
+  "features": [
+    "Fingerprint",
+    "Three neighbors",
+    "ChemBERTa",
+    "Assay networks",
+    "CellGemma drug",
+    "CellGemma measured",
+    "CellGemma generated",
+    "Other cells",
+    "Linked measured",
+    "Linked generated",
+    "Full measured",
+    "Full generated",
+    "Protein measured",
+    "Protein generated",
+    "Same action",
+    "Known genes"
+  ],
+  "plan": "57aed6bbb0f0596b5c5b36fafadc56337d92713850d371a9a6880a3a9cd16b0f",
+  "rules": "bbc2c5c71d91b8d2d490a5b5d8325237b2bac61eed20024d4b94910606ad0e68",
+  "study": "copd",
+  "test": {
+    "drugs": 428,
+    "families": 353,
+    "gene": 214,
+    "linked": 233,
+    "matched": 207,
+    "seen": 45,
+    "unseen": 186
+  },
+  "training": {
+    "drugs": 446,
+    "families": 429,
+    "gene": 93,
+    "linked": 98,
+    "matched": 89,
+    "seen": 56
+  }
+}
