@@ -1,5 +1,7 @@
 # Did either group breathe better?
 
+[**Follow-up** · One group reported less trouble on stairs. The walking results were different.](../daily_function/README.md)
+
 **Atorvastatin and simvastatin users had similar average lung function.** After adjustment, the atorvastatin group blew out 3 mL more in the first second (95% interval −91 to +98 mL). That difference changed direction among people reporting at least a year of use. The later survey period alone failed the balance check.
 
 Of 245 atorvastatin and 404 simvastatin users, 159 and 257 had usable breathing tests. Just 13 and 27 respectively had a qualifying post-inhaler test showing persistent airflow obstruction. Only some people were eligible to take that second test. These results cover people with a history of smoking. They can’t tell us which medicine would help people with COPD.

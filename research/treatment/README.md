@@ -8,7 +8,7 @@
 
 **For 52 medicines, one more reading would finish a comparison we already know would fall short.** We found 27 medicines where a fresh pair of gene readings could use growth data we already have. [Which measurements could help?](missing_levels/README.md)
 
-**We could compare lung function for three pairs of medicines.** We found no clear reason to favor one. Most people in the survey didn’t have a test confirming persistent obstruction. [See the comparisons](https://difflabai.github.io/copd-perturb-gan/exams.html) · [Methods and limits](survey_exams/README.md)
+**One group reported less trouble climbing stairs.** The difference between atorvastatin and simvastatin users shrank when we checked the same people for walking difficulty. We can’t tell whether either medicine helped. [Follow-up results](https://difflabai.github.io/copd-perturb-gan/follow.html) · [Exam comparisons](https://difflabai.github.io/copd-perturb-gan/exams.html) · [Methods and limits](daily_function/README.md)
 
 ## What’s worth testing next in the lab?
 
