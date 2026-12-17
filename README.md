@@ -10,6 +10,8 @@
 
 **Matching smoking history helped us spot a drug response.** In a separate trial, our revised gene score picked up a change after adding budesonide. The original score pointed the other way. [What changed in 36 people](research/treatment/tissue_check/README.md)
 
+**Combining the models found two growth signals in five picks.** Both were in one chemical family. At closer drug levels, simple chemistry found two as well. [Compare five picks](research/treatment/drug_readouts/README.md)
+
 **What did the models add?** Matching drug levels across cell types improved both ParticleGAN rankings. A simple model did as well. None of the 221 drugs cleared the gene test. [See the hidden results](research/treatment/matched_cells/README.md)
 
 **What would change the answer?** Measure whether drugs that score well help airways clear mucus while keeping their protective barrier intact.
