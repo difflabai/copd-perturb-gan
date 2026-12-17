@@ -6,6 +6,8 @@
 
 ![COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.](docs/decision.svg)
 
+**Images filled a gap for 10 medicines.** We could compare cell counts with gene changes at two levels. None of the 34 first gene readings reached our target. [What did the images add?](research/treatment/image_counts/README.md)
+
 **Did simvastatin prevent flare-ups?** A smaller trial found fewer. A trial four times as large found almost no difference. In the larger trial, 96 people on the drug and 97 on placebo had a serious flare-up. [Compare both trials](research/treatment/matched_trials/README.md)
 
 **Three more drugs fell short in a limited check.** We matched lab tests to blood levels in individual studies. Only melphalan still fit when we required larger groups, repeat tests and lower estimates. [See the study check](research/treatment/reported_peaks/README.md)

@@ -12,7 +12,7 @@ In the original screen, **170 of 529 medicines** fell short and **359** lacked d
 
 **Three more drugs fell short in a limited check.** We matched lab tests to blood levels in individual studies. Only melphalan still fit when we required larger groups, repeat tests and lower estimates. [See the study check](#study-peaks) · [Check the drug forms](#active-forms)
 
-**Vorinostat gave a signal in airway cells. It’s a weak lead for COPD.** The cells had an inherited defect. We don’t know if the drug helps airways damaged by smoking. Growth slowed in a separate cell test. [See the other lab tests](#other-screens) · [Check the extra growth readings](#growth-records)
+**Images filled a gap for 10 medicines.** We could compare cell counts with gene changes at two levels. None of the 34 first gene readings reached our target. [What did the images add?](#image-counts) · [Vorinostat and airway cells]](#other-screens) · [Check the extra growth readings](#growth-records)
 
 **Neither naloxone nor ketoconazole eased breathlessness in these short COPD tests.** People rated breathing as harder with naloxone. Ketoconazole made almost no difference. [See the trial results](#more-trials) · [What we found inside the tables](#recovered-trials)
 
