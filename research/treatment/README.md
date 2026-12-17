@@ -99,11 +99,11 @@ In the first search, all 99 medicines we could assess fell short on gene activit
 
 Only four of 428 medicines showed a repeat gene change in this test. All four had growth warnings. At two levels within the blood estimates, none of 85 medicines repeated the change at both.
 
-We gave 33 methods the same 428 medicines. For each of their ten picks, we compared the first lab plate with the remaining plates together. Crizotinib also missed the check that accounts for smoking history.
+We gave 33 methods the same 428 medicines. For each of their ten picks, we compared the first lab plate with the remaining plates together. Crizotinib also missed the check that accounts for smoking history. In a separate check, we compared the same samples with all three patterns. Crizotinib matched another pattern more closely on one reading.
 
 ![Among ten picks each, ParticleGAN found zero repeat signals and then one. A model using two other cell types found one. Both found crizotinib, which had a growth warning.](../../docs/methods.svg)
 
-[Check all 33 methods](shared_tests/README.md) · [Earlier single-reading chart](shared_tests/original.svg)
+[Compare all three patterns](specificity/README.md) · [Check all 33 methods](shared_tests/README.md) · [Earlier single-reading chart](shared_tests/original.svg)
 
 **Repeat tests agreed on which drug had the stronger gene effect 64% of the time.** At lower concentrations that fell to 57%. Both ParticleGAN retries found crizotinib. The growth reading was low and the drug missed the comparison that accounted for smoking history. [Did the order repeat?](plate_order/README.md)
 
