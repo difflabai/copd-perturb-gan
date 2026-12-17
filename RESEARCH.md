@@ -45,11 +45,11 @@ Of 241 medicines tested at the same two levels, four changed gene activity enoug
 
 Only four of 428 medicines showed a repeat gene change in this test. All four had growth warnings. At two levels within the blood estimates, none of 85 medicines repeated the change at both.
 
-We gave 33 methods the same 428 medicines. For each of their ten picks, we compared the first lab plate with the remaining plates together. Crizotinib also missed the check that accounts for smoking history.
+We gave 33 methods the same 428 medicines. For each of their ten picks, we compared the first lab plate with the remaining plates together. Crizotinib also missed the check that accounts for smoking history. In a separate check, we compared the same samples with all three patterns. Crizotinib matched another pattern more closely on one reading.
 
 ![Among ten picks each, ParticleGAN found zero repeat signals and then one. A model using two other cell types found one. Both found crizotinib, which had a growth warning.](docs/methods.svg)
 
-[Check all 33 methods](research/treatment/shared_tests/README.md) · [Earlier single-reading chart](research/treatment/shared_tests/original.svg)
+[Compare all three patterns](#three-patterns) · [Check all 33 methods](research/treatment/shared_tests/README.md) · [Earlier single-reading chart](research/treatment/shared_tests/original.svg)
 
 ## What did the models add?
 
