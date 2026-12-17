@@ -32,6 +32,7 @@ from treatment.active_forms import display as forms
 from treatment.repeat_value import display as again
 from treatment.cell_readouts import display as marker
 from treatment.tracked_times import display as clock
+from treatment.matched_trials import display as matched_trials
 from treatment.reported_peaks import display as peaks
 from treatment.plate_order import rank_figure
 from score import read_outcomes, score
@@ -415,6 +416,8 @@ def build():
         ROOT / "docs/missing-tests.csv": (HERE / "treatment/what_changes/gaps.csv").read_text(),
         ROOT / "docs/test-options.csv": (HERE / "treatment/what_changes/options.csv").read_text(),
         ROOT / "docs/closest.csv": (HERE / "treatment/what_changes/closest.csv").read_text(),
+        ROOT / "docs/matched-trials.svg": matched_trials.svg(),
+        ROOT / "docs/matched-trials.csv": (HERE / "treatment/matched_trials/combined.csv").read_text(),
         ROOT / "docs/study-peaks.svg": peaks.svg(),
         ROOT / "docs/peak-medicines.csv": (HERE / "treatment/reported_peaks/medicines.csv").read_text(),
         ROOT / "docs/peak-readings.csv": (HERE / "treatment/reported_peaks/readings.csv").read_text(),
