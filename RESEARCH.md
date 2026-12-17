@@ -12,7 +12,7 @@ In the original screen, **170 of 529 medicines** fell short and **359** lacked d
 
 **Matching smoking history helped us spot a drug response.** In a separate trial, our revised gene score picked up a change after adding budesonide. The original score pointed the other way. [What changed in 36 people](#tissue-check)
 
-**Combining the models found two growth signals in five picks.** Both were in one chemical family. At closer drug levels, simple chemistry found two as well. [Compare five picks](#drug-readouts)
+**Two drugs led to larger airway cell clusters.** Both came from the lab screen. Our models missed the growth signals. We still need evidence of better airway function. [What the models missed](#wider-tests)
 
 **What did the models add?** Matching drug levels across cell types improved both ParticleGAN rankings. A simple model did as well. None of the 221 drugs cleared the gene test. [Check the hidden results](#matched-cells)
 
@@ -47,7 +47,7 @@ We gave 33 methods the same 428 medicines. For each of their ten picks, we compa
 
 ![Among ten picks each, ParticleGAN found zero repeat signals and then one. A model using two other cell types found one. Both found crizotinib, which had a growth warning.](docs/methods.svg)
 
-[Compare five picks](#drug-readouts) · [Check the inhaler test](#tissue-check) · [Compare both trials](#matched-trials) · [What did the images add?](#image-counts) · [Vorinostat and airway cells](#other-screens) · [Check the extra growth readings](#growth-records) · [See the trial results](#more-trials) · [What we found inside the tables](#recovered-trials) · [Compare other cells](#matched-cells) · [Follow people over time](#follow-up-groups) · [Check missing trial reports](#missing-reports) · [Compare two treatments](#active-comparisons) · [Compare within blood estimates](#blood-bands) · [Check large differences](#close-calls) · [Compare separate tests](#plate-references) · [Compare other forms](#other-routes) · [Compare different amounts](#shared-placebo) · [Compare safety reports](#trial-events) · [Which tests can wait?](#split-studies) · [Four more studies](#new-screens) · [Compare drug-free samples](#solvent-repeats) · [Which signals repeat?](#repeat-pattern) · [What blood data could settle](#free-drug) · [Compare the extra lab](#borrow-cells) · [Compare all three patterns](#three-patterns) · [Check all 33 methods](research/treatment/shared_tests/README.md) · [Earlier single-reading chart](research/treatment/shared_tests/original.svg) · [See the study check](#study-peaks) · [Check the drug forms](#active-forms) · [Count the missing tests](#repeat-cost) · [Which ones need a repeat?](#repeat-value) · [Did the airway signal hold up?](#second-reading) · [What did the early test miss?](#later-check) · [Can we skip the lower test?](#lower-dose) · [Did protein data help?](#proteins) · [Did people reach the lab levels?](#exposure) · [Which levels still fit?](#blood-fit) · [What if the blood estimate changes?](#missing-tests)
+[What the models missed](#wider-tests) · [Compare five picks](#drug-readouts) · [Check the inhaler test](#tissue-check) · [Compare both trials](#matched-trials) · [What did the images add?](#image-counts) · [Vorinostat and airway cells](#other-screens) · [Check the extra growth readings](#growth-records) · [See the trial results](#more-trials) · [What we found inside the tables](#recovered-trials) · [Compare other cells](#matched-cells) · [Follow people over time](#follow-up-groups) · [Check missing trial reports](#missing-reports) · [Compare two treatments](#active-comparisons) · [Compare within blood estimates](#blood-bands) · [Check large differences](#close-calls) · [Compare separate tests](#plate-references) · [Compare other forms](#other-routes) · [Compare different amounts](#shared-placebo) · [Compare safety reports](#trial-events) · [Which tests can wait?](#split-studies) · [Four more studies](#new-screens) · [Compare drug-free samples](#solvent-repeats) · [Which signals repeat?](#repeat-pattern) · [What blood data could settle](#free-drug) · [Compare the extra lab](#borrow-cells) · [Compare all three patterns](#three-patterns) · [Check all 33 methods](research/treatment/shared_tests/README.md) · [Earlier single-reading chart](research/treatment/shared_tests/original.svg) · [See the study check](#study-peaks) · [Check the drug forms](#active-forms) · [Count the missing tests](#repeat-cost) · [Which ones need a repeat?](#repeat-value) · [Did the airway signal hold up?](#second-reading) · [What did the early test miss?](#later-check) · [Can we skip the lower test?](#lower-dose) · [Did protein data help?](#proteins) · [Did people reach the lab levels?](#exposure) · [Which levels still fit?](#blood-fit) · [What if the blood estimate changes?](#missing-tests)
 
 ## What did the models add?
 
@@ -1469,6 +1469,27 @@ At two exact concentrations no higher than 1.25 µM in A549 at 24 hours, the fir
 | Rest | 0 / 10 | 0 |
 | Generated | 0 / 10 | 0 |
 | Share positive | 0 / 10 | 0 |
+
+### Airway growth in two donors at 5 µM
+
+Growth Z above 1.96 in each of two donors. Retrospective. Five slots per method for the same 588 compounds. Whole chemical families withheld. All drug RNA profiles within a factor of two of the reference level. Historical outcomes. [Source](research/treatment/wider_tests/PLAN.md) · [Registered lists](research/rounds/2026-12-17-wider-tests/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| CellGemma generated | 0 / 5 | 0 |
+| CellGemma measured | 0 / 5 | 0 |
+| CellGemma prefix | 0 / 5 | 0 |
+| Chemistry | 0 / 5 | 0 |
+| Chemistry + RNA | 0 / 5 | 0 |
+| Combined with ParticleGAN | 0 / 5 | 0 |
+| Combined with measured cells | 0 / 5 | 0 |
+| Coverage | 0 / 5 | 0 |
+| Disease reversal | 0 / 5 | 0 |
+| ParticleGAN reversal | 0 / 5 | 0 |
+| RNA | 0 / 5 | 0 |
+| Smoking groups | 0 / 5 | 0 |
+| Three neighbors | 0 / 5 | 0 |
+| Training mean | 0 / 5 | 0 |
 
 <!-- end follow-ups -->
 
