@@ -101,7 +101,7 @@ We gave 33 methods the same 428 medicines. For each of their ten picks, we compa
 
 We moved ranitidine to “too little data.” The lab and blood records may describe different forms of the drug. [Check drug identities](available_peaks/README.md)
 
-**We found comparisons in people for 40 of 359 medicines missing lab data, up from 35.** Five additional medicines had a first comparison. Only naloxone and ketoconazole were tested in people with smoking-related COPD. A trial in a different lung disease raised a safety concern about warfarin. We’d keep that experiment on hold. [Find a medicine](https://difflabai.github.io/copd-perturb-gan/trials.html) · [Methods and sources](paired_trials/README.md)
+**We found trial results for 45 of 359 medicines missing lab data, up from 40.** The five additions come from other diseases. One small heart failure study left it unclear whether methotrexate helped people walk farther. [Find a medicine](https://difflabai.github.io/copd-perturb-gan/trials.html#find) · [What the trials tell us](hidden_measures/README.md)
 
 **Can a lower reading fill the gap?** For 52 medicines, the higher reading already missed the gene target. Adding only a lower reading cannot make that pair pass. [See which tests matter](exposure_gaps/README.md#which-level-first)
 
