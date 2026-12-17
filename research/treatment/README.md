@@ -6,7 +6,7 @@
 
 ![COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.](../../docs/decision.svg)
 
-**We compared drugs at the same two amounts.** Two runs of ParticleGAN got 430 and 427 of 758 comparisons right. Simple regression got 434. [Four missing tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=both&disease=copd) could check both versions of our search.
+**We could check predictions for 123 medicines, up from 45.** None passed the repeat gene test. For 11 of them we had only one or two other cell lines to predict from. [See how we found more comparisons](https://difflabai.github.io/copd-perturb-gan/comparisons/#added)
 
 **Losartan is worth studying for serious flare-ups.** Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. [Compare the two trials](trial_events/README.md)
 
@@ -14,7 +14,7 @@
 
 **All three top growth signals failed on retest.** We checked all 1,277 entries. Only three of the six compounds tested for cluster size made larger clusters. None has shown better breathing here. [What repeated in the lab](second_donor/README.md)
 
-**We could compare 108 medicines at levels within our blood estimates, up from 45.** None repeated the gene change we wanted. ParticleGAN and a simple regression ranked them about equally well. [How we gained 63 comparisons](paired_levels/README.md)
+**Did ParticleGAN help?** At matching drug amounts, two runs got 430 and 427 of 758 comparisons right. Simple regression got 434. [Four missing tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=both&disease=copd) could check both versions of the search.
 
 **What would change the answer?** Measure whether drugs that score well help airways clear mucus while keeping their protective barrier intact.
 
