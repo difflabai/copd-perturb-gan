@@ -6,6 +6,8 @@
 
 ![COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.](../../docs/decision.svg)
 
+**Losartan is worth another look for serious flare-ups.** Two trials reported fewer people with one on losartan. The larger trial leaves room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. [Check the two flare-up counts](trial_events/README.md)
+
 **We can put 68 readings on hold.** For 40 medicines, a repeated miss at one level means that measuring the other level can’t make that pair pass. [Which missing tests could wait?](split_studies/README.md)
 
 **We found two lab levels for 11 more medicines in other cells.** None repeated the gene change at both levels. We still need the lung cell tests. [What did four more studies add?](new_screens/README.md)
