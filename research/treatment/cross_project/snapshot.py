@@ -21,6 +21,7 @@ SOURCE = (
     "models.py",
     "plot.py",
     "priorities.py",
+    "margin.py",
 )
 WEB = (
     "compare.csv",
@@ -28,6 +29,9 @@ WEB = (
     "remaining-drugs.csv",
     "comparisons-needed.csv",
     "lab-results.csv",
+    "run-limits.csv",
+    "margins.csv",
+    "fewest-tests.csv",
 )
 
 
@@ -108,7 +112,12 @@ def published(rebuild=False):
         def table(name):
             return list(csv.DictReader(io.StringIO(z.read(name + ".csv").decode())))
 
-        assert len(table("sources")) == 186
+        assert len(table("sources")) == 189
+        assert [len(table(k)) for k in ("margins", "run-limits", "fewest-tests")] == [
+            18,
+            30,
+            92,
+        ]
         pairs = table("comparisons-needed")
         assert len(pairs) == len(table("lab-results")) == 15
         pending = table("remaining-drugs")
@@ -160,6 +169,7 @@ def release(folder, stamp):
         set(WEB)
         | {
             "DECISIONS.md",
+            "MARGIN.md",
             "GUIDE.md",
             "README.md",
             "models.png",

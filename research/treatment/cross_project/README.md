@@ -4,7 +4,21 @@
 
 **No new treatment reliably passed both checks.** Of 1,051 drug and disease comparisons, 340 fell short, one depended on the study and 710 lacked enough data. The six new checks within study groups fell short too. They stay separate from the original counts. The new lookup shows where a missing gene test, a repeat or an exposure check would help.
 
-## We can compare the models with fewer tests
+## Two results could rule out a large gain from the extra lab
+
+**Only osteoporosis leaves room for two extra passes in ten picks.** If colchicine and tirbanibulin both miss, even that possibility goes away. They help test the models. Both had growth warnings at the high level. Neither is a treatment recommendation.
+
+| Most extra passes possible with more data | ParticleGAN, in both runs | Simple model |
+|---|---:|---:|
+| Osteoporosis | 3 | 3 |
+| COPD | 1 | 0 |
+| Alzheimer’s | 1 | 1 |
+
+The two missing osteoporosis results would need at least eight more plate readings for coverage. To guarantee a two-pass lead even in the most favorable pattern, the simple model needs eight drug results and ParticleGAN needs ten. Neither model could show a statistically convincing gain across the required comparisons even then. Just three chemical families could favor the second run or the simple model, giving a best possible two-sided p-value of 0.25 in those comparisons.
+
+[See the two lists](https://difflabai.github.io/copd-perturb-gan/searches/#differences) · [Rules](MARGIN.md) · [Compute the limits](margin.py) · [Maximum gains](https://difflabai.github.io/copd-perturb-gan/searches/margins.csv) · [Separate runs](https://difflabai.github.io/copd-perturb-gan/searches/run-limits.csv) · [Smallest sets of misses](https://difflabai.github.io/copd-perturb-gan/searches/fewest-tests.csv)
+
+## Which drug results could still change the score?
 
 If two models pick the same drug, its result counts equally for both. In [six of 15 comparisons](https://difflabai.github.io/copd-perturb-gan/searches/#differences) the two models chose the same ten drugs. In the other nine, [46 results](https://difflabai.github.io/copd-perturb-gan/searches/remaining-drugs.csv) could change which list has more drugs that pass both checks. Six have growth data we can reuse. None of the nine can be settled with those six results alone.
 
@@ -14,14 +28,15 @@ If two models pick the same drug, its result counts equally for both. In [six of
 
 [Decision rules](DECISIONS.md) · [Calculation](priorities.py) · [15 comparisons](https://difflabai.github.io/copd-perturb-gan/searches/comparisons-needed.csv) · [Results by test](https://difflabai.github.io/copd-perturb-gan/searches/lab-results.csv)
 
-The data come from three merged reports, all pinned to the 17 December 2026 snapshot in [collect.py](collect.py). The [join](connect.py) uses the project and the full parent ID. It preserves changes in eligibility and records denominators for drug, trial, group and drug by disease. The [web page](share.py) has no external dependencies. Filtering stays on the device and shareable links keep the disease and result filters. A search by drug name stays out of the URL. The zip contains aggregate data, source URLs, hashes, release notes and all six build scripts.
+The data come from three merged reports, all pinned to the 17 December 2026 snapshot in [collect.py](collect.py). The [join](connect.py) uses the project and the full parent ID. It preserves changes in eligibility and records denominators for drug, trial, group and drug by disease. The [web page](share.py) has no external dependencies. Filtering stays on the device and shareable links keep the disease and result filters. A search by drug name stays out of the URL. The zip contains aggregate data, source URLs, hashes, release notes and all seven build scripts.
 
 ## Check the publication
 
-From the repository root with Python 3.11 or newer, run the first command to check the bounds and the second to compare all packaged hashes and the five public files against the archive. The third also reproduces the data from the 186 pinned public CSV files. To work offline, point `LOCAL_REPOS` at a folder of Git clones named after the corresponding repositories, with the pinned commits available.
+From the repository root with Python 3.11 or newer, run the first two commands to check the bounds and the third to compare all packaged hashes and the eight public files against the archive. The fourth also reproduces the data from the 189 pinned public CSV files. To work offline, point `LOCAL_REPOS` at a folder of Git clones named after the corresponding repositories, with the pinned commits available.
 
 ```sh
 python3 -B research/treatment/cross_project/test_priorities.py
+python3 -B research/treatment/cross_project/test_margin.py
 python3 -B research/treatment/cross_project/snapshot.py
 python3 -B research/treatment/cross_project/snapshot.py --rebuild
 ```

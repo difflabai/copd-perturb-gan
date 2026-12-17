@@ -396,6 +396,44 @@ def card(r, code, coverage):
 
 def comparisons():
     """Let a reader choose a reproducible contrast, with or without scripting."""
+    margin = {
+        (v["disease"], v["comparison"]): v
+        for v in read("margins")
+        if v["scenario"] == "Original"
+    }
+    proof = [
+        v
+        for v in read("fewest-tests")
+        if v["scenario"] == "Original" and v["in_smallest_joint_miss_sets"] != "0"
+    ]
+    assert {v["name"] for v in proof} == {"colchicine", "tirbanibulin"} and len(
+        proof
+    ) == 2
+    assert all(
+        v["disease"] == "Osteoporosis"
+        and v["smallest_joint_miss_sets"] == "colchicine|tirbanibulin"
+        for v in proof
+    )
+    assert sum(int(v["coverage_readings"]) for v in proof) == 8
+    assert [
+        margin["Osteoporosis", k]["minimum_results_to_guarantee"]
+        for k in ("regression", "search")
+    ] == ["8", "10"]
+    cards = []
+    for d in ("Osteoporosis", "COPD", "Alzheimer’s"):
+        values = [
+            int(margin[d, k]["best_in_every_run"])
+            for k in ("search", "regression", "swap")
+        ]
+        assert (
+            values
+            == {"Osteoporosis": [3, 3, 0], "COPD": [1, 0, 0], "Alzheimer’s": [1, 1, 0]}[
+                d
+            ]
+        )
+        cap = "Gain of two possible" if max(values) >= 2 else "Gain of two impossible"
+        cards.append(f"""<article><p class="label">{cap}</p><h3>{e(d)}</h3>
+        <dl><div><dt>ParticleGAN</dt><dd>{values[0]}</dd></div><div><dt>Simple model</dt><dd>{values[1]}</dd></div></dl></article>""")
     tests = read("comparisons-needed")
     pending = {(v["disease"], v["name"]): v for v in read("remaining-drugs")}
     questions = {
@@ -476,9 +514,20 @@ def comparisons():
     )
     return f"""
 <section id="differences" aria-labelledby="which-results">
-<h2 id="which-results">Which missing tests could separate the models?</h2>
-<p class="intro">Suppose two models each choose ten drugs. If both choose the same drug, its result counts equally for both. We only need to check where they disagree.</p>
-<p><strong>Six of 15 comparisons are already ties.</strong> To compare the other nine, we narrowed the work to <a href="#find" data-quick="deciding">46 drug and disease results</a>. For <a href="#find" data-quick="deciding_plan">six</a> we can already reuse growth data. We still need gene tests.</p>
+<h2 id="which-results">Could more data change which model we use?</h2>
+<p class="intro">We asked each model to choose ten medicines, first without data from another lab, then with it. Could that give us <strong>at least two drugs that pass both lab checks</strong>? For ParticleGAN we need that gain in both runs.</p>
+<div class="limits"><p class="label">Most extra passes possible in ten picks</p><div class="grid">{"".join(cards)}</div>
+<p class="caption">These are best cases. There are no confirmed gains at the levels we could expect in blood. A tie is still possible in every study.</p></div>
+<h3>Two results could settle this for osteoporosis</h3>
+<p>If <a href="#CHEMBL107">colchicine</a> and <a href="#CHEMBL571546">tirbanibulin</a> both fall short for osteoporosis, neither model can reach the target. At high drug levels, both matched the gene pattern we wanted, but cell growth was low. They help us test the models. We have no evidence here that they prevent fractures.</p>
+<details id="why-two"><summary>Why these two? What if one passes?</summary>
+<p>The simple model can gain from colchicine, tirbanibulin and podofilox. In the second ParticleGAN run it can gain from colchicine, tirbanibulin and dabrafenib. Two misses in the shared pair leave each with only one possible gain. This is the only pair of misses that could settle both questions at once.</p>
+<p>We need at least eight more gene readings to cover the two drugs, counting two plates at each of two levels. We have a growth check to reuse for colchicine. We still need one for tirbanibulin. Even one pass would leave the question open. To guarantee a two-drug lead we would need at least eight drug results in the right combination for the simple model or ten for ParticleGAN.</p>
+<p><strong>We need different lists to show a convincing win.</strong> In the simple model and the second ParticleGAN run, just three chemical families could help. Even if all three went our way, a two-sided check that flips each family’s result gives a best possible p-value of 0.25. That falls short of our usual evidence standard. The first run alone cannot settle this.</p>
+<p>Keeping earlier repeated misses at the same drug levels sets aside six readings on three other drugs. The same two results still matter most for ruling out the gain. <a href="margins.csv" download>All nine questions</a> · <a href="run-limits.csv" download>By run</a> · <a href="fewest-tests.csv" download>By drug</a></p>
+</details>
+<h3>What if we just want to know who wins by one?</h3>
+<p>Shared picks cancel. <strong>Six of 15 comparisons are ties.</strong> In the other nine, <a href="#find" data-quick="deciding">46 drug and disease results</a> could affect the lead. For <a href="#find" data-quick="deciding_plan">six</a> we can reuse growth data.</p>
 <details id="compare-lists" open>
 <summary>See which drugs could decide each comparison</summary>
 <div class="decider">
@@ -814,6 +863,16 @@ footer a:focus-visible{{outline-color:#ffcb64}}
 #contrasts h3{{font-size:1rem;font-weight:550;color:var(--muted);letter-spacing:0}}
 #contrasts article:not([hidden])~article:not([hidden]){{padding-top:1rem;margin-top:1rem;border-top:1px solid var(--line)}}
 #contrasts p{{max-width:unset}}
+.limits{{margin:1.4rem 0 2rem}}
+.limits .grid{{margin:.25rem 0 .65rem}}
+.limits article{{padding:1rem 1.2rem;border:1px solid var(--line);border-radius:12px}}
+.limits article:first-child{{background:#edf8f5;border-color:#8eb9b5}}
+.limits article h3{{margin:.2rem 0 .6rem}}
+.limits article .label{{font-size:.76rem;margin:0}}
+.limits dl{{margin:0}}
+.limits dl div{{display:flex;align-items:baseline;justify-content:space-between;gap:.5rem;padding:.3rem 0;border-top:1px solid var(--line)}}
+.limits dd{{margin:0;font-size:1.18rem;font-variant-numeric:tabular-nums;font-weight:700}}
+#why-two{{margin:1rem 0 1.8rem}}
 #contrasts h4{{font-weight:700;margin:0}}
 .sides{{margin-top:.9rem;gap:.9rem}}
 .sides div{{background:#fff;border-radius:8px;border:1px solid var(--line);padding:.8rem 1rem}}

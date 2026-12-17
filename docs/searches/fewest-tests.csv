@@ -1,0 +1,93 @@
+disease,scenario,name,key,missing,coverage_readings,growth_plan,held_out,one_miss_excludes,in_smallest_joint_miss_sets,size_needed,smallest_joint_miss_sets
+COPD,Original,desloratadine,CHEMBL1172,Add two levels,4,,0,,0,0,
+COPD,Original,cobimetinib,CHEMBL2146883,Add a second level and repeat the first,3,,0,,0,0,
+COPD,Original,sirolimus,CHEMBL413,Add two levels,4,,0,,0,0,
+COPD,Original,fluphenazine,CHEMBL726,Add two levels,4,,0,,0,0,
+COPD,Original,raloxifene,CHEMBL81,Add two levels,4,,0,,0,0,
+COPD,Original,calcitriol,CHEMBL846,Add two levels,4,,0,,0,0,
+COPD,Keep levels with repeated misses fixed,desloratadine,CHEMBL1172,Add two levels,4,,0,,0,0,
+COPD,Keep levels with repeated misses fixed,cobimetinib,CHEMBL2146883,Add a second level and repeat the first,3,,0,,0,0,
+COPD,Keep levels with repeated misses fixed,sirolimus,CHEMBL413,Add two levels,4,,0,,0,0,
+COPD,Keep levels with repeated misses fixed,fluphenazine,CHEMBL726,Add two levels,4,,0,,0,0,
+COPD,Keep levels with repeated misses fixed,raloxifene,CHEMBL81,Add two levels,4,,0,,0,0,
+COPD,Keep levels with repeated misses fixed,calcitriol,CHEMBL846,Add two levels,4,,0,,0,0,
+Osteoporosis,Original,colchicine,CHEMBL107,Add two levels,4,one lab,0,,1,2,colchicine|tirbanibulin
+Osteoporosis,Original,azacitidine,CHEMBL1489,Two plates at both levels,0,,0,,0,2,colchicine|tirbanibulin
+Osteoporosis,Original,vardenafil,CHEMBL1520,Add two levels,4,,0,,0,2,colchicine|tirbanibulin
+Osteoporosis,Original,alectinib,CHEMBL1738797,Add two levels,4,,0,,0,2,colchicine|tirbanibulin
+Osteoporosis,Original,ruxolitinib,CHEMBL1789941,Add a second level,2,,0,,0,2,colchicine|tirbanibulin
+Osteoporosis,Original,cariprazine,CHEMBL2028019,Add two levels,4,,0,,0,2,colchicine|tirbanibulin
+Osteoporosis,Original,dabrafenib,CHEMBL2028663,Add two levels,4,one lab,0,,0,2,colchicine|tirbanibulin
+Osteoporosis,Original,brexpiprazole,CHEMBL2105760,Verify exposure,,,0,,0,2,colchicine|tirbanibulin
+Osteoporosis,Original,pimavanserin,CHEMBL2111101,Add a second level and repeat the first,3,,0,,0,2,colchicine|tirbanibulin
+Osteoporosis,Original,nilotinib,CHEMBL255863,Add a second level,2,,0,,0,2,colchicine|tirbanibulin
+Osteoporosis,Original,bosutinib,CHEMBL288441,Add a second level,2,,0,,0,2,colchicine|tirbanibulin
+Osteoporosis,Original,pramipexole,CHEMBL301265,Add a second level and repeat the first,3,,0,,0,2,colchicine|tirbanibulin
+Osteoporosis,Original,lomitapide,CHEMBL354541,Add two levels,4,,0,,0,2,colchicine|tirbanibulin
+Osteoporosis,Original,adenosine,CHEMBL477,Verify exposure,,,0,,0,2,colchicine|tirbanibulin
+Osteoporosis,Original,maribavir,CHEMBL515408,Add a second level and repeat the first,3,,0,,0,2,colchicine|tirbanibulin
+Osteoporosis,Original,tirbanibulin,CHEMBL571546,Add two levels,4,,0,,1,2,colchicine|tirbanibulin
+Osteoporosis,Original,quizartinib,CHEMBL576982,Add two levels,4,,0,,0,2,colchicine|tirbanibulin
+Osteoporosis,Original,podofilox,CHEMBL61,Verify exposure,,,0,,0,2,colchicine|tirbanibulin
+Osteoporosis,Keep levels with repeated misses fixed,colchicine,CHEMBL107,Add two levels,4,one lab,0,,1,2,colchicine|tirbanibulin
+Osteoporosis,Keep levels with repeated misses fixed,azacitidine,CHEMBL1489,Two plates at both levels,0,,0,,0,2,colchicine|tirbanibulin
+Osteoporosis,Keep levels with repeated misses fixed,vardenafil,CHEMBL1520,Add two levels,4,,0,,0,2,colchicine|tirbanibulin
+Osteoporosis,Keep levels with repeated misses fixed,alectinib,CHEMBL1738797,Add two levels,4,,0,,0,2,colchicine|tirbanibulin
+Osteoporosis,Keep levels with repeated misses fixed,ruxolitinib,CHEMBL1789941,Add a second level,2,,1,,0,2,colchicine|tirbanibulin
+Osteoporosis,Keep levels with repeated misses fixed,cariprazine,CHEMBL2028019,Add two levels,4,,0,,0,2,colchicine|tirbanibulin
+Osteoporosis,Keep levels with repeated misses fixed,dabrafenib,CHEMBL2028663,Add two levels,4,one lab,0,,0,2,colchicine|tirbanibulin
+Osteoporosis,Keep levels with repeated misses fixed,brexpiprazole,CHEMBL2105760,Verify exposure,,,0,,0,2,colchicine|tirbanibulin
+Osteoporosis,Keep levels with repeated misses fixed,pimavanserin,CHEMBL2111101,Add a second level and repeat the first,3,,0,,0,2,colchicine|tirbanibulin
+Osteoporosis,Keep levels with repeated misses fixed,nilotinib,CHEMBL255863,Add a second level,2,,1,,0,2,colchicine|tirbanibulin
+Osteoporosis,Keep levels with repeated misses fixed,bosutinib,CHEMBL288441,Add a second level,2,,1,,0,2,colchicine|tirbanibulin
+Osteoporosis,Keep levels with repeated misses fixed,pramipexole,CHEMBL301265,Add a second level and repeat the first,3,,0,,0,2,colchicine|tirbanibulin
+Osteoporosis,Keep levels with repeated misses fixed,lomitapide,CHEMBL354541,Add two levels,4,,0,,0,2,colchicine|tirbanibulin
+Osteoporosis,Keep levels with repeated misses fixed,adenosine,CHEMBL477,Verify exposure,,,0,,0,2,colchicine|tirbanibulin
+Osteoporosis,Keep levels with repeated misses fixed,maribavir,CHEMBL515408,Add a second level and repeat the first,3,,0,,0,2,colchicine|tirbanibulin
+Osteoporosis,Keep levels with repeated misses fixed,tirbanibulin,CHEMBL571546,Add two levels,4,,0,,1,2,colchicine|tirbanibulin
+Osteoporosis,Keep levels with repeated misses fixed,quizartinib,CHEMBL576982,Add two levels,4,,0,,0,2,colchicine|tirbanibulin
+Osteoporosis,Keep levels with repeated misses fixed,podofilox,CHEMBL61,Verify exposure,,,0,,0,2,colchicine|tirbanibulin
+Alzheimer’s,Original,duloxetine,CHEMBL1175,Add two levels,4,,0,,0,0,
+Alzheimer’s,Original,celecoxib,CHEMBL118,Add two levels,4,,0,,0,0,
+Alzheimer’s,Original,rosiglitazone,CHEMBL121,Add two levels,4,,0,,0,0,
+Alzheimer’s,Original,tripelennamine,CHEMBL1241,Verify exposure,,,0,,0,0,
+Alzheimer’s,Original,procarbazine,CHEMBL1321,Verify exposure,,,0,,0,0,
+Alzheimer’s,Original,nimodipine,CHEMBL1428,Add two levels,4,,0,,0,0,
+Alzheimer’s,Original,ranitidine,CHEMBL1790041,Check drug identity,,,0,,0,0,
+Alzheimer’s,Original,domperidone,CHEMBL219916,Add two levels,4,,0,,0,0,
+Alzheimer’s,Original,brinzolamide,CHEMBL220491,Verify exposure,,,0,,0,0,
+Alzheimer’s,Original,raltegravir,CHEMBL254316,Add two levels,4,,0,,0,0,
+Alzheimer’s,Original,nilotinib,CHEMBL255863,Add two levels,4,one lab,0,,0,0,
+Alzheimer’s,Original,penicillin g,CHEMBL29,Add a second level,2,,0,,0,0,
+Alzheimer’s,Original,cimetidine,CHEMBL30,Add two levels,4,strict,0,,0,0,
+Alzheimer’s,Original,clomipramine,CHEMBL415,Add two levels,4,,0,,0,0,
+Alzheimer’s,Original,thalidomide,CHEMBL468,Add two levels,4,one lab,0,,0,0,
+Alzheimer’s,Original,pindolol,CHEMBL500,Add two levels,4,one lab,0,,0,0,
+Alzheimer’s,Original,pyrilamine,CHEMBL511,Verify exposure,,,0,,0,0,
+Alzheimer’s,Original,ketotifen,CHEMBL534,Add two levels,4,,0,,0,0,
+Alzheimer’s,Original,trazodone,CHEMBL621,Add two levels,4,,0,,0,0,
+Alzheimer’s,Original,carteolol,CHEMBL839,Add two levels,4,,0,,0,0,
+Alzheimer’s,Original,loperamide,CHEMBL841,Add two levels,4,,0,,0,0,
+Alzheimer’s,Original,guanfacine,CHEMBL862,Add two levels,4,,0,,0,0,
+Alzheimer’s,Keep levels with repeated misses fixed,duloxetine,CHEMBL1175,Add two levels,4,,0,,0,0,
+Alzheimer’s,Keep levels with repeated misses fixed,celecoxib,CHEMBL118,Add two levels,4,,0,,0,0,
+Alzheimer’s,Keep levels with repeated misses fixed,rosiglitazone,CHEMBL121,Add two levels,4,,0,,0,0,
+Alzheimer’s,Keep levels with repeated misses fixed,tripelennamine,CHEMBL1241,Verify exposure,,,0,,0,0,
+Alzheimer’s,Keep levels with repeated misses fixed,procarbazine,CHEMBL1321,Verify exposure,,,0,,0,0,
+Alzheimer’s,Keep levels with repeated misses fixed,nimodipine,CHEMBL1428,Add two levels,4,,0,,0,0,
+Alzheimer’s,Keep levels with repeated misses fixed,ranitidine,CHEMBL1790041,Check drug identity,,,0,,0,0,
+Alzheimer’s,Keep levels with repeated misses fixed,domperidone,CHEMBL219916,Add two levels,4,,0,,0,0,
+Alzheimer’s,Keep levels with repeated misses fixed,brinzolamide,CHEMBL220491,Verify exposure,,,0,,0,0,
+Alzheimer’s,Keep levels with repeated misses fixed,raltegravir,CHEMBL254316,Add two levels,4,,0,,0,0,
+Alzheimer’s,Keep levels with repeated misses fixed,nilotinib,CHEMBL255863,Add two levels,4,one lab,0,,0,0,
+Alzheimer’s,Keep levels with repeated misses fixed,penicillin g,CHEMBL29,Add a second level,2,,0,,0,0,
+Alzheimer’s,Keep levels with repeated misses fixed,cimetidine,CHEMBL30,Add two levels,4,strict,0,,0,0,
+Alzheimer’s,Keep levels with repeated misses fixed,clomipramine,CHEMBL415,Add two levels,4,,0,,0,0,
+Alzheimer’s,Keep levels with repeated misses fixed,thalidomide,CHEMBL468,Add two levels,4,one lab,0,,0,0,
+Alzheimer’s,Keep levels with repeated misses fixed,pindolol,CHEMBL500,Add two levels,4,one lab,0,,0,0,
+Alzheimer’s,Keep levels with repeated misses fixed,pyrilamine,CHEMBL511,Verify exposure,,,0,,0,0,
+Alzheimer’s,Keep levels with repeated misses fixed,ketotifen,CHEMBL534,Add two levels,4,,0,,0,0,
+Alzheimer’s,Keep levels with repeated misses fixed,trazodone,CHEMBL621,Add two levels,4,,0,,0,0,
+Alzheimer’s,Keep levels with repeated misses fixed,carteolol,CHEMBL839,Add two levels,4,,0,,0,0,
+Alzheimer’s,Keep levels with repeated misses fixed,loperamide,CHEMBL841,Add two levels,4,,0,,0,0,
+Alzheimer’s,Keep levels with repeated misses fixed,guanfacine,CHEMBL862,Add two levels,4,,0,,0,0,

@@ -1,0 +1,19 @@
+disease,scenario,comparison,runs,open_drugs,best_in_every_run,best_reverse_in_every_run,fewest_misses_to_rule_out,all_minimal_miss_sets,minimum_results_to_guarantee,example_required_passes,example_required_misses
+COPD,Original,regression,1,0,0,0,0,,,,
+COPD,Original,search,2,6,1,2,0,,,,
+COPD,Original,swap,2,0,0,0,0,,,,
+COPD,Keep levels with repeated misses fixed,regression,1,0,0,0,0,,,,
+COPD,Keep levels with repeated misses fixed,search,2,6,1,2,0,,,,
+COPD,Keep levels with repeated misses fixed,swap,2,0,0,0,0,,,,
+Osteoporosis,Original,regression,1,9,3,6,2,colchicine|tirbanibulin or colchicine|podofilox or podofilox|tirbanibulin,8,colchicine|tirbanibulin,adenosine|azacitidine|brexpiprazole|lomitapide|nilotinib|pimavanserin
+Osteoporosis,Original,search,2,14,3,2,2,colchicine|dabrafenib or colchicine|tirbanibulin or dabrafenib|tirbanibulin,10,bosutinib|colchicine|dabrafenib|ruxolitinib|tirbanibulin,alectinib|brexpiprazole|cariprazine|pramipexole|vardenafil
+Osteoporosis,Original,swap,2,0,0,0,0,,,,
+Osteoporosis,Keep levels with repeated misses fixed,regression,1,8,3,5,2,colchicine|tirbanibulin or colchicine|podofilox or podofilox|tirbanibulin,7,colchicine|tirbanibulin,adenosine|azacitidine|brexpiprazole|lomitapide|pimavanserin
+Osteoporosis,Keep levels with repeated misses fixed,search,2,12,3,2,2,colchicine|dabrafenib or colchicine|tirbanibulin or dabrafenib|lomitapide or dabrafenib|maribavir or dabrafenib|tirbanibulin,10,colchicine|dabrafenib|lomitapide|tirbanibulin,adenosine|alectinib|brexpiprazole|cariprazine|pramipexole|vardenafil
+Osteoporosis,Keep levels with repeated misses fixed,swap,2,0,0,0,0,,,,
+Alzheimer’s,Original,regression,1,2,1,1,0,,,,
+Alzheimer’s,Original,search,2,19,1,1,0,,,,
+Alzheimer’s,Original,swap,2,2,0,0,0,,,,
+Alzheimer’s,Keep levels with repeated misses fixed,regression,1,2,1,1,0,,,,
+Alzheimer’s,Keep levels with repeated misses fixed,search,2,19,1,1,0,,,,
+Alzheimer’s,Keep levels with repeated misses fixed,swap,2,2,0,0,0,,,,
