@@ -12,7 +12,7 @@
 
 **All three top growth signals failed on retest.** We checked all 1,277 entries. Only three of the six compounds tested for cluster size made larger clusters. None has shown better breathing here. [What repeated in the lab](second_donor/README.md)
 
-**What did the models add?** Matching drug levels across cell types improved both ParticleGAN rankings. A simple model did as well. None of the 221 drugs cleared the gene test. [See the hidden results](matched_cells/README.md)
+**We could compare 108 medicines at levels within our blood estimates, up from 45.** None repeated the gene change we wanted. ParticleGAN and a simple regression ranked them about equally well. [How we gained 63 comparisons](paired_levels/README.md)
 
 **What would change the answer?** Measure whether drugs that score well help airways clear mucus while keeping their protective barrier intact.
 
@@ -22,6 +22,8 @@
 
 <details>
 <summary>Lab results, clinical studies and earlier model comparisons</summary>
+
+Earlier comparison across cells · [See the hidden results](matched_cells/README.md)
 
 Earlier comparison on 691 compounds · [What the models missed](wider_tests/README.md)
 

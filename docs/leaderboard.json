@@ -49234,6 +49234,2310 @@
       }
     },
     {
+      "id": "2026-12-17-paired-levels",
+      "status": "Scored",
+      "title": "COPD · two levels within the blood estimate",
+      "endpoint": "First plate and remaining plates each clear the direct gene cutoff at two levels in A549 at 24 hours. This is a lab signal only.",
+      "design": "Historical replay. Ten choices among 108 medicines. Levels chosen using coverage and a lower blood estimate. Held out all listed chemical families. Growth and treatment outcomes are separate.",
+      "source": "research/treatment/paired_levels/PLAN.md",
+      "results": [
+        {
+          "method": "Available lines",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1542",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2325741",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL32",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL417",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL866",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL58",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1229517",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL467",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL601",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1431",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Best",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1229517",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL888",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL53463",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1431",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL481",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL637",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL113",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL417",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Direct ridge",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL601719",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL3187723",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL223228",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL550",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL518924",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2216870",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL939",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL595",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Direct ridge 25%",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL601719",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL939",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL3187723",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL109",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1096882",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2216870",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1399",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL181",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Direct ridge 50%",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1096882",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL181",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL601719",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL518924",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2216870",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL550",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL31",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL223228",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Direct ridge 75%",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL601719",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL223228",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1096882",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL518924",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL550",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2216870",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL181",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1098",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Direct swap 22",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1096882",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL31",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL601719",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL518924",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2216870",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL181",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1201129",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1229517",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Direct swap 251",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1096882",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL181",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1087",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL518924",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL112",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL53463",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2216870",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL31",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Example mean 22",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL31",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1096882",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL181",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL518924",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL53463",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2216870",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1087",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1201129",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Example mean 251",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1096882",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL181",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL518924",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1087",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL53463",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2216870",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL112",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL668",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "First",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1096882",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL181",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL109",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1087",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL53463",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2216870",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL518924",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL31",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Full ridge",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL601719",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL3187723",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL223228",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2216870",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1098",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL550",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL939",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL518924",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Full ridge 25%",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL109",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL939",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1096882",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL181",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL601719",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL43452",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2216870",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL595",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1286",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Full ridge 50%",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1096882",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL181",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL601719",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2216870",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL518924",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL223228",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL550",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL31",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Full ridge 75%",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL223228",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL601719",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1096882",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL550",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2216870",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL518924",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL181",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1098",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Gaussian 22",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL799",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL3187723",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL595",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL31",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL223228",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL264374",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL654",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL192",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Gaussian 251",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL601719",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL3187723",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL595",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL223228",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL654",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1073",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL192",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL668",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL128",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Generated best",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1229517",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL888",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL53463",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL481",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1431",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL637",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL417",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL803",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL113",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Generated first",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL53463",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL181",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1096882",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL109",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2216870",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1087",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL518924",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL31",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Generated mean",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL53463",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1096882",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1087",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL518924",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL888",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2216870",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL181",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL112",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Generated median",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL888",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1087",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1096882",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL53463",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL98",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL518924",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2216870",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1201129",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Generated rest",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL112",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1087",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL254316",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL53463",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL518924",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL888",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL957",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL668",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Generated share positive",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1087",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL888",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL532",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL53463",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1096882",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1098",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL112",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL223228",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Generated worst",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1096882",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL31",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL181",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1201746",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL259209",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL601719",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL668",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL518924",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "High level",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL476",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1006",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL108",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1087",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL109",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL112",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL113",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1201112",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1311",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL141",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Mean",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1096882",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1087",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL53463",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL518924",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2216870",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL181",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL888",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL112",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Median",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1087",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL888",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1096882",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL518924",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL98",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL53463",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1201129",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2216870",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN 22",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1096882",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL518924",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL601719",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL31",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2216870",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL181",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1201129",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL53463",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN 251",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1096882",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL181",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1087",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL518924",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL53463",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL112",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2216870",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1201129",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Rest",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL112",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL254316",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1087",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL53463",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL518924",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL621",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL668",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL957",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Share positive",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1087",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL112",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL888",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL532",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL53463",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1096882",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL223228",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL481",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Six ridge",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL181",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL53463",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1096882",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL518924",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1087",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2216870",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL31",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL109",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Six ridge 25%",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL109",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL181",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL43452",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL31",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1096882",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL939",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2216870",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL518924",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Six ridge 50%",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL181",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL31",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1096882",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL53463",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL518924",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2216870",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL550",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL113",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Six ridge 75%",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL181",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1096882",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL53463",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL518924",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL31",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2216870",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1087",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL550",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Starting examples 22",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1087",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL888",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL53463",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL532",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL31",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1096882",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL521686",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL181",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL112",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Starting examples 251",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1087",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1096882",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL53463",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL888",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL668",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL518924",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2216870",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL98",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Step 300 22",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1006",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL468",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL181",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL141",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL88",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL43452",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL476",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1201112",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL30",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL91",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Step 300 251",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1087",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL112",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL888",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL53463",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL254316",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL615",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL521686",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1096882",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL532",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Step 750 22",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL31",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL223228",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL113",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL181",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL264374",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL259209",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL43452",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL601719",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1201746",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Step 750 251",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1096882",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL181",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1087",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL518924",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL112",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL53463",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2216870",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL31",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Uniform 22",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1087",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL112",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL31",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL181",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1096882",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL254316",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL53463",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL615",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL141",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Uniform 251",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL223228",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL601719",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL3187723",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL595",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1073",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1229517",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1098",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL192",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Worst",
+          "hits": 0,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL408513",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1096882",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL479",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL31",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL181",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1201746",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL259209",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL601719",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL668",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1201129",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-17-paired-levels/round.json": "57d171e34e0c7d05209d96be8b42e5bc02c6185bcb71d604ac206453dbba11b5",
+        "research/rounds/2026-12-17-paired-levels/picks.json": "ce20c17eb1b0970cdb51c25e753a66c64d2ae6c2550bd5be3291d2d9af23a65e",
+        "research/treatment/paired_levels/PLAN.md": "aec304bea2ee66189400980a4560493baafae8d2ef2b8b3a06d33941436711ca",
+        "research/rounds/2026-12-17-paired-levels/outcomes.csv": "454a6b551d09e92da166e0eeeaf6b7c5c02907d06f0ab49e59a2e48ba28200d5"
+      }
+    },
+    {
       "id": "2026-12-17-second-donor",
       "status": "Scored",
       "title": "Choosing the second airway measurement",
