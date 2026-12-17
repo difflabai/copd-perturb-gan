@@ -17,6 +17,8 @@
 <details>
 <summary>Which measurements could we reuse?</summary>
 
+**What did the early test miss?** 7 of 211 medicines showed a warning at two drug levels that the early test missed. [See the change over time](tracked_times/README.md)
+
 **Did the airway signal hold up?** 10 of 52 medicines lowered both airway markers. All 10 also lost too much protein to count as a clear result. [Check the second reading](cell_readouts/README.md)
 
 **Can we skip some repeat tests?** A cap of ten usually saved us nothing. Cutting the list in half would have lost about four in ten signals that repeated. [See what we’d miss](repeat_value/README.md)
