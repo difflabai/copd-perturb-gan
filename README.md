@@ -6,6 +6,21 @@
 
 ![COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.](docs/decision.svg)
 
+**Losartan is worth studying for serious flare-ups.** Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. [Compare the two trials](research/treatment/trial_events/README.md)
+
+**Matching smoking history helped us spot a drug response.** In a separate trial, our revised gene score picked up a change after adding budesonide. The original score pointed the other way. [What changed in 36 people](research/treatment/tissue_check/README.md)
+
+**What did the models add?** Matching drug levels across cell types improved both ParticleGAN rankings. A simple model did as well. None of the 221 drugs cleared the gene test. [See the hidden results](research/treatment/matched_cells/README.md)
+
+**What would change the answer?** Measure whether drugs that score well help airways clear mucus while keeping their protective barrier intact.
+
+[Look up all 529 medicines](https://difflabai.github.io/copd-perturb-gan/#medicines) · [Open the illustrated report](https://difflabai.github.io/copd-perturb-gan/)
+
+[Full report](RESEARCH.md) · [Treatment decisions](research/treatment/README.md) · [Study guide](STUDY_GUIDE.md)
+
+<details>
+<summary>Lab results, clinical studies and earlier model comparisons</summary>
+
 **Losartan is worth another look for serious flare-ups.** Two trials reported fewer people with one on losartan. The larger trial leaves room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. [Check the two flare-up counts](research/treatment/trial_events/README.md)
 
 **We found matching tests for 59 of 359 gaps in other cells.** They helped us rank drugs, but we still need the lung measurements. [What did the extra data buy us?](research/treatment/matched_cells/README.md)
@@ -100,7 +115,7 @@
 
 </details>
 
-## What’s worth testing next in the lab?
+**What’s worth testing next in the lab?**
 
 Four drugs looked interesting in a separate test, but all four sharply slowed cell growth. Three block the same two proteins, MEK1 and MEK2. Could blocking them help airway cells clear mucus without harming them?
 
@@ -167,4 +182,4 @@ We moved ranitidine to “too little data.” The lab and blood records may desc
 
 </details>
 
-[Full report](RESEARCH.md) · [Treatment decisions](research/treatment/README.md) · [Study guide](STUDY_GUIDE.md)
+</details>
