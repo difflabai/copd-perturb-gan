@@ -8,6 +8,8 @@
 
 **Losartan is worth another look for serious flare-ups.** Two trials reported fewer people with one on losartan. The larger trial leaves room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. [Check the two flare-up counts](trial_events/README.md)
 
+**Three short trials found no clear airflow benefit from simvastatin.** People reported fewer symptoms in one four-week study. We need a second study that asks about symptoms directly. [Compare the three trials](missing_reports/README.md)
+
 **We recovered 24 COPD trials comparing treatments.** Seven medicines from our search appeared. None of the 11 medicines awaiting a lab test was among them. [Which comparisons helped?](active_comparisons/README.md)
 
 **We could compare 285 more drug pairs.** In the 72 new pairs with the biggest differences, neither drug met the gene target on the repeat test. No new lead for breathing or lung function. [Where the extra comparisons came from](blood_bands/README.md)
