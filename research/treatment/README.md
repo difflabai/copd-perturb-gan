@@ -28,6 +28,8 @@
 
 </details>
 
+**All six later blood measurements let us check vismodegib. It fell short every time.** Three groups were tested twice in one study. [Check the levels](human_observations/README.md)
+
 **Did knowing the proteins a drug acts on help?** We found no new lead for COPD. Crizotinib was one of the four. It also fell short when we took smoking history into account. [See the protein check](target_check/README.md)
 
 **Could we skip a lower drug level?** Four drugs looked promising when we combined readings. None passed the repeat check. [See the repeat check](lower_dose/README.md)
