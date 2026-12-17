@@ -6,6 +6,8 @@
 
 ![COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.](../../docs/decision.svg)
 
+**Blood data alone didn’t uncover a new lead.** Of 85 drugs with uncertain blood levels, 44 still lack a pair of usable lab tests. The other 41 fell short wherever we could compare two levels. [What would close the gaps?](free_drug/README.md)
+
 **Entinostat stood out at high drug levels.** None of ten lung cell readings at levels that fit our blood estimate met the stricter gene target. [Did the extra lab help?](borrow_cells/README.md)
 
 **Images filled a gap for 10 medicines.** We could compare cell counts with gene changes at two levels. None of the 34 first gene readings reached our target. [What did the images add?](image_counts/README.md)
