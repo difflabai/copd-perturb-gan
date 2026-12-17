@@ -49234,6 +49234,758 @@
       }
     },
     {
+      "id": "2026-12-17-second-donor",
+      "status": "Scored",
+      "title": "Choosing the second airway measurement",
+      "endpoint": "Four-day growth at 5 µM above 1.96 in both donors. The first donor is already observed for some rules.",
+      "design": "Historical replay of 817 compounds. All outcomes were known. Predictions from other compounds hold out the entire chemical family. No inference to new donors.",
+      "source": "research/treatment/second_donor/PLAN.md",
+      "results": [
+        {
+          "method": "First donor alone",
+          "hits": 5,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "dyclonine (BZEWSEKUUPWQDQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "chlorothiazide (JBMKAUGHUNFTOL-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Pinacidil (IVVNZDGDKPTYHK-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "leflunomide (VHOGYURTWQBHIL-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "rabeprazole (YREYEVIYCVEVJK-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "First + Three neighbors",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "raloxifene (GZUITABIAKMVPG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Oxfendazol (BEZZFPOZAYTVHN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "rabeprazole (YREYEVIYCVEVJK-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "dyclonine (BZEWSEKUUPWQDQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "proguanil (SSOLNOMRVKKSON-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "First + Disease reversal",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "monobenzone (VYQNWZOUAUKGHI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Oxfendazol (BEZZFPOZAYTVHN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "clomipramine (GDLIGKIOYRNHDA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Amitryptiline hydrochloride (KRMDCWKBEZIMAB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "leflunomide (VHOGYURTWQBHIL-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "First + ParticleGAN reversal",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "monobenzone (VYQNWZOUAUKGHI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Oxfendazol (BEZZFPOZAYTVHN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "clomipramine (GDLIGKIOYRNHDA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Amitryptiline hydrochloride (KRMDCWKBEZIMAB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "leflunomide (VHOGYURTWQBHIL-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "First + Training mean",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "nabumetone (BLXXJMDCKKHMKV-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "procainamide (REQCZEXYDRLIBE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "prilocaine (MVFGUOIZUNYYSO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "proguanil (SSOLNOMRVKKSON-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Adiphenine hydrochloride (JGOAIQNSOGZNBX-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma generated",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "benoxinate (CMHHMUWAYWTMGS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pramoxine (DQKXQSGTHWVTAD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Hymecromone (HSHNITRMYYLLCV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chlorthalidone (JIVPVXMEBJLZRO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "benzthiazide (NDTSRXAMMQDVSW-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma measured",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "benoxinate (CMHHMUWAYWTMGS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pramoxine (DQKXQSGTHWVTAD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "raloxifene (GZUITABIAKMVPG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "propoxycaine (CAJIGINSTLKQMM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Hymecromone (HSHNITRMYYLLCV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma prefix",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "benoxinate (CMHHMUWAYWTMGS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Hymecromone (HSHNITRMYYLLCV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "orphenadrine (QVYRGXJJSLMXQH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chlorthalidone (JIVPVXMEBJLZRO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pramoxine (DQKXQSGTHWVTAD-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemistry",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "raloxifene (GZUITABIAKMVPG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Hymecromone (HSHNITRMYYLLCV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Phthalylsulfathiazole (PBMSWVPMRUJMPE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Trihexyphenidyl-D,L Hydrochloride (HWHLPVGTWGOCJO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "procyclidine (WYDUSKDSKCASEF-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Combined with ParticleGAN",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Spiperone (DKGZKTPJOSAWFA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "procyclidine (WYDUSKDSKCASEF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "(-) -Levobunolol hydrochloride (IXHBTMCLRNMKHZ-LBPRGKRZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ronidazole (PQFRTXSWDXZRRS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ampyrone (RLFWWDJHLFCNIJ-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Combined with measured cells",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Spiperone (DKGZKTPJOSAWFA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ronidazole (PQFRTXSWDXZRRS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "procyclidine (WYDUSKDSKCASEF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "(-) -Levobunolol hydrochloride (IXHBTMCLRNMKHZ-LBPRGKRZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "oxybenzone (DXGLGDHPHMLXJC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Disease reversal",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Tyloxapol (ZLWMZCWKIALKPX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nitazoxanide (YQNQNVDNTFHQSW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "monobenzone (VYQNWZOUAUKGHI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "desloratadine (JAUOIFJMECXRGI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ciclopirox ethanolamine (SCKYRAXSEDYPSA-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "First + CellGemma generated",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "raloxifene (GZUITABIAKMVPG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Oxfendazol (BEZZFPOZAYTVHN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Antipyrine (VEQOALNAAJBPNY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Hymecromone (HSHNITRMYYLLCV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pramoxine (DQKXQSGTHWVTAD-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "First + CellGemma measured",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "raloxifene (GZUITABIAKMVPG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Antipyrine (VEQOALNAAJBPNY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Adiphenine hydrochloride (JGOAIQNSOGZNBX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "flutamide (MKXKFYHWDHIYRV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Hymecromone (HSHNITRMYYLLCV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "First + CellGemma prefix",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "raloxifene (GZUITABIAKMVPG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "acipimox (DJQOOSBJCLSSEY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Hymecromone (HSHNITRMYYLLCV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pramoxine (DQKXQSGTHWVTAD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dibucaine (PUFQVTATUTYEAL-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "First + Chemistry",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "raloxifene (GZUITABIAKMVPG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Antipyrine (VEQOALNAAJBPNY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "acipimox (DJQOOSBJCLSSEY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Butylparaben (QFOHBWFCKVYLES-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Hymecromone (HSHNITRMYYLLCV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "First + Combined with ParticleGAN",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "raloxifene (GZUITABIAKMVPG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Antipyrine (VEQOALNAAJBPNY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dibucaine (PUFQVTATUTYEAL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tolfenamic acid (YEZNLOUZAIOMLT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cyclopentolate (SKYSRIRYMSLOIN-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "First + Combined with measured cells",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Antipyrine (VEQOALNAAJBPNY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "raloxifene (GZUITABIAKMVPG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dibucaine (PUFQVTATUTYEAL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tolfenamic acid (YEZNLOUZAIOMLT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "meptazinol (JLICHNCFTLFZJN-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "First + Smoking groups",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Antipyrine (VEQOALNAAJBPNY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Tracazolate hydrochloride (PCTRYMLLRKWXGF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cyclopentolate (SKYSRIRYMSLOIN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Lidoflazine (ZBIAKUMOEKILTF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "articaine (QTGIAADRBBLJGA-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN reversal",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Tyloxapol (ZLWMZCWKIALKPX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nitazoxanide (YQNQNVDNTFHQSW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "desloratadine (JAUOIFJMECXRGI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "monobenzone (VYQNWZOUAUKGHI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Ciclopirox ethanolamine (SCKYRAXSEDYPSA-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Smoking groups",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "chlorpromazine (ZPEIMTDSQAKGNT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Spiperone (DKGZKTPJOSAWFA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "histamine (NTYJJOPFIAHURM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cinoxacin (VDUWPHTZYNWKRN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "gefitinib (XGALLCVXEZPNRQ-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Three neighbors",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Spiperone (DKGZKTPJOSAWFA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Azaperone (XTKDAFGWCDAMPY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Buflomedil hydrochloride (OWYLAEYXIQKAOL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "bromperidol (RKLNONIVDFXQRX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dichlorphenamide (GJQPMPFPNINLKP-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Training mean",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "hexachlorophene (ACGUYXCXAPNIKK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Neostigmine bromide (ALWKGYPQUAPLQC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ioversol (AMDBBAQNWSUWGN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Homoveratrylamine (ANOUKFYBOAKOIR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Bambuterol hydrochloride (ANZXOIAKUNOVQU-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-17-second-donor/round.json": "d0b4f249d5204a12493c1741e1ba8742bf164ade39092d95c2dd812cd8c830ae",
+        "research/rounds/2026-12-17-second-donor/picks.json": "5658122d92c4aded2d3949ab999b825a9654314ba1514ea23882faf51144e3a7",
+        "research/treatment/second_donor/PLAN.md": "cb092c972088592b39d372b21046068c235c24e64cf3c24f0a8e79312f5b3070",
+        "research/rounds/2026-12-17-second-donor/outcomes.csv": "f03ea100bd4413b0c4f6c6ab74ad480272b8edc24c07415f358a1536741b2dd6"
+      }
+    },
+    {
       "id": "2026-12-17-wider-tests",
       "status": "Scored",
       "title": "Airway growth in two donors at 5 µM",

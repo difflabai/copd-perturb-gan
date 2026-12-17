@@ -12,7 +12,7 @@ In the original screen, **170 of 529 medicines** fell short and **359** lacked d
 
 **Matching smoking history helped us spot a drug response.** In a separate trial, our revised gene score picked up a change after adding budesonide. The original score pointed the other way. [What changed in 36 people](#tissue-check)
 
-**All three top growth signals failed on retest.** We checked all 1,277 entries. Only three of the six compounds tested for cluster size made larger clusters. None has shown better breathing here. [What repeated in the lab](#second-donor)
+**All three top growth signals failed on retest.** Among 817 compounds we could compare, the first reading picked five signals in five tries in the other donor. The model picked zero. Only two of the five held up with a fresh supply. None has shown better breathing here. [What repeated in the lab](#second-donor)
 
 **What did the models add?** Matching drug levels across cell types improved both ParticleGAN rankings. A simple model did as well. None of the 221 drugs cleared the gene test. [Check the hidden results](#matched-cells)
 
@@ -1469,6 +1469,36 @@ At two exact concentrations no higher than 1.25 µM in A549 at 24 hours, the fir
 | Rest | 0 / 10 | 0 |
 | Generated | 0 / 10 | 0 |
 | Share positive | 0 / 10 | 0 |
+
+### Choosing the second airway measurement
+
+Four-day growth at 5 µM above 1.96 in both donors. The first donor is already observed for some rules. Historical replay of 817 compounds. All outcomes were known. Predictions from other compounds hold out the entire chemical family. No inference to new donors. [Source](research/treatment/second_donor/PLAN.md) · [Registered lists](research/rounds/2026-12-17-second-donor/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| First donor alone | 5 / 5 | 0 |
+| First + Three neighbors | 2 / 5 | 0 |
+| First + Disease reversal | 1 / 5 | 0 |
+| First + ParticleGAN reversal | 1 / 5 | 0 |
+| First + Training mean | 1 / 5 | 0 |
+| CellGemma generated | 0 / 5 | 0 |
+| CellGemma measured | 0 / 5 | 0 |
+| CellGemma prefix | 0 / 5 | 0 |
+| Chemistry | 0 / 5 | 0 |
+| Combined with ParticleGAN | 0 / 5 | 0 |
+| Combined with measured cells | 0 / 5 | 0 |
+| Disease reversal | 0 / 5 | 0 |
+| First + CellGemma generated | 0 / 5 | 0 |
+| First + CellGemma measured | 0 / 5 | 0 |
+| First + CellGemma prefix | 0 / 5 | 0 |
+| First + Chemistry | 0 / 5 | 0 |
+| First + Combined with ParticleGAN | 0 / 5 | 0 |
+| First + Combined with measured cells | 0 / 5 | 0 |
+| First + Smoking groups | 0 / 5 | 0 |
+| ParticleGAN reversal | 0 / 5 | 0 |
+| Smoking groups | 0 / 5 | 0 |
+| Three neighbors | 0 / 5 | 0 |
+| Training mean | 0 / 5 | 0 |
 
 ### Airway growth in two donors at 5 µM
 

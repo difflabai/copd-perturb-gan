@@ -11,7 +11,10 @@ python -B pairs.py --check
 python -B tradeoff.py --check
 python -B enzyme.py --check
 python -B rna.py --check
-python -B -m unittest test_panel
+python -B states.py
+python -B rankings.py --check
+python -B outcomes.py --check
+python -B -m unittest test_panel test_decision
 sha256sum -c --quiet SHA256SUMS
 python -B ../../build.py --check
 ```
@@ -27,4 +30,8 @@ The broader repeat choices and a random audit of 10% of omitted samples in [opti
 * [LINCS](../lincs/README.md) provides the 24-hour gene data. Use `python -B rna.py --extract --cache PATH --check` with a dedicated cache and the same public matrix. We recomputed the nearest lines around 5 µM and verified the 924 drug-by-range scores shared with the earlier comparison. Only one average per compound and comparison is used.
 * [BioAssay 411](https://pubchem.ncbi.nlm.nih.gov/bioassay/411) and [1224835](https://pubchem.ncbi.nlm.nih.gov/bioassay/1224835) are potential reporter controls. To retrieve the tables and audit the submitted structures, pass a fresh `--cache` and the [PubChem CID table](https://ftp.ncbi.nlm.nih.gov/pubchem/Compound/Extras/CID-InChI-Key.gz) as `--table` to enzyme.py. It checks the [original snapshot](../original_screens/structures.py). The 78,278 distinct CIDs all matched the archived table. The primary flag requires an active call with an inhibitory half-maximal concentration at or below 10 µM in any reported replicate. The lowest positive reported concentration is used. [All matching rows](enzyme_rows.csv) retain reported replicate results. Inconclusive and conflicting submissions are distinguishable. A missing assay result is not a negative. We did not count unresolved structures as matches. [Reporter interference](https://www.ncbi.nlm.nih.gov/sites/books/NBK374281/) is one explanation for misleading growth signals. This check cannot establish the cause.
 
-The registered model comparison is a separate step. The donor and reporter results require no model output.
+## Adding the model comparison
+
+The [addendum](LATER.md) records the outcomes we already knew. We saved the [predictions](https://github.com/difflabai/copd-perturb-gan/commit/4be2d918d3440f7da21665d19afb0c196afc508a) before running outcomes.py. This was a historical comparison. Training excludes the held compound and its entire chemical family. Each donor order is scored separately. The probability under uniform sampling in results.csv describes random choice under the stated outcome. A first measurement is already part of the paired definition. Use second5 and ap_second to see how well the other donor alone was predicted.
+
+The archived embeddings use 1,485 previously computed inputs, including the three reference inputs. We matched prompt text, model revision and input file hashes before reuse. Another 1,257 inputs needed new inference. To run Google CellGemma again, use the environment and access instructions in [the earlier replay](../wider_tests/REPLAY.md) and pass --cache PATH --check to states.py. An empty cache will recompute the missing inputs. All other checks use the stored files on CPU. The original full-sheet and reporter comparisons stand separately.

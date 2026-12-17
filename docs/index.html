@@ -48,7 +48,7 @@
     <div class="context">
       <p><strong>Losartan is worth studying for serious flare-ups.</strong> Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. <a href="#trial-events">Compare the two trials</a></p>
 <p><strong>Matching smoking history helped us spot a drug response.</strong> In a separate trial, our revised gene score picked up a change after adding budesonide. The original score pointed the other way. <a href="#tissue-check">What changed in 36 people</a></p>
-<p><strong>All three top growth signals failed on retest.</strong> We checked all 1,277 entries. Only three of the six compounds tested for cluster size made larger clusters. None has shown better breathing here. <a href="#second-donor">What repeated in the lab</a></p>
+<p><strong>All three top growth signals failed on retest.</strong> Among 817 compounds we could compare, the first reading picked five signals in five tries in the other donor. The model picked zero. Only two of the five held up with a fresh supply. None has shown better breathing here. <a href="#second-donor">What repeated in the lab</a></p>
 <p><strong>What did the models add?</strong> Matching drug levels across cell types improved both ParticleGAN rankings. A simple model did as well. None of the 221 drugs cleared the gene test. <a href="#matched-cells">Check the hidden results</a></p>
 
       <details id="checks">
@@ -275,6 +275,7 @@
     <summary>Which airway signals held up?</summary>
     <p><strong>All three of the strongest signals failed on retest.</strong> We checked all 1,277 entries by name. This recovered five signals that our earlier model comparison left out.</p>
     <figure style="margin:1rem 0"><a href="second-donor.svg"><img src="second-donor.svg" alt="Out of 1,277 compounds, 13 had high growth readings in both donors and 7 of those repeated. Of 6 tested for cluster size, 3 gave larger clusters." width="428" height="326" style="height:auto;width:100%;max-width:31rem"></a><figcaption>Abacavir, leflunomide and luteolin produced larger clusters. Only luteolin also had a reported increase in colony formation. We still need evidence that airways work better.</figcaption></figure>
+    <p><strong>Could a model pick better?</strong> For 817 compounds we had both readings and gene data. We let each method pick five. All five chosen from the first reading were high in the other donor. The ParticleGAN and CellGemma combination found zero. Mixing it equally with the first reading also found zero. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/second_donor/MODELS.md">See the comparison</a>.</p>
     <p><strong>Can we spend less on repeats?</strong> After seeing the results, we tried repeating only the 125 readings more than one standard deviation from average. That saved 1,152 second readings and kept all 13 growth signals. We still spotted 56 of 57 low readings that could indicate harm.</p>
     <p>Reversing the donor order gave 121 repeats and caught 55 warnings. This shortcut still needs testing with new donors. A larger cell cluster cannot tell us whether breathing improves.</p>
     <p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/second_donor/README.md">How we counted</a> · <a href="second-donor.csv">All 15 early signals</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/second_donor/EXPOSURE.md">Could the drug reach these levels?</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/second_donor/REPLAY.md">Check our work</a></p>
@@ -6615,6 +6616,136 @@
 <tr>
 <td>Share positive</td>
 <td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="choosing-the-second-airway-measurement" class="level3">
+<h3>Choosing the second airway measurement</h3>
+<p>Four-day growth at 5 µM above 1.96 in both donors. The first donor is already observed for some rules. Historical replay of 817 compounds. All outcomes were known. Predictions from other compounds hold out the entire chemical family. No inference to new donors. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/second_donor/PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-17-second-donor/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>First donor alone</td>
+<td style="text-align: right;">5 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>First + Three neighbors</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>First + Disease reversal</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>First + ParticleGAN reversal</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>First + Training mean</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma generated</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma measured</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma prefix</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemistry</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Combined with ParticleGAN</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Combined with measured cells</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Disease reversal</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>First + CellGemma generated</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>First + CellGemma measured</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>First + CellGemma prefix</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>First + Chemistry</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>First + Combined with ParticleGAN</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>First + Combined with measured cells</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>First + Smoking groups</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN reversal</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Smoking groups</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Three neighbors</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Training mean</td>
+<td style="text-align: right;">0 / 5</td>
 <td style="text-align: right;">0</td>
 </tr>
 </tbody>
