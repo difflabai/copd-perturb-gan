@@ -14,8 +14,21 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 HERE = Path(__file__).resolve().parent
 PUB = HERE.parents[2] / "docs" / "searches"
-SOURCE = ("collect.py", "connect.py", "share.py", "models.py", "plot.py")
-WEB = ("compare.csv", "index.html")
+SOURCE = (
+    "collect.py",
+    "connect.py",
+    "share.py",
+    "models.py",
+    "plot.py",
+    "priorities.py",
+)
+WEB = (
+    "compare.csv",
+    "index.html",
+    "remaining-drugs.csv",
+    "comparisons-needed.csv",
+    "lab-results.csv",
+)
 
 
 def digest(x):
@@ -42,7 +55,7 @@ class Check(HTMLParser):
             if u.startswith("#"):
                 self.local.add(u[1:])
             else:
-                assert u == "compare.csv" or u.startswith("https://"), u
+                assert u in WEB or u.startswith("https://"), u
             if a.get("class") == "rowlink":
                 self.anchors.append(u)
         if tag == "td" and "data-tags" in a:
@@ -62,7 +75,7 @@ def published(rebuild=False):
         assert set(z.namelist()) == hashes.keys() | {"manifest.sha256"}
         for p, sha in hashes.items():
             assert Path(p).name == p and digest(z.read(p)) == sha
-            if p in SOURCE:
+            if p in SOURCE or p == "DECISIONS.md":
                 assert z.read(p) == (HERE / p).read_bytes(), p
             if p in WEB:
                 assert z.read(p) == (PUB / p).read_bytes(), p
@@ -80,8 +93,47 @@ def published(rebuild=False):
             check.tags["fits"] == 32
             and check.tags["fresh"] == 6
             and check.tags["gap"] == 710
+            and check.tags["swap_gap"] == 2
+            and check.tags["deciding"] == 46
+            and check.tags["deciding_plan"] == 6
+            and check.tags["confirmed_hit"] == 12
         )
-        assert all(t in check.tags for t in check.options - {"copd", "osteo", "alz"})
+        from priorities import CASES
+
+        assert all(
+            t in check.tags
+            for t in check.options - {"copd", "osteo", "alz", *[c[0] for c in CASES]}
+        )
+
+        def table(name):
+            return list(csv.DictReader(io.StringIO(z.read(name + ".csv").decode())))
+
+        assert len(table("sources")) == 186
+        pairs = table("comparisons-needed")
+        assert len(pairs) == len(table("lab-results")) == 15
+        pending = table("remaining-drugs")
+        assert len(pending) == 46 and len({r["key"] for r in pending}) == 45
+        assert {(r["key"], r["disease"]) for r in pending} == {
+            (r["key"], r["disease"])
+            for r in records
+            if "deciding" in r["filters"].split()
+        }
+        for row in pairs:
+            assert sum(
+                int(row[k]) for k in ["known_misses", "left_open", "right_open"]
+            ) == 2 * (10 - int(row["shared"]))
+            assert int(row["minimum"]) == -int(row["right_open"]) and int(
+                row["maximum"]
+            ) == int(row["left_open"])
+            diff = [
+                r
+                for r in pending
+                if row["disease"] == r["disease"]
+                and row["comparison"] + "=" in r["affected_lists"]
+            ]
+            assert len(diff) == int(row["open_drugs"])
+            assert sum(bool(r["support"]) for r in diff) == int(row["usable_plans"])
+        assert "DECISIONS.md" in hashes
         print(len(hashes), "files,", len(records), "comparisons")
         if rebuild:
             with tempfile.TemporaryDirectory() as folder:
@@ -106,7 +158,14 @@ def release(folder, stamp):
     assert {p.name for p in files if p.suffix == ".py"} == set(SOURCE)
     assert (
         set(WEB)
-        | {"GUIDE.md", "README.md", "models.png", "comparison.png", "sources.csv"}
+        | {
+            "DECISIONS.md",
+            "GUIDE.md",
+            "README.md",
+            "models.png",
+            "comparison.png",
+            "sources.csv",
+        }
         <= names
     )
     for p in SOURCE:

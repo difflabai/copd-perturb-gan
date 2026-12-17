@@ -1,0 +1,47 @@
+disease,key,name,decision,affected_lists,missing,minimum,support,low,high,link
+Alzheimer’s,CHEMBL1175,duloxetine,Too little data,swap_251=second,Add two levels,4,,,,https://difflabai.github.io/alz-perturb-gan/#drug-CHEMBL1175
+Alzheimer’s,CHEMBL118,celecoxib,Too little data,regression=first,Add two levels,4,,,,https://difflabai.github.io/alz-perturb-gan/#drug-CHEMBL118
+Alzheimer’s,CHEMBL121,rosiglitazone,Too little data,search_251=first,Add two levels,4,,,,https://difflabai.github.io/alz-perturb-gan/#drug-CHEMBL121
+Alzheimer’s,CHEMBL1241,tripelennamine,Too little data,search_251=second,Verify exposure,,,,,https://difflabai.github.io/alz-perturb-gan/#drug-CHEMBL1241
+Alzheimer’s,CHEMBL1321,procarbazine,Too little data,search_251=first,Verify exposure,,,,,https://difflabai.github.io/alz-perturb-gan/#drug-CHEMBL1321
+Alzheimer’s,CHEMBL1428,nimodipine,Too little data,search_22=second|search_251=second,Add two levels,4,,,,https://difflabai.github.io/alz-perturb-gan/#drug-CHEMBL1428
+Alzheimer’s,CHEMBL1790041,ranitidine,Too little data,search_251=second,Check drug identity,,,,,https://difflabai.github.io/alz-perturb-gan/#drug-CHEMBL1790041
+Alzheimer’s,CHEMBL219916,domperidone,Too little data,search_251=first,Add two levels,4,,,,https://difflabai.github.io/alz-perturb-gan/#drug-CHEMBL219916
+Alzheimer’s,CHEMBL220491,brinzolamide,Too little data,search_251=first,Verify exposure,,,,,https://difflabai.github.io/alz-perturb-gan/#drug-CHEMBL220491
+Alzheimer’s,CHEMBL254316,raltegravir,Too little data,search_251=second,Add two levels,4,,,,https://difflabai.github.io/alz-perturb-gan/#drug-CHEMBL254316
+Alzheimer’s,CHEMBL255863,nilotinib,Too little data,search_251=first|swap_251=first,Add two levels,4,one lab,0.0006103515625,0.00244140625,https://difflabai.github.io/alz-perturb-gan/#drug-CHEMBL255863
+Alzheimer’s,CHEMBL29,penicillin g,Too little data,search_251=first,Add a second level,2,,,,https://difflabai.github.io/alz-perturb-gan/#drug-CHEMBL29
+Alzheimer’s,CHEMBL30,cimetidine,Too little data,search_251=second,Add two levels,4,strict,0.016,0.13,https://difflabai.github.io/alz-perturb-gan/#drug-CHEMBL30
+Alzheimer’s,CHEMBL415,clomipramine,Too little data,search_251=second,Add two levels,4,,,,https://difflabai.github.io/alz-perturb-gan/#drug-CHEMBL415
+Alzheimer’s,CHEMBL468,thalidomide,Too little data,regression=second,Add two levels,4,one lab,0.01,0.1,https://difflabai.github.io/alz-perturb-gan/#drug-CHEMBL468
+Alzheimer’s,CHEMBL500,pindolol,Too little data,search_251=first,Add two levels,4,one lab,0.0006103515625,0.00244140625,https://difflabai.github.io/alz-perturb-gan/#drug-CHEMBL500
+Alzheimer’s,CHEMBL511,pyrilamine,Too little data,search_22=first|search_251=second,Verify exposure,,,,,https://difflabai.github.io/alz-perturb-gan/#drug-CHEMBL511
+Alzheimer’s,CHEMBL534,ketotifen,Too little data,search_251=second,Add two levels,4,,,,https://difflabai.github.io/alz-perturb-gan/#drug-CHEMBL534
+Alzheimer’s,CHEMBL621,trazodone,Too little data,search_251=second,Add two levels,4,,,,https://difflabai.github.io/alz-perturb-gan/#drug-CHEMBL621
+Alzheimer’s,CHEMBL839,carteolol,Too little data,search_251=first,Add two levels,4,,,,https://difflabai.github.io/alz-perturb-gan/#drug-CHEMBL839
+Alzheimer’s,CHEMBL841,loperamide,Too little data,search_251=first,Add two levels,4,,,,https://difflabai.github.io/alz-perturb-gan/#drug-CHEMBL841
+Alzheimer’s,CHEMBL862,guanfacine,Too little data,search_251=first,Add two levels,4,,,,https://difflabai.github.io/alz-perturb-gan/#drug-CHEMBL862
+COPD,CHEMBL1172,desloratadine,Too little data,search_22=second,Add two levels,4,,,,https://difflabai.github.io/copd-perturb-gan/#drug-CHEMBL1172
+COPD,CHEMBL2146883,cobimetinib,Too little data,search_22=first,Add a second level and repeat the first,3,,,,https://difflabai.github.io/copd-perturb-gan/#drug-CHEMBL2146883
+COPD,CHEMBL413,sirolimus,Too little data,search_22=second,Add two levels,4,,,,https://difflabai.github.io/copd-perturb-gan/#drug-CHEMBL413
+COPD,CHEMBL726,fluphenazine,Too little data,search_251=second,Add two levels,4,,,,https://difflabai.github.io/copd-perturb-gan/#drug-CHEMBL726
+COPD,CHEMBL81,raloxifene,Too little data,search_251=second,Add two levels,4,,,,https://difflabai.github.io/copd-perturb-gan/#drug-CHEMBL81
+COPD,CHEMBL846,calcitriol,Too little data,search_251=first,Add two levels,4,,,,https://difflabai.github.io/copd-perturb-gan/#drug-CHEMBL846
+Osteoporosis,CHEMBL107,colchicine,Too little data,regression=first|search_251=first,Add two levels,4,one lab,6.2502875801513e-05,0.00062502875801513,https://difflabai.github.io/osteoporosis-perturb-gan/#drug-CHEMBL107
+Osteoporosis,CHEMBL1489,azacitidine,Depends on the study,regression=second,Two plates at both levels,0,,,,https://difflabai.github.io/osteoporosis-perturb-gan/#drug-CHEMBL1489
+Osteoporosis,CHEMBL1520,vardenafil,Too little data,search_22=second,Add two levels,4,,,,https://difflabai.github.io/osteoporosis-perturb-gan/#drug-CHEMBL1520
+Osteoporosis,CHEMBL1738797,alectinib,Too little data,search_22=first|search_251=second,Add two levels,4,,,,https://difflabai.github.io/osteoporosis-perturb-gan/#drug-CHEMBL1738797
+Osteoporosis,CHEMBL1789941,ruxolitinib,Too little data,search_22=first,Add a second level,2,,,,https://difflabai.github.io/osteoporosis-perturb-gan/#drug-CHEMBL1789941
+Osteoporosis,CHEMBL2028019,cariprazine,Too little data,search_22=second,Add two levels,4,,,,https://difflabai.github.io/osteoporosis-perturb-gan/#drug-CHEMBL2028019
+Osteoporosis,CHEMBL2028663,dabrafenib,Too little data,search_22=first|search_251=first,Add two levels,4,one lab,0.0006103515625,0.00244140625,https://difflabai.github.io/osteoporosis-perturb-gan/#drug-CHEMBL2028663
+Osteoporosis,CHEMBL2105760,brexpiprazole,Too little data,regression=second|search_22=second,Verify exposure,,,,,https://difflabai.github.io/osteoporosis-perturb-gan/#drug-CHEMBL2105760
+Osteoporosis,CHEMBL2111101,pimavanserin,Too little data,regression=second,Add a second level and repeat the first,3,,,,https://difflabai.github.io/osteoporosis-perturb-gan/#drug-CHEMBL2111101
+Osteoporosis,CHEMBL255863,nilotinib,Too little data,regression=second,Add a second level,2,,,,https://difflabai.github.io/osteoporosis-perturb-gan/#drug-CHEMBL255863
+Osteoporosis,CHEMBL288441,bosutinib,Too little data,search_22=first,Add a second level,2,,,,https://difflabai.github.io/osteoporosis-perturb-gan/#drug-CHEMBL288441
+Osteoporosis,CHEMBL301265,pramipexole,Too little data,search_22=second,Add a second level and repeat the first,3,,,,https://difflabai.github.io/osteoporosis-perturb-gan/#drug-CHEMBL301265
+Osteoporosis,CHEMBL354541,lomitapide,Too little data,regression=second|search_22=first,Add two levels,4,,,,https://difflabai.github.io/osteoporosis-perturb-gan/#drug-CHEMBL354541
+Osteoporosis,CHEMBL477,adenosine,Too little data,regression=second|search_22=second,Verify exposure,,,,,https://difflabai.github.io/osteoporosis-perturb-gan/#drug-CHEMBL477
+Osteoporosis,CHEMBL515408,maribavir,Too little data,search_22=first,Add a second level and repeat the first,3,,,,https://difflabai.github.io/osteoporosis-perturb-gan/#drug-CHEMBL515408
+Osteoporosis,CHEMBL571546,tirbanibulin,Too little data,regression=first|search_251=first,Add two levels,4,,,,https://difflabai.github.io/osteoporosis-perturb-gan/#drug-CHEMBL571546
+Osteoporosis,CHEMBL576982,quizartinib,Too little data,search_22=first|search_251=second,Add two levels,4,,,,https://difflabai.github.io/osteoporosis-perturb-gan/#drug-CHEMBL576982
+Osteoporosis,CHEMBL61,podofilox,Too little data,regression=first,Verify exposure,,,,,https://difflabai.github.io/osteoporosis-perturb-gan/#drug-CHEMBL61
