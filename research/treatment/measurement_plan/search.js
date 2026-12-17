@@ -20,6 +20,7 @@ function card(row) {
   add(top,"span",studies[row.disease],"tag");
   add(box,"p",row.status,"status");
   add(box,"p",row.detail);
+  if (row.archive) add(box,"p",row.archive,"small");
   if (row.warning) add(box,"p",row.warning,"warning");
   if (row.plan) add(box,"p",row.plan);
   if (row.other) add(box,"p",row.other,"small");

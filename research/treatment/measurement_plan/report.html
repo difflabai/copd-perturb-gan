@@ -104,7 +104,7 @@ footer p{max-width:76ch}
 <p class="tag">Drug search · 17 December 2026</p>
 <h1 id="main">Which missing tests matter most?</h1>
 <p class="big"><strong>Start with 29 gene readings.</strong> Seven for COPD, seven for osteoporosis and 15 for Alzheimer’s. They could tell us whether ParticleGAN finds more repeat gene signals than simpler methods.</p>
-<p><strong>No new treatment emerged.</strong> Of 710 incomplete comparisons, <a href="#update">five now have better blood data</a>. Four missed the gene target at the levels we could check. One needs lower levels.</p>
+<p><strong>No new treatment emerged.</strong> We found <a href="#reuse">136 tests we can set aside</a> if we keep the old readings. We also found <a href="#update">better blood data for five other comparisons</a>.</p>
 <div class="actions"><a class="go" href="#find?show=first">See the 29 tests</a><a href="#find?show=all">Find a medicine</a></div>
 </div>
 <figure>
@@ -114,7 +114,7 @@ footer p{max-width:76ch}
 <figcaption><strong>One reading starts each test.</strong> A miss at either level rules out that pair. If all 29 pass at both levels, we need 116 readings in total. A reading is one drug level on one lab plate.</figcaption>
 </figure>
 </section>
-<nav class="links" aria-label="On this page"><a href="#why">Why 29?</a><a href="#replay">Would it work?</a><a href="#update">Five updates</a><a href="#missing">What’s missing?</a><a href="#separate">Other lab results</a><a href="#sources">Sources</a></nav>
+<nav class="links" aria-label="On this page"><a href="#why">Why 29?</a><a href="#replay">Would it work?</a><a href="#reuse">What can we skip?</a><a href="#update">Blood data</a><a href="#missing">What’s missing?</a><a href="#separate">Other lab results</a><a href="#sources">Sources</a></nav>
 <section id="why" class="cols">
 <div>
 <p class="tag">Compare the models</p>
@@ -150,11 +150,32 @@ footer p{max-width:76ch}
 <p><a href="replay.csv">Every replay</a> · <a href="orders.csv">Every drug’s range</a></p>
 </details>
 </div></section>
+<section id="reuse">
+<p class="tag">Using past results</p>
+<h2>What can we skip?</h2>
+<div class="cols"><div>
+<p><strong>We can skip 136 tests if we keep the old readings.</strong> A drug has to change gene activity twice at each of two levels. Once a reading falls short, filling in the blanks cannot make those same levels pass.</p>
+<p>Of 552 incomplete comparisons with a usable blood estimate and a verified drug, 137 already had a lab result in range. <strong>Only one could still pass</strong> while keeping a measured level. That was <a href="#find?show=archive&amp;disease=copd&amp;q=bupropion">bupropion in lung cells</a>. It had one positive sample. Five of six checks accounting for smoking history pointed the other way.</p>
+<p><a href="#find?show=skip">See the 136</a> · <a href="#find?show=strict">75 backed by repeats</a></p>
+</div><div>
+<figure><h2>New readings needed at most</h2>
+<p class="small">Across the 552 comparisons at the earlier levels</p>
+@@SAVINGS@@
+<figcaption><strong>Keeping every miss saves 287 readings.</strong> If we set a test aside only after repeat misses, we can still save 130. Neither count includes controls, safety checks or readings at new levels outside this plan.</figcaption>
+</figure>
+</div></div>
+<details><summary>Why do we still need the 29 model tests?</summary>
+<p>The amount matters. Eleven of the 29 medicines already had readings for that disease at <strong>other levels</strong>. None had a reading at either level picked for this model comparison. An old result cannot answer that new question.</p>
+<p>For the broader set of 552, we can start with one reading each for 416 comparisons if we keep every miss. That includes 415 with no usable level and the one unconfirmed result above. If every new reading passes, we would need 1,663 readings. The 29 model tests and this broader count answer different questions. Do not add the two budgets.</p>
+<p>We checked 422 plate readings at 265 levels. Changing the order or choosing any two plates at the same level never produced a repeated signal. A fresh experiment could disagree.</p>
+<p><a href="reuse.csv">All 552 decisions</a> · <a href="reuse-levels.csv">265 levels</a> · <a href="reuse-summary.csv">Counts by disease</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/REUSE.md">How we checked</a></p>
+</details>
+</section>
 <section id="update">
 <p class="tag">Five comparisons · three medicines</p>
 <h2>Did the missing blood data change anything?</h2>
 <div class="cols"><div>
-<p><strong>We can now set aside four pairs of medicine and disease at the levels we checked.</strong> We compared how much drug was free in blood with the amounts tested on cells. We used the existing lab readings and kept every miss.</p>
+<p><strong>Four comparisons missed at the levels we could check.</strong> We compared how much drug was free in blood with the amounts tested on cells. We used the existing lab readings and kept every miss.</p>
 <p>One new source covered both the lung and bone searches. We also brought in three results from the earlier project reports. This leaves 147 of the original 152 exposure questions without a matching peak in this review.</p>
 <p><a href="#find?show=updated">See the five results</a> · <a href="updates.csv">Download them</a></p>
 </div><div>
@@ -192,12 +213,12 @@ footer p{max-width:76ch}
 </section>
 <section id="find" aria-labelledby="find-head">
 <p class="tag">All 710 incomplete comparisons</p><h2 id="find-head">What does this medicine need?</h2>
-<p>Start with the 29 tests that could separate the methods. Search any medicine to see its missing results across all three diseases. The original screen left each of these comparisons open. Five have new information.</p>
+<p>Start with the 29 tests that could separate the methods. Search any medicine to see its missing results across all three diseases. The original screen left each of these comparisons open. You can now check what we learned from individual lab samples and human blood studies.</p>
 <div id="filters" hidden><form id="search">
 <label>Medicine or ID<input type="search" id="query" spellcheck="false" placeholder="Try riluzole" autocomplete="off"></label>
 <label>Disease<select id="disease"><option value="">All three diseases</option><option value="copd">COPD</option><option value="osteo">Osteoporosis</option><option value="alz">Alzheimer’s</option></select></label>
 <label>Show<select id="show">
-<option value="first">29 first tests</option><option value="all">All incomplete tests</option><option value="four">Four with growth data</option><option value="shared">Shared lower-level plans</option><option value="plan">32 existing plans</option><option value="earlier">Earlier list disagreements</option><option value="signals">Other lab signals</option><option value="repeated">Repeated misses</option><option value="other">Two levels in other cells</option><option value="updated">Five blood updates</option><option value="blood">Original blood or identity checks</option>
+<option value="first">29 first tests</option><option value="all">All incomplete tests</option><option value="four">Four with growth data</option><option value="shared">Shared lower-level plans</option><option value="plan">32 existing plans</option><option value="earlier">Earlier list disagreements</option><option value="signals">Other lab signals</option><option value="repeated">Repeated misses</option><option value="other">Two levels in other cells</option><option value="archive">137 with earlier readings</option><option value="skip">136 we could set aside</option><option value="strict">75 with repeat misses</option><option value="updated">Five blood updates</option><option value="blood">Original blood or identity checks</option>
 </select></label>
 <button type="button" id="reset">Show all</button></form>
 <div class="headline"><p role="status" id="total"></p><a id="permalink" href="#find">Link to this view</a></div>

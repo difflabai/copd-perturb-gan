@@ -48,6 +48,10 @@ Each level needs a positive first plate and a positive result from the remaining
 
 [Pralatrexate](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/paired_levels/README.md) had a conflicting growth result. We would set it aside. The saving comes from a strict rule and many early misses. The larger the true hit rate, the less a shortcut can save. Three later group signals at single levels would have gone unseen. We still need full measurements for continuous scores, repeatability or a different definition of success.
 
+## What can we already set aside?
+
+**136 comparisons cannot pass if we keep the old readings at the earlier levels.** Filling those blanks would take 287 readings. Even if we set aside only the 75 backed by repeat misses, we save 130. The one unconfirmed signal in lung cells weakened when we accounted for smoking history. [See the calculation](REUSE.md) · [Find a result](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=skip)
+
 ## Did better blood data help?
 
 **We recovered useful information for [five comparisons](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=updated).** In the lung and bone studies, both carglumic acid and vismodegib missed the gene target at the levels we could check. In the bone study, all the umeclidinium levels tested were too high to make this comparison. [See what we could set aside and what still needs measuring](EXPOSURE.md).
@@ -56,7 +60,7 @@ These checks use individual lab samples and specific blood measurements. We kept
 
 ## What did we learn about all 710?
 
-* **552 need gene readings.** At the earlier levels, 415 need two new levels, 93 need another level and 44 need only repeats. Completing these records would need at least 1,950 readings. This is a separate question from comparing the models. [Every gap](gaps.csv)
+* **552 originally needed gene readings.** At the earlier levels, 415 need two new levels, 93 need another level and 44 need only repeats. Completing these records at the earlier levels would take 1,950 readings. Allowing different levels reduces the minimum to 1,947. This is a separate question from comparing the models. [Every gap](gaps.csv)
 * **158 initially needed a blood or identity check.** These can share [96 source reviews](reviews.csv), one for each exact medicine and issue. Of 93 needing an exposure check, 49 still lack two usable lab readings under the earlier generous limits. For 26, one review could inform two projects with pairs on file. None passed both checks in that analysis. All six form questions require the lab and product records to be checked separately.
 * **32 earlier plans reduce to [26 combinations of medicine and levels](materials.csv).** Lorazepam appears at the same two levels in three diseases. Bosutinib, dabrafenib, nilutamide and riluzole each have a shared pair in two. Reuse the records, retain separate disease measurements. Nilutamide and riluzole have strict two-lab growth support in both projects.
 * **Other lab outcomes add information to 289 rows.** We matched 156 to [growth in two donors](https://pmc.ncbi.nlm.nih.gov/articles/PMC12045047/), 132 to [tau and cell energy in neurons](https://pmc.ncbi.nlm.nih.gov/articles/PMC6414424/) and one to the [published bone shortlist](https://www.mdpi.com/2227-9059/10/2/426). The other 33 matches to the bone library have no individual result. Leflunomide appeared in both the airway signals and the bone shortlist. The [parent exposure and lung concerns](../second_donor/EXPOSURE.md) remain. None of the seven signals had confirmed exposure in our earlier range. [Separate results](other_results.csv)
