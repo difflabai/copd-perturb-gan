@@ -2,6 +2,8 @@
 
 **No drug passed both lab checks.** In the original screen, **170 of 529 medicines** fell short and **359** lacked data.
 
+[Compare all three diseases](https://difflabai.github.io/copd-perturb-gan/searches/) · [See the 11 COPD plans for missing tests](https://difflabai.github.io/copd-perturb-gan/searches/#find?show=fits&disease=copd)
+
 ![COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.](../../docs/decision.svg)
 
 **Three more drugs fell short in a limited check.** We matched lab tests to blood levels in individual studies. Only melphalan still fit when we required larger groups, repeat tests and lower estimates. [See the study check](reported_peaks/README.md)
