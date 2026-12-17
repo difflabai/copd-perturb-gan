@@ -33,7 +33,7 @@
 
 **Did the airway signal hold up?** 10 of 52 medicines lowered both airway markers. All 10 also lost too much protein to count as a clear result. [Check the second reading](cell_readouts/README.md)
 
-**Can we skip some repeat tests?** A cap of ten usually saved us nothing. Cutting the list in half would have lost about four in ten signals that repeated. [See what we’d miss](repeat_value/README.md)
+**A better prediction missed a repeat.** The full gene pattern lowered average error by 5%. In ten picks it caught one of two repeat signals. Ranking by the first reading caught both. [Which tests should we repeat?](repeat_pattern/README.md) [Earlier comparison](repeat_value/README.md)
 
 **Five of eight two-lab plans still fit the blood evidence.** Riluzole is one of the five. It still needs both gene readings. For fenofibrate, the blood study could only detect what the body turns it into. [Which tests still fit?](active_parent/README.md)
 
