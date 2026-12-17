@@ -8,7 +8,7 @@ from collections import Counter
 import pandas as pd
 
 from combine import concatenate
-from common import HERE, LABELS, REPO, load, publish
+from common import HERE, LABELS, REPO, SLUGS, load, publish
 
 DEST = REPO / "docs/comparisons"
 DISEASES = ["copd", "osteo", "alz"]
@@ -53,6 +53,11 @@ def plural(n, word):
 
 
 def status(r):
+    if (
+        not re.fullmatch("CHEMBL[0-9]+", r.key)
+        or r.link != f"https://difflabai.github.io/{SLUGS[r.disease]}/#drug-{r.key}"
+    ):
+        raise ValueError("Unexpected result link")
     tags = []
     warning = ""
     plan = ""
@@ -174,6 +179,23 @@ def status(r):
         more.append(
             f"Earlier lower estimate of free drug in blood · {fmt(r.free_peak)} µM. The concentration in the affected tissue is unknown."
         )
+    if pd.notna(r.follow_up):
+        tags.append("updated")
+        title = r.follow_up
+        detail = r.still_needed
+        original = "Original hold · We lacked a usable estimate of free drug in blood."
+        how = (
+            "Measured free peaks"
+            if r.peak_basis == "measured free"
+            else "Free peaks estimated from total amounts"
+        )
+        more = [
+            f"{how} ranged from {fmt(r.min_peak_uM)} to {fmt(r.max_peak_uM)} µM. {int(r.cover_pair)} of {int(r.primary_peaks)} group summaries covered a pair.",
+            "Lowest tested amount · "
+            + fmt(r.lowest_lab_uM)
+            + " µM. We still lack a matching measurement in the affected tissue.",
+            "These are separate checks using individual lab samples. The original screen and model lists are unchanged.",
+        ]
     if not tags and title == MISSING[r.missing]:
         more.append("An incomplete experiment gives no verdict on treatment benefit.")
     return {
@@ -189,7 +211,6 @@ def status(r):
         "other": other,
         "original": original,
         "notes": more,
-        "link": r.link,
     }
 
 
@@ -209,6 +230,23 @@ def detail(n, phrase, body):
 
 def display(check):
     g = load(HERE / "gaps.csv")
+    updates = load(HERE / "updates.csv")
+    peaks = load(HERE / "peak_checks.csv")
+    levels = load(HERE / "lab_levels.csv")
+    g = g.merge(
+        updates,
+        how="left",
+        on=["disease", "key", "name", "inchikey"],
+        validate="one_to_one",
+    )
+    changed = g[g.follow_up.notna()]
+    if (
+        len(updates) != 5
+        or len(changed) != 5
+        or not changed.missing.eq("Verify exposure").all()
+        or changed.pg_difference.eq(True).any()
+    ):
+        raise ValueError("Exposure joins")
     oth = load(HERE / "other_results.csv")
     m = load(HERE / "materials.csv")
     rankings = concatenate("predictions")
@@ -269,6 +307,7 @@ def display(check):
         repeated=9,
         other=138,
         blood=158,
+        updated=5,
     ):
         raise ValueError(str(tags))
     page = (HERE / "report.html").read_text()
@@ -328,7 +367,7 @@ def display(check):
         + detail(
             "158",
             "Review the records",
-            "152 lack a usable blood estimate. For six others we need to verify the exact form of the drug.",
+            "152 initially lacked a usable blood estimate. Six others need a check of the exact form of the drug.",
         )
     )
     other = (
@@ -400,6 +439,9 @@ def display(check):
     )
     for label, data in {
         "comparisons": g,
+        "updates": updates,
+        "peak-checks": peaks,
+        "lab-levels": levels,
         "replay": replay,
         "orders": orders,
         "reviews": reviews,

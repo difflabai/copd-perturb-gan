@@ -2,13 +2,13 @@
 
 We fixed the [design](https://github.com/difflabai/copd-perturb-gan/commit/1ff29e81c406809489d1e8470578a2541841ffe9) and [rankings](https://github.com/difflabai/copd-perturb-gan/commit/11e8106d5f6618fe60f0a5eba22ac438225a3fe6) before auditing the incomplete pairs. We specified the [order and other-study checks](https://github.com/difflabai/copd-perturb-gan/commit/e40d12b81fd8adf6216ad580c034f14c6121d11e) after the fixed-order replay. All analyses reuse published measurements and earlier results. No new patient or donor data were collected.
 
-Use the Python 3.11 analysis environment with NumPy 1.26.4 and pandas 1.5.3. Set LUNG to this checkout. Use the versions of [COPD](https://github.com/difflabai/copd-perturb-gan/tree/d5caea571bd8e64ea7fa8321e7cc7403ba2462f5/research/treatment), [osteoporosis](https://github.com/difflabai/osteoporosis-perturb-gan/tree/f475e8cd5598fa8807d22df78474b14e924cec10/research/treatment) and [Alzheimer’s](https://github.com/difflabai/alz-perturb-gan/tree/c727871be190da749b9c355735b2acadae188bf6/research/treatment) recorded in [common.py](common.py) for the inputs. Use one Python process per project to isolate the project-specific modules. Source hashes are saved in [inputs.json](inputs.json), plus frozen.json and sources.json in each project folder.
+Use the Python 3.11 analysis environment with NumPy 1.26.4 and pandas 1.5.3. Set LUNG to this checkout. Use the versions of [COPD](https://github.com/difflabai/copd-perturb-gan/tree/d5caea571bd8e64ea7fa8321e7cc7403ba2462f5/research/treatment), [osteoporosis](https://github.com/difflabai/osteoporosis-perturb-gan/tree/f475e8cd5598fa8807d22df78474b14e924cec10/research/treatment) and [Alzheimer’s](https://github.com/difflabai/alz-perturb-gan/tree/c727871be190da749b9c355735b2acadae188bf6/research/treatment) recorded in [common.py](common.py) for the inputs. Use one Python process per project to isolate the project-specific modules. Run the scripts from the report checkout even if LUNG names a separate pinned input checkout. The [blood follow-up](EXPOSURE.md) also hashes its cross-project inputs in [exposure_inputs.json](exposure_inputs.json). Source hashes are saved in [inputs.json](inputs.json), plus frozen.json and sources.json in each project folder.
 
 ```sh
 set -e
 export LUNG BONE NEURON
 export OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 PYTHONHASHSEED=0
-cd "$LUNG/research/treatment/measurement_plan"
+cd "$(git rev-parse --show-toplevel)/research/treatment/measurement_plan"
 sha256sum --quiet -c SHA256SUMS
 for d in copd osteo alz
 do
@@ -17,6 +17,7 @@ do
   python -B order.py "$d" --check
 done
 python -B combine.py --check
+python -B exposure.py --check
 python -B display.py --check
 python -B -m unittest test_plan
 ```

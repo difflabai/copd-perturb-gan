@@ -27,8 +27,13 @@ function card(row) {
   add(d,"summary","Measurements and model choices");
   add(d,"p",row.original);
   for (const note of row.notes) add(d,"p",note,"small");
-  const a=add(d,"a","Open the original "+studies[row.disease]+" result");
-  a.href=row.link;
+  const root = row.disease === "copd" ? "https://difflabai.github.io/copd-perturb-gan/" :
+    row.disease === "osteo" ? "https://difflabai.github.io/osteoporosis-perturb-gan/" :
+    row.disease === "alz" ? "https://difflabai.github.io/alz-perturb-gan/" : null;
+  if (root && /^CHEMBL[0-9]+$/.test(row.key)) {
+    const a=add(d,"a","Open the original "+studies[row.disease]+" result");
+    a.href=root+"#drug-"+encodeURIComponent(row.key);
+  }
   add(d,"p",row.key+" · "+row.inchikey,"small");
   return box;
 }
