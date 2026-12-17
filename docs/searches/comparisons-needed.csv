@@ -1,0 +1,16 @@
+disease,comparison,first,second,shared,shared_open,known_misses,left_open,right_open,minimum,maximum,open_drugs,usable_plans,left_outstanding,right_outstanding
+COPD,regression,With THP-1,Without THP-1,10,8,0,0,0,0,0,0,0,,
+COPD,search_22,ParticleGAN • with • 22,ParticleGAN • without • 22,8,8,1,1,2,-2,1,3,0,cobimetinib,desloratadine|sirolimus
+COPD,search_251,ParticleGAN • with • 251,ParticleGAN • without • 251,8,7,1,1,2,-2,1,3,0,calcitriol,fluphenazine|raloxifene
+COPD,swap_22,ParticleGAN • with • 22,Measured swap • with • 22,10,9,0,0,0,0,0,0,0,,
+COPD,swap_251,ParticleGAN • with • 251,Measured swap • with • 251,10,8,0,0,0,0,0,0,0,,
+Osteoporosis,regression,With THP-1,Without THP-1,4,2,3,3,6,-6,3,9,1,colchicine|tirbanibulin|podofilox,azacitidine|brexpiprazole|pimavanserin|nilotinib|lomitapide|adenosine
+Osteoporosis,search_22,ParticleGAN • with • 22,ParticleGAN • without • 22,2,0,4,7,5,-5,7,12,1,alectinib|ruxolitinib|dabrafenib|bosutinib|lomitapide|maribavir|quizartinib,vardenafil|cariprazine|brexpiprazole|pramipexole|adenosine
+Osteoporosis,search_251,ParticleGAN • with • 251,ParticleGAN • without • 251,6,4,3,3,2,-2,3,5,2,colchicine|dabrafenib|tirbanibulin,alectinib|quizartinib
+Osteoporosis,swap_22,ParticleGAN • with • 22,Measured swap • with • 22,10,7,0,0,0,0,0,0,0,,
+Osteoporosis,swap_251,ParticleGAN • with • 251,Measured swap • with • 251,10,7,0,0,0,0,0,0,0,,
+Alzheimer’s,regression,With THP-1,Without THP-1,9,7,0,1,1,-1,1,2,1,celecoxib,thalidomide
+Alzheimer’s,search_22,ParticleGAN • with • 22,ParticleGAN • without • 22,9,8,0,1,1,-1,1,2,0,pyrilamine,nimodipine
+Alzheimer’s,search_251,ParticleGAN • with • 251,ParticleGAN • without • 251,0,0,1,10,9,-9,10,19,3,rosiglitazone|procarbazine|domperidone|brinzolamide|nilotinib|penicillin g|pindolol|carteolol|loperamide|guanfacine,tripelennamine|nimodipine|ranitidine|raltegravir|cimetidine|clomipramine|pyrilamine|ketotifen|trazodone
+Alzheimer’s,swap_22,ParticleGAN • with • 22,Measured swap • with • 22,10,9,0,0,0,0,0,0,0,,
+Alzheimer’s,swap_251,ParticleGAN • with • 251,Measured swap • with • 251,9,9,0,1,1,-1,1,2,1,nilotinib,duloxetine

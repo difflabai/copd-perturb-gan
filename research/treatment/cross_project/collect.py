@@ -14,9 +14,9 @@ from urllib.request import urlopen
 from connect import prepare
 
 PROJECTS = {
-    "copd": ("copd-perturb-gan", "9ede93b684d8b393625a0f27e22e3eba1e9131ef"),
-    "osteo": ("osteoporosis-perturb-gan", "f5edce9b0dc6b3364d4a6ee3015f648e2ebba114"),
-    "alz": ("alz-perturb-gan", "c29b494d233f81fd3588e4242285bf607907f82d"),
+    "copd": ("copd-perturb-gan", "bbb92d381eab6c60fcb53c224b2afb78c59b3e5a"),
+    "osteo": ("osteoporosis-perturb-gan", "d9e3310f6a0ae668e02319b3353561592e852420"),
+    "alz": ("alz-perturb-gan", "618af4e50f9ec24c07fa5f41b980b28caf3ccdca"),
 }
 COLUMNS = [
     "pg_rank",
@@ -149,9 +149,18 @@ def run():
         "peak-levels": "docs/peak-levels.csv",
         "late-plans": "docs/clock-plans.csv",
         "list-counts": "research/treatment/active_parent/lists.csv",
+        "borrow-inputs": "docs/borrow-cells.csv",
+        "borrow-runs": "research/treatment/borrow_cells/methods.csv",
+        "borrow-history": "research/treatment/borrow_cells/history_methods.csv",
+        "borrow-other": "research/treatment/borrow_cells/history_drugs.csv",
+        "borrow-differences": "research/treatment/borrow_cells/differences.csv",
+        "borrow-plans": "research/treatment/borrow_cells/plans.csv",
+        "patterns": "docs/three-patterns.csv",
+        "images": "docs/image-counts.csv",
         "blood-updates": "research/treatment/parent_levels/updates.csv",
     }
     panels.update({k: [] for k in companion})
+    panels["restored"] = []
     for name, (slug, version) in PROJECTS.items():
 
         def read(file, slug=slug, version=version):
@@ -175,6 +184,7 @@ def run():
 
         added = {k: add(k, v) for k, v in companion.items()}
         if name == "osteo":
+            add("restored", "research/treatment/reframe/older_wells.csv")
             for report, src in [
                 ("trials", "registry"),
                 ("events", "serious"),
@@ -495,7 +505,14 @@ def run():
         if k not in {"follow", "exams", "lab-coverage"}:
             assert all(set(r) == set(rows[0]) for r in rows), k
         save(k + ".csv", rows)
-    save("compare.csv", prepare(details, panels))
+    from priorities import assess
+
+    master = prepare(details, panels)
+    summary, pending, results = assess(master, panels)
+    save("compare.csv", master)
+    save("comparisons-needed.csv", summary)
+    save("remaining-drugs.csv", pending)
+    save("lab-results.csv", results)
     save("trials.csv", trials)
     save("estimates.csv", checks)
     save("matched-levels.csv", plans)

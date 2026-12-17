@@ -156,6 +156,57 @@ def context(r, code):
     def jump(anchor, title):
         return f'<a href="{src}#{anchor}">{title}</a>'
 
+    if "deciding" in tags:
+        details = []
+        if "swap_gap" in tags:
+            details.append("generated versus measured cells")
+        if "search_gap" in tags:
+            details.append("ParticleGAN with and without the extra lab")
+        if "regression_gap" in tags:
+            details.append("the simple model with and without the extra lab")
+        text.append(
+            f'<p><b>Could change the comparison.</b> This result matters for {" and ".join(details)}. <a href="#differences">Why it matters</a></p>'
+        )
+    if "new_bone" in tags:
+        verdict = "Missed the gene target."
+        if "bone_fit" in tags:
+            verdict = (
+                "Met the gene target within the blood estimate. Missed at lower levels."
+            )
+        elif "bone_match" in tags:
+            verdict = (
+                "Met the gene target. No blood estimate."
+                if row["bone_level_check"] == "Unknown"
+                else "Met the gene target above the blood estimate."
+            )
+        text.append(
+            f"<p><b>Recovered test.</b> {verdict} {jump('second-lab', 'See the second lab')}</p>"
+        )
+    if "extra_counts" in tags:
+        text.append(
+            f"<p><b>Recovered cell counts.</b> The first gene tests at the paired levels fell short. {jump('image-counts', 'Check the images')}</p>"
+        )
+    if "first_hit" in tags or "repeat_hit" in tags:
+        detail = (
+            "Matched in both checks."
+            if "confirmed_hit" in tags
+            else "Matched only on the repeat check."
+            if "repeat_hit" in tags
+            else "Matched on the first check. No repeat result."
+            if row["repeat_match"] == ""
+            else "Matched on the first check only."
+        )
+        more.append(
+            f"<p><b>Gene target at the high level.</b> {detail} {jump('borrow-cells', 'Compare predictions')}</p>"
+        )
+    if "three_patterns" in tags:
+        more.append(
+            f"<p><b>Compared across diseases.</b> This pattern stood out on the repeat test. {jump('three-patterns', 'Why the level matters')}</p>"
+        )
+    if "extra_input" in tags:
+        more.append(
+            f"<p><b>Rank among this study’s drugs.</b> The simple model put it at {int(row['rank_without'])} without the extra lab and {int(row['rank_with'])} with it. {jump('borrow-cells', 'Check the model')}</p>"
+        )
     if "form" in tags:
         text.append(
             f"<p><b>Form uncertain.</b> We set this earlier miss aside in a stricter check. The measured product, {e(row['qualify'])}, also fell short. {jump('active-forms', 'Check the form')}</p>"
@@ -343,6 +394,134 @@ def card(r, code, coverage):
     return "".join(text)
 
 
+def comparisons():
+    """Let a reader choose a reproducible contrast, with or without scripting."""
+    tests = read("comparisons-needed")
+    pending = {(v["disease"], v["name"]): v for v in read("remaining-drugs")}
+    questions = {
+        "swap_251": ("Generated or measured cells? · Run 2", "Generated", "Measured"),
+        "swap_22": ("Generated or measured cells? · Run 1", "Generated", "Measured"),
+        "regression": (
+            "Extra lab data? · Simple model",
+            "With extra data",
+            "Without extra data",
+        ),
+        "search_22": (
+            "Extra lab data? · ParticleGAN 1",
+            "With extra data",
+            "Without extra data",
+        ),
+        "search_251": (
+            "Extra lab data? · ParticleGAN 2",
+            "With extra data",
+            "Without extra data",
+        ),
+    }
+    labels = {v: k for k, v in LABELS.items()}
+    by_test = {(labels[v["disease"]], v["comparison"]): v for v in tests}
+
+    def side(title, drug_names, disease):
+        if not drug_names:
+            return f"<div><h4>{title}</h4><p>None left to check.</p></div>"
+        items = []
+        for name in drug_names.split("|"):
+            info = pending[disease, name]
+            note = {
+                "Add two levels": "Need both levels",
+                "Add a second level": "Need a second level",
+                "Add a second level and repeat the first": "Need another level and a repeat",
+                "Verify exposure": "Check the blood level",
+                "Check drug identity": "Verify the drug",
+                "Two plates at both levels": "Studies disagree",
+            }[info["missing"]]
+            if info["support"]:
+                note += " · growth data available"
+            items.append(
+                f'<li><a href="#{info["key"]}">{e(name.capitalize())}</a><span>{note}</span></li>'
+            )
+        return f"<div><h4>{title}</h4><ul>{''.join(items)}</ul></div>"
+
+    panels = []
+    for code in ("alz", "copd", "osteo"):
+        for slug, (question, first, second) in questions.items():
+            t = by_test[code, slug]
+            same = int(t["shared"])
+            d = t["disease"]
+            misses = int(t["known_misses"])
+            n = int(t["open_drugs"])
+            assert n + misses == 2 * (10 - same)
+            if same == 10:
+                message = "Both chose the same ten drugs. They will finish tied on the number that pass, whatever the missing tests show."
+                detail = ""
+            else:
+                message = f"{same} of 10 picks in common. "
+                if misses:
+                    message += (
+                        "One other drug already fell short. "
+                        if misses == 1
+                        else f"{misses} other drugs already fell short. "
+                    )
+                message += f"{n} results could change which list wins."
+                detail = f"""<div class="sides">{side(first, t["left_outstanding"], d)}{side(second, t["right_outstanding"], d)}</div>
+                <p class="caption">The first list could finish up to {t["left_open"]} ahead or {t["right_open"]} behind. A tie is possible. We count the drugs that pass both original lab checks.</p>"""
+            panels.append(
+                f"""<article data-contrast="{code}-{slug}"><h3>{e(d)} · {question}</h3><p><b>{message}</b></p>{detail}</article>"""
+            )
+    options = "".join(
+        f'<option value="{key}">{question}</option>'
+        for key, (question, _, _) in questions.items()
+    )
+    studies = "".join(
+        f'<option value="{c}">{LABELS[c]}</option>' for c in ("alz", "copd", "osteo")
+    )
+    return f"""
+<section id="differences" aria-labelledby="which-results">
+<h2 id="which-results">Which missing tests could separate the models?</h2>
+<p class="intro">Suppose two models each choose ten drugs. If both choose the same drug, its result counts equally for both. We only need to check where they disagree.</p>
+<p><strong>Six of 15 comparisons are already ties.</strong> To compare the other nine, we narrowed the work to <a href="#find" data-quick="deciding">46 drug and disease results</a>. For <a href="#find" data-quick="deciding_plan">six</a> we can already reuse growth data. We still need gene tests.</p>
+<details id="compare-lists" open>
+<summary>See which drugs could decide each comparison</summary>
+<div class="decider">
+<div id="switchers" hidden>
+<label>Disease<select id="pair-study">{studies}</select></label>
+<label>What changed?<select id="pair-test">{options}</select></label>
+</div>
+<div id="contrasts" aria-live="polite" aria-atomic="true">{"".join(panels)}</div>
+</div>
+<p>For five of six ParticleGAN lists, swapping generated cell patterns for measured ones kept the same ten drugs. The sixth switched <a href="#find" data-quick="swap_gap">just one pick</a>. That limits any gain to one extra pass. Neither drug has passed both checks.</p>
+<p class="caption">The two ParticleGAN runs used different starting points. For the cell swap we kept the learned weights fixed. For the extra lab comparison we trained again. A growth result can cover different levels than the original test. <a href="comparisons-needed.csv" download>All 15 comparisons</a> · <a href="remaining-drugs.csv" download>46 results to check</a></p>
+</details>
+</section>"""
+
+
+def lab_panel():
+    data = {(r["disease"], r["pool"]): r for r in read("lab-results")}
+    lines = []
+    for code, disease in LABELS.items():
+
+        def line(name, pool, d=disease):
+            r = data[d, pool]
+
+            def dots(k):
+                n = int(r[k])
+                return f'<span class="ten"><span aria-hidden="true">{"●" * n}{"○" * (10 - n)}</span> {n}</span>'
+
+            return f'<div class="chart-row"><span>{name}</span>{dots("without")}{dots("with_lab")}</div>'
+
+        lines.append(f"""<article>
+        <h3><a href="{site(code)}#borrow-cells">{disease}</a></h3>
+        <div class="chart-row legend"><span>Test</span><span>Without</span><span>With</span></div>
+        {line("First", "Original")}{line("Repeat", "10 µM")}</article>""")
+    return f"""
+<section id="added-lab" aria-labelledby="lab-title">
+<h2 id="lab-title">Can another lab help us pick the right drugs to test?</h2>
+<p class="intro"><b>The simple model improved only for osteoporosis.</b> We hid known results and asked a simple model to pick ten drugs, first without the extra lab and then with it. Each filled circle is a pick that met the gene target.</p>
+<div class="grid findings lab-grid">{"".join(lines)}</div>
+<p>For osteoporosis the labs used the same type of cell. The model found six matches instead of three. All six needed more drug than the blood estimates supported. Four also raised growth concerns.</p>
+<p class="caption">We used <a href="#find" data-quick="extra_input">extra measurements for 528 drug and disease pairs</a> from leukemia cells. Each repeat comparison picks ten from drugs with enough plates. The repeat check reuses samples. We also ran ParticleGAN twice per disease. It showed no consistent advantage. <a href="lab-results.csv" download>Scores and group sizes</a></p>
+</section>"""
+
+
 def run():
     records = read("details")
     assert len(records) == 1051
@@ -388,6 +567,20 @@ def run():
         )
     filters = [
         ("gap", "Too little data"),
+        ("deciding", "Could change a model comparison"),
+        ("deciding_plan", "Could change it, with growth data"),
+        ("swap_gap", "Generated versus measured cells"),
+        ("search_gap", "Extra lab, ParticleGAN"),
+        ("regression_gap", "Extra lab, simple model"),
+        ("confirmed_hit", "Gene match on both checks"),
+        ("first_hit", "First gene match"),
+        ("repeat_hit", "Repeat gene match"),
+        ("new_bone", "Recovered osteoporosis test"),
+        ("bone_match", "Recovered gene match"),
+        ("bone_fit", "Recovered match in blood range"),
+        ("extra_counts", "Recovered counts for missing tests"),
+        ("three_patterns", "Compared across three diseases"),
+        ("extra_input", "Extra lab used by model"),
         ("miss", "Fell short"),
         ("mixed", "Studies disagree"),
         ("fits", "Growth data still usable"),
@@ -615,12 +808,33 @@ section#changes,section#priority{{margin:2.1rem 0}}
 #lookup tbody tr:focus{{outline-offset:-3px}}
 footer a:focus-visible{{outline-color:#ffcb64}}
 @media(max-width:950px){{.findings,.priorities{{gap:.4rem}}.priorities>article,.findings>article{{padding:.7rem 0 .2rem}}}}
+.decider{{border-radius:12px;border:1px solid var(--line);background:var(--bg);padding:clamp(.7rem,2vw,1.4rem)}}
+#switchers,.sides{{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}}
+#switchers{{grid-template-columns:1fr 2fr;margin-bottom:1.2rem}}
+#contrasts h3{{font-size:1rem;font-weight:550;color:var(--muted);letter-spacing:0}}
+#contrasts article:not([hidden])~article:not([hidden]){{padding-top:1rem;margin-top:1rem;border-top:1px solid var(--line)}}
+#contrasts p{{max-width:unset}}
+#contrasts h4{{font-weight:700;margin:0}}
+.sides{{margin-top:.9rem;gap:.9rem}}
+.sides div{{background:#fff;border-radius:8px;border:1px solid var(--line);padding:.8rem 1rem}}
+.sides ul{{list-style:none;padding:0;margin:0}}
+.sides li{{margin:.5rem 0 .25rem;overflow-wrap:anywhere}}
+.sides li span{{display:block;color:var(--muted);font-size:.94rem}}
+.chart-row{{display:grid;grid-template-columns:3.6rem 1fr 1fr;gap:.5rem;align-items:center;margin-top:.25rem;font-size:.93rem}}
+.chart-row.legend{{margin-top:.8rem;color:var(--muted);font-size:.9rem}}
+.ten{{font-weight:700;font-variant-numeric:tabular-nums}}
+.ten span{{font:14px monospace;color:#345673;margin-right:.24rem}}
+.ten:last-child span{{color:#00634e}}
+.lab-grid{{margin-bottom:1.1rem}}.lab-grid article{{padding-top:.6rem}}
+@media(max-width:1090px){{.lab-grid{{grid-template-columns:1fr}}.chart-row{{max-width:25rem}}}}
+@media(max-width:740px){{.sides,#switchers{{grid-template-columns:1fr;gap:.55rem}}.sides div{{padding:.6rem .85rem}}}}
+@media(max-width:370px){{.ten span{{display:block;font-size:12px}}.chart-row{{gap:.25rem;grid-template-columns:3.1rem 1fr 1fr}}}}
 </style>
 <header><div>
 <div class="brand"><b>DiffLab · Drug research</b><span>17 Dec 2026</span></div>
 <h1>We found no new treatment to recommend.</h1>
-<p>We checked 593 medicines for COPD, osteoporosis and Alzheimer’s. None reliably passed both lab checks. We can reuse cell growth results in 32 comparisons. We still need to measure how each drug changes gene activity at two lower levels.</p>
-<nav aria-label="Report"><a href="#find">Look up a medicine ↓</a><a href="#priority">Which drugs to study?</a><a href="#next">Missing tests</a><a href="#people">Results in people</a></nav>
+<p>We checked 593 medicines for COPD, osteoporosis and Alzheimer’s. None reliably passed both lab checks. We found a way to compare our models with far fewer missing tests.</p>
+<nav aria-label="Report"><a href="#find">Look up a medicine ↓</a><a href="#differences">Which tests matter?</a><a href="#added-lab">Did more data help?</a><a href="#next">Missing tests</a><a href="#people">Results in people</a></nav>
 </div></header>
 <main>
 <section aria-labelledby="headline">
@@ -629,9 +843,17 @@ footer a:focus-visible{{outline-color:#ffcb64}}
 <div class="split">{cards}</div>
 <p class="caption">A medicine can appear in more than one disease. Of 1,051 comparisons, 340 fell short, 710 need more data and one depended on the study. Select a disease for its full report.</p>
 </section>
+{comparisons()}
+{lab_panel()}
 <section id="changes" aria-labelledby="new-title">
 <h2 id="new-title">What could we recover?</h2>
-<p class="intro">A single blood measurement can tell us whether an existing lab test is relevant. It can’t give us a missing lab test.</p>
+<p class="intro">A measurement from another lab can fill a gap. We kept each source separate so we could see when the answer changed.</p>
+<div class="grid findings">
+<article><h3><a href="#find" data-quick="new_bone">100 missing bone tests</a></h3><p>We recovered 100 of 143 missing results. <a href="#find" data-quick="bone_match">Nine</a> matched. Just <a href="#find" data-quick="bone_fit">linezolid and probenecid</a> matched within the blood estimate. Both missed at lower levels.</p></article>
+<article><h3><a href="#find" data-quick="extra_counts">14 gaps with cell counts</a></h3><p>Images supplied growth information at two relevant levels for ten COPD and four osteoporosis comparisons. None of the paired first gene readings matched.</p></article>
+<article><h3><a href="#find" data-quick="confirmed_hit">12 of 70 held up</a></h3><p>Of <a href="#find" data-quick="first_hit">70 initial gene matches</a> at the high level, 55 missed on repeat and three lacked repeats. Only colchicine and pralatrexate also matched on repeat near a tenth of that level. Both had growth warnings.</p></article>
+</div>
+<p class="caption">These are separate checks. The same medicine can appear more than once.</p>
 <div class="grid findings">
 <article><h3><a href="#find" data-quick="fresh">6 new comparisons</a></h3><p>Three for COPD and three for osteoporosis. We could check two levels within specific study groups. All six missed the gene target.</p><p><a href="#find" data-quick="stress">Only two</a> still fit if we require ten people, repeated lab readings and half the estimated free amount.</p></article>
 <article><h3><a href="#CHEMBL1431">35 estimates, one test</a></h3><p>For Alzheimer’s, 35 blood estimates covered the same metformin concentration. Only one of five plates showed the gene change.</p><p><a href="{site("alz")}#study-peaks">See the missing second test</a></p></article>
@@ -655,14 +877,14 @@ footer a:focus-visible{{outline-color:#ffcb64}}
 </section>
 <section id="priority" aria-labelledby="priority-title">
 <h2 id="priority-title">Which measurements would tell us most?</h2>
-<p class="intro">We compared 33 lists of ten medicines for each disease. Some lists chose a drug and others left it out. A lab result for that drug would help us compare those lists.</p>
+<p class="intro">In an earlier analysis we compared 33 lists of ten medicines for each disease. Some lists chose a drug and others left it out. A lab result for that drug would help us compare those lists.</p>
 <div class="grid priorities">
 <article><span class="label">COPD</span><h3><a href="#CHEMBL744">Riluzole</a></h3><p>Two labs have growth information. We also checked for later problems close to both proposed levels. We still need the two gene readings and evidence about damaged airways.</p>{bar(90)}</article>
 <article><span class="label">Osteoporosis</span><h3><a href="#CHEMBL2028663">Dabrafenib</a></h3><p>One lab has growth data. A second lab could check growth while the missing gene readings are measured. We don’t know whether the drug prevents fractures.</p>{bar(182)}</article>
 <article><span class="label">Alzheimer’s</span><h3><a href="#CHEMBL1274">Nilutamide</a></h3><p>Two labs have growth information. We lack gene measurements at the proposed levels and evidence that enough drug reaches the brain.</p>{bar(230)}</article>
 </div>
 <p class="caption">The bars show how many pairs of lists disagree on including the drug. They do not measure the chance of benefit. Each disease has 528 pairs of lists, many with overlapping picks. Even all <a href="#find" data-quick="separate">ten useful comparisons</a> would leave other unknowns.</p>
-<p><strong>What about evidence in people?</strong> For <a href="#CHEMBL255863">nilotinib</a> we found direct measurements. A small Alzheimer’s study measured enough in spinal fluid to cover both proposed lab tests. We still need the tests. <a href="{site("alz")}#exposure">See the human measurements</a></p>
+<p><strong>What about evidence in people?</strong> For <a href="#CHEMBL255863">nilotinib</a> we found direct measurements. A small Alzheimer’s study measured enough in spinal fluid to cover both proposed lab tests. It found no clear benefit for daily function. Eight of 37 people were missing from the one-year comparison. <a href="{site("alz")}#nilotinib">See the trial results</a></p>
 </section>
 <section id="donors" aria-labelledby="donors-title">
 <h2 id="donors-title">Did the gene results hold up in another lab?</h2>
@@ -697,7 +919,7 @@ footer a:focus-visible{{outline-color:#ffcb64}}
 </details>
 <details id="models">
 <summary>Did ParticleGAN help us find better candidates?</summary>
-<p><strong>We saw no consistent advantage.</strong> Substituting measured cell data for generated cells kept all ten picks on five of the six original lists. The remaining list kept nine. More data on the same medicines cannot separate identical choices. We trained ParticleGAN to combine 16 scores and asked it to rank medicines side by side. Each model picked ten. The table counts gene changes that showed up again on other plates. A repeat is useful for checking a prediction, even if the level was too high for people.</p>
+<p><strong>We saw no consistent advantage.</strong> In our earlier search the cell swap kept all ten picks on five of six lists and nine on the other. See <a href="#differences">the new comparison using the extra lab</a> for a separate check. More data on the same medicines cannot separate identical choices. We trained ParticleGAN to combine 16 scores and asked it to rank medicines side by side. Each model picked ten. The table counts gene changes that showed up again on other plates. A repeat is useful for checking a prediction, even if the level was too high for people.</p>
 <p class="short">Base is regression. Cell is CellGemma. GAN shows the two ParticleGAN runs.</p>
 <table class="smalltable"><caption class="label">Repeat results in ten picks</caption>
 <thead><tr><th scope="col">Study and level</th><th scope="col">Drugs</th><th scope="col"><span class="normal">Regression</span><span class="short">Base</span></th><th scope="col"><span class="normal">CellGemma</span><span class="short">Cell</span></th><th scope="col"><span class="normal">ParticleGAN<br>runs 1 / 2</span><span class="short">GAN<br>1 / 2</span></th></tr></thead>
@@ -732,8 +954,16 @@ footer a:focus-visible{{outline-color:#ffcb64}}
 <a href="#find" id="return" hidden>Back to search ↑</a>
 </section>
 </main>
-<footer><div><p>DiffLab · Existing medicines · Research only</p><p><a href="compare.csv" download>Download 1,051 comparisons</a> · <a id="download" href="https://difflabai.github.io/copd-perturb-gan/searches/three-searches.zip" download>Get the offline report, data and code</a></p><p>Full disease reports and external studies open online.</p><p><a href="#headline">Back to results ↑</a></p></div></footer>
+<footer><div><p>DiffLab · Existing medicines · Research only</p><p><a href="compare.csv" download>Download 1,051 comparisons</a> · <a href="remaining-drugs.csv" download>Get the 46 open results</a> · <a id="download" href="https://difflabai.github.io/copd-perturb-gan/searches/three-searches.zip" download>Get the offline report, data and code</a></p><p>Full disease reports and external studies open online.</p><p><a href="#headline">Back to results ↑</a></p></div></footer>
 <script>const id=s=>document.getElementById(s)
+const aPair=id('pair-study'),whichTest=id('pair-test')
+function showPair(){{
+ const opt=aPair.value+'-'+whichTest.value
+ for(const el of document.querySelectorAll('[data-contrast]'))el.hidden=el.dataset.contrast!==opt
+}}
+for(const ctrl of [aPair,whichTest])ctrl.addEventListener('change',showPair)
+showPair()
+id('switchers').hidden=false
 const form=id('filters'),q=id('query'),d=id('disease'),choice=id('kind'),panel=id('lookup')
 const records=Array.from(panel.tBodies[0].rows,r=>({{row:r,term:(r.id+' '+r.cells[0].firstChild.textContent).toLowerCase(),cells:Array.from(r.querySelectorAll('[data-tags]'),c=>({{cell:c,code:c.dataset.study,tags:c.dataset.tags.split(' ')}}))}}))
 function apply(){{
