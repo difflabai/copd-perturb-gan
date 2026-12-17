@@ -1,8 +1,10 @@
 # Did we find a drug worth trying for COPD?
 
-**No drug passed both lab checks.** We could assess **170 of 529 medicines**. All 170 fell short. We still need more data for **359**.
+**No drug passed both lab checks.** In the original screen, **170 of 529 medicines** fell short and **359** lacked data.
 
 ![COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.](docs/decision.svg)
+
+**Two of the 170 misses need a second look.** We checked the chemicals that reached blood instead. Both fell short too. [Check the drug forms](research/treatment/active_forms/README.md)
 
 **Vorinostat gave a signal in airway cells. It’s a weak lead for COPD.** The cells had an inherited defect. We don’t know if the drug helps airways damaged by smoking. Growth slowed in a separate cell test. [See the other lab tests](research/treatment/original_screens/README.md)
 

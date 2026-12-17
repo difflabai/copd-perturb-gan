@@ -22,6 +22,7 @@ from treatment.lower_dose import display as dose
 from treatment.target_check import display as protein
 from treatment.human_observations import display as exposure
 from treatment.hidden_measures import display as hidden
+from treatment.active_forms import display as forms
 from treatment.survey_exams import publish as exams
 from treatment.daily_function import publish as follow
 from treatment.cell_checks import publish as cell_tests
@@ -547,6 +548,8 @@ def row(r):
         f'data-repeated="{int(key in REPEATED)}" data-recheck="{int(key in RECHECK)}" '
         f'data-replaced="{int(key in OTHER_LEVELS)}" data-nearby="{int(key in NEARBY)}" '
         f'data-fixed="{int(key in FIXED)}" data-matched="{int(key in MATCHED)}" '
+        f'data-formmatch="{int(key in forms.RELATED)}" data-formpair="{int(key in forms.TWO)}" '
+        f'data-formrepeat="{int(key in forms.REPEAT)}" data-formhold="{int(key in forms.HOLD)}" '
         f'data-hiddenall="{int(key in hidden.WIDE)}" data-hiddennew="{int(key in hidden.NEW)}" '
         f'data-hiddenitem="{int(key in hidden.ITEM)}" '
         f'data-exposurepeak="{int(key in exposure.PEAK)}" data-exposurefits="{int(key in exposure.FITS)}" '
@@ -579,7 +582,7 @@ def row(r):
         f'<th scope="row"><span class="ordinal" hidden></span>'
         f'<span class="drug">{name}</span> <small>{places}</small></th>'
         f'<td data-label="Result" class="result">{result}</td>'
-        f'<td data-label="Why" class="reason">{escape(why)}{text}</td>'
+        f'<td data-label="Why" class="reason">{forms.note(key)}{escape(why)}{text}</td>'
         f"{readings}</tr>"
     )
 
@@ -679,6 +682,7 @@ def panel(rows, url):
 {screens.section(url).lstrip(chr(10))}
 {cell_growth.section(url).lstrip(chr(10))}
 {dose.section(url).lstrip(chr(10))}
+{forms.section(url).lstrip(chr(10))}
 {exposure.section(url).lstrip(chr(10))}
 {protein.section(url).lstrip(chr(10))}
 {hidden.section(url).lstrip(chr(10))}
@@ -880,6 +884,10 @@ def panel(rows, url):
           <option value="screenfirst">New since earlier cell search ({len(screens.FIRST)})</option>
           <option value="screensalt">Extra results using salt forms ({len(screens.SALT)})</option>
           <option value="screensignal">Early signals in other tests ({len(screens.SIGNAL)})</option>
+          <option value="formmatch">Product also tested ({len(forms.RELATED)})</option>
+          <option value="formpair">Product with a comparison ({len(forms.TWO)})</option>
+          <option value="formrepeat">Product with repeats ({len(forms.REPEAT)})</option>
+          <option value="formhold">Check the original drug form ({len(forms.HOLD)})</option>
           <option value="hiddenall">Inside the results tables ({len(hidden.WIDE)})</option>
           <option value="hiddennew">First trial comparisons from tables ({len(hidden.NEW)})</option>
           <option value="hiddenitem">First result only in separate count ({len(hidden.ITEM)})</option>
