@@ -14,9 +14,9 @@ from urllib.request import urlopen
 from connect import prepare
 
 PROJECTS = {
-    "copd": ("copd-perturb-gan", "bbb92d381eab6c60fcb53c224b2afb78c59b3e5a"),
-    "osteo": ("osteoporosis-perturb-gan", "d9e3310f6a0ae668e02319b3353561592e852420"),
-    "alz": ("alz-perturb-gan", "618af4e50f9ec24c07fa5f41b980b28caf3ccdca"),
+    "copd": ("copd-perturb-gan", "7ee1951ace7210718987970dd67ce691fe98443d"),
+    "osteo": ("osteoporosis-perturb-gan", "1c08dc15efe6c0ff9c4aee3b05631a362736406c"),
+    "alz": ("alz-perturb-gan", "90dae84b9632e0208c2cb79a94d5af4f6cb8f541"),
 }
 COLUMNS = [
     "pg_rank",
@@ -149,6 +149,7 @@ def run():
         "peak-levels": "docs/peak-levels.csv",
         "late-plans": "docs/clock-plans.csv",
         "list-counts": "research/treatment/active_parent/lists.csv",
+        "fixed-pairs": "research/treatment/split_studies/lookup.csv",
         "borrow-inputs": "docs/borrow-cells.csv",
         "borrow-runs": "research/treatment/borrow_cells/methods.csv",
         "borrow-history": "research/treatment/borrow_cells/history_methods.csv",
@@ -505,6 +506,7 @@ def run():
         if k not in {"follow", "exams", "lab-coverage"}:
             assert all(set(r) == set(rows[0]) for r in rows), k
         save(k + ".csv", rows)
+    from margin import plan
     from priorities import assess
 
     master = prepare(details, panels)
@@ -512,6 +514,10 @@ def run():
     save("compare.csv", master)
     save("comparisons-needed.csv", summary)
     save("remaining-drugs.csv", pending)
+    margins, runs, tests = plan(pending, panels)
+    save("margins.csv", margins)
+    save("run-limits.csv", runs)
+    save("fewest-tests.csv", tests)
     save("lab-results.csv", results)
     save("trials.csv", trials)
     save("estimates.csv", checks)
