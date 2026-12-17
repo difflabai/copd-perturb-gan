@@ -10,7 +10,7 @@ We could assess **170 of 529 medicines**. All 170 fell short. We still need more
 
 **Vorinostat gave a signal in airway cells. It’s a weak lead for COPD.** The cells had an inherited defect. We don’t know if the drug helps airways damaged by smoking. Growth slowed in a separate cell test. [See the other lab tests](#other-screens) · [Check the extra growth readings](#growth-records)
 
-**Neither naloxone nor ketoconazole eased breathlessness in these short COPD tests.** People rated breathing as harder with naloxone. Ketoconazole made almost no difference. [See the trial results](#more-trials)
+**Neither naloxone nor ketoconazole eased breathlessness in these short COPD tests.** People rated breathing as harder with naloxone. Ketoconazole made almost no difference. [See the trial results](#more-trials) · [What we found inside the tables](#recovered-trials)
 
 **240 of 359 incomplete comparisons need a new drug level.** For 31 more, we found two levels but need repeat tests. Every reading at those levels fell short. [Count the missing tests](#repeat-cost) · [Can we skip the lower test?](#lower-dose) · [Did protein data help?](#proteins) · [Did people reach the lab levels?](#exposure) · [Which levels still fit?](#blood-fit) · [What if the blood estimate changes?](#missing-tests)
 
@@ -81,7 +81,7 @@ Using measured cell profiles in place of the generated ones left the repeat coun
 
 ### Could one reading save a second test?
 
-**We found comparisons in people for 40 of 359 medicines missing lab data, up from 35.** Five additional medicines had a first comparison. Only naloxone and ketoconazole were tested in people with smoking-related COPD. A trial in a different lung disease raised a safety concern about warfarin. We’d keep that experiment on hold. [Find a medicine](https://difflabai.github.io/copd-perturb-gan/trials.html) · [Methods and sources](research/treatment/paired_trials/README.md)
+**We found trial results for 45 of 359 medicines missing lab data, up from 40.** The five additions come from other diseases. One small heart failure study left it unclear whether methotrexate helped people walk farther. [Find a medicine](https://difflabai.github.io/copd-perturb-gan/trials.html#find) · [What the trials tell us](#recovered-trials)
 
 **Did the lab test the same drug?** We moved ranitidine to “too little data.” The lab and blood records may describe different forms of the drug. [Check drug identities](#drug-form)
 

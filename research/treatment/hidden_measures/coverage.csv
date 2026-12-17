@@ -1,0 +1,38 @@
+group,medicines,reviewed,direct,broader,proxy,safety,before,first_direct,first_domain_only,after,including_domains,first_direct_names,first_domain_names
+All,529,86,44,67,22,21,67,10,15,77,92,allopurinol|amiodarone|anastrozole|carvedilol|ezetimibe|famotidine|indomethacin|methotrexate|tamoxifen|thalidomide,apalutamide|axitinib|erlotinib|fulvestrant|irinotecan|ixazomib|lapatinib|melatonin|nitazoxanide|osimertinib|paclitaxel|palbociclib|pemetrexed|vandetanib|vemurafenib
+Too little data,359,53,27,42,15,10,40,5,9,45,54,amiodarone|carvedilol|ezetimibe|methotrexate|tamoxifen,axitinib|fulvestrant|ixazomib|lapatinib|melatonin|nitazoxanide|osimertinib|palbociclib|vandetanib
+Kept,11,2,1,1,0,1,0,1,0,1,1,methotrexate,
+Any list,97,23,12,18,2,6,13,4,4,17,21,amiodarone|carvedilol|famotidine|tamoxifen,axitinib|irinotecan|nitazoxanide|osimertinib
+Fingerprint,10,1,0,0,0,1,1,0,0,1,1,,
+Three neighbors,10,1,0,0,0,1,0,0,0,0,0,,
+ChemBERTa,10,2,1,1,0,1,1,0,0,1,1,,
+Assay networks,10,2,2,2,0,0,2,0,0,2,2,,
+CellGemma drug,10,1,1,1,1,0,1,0,0,1,1,,
+CellGemma measured,10,4,2,2,0,2,1,1,0,2,2,famotidine,
+CellGemma generated,10,4,2,2,0,2,1,1,0,2,2,famotidine,
+Linked measured,10,1,0,0,0,1,0,0,0,0,0,,
+Linked generated,10,1,0,0,0,1,0,0,0,0,0,,
+PC3,10,2,1,2,1,0,2,0,0,2,2,,
+MCF7,10,3,2,3,0,0,0,2,1,2,3,carvedilol|tamoxifen,nitazoxanide
+PC3 transfer,10,1,1,1,0,0,3,0,0,3,3,,
+MCF7 transfer,10,2,1,1,0,1,0,1,0,1,1,tamoxifen,
+Joint transfer,10,4,2,4,0,0,1,1,2,2,4,tamoxifen,nitazoxanide|osimertinib
+Full measured,10,1,0,0,0,0,0,0,0,0,0,,
+Full generated,10,1,0,1,0,0,0,0,1,0,1,,nitazoxanide
+Other cells,10,3,2,3,0,0,1,1,1,2,3,tamoxifen,nitazoxanide
+Regression,10,4,2,3,0,0,1,1,1,2,3,tamoxifen,nitazoxanide
+Regression without ParticleGAN,10,4,2,3,0,0,1,1,1,2,3,tamoxifen,nitazoxanide
+Example mean,10,2,1,1,0,0,0,1,0,1,1,tamoxifen,
+Gaussian search,10,5,3,4,0,0,1,2,1,3,4,carvedilol|tamoxifen,nitazoxanide
+Random search,10,5,4,5,0,0,2,2,1,4,5,amiodarone|tamoxifen,nitazoxanide
+ParticleGAN 300,10,2,1,2,0,0,0,1,1,1,2,tamoxifen,nitazoxanide
+ParticleGAN 750,10,1,1,1,0,1,1,0,0,1,1,,
+ParticleGAN,10,1,1,1,0,1,1,0,0,1,1,,
+Example mean repeat,10,4,2,3,0,0,1,1,1,2,3,tamoxifen,nitazoxanide
+Gaussian search repeat,10,3,0,2,0,1,0,0,2,0,2,,nitazoxanide|osimertinib
+Random search repeat,10,4,3,4,0,0,1,2,1,3,4,carvedilol|tamoxifen,nitazoxanide
+ParticleGAN 300 repeat,10,5,0,3,0,3,1,0,2,1,3,,axitinib|irinotecan
+ParticleGAN 750 repeat,10,4,2,3,0,0,1,1,1,2,3,tamoxifen,nitazoxanide
+ParticleGAN repeat,10,4,2,3,0,0,1,1,1,2,3,tamoxifen,nitazoxanide
+Measured substitute,10,1,1,1,0,1,1,0,0,1,1,,
+Measured substitute repeat,10,4,2,3,0,0,1,1,1,2,3,tamoxifen,nitazoxanide
