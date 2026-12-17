@@ -8,7 +8,7 @@ from collections import Counter
 import pandas as pd
 
 from combine import concatenate
-from common import HERE, LABELS, REPO, load, publish
+from common import HERE, LABELS, REPO, SLUGS, load, publish
 
 DEST = REPO / "docs/comparisons"
 DISEASES = ["copd", "osteo", "alz"]
@@ -53,6 +53,11 @@ def plural(n, word):
 
 
 def status(r):
+    if (
+        not re.fullmatch("CHEMBL[0-9]+", r.key)
+        or r.link != f"https://difflabai.github.io/{SLUGS[r.disease]}/#drug-{r.key}"
+    ):
+        raise ValueError("Unexpected result link")
     tags = []
     warning = ""
     plan = ""
@@ -206,7 +211,6 @@ def status(r):
         "other": other,
         "original": original,
         "notes": more,
-        "link": r.link,
     }
 
 

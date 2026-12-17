@@ -293,7 +293,8 @@ class Planning(unittest.TestCase):
         self.assertTrue(
             all(
                 r["disease"] in LABELS
-                and r["link"].startswith("https://difflabai.github.io/")
+                and "link" not in r
+                and r["key"].startswith("CHEMBL")
                 and r["status"]
                 for r in rows
             )
