@@ -12,7 +12,7 @@ In the original screen, **170 of 529 medicines** fell short and **359** lacked d
 
 **Three more drugs fell short in a limited check.** We matched lab tests to blood levels in individual studies. Only melphalan still fit when we required larger groups, repeat tests and lower estimates. [See the study check](#study-peaks) · [Check the drug forms](#active-forms)
 
-**Images filled a gap for 10 medicines.** We could compare cell counts with gene changes at two levels. None of the 34 first gene readings reached our target. [What did the images add?](#image-counts) · [Vorinostat and airway cells]](#other-screens) · [Check the extra growth readings](#growth-records)
+**Entinostat stood out at high drug levels.** None of ten lung cell readings at levels that fit our blood estimate met the stricter gene target. [Did the extra lab help?](#borrow-cells) · [What did the images add?](#image-counts) · [Vorinostat and airway cells](#other-screens) · [Check the extra growth readings](#growth-records)
 
 **Neither naloxone nor ketoconazole eased breathlessness in these short COPD tests.** People rated breathing as harder with naloxone. Ketoconazole made almost no difference. [See the trial results](#more-trials) · [What we found inside the tables](#recovered-trials)
 
@@ -49,7 +49,7 @@ We gave 33 methods the same 428 medicines. For each of their ten picks, we compa
 
 ![Among ten picks each, ParticleGAN found zero repeat signals and then one. A model using two other cell types found one. Both found crizotinib, which had a growth warning.](docs/methods.svg)
 
-[Compare all three patterns](#three-patterns) · [Check all 33 methods](research/treatment/shared_tests/README.md) · [Earlier single-reading chart](research/treatment/shared_tests/original.svg)
+[Compare the extra lab](#borrow-cells) · [Compare all three patterns](#three-patterns) · [Check all 33 methods](research/treatment/shared_tests/README.md) · [Earlier single-reading chart](research/treatment/shared_tests/original.svg)
 
 ## What did the models add?
 
