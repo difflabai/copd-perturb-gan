@@ -6,6 +6,8 @@
 
 ![COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.](../../docs/decision.svg)
 
+**Seven first readings could test whether ParticleGAN finds more repeat gene signals.** The methods disagreed on 12 medicines. Five pairs already have a miss. [See the seven tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=first&disease=copd)
+
 **Losartan is worth studying for serious flare-ups.** Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. [Compare the two trials](trial_events/README.md)
 
 **Matching smoking history helped us spot a drug response.** In a separate trial, our revised gene score picked up a change after adding budesonide. The original score pointed the other way. [What changed in 36 people](tissue_check/README.md)
