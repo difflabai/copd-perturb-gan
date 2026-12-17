@@ -2,6 +2,8 @@
 
 **A cap of ten usually saved us nothing. Cutting the list in half would have lost about four in ten signals that repeated.** Of 428 medicines, seven looked promising on a first plate. Two did again on a second plate. Both slowed cell growth.
 
+For a [stricter comparison](../repeat_pattern/README.md), we held out entire lab plates as well as drug families. This left 376 medicines at 10 µM. Crizotinib and midostaurin repeated at 10 µM. Both had a growth warning and neither was covered by the earlier blood estimate.
+
 ![Keep every positive, up to ten or half. Retained 100%, 99.7%, 60.4% of double positives respectively.](../../../docs/repeat-value.svg)
 
 [Look up the medicines](https://difflabai.github.io/copd-perturb-gan/#repeat-value) · [First and second readings](medicines.csv) · [Change the budget](expected.csv)
