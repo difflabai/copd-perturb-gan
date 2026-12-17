@@ -10,7 +10,7 @@
 
 **Matching smoking history helped us spot a drug response.** In a separate trial, our revised gene score picked up a change after adding budesonide. The original score pointed the other way. [What changed in 36 people](tissue_check/README.md)
 
-**Two drugs led to larger airway cell clusters.** Both came from the lab screen. Our models missed the growth signals. We still need evidence of better airway function. [What the models missed](wider_tests/README.md)
+**All three top growth signals failed on retest.** We checked all 1,277 entries. Only three of the six compounds tested for cluster size made larger clusters. None has shown better breathing here. [What repeated in the lab](second_donor/README.md)
 
 **What did the models add?** Matching drug levels across cell types improved both ParticleGAN rankings. A simple model did as well. None of the 221 drugs cleared the gene test. [See the hidden results](matched_cells/README.md)
 
@@ -22,6 +22,8 @@
 
 <details>
 <summary>Lab results, clinical studies and earlier model comparisons</summary>
+
+Earlier comparison on 691 compounds · [What the models missed](wider_tests/README.md)
 
 Earlier five-pick comparison · [Compare five picks](drug_readouts/README.md)
 
