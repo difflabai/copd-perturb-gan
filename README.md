@@ -12,7 +12,7 @@
 
 **All three top growth signals failed on retest.** Among 817 compounds we could compare, the first reading picked five signals in five tries in the other donor. The model picked zero. Only two of the five held up with a fresh supply. None has shown better breathing here. [What repeated in the lab](research/treatment/second_donor/README.md)
 
-**What did the models add?** Matching drug levels across cell types improved both ParticleGAN rankings. A simple model did as well. None of the 221 drugs cleared the gene test. [See the hidden results](research/treatment/matched_cells/README.md)
+**We could compare 108 medicines at levels within our blood estimates, up from 45.** None repeated the gene change we wanted. ParticleGAN and a simple regression ranked them about equally well. [How we gained 63 comparisons](research/treatment/paired_levels/README.md)
 
 **What would change the answer?** Measure whether drugs that score well help airways clear mucus while keeping their protective barrier intact.
 
@@ -22,6 +22,8 @@
 
 <details>
 <summary>Lab results, clinical studies and earlier model comparisons</summary>
+
+Earlier comparison across cells · [See the hidden results](research/treatment/matched_cells/README.md)
 
 Earlier comparison on 691 compounds · [What the models missed](research/treatment/wider_tests/README.md)
 

@@ -14,7 +14,7 @@ In the original screen, **170 of 529 medicines** fell short and **359** lacked d
 
 **All three top growth signals failed on retest.** Among 817 compounds we could compare, the first reading picked five signals in five tries in the other donor. The model picked zero. Only two of the five held up with a fresh supply. None has shown better breathing here. [What repeated in the lab](#second-donor)
 
-**What did the models add?** Matching drug levels across cell types improved both ParticleGAN rankings. A simple model did as well. None of the 221 drugs cleared the gene test. [Check the hidden results](#matched-cells)
+**We could compare 108 medicines at levels within our blood estimates, up from 45.** None repeated the gene change we wanted. ParticleGAN and a simple regression ranked them about equally well. [How we gained 63 comparisons](#paired-levels)
 
 1. **Gene activity.** Did the drug move gene activity away from the pattern we saw in damaged airways? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
@@ -47,7 +47,7 @@ We gave 33 methods the same 428 medicines. For each of their ten picks, we compa
 
 ![Among ten picks each, ParticleGAN found zero repeat signals and then one. A model using two other cell types found one. Both found crizotinib, which had a growth warning.](docs/methods.svg)
 
-[What repeated in the lab](#second-donor) · [What the models missed](#wider-tests) · [Compare five picks](#drug-readouts) · [Check the inhaler test](#tissue-check) · [Compare both trials](#matched-trials) · [What did the images add?](#image-counts) · [Vorinostat and airway cells](#other-screens) · [Check the extra growth readings](#growth-records) · [See the trial results](#more-trials) · [What we found inside the tables](#recovered-trials) · [Compare other cells](#matched-cells) · [Follow people over time](#follow-up-groups) · [Check missing trial reports](#missing-reports) · [Compare two treatments](#active-comparisons) · [Compare within blood estimates](#blood-bands) · [Check large differences](#close-calls) · [Compare separate tests](#plate-references) · [Compare other forms](#other-routes) · [Compare different amounts](#shared-placebo) · [Compare safety reports](#trial-events) · [Which tests can wait?](#split-studies) · [Four more studies](#new-screens) · [Compare drug-free samples](#solvent-repeats) · [Which signals repeat?](#repeat-pattern) · [What blood data could settle](#free-drug) · [Compare the extra lab](#borrow-cells) · [Compare all three patterns](#three-patterns) · [Check all 33 methods](research/treatment/shared_tests/README.md) · [Earlier single-reading chart](research/treatment/shared_tests/original.svg) · [See the study check](#study-peaks) · [Check the drug forms](#active-forms) · [Count the missing tests](#repeat-cost) · [Which ones need a repeat?](#repeat-value) · [Did the airway signal hold up?](#second-reading) · [What did the early test miss?](#later-check) · [Can we skip the lower test?](#lower-dose) · [Did protein data help?](#proteins) · [Did people reach the lab levels?](#exposure) · [Which levels still fit?](#blood-fit) · [What if the blood estimate changes?](#missing-tests)
+[How we gained 63 comparisons](#paired-levels) · [What repeated in the lab](#second-donor) · [What the models missed](#wider-tests) · [Compare five picks](#drug-readouts) · [Check the inhaler test](#tissue-check) · [Compare both trials](#matched-trials) · [What did the images add?](#image-counts) · [Vorinostat and airway cells](#other-screens) · [Check the extra growth readings](#growth-records) · [See the trial results](#more-trials) · [What we found inside the tables](#recovered-trials) · [Compare other cells](#matched-cells) · [Follow people over time](#follow-up-groups) · [Check missing trial reports](#missing-reports) · [Compare two treatments](#active-comparisons) · [Compare within blood estimates](#blood-bands) · [Check large differences](#close-calls) · [Compare separate tests](#plate-references) · [Compare other forms](#other-routes) · [Compare different amounts](#shared-placebo) · [Compare safety reports](#trial-events) · [Which tests can wait?](#split-studies) · [Four more studies](#new-screens) · [Compare drug-free samples](#solvent-repeats) · [Which signals repeat?](#repeat-pattern) · [What blood data could settle](#free-drug) · [Compare the extra lab](#borrow-cells) · [Compare all three patterns](#three-patterns) · [Check all 33 methods](research/treatment/shared_tests/README.md) · [Earlier single-reading chart](research/treatment/shared_tests/original.svg) · [See the study check](#study-peaks) · [Check the drug forms](#active-forms) · [Count the missing tests](#repeat-cost) · [Which ones need a repeat?](#repeat-value) · [Did the airway signal hold up?](#second-reading) · [What did the early test miss?](#later-check) · [Can we skip the lower test?](#lower-dose) · [Did protein data help?](#proteins) · [Did people reach the lab levels?](#exposure) · [Which levels still fit?](#blood-fit) · [What if the blood estimate changes?](#missing-tests)
 
 ## What did the models add?
 
@@ -1469,6 +1469,57 @@ At two exact concentrations no higher than 1.25 µM in A549 at 24 hours, the fir
 | Rest | 0 / 10 | 0 |
 | Generated | 0 / 10 | 0 |
 | Share positive | 0 / 10 | 0 |
+
+### COPD · two levels within the blood estimate
+
+First plate and remaining plates each clear the direct gene cutoff at two levels in A549 at 24 hours. This is a lab signal only. Historical replay. Ten choices among 108 medicines. Levels chosen using coverage and a lower blood estimate. Held out all listed chemical families. Growth and treatment outcomes are separate. [Source](research/treatment/paired_levels/PLAN.md) · [Registered lists](research/rounds/2026-12-17-paired-levels/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Available lines | 0 / 10 | 0 |
+| Best | 0 / 10 | 0 |
+| Direct ridge | 0 / 10 | 0 |
+| Direct ridge 25% | 0 / 10 | 0 |
+| Direct ridge 50% | 0 / 10 | 0 |
+| Direct ridge 75% | 0 / 10 | 0 |
+| Direct swap 22 | 0 / 10 | 0 |
+| Direct swap 251 | 0 / 10 | 0 |
+| Example mean 22 | 0 / 10 | 0 |
+| Example mean 251 | 0 / 10 | 0 |
+| First | 0 / 10 | 0 |
+| Full ridge | 0 / 10 | 0 |
+| Full ridge 25% | 0 / 10 | 0 |
+| Full ridge 50% | 0 / 10 | 0 |
+| Full ridge 75% | 0 / 10 | 0 |
+| Gaussian 22 | 0 / 10 | 0 |
+| Gaussian 251 | 0 / 10 | 0 |
+| Generated best | 0 / 10 | 0 |
+| Generated first | 0 / 10 | 0 |
+| Generated mean | 0 / 10 | 0 |
+| Generated median | 0 / 10 | 0 |
+| Generated rest | 0 / 10 | 0 |
+| Generated share positive | 0 / 10 | 0 |
+| Generated worst | 0 / 10 | 0 |
+| High level | 0 / 10 | 0 |
+| Mean | 0 / 10 | 0 |
+| Median | 0 / 10 | 0 |
+| ParticleGAN 22 | 0 / 10 | 0 |
+| ParticleGAN 251 | 0 / 10 | 0 |
+| Rest | 0 / 10 | 0 |
+| Share positive | 0 / 10 | 0 |
+| Six ridge | 0 / 10 | 0 |
+| Six ridge 25% | 0 / 10 | 0 |
+| Six ridge 50% | 0 / 10 | 0 |
+| Six ridge 75% | 0 / 10 | 0 |
+| Starting examples 22 | 0 / 10 | 0 |
+| Starting examples 251 | 0 / 10 | 0 |
+| Step 300 22 | 0 / 10 | 0 |
+| Step 300 251 | 0 / 10 | 0 |
+| Step 750 22 | 0 / 10 | 0 |
+| Step 750 251 | 0 / 10 | 0 |
+| Uniform 22 | 0 / 10 | 0 |
+| Uniform 251 | 0 / 10 | 0 |
+| Worst | 0 / 10 | 0 |
 
 ### Choosing the second airway measurement
 
