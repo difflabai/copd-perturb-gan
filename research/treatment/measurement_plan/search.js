@@ -78,7 +78,7 @@ function restore() {
   query.value=q.get("q")||"";
   disease.value=q.get("disease")||"";
   if (disease.selectedIndex<0) disease.value="";
-  show.value=q.get("show")||(query.value?"all":"first");
+  show.value=q.get("show")||(query.value?"all":"both");
   if(show.selectedIndex<0) show.value="all";
   update(false);
   if(hash) el("find").scrollIntoView();

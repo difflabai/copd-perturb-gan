@@ -52,6 +52,72 @@ def plural(n, word):
     return f"{int(n)} {word}" + ("" if int(n) == 1 else "s")
 
 
+def explain_choices(value):
+    if pd.isna(value):
+        return "none of the five lists"
+    names = value.split(" | ")
+    if len(names) == 5:
+        return "all five lists"
+    return ", ".join(METHODS[m] for m in names)
+
+
+def response_panel():
+    sides = load(HERE / "joint.csv")
+    scores = load(HERE / "same_amounts.csv")
+    v = scores[
+        scores.panel.eq("in range")
+        & scores.subset.eq("all")
+        & scores.against.eq("absolute")
+    ].set_index(["disease", "rule"])
+    if (
+        len(sides) != 138
+        or not sides.original_first.eq(sides.pg_difference & sides.direct_open).all()
+    ):
+        raise ValueError("Original tests changed")
+    matrix = []
+    for d, totals in {
+        "copd": (98, 758, 430, 427, 434, 433),
+        "osteo": (115, 659, 420, 430, 417, 410),
+        "alz": (6, 7, 1, 3, 3, 5),
+    }.items():
+        q = v.loc[d]
+        actual = (
+            q.drugs.iloc[0],
+            q.comparisons.iloc[0],
+            *q.loc[
+                ["ParticleGAN 22", "ParticleGAN 251", "Direct ridge", "Full ridge"],
+                "credit",
+            ].tolist(),
+        )
+        if actual != totals:
+            raise ValueError("Revisit matched comparisons")
+        matrix.append(
+            '<tr><th scope="row">'
+            + LABELS[d]
+            + "</th>"
+            + "".join(f"<td>{k}</td>" for k in totals[1:])
+            + "</tr>"
+        )
+    tests = sides[sides.either_first].copy()
+    if (
+        len(tests),
+        tests.key.nunique(),
+        int(tests.tests_both.sum()),
+        int(tests.under_peak.sum()),
+        int(tests.warning.sum()),
+        int(tests.same_direction.sum()),
+    ) != (50, 49, 19, 5, 4, 5):
+        raise ValueError("Changed joint selection")
+    tests = tests.sort_values(
+        ["tests_both", "warning", "two_growth", "same_direction", "disease", "name"],
+        ascending=[False, True, False, False, True, True],
+    )
+    tests["initial_readings"] = 1
+    tests["maximum_readings"] = 4
+    tests["purpose"] = "Compare rankings only. No treatment inference."
+    return sides, tests, "".join(matrix)
+
+
 def status(r):
     if (
         not re.fullmatch("CHEMBL[0-9]+", r.key)
@@ -137,12 +203,12 @@ def status(r):
             )
         if not pd.isna(r.which):
             more.append(
-                "Selected by "
+                "Original six methods · selected by "
                 + ", ".join(METHODS[k] for k in r.which.split(" | "))
                 + "."
             )
         else:
-            more.append("Outside all six top tens in this comparison.")
+            more.append("Outside the original six top tens.")
         if r.cheapest_new < r.new:
             more.append(
                 f"A different pair would save {plural(r.new - r.cheapest_new, 'reading')}, but a previous miss would already rule it out."
@@ -206,9 +272,11 @@ def status(r):
                 )
         else:
             line = f"One lung sample at {amounts} cleared both gene targets. Five of six checks accounting for smoking history pointed the other way. The result lacks a repeat."
-        if "first" in tags:
+        if pd.notna(r.either_first) and r.either_first:
             line += " The proposed model test uses different levels. It still needs its first reading."
-        if pd.notna(r.pg_difference) and r.pg_difference:
+        if (pd.notna(r.pg_difference) and r.pg_difference) or (
+            pd.notna(r.either_first) and r.either_first
+        ):
             archive = "Earlier levels · " + line
         else:
             archive = ""
@@ -217,6 +285,51 @@ def status(r):
         )
     else:
         archive = ""
+    if pd.notna(r.either_first):
+        more.append("Revised top ten · " + explain_choices(r.response_picks) + ".")
+        if r.either_first:
+            tags.append("combined")
+            if r.response_first:
+                tags.append("new")
+            if r.tests_both:
+                tags.append("both")
+            if r.same_direction:
+                tags.append("stable")
+            if r.two_growth:
+                tags.append("growthboth")
+            if r.pg_shift:
+                tags.append("shift")
+            if r.tests_both:
+                title = "One test for both comparisons."
+            else:
+                title = (
+                    "Test for the revised lists."
+                    if r.response_first
+                    else "Test for the original lists."
+                )
+            detail = f"Missing gene readings in {TYPES[r.disease]} at {fmt(r.low)} and {fmt(r.high)} µM. "
+            if r.same_direction:
+                detail += (
+                    "The same methods chose this drug before and after the change."
+                )
+            elif r.tests_both:
+                detail += "The methods disagree in both versions. Which ones picked this drug changed."
+            else:
+                detail += "This pair could change the difference between methods in one version."
+            if r.two_growth and r.disease == "osteo":
+                detail = "Both regression models chose it in both versions. Neither ParticleGAN run did. Two nearby growth readings fit our blood estimate. We still need both gene tests."
+                warning = "Research comparison only. The drug label warns of a possible fracture risk with long-term or high-dose use."
+            elif r.two_growth and r.disease == "copd":
+                detail += " The two growth readings fit the older estimate, but a comparable blood peak is still missing."
+            if r.disease == "alz" and r.key == "CHEMBL109":
+                warning = "Model check only. A trial of divalproex in Alzheimer’s found no slowing of decline and reported harm."
+            if r.disease == "alz" and r.key == "CHEMBL108":
+                detail += " Both revised ParticleGAN runs dropped it from the top ten."
+            if r.warning:
+                tags.append("flagged")
+            more.insert(
+                0, "Original top ten · " + explain_choices(r.original_picks) + "."
+            )
     if pd.notna(r.follow_up):
         tags.append("updated")
         title = r.follow_up
@@ -269,6 +382,32 @@ def detail(n, phrase, body):
 
 def display(check):
     g = load(HERE / "gaps.csv")
+    sides, tests, matched = response_panel()
+    g = g.merge(
+        sides[
+            [
+                "disease",
+                "key",
+                "name",
+                "low",
+                "high",
+                "original_first",
+                "response_first",
+                "original_picks",
+                "response_picks",
+                "tests_both",
+                "either_first",
+                "pg_shift",
+                "same_direction",
+                "two_growth",
+            ]
+        ],
+        on=["disease", "key", "name", "low", "high"],
+        how="left",
+        validate="1:1",
+    )
+    if g.either_first.notna().sum() != 138:
+        raise ValueError("Drug or level mismatch")
     updates = load(HERE / "updates.csv")
     peaks = load(HERE / "peak_checks.csv")
     levels = load(HERE / "lab_levels.csv")
@@ -349,6 +488,10 @@ def display(check):
     records = [status(r) for r in g.itertuples()]
     records.sort(
         key=lambda v: (
+            "both" not in v["tags"],
+            "flagged" in v["tags"],
+            "growthboth" not in v["tags"],
+            "stable" not in v["tags"],
             "four" not in v["tags"],
             "first" not in v["tags"],
             "plan" not in v["tags"],
@@ -371,20 +514,38 @@ def display(check):
         archive=137,
         skip=136,
         strict=75,
+        both=19,
+        stable=5,
+        combined=50,
+        new=40,
+        shift=27,
+        growthboth=2,
+        flagged=4,
     ):
         raise ValueError(str(tags))
     page = (HERE / "report.html").read_text()
     cells = ""
     for d in [*DISEASES, None]:
-        z = g if d is None else g[g.disease.eq(d)]
-        n = z.pg_difference.eq(True)
+        z = tests if d is None else tests[tests.disease.eq(d)]
         budget = [
-            z.references.notna().sum(),
-            n.sum(),
-            (n & z.direct_open.eq(True)).sum(),
+            int(z.original_first.sum()),
+            int(z.response_first.sum()),
+            int(z.tests_both.sum()),
+            len(z),
         ]
+        if (
+            budget
+            != {
+                "copd": [7, 8, 4, 11],
+                "osteo": [7, 4, 4, 7],
+                "alz": [15, 28, 11, 32],
+                None: [29, 40, 19, 50],
+            }[d]
+            or not z.new.eq(4).all()
+        ):
+            raise ValueError("Revisit original and revised test counts")
         cells += (
-            ("<tfoot>" if d is None else "")
+            ("</tbody><tfoot>" if d is None else "")
             + '<tr><th scope="row">'
             + ("Total" if d is None else LABELS[d])
             + "</th>"
@@ -392,17 +553,19 @@ def display(check):
             + "</tr>"
             + ("</tfoot>" if d is None else "")
         )
-    cells = cells.replace("<tfoot>", "</tbody><tfoot>")
     table = (
-        '<table aria-label="Steps to identify first tests by disease"><thead><tr><th scope="col">Disease</th><th scope="col">Can rank</th><th scope="col">Picks differ</th><th scope="col">Test first</th></tr></thead><tbody>'
+        '<table aria-label="Missing tests that can change the difference in repeat signals"><thead><tr><th scope="col">Disease</th><th scope="col">First list</th><th scope="col">New list</th><th scope="col">On both</th><th scope="col">Distinct</th></tr></thead><tbody>'
         + cells
         + "</table>"
     )
     summaries = bars(
         [
-            ("With data in other cell types", len(rankings), ""),
-            ("Where the methods disagree", len(choices), ""),
-            ("Still need a first reading", len(first), "last"),
+            (
+                "Testing the two lists separately",
+                int(tests.original_first.sum() + tests.response_first.sum()),
+                "",
+            ),
+            ("Counting shared tests once", len(tests), "last"),
         ]
     )
     history = bars(
@@ -454,6 +617,7 @@ def display(check):
         "BUDGET": table,
         "BARS": summaries,
         "REPLAY": history,
+        "SAME": matched,
         "SAVINGS": bars(
             [
                 ("Complete every record", 1950, ""),
@@ -509,6 +673,17 @@ def display(check):
     )
     for label, data in {
         "comparisons": g,
+        "shared-tests": tests[tests.tests_both],
+        "all-tests": tests,
+        "joined-ranks": sides,
+        "matched-order": load(HERE / "same_amounts.csv"),
+        "matched-pairs": load(HERE / "comparisons_at_same_levels.csv"),
+        "model-limits": load(HERE / "margins.csv"),
+        "needed-results": load(HERE / "constraints.csv"),
+        "list-ranges": load(HERE / "shortlist_bounds.csv"),
+        "response-scores": concatenate("response/evaluation"),
+        "response-intervals": concatenate("response/intervals"),
+        "response-shifts": concatenate("response/shifts"),
         "updates": updates,
         "reuse": reuse,
         "reuse-levels": reuse_levels,

@@ -8,7 +8,7 @@ In the original screen, **170 of 529 medicines** fell short and **359** lacked d
 
 ![COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.](docs/decision.svg)
 
-**Seven first readings could test whether ParticleGAN finds more repeat gene signals.** The methods disagreed on 12 medicines. Five pairs already have a miss. [See the seven tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=first&disease=copd)
+**We compared drugs at the same two amounts.** Two runs of ParticleGAN got 430 and 427 of 758 comparisons right. Simple regression got 434. [Four missing tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=both&disease=copd) could check both versions of our search.
 
 **Losartan is worth studying for serious flare-ups.** Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. [Compare the two trials](#trial-events)
 
@@ -1380,6 +1380,52 @@ First and remaining plates both exceed the gene cutoff at 10 µM after 24 hours 
 | ParticleGAN repeat | 0 / 10 | 0 |
 | Measured substitute | 0 / 10 | 0 |
 | Measured substitute repeat | 0 / 10 | 0 |
+
+### COPD · ranking by cell response at two levels
+
+The first plate and the remaining plates together must each clear the earlier direct gene threshold at both levels in A549 at 24 hours. Historical replay of ten choices among 108 medicines with two repeated levels inside the blood estimate. Whole drug families held out. Cell response replaces concentration as a predictor. No treatment inference. [Source](research/rounds/2026-12-17-cell-responses/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-17-cell-responses/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Centered Direct ridge | 0 / 10 | 0 |
+| Centered Full ridge | 0 / 10 | 0 |
+| Centered ParticleGAN 22 | 0 / 10 | 0 |
+| Centered ParticleGAN 251 | 0 / 10 | 0 |
+| Direct ridge | 0 / 10 | 0 |
+| Direct ridge 25% | 0 / 10 | 0 |
+| Direct ridge 50% | 0 / 10 | 0 |
+| Direct ridge 75% | 0 / 10 | 0 |
+| Direct swap 22 | 0 / 10 | 0 |
+| Direct swap 251 | 0 / 10 | 0 |
+| Example mean 22 | 0 / 10 | 0 |
+| Example mean 251 | 0 / 10 | 0 |
+| Full ridge | 0 / 10 | 0 |
+| Full ridge 25% | 0 / 10 | 0 |
+| Full ridge 50% | 0 / 10 | 0 |
+| Full ridge 75% | 0 / 10 | 0 |
+| Gaussian 22 | 0 / 10 | 0 |
+| Gaussian 251 | 0 / 10 | 0 |
+| Higher response | 0 / 10 | 0 |
+| Lower response | 0 / 10 | 0 |
+| Mean | 0 / 10 | 0 |
+| Median | 0 / 10 | 0 |
+| Old Direct ridge | 0 / 10 | 0 |
+| Old Full ridge | 0 / 10 | 0 |
+| Old Mean | 0 / 10 | 0 |
+| Old Median | 0 / 10 | 0 |
+| Old ParticleGAN 22 | 0 / 10 | 0 |
+| Old ParticleGAN 251 | 0 / 10 | 0 |
+| ParticleGAN 22 | 0 / 10 | 0 |
+| ParticleGAN 251 | 0 / 10 | 0 |
+| Starting examples 22 | 0 / 10 | 0 |
+| Starting examples 251 | 0 / 10 | 0 |
+| Step 300 22 | 0 / 10 | 0 |
+| Step 300 251 | 0 / 10 | 0 |
+| Step 750 22 | 0 / 10 | 0 |
+| Step 750 251 | 0 / 10 | 0 |
+| Uniform 22 | 0 / 10 | 0 |
+| Uniform 251 | 0 / 10 | 0 |
+| Weaker median | 0 / 10 | 0 |
 
 ### Can lung tissue scores identify airway growth?
 
