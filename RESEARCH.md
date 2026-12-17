@@ -8,6 +8,8 @@ In the original screen, **170 of 529 medicines** fell short and **359** lacked d
 
 ![COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.](docs/decision.svg)
 
+**Three more drugs fell short in a limited check.** We matched lab tests to blood levels in individual studies. Only melphalan still fit when we required larger groups, repeat tests and lower estimates. [See the study check](#study-peaks)
+
 **Two of the 170 misses need a second look.** We checked the chemicals that reached blood instead. Both fell short too. [Check the drug forms](#active-forms)
 
 **Vorinostat gave a signal in airway cells. It’s a weak lead for COPD.** The cells had an inherited defect. We don’t know if the drug helps airways damaged by smoking. Growth slowed in a separate cell test. [See the other lab tests](#other-screens) · [Check the extra growth readings](#growth-records)
