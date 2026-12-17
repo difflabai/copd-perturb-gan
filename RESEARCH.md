@@ -16,7 +16,7 @@ In the original screen, **170 of 529 medicines** fell short and **359** lacked d
 
 **Neither naloxone nor ketoconazole eased breathlessness in these short COPD tests.** People rated breathing as harder with naloxone. Ketoconazole made almost no difference. [See the trial results](#more-trials) · [What we found inside the tables](#recovered-trials)
 
-**A better prediction missed a repeat.** The full gene pattern lowered average error by 5%. In ten picks it caught one of two repeat signals. Ranking by the first reading caught both. [Which tests should we repeat?](#repeat-pattern) · [Could better blood data help?](#free-drug) · [Count the missing tests](#repeat-cost) · [Which ones need a repeat?](#repeat-value) · [Did the airway signal hold up?](#second-reading) · [What did the early test miss?](#later-check) · [Can we skip the lower test?](#lower-dose) · [Did protein data help?](#proteins) · [Did people reach the lab levels?](#exposure) · [Which levels still fit?](#blood-fit) · [What if the blood estimate changes?](#missing-tests)
+**No repeat in 159 drugs at levels within our blood estimates.** Bupropion and caffeine each stood out once. Both lack a second usable reading at that level. [Did drug-free samples do the same?](#solvent-repeats) · [Which tests should we repeat?](#repeat-pattern) · [Could better blood data help?](#free-drug) · [Count the missing tests](#repeat-cost) · [Which ones need a repeat?](#repeat-value) · [Did the airway signal hold up?](#second-reading) · [What did the early test miss?](#later-check) · [Can we skip the lower test?](#lower-dose) · [Did protein data help?](#proteins) · [Did people reach the lab levels?](#exposure) · [Which levels still fit?](#blood-fit) · [What if the blood estimate changes?](#missing-tests)
 
 1. **Gene activity.** Did the drug move gene activity away from the pattern we saw in damaged airways? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
@@ -49,7 +49,7 @@ We gave 33 methods the same 428 medicines. For each of their ten picks, we compa
 
 ![Among ten picks each, ParticleGAN found zero repeat signals and then one. A model using two other cell types found one. Both found crizotinib, which had a growth warning.](docs/methods.svg)
 
-[Which signals repeat?](#repeat-pattern) · [What blood data could settle](#free-drug) · [Compare the extra lab](#borrow-cells) · [Compare all three patterns](#three-patterns) · [Check all 33 methods](research/treatment/shared_tests/README.md) · [Earlier single-reading chart](research/treatment/shared_tests/original.svg)
+[Compare drug-free samples](#solvent-repeats) · [Which signals repeat?](#repeat-pattern) · [What blood data could settle](#free-drug) · [Compare the extra lab](#borrow-cells) · [Compare all three patterns](#three-patterns) · [Check all 33 methods](research/treatment/shared_tests/README.md) · [Earlier single-reading chart](research/treatment/shared_tests/original.svg)
 
 ## What did the models add?
 

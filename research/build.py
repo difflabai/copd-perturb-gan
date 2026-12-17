@@ -32,6 +32,7 @@ from treatment.active_forms import display as forms
 from treatment.repeat_value import display as again
 from treatment.cell_readouts import display as marker
 from treatment.tracked_times import display as clock
+from treatment.solvent_repeats import display as solvent_repeats
 from treatment.repeat_pattern import display as repeat_pattern
 from treatment.free_drug import display as free_drug
 from treatment.borrow_cells import display as borrow_cells
@@ -421,6 +422,8 @@ def build():
         ROOT / "docs/missing-tests.csv": (HERE / "treatment/what_changes/gaps.csv").read_text(),
         ROOT / "docs/test-options.csv": (HERE / "treatment/what_changes/options.csv").read_text(),
         ROOT / "docs/closest.csv": (HERE / "treatment/what_changes/closest.csv").read_text(),
+        ROOT / "docs/solvent-repeats.svg": solvent_repeats.svg(),
+        ROOT / "docs/solvent-repeats.csv": (HERE / "treatment/solvent_repeats/lookup.csv").read_text(),
         ROOT / "docs/repeat-pattern.svg": repeat_pattern.svg(),
         ROOT / "docs/repeat-pattern.csv": (HERE / "treatment/repeat_pattern/orders.csv").read_text(),
         ROOT / "docs/free-drug.svg": free_drug.svg(),

@@ -33,6 +33,8 @@
 
 **Did the airway signal hold up?** 10 of 52 medicines lowered both airway markers. All 10 also lost too much protein to count as a clear result. [Check the second reading](cell_readouts/README.md)
 
+**No repeat in 159 drugs at levels within our blood estimates.** Bupropion and caffeine each stood out once. Both lack a second usable reading at that level. [Did drug-free samples do the same?](solvent_repeats/README.md)
+
 **A better prediction missed a repeat.** The full gene pattern lowered average error by 5%. In ten picks it caught one of two repeat signals. Ranking by the first reading caught both. [Which tests should we repeat?](repeat_pattern/README.md) [Earlier comparison](repeat_value/README.md)
 
 **Five of eight two-lab plans still fit the blood evidence.** Riluzole is one of the five. It still needs both gene readings. For fenofibrate, the blood study could only detect what the body turns it into. [Which tests still fit?](active_parent/README.md)
