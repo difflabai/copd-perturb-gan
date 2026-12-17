@@ -42,6 +42,7 @@ from treatment.follow_up_groups import display as follow_up_groups
 from treatment.matched_cells import display as matched_cells
 from treatment.tissue_check import display as tissue_check
 from treatment.drug_readouts import display as drug_readouts
+from treatment.wider_tests import display as wider_tests
 from treatment.shared_placebo import display as shared_placebo
 from treatment.trial_events import display as trial_events
 from treatment.split_studies import display as split_studies
@@ -436,6 +437,8 @@ def build():
         ROOT / "docs/missing-tests.csv": (HERE / "treatment/what_changes/gaps.csv").read_text(),
         ROOT / "docs/test-options.csv": (HERE / "treatment/what_changes/options.csv").read_text(),
         ROOT / "docs/closest.csv": (HERE / "treatment/what_changes/closest.csv").read_text(),
+        ROOT / "docs/wider-tests.svg": wider_tests.svg(),
+        ROOT / "docs/wider-tests.csv": (HERE / "treatment/wider_tests/results.csv").read_text(),
         ROOT / "docs/drug-readouts.svg": drug_readouts.svg(),
         ROOT / "docs/drug-readouts.csv": (HERE / "treatment/drug_readouts/results.csv").read_text(),
         ROOT / "docs/tissue-check.svg": tissue_check.svg(),

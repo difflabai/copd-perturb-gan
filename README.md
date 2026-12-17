@@ -10,7 +10,7 @@
 
 **Matching smoking history helped us spot a drug response.** In a separate trial, our revised gene score picked up a change after adding budesonide. The original score pointed the other way. [What changed in 36 people](research/treatment/tissue_check/README.md)
 
-**Combining the models found two growth signals in five picks.** Both were in one chemical family. At closer drug levels, simple chemistry found two as well. [Compare five picks](research/treatment/drug_readouts/README.md)
+**Two drugs led to larger airway cell clusters.** Both came from the lab screen. Our models missed the growth signals. We still need evidence of better airway function. [What the models missed](research/treatment/wider_tests/README.md)
 
 **What did the models add?** Matching drug levels across cell types improved both ParticleGAN rankings. A simple model did as well. None of the 221 drugs cleared the gene test. [See the hidden results](research/treatment/matched_cells/README.md)
 
@@ -22,6 +22,8 @@
 
 <details>
 <summary>Lab results, clinical studies and earlier model comparisons</summary>
+
+Earlier five-pick comparison · [Compare five picks](research/treatment/drug_readouts/README.md)
 
 **Losartan is worth another look for serious flare-ups.** Two trials reported fewer people with one on losartan. The larger trial leaves room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. [Check the two flare-up counts](research/treatment/trial_events/README.md)
 
