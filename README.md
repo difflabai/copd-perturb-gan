@@ -6,6 +6,8 @@
 
 ![COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.](docs/decision.svg)
 
+**Entinostat stood out at high drug levels.** None of ten lung cell readings at levels that fit our blood estimate met the stricter gene target. [Did the extra lab help?](research/treatment/borrow_cells/README.md)
+
 **Images filled a gap for 10 medicines.** We could compare cell counts with gene changes at two levels. None of the 34 first gene readings reached our target. [What did the images add?](research/treatment/image_counts/README.md)
 
 **Did simvastatin prevent flare-ups?** A smaller trial found fewer. A trial four times as large found almost no difference. In the larger trial, 96 people on the drug and 97 on placebo had a serious flare-up. [Compare both trials](research/treatment/matched_trials/README.md)

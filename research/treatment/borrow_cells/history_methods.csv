@@ -1,0 +1,115 @@
+pool,method,n,families,signals,hits,misses,hit_families,two_levels,lower_unknown,growth_unknown,growth_warning,average_precision,spearman,names
+all,Fingerprint,231,221,16,1,15,1,0,4,3,5,0.11096445948856369,0.1600177184135205,flumatinib
+all,Three neighbors,231,221,16,2,14,2,1,6,6,4,0.10506009803859687,0.11939779770775624,entinostat|pazufloxacin
+all,ChemBERTa,231,221,16,1,15,1,0,3,5,5,0.08609209871214682,0.019400689265756735,flumatinib
+all,Assay networks,231,221,16,1,15,1,0,6,9,0,0.097488629592154569,-0.014103662454487043,cerivastatin
+all,CellGemma drug,231,221,16,1,15,1,0,4,8,1,0.062969194027158157,-0.032606748573765061,cerivastatin
+all,CellGemma measured,231,221,16,0,16,0,0,3,8,1,0.074316451029280445,0.097557390136100777,
+all,CellGemma generated,231,221,16,1,15,1,0,4,8,1,0.075422888108434949,0.090691991666504421,cerivastatin
+all,Linked measured,231,221,16,0,16,0,0,5,8,2,0.083386065762275294,0.1008518468038708,
+all,Linked generated,231,221,16,0,16,0,0,5,8,2,0.084292297524961424,0.10274635409567943,
+all,Other cells,231,221,16,3,13,3,1,2,5,4,0.23440441212281454,0.18090203263126545,cerivastatin|entinostat|perhexiline
+all,Joint transfer,231,221,16,2,14,2,1,6,6,4,0.14292674501446095,0.13607983468456644,entinostat|cerivastatin
+all,Full measured,231,221,16,2,14,2,1,6,4,6,0.12562416373510971,0.16306684320177575,cerivastatin|entinostat
+all,Full generated,231,221,16,2,14,2,1,6,4,6,0.13253115316342484,0.16824899238692342,cerivastatin|entinostat
+all,THP-1 measured,231,221,16,0,16,0,0,7,7,3,0.089127718069467066,0.13306329732502792,
+all,THP-1 reconstruction,231,221,16,0,16,0,0,8,8,2,0.090240146499807286,0.13208656697159055,
+all,THP-1 transfer,231,221,16,1,15,1,1,6,4,3,0.12294290237527883,-0.011013273441978149,entinostat
+all,Without THP-1,231,221,16,3,13,3,1,4,6,3,0.17041200081411415,0.19122354407211978,entinostat|cerivastatin|perhexiline
+all,With THP-1,231,221,16,3,13,3,1,3,5,4,0.16962209837178827,0.20418719211822661,entinostat|cerivastatin|perhexiline
+all,Availability only,231,221,16,3,13,3,1,4,6,4,0.18947329248454803,0.20290698806440938,entinostat|perhexiline|cerivastatin
+all,Scrambled THP-1,231,221,16,3,13,3,1,3,6,3,0.16936291044753959,0.19158667419536984,entinostat|cerivastatin|perhexiline
+all,Example mean • with • 22,231,221,16,3,13,3,1,5,5,4,0.21752749524214682,0.17046282053778306,cerivastatin|entinostat|perhexiline
+all,Gaussian search • with • 22,231,221,16,1,15,1,0,4,3,6,0.10901319837818772,0.21342705270741255,cerivastatin
+all,Random search • with • 22,231,221,16,1,15,1,0,3,8,2,0.13223342081788342,0.099092661461477063,perhexiline
+all,ParticleGAN 300 • with • 22,231,221,16,3,13,3,1,5,5,4,0.21932393982476034,0.17178878093420821,cerivastatin|entinostat|perhexiline
+all,ParticleGAN 750 • with • 22,231,221,16,3,13,3,1,5,5,4,0.21730599382134153,0.16092505695204345,cerivastatin|entinostat|perhexiline
+all,ParticleGAN • with • 22,231,221,16,3,13,3,1,5,5,4,0.21703237176543289,0.16202418271383789,cerivastatin|entinostat|perhexiline
+all,Unchanged • with • 22,231,221,16,3,13,3,1,5,5,4,0.15773739764956546,0.2199030354952394,cerivastatin|entinostat|perhexiline
+all,Centered • with • 22,231,221,16,3,13,3,1,5,5,4,0.15742965389944624,0.2193821920208727,cerivastatin|entinostat|perhexiline
+all,Measured swap • with • 22,231,221,16,3,13,3,1,5,5,4,0.216829728760153,0.16253529079616036,cerivastatin|entinostat|perhexiline
+all,Example mean • with • 251,231,221,16,3,13,3,1,5,5,4,0.22125065669790736,0.18470861971611599,cerivastatin|entinostat|perhexiline
+all,Gaussian search • with • 251,231,221,16,3,13,3,1,4,6,4,0.18729355983418605,0.12372904456862478,cerivastatin|entinostat|perhexiline
+all,Random search • with • 251,231,221,16,2,14,2,1,2,5,5,0.14987140208864147,0.15124710372086686,entinostat|cerivastatin
+all,ParticleGAN 300 • with • 251,231,221,16,2,14,2,1,6,5,4,0.20828507682394246,0.20805506337740221,entinostat|cerivastatin
+all,ParticleGAN 750 • with • 251,231,221,16,3,13,3,1,4,6,3,0.21805130802325301,0.18894935649058589,cerivastatin|entinostat|perhexiline
+all,ParticleGAN • with • 251,231,221,16,3,13,3,1,4,6,3,0.21770075900549776,0.19140949006016475,cerivastatin|entinostat|perhexiline
+all,Unchanged • with • 251,231,221,16,2,14,2,1,5,4,5,0.21660604158280283,0.17712669639206371,entinostat|cerivastatin
+all,Centered • with • 251,231,221,16,2,14,2,1,5,4,5,0.21663134112943497,0.17676648688642696,entinostat|cerivastatin
+all,Measured swap • with • 251,231,221,16,3,13,3,1,4,6,3,0.21783515771833126,0.19138417804084973,cerivastatin|entinostat|perhexiline
+all,Example mean • without • 22,231,221,16,3,13,3,1,5,5,4,0.17503984280943283,0.17056796277186081,cerivastatin|entinostat|perhexiline
+all,Gaussian search • without • 22,231,221,16,2,14,2,0,4,5,4,0.11828675344003903,0.17573356179053332,cerivastatin|perhexiline
+all,Random search • without • 22,231,221,16,3,13,3,1,2,6,4,0.16042935784434365,0.13197200101248077,cerivastatin|entinostat|perhexiline
+all,ParticleGAN 300 • without • 22,231,221,16,2,14,2,0,3,5,4,0.14748661879818339,0.09814151365875505,cerivastatin|perhexiline
+all,ParticleGAN 750 • without • 22,231,221,16,3,13,3,1,5,6,4,0.1650811667345454,0.084082634007671506,cerivastatin|perhexiline|entinostat
+all,ParticleGAN • without • 22,231,221,16,3,13,3,1,4,5,4,0.16954276936040269,0.12711988161763274,cerivastatin|entinostat|perhexiline
+all,Unchanged • without • 22,231,221,16,3,13,3,1,5,5,4,0.22605730565466492,0.21362078700909287,entinostat|cerivastatin|perhexiline
+all,Centered • without • 22,231,221,16,3,13,3,1,5,5,4,0.2260217052901172,0.21412118616016665,entinostat|cerivastatin|perhexiline
+all,Measured swap • without • 22,231,221,16,3,13,3,1,4,5,4,0.16928789802980365,0.12580852430927394,cerivastatin|entinostat|perhexiline
+all,Example mean • without • 251,231,221,16,3,13,3,1,5,5,4,0.22069898735520954,0.18928328043770323,cerivastatin|entinostat|perhexiline
+all,Gaussian search • without • 251,231,221,16,2,14,2,1,4,3,6,0.17507551866522714,0.17613758056036918,cerivastatin|entinostat
+all,Random search • without • 251,231,221,16,2,14,2,0,4,6,4,0.1345069021579165,0.091569150489690235,cerivastatin|perhexiline
+all,ParticleGAN 300 • without • 251,231,221,16,2,14,2,1,5,4,5,0.165758268815103,0.18988200704842387,cerivastatin|entinostat
+all,ParticleGAN 750 • without • 251,231,221,16,3,13,3,1,5,5,4,0.20628141773229611,0.18690881831811368,cerivastatin|entinostat|perhexiline
+all,ParticleGAN • without • 251,231,221,16,3,13,3,1,5,5,4,0.2057703377131212,0.18623415564944801,cerivastatin|entinostat|perhexiline
+all,Unchanged • without • 251,231,221,16,2,14,2,1,6,5,4,0.21198659278215765,0.19204034346463134,entinostat|cerivastatin
+all,Centered • without • 251,231,221,16,2,14,2,1,6,5,4,0.21222465689868591,0.19251250997877684,entinostat|cerivastatin
+all,Measured swap • without • 251,231,221,16,3,13,3,1,5,5,4,0.2058253943392909,0.18617184914036489,cerivastatin|entinostat|perhexiline
+profiles,Fingerprint,170,163,11,2,9,2,0,4,5,4,0.10174742512388288,0.16271151250908339,pazufloxacin|rociletinib
+profiles,Three neighbors,170,163,11,2,9,2,1,7,7,3,0.12640228177128512,0.16675643162902037,entinostat|pazufloxacin
+profiles,ChemBERTa,170,163,11,0,11,0,0,4,7,3,0.071332773621587381,0.039663900440275769,
+profiles,Assay networks,170,163,11,2,9,2,1,4,7,3,0.10638762931042195,-0.011891720250853379,cerivastatin|entinostat
+profiles,CellGemma drug,170,163,11,1,10,1,0,4,8,1,0.061061941318479925,-0.051358992678354441,cerivastatin
+profiles,CellGemma measured,170,163,11,1,10,1,0,3,8,1,0.071467859540649603,0.10430932883897878,rociletinib
+profiles,CellGemma generated,170,163,11,1,10,1,0,5,9,0,0.077847848725281513,0.096869217945664735,cerivastatin
+profiles,Linked measured,170,163,11,0,11,0,0,4,8,1,0.075337120031176888,0.1102399228143453,
+profiles,Linked generated,170,163,11,0,11,0,0,4,9,1,0.079154196506393978,0.11293409297696033,
+profiles,Other cells,170,163,11,2,9,2,1,5,7,2,0.26695920389505523,0.13065354933213416,cerivastatin|entinostat
+profiles,Joint transfer,170,163,11,2,9,2,1,7,7,3,0.22103926903567875,0.15659640555977516,entinostat|cerivastatin
+profiles,Full measured,170,163,11,2,9,2,1,7,7,2,0.14211989348844239,0.17299967635761873,cerivastatin|entinostat
+profiles,Full generated,170,163,11,2,9,2,1,7,7,2,0.15500720418386879,0.17878371529240786,cerivastatin|entinostat
+profiles,THP-1 measured,170,163,11,1,10,1,1,4,6,4,0.15145612223388122,0.15417468139544827,entinostat
+profiles,THP-1 reconstruction,170,163,11,1,10,1,1,4,7,3,0.15618665222245784,0.15386203064221643,entinostat
+profiles,THP-1 transfer,170,163,11,1,10,1,1,6,4,3,0.13978225567164612,-0.020765627957816574,entinostat
+profiles,Without THP-1,170,163,11,2,9,2,1,6,7,2,0.2201926582631929,0.1869443884685609,entinostat|cerivastatin
+profiles,With THP-1,170,163,11,2,9,2,1,5,6,3,0.21930060163980239,0.19781144472737713,entinostat|cerivastatin
+profiles,Availability only,170,163,11,2,9,2,1,6,7,2,0.22083810699982687,0.18817545080941131,entinostat|cerivastatin
+profiles,Scrambled THP-1,170,163,11,2,9,2,1,5,6,3,0.21713319679456064,0.17935772253466944,entinostat|cerivastatin
+profiles,Example mean • with • 22,170,163,11,2,9,2,1,5,6,3,0.25060007655019056,0.15972667484932312,cerivastatin|entinostat
+profiles,Gaussian search • with • 22,170,163,11,2,9,2,1,4,5,4,0.13123742354713483,0.21737898522847321,cerivastatin|entinostat
+profiles,Random search • with • 22,170,163,11,1,10,1,1,5,8,2,0.13785418481871081,0.053396107742380676,entinostat
+profiles,ParticleGAN 300 • with • 22,170,163,11,2,9,2,1,6,6,3,0.25305960899228369,0.16541789559174649,cerivastatin|entinostat
+profiles,ParticleGAN 750 • with • 22,170,163,11,2,9,2,1,5,7,2,0.24945199194047121,0.14776045578617622,cerivastatin|entinostat
+profiles,ParticleGAN • with • 22,170,163,11,2,9,2,1,6,7,2,0.24920249236153477,0.14451914680540545,cerivastatin|entinostat
+profiles,Unchanged • with • 22,170,163,11,2,9,2,1,7,7,2,0.21789946736569366,0.21457245620141552,cerivastatin|entinostat
+profiles,Centered • with • 22,170,163,11,2,9,2,1,7,7,2,0.21789946736569366,0.21366381494983544,cerivastatin|entinostat
+profiles,Measured swap • with • 22,170,163,11,2,9,2,1,5,7,2,0.24906419419621378,0.14473653678226198,cerivastatin|entinostat
+profiles,Example mean • with • 251,170,163,11,2,9,2,1,5,6,3,0.24772916484071059,0.17923070816616898,cerivastatin|entinostat
+profiles,Gaussian search • with • 251,170,163,11,2,9,2,1,6,8,2,0.20989423955282607,0.087602054213152092,cerivastatin|entinostat
+profiles,Random search • with • 251,170,163,11,3,8,3,1,4,7,3,0.18130804779511675,0.13465843515855425,entinostat|cerivastatin|didanosine
+profiles,ParticleGAN 300 • with • 251,170,163,11,3,8,3,1,6,7,2,0.2627426001781879,0.21600869559907426,entinostat|cerivastatin|rociletinib
+profiles,ParticleGAN 750 • with • 251,170,163,11,2,9,2,1,5,7,2,0.25442064775422712,0.15891085179010878,cerivastatin|entinostat
+profiles,ParticleGAN • with • 251,170,163,11,2,9,2,1,5,7,2,0.25399062300827302,0.16400119686616474,cerivastatin|entinostat
+profiles,Unchanged • with • 251,170,163,11,2,9,2,1,5,7,2,0.266268964541789,0.17178326952082609,entinostat|cerivastatin
+profiles,Centered • with • 251,170,163,11,2,9,2,1,5,7,2,0.266268964541789,0.17128009721484361,entinostat|cerivastatin
+profiles,Measured swap • with • 251,170,163,11,2,9,2,1,5,7,2,0.2538372883021584,0.16324643840719097,cerivastatin|entinostat
+profiles,Example mean • without • 22,170,163,11,2,9,2,1,5,6,3,0.19473794328849633,0.15893772021421462,cerivastatin|entinostat
+profiles,Gaussian search • without • 22,170,163,11,2,9,2,1,4,5,4,0.11674689799233078,0.17123613070267038,cerivastatin|entinostat
+profiles,Random search • without • 22,170,163,11,2,9,2,1,4,7,3,0.21927875107766975,0.10390385989338123,cerivastatin|entinostat
+profiles,ParticleGAN 300 • without • 22,170,163,11,1,10,1,0,3,7,2,0.15718157396418656,0.039893503337180405,cerivastatin
+profiles,ParticleGAN 750 • without • 22,170,163,11,2,9,2,1,5,7,2,0.18552442223972321,0.077069631963654364,cerivastatin|entinostat
+profiles,ParticleGAN • without • 22,170,163,11,2,9,2,1,4,6,3,0.18876924054389929,0.12370100329138196,cerivastatin|entinostat
+profiles,Unchanged • without • 22,170,163,11,2,9,2,1,6,6,3,0.25497035482443808,0.20635316100903148,entinostat|cerivastatin
+profiles,Centered • without • 22,170,163,11,2,9,2,1,6,6,3,0.25491177937926468,0.20705906778781275,entinostat|cerivastatin
+profiles,Measured swap • without • 22,170,163,11,2,9,2,1,4,6,3,0.18835151750571014,0.1212901728738833,cerivastatin|entinostat
+profiles,Example mean • without • 251,170,163,11,2,9,2,1,5,6,3,0.24915829001178863,0.17647303081930377,cerivastatin|entinostat
+profiles,Gaussian search • without • 251,170,163,11,2,9,2,1,5,6,3,0.20112322335220653,0.16295577091004573,cerivastatin|entinostat
+profiles,Random search • without • 251,170,163,11,1,10,1,0,7,9,1,0.17675228705849969,0.064905563595727925,cerivastatin
+profiles,ParticleGAN 300 • without • 251,170,163,11,2,9,2,1,4,5,4,0.19442764412911326,0.19037866158609193,cerivastatin|entinostat
+profiles,ParticleGAN 750 • without • 251,170,163,11,2,9,2,1,5,6,3,0.2505781047115439,0.17486825312498092,cerivastatin|entinostat
+profiles,ParticleGAN • without • 251,170,163,11,2,9,2,1,5,6,3,0.24983864104188436,0.17443591575527753,cerivastatin|entinostat
+profiles,Unchanged • without • 251,170,163,11,2,9,2,1,5,6,3,0.25605123513357991,0.19783831315148295,entinostat|cerivastatin
+profiles,Centered • without • 251,170,163,11,2,9,2,1,5,6,3,0.25609783924716967,0.19897167213194838,entinostat|cerivastatin
+profiles,Measured swap • without • 251,170,163,11,2,9,2,1,5,6,3,0.249870510213245,0.17525173881449185,cerivastatin|entinostat
+profiles,THP-1 direct,170,163,11,1,10,1,1,4,6,4,0.15145612223388122,0.15417468139544827,entinostat
+profiles,THP-1 generated,170,163,11,1,10,1,1,4,7,3,0.15618665222245784,0.15386203064221643,entinostat
