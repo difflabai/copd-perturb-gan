@@ -6,6 +6,8 @@
 
 ![COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.](../../docs/decision.svg)
 
+**Did simvastatin prevent flare-ups?** A smaller trial found fewer. A trial four times as large found almost no difference. In the larger trial, 96 people on the drug and 97 on placebo had a serious flare-up. [Compare both trials](matched_trials/README.md)
+
 **Three more drugs fell short in a limited check.** We matched lab tests to blood levels in individual studies. Only melphalan still fit when we required larger groups, repeat tests and lower estimates. [See the study check](reported_peaks/README.md)
 
 **Two of the 170 misses need a second look.** We checked the chemicals that reached blood instead. Both fell short too. [Check the drug forms](active_forms/README.md)
