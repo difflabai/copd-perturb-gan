@@ -6,7 +6,7 @@
 
 ![COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.](docs/decision.svg)
 
-**Seven first readings could test whether ParticleGAN finds more repeat gene signals.** The methods disagreed on 12 medicines. Five pairs already have a miss. [See the seven tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=first&disease=copd)
+**We compared drugs at the same two amounts.** Two runs of ParticleGAN got 430 and 427 of 758 comparisons right. Simple regression got 434. [Four missing tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=both&disease=copd) could check both versions of our search.
 
 **Losartan is worth studying for serious flare-ups.** Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. [Compare the two trials](research/treatment/trial_events/README.md)
 

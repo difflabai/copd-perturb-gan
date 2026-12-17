@@ -2,7 +2,7 @@
 
 We fixed the [design](https://github.com/difflabai/copd-perturb-gan/commit/1ff29e81c406809489d1e8470578a2541841ffe9) and [rankings](https://github.com/difflabai/copd-perturb-gan/commit/11e8106d5f6618fe60f0a5eba22ac438225a3fe6) before auditing the incomplete pairs. We specified the [order and other-study checks](https://github.com/difflabai/copd-perturb-gan/commit/e40d12b81fd8adf6216ad580c034f14c6121d11e) after the fixed-order replay. All analyses reuse published measurements and earlier results. No new patient or donor data were collected.
 
-Use the Python 3.11 analysis environment with NumPy 1.26.4 and pandas 1.5.3. Set LUNG to this checkout. Use the versions of [COPD](https://github.com/difflabai/copd-perturb-gan/tree/d5caea571bd8e64ea7fa8321e7cc7403ba2462f5/research/treatment), [osteoporosis](https://github.com/difflabai/osteoporosis-perturb-gan/tree/f475e8cd5598fa8807d22df78474b14e924cec10/research/treatment) and [Alzheimer’s](https://github.com/difflabai/alz-perturb-gan/tree/c727871be190da749b9c355735b2acadae188bf6/research/treatment) recorded in [common.py](common.py) for the inputs. Use one Python process per project to isolate the project-specific modules. Run the scripts from the report checkout even if LUNG names a separate pinned input checkout. The [blood follow-up](EXPOSURE.md) also hashes its cross-project inputs in [exposure_inputs.json](exposure_inputs.json). Source hashes are saved in [inputs.json](inputs.json), plus frozen.json and sources.json in each project folder.
+Use the Python 3.11 analysis environment with NumPy 1.26.4 and pandas 1.5.3. Set LUNG, BONE and NEURON to checkouts of the current three reports that include the 2026-12-17-cell-responses round in COPD and osteoporosis. The original inputs match the versions of [COPD](https://github.com/difflabai/copd-perturb-gan/tree/d5caea571bd8e64ea7fa8321e7cc7403ba2462f5/research/treatment), [osteoporosis](https://github.com/difflabai/osteoporosis-perturb-gan/tree/f475e8cd5598fa8807d22df78474b14e924cec10/research/treatment) and [Alzheimer’s](https://github.com/difflabai/alz-perturb-gan/tree/c727871be190da749b9c355735b2acadae188bf6/research/treatment) recorded in [common.py](common.py). Use one Python process per project to isolate the project-specific modules. Older input-only checkouts do not contain the subsequent round files. The [blood follow-up](EXPOSURE.md) also hashes its cross-project inputs in [exposure_inputs.json](exposure_inputs.json). Source hashes are saved in [inputs.json](inputs.json), plus frozen.json and sources.json in each project folder.
 
 ```sh
 set -e
@@ -16,15 +16,25 @@ do
   python -B audit.py "$d" --check
   python -B order.py "$d" --check
   python -B reuse.py "$d" --check
+  python -B response.py "$d" --replay --check
+  python -B response_check.py "$d" --check
 done
 python -B reuse.py all --check
 python -B combine.py --check
 python -B exposure.py --check
+python -B margins.py --check
+python -B same_amounts.py --check
 python -B display.py --check
-python -B -m unittest test_plan
+python -B -m unittest test_plan test_responses
 ```
 
 For the full plate replay, follow [individual wells](../individual_wells/REPLAY.md) to build the separate target-line cache. Export LINCS as there. Add `--cache "$CACHE"` to the order and per-disease reuse commands to recompute the remaining plate vectors directly from instances.npz. The individual sample order and the 978-gene matrix are checked against the earlier data. The source audit uses the plate and well summaries and verifies hashes in first_options.csv through SHA256SUMS. To rebuild the source cell inputs and ParticleGAN proposals, use [paired levels](../paired_levels/REPLAY.md) and its own separate cache in each checkout.
+
+## Reproduce the response comparison
+
+Use the environment and released ParticleGAN wheel from [paired levels](../paired_levels/REPLAY.md). To repeat the six training runs from scratch, omit `--replay` on the three response.py commands and keep `--check`. Replay uses the saved proposals. Both routes recheck source hashes, inputs, weights, shortlist scores and the 13 frozen files in each project's response/lock.json. The [plan](RESPONSE_PLAN.md) predates the [lists](https://github.com/difflabai/copd-perturb-gan/commit/bd63b45dcccd709aebdf489a75150f33292d511a). Existing outcomes were known before this historical replay. The [secondary head-to-head check](same_amounts.py) was added after the results.
+
+The inputs for each project are under research/treatment. The frozen score files and [analysis](RESPONSES.md) for all three live here in the COPD project. response.py also verifies picks, protocol and metadata in the COPD and osteoporosis round folders. response_check.py verifies their outcomes and uses all three previous paired_levels/outcomes.csv files. Alzheimer’s had seven eligible outcomes so its score files stay here without a ten-place round. The margins comparison on 138 pending pairs never uses a missing response as a measured outcome.
 
 ## Read the files
 

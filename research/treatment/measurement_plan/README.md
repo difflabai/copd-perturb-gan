@@ -1,12 +1,20 @@
 # Which missing tests matter most?
 
-**29 first readings would start a fair comparison of ParticleGAN against three simpler rules.** Seven are for COPD, seven for osteoporosis and 15 for Alzheimer’s. This would test how well the methods find repeated gene signals. **No new treatment emerged.** The original 710 incomplete drug and disease comparisons all remain open.
+**19 tests would help us judge two versions of the drug search.** The original lists need 29 results and the corrected lists need 40. We only need 50 distinct drug and disease tests to learn all six differences in hit counts per disease in each version, if we keep earlier misses. No new medicine passed both lab checks. The original 710 incomplete comparisons remain open.
 
-[Find a medicine](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=all) · [The 29 first tests](../../../docs/comparisons/first-tests.csv) · [Why we chose them](PLAN.md) · [Reproduce the analysis](REPLAY.md)
+[19 shared tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=both) · [All 50](../../../docs/comparisons/all-tests.csv) · [Find a medicine](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=all) · [Reproduce the analysis](REPLAY.md)
 
-## Can we compare the models without filling every gap?
+## What can we learn before collecting more data?
 
-Yes, for the difference in the **number of repeated signals** among ten picks. When two methods choose the same medicine, its result counts for both. The first ParticleGAN run and the simple median picked the same ten for COPD. They will tie on this question whatever happens in the lab.
+We fixed a problem that pushed 43 medicines to the bottom of the Alzheimer’s rankings. We then asked which of two drugs had the stronger gene response when the lab used identical amounts. Across 659 comparisons in the osteoporosis study, the two revised ParticleGAN runs got 420 and 430 right. Direct regression got 417. We saw no clear advantage in any disease. [Correction and results](RESPONSES.md) · [Every matched pair](comparisons_at_same_levels.csv)
+
+We checked whether each ParticleGAN run could find at least two more repeated signals than each of three simpler methods. With earlier misses kept, neither version in the bone study nor the original lung search could win by that much. All three revised searches also miss our growth warning requirement on the unresolved drugs. **No switch is justified.** [What the missing data can still change](margins.csv)
+
+## How did we choose the original 29 tests?
+
+[Original 29](../../../docs/comparisons/first-tests.csv) · [Original plan](PLAN.md)
+
+Can we compare the models without filling every gap? Yes, for the difference in the **number of repeated signals** among ten picks. When two methods choose the same medicine, its result counts for both. The first ParticleGAN run and the simple median picked the same ten for COPD. They will tie on this question whatever happens in the lab.
 
 | Comparisons in each disease | COPD | Osteoporosis | Alzheimer’s | Total |
 |---|---:|---:|---:|---:|

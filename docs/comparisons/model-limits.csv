@@ -1,0 +1,19 @@
+disease,version,state,pool,families,different,open,min_margin,max_margin,combinations,gain_of_two,must_pass,must_miss,max_pg_warnings,min_reference_warnings,warning_rule,family_pool,clears_known_requirements
+copd,original,fixed,59,57,12,7,-2,0,128,0,,,1,0,False,True,False
+copd,original,repeats,59,57,12,10,-4,0,1024,0,,,1,0,False,True,False
+copd,original,fresh,59,57,12,12,-6,0,4096,0,,,1,0,False,True,False
+copd,response,fixed,59,57,11,8,-4,2,256,1,bupropion | disulfiram | moclobemide | pentobarbital,clotrimazole | nevirapine | tofacitinib | tolcapone,1,0,False,True,False
+copd,response,repeats,59,57,11,10,-5,2,1024,5,bupropion | disulfiram | pentobarbital,clotrimazole | entecavir anhydrous | nevirapine,1,0,False,True,False
+copd,response,fresh,59,57,11,11,-5,2,2048,5,bupropion | disulfiram | pentobarbital,clotrimazole | entecavir anhydrous | escitalopram | nevirapine,1,0,False,True,False
+alz,original,fixed,61,60,15,15,-5,2,32768,182,carbamazepine | valproic acid,cimetidine | erythromycin | methocarbamol,0,0,True,True,True
+alz,original,repeats,61,60,15,15,-5,2,32768,182,carbamazepine | valproic acid,cimetidine | erythromycin | methocarbamol,0,0,True,True,True
+alz,original,fresh,61,60,15,15,-5,2,32768,182,carbamazepine | valproic acid,cimetidine | erythromycin | methocarbamol,0,0,True,True,True
+alz,response,fixed,61,60,28,28,-9,4,268435456,4124937,,,2,0,False,True,False
+alz,response,repeats,61,60,28,28,-9,4,268435456,4124937,,,2,0,False,True,False
+alz,response,fresh,61,60,28,28,-9,4,268435456,4124937,,,2,0,False,True,False
+osteo,original,fixed,18,17,15,7,-4,0,128,0,,,1,0,False,False,False
+osteo,original,repeats,18,17,15,11,-5,2,2048,52,carbamazepine | secnidazole,glipizide | ramipril | triclabendazole,1,0,False,False,False
+osteo,original,fresh,18,17,15,15,-7,3,32768,1696,,,1,0,False,False,False
+osteo,response,fixed,18,17,8,4,-2,0,16,0,,,1,0,False,False,False
+osteo,response,repeats,18,17,8,7,-2,1,128,0,,,1,0,False,False,False
+osteo,response,fresh,18,17,8,8,-3,1,256,0,,,1,0,False,False,False
