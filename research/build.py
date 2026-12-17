@@ -33,6 +33,7 @@ from treatment.repeat_value import display as again
 from treatment.cell_readouts import display as marker
 from treatment.tracked_times import display as clock
 from treatment.other_routes import display as other_routes
+from treatment.plate_references import display as plate_references
 from treatment.shared_placebo import display as shared_placebo
 from treatment.trial_events import display as trial_events
 from treatment.split_studies import display as split_studies
@@ -427,6 +428,8 @@ def build():
         ROOT / "docs/missing-tests.csv": (HERE / "treatment/what_changes/gaps.csv").read_text(),
         ROOT / "docs/test-options.csv": (HERE / "treatment/what_changes/options.csv").read_text(),
         ROOT / "docs/closest.csv": (HERE / "treatment/what_changes/closest.csv").read_text(),
+        ROOT / "docs/plate-references.svg": plate_references.svg(),
+        ROOT / "docs/plate-references.csv": (HERE / "treatment/plate_references/comparison.csv").read_text(),
         ROOT / "docs/other-routes.svg": other_routes.svg(),
         ROOT / "docs/other-routes.csv": (HERE / "treatment/other_routes/medicines.csv").read_text(),
         ROOT / "docs/shared-placebo.svg": shared_placebo.svg(),

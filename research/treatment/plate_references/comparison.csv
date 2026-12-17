@@ -1,0 +1,49 @@
+group,drugs,chemical_families,distinct_pairs,comparisons_at_level,hidden_plates,method,percent_correct,enough_for_main_check,pairs_without_shared_plate,family_low,family_high,target_low,target_high,all_plates_low,all_plates_high
+High level,425,351,13280,13280,98,Raw,57.42,True,75423,53.6,61.0,53.61,61.23,50.81,66.09
+High level,425,351,13280,13280,98,Solvent,57.21,True,75423,53.48,60.69,53.35,61.18,50.81,65.89
+High level,425,351,13280,13280,98,Reference,56.84,True,75423,52.87,60.56,52.87,61.17,50.41,65.09
+High level,425,351,13280,13280,98,Both,56.88,True,75423,52.92,60.52,52.85,61.18,50.53,65.02
+High level,425,351,13280,13280,98,CellGemma measured,52.89,True,75423,48.94,56.7,50.23,55.88,46.84,58.67
+High level,425,351,13280,13280,98,CellGemma generated,53.14,True,75423,49.13,56.79,50.32,56.36,47.51,58.89
+High level,425,351,13280,13280,98,Other cells,56.56,True,75423,53.16,59.97,53.13,59.66,51.04,62.66
+High level,425,351,13280,13280,98,Technical ridge,57.31,True,75423,53.53,61.07,53.48,61.65,50.8,66.22
+High level,425,351,13280,13280,98,Full ridge,58.44,True,75423,54.47,62.04,55.14,62.51,52.75,67.35
+High level,425,351,13280,13280,98,Measured ridge,58.38,True,75423,54.53,61.91,55.16,62.05,53.06,65.96
+High level,425,351,13280,13280,98,ParticleGAN 1200 / 22,56.44,True,75423,52.56,60.2,52.33,60.69,49.79,64.78
+High level,425,351,13280,13280,98,ParticleGAN 1200 / 251,57.39,True,75423,53.53,61.04,53.51,61.43,51.09,65.93
+Lower levels,218,187,2732,7568,61,Raw,58.17,True,11554,54.55,62.0,55.99,60.86,53.7,64.94
+Lower levels,218,187,2732,7568,61,Solvent,58.04,True,11554,54.45,61.87,55.65,60.73,53.38,65.06
+Lower levels,218,187,2732,7568,61,Reference,57.48,True,11554,53.72,61.36,55.53,59.55,53.34,62.53
+Lower levels,218,187,2732,7568,61,Both,57.39,True,11554,53.59,61.32,55.55,59.43,53.35,62.26
+Lower levels,218,187,2732,7568,61,CellGemma measured,49.52,True,11554,45.38,54.03,46.4,52.79,42.36,57.11
+Lower levels,218,187,2732,7568,61,CellGemma generated,50.23,True,11554,46.03,54.88,47.31,53.18,43.69,57.66
+Lower levels,218,187,2732,7568,61,Other cells,51.72,True,11554,47.8,55.87,49.34,54.21,46.16,58.01
+Lower levels,218,187,2732,7568,61,Technical ridge,58.2,True,11554,54.52,61.99,56.15,60.68,54.05,64.5
+Lower levels,218,187,2732,7568,61,Full ridge,58.16,True,11554,54.38,62.44,56.04,60.97,53.85,65.53
+Lower levels,218,187,2732,7568,61,Measured ridge,57.37,True,11554,53.63,61.31,55.42,59.95,53.23,64.11
+Lower levels,218,187,2732,7568,61,ParticleGAN 1200 / 22,57.28,True,11554,53.56,61.04,55.33,59.59,53.26,62.37
+Lower levels,218,187,2732,7568,61,ParticleGAN 1200 / 251,58.19,True,11554,54.43,62.23,55.72,61.06,53.41,65.76
+Within blood estimates,111,98,454,731,46,Raw,57.36,True,2120,48.31,66.2,51.39,64.11,45.17,72.39
+Within blood estimates,111,98,454,731,46,Solvent,55.77,True,2120,47.01,64.74,49.38,62.61,43.3,70.61
+Within blood estimates,111,98,454,731,46,Reference,54.89,True,2120,45.57,64.06,48.86,61.52,42.04,69.46
+Within blood estimates,111,98,454,731,46,Both,55.33,True,2120,45.93,64.6,48.8,62.86,42.23,70.15
+Within blood estimates,111,98,454,731,46,CellGemma measured,40.24,True,2120,31.3,49.69,34.65,45.73,26.55,52.38
+Within blood estimates,111,98,454,731,46,CellGemma generated,40.79,True,2120,31.16,50.9,35.21,46.0,26.72,52.62
+Within blood estimates,111,98,454,731,46,Other cells,48.24,True,2120,38.12,58.6,41.97,54.98,34.95,63.27
+Within blood estimates,111,98,454,731,46,Technical ridge,55.01,True,2120,45.9,64.17,48.91,61.48,42.61,69.68
+Within blood estimates,111,98,454,731,46,Full ridge,51.44,True,2120,42.82,60.36,45.49,58.37,38.4,66.47
+Within blood estimates,111,98,454,731,46,Measured ridge,52.51,True,2120,43.81,61.59,46.13,59.87,38.45,68.45
+Within blood estimates,111,98,454,731,46,ParticleGAN 1200 / 22,54.64,True,2120,45.77,63.57,48.59,61.09,42.69,68.21
+Within blood estimates,111,98,454,731,46,ParticleGAN 1200 / 251,56.03,True,2120,47.27,65.1,49.63,62.92,43.44,70.88
+Blood and growth checks,39,35,107,154,19,Raw,58.89,True,382,41.89,76.87,47.16,71.26,37.41,82.1
+Blood and growth checks,39,35,107,154,19,Solvent,55.28,True,382,37.47,74.72,40.6,68.94,29.22,80.11
+Blood and growth checks,39,35,107,154,19,Reference,53.01,True,382,34.14,72.01,40.41,64.93,29.1,75.31
+Blood and growth checks,39,35,107,154,19,Both,53.17,True,382,35.31,71.7,40.34,65.25,29.2,75.26
+Blood and growth checks,39,35,107,154,19,CellGemma measured,42.28,True,382,21.74,61.8,30.91,53.41,18.83,65.28
+Blood and growth checks,39,35,107,154,19,CellGemma generated,43.45,True,382,23.27,62.02,31.83,55.45,19.48,67.6
+Blood and growth checks,39,35,107,154,19,Other cells,50.92,True,382,31.3,70.75,36.79,66.88,25.23,80.33
+Blood and growth checks,39,35,107,154,19,Technical ridge,55.35,True,382,35.82,73.61,40.97,67.12,29.46,78.79
+Blood and growth checks,39,35,107,154,19,Full ridge,51.14,True,382,34.92,70.17,37.39,64.96,26.49,76.02
+Blood and growth checks,39,35,107,154,19,Measured ridge,49.03,True,382,33.29,68.65,36.0,62.63,24.91,75.49
+Blood and growth checks,39,35,107,154,19,ParticleGAN 1200 / 22,55.4,True,382,37.62,73.83,42.06,67.85,31.9,77.91
+Blood and growth checks,39,35,107,154,19,ParticleGAN 1200 / 251,56.25,True,382,37.77,75.24,41.67,69.18,30.14,79.36
