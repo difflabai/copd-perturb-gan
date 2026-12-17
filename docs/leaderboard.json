@@ -45698,6 +45698,822 @@
       }
     },
     {
+      "id": "2026-12-17-drug-readouts",
+      "status": "Scored",
+      "title": "Can lung tissue scores identify airway growth?",
+      "endpoint": "Growth Z above 1.96 at the single selected exposure.",
+      "design": "Retrospective. Same 87 compounds for every method, with five slots each. Historical outcomes. Cell tests only.",
+      "source": "research/treatment/drug_readouts/PLAN.md",
+      "results": [
+        {
+          "method": "Tissue + CellGemma + ParticleGAN",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "H-89@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "PD-98059@5uM",
+              "hit": true
+            },
+            {
+              "id": "Nafamostat@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Apigenin@5uM",
+              "hit": true
+            },
+            {
+              "id": "AG-494@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemistry + RNA",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Kenpaullone@0.5uM",
+              "hit": true
+            },
+            {
+              "id": "GW 5074@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Roscovitine@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "RNA",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Kenpaullone@0.5uM",
+              "hit": true
+            },
+            {
+              "id": "AGK2@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Roscovitine@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Cilastatin@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@0.5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "RNA + measured cells",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Kenpaullone@0.5uM",
+              "hit": true
+            },
+            {
+              "id": "Roscovitine@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "SP 600125@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 46@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "RNA + separate models",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Kenpaullone@0.5uM",
+              "hit": true
+            },
+            {
+              "id": "SP 600125@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Roscovitine@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 46@5uM",
+              "hit": false
+            },
+            {
+              "id": "GW 5074@0.5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Salmeterol and fluticasone",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "MC-1293@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "HA-1004@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Roscovitine@5uM",
+              "hit": false
+            },
+            {
+              "id": "Nullscript@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-1296@0.5uM",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Three neighbors",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "2-Aminopurine@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "SU 4312@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "LY 294002@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "PD-98059@0.5uM",
+              "hit": true
+            },
+            {
+              "id": "Epigallocatechin gallate@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Tissue + CellGemma",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "H-89@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Apigenin@5uM",
+              "hit": true
+            },
+            {
+              "id": "Nafamostat@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-494@5uM",
+              "hit": false
+            },
+            {
+              "id": "MC-1293@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Budesonide",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Rottlerin@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-879@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-494@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "BML-266@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "U-0126@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma case",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Nafamostat@5uM",
+              "hit": false
+            },
+            {
+              "id": "ZM 449829@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "LY 294002@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "SU 4312@0.5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma control",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Nafamostat@5uM",
+              "hit": false
+            },
+            {
+              "id": "SU 4312@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "ZM 449829@5uM",
+              "hit": false
+            },
+            {
+              "id": "LY 294002@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma drug text",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "LY 294002@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "SU 4312@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 1@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 23@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma generated",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "LY 294002@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-825@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "Splitomicin@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "ZM 449829@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma measured",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "ZM 449829@5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "Splitomicin@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-825@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "LY 294002@0.5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemistry",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "LY 294002@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "SU 4312@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "SB-202190@5uM",
+              "hit": false
+            },
+            {
+              "id": "SP 600125@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Splitomicin@0.5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Coverage",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Gabexate@5uM",
+              "hit": false
+            },
+            {
+              "id": "DL-Thiorphan@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 46@5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-126@5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 1@0.5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Disease reversal",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Rapamycin@5uM",
+              "hit": false
+            },
+            {
+              "id": "Triciribine@5uM",
+              "hit": false
+            },
+            {
+              "id": "CI-994@5uM",
+              "hit": false
+            },
+            {
+              "id": "PP2@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "LY 294002@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Fluticasone",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Triciribine@5uM",
+              "hit": false
+            },
+            {
+              "id": "CI-994@5uM",
+              "hit": false
+            },
+            {
+              "id": "NCH-51@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Wortmannin@5uM",
+              "hit": false
+            },
+            {
+              "id": "BIX-01294@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Formoterol and budesonide",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "AGK2@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Nullscript@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Nafamostat@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Roscovitine@5uM",
+              "hit": false
+            },
+            {
+              "id": "Apigenin@0.5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN reversal",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Rapamycin@5uM",
+              "hit": false
+            },
+            {
+              "id": "Triciribine@5uM",
+              "hit": false
+            },
+            {
+              "id": "CI-994@5uM",
+              "hit": false
+            },
+            {
+              "id": "PP2@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "LY 294002@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "RNA + conditional model",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "NSC-3852@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "NCH-51@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "Anacardic acid@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 25@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "N9-isopropyl-olomoucine@0.5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Smoking groups",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Nullscript@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "H-89@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "AGK2@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "U-0126@5uM",
+              "hit": false
+            },
+            {
+              "id": "GM 6001@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Training mean",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Anacardic acid@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-126@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "AG-494@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 51@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN AG 1288@0.5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Trial genes generated",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Rapamycin@5uM",
+              "hit": false
+            },
+            {
+              "id": "Triciribine@5uM",
+              "hit": false
+            },
+            {
+              "id": "CI-994@5uM",
+              "hit": false
+            },
+            {
+              "id": "PP2@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "LY 294002@5uM",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Trial genes measured",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Rapamycin@5uM",
+              "hit": false
+            },
+            {
+              "id": "CI-994@5uM",
+              "hit": false
+            },
+            {
+              "id": "Triciribine@5uM",
+              "hit": false
+            },
+            {
+              "id": "PP2@0.5uM",
+              "hit": false
+            },
+            {
+              "id": "LY 294002@5uM",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-17-drug-readouts/round.json": "e596df5d3de9e7dd977af221813eee3aa8243185f55da548263999d8248bc0dc",
+        "research/rounds/2026-12-17-drug-readouts/picks.json": "d990713efd38c371c6b2f85a27fefdb6579da9f5b328c3cd4ba98fa6759c6f1e",
+        "research/treatment/drug_readouts/PLAN.md": "fc390305e43d5133e541ffcc5fc3ddf4990f82d508ba2c4d43508466f8ae0e49",
+        "research/rounds/2026-12-17-drug-readouts/outcomes.csv": "6769bcec1a4819ca25f6a8bd336de77cc960cd402ab95883bae676a0618125f4"
+      }
+    },
+    {
       "id": "2026-12-17-matched-cells",
       "status": "Scored",
       "title": "COPD · repeated changes at two lower levels",

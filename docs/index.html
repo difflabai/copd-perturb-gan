@@ -48,6 +48,7 @@
     <div class="context">
       <p><strong>Losartan is worth studying for serious flare-ups.</strong> Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. <a href="#trial-events">Compare the two trials</a></p>
 <p><strong>Matching smoking history helped us spot a drug response.</strong> In a separate trial, our revised gene score picked up a change after adding budesonide. The original score pointed the other way. <a href="#tissue-check">What changed in 36 people</a></p>
+<p><strong>Combining the models found two growth signals in five picks.</strong> Both were in one chemical family. At closer drug levels, simple chemistry found two as well. <a href="#drug-readouts">Compare five picks</a></p>
 <p><strong>What did the models add?</strong> Matching drug levels across cell types improved both ParticleGAN rankings. A simple model did as well. None of the 221 drugs cleared the gene test. <a href="#matched-cells">Check the hidden results</a></p>
 
       <details id="checks">
@@ -152,7 +153,7 @@
 <p><strong>We’d set BIIB021 aside.</strong> At the two levels that first looked promising, only one of six plates met the gene target. At higher levels the gene change repeated, but cell growth fell and the smoking comparison disagreed. Of 72 compounds we could check at two levels within the blood estimate, none met the gene target twice. Six of the 72 had too little data before. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/wider_plates/README.md">See the repeat measurements</a></p>
 </section>
 </div>
-    <div class="sources"><p><a href="#tissue-check">Check the inhaler test</a> · <a href="#matched-trials">Compare both trials</a> · <a href="#image-counts">What did the images add?</a> · <a href="#other-screens">Vorinostat and airway cells</a> · <a href="#growth-records">Check the extra growth readings</a> · <a href="#more-trials">See the trial results</a> · <a href="#recovered-trials">What we found inside the tables</a> · <a href="#matched-cells">Compare other cells</a> · <a href="#follow-up-groups">Follow people over time</a> · <a href="#missing-reports">Check missing trial reports</a> · <a href="#active-comparisons">Compare two treatments</a> · <a href="#blood-bands">Compare within blood estimates</a> · <a href="#close-calls">Check large differences</a> · <a href="#plate-references">Compare separate tests</a> · <a href="#other-routes">Compare other forms</a> · <a href="#shared-placebo">Compare different amounts</a> · <a href="#trial-events">Compare safety reports</a> · <a href="#split-studies">Which tests can wait?</a> · <a href="#new-screens">Four more studies</a> · <a href="#solvent-repeats">Compare drug-free samples</a> · <a href="#repeat-pattern">Which signals repeat?</a> · <a href="#free-drug">What blood data could settle</a> · <a href="#borrow-cells">Compare the extra lab</a> · <a href="#three-patterns">Compare all three patterns</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/shared_tests/README.md">Check all 33 methods</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/shared_tests/original.svg">Earlier single-reading chart</a> · <a href="#study-peaks">See the study check</a> · <a href="#active-forms">Check the drug forms</a> · <a href="#repeat-cost">Count the missing tests</a> · <a href="#repeat-value">Which ones need a repeat?</a> · <a href="#second-reading">Did the airway signal hold up?</a> · <a href="#later-check">What did the early test miss?</a> · <a href="#lower-dose">Can we skip the lower test?</a> · <a href="#proteins">Did protein data help?</a> · <a href="#exposure">Did people reach the lab levels?</a> · <a href="#blood-fit">Which levels still fit?</a> · <a href="#missing-tests">What if the blood estimate changes?</a></p>
+    <div class="sources"><p><a href="#drug-readouts">Compare five picks</a> · <a href="#tissue-check">Check the inhaler test</a> · <a href="#matched-trials">Compare both trials</a> · <a href="#image-counts">What did the images add?</a> · <a href="#other-screens">Vorinostat and airway cells</a> · <a href="#growth-records">Check the extra growth readings</a> · <a href="#more-trials">See the trial results</a> · <a href="#recovered-trials">What we found inside the tables</a> · <a href="#matched-cells">Compare other cells</a> · <a href="#follow-up-groups">Follow people over time</a> · <a href="#missing-reports">Check missing trial reports</a> · <a href="#active-comparisons">Compare two treatments</a> · <a href="#blood-bands">Compare within blood estimates</a> · <a href="#close-calls">Check large differences</a> · <a href="#plate-references">Compare separate tests</a> · <a href="#other-routes">Compare other forms</a> · <a href="#shared-placebo">Compare different amounts</a> · <a href="#trial-events">Compare safety reports</a> · <a href="#split-studies">Which tests can wait?</a> · <a href="#new-screens">Four more studies</a> · <a href="#solvent-repeats">Compare drug-free samples</a> · <a href="#repeat-pattern">Which signals repeat?</a> · <a href="#free-drug">What blood data could settle</a> · <a href="#borrow-cells">Compare the extra lab</a> · <a href="#three-patterns">Compare all three patterns</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/shared_tests/README.md">Check all 33 methods</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/shared_tests/original.svg">Earlier single-reading chart</a> · <a href="#study-peaks">See the study check</a> · <a href="#active-forms">Check the drug forms</a> · <a href="#repeat-cost">Count the missing tests</a> · <a href="#repeat-value">Which ones need a repeat?</a> · <a href="#second-reading">Did the airway signal hold up?</a> · <a href="#later-check">What did the early test miss?</a> · <a href="#lower-dose">Can we skip the lower test?</a> · <a href="#proteins">Did protein data help?</a> · <a href="#exposure">Did people reach the lab levels?</a> · <a href="#blood-fit">Which levels still fit?</a> · <a href="#missing-tests">What if the blood estimate changes?</a></p>
 </div>
   </details>
 </section>
@@ -268,6 +269,16 @@
     <figure style="margin:1rem 0"><a href="tissue-check.svg"><img src="tissue-check.svg" alt="Among 36 people, the smoking-matched score aligned with the treatment response at +0.324. The original measured score was −0.066 and the ParticleGAN score −0.064. These scores measure gene activity." width="428" height="354" style="height:auto;width:100%;max-width:31rem"></a><figcaption>A positive score means gene activity moved toward the comparison group without COPD. The lines show 95% intervals from resampling people. This scale can’t tell us how much someone’s breathing changed.</figcaption></figure>
     <p>The result was less certain when we kept only people whose smoking status stayed the same. We measured gene activity. We still need to check whether the score can pick out drugs that help people breathe or stay active.</p>
     <p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/tissue_check/README.md">How we checked</a> · <a href="tissue-check.csv">Download the comparisons</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/tissue_check/EXPOSURE.md">Would better lung measurements help?</a></p>
+  </details>
+
+  <details id="drug-readouts">
+    <summary>Did combining the models help us pick drugs for COPD?</summary>
+    <p><strong>Two growth signals, both from the same chemical family.</strong> We found no evidence here that either compound helps people breathe.</p>
+    <p>We combined the score that recognized an inhaler response with CellGemma and chemistry. Using ParticleGAN to supply cell profiles moved PD-98059 into the first five alongside apigenin. Using measured profiles found apigenin alone.</p>
+    <figure style="margin:1rem 0"><a href="drug-readouts.svg"><img src="drug-readouts.svg" alt="Two of five with ParticleGAN, one with measured cells, one with chemical similarity and none with the lung score alone." width="428" height="314" style="height:auto;width:100%;max-width:31rem"></a><figcaption>One donor supplied the airway cells. We counted growth only at the level each method chose.</figcaption></figure>
+    <p>With ten picks, chemical similarity found four signals and the combination still found two. When we required closer drug levels, each found two in five. We need a different set of compounds and evidence of better airway function.</p>
+    <p>Each list draws from the same 87 compounds. We used earlier results to check the rankings. This comparison needs a fresh test.</p>
+    <p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/drug_readouts/README.md">See the picks and limits</a> · <a href="drug-readouts.csv">Download all 25 comparisons</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/drug_readouts/REPLAY.md">Check our work</a></p>
   </details>
 
   <details id="matched-cells">
@@ -6171,6 +6182,146 @@
 <tr>
 <td>Measured substitute repeat</td>
 <td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="can-lung-tissue-scores-identify-airway-growth" class="level3">
+<h3>Can lung tissue scores identify airway growth?</h3>
+<p>Growth Z above 1.96 at the single selected exposure. Retrospective. Same 87 compounds for every method, with five slots each. Historical outcomes. Cell tests only. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/drug_readouts/PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-17-drug-readouts/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tissue + CellGemma + ParticleGAN</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemistry + RNA</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>RNA</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>RNA + measured cells</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>RNA + separate models</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Salmeterol and fluticasone</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Three neighbors</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Tissue + CellGemma</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Budesonide</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma case</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma control</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma drug text</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma generated</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma measured</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemistry</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Coverage</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Disease reversal</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Fluticasone</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Formoterol and budesonide</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN reversal</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>RNA + conditional model</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Smoking groups</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Training mean</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Trial genes generated</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Trial genes measured</td>
+<td style="text-align: right;">0 / 5</td>
 <td style="text-align: right;">0</td>
 </tr>
 </tbody>
