@@ -16,7 +16,7 @@ In the original screen, **170 of 529 medicines** fell short and **359** lacked d
 
 **Neither naloxone nor ketoconazole eased breathlessness in these short COPD tests.** People rated breathing as harder with naloxone. Ketoconazole made almost no difference. [See the trial results](#more-trials) · [What we found inside the tables](#recovered-trials)
 
-**We can put 68 readings on hold.** For 40 medicines, a repeated miss at one level means that measuring the other level can’t make that pair pass. [Which missing tests could wait?](#split-studies)
+**We found safety comparisons for five more medicines.** Baricitinib was on our list for lung cell tests. In a lupus trial, about 10 in 100 people at either dose had a serious event, compared with 5 in 100 on placebo. [Compare the two doses](#shared-placebo) · [Which lab tests could wait?](#split-studies)
 
 1. **Gene activity.** Did the drug move gene activity away from the pattern we saw in damaged airways? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
@@ -49,7 +49,7 @@ We gave 33 methods the same 428 medicines. For each of their ten picks, we compa
 
 ![Among ten picks each, ParticleGAN found zero repeat signals and then one. A model using two other cell types found one. Both found crizotinib, which had a growth warning.](docs/methods.svg)
 
-[Compare safety reports](#trial-events) · [Which tests can wait?](#split-studies) · [Four more studies](#new-screens) · [Compare drug-free samples](#solvent-repeats) · [Which signals repeat?](#repeat-pattern) · [What blood data could settle](#free-drug) · [Compare the extra lab](#borrow-cells) · [Compare all three patterns](#three-patterns) · [Check all 33 methods](research/treatment/shared_tests/README.md) · [Earlier single-reading chart](research/treatment/shared_tests/original.svg) · [See the study check](#study-peaks) · [Check the drug forms](#active-forms) · [Count the missing tests](#repeat-cost) · [Which ones need a repeat?](#repeat-value) · [Did the airway signal hold up?](#second-reading) · [What did the early test miss?](#later-check) · [Can we skip the lower test?](#lower-dose) · [Did protein data help?](#proteins) · [Did people reach the lab levels?](#exposure) · [Which levels still fit?](#blood-fit) · [What if the blood estimate changes?](#missing-tests)
+[Compare different amounts](#shared-placebo) · [Compare safety reports](#trial-events) · [Which tests can wait?](#split-studies) · [Four more studies](#new-screens) · [Compare drug-free samples](#solvent-repeats) · [Which signals repeat?](#repeat-pattern) · [What blood data could settle](#free-drug) · [Compare the extra lab](#borrow-cells) · [Compare all three patterns](#three-patterns) · [Check all 33 methods](research/treatment/shared_tests/README.md) · [Earlier single-reading chart](research/treatment/shared_tests/original.svg) · [See the study check](#study-peaks) · [Check the drug forms](#active-forms) · [Count the missing tests](#repeat-cost) · [Which ones need a repeat?](#repeat-value) · [Did the airway signal hold up?](#second-reading) · [What did the early test miss?](#later-check) · [Can we skip the lower test?](#lower-dose) · [Did protein data help?](#proteins) · [Did people reach the lab levels?](#exposure) · [Which levels still fit?](#blood-fit) · [What if the blood estimate changes?](#missing-tests)
 
 ## What did the models add?
 
