@@ -8,7 +8,7 @@
 
 **Losartan is worth another look for serious flare-ups.** Two trials reported fewer people with one on losartan. The larger trial leaves room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. [Check the two flare-up counts](research/treatment/trial_events/README.md)
 
-**Keep the side-by-side tests.** Separate readings got the order right 59% of the time when both drugs fit our blood estimates and growth checks. With just 39 drugs, that could be luck. [Can we compare more drugs?](research/treatment/plate_references/README.md)
+**Even the clearest comparisons fell short.** Keeping the quarter of drug pairs with the biggest differences improved our accuracy from 57% to 63%. We needed 70% to use this shortcut. [Which comparisons held up?](research/treatment/close_calls/README.md) · [Before filtering](research/treatment/plate_references/README.md)
 
 **We could check melatonin and tirbanibulin at two levels.** Neither met the gene target in lung cells. The blood estimates came from other uses, including an experimental cancer treatment. [See the 11 lab readings](research/treatment/other_routes/README.md)
 
