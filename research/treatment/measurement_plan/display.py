@@ -217,7 +217,7 @@ def status(r):
             more.append(
                 "A different pair in the same archive exactly matches the earlier plan."
             )
-    else:
+    elif pd.isna(r.extra_n):
         more.append(
             {
                 "no repeated common pair": "Within 1.25 µM the required set of cell types lacks repeated readings at two common levels.",
@@ -330,6 +330,50 @@ def status(r):
             more.insert(
                 0, "Original top ten · " + explain_choices(r.original_picks) + "."
             )
+    if pd.notna(r.extra_n):
+        tags.append("extension")
+        levels = f"{fmt(r.extra_low)} and {fmt(r.extra_high)} µM"
+        support = plural(r.extra_n, "other cell line")
+        more.insert(
+            0,
+            f"The wider check used {support} at both levels. ParticleGAN ranked this medicine {int(r.extra_run1)} and {int(r.extra_run2)} out of {int(r.extra_pool)}. Rankings based on one or two lines changed when we hid data.",
+        )
+        if r.extra_direct_open:
+            tags.append("untested")
+            title = "Two amounts still need a first reading."
+            detail = f"We found repeated tests in {support} at {levels}. We lack measurements at both levels in {TYPES[r.disease]}."
+            if r.retained_levels > 0:
+                archive = (
+                    "Earlier levels · "
+                    + line
+                    + " The wider check uses different amounts."
+                )
+            if r.extra_under_peak:
+                tags.append("withgrowth")
+                more.append(
+                    "Two nearby growth readings fit the older blood estimate without a warning."
+                )
+            else:
+                more.append(
+                    "We still need two distinct growth checks within the earlier blood estimate."
+                )
+            if pd.notna(r.min_free) and r.extra_high > r.min_free:
+                warning = "The higher amount exceeds a later blood estimate. Keep this as a model check only."
+            elif r.extra_n < 3:
+                warning = "Too few other cell lines for our main comparison."
+        else:
+            tags.append("excluded")
+            title = "An earlier reading already fell short."
+            detail = f"The wider check used {levels}. With the old readings kept, this pair cannot pass the gene test."
+            if r.extra_all_miss:
+                detail += " At least two plates missed at one amount."
+            if r.key == "CHEMBL325041" and r.disease == "osteo":
+                title = "Every method put it first. The gene test says to stop."
+                detail = f"All three readings at the lower amount fell short. We can set aside this pair ({levels}) if we keep them."
+            if r.extra_warning:
+                warning = "Nearby growth readings also raised a warning."
+        if r.planned:
+            more.append("The earlier plan uses different levels from this wider check.")
     if pd.notna(r.follow_up):
         tags.append("updated")
         title = r.follow_up
@@ -367,7 +411,7 @@ def status(r):
 
 
 def bars(items):
-    top = items[0][1]
+    top = max(a[1] for a in items)
     return "\n".join(
         f'<div class="statline"><span>{label}</span><b>{n:,}</b></div><div class="track" aria-hidden="true"><i class="{style}" style="width:{100 * n / top:.5f}%"></i></div>'
         for label, n, style in items
@@ -378,6 +422,142 @@ def detail(n, phrase, body):
     return (
         f'<div class="reason"><div>{n}<small>{phrase}</small></div><p>{body}</p></div>'
     )
+
+
+def coverage_panel(decisions):
+    def collect(name):
+        return pd.concat(
+            [load(HERE / "coverage" / d / (name + ".csv")) for d in DISEASES],
+            ignore_index=True,
+        )
+
+    obs = collect("observed")
+    full = obs[obs.comparison.eq("expanded")]
+    extra = collect("additional")
+    details = collect("gaps")
+    sensitivity = collect("sensitivity")
+    trials = collect("trials")
+    scores = collect("scores")
+    ranks = collect("ranks")
+    pending = ranks[ranks.comparison.eq("unresolved")]
+    external = collect("different_projects")
+    matches = load(HERE / "coverage/alz/cegs_order.csv")
+    groups = load(HERE / "coverage/alz/cegs_labels.csv")
+    if (
+        len(full),
+        len(extra),
+        len(details),
+        len(pending),
+        len(trials),
+        len(external),
+        len(matches),
+        len(groups),
+    ) != (255, 19, 24, 162, 7200, 21, 340, 85):
+        raise ValueError("Coverage count")
+    if (
+        extra.pass_direct.any()
+        or extra.pass_generated.any()
+        or full.both.any()
+        or full.pass_direct.sum() != 1
+        or sensitivity.meets.any()
+        or not extra.shared_project.all()
+        or details.direct_open.sum() != 11
+        or details.n.ge(3).sum() != 1
+        or details[details.direct_open].new.sum() != 44
+    ):
+        raise ValueError("Revisit sparse results")
+    best = details[details.key.eq("CHEMBL325041")]
+    if (
+        len(best) != 1
+        or not best.warning.all()
+        or not best.all_miss.all()
+        or int(best.available_low.iloc[0]) != 3
+        or not best.filter(regex="^Rank ").eq(1).all().all()
+    ):
+        raise ValueError("Revisit bortezomib")
+    if (
+        matches.groupby("measure").unanimous.sum().to_dict()
+        != {"raw": 39, "adjusted": 45}
+        or matches.groupby("measure").size().ne(170).any()
+    ):
+        raise ValueError("Revisit neural comparison")
+    if (
+        not full[full.disease.eq("alz") & full.panel.eq("additional")][
+            ["Rank ParticleGAN 22", "Rank ParticleGAN 251"]
+        ]
+        .le(3)
+        .all()
+        .all()
+    ):
+        raise ValueError("Revisit Alzheimer’s ordering")
+    parts = []
+    for d, expected in zip(
+        DISEASES,
+        [(45, 108, 112, 123, 0), (36, 121, 122, 122, 0), (4, 7, 7, 10, 0)],
+        strict=True,
+    ):
+        earlier = decisions[decisions.disease.eq(d)]
+        old = full[full.disease.eq(d)]
+        sizes = (
+            int(earlier.previously_in_range.sum()),
+            int(old.panel.eq("in range").sum()),
+            int(old.n.ge(3).sum()),
+            len(old),
+            int(old.both.sum()),
+        )
+        if sizes != expected:
+            raise ValueError("Check counts by disease")
+        parts.append(
+            '<tr><th scope="row">'
+            + LABELS[d]
+            + "</th>"
+            + "".join(f"<td>{i}</td>" for i in [sizes[0], *sizes[2:]])
+            + "</tr>"
+        )
+    table = (
+        '<table aria-label="Coverage of the drug comparisons"><thead><tr><th scope="col">Disease</th><th scope="col">Start</th><th scope="col">3+ lines</th><th scope="col">Wider</th><th scope="col">Passed</th></tr></thead><tbody>'
+        + "".join(parts)
+        + '</tbody><tfoot><tr><th scope="row">Total</th><td>85</td><td>241</td><td>255</td><td>0</td></tr></tfoot></table>'
+    )
+    bone = (
+        trials[trials.disease.eq("osteo")]
+        .groupby(["method", "references"])
+        .retained_hits.sum()
+    )
+    pg = [
+        int(bone.loc[(m, k)])
+        for k in [1, 2]
+        for m in ("ParticleGAN 22", "ParticleGAN 251", "Direct ridge")
+    ]
+    if pg != [119, 119, 136, 144, 176, 176]:
+        raise ValueError("Check hidden line results")
+    loss = bars(
+        [
+            ("All available lines · both runs", 200, ""),
+            ("Two lines · run 1", pg[3], "last"),
+            ("Two lines · run 2", pg[4], "last"),
+            ("One line · each run", pg[0], "last"),
+        ]
+    )
+    gain = bars(
+        [
+            ("Starting comparison", 85, ""),
+            ("Three or more other cell lines", 241, "last"),
+            ("Including the 14 with less data", 255, ""),
+        ]
+    )
+    files = {
+        "extra-drugs": extra,
+        "expanded-results": full,
+        "expanded-models": scores,
+        "expanded-ranks": pending,
+        "hidden-lines": sensitivity,
+        "additional-gaps": details,
+        "neural-groups": groups,
+        "neural-order": matches,
+        "separate-projects": external,
+    }
+    return table, gain, loss, files
 
 
 def display(check):
@@ -485,6 +665,40 @@ def display(check):
         or len(g[g.planned.eq(1)]) != 32
     ):
         raise ValueError("Wrong panel")
+    gaincounts, gain, retention, extra_files = coverage_panel(decisions)
+    add = extra_files["additional-gaps"]
+    fields = [
+        "disease",
+        "key",
+        "name",
+        "n",
+        "low",
+        "high",
+        "direct_open",
+        "all_miss",
+        "under_peak",
+        "warning",
+        "Rank ParticleGAN 22",
+        "Rank ParticleGAN 251",
+    ]
+    extra = (
+        add[fields]
+        .copy()
+        .rename(columns={"Rank ParticleGAN 22": "run1", "Rank ParticleGAN 251": "run2"})
+    )
+    extra["pool"] = extra.disease.map(
+        extra_files["expanded-ranks"].groupby("disease").size()
+    )
+    extra = extra.rename(
+        columns={
+            k: "extra_" + k
+            for k in extra.columns
+            if k not in ["disease", "key", "name"]
+        }
+    )
+    g = g.merge(extra, on=["disease", "key", "name"], how="left", validate="1:1")
+    if g.extra_n.notna().sum() != 24 or g[g.extra_n.notna()].references.notna().any():
+        raise ValueError("New comparisons overlap original")
     records = [status(r) for r in g.itertuples()]
     records.sort(
         key=lambda v: (
@@ -521,6 +735,10 @@ def display(check):
         shift=27,
         growthboth=2,
         flagged=4,
+        extension=24,
+        untested=11,
+        excluded=13,
+        withgrowth=6,
     ):
         raise ValueError(str(tags))
     page = (HERE / "report.html").read_text()
@@ -615,6 +833,9 @@ def display(check):
     )
     for key, part in {
         "BUDGET": table,
+        "GAINCOUNTS": gaincounts,
+        "GAIN": gain,
+        "HIDDEN": retention,
         "BARS": summaries,
         "REPLAY": history,
         "SAME": matched,
@@ -672,6 +893,7 @@ def display(check):
         }
     )
     for label, data in {
+        **extra_files,
         "comparisons": g,
         "shared-tests": tests[tests.tests_both],
         "all-tests": tests,

@@ -8,7 +8,7 @@ In the original screen, **170 of 529 medicines** fell short and **359** lacked d
 
 ![COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.](docs/decision.svg)
 
-**We compared drugs at the same two amounts.** Two runs of ParticleGAN got 430 and 427 of 758 comparisons right. Simple regression got 434. [Four missing tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=both&disease=copd) could check both versions of our search.
+**We could check predictions for 123 medicines, up from 45.** None passed the repeat gene test. For 11 of them we had only one or two other cell lines to predict from. [See how we found more comparisons](https://difflabai.github.io/copd-perturb-gan/comparisons/#added)
 
 **Losartan is worth studying for serious flare-ups.** Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. [Compare the two trials](#trial-events)
 
@@ -16,7 +16,7 @@ In the original screen, **170 of 529 medicines** fell short and **359** lacked d
 
 **All three top growth signals failed on retest.** Among 817 compounds we could compare, the first reading picked five signals in five tries in the other donor. The model picked zero. Only two of the five held up with a fresh supply. None has shown better breathing here. [What repeated in the lab](#second-donor)
 
-**We could compare 108 medicines at levels within our blood estimates, up from 45.** None repeated the gene change we wanted. ParticleGAN and a simple regression ranked them about equally well. [How we gained 63 comparisons](#paired-levels)
+**Did ParticleGAN help?** At matching drug amounts, two runs got 430 and 427 of 758 comparisons right. Simple regression got 434. [Four missing tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=both&disease=copd) could check both versions of the search.
 
 1. **Gene activity.** Did the drug move gene activity away from the pattern we saw in damaged airways? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
@@ -1458,6 +1458,19 @@ Growth Z above 1.96 at the single selected exposure. Retrospective. Same 87 comp
 | Training mean | 0 / 5 | 0 |
 | Trial genes generated | 0 / 5 | 0 |
 | Trial genes measured | 0 / 5 | 0 |
+
+### COPD · using each medicine’s blood estimate
+
+Both the first plate and the remaining plates combined must clear the earlier direct gene threshold at both levels after 24 hours in A549. Historical sensitivity check. Ten picks among 123 medicines. Kept the original pairs and used fewer reference cell lines only for new comparisons where needed. No treatment inference. [Source](research/rounds/2026-12-17-individual-limits/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-17-individual-limits/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Direct ridge | 0 / 10 | 0 |
+| Full ridge | 0 / 10 | 0 |
+| Mean | 0 / 10 | 0 |
+| Median | 0 / 10 | 0 |
+| ParticleGAN 22 | 0 / 10 | 0 |
+| ParticleGAN 251 | 0 / 10 | 0 |
 
 ### COPD · repeated changes at two lower levels
 
