@@ -10,11 +10,82 @@ import pandas as pd
 from audit import ORDERS, inspect_pair, priority, stop
 from combine import concatenate
 from common import HEAD, HERE, KEYS, LABELS, MISSING, MODELS, REPO, keymerge, load
+from exposure import CARG, UME, VSM, amounts, free_peak, outcome
 from order import alternative
 from rank import ordering
 
 
 class Planning(unittest.TestCase):
+    def test_free_peaks_and_pair_limits(self):
+        self.assertAlmostEqual(
+            free_peak(759, "pg/mL", 428.596, 0.11), 0.00019479883153365873
+        )
+        self.assertAlmostEqual(free_peak(2708, "ng/mL", 190.16, 1), 14.2406394615061)
+        self.assertEqual(amounts([1, 3, 4, 8], 8), (4, 8))
+        self.assertEqual(amounts([1, 3, 4, 8], np.nextafter(8, 0)), (1, 4))
+        self.assertEqual(amounts([3, 4], 5), (None, 4))
+        self.assertEqual(amounts([3, 4], 2), (None, None))
+        for value in [0, -1, 1.01, np.nan]:
+            with self.assertRaises(ValueError):
+                free_peak(75, "pg/mL", 103, value)
+
+    def test_no_imputation_from_a_miss_or_a_single_plate(self):
+        cut = pd.Series({"direct": 1.0, "separate": 2.0})
+        x = {
+            "first": 1.1,
+            "later_direct": np.nan,
+            "first_pg": 2.0,
+            "later_separate": 3.0,
+        }
+        y = {"first": 2.0, "later_direct": 2.0, "first_pg": 3.0, "later_separate": 3.0}
+        self.assertEqual(outcome([], cut, "direct"), "no pair")
+        self.assertEqual(outcome([x, y], cut, "direct"), "incomplete")
+        self.assertEqual(outcome([x, y], cut, "particle"), "miss")
+        self.assertEqual(outcome([y, y], cut, "direct"), "pass")
+
+    def test_exposure_update(self):
+        checks = load(HERE / "peak_checks.csv")
+        main = checks[checks.analysis.eq("main")]
+        sources = checks.drop_duplicates("code")
+        self.assertEqual(len(sources), 28)
+        self.assertEqual(len(main), 32)
+        self.assertFalse(main[main.key.eq(UME)].pair.any())
+        self.assertTrue(
+            main.loc[main.pair, ["direct", "particle"]].eq("miss").all().all()
+        )
+        self.assertTrue(
+            main.loc[main.key.eq(VSM), "peak_basis"].eq("measured free").all()
+        )
+        self.assertEqual(len(main[main.key.eq(VSM) & main.pair]), 16)
+        self.assertFalse(main[main.key.eq(CARG)].free_uM.lt(10).any())
+        self.assertEqual(set(checks.loc[checks.code.eq("CA7"), "high_uM"]), {3.33333})
+        self.assertEqual(set(checks.loc[checks.code.eq("CA7"), "low_uM"]), {1.11111})
+        missing = set()
+        for r in main[main.pair].itertuples():
+            for prefix in ["low", "high"]:
+                if getattr(r, prefix + "_plates") == 1:
+                    missing.add((r.disease, r.key, getattr(r, prefix + "_uM")))
+        self.assertEqual(
+            missing,
+            {
+                ("copd", CARG, 10.0),
+                ("copd", CARG, 3.33333),
+                ("osteo", CARG, 10.0),
+                ("osteo", VSM, 0.02849),
+            },
+        )
+        out = REPO / "docs/comparisons"
+        for name in ["updates", "peak_checks", "lab_levels"]:
+            self.assertEqual(
+                (HERE / (name + ".csv")).read_bytes(),
+                (out / (name.replace("_", "-") + ".csv")).read_bytes(),
+            )
+        g = load(HERE / "gaps.csv")
+        after = load(out / "comparisons.csv")
+        pd.testing.assert_frame_equal(after[g.columns], g)
+        self.assertEqual(after.follow_up.notna().sum(), 5)
+        self.assertTrue(after[after.follow_up.notna()].pg_difference.isna().all())
+
     def test_stop_both_directions(self):
         for states in it.product((False, True), repeat=8):
             a, b = states[:4], states[4:]
@@ -231,6 +302,7 @@ class Planning(unittest.TestCase):
         self.assertEqual(len([r for r in rows if "first" in r["tags"]]), 29)
         self.assertEqual(len([r for r in rows if "four" in r["tags"]]), 4)
         self.assertEqual(sum("signals" in v["tags"] for v in rows), 7)
+        self.assertEqual(sum("updated" in v["tags"] for v in rows), 5)
 
 
 if __name__ == "__main__":
