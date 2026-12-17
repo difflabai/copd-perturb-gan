@@ -66,7 +66,7 @@ def status(r):
     more = []
     original = "Original comparison · " + MISSING[r.missing]
     if pd.notna(r.minimum):
-        original += f" Completing this record needs at least {plural(r.minimum, 'new plate reading')}."
+        original += f" Completing the record at the original levels needs {plural(r.minimum, 'new plate reading')}."
     else:
         tags.append("blood")
         n = int(r.reviews_for_parent)
@@ -179,6 +179,44 @@ def status(r):
         more.append(
             f"Earlier lower estimate of free drug in blood · {fmt(r.free_peak)} µM. The concentration in the affected tissue is unknown."
         )
+    if r.retained_levels > 0:
+        tags.append("archive")
+        amounts = f"{fmt(r.retained_upper_uM)} µM"
+        if r.retained_levels == 2:
+            amounts = f"{fmt(r.retained_lower_uM)} and " + amounts
+        if r.already_missed:
+            tags.append("skip")
+            if r.required_repeat_miss:
+                tags.append("strict")
+                finding = "At least two plates and their combined result missed both gene targets at a required level."
+            elif r.key in {"CHEMBL29", "CHEMBL24828"} and r.disease == "alz":
+                finding = "One plate stood out, but the change did not repeat. Changing which plate came first made no difference."
+            else:
+                finding = "An existing reading missed both gene targets. A fresh test could disagree."
+            line = (
+                f"Keeping the old results at {amounts} rules out a pass for this test. "
+                + finding
+            )
+            if pd.isna(r.pg_difference) or not r.pg_difference:
+                title = "Set aside this test if we keep the old readings."
+                detail = line
+            if r.flexible_records < r.full_records:
+                more.append(
+                    f"Covering a different pair at {fmt(r.flexible_lower_uM)} and {fmt(r.flexible_upper_uM)} µM would save one reading. That pair also missed."
+                )
+        else:
+            line = f"One lung sample at {amounts} cleared both gene targets. Five of six checks accounting for smoking history pointed the other way. The result lacks a repeat."
+        if "first" in tags:
+            line += " The proposed model test uses different levels. It still needs its first reading."
+        if pd.notna(r.pg_difference) and r.pg_difference:
+            archive = "Earlier levels · " + line
+        else:
+            archive = ""
+        more.append(
+            "Individual samples can add measurements that were missing from the original combined results. Other levels may behave differently."
+        )
+    else:
+        archive = ""
     if pd.notna(r.follow_up):
         tags.append("updated")
         title = r.follow_up
@@ -210,6 +248,7 @@ def status(r):
         "warning": warning,
         "other": other,
         "original": original,
+        "archive": archive,
         "notes": more,
     }
 
@@ -247,6 +286,27 @@ def display(check):
         or changed.pg_difference.eq(True).any()
     ):
         raise ValueError("Exposure joins")
+    reuse = concatenate("reuse")
+    reuse_levels = concatenate("reuse_levels")
+    reuse_stats = load(HERE / "reuse_summary.csv")
+    g = g.merge(reuse, how="left", on=["disease", "key", "name"], validate="1:1")
+    if not g.minimum.notna().equals(g.full_records.notna()) or not g.minimum.equals(
+        g.full_records
+    ):
+        raise ValueError("Technical counts")
+    if (
+        len(reuse),
+        len(reuse_levels),
+        reuse.already_missed.sum(),
+        reuse.required_repeat_miss.sum(),
+        reuse.all_levels_repeat_miss.sum(),
+        reuse.full_records.sum(),
+        reuse.maximum.sum(),
+        reuse.cautious_maximum.sum(),
+        reuse.first_round.sum(),
+        reuse.flexible_records.sum(),
+    ) != (552, 265, 136, 75, 55, 1950, 1663, 1820, 416, 1947):
+        raise ValueError("Update reuse text")
     oth = load(HERE / "other_results.csv")
     m = load(HERE / "materials.csv")
     rankings = concatenate("predictions")
@@ -308,6 +368,9 @@ def display(check):
         other=138,
         blood=158,
         updated=5,
+        archive=137,
+        skip=136,
+        strict=75,
     ):
         raise ValueError(str(tags))
     page = (HERE / "report.html").read_text()
@@ -357,12 +420,12 @@ def display(check):
         + detail(
             "93",
             "A second level",
-            "One level is available. For 36 of these we also need a repeat there.",
+            "We can keep one measured level. Only one of these 93 can still pass if we keep its old readings.",
         )
         + detail(
             "44",
             "Repeats only",
-            "Both levels were measured. We need another plate at one or both levels.",
+            "Both levels were measured. More readings would fill out the records. All 44 already missed the gene target.",
         )
         + detail(
             "158",
@@ -391,6 +454,13 @@ def display(check):
         "BUDGET": table,
         "BARS": summaries,
         "REPLAY": history,
+        "SAVINGS": bars(
+            [
+                ("Complete every record", 1950, ""),
+                ("Keep only repeated misses", 1820, ""),
+                ("Keep every miss", 1663, "last"),
+            ]
+        ),
         "GAPS": needs,
         "OTHER": other,
         "JSON": json.dumps(
@@ -440,6 +510,9 @@ def display(check):
     for label, data in {
         "comparisons": g,
         "updates": updates,
+        "reuse": reuse,
+        "reuse-levels": reuse_levels,
+        "reuse-summary": reuse_stats,
         "peak-checks": peaks,
         "lab-levels": levels,
         "replay": replay,

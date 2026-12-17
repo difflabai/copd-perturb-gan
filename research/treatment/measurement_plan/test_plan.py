@@ -13,9 +13,90 @@ from common import HEAD, HERE, KEYS, LABELS, MISSING, MODELS, REPO, keymerge, lo
 from exposure import CARG, UME, VSM, amounts, free_peak, outcome
 from order import alternative
 from rank import ordering
+from reuse import cheapest, choose, cost
 
 
 class Planning(unittest.TestCase):
+    def test_minimum_counts_exhaustive(self):
+        for pattern in it.product([0, 1, 2, 3], repeat=5):
+            counts = {2**i: n for i, n in enumerate(pattern) if n}
+            earlier = choose(counts)
+            if counts:
+                self.assertEqual(earlier, tuple(sorted(counts, reverse=True)[:2]))
+            independent = min(
+                max(2 - counts.get(a, 0), 0) + max(2 - counts.get(b, 0), 0)
+                for a, b in it.combinations([0.125, 0.25, 1, 2, 4, 8, 16], 2)
+            )
+            self.assertEqual(cost(cheapest(counts), counts), independent)
+        self.assertEqual(choose({1: 2, 1.9: 3}), (1.9,))
+        self.assertEqual(choose({1: 2, 2: 3}), (2, 1))
+        self.assertEqual(cheapest({1: 2, 1.9: 1, 2.2: 1, 5: 1}), (5, 1))
+
+    def test_reuse_assignments(self):
+        rows = concatenate("reuse")
+        levels = concatenate("reuse_levels")
+        measured = rows[rows.observed_levels.gt(0)]
+        self.assertEqual(len(measured), 137)
+        self.assertEqual(
+            measured.loc[~measured.already_missed, "name"].tolist(), ["bupropion"]
+        )
+        self.assertEqual(measured.model_first.sum(), 11)
+        self.assertEqual(measured.growth_plan.sum(), 0)
+        self.assertEqual(measured[measured.model_first].already_missed.sum(), 10)
+        self.assertEqual(measured.already_missed.sum(), 136)
+        self.assertEqual(measured.required_repeat_miss.sum(), 75)
+        self.assertEqual(measured.all_levels_repeat_miss.sum(), 55)
+        for f in ["any_retained_order", "any_two", "any_level_can_contribute"]:
+            self.assertTrue((measured[f] == ~measured.already_missed).all())
+        self.assertEqual(sum(measured.full_records[measured.already_missed]), 287)
+        self.assertEqual(sum(measured.full_records[measured.required_repeat_miss]), 130)
+        self.assertEqual(
+            sum(measured.full_records[measured.all_levels_repeat_miss]), 110
+        )
+        self.assertEqual(len(levels), 265)
+        self.assertEqual(levels.plates.sum(), 422)
+        self.assertEqual(levels.plates.gt(1).sum(), 83)
+        self.assertEqual(
+            (rows.first_round.sum(), rows.maximum.sum(), rows.flexible_records.sum()),
+            (416, 1663, 1947),
+        )
+        self.assertEqual(
+            set(rows.name[rows.flexible_records.lt(rows.full_records)]),
+            {"carbamazepine", "ketoprofen", "chlorthalidone"},
+        )
+        self.assertEqual(
+            set(levels.name[levels.direct_hits.gt(0)]),
+            {"vandetanib", "penicillin g", "bupropion"},
+        )
+        self.assertTrue(
+            levels.direct_hits.le(1).all() and levels.particle_hits.le(1).all()
+        )
+        self.assertTrue(
+            levels.direct_rest.dropna()
+            .le(levels.direct_cut[levels.direct_rest.notna()])
+            .all()
+        )
+        self.assertFalse(levels[levels.plates.eq(1)].repeat_miss.any())
+
+    def test_reuse_no_implicit_cross_level_match(self):
+        x = concatenate("reuse_levels")
+        y = load(REPO / "docs/comparisons/first-tests.csv")
+        q = x.merge(y, on=KEYS, validate="m:1")
+        for name in ["first_level_uM", "other_level_uM"]:
+            self.assertFalse(q[name].eq(q.level_uM).any())
+        splits = concatenate("reuse_splits")
+        self.assertEqual(len(splits), 240)
+        self.assertFalse(splits.rest_direct.isna().any())
+        # Every first-plate choice must disagree with at least one required part.
+        for d in LABELS:
+            a = load(HERE / d / "reuse_splits.csv")
+            b = load(HERE / d / "reuse_levels.csv")
+            b = b[b.plates.gt(1)].rename(columns={"level_uM": "pert_dose"})
+            m = a.merge(b, on=["key", "pert_dose"], validate="m:1")
+            self.assertEqual(len(m), len(a))
+            for x, cut in [("direct", "direct_cut"), ("separate", "particle_cut")]:
+                self.assertFalse((m[x].gt(m[cut]) & m["rest_" + x].gt(m[cut])).any())
+
     def test_free_peaks_and_pair_limits(self):
         self.assertAlmostEqual(
             free_peak(759, "pg/mL", 428.596, 0.11), 0.00019479883153365873
@@ -304,6 +385,8 @@ class Planning(unittest.TestCase):
         self.assertEqual(len([r for r in rows if "four" in r["tags"]]), 4)
         self.assertEqual(sum("signals" in v["tags"] for v in rows), 7)
         self.assertEqual(sum("updated" in v["tags"] for v in rows), 5)
+        self.assertEqual(sum("skip" in v["tags"] for v in rows), 136)
+        self.assertEqual(sum("strict" in v["tags"] for v in rows), 75)
 
 
 if __name__ == "__main__":
