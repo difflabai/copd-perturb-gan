@@ -6,6 +6,8 @@
 
 ![COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.](docs/decision.svg)
 
+**We can put 68 readings on hold.** For 40 medicines, a repeated miss at one level means that measuring the other level can’t make that pair pass. [Which missing tests could wait?](research/treatment/split_studies/README.md)
+
 **We found two lab levels for 11 more medicines in other cells.** None repeated the gene change at both levels. We still need the lung cell tests. [What did four more studies add?](research/treatment/new_screens/README.md)
 
 **Blood data alone didn’t uncover a new lead.** Of 85 drugs with uncertain blood levels, 44 still lack a pair of usable lab tests. The other 41 fell short wherever we could compare two levels. [What would close the gaps?](research/treatment/free_drug/README.md)
