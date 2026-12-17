@@ -32,6 +32,7 @@ from treatment.active_forms import display as forms
 from treatment.repeat_value import display as again
 from treatment.cell_readouts import display as marker
 from treatment.tracked_times import display as clock
+from treatment.shared_placebo import display as shared_placebo
 from treatment.trial_events import display as trial_events
 from treatment.split_studies import display as split_studies
 from treatment.new_screens import display as new_screens
@@ -425,6 +426,8 @@ def build():
         ROOT / "docs/missing-tests.csv": (HERE / "treatment/what_changes/gaps.csv").read_text(),
         ROOT / "docs/test-options.csv": (HERE / "treatment/what_changes/options.csv").read_text(),
         ROOT / "docs/closest.csv": (HERE / "treatment/what_changes/closest.csv").read_text(),
+        ROOT / "docs/shared-placebo.svg": shared_placebo.svg(),
+        ROOT / "docs/shared-placebo.csv": (HERE / "treatment/shared_placebo/medicines.csv").read_text(),
         ROOT / "docs/trial-events.svg": trial_events.svg(),
         ROOT / "docs/trial-events.csv": (HERE / "treatment/trial_events/lookup.csv").read_text(),
         ROOT / "docs/split-studies.svg": split_studies.svg(),
