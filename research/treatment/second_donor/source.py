@@ -14,7 +14,7 @@ ROOT = HERE.parent
 ROUND = ROOT.parent / "rounds/2026-12-17-second-donor"
 BONE = Path(os.environ["BONE"]) / "research/treatment"
 LIB = BONE / "formation_library"
-sys.path.insert(0, str(LIB))
+sys.path.append(str(LIB))
 import library
 from library import stamp
 

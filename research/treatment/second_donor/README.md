@@ -6,6 +6,8 @@
 
 **The three strongest initial readings failed with fresh material.** Dyclonine, chlorothiazide and pinacidil ranked first through third in both donors. Each fell short on repurchase. Two donors can agree and still point us in the wrong direction. A larger cluster does not tell us whether an airway clears mucus, keeps a protective barrier or helps someone breathe.
 
+**What did the models add?** We could now compare 817 compounds with both donors and gene data. The first reading found five high results in the other donor in five choices. The ParticleGAN and CellGemma combination found zero. [See what happened when we used both](MODELS.md).
+
 ## Could we do less work?
 
 Each person’s cells gave 1,277 readings. We used the first to decide which results we would pay to repeat. This is a replay of an existing study. We ordered donor 1 first and then checked both directions.
