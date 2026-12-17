@@ -8,6 +8,8 @@
 
 **Losartan is worth another look for serious flare-ups.** Two trials reported fewer people with one on losartan. The larger trial leaves room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. [Check the two flare-up counts](trial_events/README.md)
 
+**Keep the side-by-side tests.** Separate readings got the order right 59% of the time when both drugs fit our blood estimates and growth checks. With just 39 drugs, that could be luck. [Can we compare more drugs?](plate_references/README.md)
+
 **We could check melatonin and tirbanibulin at two levels.** Neither met the gene target in lung cells. The blood estimates came from other uses, including an experimental cancer treatment. [See the 11 lab readings](other_routes/README.md)
 
 **We found safety comparisons for five more medicines.** Baricitinib was on our list for lung cell tests. In a lupus trial, about 10 in 100 people at either dose had a serious event, compared with 5 in 100 on placebo. [Compare the two doses](shared_placebo/README.md)
