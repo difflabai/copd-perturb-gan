@@ -4,6 +4,8 @@
 
 **We also found enough data to rank 24 more of the 710 gaps.** Earlier readings already fell short in 13. Eleven need measurements at both selected levels in the target cells. Predictions alone cannot fill the gaps. [Look up the 24](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=extension)
 
+**We checked 90 more predictions at one amount.** None met the gene target twice. In the separate two-amount test, CellGemma alone missed the only repeated signal. Both ParticleGAN runs and all five simpler methods found it. [How much the models helped](GEMMA.md)
+
 **We’d set aside 75 tests with repeat misses.** That would save 130 readings. In the Alzheimer’s study, a single miss sometimes hid two positives in other samples. [What we learned by hiding repeats](SINGLE.md) · [How the 710 gaps break down](https://difflabai.github.io/copd-perturb-gan/comparisons/#missing)
 
 ## Which missing tests matter most?

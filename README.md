@@ -6,7 +6,7 @@
 
 ![COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.](docs/decision.svg)
 
-**We could check predictions for 123 medicines, up from 45.** None passed the repeat gene test. For 11 of them we had only one or two other cell lines to predict from. [See how we found more comparisons](https://difflabai.github.io/copd-perturb-gan/comparisons/#added)
+**We checked 123 medicines at two amounts, up from 45.** None passed the repeat gene test. [Another 50 had repeats at one amount](https://difflabai.github.io/copd-perturb-gan/comparisons/#gemma). None passed there either. [How we found more comparisons](https://difflabai.github.io/copd-perturb-gan/comparisons/#added)
 
 **Losartan is worth studying for serious flare-ups.** Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. [Compare the two trials](research/treatment/trial_events/README.md)
 

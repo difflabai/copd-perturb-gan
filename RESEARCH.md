@@ -8,7 +8,7 @@ In the original screen, **170 of 529 medicines** fell short and **359** lacked d
 
 ![COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.](docs/decision.svg)
 
-**We could check predictions for 123 medicines, up from 45.** None passed the repeat gene test. For 11 of them we had only one or two other cell lines to predict from. [See how we found more comparisons](https://difflabai.github.io/copd-perturb-gan/comparisons/#added)
+**We checked 123 medicines at two amounts, up from 45.** None passed the repeat gene test. [Another 50 had repeats at one amount](https://difflabai.github.io/copd-perturb-gan/comparisons/#gemma). None passed there either. [How we found more comparisons](https://difflabai.github.io/copd-perturb-gan/comparisons/#added)
 
 **Losartan is worth studying for serious flare-ups.** Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. [Compare the two trials](#trial-events)
 
@@ -1530,6 +1530,30 @@ At two exact concentrations no higher than 1.25 µM in A549 at 24 hours, the fir
 | Rest | 0 / 10 | 0 |
 | Generated | 0 / 10 | 0 |
 | Share positive | 0 / 10 | 0 |
+
+### COPD · can we use one drug concentration?
+
+At one concentration after 24 hours in A549, the first RNA plate and the remaining plates combined must each beat the original gene threshold. Historical check. Each method picks 10 of 50 drugs without an eligible pair. This tests a prediction. Passing at one concentration cannot establish a two-level signal or a treatment benefit. [Source](research/rounds/2026-12-17-matched-gemma/PROTOCOL.md) · [Registered lists](research/rounds/2026-12-17-matched-gemma/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| CellGemma drug | 0 / 10 | 0 |
+| CellGemma generated | 0 / 10 | 0 |
+| CellGemma measured | 0 / 10 | 0 |
+| CellGemma only | 0 / 10 | 0 |
+| Direct ridge | 0 / 10 | 0 |
+| Full ridge | 0 / 10 | 0 |
+| Gaussian 22 | 0 / 10 | 0 |
+| Gaussian 251 | 0 / 10 | 0 |
+| Mean | 0 / 10 | 0 |
+| Median | 0 / 10 | 0 |
+| ParticleGAN 22 | 0 / 10 | 0 |
+| ParticleGAN 251 | 0 / 10 | 0 |
+| Reference ridge | 0 / 10 | 0 |
+| Uniform 22 | 0 / 10 | 0 |
+| Uniform 251 | 0 / 10 | 0 |
+| Without CellGemma 22 | 0 / 10 | 0 |
+| Without CellGemma 251 | 0 / 10 | 0 |
 
 ### COPD · two levels within the blood estimate
 

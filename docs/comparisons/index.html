@@ -116,7 +116,7 @@ footer p{max-width:76ch}
 <figcaption>The last 14 rely on one or two other cell lines. Our <a href="#fewer">check with hidden data</a> shows why those rankings need extra caution.</figcaption>
 </figure>
 </section>
-<nav class="links" aria-label="On this page"><a href="#added">New results</a><a href="#fewer">Less data</a><a href="#models">Is ParticleGAN helping?</a><a href="#why">19 shared tests</a><a href="#missing">710 gaps</a><a href="#reuse">What can we skip?</a><a href="#find?show=all">Find a medicine</a><a href="#sources">Sources</a></nav>
+<nav class="links" aria-label="On this page"><a href="#added">New results</a><a href="#fewer">Less data</a><a href="#gemma">CellGemma</a><a href="#models">Is ParticleGAN helping?</a><a href="#why">19 shared tests</a><a href="#missing">710 gaps</a><a href="#reuse">What can we skip?</a><a href="#find?show=all">Find a medicine</a><a href="#sources">Sources</a></nav>
 <section id="added">
 <p class="tag">Testing predictions against real measurements</p>
 <h2>Did any extra drug pass?</h2>
@@ -161,6 +161,29 @@ footer p{max-width:76ch}
 <p><strong>All six rankings picked bortezomib first</strong> among 26 unresolved bone comparisons. But all three available readings at the lower amount fell short and several screens raised growth warnings. Filling in the higher amount cannot rescue that pair if we keep the low readings.</p>
 <p>Only one of the 24 has three reference lines. The 11 open pairs would answer a different question from the shared model tests below. Neither a prediction nor a growth check can stand in for the missing result.</p>
 <p><a href="#find?show=extension&amp;q=bortezomib">See bortezomib</a> · <a href="additional-gaps.csv">The 24 added predictions</a> · <a href="expanded-ranks.csv">All 162 rankings</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/COVERAGE.md">Methods and limits</a></p>
+</details>
+</section>
+<section id="gemma">
+<p class="tag">One concentration instead of two</p>
+<h2>Can AI fill in missing lab results?</h2>
+<div class="cols"><div>
+<p class="big"><strong>We still need measurements from other cells.</strong> We asked Google’s CellGemma to help predict gene activity at the exact amounts tested in the lab. We then used ParticleGAN to combine those predictions with readings from other cells.</p>
+<p>We could check <strong>90 more predictions</strong> at one amount. That covered 50 COPD, 33 osteoporosis and 7 Alzheimer’s comparisons. None met the gene target twice. With no successes to find, this test couldn’t tell us which method finds more.</p>
+<p>We already knew that 80 had a miss elsewhere in the analysis. The other ten had fallen short in the original search. This adds no new reason to rule out a medicine.</p>
+</div><figure>
+<h3>Where did the one signal rank?</h3>
+<p>In a <strong>separate check at two amounts</strong>, pralatrexate was the only drug to meet the gene target. Here’s where it ranked among 122 drugs in the bone study.</p>
+<table><thead><tr><th scope="col">Method</th><th scope="col">Rank</th><th scope="col">Top ten?</th></tr></thead>
+<tbody><tr><th scope="row">Middle reading from other cells</th><td>1</td><td>Yes</td></tr>
+<tr><th scope="row">ParticleGAN with CellGemma</th><td>2</td><td>Yes</td></tr>
+<tr><th scope="row">ParticleGAN with CellGemma switched off</th><td>2</td><td>Yes</td></tr>
+<tr><th scope="row">CellGemma on its own</th><td>20</td><td>No</td></tr></tbody></table>
+<figcaption>Both ParticleGAN runs agreed. Pralatrexate raised a cell growth warning. This gene result gives us no reason to try it for osteoporosis.</figcaption>
+</figure></div>
+<details><summary>What did matching the exact amounts change?</summary>
+<p>The old CellGemma files covered 190 of 255 comparisons at a fixed amount. We can now score all 255 at both amounts. Removing CellGemma from the combined model changed some picks, but neither run found an extra signal. The simpler methods all found the same one.</p>
+<p>For 45 of the 90 new checks, the amount lay outside the range used to train the predictors. Only 16 used one of the exact amounts in the unresolved two-level rankings. The earlier results were known. These comparisons cannot establish that a drug helps people.</p>
+<p><a href="one-amount.csv">90 single amounts</a> · <a href="gemma-pairs.csv">255 pairs</a> · <a href="gemma-scores.csv">How each method did</a> · <a href="gemma-gaps.csv">162 predictions without complete results</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/GEMMA.md">What we tested</a></p>
 </details>
 </section>
 <section id="models">

@@ -637,6 +637,67 @@ def plate_panel():
     }
 
 
+def matched_panel():
+    def collect(name):
+        return pd.concat(
+            [load(HERE / "concentration" / d / (name + ".csv")) for d in DISEASES],
+            ignore_index=True,
+        )
+
+    one = collect("one")
+    pairs = collect("pairs")
+    pending = collect("pending")
+    scores = collect("scores")
+    gains = collect("gains")
+    single = one[one.original_gap]
+    seen = pairs[pairs.pass_direct]
+    full = scores[scores.subset.eq("all")]
+    basic = ["Median", "Mean", "Direct ridge", "Reference ridge", "Full ridge"]
+    with_model = ["ParticleGAN 22", "ParticleGAN 251"]
+    without = ["Without CellGemma 22", "Without CellGemma 251"]
+    names = [*basic, *with_model, *without, "CellGemma only"]
+    pos = seen[["Rank " + m for m in names]].values.tolist()
+    if (
+        one.groupby("disease").size().to_dict() != {"copd": 50, "osteo": 33, "alz": 7}
+        or one.key.nunique() != 79
+        or one.pass_direct.any()
+        or one.pass_generated.any()
+        or len(single) != 80
+        or not single.already_missed.all()
+        or single.in_retained_plan.sum() != 74
+        or single.same_pending_level.sum() != 16
+        or one["within training range"].sum() != 45
+        or one.shared_project.sum() != 89
+        or len(pairs) != 255
+        or len(pending) != 162
+        or seen.name.tolist() != ["pralatrexate"]
+        or not seen.nearby_warning.all()
+        or pos != [[1, 2, 2, 2, 2, 2, 2, 2, 2, 20]]
+        or not seen.disease.eq("osteo").all()
+        or not full[full.method.isin(names)]
+        .groupby(["disease", "comparison"])
+        .size()
+        .eq(len(names))
+        .all()
+        or full.unresolved.any()
+        or gains.clears.any()
+    ):
+        raise ValueError("Update exact-concentration results")
+    for d in DISEASES:
+        verdict = json.loads((HERE / "concentration" / d / "decision.json").read_text())
+        if any(verdict.values()):
+            raise ValueError("Reconsider model choice")
+    return {
+        "one-amount": one,
+        "gemma-pairs": pairs,
+        "gemma-gaps": pending,
+        "gemma-scores": scores,
+        "gemma-gains": gains,
+        "gemma-overlap": collect("overlap"),
+        "gemma-slots": collect("pending_counts"),
+    }
+
+
 def display(check):
     g = load(HERE / "gaps.csv")
     stage, first_files = plate_panel()
@@ -979,6 +1040,7 @@ def display(check):
     for label, data in {
         **extra_files,
         **first_files,
+        **matched_panel(),
         "comparisons": g,
         "shared-tests": tests[tests.tests_both],
         "all-tests": tests,
