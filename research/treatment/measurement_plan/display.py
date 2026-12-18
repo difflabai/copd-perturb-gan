@@ -125,11 +125,33 @@ def status(r):
     ):
         raise ValueError("Unexpected result link")
     tags = []
+    if r.stage == "one repeat":
+        tags.append("onelevel")
+    elif r.stage == "single plates":
+        tags.append("single")
+    elif r.stage == "no level":
+        tags.append("absent")
     warning = ""
     plan = ""
     other = ""
     detail = r.reason
     more = []
+    if r.stage == "single plates":
+        more.append(
+            "At the earlier levels, no amount has more than one plate. A single reading cannot establish a repeat."
+        )
+        if r.all_matched:
+            more.append(
+                "At every retained amount, a drug from a different family had two follow-up plates. That checks the shortcut. This medicine still needs its own data."
+            )
+        else:
+            more.append(
+                "At one or more of these amounts, no drug from a different family had two follow-up plates in range."
+            )
+    elif r.stage == "one repeat":
+        more.append(
+            "At least one amount had two or more plates. A complete test needs repeats at two different amounts."
+        )
     original = "Original comparison · " + MISSING[r.missing]
     if pd.notna(r.minimum):
         original += f" Completing the record at the original levels needs {plural(r.minimum, 'new plate reading')}."
@@ -560,8 +582,67 @@ def coverage_panel(decisions):
     return table, gain, loss, files
 
 
+def plate_panel():
+    def table(name):
+        return pd.concat(
+            [load(HERE / "single_plate" / d / (name + ".csv")) for d in LABELS],
+            ignore_index=True,
+        )
+
+    g = table("gaps")
+    lone = table("single")
+    cells = table("groups")
+    level = table("levels")
+    counts = table("summary")
+    only = lone[lone["view"].eq("direct")]
+    keys = ["disease", "key"]
+    match = only.three_families.gt(0).groupby([only.disease, only.key]).all()
+    g = g.join(match.rename("all_matched"), on=keys, validate="1:1")
+    limited = level[level.in_range & level["view"].eq("direct")]
+    misses = limited[limited.first_miss & limited.two_available]
+    check = cells[cells.first_miss & cells.plates.ge(3)]
+    if (
+        g.stage.value_counts().to_dict()
+        != {
+            "one repeat": 80,
+            "single plates": 57,
+            "no level": 415,
+            "exposure": 152,
+            "identity": 6,
+        }
+        or not g.all_matched.notna().equals(g.stage.eq("single plates"))
+        or check.groupby("disease").size().to_dict()
+        != {"alz": 46, "copd": 316, "osteo": 173}
+        or len(only) != 78
+        or len(match) != 57
+        or match.sum() != 17
+        or only.three_families.gt(0).sum() != 31
+        or len(limited) != 1383
+        or len(misses) != 535
+        or misses["first two after miss"].eq(True).any()
+        or misses["any two after miss"].eq(True).sum() != 6
+        or check.later_hits.ge(2).sum() != 6
+        or not check[check.later_hits.ge(2)].disease.eq("alz").all()
+        or check.two_in_one_label.sum() != 4
+        or check.two_in_first_label.sum() != 1
+        or check[check.two_in_first_group].name.tolist() != ["belinostat"]
+    ):
+        raise ValueError("Update first-reading counts")
+    return g[keys + ["stage", "all_matched"]], {
+        "first-misses": counts,
+        "repeat-groups": cells,
+        "single-readings": lone,
+        "repeat-levels": level,
+        "gap-types": g,
+    }
+
+
 def display(check):
     g = load(HERE / "gaps.csv")
+    stage, first_files = plate_panel()
+    g = g.merge(stage, on=["disease", "key"], how="left", validate="1:1")
+    if g.stage.isna().any():
+        raise ValueError("No measurement status")
     sides, tests, matched = response_panel()
     g = g.merge(
         sides[
@@ -728,6 +809,9 @@ def display(check):
         archive=137,
         skip=136,
         strict=75,
+        onelevel=80,
+        single=57,
+        absent=415,
         both=19,
         stable=5,
         combined=50,
@@ -796,17 +880,17 @@ def display(check):
         detail(
             "415",
             "Two new levels",
-            "No usable readings at the levels we need. Start with one reading before asking for repeats.",
+            'These <a href="#find?show=absent">415 comparisons</a> lack readings in range. Start with one amount.',
         )
         + detail(
-            "93",
-            "A second level",
-            "We can keep one measured level. Only one of these 93 can still pass if we keep its old readings.",
+            "80",
+            "One repeated level",
+            'We can test a prediction at <a href="#find?show=onelevel">one amount</a>. All 80 need more data to check two amounts.',
         )
         + detail(
-            "44",
-            "Repeats only",
-            "Both levels were measured. More readings would fill out the records. All 44 already missed the gene target.",
+            "57",
+            "Single readings",
+            'We can check a <a href="#find?show=single">first reading</a>. A repeat would tell us whether it holds up.',
         )
         + detail(
             "158",
@@ -894,6 +978,7 @@ def display(check):
     )
     for label, data in {
         **extra_files,
+        **first_files,
         "comparisons": g,
         "shared-tests": tests[tests.tests_both],
         "all-tests": tests,

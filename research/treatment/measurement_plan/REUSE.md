@@ -13,6 +13,8 @@
 
 The last two columns count new readings across **552 comparisons**. Each needs two plates at each of two levels. The remaining 158 of the original 710 needed blood or identity checks first and stay separate, including [five with updated blood evidence](EXPOSURE.md).
 
+**For planning we would use the 75 backed by repeat misses.** New results can disagree with a first miss. We [hid the repeats](SINGLE.md) to check how often that happened.
+
 ## Why did only one stay open?
 
 We went back to individual lab samples. A drug needs to clear the gene threshold twice at each level. If one result misses, a new reading cannot undo it under this rule.

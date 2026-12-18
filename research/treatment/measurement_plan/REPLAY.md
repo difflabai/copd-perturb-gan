@@ -16,6 +16,7 @@ do
   python -B audit.py "$d" --check
   python -B order.py "$d" --check
   python -B reuse.py "$d" --check
+  python -B single_reading.py "$d" --check
   python -B response.py "$d" --replay --check
   python -B response_check.py "$d" --check
   python -B coverage_scores.py "$d" --check
@@ -27,7 +28,7 @@ python -B exposure.py --check
 python -B margins.py --check
 python -B same_amounts.py --check
 python -B display.py --check
-python -B -m unittest test_plan test_responses test_coverage
+python -B -m unittest test_plan test_responses test_coverage test_single
 ```
 
 For the full plate replay, follow [individual wells](../individual_wells/REPLAY.md) to build the separate target-line cache. Export LINCS as there. Add `--cache "$CACHE"` to the order and per-disease reuse commands to recompute the remaining plate vectors directly from instances.npz. The individual sample order and the 978-gene matrix are checked against the earlier data. The source audit uses the plate and well summaries and verifies hashes in first_options.csv through SHA256SUMS. To rebuild the source cell inputs and ParticleGAN proposals, use [paired levels](../paired_levels/REPLAY.md) and its own separate cache in each checkout.
@@ -72,3 +73,13 @@ The [sample roster](coverage/reference_samples.csv) can reuse a sample in differ
 The [retained-level analysis](REUSE.md) is independent of the model comparison. The coverage ledger uses the earlier highest qualifying levels. In the reuse files the suffixes “possible” and “any order” mean that no required measured part rules out a future pass. These columns are true by construction when there are no readings. Check observed_levels before interpreting them. The field any_level_can_contribute is blank for those rows. One measured plate can still pass only if it already cleared the cutoff.
 
 The 83 repeated levels have individual projections for each possible first plate in the reuse_splits files. The rest columns project the mean of the remaining vectors. There are no rest scores for single plates. The other columns include the counts for the separate check drawing two actual plates without replacement. A strict miss requires at least two distinct plates, no individual hit on either pattern and a miss on both pooled scores at a required amount. The all_levels_repeat_miss field applies this stricter rule to every measured amount, including alternatives. Cost fields charge only missing plates at fixed amounts, with the flexible fields separately minimizing technical coverage across allowable pairs. Hashes are in reuse_files.json in each disease folder.
+
+## Check what a first miss can hide
+
+Read [the plan](SINGLE_PLAN.md) and [the results](SINGLE.md). The 57 with single readings and 80 with a repeated concentration come from grouping **all** observed levels for the same original question. Count only the retained levels when estimating the 1,950 readings still needed. A repeat miss at a required concentration means every individual plate and their aggregate missed in both profiles. The stricter alternative requires this at every measured concentration in range.
+
+Run `python -B single_reading.py "$d" --cache "$CACHE" --check` for each project with the individual plate cache described above. The script rebuilds plate values, uses the original hash order and computes the average vector of the remaining plates before projection. The small replay without the cache uses the compressed results under `single_plate` and verifies the plate list and first and pooled scores. The original material audit is repeated by `coverage_inputs.py`. The alternate test at 10 µM uses that exact level even where it exceeds the original estimate. Keep its counts separate.
+
+The records for the first two, any two and a separate project all retain the same first plate. The separate-project check uses two plates from outside the first project. Those two may be from the same project as each other. In the separate any-order check a level with at least one miss and at least two positive plates can hide two positives. Positives must use the same profile. For the family mean, average over eligible initial misses for each family, then average the family rates. A chemical family can appear more than once across these studies.
+
+After seeing the six exceptions we joined `solvent_repeats/included.csv.gz` by key, concentration and RNA plate to check exact reported cell labels and the earlier matched material and plate position groups. An unassigned group is never matched to another missing group. Cell group, project and plate do not establish donor independence. The [source analysis](https://github.com/difflabai/alz-perturb-gan/blob/main/research/treatment/solvent_repeats/README.md) checks shared solvent positions and the original two-level decisions.
