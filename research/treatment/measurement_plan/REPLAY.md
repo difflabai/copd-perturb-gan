@@ -21,6 +21,8 @@ do
   python -B response_check.py "$d" --check
   python -B coverage_scores.py "$d" --check
   python -B coverage_check.py "$d" --check
+  python -B gemma_rank.py "$d" --replay --check
+  python -B gemma_check.py "$d" --check
 done
 python -B reuse.py all --check
 python -B combine.py --check
@@ -28,7 +30,7 @@ python -B exposure.py --check
 python -B margins.py --check
 python -B same_amounts.py --check
 python -B display.py --check
-python -B -m unittest test_plan test_responses test_coverage test_single
+python -B -m unittest test_plan test_responses test_coverage test_single test_gemma
 ```
 
 For the full plate replay, follow [individual wells](../individual_wells/REPLAY.md) to build the separate target-line cache. Export LINCS as there. Add `--cache "$CACHE"` to the order and per-disease reuse commands to recompute the remaining plate vectors directly from instances.npz. The individual sample order and the 978-gene matrix are checked against the earlier data. The source audit uses the plate and well summaries and verifies hashes in first_options.csv through SHA256SUMS. To rebuild the source cell inputs and ParticleGAN proposals, use [paired levels](../paired_levels/REPLAY.md) and its own separate cache in each checkout.
@@ -83,3 +85,23 @@ Run `python -B single_reading.py "$d" --cache "$CACHE" --check` for each project
 The records for the first two, any two and a separate project all retain the same first plate. The separate-project check uses two plates from outside the first project. Those two may be from the same project as each other. In the separate any-order check a level with at least one miss and at least two positive plates can hide two positives. Positives must use the same profile. For the family mean, average over eligible initial misses for each family, then average the family rates. A chemical family can appear more than once across these studies.
 
 After seeing the six exceptions we joined `solvent_repeats/included.csv.gz` by key, concentration and RNA plate to check exact reported cell labels and the earlier matched material and plate position groups. An unassigned group is never matched to another missing group. Cell group, project and plate do not establish donor independence. The [source analysis](https://github.com/difflabai/alz-perturb-gan/blob/main/research/treatment/solvent_repeats/README.md) checks shared solvent positions and the original two-level decisions.
+
+## Match CellGemma to concentrations in the archive
+
+See [the question fixed before inference](GEMMA_PLAN.md). The offline commands above check all saved states, replay the proposal search from saved proposals and verify the lists and outcomes. Use the three main branches with the 2026-12-17-matched-gemma round included. For a full rebuild use the [current packages](../requirements.txt), the public archive cache above, a new CACHE_GEMMA directory, and the [model and chemistry setup](../mechanisms/REPLAY.md#source-material). Set GEMMA, TARGETS, BRIDGE and MEDROOT as there. Use ParticleGAN 0.18.1 with the [current ALZ formulation](../current_v17/RELEASE.md). The test uses only the CellGemma portion of the earlier model setup.
+
+```bash
+export CACHE_GEMMA GEMMA TARGETS BRIDGE MEDROOT
+mkdir -p "$CACHE_GEMMA"
+python -B gemma_inputs.py "$CACHE_EXTRA" "$LINCS" "$LEGACY" --check
+python -B gemma_inputs.py "$CACHE_GEMMA" "$LINCS" "$LEGACY" --workers 6
+for d in copd osteo alz
+do
+  python -B gemma_features.py "$d" --cache "$CACHE_GEMMA" --check
+  python -B gemma_forward.py "$d" --device cuda:0
+  python -B gemma_rank.py "$d" --replay --check
+  python -B gemma_check.py "$d" --check
+done
+```
+
+The normal GPU check compares all states against the saved bfloat16 bits. The inference cache rechecks every hundredth state from a fresh forward pass. Use an empty vectors directory to run the full model on every input. Exact GPU reproduction requires the same hardware and software as inference.json. To refit both ParticleGAN searches drop `--replay`, keeping `--check`. A new analysis should use a separate checkout. Only use `gemma_forward.py --write` there to replace state archives and hashes. Keep an independent copy of the earlier locked lists.
