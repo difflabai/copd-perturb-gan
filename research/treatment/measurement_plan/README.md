@@ -4,6 +4,8 @@
 
 **We also found enough data to rank 24 more of the 710 gaps.** Earlier readings already fell short in 13. Eleven need measurements at both selected levels in the target cells. Predictions alone cannot fill the gaps. [Look up the 24](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=extension)
 
+**We’d set aside 75 tests with repeat misses.** That would save 130 readings. In the Alzheimer’s study, a single miss sometimes hid two positives in other samples. [What we learned by hiding repeats](SINGLE.md) · [How the 710 gaps break down](https://difflabai.github.io/copd-perturb-gan/comparisons/#missing)
+
 ## Which missing tests matter most?
 
 **19 tests would help us judge two versions of the drug search.** The original lists need 29 results and the corrected lists need 40. We only need 50 distinct drug and disease tests to learn all six differences in hit counts per disease in each version, if we keep earlier misses. No new medicine passed both lab checks. The original 710 incomplete comparisons remain open.

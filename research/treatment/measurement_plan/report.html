@@ -101,7 +101,7 @@ footer p{max-width:76ch}
 <main class="wrap">
 <section class="top" aria-labelledby="main">
 <div>
-<p class="tag">Drug search · 17 December 2026</p>
+<p class="tag">Drug search · 18 December 2026</p>
 <h1 id="main">Can we compare more medicines?</h1>
 <p class="big"><strong>Yes. We went from 85 comparisons to 241</strong> by matching the drug amounts more carefully and using measurements in other cells. We checked 14 more with less data.</p>
 <p><strong>No new treatment emerged.</strong> Only one drug showed a repeat gene signal. A separate test raised a warning about cell growth.</p>
@@ -114,7 +114,7 @@ footer p{max-width:76ch}
 <figcaption>The last 14 rely on one or two other cell lines. Our <a href="#fewer">check with hidden data</a> shows why those rankings need extra caution.</figcaption>
 </figure>
 </section>
-<nav class="links" aria-label="On this page"><a href="#added">New results</a><a href="#fewer">Less data</a><a href="#models">Is ParticleGAN helping?</a><a href="#why">19 shared tests</a><a href="#reuse">What can we skip?</a><a href="#find?show=all">Find a medicine</a><a href="#sources">Sources</a></nav>
+<nav class="links" aria-label="On this page"><a href="#added">New results</a><a href="#fewer">Less data</a><a href="#models">Is ParticleGAN helping?</a><a href="#why">19 shared tests</a><a href="#missing">710 gaps</a><a href="#reuse">What can we skip?</a><a href="#find?show=all">Find a medicine</a><a href="#sources">Sources</a></nav>
 <section id="added">
 <p class="tag">Testing predictions against real measurements</p>
 <h2>Did any extra drug pass?</h2>
@@ -233,7 +233,7 @@ footer p{max-width:76ch}
 <p class="tag">Using past results</p>
 <h2>What can we skip?</h2>
 <div class="cols"><div>
-<p><strong>We can skip 136 tests if we keep the old readings.</strong> A drug has to change gene activity twice at each of two levels. Once a reading falls short, filling in the blanks cannot make those same levels pass.</p>
+<p><strong>We’d set aside 75 tests backed by repeat misses.</strong> That saves 130 readings. We could set aside 136 tests if we keep every miss, even a single reading. A drug has to change gene activity twice at each of two levels. Once a reading falls short, filling in the blanks cannot make those same levels pass.</p>
 <p>Of 552 incomplete comparisons with a usable blood estimate and a verified drug, 137 already had a lab result in range. <strong>Only one could still pass</strong> while keeping a measured level. That was <a href="#find?show=archive&amp;disease=copd&amp;q=bupropion">bupropion in lung cells</a>. It had one positive sample. Five of six checks accounting for smoking history pointed the other way.</p>
 <p><a href="#find?show=skip">See the 136</a> · <a href="#find?show=strict">75 backed by repeats</a></p>
 </div><div>
@@ -243,6 +243,13 @@ footer p{max-width:76ch}
 <figcaption><strong>Keeping every miss saves 287 readings.</strong> If we set a test aside only after repeat misses, we can still save 130. Neither count includes controls, safety checks or readings at new levels outside this plan.</figcaption>
 </figure>
 </div></div>
+<p id="single"><strong>Could a first miss hide a real signal?</strong> We hid the repeats for 535 first misses. The next two plates never both passed. When we checked every possible pair of later plates, six had two positives. All six were in the Alzheimer’s study.</p>
+<details><summary>What did the six exceptions have in common?</summary>
+<p>Of the 46 first misses in the Alzheimer’s check, six had two later positives. We found none in 316 COPD or 173 osteoporosis checks. We counted each drug amount separately. Some drugs had many more plates to choose from.</p>
+<p>Four of the six had two positives in the same cell group. Only one also matched the group that gave the first miss. That was belinostat. The drug failed at the other amount in that group and raised a growth warning. None of the six had two positives from a different project.</p>
+<p>For <a href="#find?show=single">57 gaps</a> we had single readings only. We checked other drugs at the same amounts. Just 17 of the 57 had enough data to test this shortcut at every amount already measured. We would keep repeats when we want to know how a drug works.</p>
+<p><a href="first-misses.csv">Counts</a> · <a href="single-readings.csv">57 gaps</a> · <a href="repeat-groups.csv">Cell groups</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/SINGLE.md">How we checked</a></p>
+</details>
 <details><summary>Why does the original list still need 29 tests?</summary>
 <p>The amount matters. Eleven of the 29 medicines already had readings for that disease at <strong>other levels</strong>. None had a reading at either level picked for this model comparison. An old result cannot answer that new question.</p>
 <p>For the broader set of 552, we can start with one reading each for 416 comparisons if we keep every miss. That includes 415 with no usable level and the one unconfirmed result above. If every new reading passes, we would need 1,663 readings. The 29 model tests and this broader count answer different questions. Do not add the two budgets.</p>
@@ -270,10 +277,10 @@ footer p{max-width:76ch}
 <section id="missing">
 <div class="cols"><div>
 <p class="tag">The original search</p><h2>What would close the 710 gaps?</h2>
-<p>We tested 593 medicines across three diseases. That made 1,051 comparisons. Of those, 340 fell short, one depended on the study and 710 still lack enough data.</p>
+<p>We screened 593 medicines across three diseases. That made 1,051 comparisons. Of those, 340 fell short, one depended on the study and 710 still lack enough data.</p>
 <p><strong>We can reuse some work.</strong> The 158 checks of exposure or identity amount to 96 different medicine reviews. We also found five medicines with identical levels in more than one of the 32 existing plans. Check the source once and verify the exposure for each tissue separately.</p>
 <p>For example, the lung and Alzheimer’s plans for <strong>riluzole</strong> use the same two levels. Both have growth data from two sources. We still need separate cell results for each disease.</p>
-<p><a href="#find?show=plan">See the 32 plans</a> · <a href="reviews.csv">96 reviews</a> · <a href="materials.csv">26 distinct level pairs</a></p>
+<p><a href="#find?show=plan">See the 32 plans</a> · <a href="reviews.csv">96 reviews</a> · <a href="materials.csv">26 distinct level pairs</a> · <a href="gap-types.csv">All 710 gaps</a></p>
 </div><div>
 @@GAPS@@
 <details><summary>Why didn’t better blood estimates fix everything?</summary>
@@ -297,7 +304,7 @@ footer p{max-width:76ch}
 <label>Medicine or ID<input type="search" id="query" spellcheck="false" placeholder="Try riluzole" autocomplete="off"></label>
 <label>Disease<select id="disease"><option value="">All three diseases</option><option value="copd">COPD</option><option value="osteo">Osteoporosis</option><option value="alz">Alzheimer’s</option></select></label>
 <label>Show<select id="show">
-<option value="both">19 shared tests</option><option value="extension">24 newly ranked gaps</option><option value="excluded">13 with a previous miss</option><option value="untested">11 still untested</option><option value="withgrowth">Six with growth readings</option><option value="combined">All 50 model tests</option><option value="stable">Five unchanged disagreements</option><option value="growthboth">Two with growth checks</option><option value="shift">27 changed ParticleGAN picks</option><option value="flagged">Four growth warnings</option><option value="first">29 original tests</option><option value="new">40 revised tests</option><option value="all">All incomplete tests</option><option value="four">Four original growth checks</option><option value="shared">Shared lower-level plans</option><option value="plan">32 existing plans</option><option value="earlier">Earlier list disagreements</option><option value="signals">Other lab signals</option><option value="repeated">Repeated misses</option><option value="other">Two levels in other cells</option><option value="archive">137 with earlier readings</option><option value="skip">136 we could set aside</option><option value="strict">75 with repeat misses</option><option value="updated">Five blood updates</option><option value="blood">Original blood or identity checks</option>
+<option value="both">19 shared tests</option><option value="extension">24 newly ranked gaps</option><option value="excluded">13 with a previous miss</option><option value="untested">11 still untested</option><option value="withgrowth">Six with growth readings</option><option value="combined">All 50 model tests</option><option value="stable">Five unchanged disagreements</option><option value="growthboth">Two with growth checks</option><option value="shift">27 changed ParticleGAN picks</option><option value="flagged">Four growth warnings</option><option value="first">29 original tests</option><option value="new">40 revised tests</option><option value="all">All incomplete tests</option><option value="four">Four original growth checks</option><option value="shared">Shared lower-level plans</option><option value="plan">32 existing plans</option><option value="earlier">Earlier list disagreements</option><option value="signals">Other lab signals</option><option value="repeated">Repeated misses</option><option value="other">Two levels in other cells</option><option value="onelevel">80 with one repeated level</option><option value="single">57 with single readings only</option><option value="absent">415 with no reading in range</option><option value="archive">137 with earlier readings</option><option value="skip">136 we could set aside</option><option value="strict">75 with repeat misses</option><option value="updated">Five blood updates</option><option value="blood">Original blood or identity checks</option>
 </select></label>
 <button type="button" id="reset">Show all</button></form>
 <div class="headline"><p role="status" id="total"></p><a id="permalink" href="#find">Link to this view</a></div>
