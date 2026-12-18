@@ -429,6 +429,7 @@ def status(r):
         "original": original,
         "archive": archive,
         "notes": more,
+        "input": input_note(r, tags),
     }
 
 
@@ -698,6 +699,167 @@ def matched_panel():
     }
 
 
+def support_panel(g):
+    def collect(name):
+        return pd.concat(
+            [load(HERE / "support" / d / (name + ".csv")) for d in DISEASES],
+            ignore_index=True,
+        )
+
+    keys = ["disease", "key", "name"]
+    idx = load(HERE / "support/index.csv")
+    extra = collect("extra")
+    plans = collect("plan")
+    pending = pd.concat(
+        [load(HERE / "concentration" / d / "pending.csv") for d in DISEASES],
+        ignore_index=True,
+    )
+    target = idx[idx.minimum.eq(4)]
+    pl = idx[idx.plan_low.notna()]
+    subset = plans[plans.n.notna()].copy()
+    subset = subset.groupby(keys + ["comparison"], as_index=False).agg(
+        near_low=("pert_dose", "min"),
+        near_high=("pert_dose", "max"),
+        near_n=("n", "min"),
+    )
+    if (
+        idx.status.value_counts().to_dict()
+        != {
+            "two levels": 162,
+            "one level": 96,
+            "no matching line": 294,
+            "identity or exposure": 158,
+        }
+        or len(target) != 415
+        or target.below_training.sum() != 314
+        or target.fits_two_in_range.sum() != 85
+        or target.status.value_counts().to_dict()
+        != {"two levels": 84, "one level": 37, "no matching line": 294}
+        or idx.loc[idx.status.eq("no matching line"), "any_plates"].gt(0).sum() != 3
+        or len(extra) != 59
+        or idx.new_one.sum() != 59
+        or extra.target_plates.sum() != 20
+        or extra.within_training.sum() != 31
+        or extra.n.ge(3).sum() != 55
+        or not extra.target_plates.isin([0, 1]).all()
+        or extra.single_direct_above.eq(True).any()
+        or extra.single_generated_above.eq(True).any()
+        or not extra.single_direct_above.notna().equals(extra.target_plates.eq(1))
+        or not idx.loc[idx.status.eq("one level"), "at_one_uM"].notna().all()
+        or idx.loc[idx.status.eq("one level"), "levels"].eq(2).sum() != 12
+        or idx.loc[idx.status.eq("one level"), "earlier_one"].sum() != 37
+        or len(pl) != 32
+        or pl.plan_in_range.sum() != 4
+        or len(pl[pl.plan_shared_lines.ge(3)]) != 1
+        or not pl[pl.plan_in_range.eq(True)].disease.eq("copd").all()
+        or len(plans) != 70
+        or plans.target_plates.sum() != 0
+        or plans.n.notna().sum() != 8
+        or len(subset) != 4
+        or subset.set_index("name").near_n.to_dict()
+        != {"imatinib": 11, "baricitinib": 7, "nevirapine": 4, "thalidomide": 9}
+        or subset[subset.comparison.eq("earlier test plan")].name.tolist()
+        != ["imatinib"]
+        or len(pending) != 162
+        or len(pending.merge(idx[idx.paired], on=keys, validate="1:1")) != 162
+    ):
+        raise ValueError("Check other-cell support")
+    cols = [
+        "status",
+        "train_min",
+        "train_max",
+        "new_one",
+        "levels",
+        "at_one_uM",
+        "one_in_range",
+        "below_training",
+        "fits_two_in_range",
+        "plan_in_range",
+        "references_at_one",
+        "plan_shared_lines",
+        "any_plates",
+    ]
+    notes = idx[keys + cols].rename(columns={"status": "available_input"})
+    notes = notes.merge(
+        extra[keys + ["target_plates", "pert_dose"]],
+        on=keys,
+        how="left",
+        validate="1:1",
+    )
+    notes = notes.merge(subset, on=keys, how="left", validate="1:1")
+    if not notes.new_one.equals(notes.target_plates.notna()) or not notes.loc[
+        notes.new_one, "at_one_uM"
+    ].equals(notes.loc[notes.new_one, "pert_dose"]):
+        raise ValueError("Different amounts")
+    g = g.merge(
+        notes.drop(columns=["comparison", "pert_dose"]),
+        on=keys,
+        how="left",
+        validate="1:1",
+    )
+    if (
+        g.available_input.isna().any()
+        or not g.new_one.eq(
+            idx.set_index(keys)
+            .new_one.reindex(pd.MultiIndex.from_frame(g[keys]))
+            .to_numpy()
+        ).all()
+    ):
+        raise ValueError("Incomplete support panel")
+    return g, {"available-inputs": idx, "one-predictions": extra, "plan-inputs": plans}
+
+
+def input_note(r, tags):
+    if r.available_input == "identity or exposure":
+        return ""
+    if r.stage == "no level" and r.below_training:
+        tags.append("below")
+    if r.available_input == "two levels":
+        tags.append("tworef")
+        note = "Other cells have enough repeat readings for a two-amount prediction."
+    elif r.available_input == "one level":
+        tags.append("oneref")
+        note = f"Other cells give us a prediction at {fmt(r.at_one_uM)} µM using {plural(r.references_at_one, 'cell line')}."
+        if r.levels > 1:
+            note += " Two amounts were too close together for a pair."
+        if r.new_one:
+            tags.append("newone")
+            if r.target_plates == 1:
+                tags.append("once")
+                note += (
+                    " The only reading in the target cells at this amount fell short."
+                )
+            else:
+                tags.append("nonehere")
+                note += " We have no reading in the target cells at this amount."
+        else:
+            note += " This amount was in the 90 repeat checks."
+        if not r.one_in_range:
+            note += " This is outside the original model’s training range."
+    elif r.available_input == "no matching line":
+        tags.append("noref")
+        note = "No other cell line had repeat readings within the earlier estimate."
+        if r.any_plates > 0:
+            note += " Allowing a single reading would still leave us short of a pair."
+    else:
+        raise ValueError("Unknown support group")
+    if r.stage == "no level" and r.below_training:
+        note += f" The estimated free peak was below the lowest amount used to train the original model ({fmt(r.train_min)} µM)."
+    if pd.notna(r.plan_low):
+        if pd.notna(r.near_n):
+            if r.plan_shared_lines:
+                tags.append("exactplan")
+                note += f" {int(r.near_n)} other cell lines have repeats at both planned amounts. Neither amount has a reading in the target cells."
+            else:
+                tags.append("nearplan")
+                note += f" {int(r.near_n)} lines have repeats at {fmt(r.near_low)} and {fmt(r.near_high)} µM. At least one differs from the plan."
+        elif r.available_input == "two levels":
+            note += " The two amounts differ from the planned pair."
+        if not r.plan_in_range:
+            note += " The original training data do not span both planned amounts."
+    return note
+
+
 def display(check):
     g = load(HERE / "gaps.csv")
     stage, first_files = plate_panel()
@@ -841,6 +1003,7 @@ def display(check):
     g = g.merge(extra, on=["disease", "key", "name"], how="left", validate="1:1")
     if g.extra_n.notna().sum() != 24 or g[g.extra_n.notna()].references.notna().any():
         raise ValueError("New comparisons overlap original")
+    g, support_files = support_panel(g)
     records = [status(r) for r in g.itertuples()]
     records.sort(
         key=lambda v: (
@@ -873,6 +1036,15 @@ def display(check):
         onelevel=80,
         single=57,
         absent=415,
+        tworef=162,
+        oneref=96,
+        newone=59,
+        once=20,
+        nonehere=39,
+        noref=294,
+        below=314,
+        exactplan=1,
+        nearplan=3,
         both=19,
         stable=5,
         combined=50,
@@ -981,6 +1153,26 @@ def display(check):
         "GAINCOUNTS": gaincounts,
         "GAIN": gain,
         "HIDDEN": retention,
+        "SUPPORT": bars(
+            [
+                ('<a href="#find?show=tworef">Two amounts</a>', tags["tworef"], "last"),
+                (
+                    '<a href="#find?show=oneref">One usable amount</a>',
+                    tags["oneref"],
+                    "last",
+                ),
+                (
+                    '<a href="#find?show=noref">No repeat in other cells</a>',
+                    tags["noref"],
+                    "",
+                ),
+                (
+                    '<a href="#find?show=blood">Check blood level or drug form</a>',
+                    tags["blood"],
+                    "",
+                ),
+            ]
+        ),
         "BARS": summaries,
         "REPLAY": history,
         "SAME": matched,
@@ -1040,6 +1232,7 @@ def display(check):
     for label, data in {
         **extra_files,
         **first_files,
+        **support_files,
         **matched_panel(),
         "comparisons": g,
         "shared-tests": tests[tests.tests_both],

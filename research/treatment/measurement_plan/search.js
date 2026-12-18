@@ -24,6 +24,7 @@ function card(row) {
   if (row.warning) add(box,"p",row.warning,"warning");
   if (row.plan) add(box,"p",row.plan);
   if (row.other) add(box,"p",row.other,"small");
+  if (row.input) add(box,"p",row.input,"small");
   const d=add(box,"details","");
   add(d,"summary","Measurements and model choices");
   add(d,"p",row.original);

@@ -2,7 +2,7 @@
 
 **We went from 85 to 241 comparisons using at least three other cell lines.** Checking 14 more drugs with fewer lines was possible, but the rankings became less reliable when we hid data. None of the additional drugs passed both lab checks. [Read the result](COVERAGE.md) · [All 255 comparisons](../../../docs/comparisons/expanded-results.csv)
 
-**We also found enough data to rank 24 more of the 710 gaps.** Earlier readings already fell short in 13. Eleven need measurements at both selected levels in the target cells. Predictions alone cannot fill the gaps. [Look up the 24](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=extension)
+**We can use other cells to make predictions for 258 of the 710 gaps.** We have two amounts for 162 and one usable amount for 96. A prediction still needs a lab check. [Find what’s missing for each medicine](https://difflabai.github.io/copd-perturb-gan/comparisons/#support) · [Which planned tests match?](SUPPORT.md)
 
 **We checked 90 more predictions at one amount.** None met the gene target twice. In the separate two-amount test, CellGemma alone missed the only repeated signal. Both ParticleGAN runs and all five simpler methods found it. [How much the models helped](GEMMA.md)
 

@@ -23,6 +23,7 @@ do
   python -B coverage_check.py "$d" --check
   python -B gemma_rank.py "$d" --replay --check
   python -B gemma_check.py "$d" --check
+  python -B support_score.py "$d" --check
 done
 python -B reuse.py all --check
 python -B combine.py --check
@@ -30,7 +31,7 @@ python -B exposure.py --check
 python -B margins.py --check
 python -B same_amounts.py --check
 python -B display.py --check
-python -B -m unittest test_plan test_responses test_coverage test_single test_gemma
+python -B -m unittest test_plan test_responses test_coverage test_single test_gemma test_support
 ```
 
 For the full plate replay, follow [individual wells](../individual_wells/REPLAY.md) to build the separate target-line cache. Export LINCS as there. Add `--cache "$CACHE"` to the order and per-disease reuse commands to recompute the remaining plate vectors directly from instances.npz. The individual sample order and the 978-gene matrix are checked against the earlier data. The source audit uses the plate and well summaries and verifies hashes in first_options.csv through SHA256SUMS. To rebuild the source cell inputs and ParticleGAN proposals, use [paired levels](../paired_levels/REPLAY.md) and its own separate cache in each checkout.
@@ -105,3 +106,21 @@ done
 ```
 
 The normal GPU check compares all states against the saved bfloat16 bits. The inference cache rechecks every hundredth state from a fresh forward pass. Use an empty vectors directory to run the full model on every input. Exact GPU reproduction requires the same hardware and software as inference.json. To refit both ParticleGAN searches drop `--replay`, keeping `--check`. A new analysis should use a separate checkout. Only use `gemma_forward.py --write` there to replace state archives and hashes. Keep an independent copy of the earlier locked lists.
+
+## Find measurements in other cells
+
+The [coverage map](SUPPORT.md) starts with the same CACHE_EXTRA archive, CellGemma snapshot, profiles, chemistry files and analysis environment as the previous section. Use a new writable directory CACHE_SUPPORT.
+
+```bash
+export CACHE_SUPPORT
+mkdir -p "$CACHE_SUPPORT"
+python -B support_inputs.py "$CACHE_EXTRA" "$LINCS" "$LEGACY" --check
+python -B support_inputs.py "$CACHE_SUPPORT" "$LINCS" "$LEGACY" --workers 6
+for d in copd osteo alz
+do
+  python -B support_forward.py "$d" --device cuda:0
+  python -B support_score.py "$d" --cache "$CACHE_SUPPORT" --check
+done
+```
+
+The offline check above recomputes scores from the saved embeddings and line summaries. The matrix check recomputes the additional line summaries for the 59 drug and disease pairs. The planned and nearby levels use the [previous measured lines](../matched_cells/REPLAY.md). We require the same frozen training inputs, model choices, and successful regeneration of all previous held scores. The original, lower and higher level tags are preserved. Only the rows with a measured pair in other cells can have both combined predictions.

@@ -114,7 +114,7 @@ footer p{max-width:76ch}
 <figcaption>The last 14 rely on one or two other cell lines. Our <a href="#fewer">check with hidden data</a> shows why those rankings need extra caution.</figcaption>
 </figure>
 </section>
-<nav class="links" aria-label="On this page"><a href="#added">New results</a><a href="#fewer">Less data</a><a href="#gemma">CellGemma</a><a href="#models">Is ParticleGAN helping?</a><a href="#why">19 shared tests</a><a href="#missing">710 gaps</a><a href="#reuse">What can we skip?</a><a href="#find?show=all">Find a medicine</a><a href="#sources">Sources</a></nav>
+<nav class="links" aria-label="On this page"><a href="#added">New results</a><a href="#fewer">Less data</a><a href="#gemma">CellGemma</a><a href="#models">Is ParticleGAN helping?</a><a href="#why">19 shared tests</a><a href="#missing">710 gaps</a><a href="#support">Other cells</a><a href="#reuse">What can we skip?</a><a href="#find?show=all">Find a medicine</a><a href="#sources">Sources</a></nav>
 <section id="added">
 <p class="tag">Testing predictions against real measurements</p>
 <h2>Did any extra drug pass?</h2>
@@ -313,6 +313,28 @@ footer p{max-width:76ch}
 </details>
 </div></div>
 </section>
+<section id="support">
+<p class="tag">The limit of borrowing data</p>
+<h2>How many gaps can other cells help with?</h2>
+<div class="cols"><div>
+<p class="big"><strong>We can predict a response at one or two amounts for 258 of the 710 gaps.</strong> A prediction can help us choose a lab test. Only a measurement in the target cells can tell us whether the prediction was right.</p>
+<p>For <a href="#find?show=tworef">162</a> we could already compare two amounts. We found <a href="#find?show=oneref">96 more</a> where we can use one. Of these, 37 were in the earlier repeat check. We made <a href="#find?show=newone">59 new predictions</a> using ParticleGAN, CellGemma and measurements in other cell lines.</p>
+<p>At the amount we picked, <a href="#find?show=once">20 have one reading</a> in the target cells. All 20 fell short. The <a href="#find?show=nonehere">other 39</a> have no reading at that amount. All 59 still need data.</p>
+</div><figure>
+<h3>What we have for each missing test</h3>
+<p class="small">One medicine and disease per comparison</p>
+@@SUPPORT@@
+<figcaption>We needed repeat measurements at the same amount in another cell line. For two amounts, the higher had to be at least twice the lower. <a href="available-inputs.csv">Check all 710</a></figcaption>
+</figure></div>
+<details><summary>Why can’t we just predict a lower amount?</summary>
+<p>In 415 comparisons the target cells had no reading under the earlier blood estimate. For <a href="#find?show=below">314 of them</a>, even the highest amount in that estimate was below the lowest used to train our original predictor. Only 85 of the 415 could fit two amounts far enough apart inside its training range.</p>
+<p>We tried allowing different cell lines at the two amounts, or keeping just one plate per line. Neither recovered another pair. We’d have to collect data at lower amounts to check those predictions.</p>
+</details>
+<details><summary>Do these amounts match the 32 existing test plans?</summary>
+<p><a href="#find?show=exactplan"><strong>Only imatinib in the Alzheimer’s study</strong></a> has repeats in the same other cells at both planned amounts. We found 11 such cell lines. Both amounts were below the original training range. The target cells still lack both results.</p>
+<p>We found <a href="#find?show=nearplan">nearby amounts for three more plans</a>. The smallest difference was for baricitinib in the lung study. A rounded number could explain it. We kept the two numbers separate. Neither a close match nor the absence of a growth warning establishes benefit or safety.</p>
+<p>Only four plans fit entirely inside the original training range, all for COPD. <a href="plan-inputs.csv">Planned and nearby amounts</a> · <a href="one-predictions.csv">59 model predictions</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/SUPPORT.md">Methods</a></p>
+</details></section>
 <section id="separate">
 <p class="tag">Other evidence</p><h2>Did another lab find anything useful?</h2>
 <p>We matched the exact drug to three different kinds of experiments. None of the signals below had a confirmed match to the earlier lower estimate of free drug in blood. These results answer different questions from the missing gene tests.</p>
@@ -327,7 +349,18 @@ footer p{max-width:76ch}
 <label>Medicine or ID<input type="search" id="query" spellcheck="false" placeholder="Try riluzole" autocomplete="off"></label>
 <label>Disease<select id="disease"><option value="">All three diseases</option><option value="copd">COPD</option><option value="osteo">Osteoporosis</option><option value="alz">Alzheimer’s</option></select></label>
 <label>Show<select id="show">
-<option value="both">19 shared tests</option><option value="extension">24 newly ranked gaps</option><option value="excluded">13 with a previous miss</option><option value="untested">11 still untested</option><option value="withgrowth">Six with growth readings</option><option value="combined">All 50 model tests</option><option value="stable">Five unchanged disagreements</option><option value="growthboth">Two with growth checks</option><option value="shift">27 changed ParticleGAN picks</option><option value="flagged">Four growth warnings</option><option value="first">29 original tests</option><option value="new">40 revised tests</option><option value="all">All incomplete tests</option><option value="four">Four original growth checks</option><option value="shared">Shared lower-level plans</option><option value="plan">32 existing plans</option><option value="earlier">Earlier list disagreements</option><option value="signals">Other lab signals</option><option value="repeated">Repeated misses</option><option value="other">Two levels in other cells</option><option value="onelevel">80 with one repeated level</option><option value="single">57 with single readings only</option><option value="absent">415 with no reading in range</option><option value="archive">137 with earlier readings</option><option value="skip">136 we could set aside</option><option value="strict">75 with repeat misses</option><option value="updated">Five blood updates</option><option value="blood">Original blood or identity checks</option>
+<option value="both">19 shared tests</option><option value="extension">24 newly ranked gaps</option><option value="excluded">13 with a previous miss</option><option value="untested">11 still untested</option><option value="withgrowth">Six with growth readings</option><option value="combined">All 50 model tests</option><option value="stable">Five unchanged disagreements</option><option value="growthboth">Two with growth checks</option><option value="shift">27 changed ParticleGAN picks</option><option value="flagged">Four growth warnings</option><option value="first">29 original tests</option><option value="new">40 revised tests</option><option value="all">All incomplete tests</option><option value="four">Four original growth checks</option><option value="shared">Shared lower-level plans</option><option value="plan">32 existing plans</option><option value="earlier">Earlier list disagreements</option><option value="signals">Other lab signals</option><option value="repeated">Repeated misses</option><option value="other">138 earlier pairs in other cells</option><option value="onelevel">80 with one repeated level</option><option value="single">57 with single readings only</option><option value="absent">415 with no reading in range</option><option value="archive">137 with earlier readings</option><option value="skip">136 we could set aside</option><option value="strict">75 with repeat misses</option><option value="updated">Five blood updates</option><option value="blood">Original blood or identity checks</option>
+<optgroup label="Evidence from other cells">
+<option value="tworef">162 · Two amounts in other cells</option>
+<option value="oneref">96 · One usable amount in other cells</option>
+<option value="newone">59 · New single-amount predictions</option>
+<option value="once">20 · New predictions with one reading</option>
+<option value="nonehere">39 · New predictions with no reading</option>
+<option value="noref">294 · No repeat in other cells</option>
+<option value="below">314 · No reading and below training range</option>
+<option value="exactplan">1 · Exact match to plan</option>
+<option value="nearplan">3 · Near the planned pair</option>
+</optgroup>
 </select></label>
 <button type="button" id="reset">Show all</button></form>
 <div class="headline"><p role="status" id="total"></p><a id="permalink" href="#find">Link to this view</a></div>
