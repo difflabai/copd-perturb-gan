@@ -2,12 +2,15 @@
 (() => {
   "use strict";
   const byId = id => document.getElementById(id);
-  const data = JSON.parse(byId("data").textContent);
+  const assume = byId("assume");
+  const scenarios = {data: JSON.parse(byId("data").textContent), repeat: JSON.parse(byId("repeat").textContent)};
+  let data = scenarios.data;
   const study = byId("study");
   const pair = byId("pair");
   const only = byId("only");
   const phases = {matched: "Latest", response: "Corrected", original: "Original"};
-  const perStudy = {};
+  const records = {data: {}, repeat: {}};
+  let perStudy = records.data;
   const make = (tag, label, css) => {
     const el = document.createElement(tag);
     if (label != null) el.textContent = label;
@@ -91,7 +94,8 @@
       const visible = ids.filter(i => shown(r, i));
       panel.hidden = !visible.length;
       const remaining = visible.filter(i => answers[i] === "unknown").length;
-      title.textContent = "Group " + (stage+1) + " · " + remaining + " of " + visible.length + " unknown";
+      const stageName = assume.value === "repeat" ? ["First 19","Next 36","Added 11","Last 14"] : ["First 19","Next 36","Last 13"];
+      title.textContent = stageName[stage] + " · " + remaining + " of " + visible.length + " unknown";
       buttons[stage].disabled = !tests.some((t, i) => t.stage <= stage+1 && answers[i] === "unknown");
     }
     byId("reset").disabled = !assumed;
@@ -146,7 +150,13 @@
       r.version === "matched" && r.method === "ParticleGAN 251" && r.against === preferred));
     pair.value = state.index;
     const totals = [];
-    for (let stage = 1; stage <= 3; stage++) {
+    const repeats = assume.value === "repeat";
+    const nRetest = tests.filter(t => t.retest).length;
+    byId("ruleNote").textContent = (repeats ? (nRetest ? "We reopen " + number(nRetest, "test") +
+      " in this study. Assume fresh results for these drugs." : "No single miss affects this study, so the test list is unchanged.") :
+      "A single previous miss at a required amount rules out a hit.") + " Your entries stay separate for each rule.";
+    const stages = repeats ? 4 : 3;
+    for (let stage = 1; stage <= stages; stage++) {
       const panel = make("details");
       const title = make("summary");
       const options = make("div", null, "options");
@@ -169,7 +179,12 @@
         select.setAttribute("aria-describedby", sign.id);
         for (const value of ["Unknown", "Pass", "Miss"]) select.append(new Option(value, value.toLowerCase()));
         select.addEventListener("change", () => { answers[i] = select.value; refresh(); });
-        info.append(label, details, impact, growth, sign);
+        info.append(label);
+        if (t.retest) {
+          const note = t.pastLow && t.pastHigh ? "One miss at each amount." : t.pastLow ? "One miss at the lower amount." : "One miss at the higher amount.";
+          info.append(make("small", "Fresh check · " + note, "alert"));
+        }
+        info.append(details, impact, growth, sign);
         box.append(info, select);
         options.append(box);
         cells[i] = {box, select, sign};
@@ -179,7 +194,8 @@
       list.append(panel);
       const n = tests.filter(t => t.stage <= stage).length;
       totals.push(n);
-      const preset = make("button", (stage === 3 ? "All " : "First ") + n + " miss");
+      const preset = make("button", (stage === stages ? "All " : "First ") + n + " miss");
+      preset.hidden = !ids.length;
       preset.type = "button";
       preset.id = "through-" + stage;
       preset.addEventListener("click", () => {
@@ -189,8 +205,11 @@
       actions.append(preset);
       buttons.push(preset);
     }
-    byId("presets").textContent = "Of the first 19, the first 55 and all 68 tests, this study accounts for " +
-      totals[0] + ", " + totals[1] + " and " + totals[2] + ". Assume the missing results in each batch are misses.";
+    const all = repeats ? [19,55,66,80] : [19,55,68];
+    const counts = totals.map((n,i) => n + " of " + all[i]);
+    byId("presets").textContent = "This study accounts for " + counts.slice(0,-1).join(", ") +
+      " and " + counts.at(-1) + " tests. " + (repeats && !nRetest ? "The extra 11 are in other studies. " : "") +
+      "Try assuming the unknown results are misses.";
     const reset = make("button", "Reset study", "secondary");
     reset.type = "button";
     reset.id = "reset";
@@ -199,9 +218,23 @@
     refresh();
   }
   const requested = location.hash.slice(1);
+  function scenario(key) {
+    assume.value = key;
+    data = scenarios[key];
+    perStudy = records[key];
+  }
+  scenario(requested === "recheck" ? "repeat" : "data");
   study.value = Object.hasOwn(data, requested) ? requested : "copd";
   only.checked = false;
   setup();
+  assume.addEventListener("change", () => {
+    const priorIndex = pair.value;
+    scenario(assume.value);
+    setup();
+    pair.value = priorIndex;
+    perStudy[study.value].index = pair.value;
+    refresh();
+  });
   study.addEventListener("change", setup);
   pair.addEventListener("change", () => {
     perStudy[study.value].index = pair.value;
@@ -212,6 +245,7 @@
     byId(link).addEventListener("click", () => {byId("all").open = true;});
   }
   for (const name of ["app", "questions", "all"]) byId(name).hidden = false;
+  if (location.hash === "#recheck") byId("try").scrollIntoView();
   if (location.hash === "#all") byId("all").open = true;
   if (["#try", "#questions", "#all"].includes(location.hash)) {
     byId(location.hash.slice(1)).scrollIntoView();
