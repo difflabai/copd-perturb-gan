@@ -1,0 +1,634 @@
+comparison,key,name,family,n,side,pert_dose,same_families,within,minimum,maximum,training,disease
+expanded,CHEMBL1201129,decitabine,CHEMBL1201129,12,low,0.12,0,False,0.37,1.11111,previous,alz
+expanded,CHEMBL1201129,decitabine,CHEMBL1201129,12,high,0.37,52,True,0.37,1.11111,previous,alz
+expanded,CHEMBL1373,modafinil,CHEMBL107400,2,low,3.1000000000000001,0,False,0.37,1.11111,previous,alz
+expanded,CHEMBL1373,modafinil,CHEMBL107400,2,high,6.2999999999999998,0,False,0.37,1.11111,previous,alz
+expanded,CHEMBL1489,azacitidine,CHEMBL1201129,11,low,0.37,52,True,0.37,1.11111,previous,alz
+expanded,CHEMBL1489,azacitidine,CHEMBL1201129,11,high,1.1100000000000001,52,True,0.37,1.11111,previous,alz
+expanded,CHEMBL220492,topiramate,CHEMBL220492,2,low,3.1000000000000001,0,False,0.37,1.11111,previous,alz
+expanded,CHEMBL220492,topiramate,CHEMBL220492,2,high,6.2999999999999998,0,False,0.37,1.11111,previous,alz
+expanded,CHEMBL2216870,idelalisib,CHEMBL2216870,13,low,0.12,0,False,0.37,1.11111,previous,alz
+expanded,CHEMBL2216870,idelalisib,CHEMBL2216870,13,high,0.37,52,True,0.37,1.11111,previous,alz
+expanded,CHEMBL408513,belinostat,CHEMBL408513,12,low,0.37,52,True,0.37,1.11111,previous,alz
+expanded,CHEMBL408513,belinostat,CHEMBL408513,12,high,1.1100000000000001,52,True,0.37,1.11111,previous,alz
+expanded,CHEMBL477772,pazopanib,CHEMBL477772,14,low,0.37,52,True,0.37,1.11111,previous,alz
+expanded,CHEMBL477772,pazopanib,CHEMBL477772,14,high,1.1100000000000001,52,True,0.37,1.11111,previous,alz
+expanded,CHEMBL521686,olaparib,CHEMBL521686,19,low,0.37,52,True,0.37,1.11111,previous,alz
+expanded,CHEMBL521686,olaparib,CHEMBL521686,19,high,1.1100000000000001,52,True,0.37,1.11111,previous,alz
+expanded,CHEMBL741,lamotrigine,CHEMBL741,2,low,3.1000000000000001,0,False,0.37,1.11111,previous,alz
+expanded,CHEMBL741,lamotrigine,CHEMBL741,2,high,6.2999999999999998,0,False,0.37,1.11111,previous,alz
+expanded,CHEMBL98,vorinostat,CHEMBL98,9,low,0.12,0,False,0.37,1.11111,previous,alz
+expanded,CHEMBL98,vorinostat,CHEMBL98,9,high,0.37036999999999998,2,True,0.37,1.11111,previous,alz
+one level,CHEMBL109,valproic acid,CHEMBL109,12,one,10,0,False,0.37,1.11111,previous,alz
+one level,CHEMBL113,caffeine,CHEMBL1079905,14,one,10,0,False,0.37,1.11111,previous,alz
+one level,CHEMBL1201117,methocarbamol,CHEMBL1201117,9,one,10,0,False,0.37,1.11111,previous,alz
+one level,CHEMBL24828,vandetanib,CHEMBL24828,17,one,0.040000000000000001,0,False,0.37,1.11111,previous,alz
+one level,CHEMBL29,penicillin g,CHEMBL174,15,one,10,0,False,0.37,1.11111,previous,alz
+one level,CHEMBL558,mexiletine,CHEMBL558,6,one,10,0,False,0.37,1.11111,previous,alz
+one level,CHEMBL640,procainamide,CHEMBL1097,14,one,10,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL106,fluconazole,CHEMBL106,4,low,0.25641000000000003,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL106,fluconazole,CHEMBL106,4,high,0.769231,0,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL1073,glipizide,CHEMBL1073,7,low,0.0094966800000000004,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL1073,glipizide,CHEMBL1073,7,high,0.028490000000000001,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL108,carbamazepine,CHEMBL108,11,low,0.37036999999999998,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL108,carbamazepine,CHEMBL108,11,high,1.11111,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL109,valproic acid,CHEMBL109,6,low,0.37036999999999998,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL109,valproic acid,CHEMBL109,6,high,1.11111,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL1113,amoxapine,CHEMBL1113,5,low,0.123457,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL1113,amoxapine,CHEMBL1113,5,high,0.37036999999999998,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL113,caffeine,CHEMBL1079905,10,low,0.37036999999999998,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL113,caffeine,CHEMBL1079905,10,high,1.11111,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL1164729,febuxostat,CHEMBL1164729,4,low,0.041152300000000003,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL1164729,febuxostat,CHEMBL1164729,4,high,0.085470099999999993,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL118,celecoxib,CHEMBL118,1,low,0.0094966800000000004,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL118,celecoxib,CHEMBL118,1,high,0.041152300000000003,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL1201117,methocarbamol,CHEMBL1201117,5,low,0.37036999999999998,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL1201117,methocarbamol,CHEMBL1201117,5,high,1.11111,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL1201212,midodrine,CHEMBL1201212,2,low,0.0094966800000000004,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL1201212,midodrine,CHEMBL1201212,2,high,0.041152300000000003,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL1274,nilutamide,CHEMBL1274,2,low,0.041152300000000003,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL1274,nilutamide,CHEMBL1274,2,high,0.37036999999999998,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL1282,imiquimod,CHEMBL1282,10,low,0.041152300000000003,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL1282,imiquimod,CHEMBL1282,10,high,0.123457,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL1294,quinidine,CHEMBL1294,12,low,0.37036999999999998,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL1294,quinidine,CHEMBL1294,12,high,1.11111,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL13,metoprolol,CHEMBL13,4,low,0.085470099999999993,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL13,metoprolol,CHEMBL13,4,high,0.25641000000000003,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL1324,tolcapone,CHEMBL1021,5,low,0.0094966800000000004,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL1324,tolcapone,CHEMBL1021,5,high,0.028490000000000001,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL139,diclofenac,CHEMBL121626,5,low,0.0094966800000000004,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL139,diclofenac,CHEMBL121626,5,high,0.028490000000000001,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL1431,metformin,CHEMBL1431,13,low,0.37036999999999998,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL1431,metformin,CHEMBL1431,13,high,1.11111,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL1456,mycophenolate mofetil,CHEMBL1456,4,low,0.25641000000000003,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL1456,mycophenolate mofetil,CHEMBL1456,4,high,1.11111,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL1483,albendazole,CHEMBL1454946,9,low,0.37036999999999998,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL1483,albendazole,CHEMBL1454946,9,high,1.11111,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL1502,pantoprazole,CHEMBL1219,6,low,0.041356299999999999,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL1502,pantoprazole,CHEMBL1219,6,high,0.124069,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL1513,irbesartan,CHEMBL1513,7,low,0.085470099999999993,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL1513,irbesartan,CHEMBL1513,7,high,0.25641000000000003,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL1535,hydroxychloroquine,CHEMBL1200596,11,low,0.0390625,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL1535,hydroxychloroquine,CHEMBL1200596,11,high,0.15625,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL1574,phentermine,CHEMBL1574,3,low,0.028490000000000001,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL1574,phentermine,CHEMBL1574,3,high,0.123457,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL19224,papaverine,CHEMBL19224,5,low,0.123457,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL19224,papaverine,CHEMBL19224,5,high,0.37036999999999998,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL1946170,regorafenib,CHEMBL1336,4,low,0.0094966800000000004,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL1946170,regorafenib,CHEMBL1336,4,high,0.028490000000000001,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL24828,vandetanib,CHEMBL24828,2,low,0.0094966800000000004,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL24828,vandetanib,CHEMBL24828,2,high,0.041152300000000003,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL254316,raltegravir,CHEMBL254316,8,low,0.37036999999999998,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL254316,raltegravir,CHEMBL254316,8,high,1.11111,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL264374,bezafibrate,CHEMBL149930,3,low,0.37036999999999998,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL264374,bezafibrate,CHEMBL149930,3,high,0.769231,0,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL29,penicillin g,CHEMBL174,11,low,0.37036999999999998,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL29,penicillin g,CHEMBL174,11,high,1.11111,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL30,cimetidine,CHEMBL30,13,low,0.37036999999999998,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL30,cimetidine,CHEMBL30,13,high,1.11111,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL32,moxifloxacin,CHEMBL15511,31,low,0.10000000000000001,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL32,moxifloxacin,CHEMBL15511,31,high,1,0,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL38,tretinoin,CHEMBL38,2,low,0.012999999999999999,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL38,tretinoin,CHEMBL38,2,high,0.041200000000000001,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL406393,deoxycholic acid,CHEMBL1568698,5,low,0.0094966800000000004,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL406393,deoxycholic acid,CHEMBL1568698,5,high,0.041152300000000003,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL409,bicalutamide,CHEMBL409,5,low,0.0094966800000000004,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL409,bicalutamide,CHEMBL409,5,high,0.041152300000000003,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL42,clozapine,CHEMBL42,4,low,0.0094966800000000004,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL42,clozapine,CHEMBL42,4,high,0.041152300000000003,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL429,labetalol,CHEMBL429,3,low,0.028490000000000001,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL429,labetalol,CHEMBL429,3,high,0.25641000000000003,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL457,gemfibrozil,CHEMBL457,5,low,0.37036999999999998,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL457,gemfibrozil,CHEMBL457,5,high,1.11111,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL468,thalidomide,CHEMBL43452,8,low,0.37036999999999998,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL468,thalidomide,CHEMBL43452,8,high,1.11111,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL500,pindolol,CHEMBL128,2,low,0.0094966800000000004,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL500,pindolol,CHEMBL128,2,high,0.041152300000000003,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL532,erythromycin,CHEMBL1200688,7,low,0.37036999999999998,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL532,erythromycin,CHEMBL1200688,7,high,1.11111,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL549,citalopram,CHEMBL1508,6,low,0.123457,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL549,citalopram,CHEMBL1508,6,high,0.25641000000000003,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL58,mitoxantrone,CHEMBL41286,8,low,0.040000000000000001,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL58,mitoxantrone,CHEMBL41286,8,high,0.15618599999999999,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL595,pioglitazone,CHEMBL146624,9,low,0.0094966800000000004,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL595,pioglitazone,CHEMBL146624,9,high,0.028490000000000001,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL621,trazodone,CHEMBL621,6,low,0.123457,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL621,trazodone,CHEMBL621,6,high,0.25641000000000003,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL622,etodolac,CHEMBL1716091,10,low,0.37036999999999998,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL622,etodolac,CHEMBL1716091,10,high,1.11111,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL628,pentoxifylline,CHEMBL1079905,11,low,0.37036999999999998,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL628,pentoxifylline,CHEMBL1079905,11,high,1.11111,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL637,venlafaxine,CHEMBL1118,11,low,0.123457,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL637,venlafaxine,CHEMBL1118,11,high,0.37036999999999998,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL640,procainamide,CHEMBL1097,10,low,0.37036999999999998,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL640,procainamide,CHEMBL1097,10,high,1.11111,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL645,bisoprolol,CHEMBL645,9,low,0.041152300000000003,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL645,bisoprolol,CHEMBL645,9,high,0.123457,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL654,mirtazapine,CHEMBL654,5,low,0.0094966800000000004,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL654,mirtazapine,CHEMBL654,5,high,0.041152300000000003,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL660,amantadine,CHEMBL660,5,low,0.37036999999999998,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL660,amantadine,CHEMBL660,5,high,0.769231,0,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL668,protriptyline,CHEMBL668,4,low,0.041152300000000003,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL668,protriptyline,CHEMBL668,4,high,0.085470099999999993,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL6966,verapamil,CHEMBL6966,4,low,0.041152300000000003,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL6966,verapamil,CHEMBL6966,4,high,0.085470099999999993,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL71,chlorpromazine,CHEMBL1206,6,low,0.0094966800000000004,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL71,chlorpromazine,CHEMBL1206,6,high,0.028490000000000001,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL713,entecavir anhydrous,CHEMBL713,4,low,0.0094966800000000004,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL713,entecavir anhydrous,CHEMBL713,4,high,0.028490000000000001,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL716,quetiapine,CHEMBL716,10,low,0.123457,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL716,quetiapine,CHEMBL716,10,high,0.37036999999999998,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL744,riluzole,CHEMBL744,5,low,0.041152300000000003,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL744,riluzole,CHEMBL744,5,high,0.123457,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL779,tadalafil,CHEMBL779,3,low,0.0094966800000000004,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL779,tadalafil,CHEMBL779,3,high,0.041152300000000003,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL79,lidocaine,CHEMBL79,11,low,0.37036999999999998,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL79,lidocaine,CHEMBL79,11,high,1.11111,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL799,cilostazol,CHEMBL799,6,low,0.041152300000000003,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL799,cilostazol,CHEMBL799,6,high,0.085470099999999993,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL802,minoxidil,CHEMBL802,4,low,0.0094966800000000004,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL802,minoxidil,CHEMBL802,4,high,0.028490000000000001,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL810,temozolomide,CHEMBL810,6,low,0.37036999999999998,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL810,temozolomide,CHEMBL810,6,high,1.11111,2,True,0.37,1.11111,previous,alz
+unresolved,CHEMBL85,risperidone,CHEMBL85,12,low,0.041152300000000003,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL85,risperidone,CHEMBL85,12,high,0.123457,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL86,metoclopramide,CHEMBL86,2,low,0.041152300000000003,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL86,metoclopramide,CHEMBL86,2,high,0.085470099999999993,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL894,bupropion,CHEMBL894,4,low,0.028490000000000001,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL894,bupropion,CHEMBL894,4,high,0.085470099999999993,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL914,fexofenadine,CHEMBL914,9,low,0.041152300000000003,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL914,fexofenadine,CHEMBL914,9,high,0.123457,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL932,dipyridamole,CHEMBL932,8,low,0.0094966800000000004,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL932,dipyridamole,CHEMBL932,8,high,0.028490000000000001,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL941,imatinib,CHEMBL1908391,3,low,0.12,0,False,0.37,1.11111,previous,alz
+unresolved,CHEMBL941,imatinib,CHEMBL1908391,3,high,0.37036999999999998,2,True,0.37,1.11111,previous,alz
+earlier test plan,CHEMBL1185,zolmitriptan,CHEMBL1185,,low,0.0006103515625,0,False,0.37,1.11111,previous,alz
+earlier test plan,CHEMBL1185,zolmitriptan,CHEMBL1185,,high,0.00244140625,0,False,0.37,1.11111,previous,alz
+earlier test plan,CHEMBL1201212,midodrine,CHEMBL1201212,,low,0.0006103515625,0,False,0.37,1.11111,previous,alz
+earlier test plan,CHEMBL1201212,midodrine,CHEMBL1201212,,high,0.00244140625,0,False,0.37,1.11111,previous,alz
+earlier test plan,CHEMBL1274,nilutamide,CHEMBL1274,,low,0.0390625,0,False,0.37,1.11111,previous,alz
+earlier test plan,CHEMBL1274,nilutamide,CHEMBL1274,,high,0.15625,0,False,0.37,1.11111,previous,alz
+earlier test plan,CHEMBL1294,quinidine,CHEMBL1294,,low,0.0390625,0,False,0.37,1.11111,previous,alz
+earlier test plan,CHEMBL1294,quinidine,CHEMBL1294,,high,0.15625,0,False,0.37,1.11111,previous,alz
+earlier test plan,CHEMBL13,metoprolol,CHEMBL13,,low,0.0390625,0,False,0.37,1.11111,previous,alz
+earlier test plan,CHEMBL13,metoprolol,CHEMBL13,,high,0.15625,0,False,0.37,1.11111,previous,alz
+earlier test plan,CHEMBL1483,albendazole,CHEMBL1454946,,low,0.0006103515625,0,False,0.37,1.11111,previous,alz
+earlier test plan,CHEMBL1483,albendazole,CHEMBL1454946,,high,0.00244140625,0,False,0.37,1.11111,previous,alz
+earlier test plan,CHEMBL2028663,dabrafenib,CHEMBL2028663,,low,0.0006103515625,0,False,0.37,1.11111,previous,alz
+earlier test plan,CHEMBL2028663,dabrafenib,CHEMBL2028663,,high,0.00244140625,0,False,0.37,1.11111,previous,alz
+earlier test plan,CHEMBL255863,nilotinib,CHEMBL255863,,low,0.0006103515625,0,False,0.37,1.11111,previous,alz
+earlier test plan,CHEMBL255863,nilotinib,CHEMBL255863,,high,0.00244140625,0,False,0.37,1.11111,previous,alz
+earlier test plan,CHEMBL288441,bosutinib,CHEMBL288441,,low,0.0006103515625,0,False,0.37,1.11111,previous,alz
+earlier test plan,CHEMBL288441,bosutinib,CHEMBL288441,,high,0.00244140625,0,False,0.37,1.11111,previous,alz
+earlier test plan,CHEMBL30,cimetidine,CHEMBL30,,low,0.016,0,False,0.37,1.11111,previous,alz
+earlier test plan,CHEMBL30,cimetidine,CHEMBL30,,high,0.13,0,False,0.37,1.11111,previous,alz
+earlier test plan,CHEMBL468,thalidomide,CHEMBL43452,,low,0.01,0,False,0.37,1.11111,previous,alz
+earlier test plan,CHEMBL468,thalidomide,CHEMBL43452,,high,0.10000000000000001,0,False,0.37,1.11111,previous,alz
+earlier test plan,CHEMBL500,pindolol,CHEMBL128,,low,0.0006103515625,0,False,0.37,1.11111,previous,alz
+earlier test plan,CHEMBL500,pindolol,CHEMBL128,,high,0.00244140625,0,False,0.37,1.11111,previous,alz
+earlier test plan,CHEMBL580,lorazepam,CHEMBL12,,low,0.0006103515625,0,False,0.37,1.11111,previous,alz
+earlier test plan,CHEMBL580,lorazepam,CHEMBL12,,high,0.00244140625,0,False,0.37,1.11111,previous,alz
+earlier test plan,CHEMBL744,riluzole,CHEMBL744,,low,0.0006103515625,0,False,0.37,1.11111,previous,alz
+earlier test plan,CHEMBL744,riluzole,CHEMBL744,,high,0.00244140625,0,False,0.37,1.11111,previous,alz
+earlier test plan,CHEMBL79,lidocaine,CHEMBL79,,low,0.0390625,0,False,0.37,1.11111,previous,alz
+earlier test plan,CHEMBL79,lidocaine,CHEMBL79,,high,0.15625,0,False,0.37,1.11111,previous,alz
+earlier test plan,CHEMBL941,imatinib,CHEMBL1908391,,low,0.0390625,0,False,0.37,1.11111,previous,alz
+earlier test plan,CHEMBL941,imatinib,CHEMBL1908391,,high,0.15625,0,False,0.37,1.11111,previous,alz
+nearby amounts,CHEMBL468,thalidomide,CHEMBL43452,,low,0.0094966800000000004,0,False,0.37,1.11111,previous,alz
+nearby amounts,CHEMBL468,thalidomide,CHEMBL43452,,high,0.085470099999999993,0,False,0.37,1.11111,previous,alz
+one more amount,CHEMBL1108,droperidol,CHEMBL1108,,one,0.0094966800000000004,0,False,0.37,1.11111,previous,alz
+one more amount,CHEMBL1112,aripiprazole,CHEMBL1112,,one,0.0094966800000000004,0,False,0.37,1.11111,previous,alz
+one more amount,CHEMBL1175,duloxetine,CHEMBL1175,,one,0.0094966800000000004,0,False,0.37,1.11111,previous,alz
+one more amount,CHEMBL1276308,mifepristone,CHEMBL1276308,,one,0.041152300000000003,0,False,0.37,1.11111,previous,alz
+one more amount,CHEMBL1428,nimodipine,CHEMBL1428,,one,0.0094966800000000004,0,False,0.37,1.11111,previous,alz
+one more amount,CHEMBL1908360,everolimus,CHEMBL1908360,,one,0.0097656199999999992,0,False,0.37,1.11111,previous,alz
+one more amount,CHEMBL2028663,dabrafenib,CHEMBL2028663,,one,0.0094966800000000004,0,False,0.37,1.11111,previous,alz
+one more amount,CHEMBL255863,nilotinib,CHEMBL255863,,one,0.0097656199999999992,0,False,0.37,1.11111,previous,alz
+one more amount,CHEMBL288441,bosutinib,CHEMBL288441,,one,0.0097656199999999992,0,False,0.37,1.11111,previous,alz
+one more amount,CHEMBL301265,pramipexole,CHEMBL301265,,one,0.0094966800000000004,0,False,0.37,1.11111,previous,alz
+one more amount,CHEMBL415,clomipramine,CHEMBL11,,one,0.0094966800000000004,0,False,0.37,1.11111,previous,alz
+one more amount,CHEMBL505,chlorpheniramine,CHEMBL1004,,one,0.0094966800000000004,0,False,0.37,1.11111,previous,alz
+one more amount,CHEMBL589,ropinirole,CHEMBL589,,one,0.0094966800000000004,0,False,0.37,1.11111,previous,alz
+one more amount,CHEMBL633,amiodarone,CHEMBL1493396,,one,0.0094966800000000004,0,False,0.37,1.11111,previous,alz
+expanded,CHEMBL1201129,decitabine,CHEMBL1201129,12,low,0.12,52,True,0.040000000000000001,1.11111,lower,alz
+expanded,CHEMBL1201129,decitabine,CHEMBL1201129,12,high,0.37,52,True,0.040000000000000001,1.11111,lower,alz
+expanded,CHEMBL1373,modafinil,CHEMBL107400,2,low,3.1000000000000001,0,False,0.040000000000000001,1.11111,lower,alz
+expanded,CHEMBL1373,modafinil,CHEMBL107400,2,high,6.2999999999999998,0,False,0.040000000000000001,1.11111,lower,alz
+expanded,CHEMBL1489,azacitidine,CHEMBL1201129,11,low,0.37,52,True,0.040000000000000001,1.11111,lower,alz
+expanded,CHEMBL1489,azacitidine,CHEMBL1201129,11,high,1.1100000000000001,52,True,0.040000000000000001,1.11111,lower,alz
+expanded,CHEMBL220492,topiramate,CHEMBL220492,2,low,3.1000000000000001,0,False,0.040000000000000001,1.11111,lower,alz
+expanded,CHEMBL220492,topiramate,CHEMBL220492,2,high,6.2999999999999998,0,False,0.040000000000000001,1.11111,lower,alz
+expanded,CHEMBL2216870,idelalisib,CHEMBL2216870,13,low,0.12,52,True,0.040000000000000001,1.11111,lower,alz
+expanded,CHEMBL2216870,idelalisib,CHEMBL2216870,13,high,0.37,52,True,0.040000000000000001,1.11111,lower,alz
+expanded,CHEMBL408513,belinostat,CHEMBL408513,12,low,0.37,52,True,0.040000000000000001,1.11111,lower,alz
+expanded,CHEMBL408513,belinostat,CHEMBL408513,12,high,1.1100000000000001,52,True,0.040000000000000001,1.11111,lower,alz
+expanded,CHEMBL477772,pazopanib,CHEMBL477772,14,low,0.37,52,True,0.040000000000000001,1.11111,lower,alz
+expanded,CHEMBL477772,pazopanib,CHEMBL477772,14,high,1.1100000000000001,52,True,0.040000000000000001,1.11111,lower,alz
+expanded,CHEMBL521686,olaparib,CHEMBL521686,19,low,0.37,52,True,0.040000000000000001,1.11111,lower,alz
+expanded,CHEMBL521686,olaparib,CHEMBL521686,19,high,1.1100000000000001,52,True,0.040000000000000001,1.11111,lower,alz
+expanded,CHEMBL741,lamotrigine,CHEMBL741,2,low,3.1000000000000001,0,False,0.040000000000000001,1.11111,lower,alz
+expanded,CHEMBL741,lamotrigine,CHEMBL741,2,high,6.2999999999999998,0,False,0.040000000000000001,1.11111,lower,alz
+expanded,CHEMBL98,vorinostat,CHEMBL98,9,low,0.12,52,True,0.040000000000000001,1.11111,lower,alz
+expanded,CHEMBL98,vorinostat,CHEMBL98,9,high,0.37036999999999998,2,True,0.040000000000000001,1.11111,lower,alz
+one level,CHEMBL109,valproic acid,CHEMBL109,12,one,10,0,False,0.040000000000000001,1.11111,lower,alz
+one level,CHEMBL113,caffeine,CHEMBL1079905,14,one,10,0,False,0.040000000000000001,1.11111,lower,alz
+one level,CHEMBL1201117,methocarbamol,CHEMBL1201117,9,one,10,0,False,0.040000000000000001,1.11111,lower,alz
+one level,CHEMBL24828,vandetanib,CHEMBL24828,17,one,0.040000000000000001,52,True,0.040000000000000001,1.11111,lower,alz
+one level,CHEMBL29,penicillin g,CHEMBL174,15,one,10,0,False,0.040000000000000001,1.11111,lower,alz
+one level,CHEMBL558,mexiletine,CHEMBL558,6,one,10,0,False,0.040000000000000001,1.11111,lower,alz
+one level,CHEMBL640,procainamide,CHEMBL1097,14,one,10,0,False,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL106,fluconazole,CHEMBL106,4,low,0.25641000000000003,0,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL106,fluconazole,CHEMBL106,4,high,0.769231,0,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1073,glipizide,CHEMBL1073,7,low,0.0094966800000000004,0,False,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1073,glipizide,CHEMBL1073,7,high,0.028490000000000001,0,False,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL108,carbamazepine,CHEMBL108,11,low,0.37036999999999998,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL108,carbamazepine,CHEMBL108,11,high,1.11111,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL109,valproic acid,CHEMBL109,6,low,0.37036999999999998,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL109,valproic acid,CHEMBL109,6,high,1.11111,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1113,amoxapine,CHEMBL1113,5,low,0.123457,3,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1113,amoxapine,CHEMBL1113,5,high,0.37036999999999998,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL113,caffeine,CHEMBL1079905,10,low,0.37036999999999998,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL113,caffeine,CHEMBL1079905,10,high,1.11111,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1164729,febuxostat,CHEMBL1164729,4,low,0.041152300000000003,3,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1164729,febuxostat,CHEMBL1164729,4,high,0.085470099999999993,0,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL118,celecoxib,CHEMBL118,1,low,0.0094966800000000004,0,False,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL118,celecoxib,CHEMBL118,1,high,0.041152300000000003,3,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1201117,methocarbamol,CHEMBL1201117,5,low,0.37036999999999998,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1201117,methocarbamol,CHEMBL1201117,5,high,1.11111,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1201212,midodrine,CHEMBL1201212,2,low,0.0094966800000000004,0,False,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1201212,midodrine,CHEMBL1201212,2,high,0.041152300000000003,3,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1274,nilutamide,CHEMBL1274,2,low,0.041152300000000003,3,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1274,nilutamide,CHEMBL1274,2,high,0.37036999999999998,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1282,imiquimod,CHEMBL1282,10,low,0.041152300000000003,3,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1282,imiquimod,CHEMBL1282,10,high,0.123457,3,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1294,quinidine,CHEMBL1294,12,low,0.37036999999999998,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1294,quinidine,CHEMBL1294,12,high,1.11111,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL13,metoprolol,CHEMBL13,4,low,0.085470099999999993,0,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL13,metoprolol,CHEMBL13,4,high,0.25641000000000003,0,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1324,tolcapone,CHEMBL1021,5,low,0.0094966800000000004,0,False,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1324,tolcapone,CHEMBL1021,5,high,0.028490000000000001,0,False,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL139,diclofenac,CHEMBL121626,5,low,0.0094966800000000004,0,False,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL139,diclofenac,CHEMBL121626,5,high,0.028490000000000001,0,False,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1431,metformin,CHEMBL1431,13,low,0.37036999999999998,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1431,metformin,CHEMBL1431,13,high,1.11111,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1456,mycophenolate mofetil,CHEMBL1456,4,low,0.25641000000000003,0,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1456,mycophenolate mofetil,CHEMBL1456,4,high,1.11111,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1483,albendazole,CHEMBL1454946,9,low,0.37036999999999998,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1483,albendazole,CHEMBL1454946,9,high,1.11111,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1502,pantoprazole,CHEMBL1219,6,low,0.041356299999999999,0,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1502,pantoprazole,CHEMBL1219,6,high,0.124069,0,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1513,irbesartan,CHEMBL1513,7,low,0.085470099999999993,0,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1513,irbesartan,CHEMBL1513,7,high,0.25641000000000003,0,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1535,hydroxychloroquine,CHEMBL1200596,11,low,0.0390625,0,False,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1535,hydroxychloroquine,CHEMBL1200596,11,high,0.15625,0,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1574,phentermine,CHEMBL1574,3,low,0.028490000000000001,0,False,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1574,phentermine,CHEMBL1574,3,high,0.123457,3,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL19224,papaverine,CHEMBL19224,5,low,0.123457,3,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL19224,papaverine,CHEMBL19224,5,high,0.37036999999999998,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1946170,regorafenib,CHEMBL1336,4,low,0.0094966800000000004,0,False,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL1946170,regorafenib,CHEMBL1336,4,high,0.028490000000000001,0,False,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL24828,vandetanib,CHEMBL24828,2,low,0.0094966800000000004,0,False,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL24828,vandetanib,CHEMBL24828,2,high,0.041152300000000003,3,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL254316,raltegravir,CHEMBL254316,8,low,0.37036999999999998,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL254316,raltegravir,CHEMBL254316,8,high,1.11111,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL264374,bezafibrate,CHEMBL149930,3,low,0.37036999999999998,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL264374,bezafibrate,CHEMBL149930,3,high,0.769231,0,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL29,penicillin g,CHEMBL174,11,low,0.37036999999999998,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL29,penicillin g,CHEMBL174,11,high,1.11111,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL30,cimetidine,CHEMBL30,13,low,0.37036999999999998,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL30,cimetidine,CHEMBL30,13,high,1.11111,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL32,moxifloxacin,CHEMBL15511,31,low,0.10000000000000001,0,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL32,moxifloxacin,CHEMBL15511,31,high,1,0,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL38,tretinoin,CHEMBL38,2,low,0.012999999999999999,0,False,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL38,tretinoin,CHEMBL38,2,high,0.041200000000000001,0,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL406393,deoxycholic acid,CHEMBL1568698,5,low,0.0094966800000000004,0,False,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL406393,deoxycholic acid,CHEMBL1568698,5,high,0.041152300000000003,3,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL409,bicalutamide,CHEMBL409,5,low,0.0094966800000000004,0,False,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL409,bicalutamide,CHEMBL409,5,high,0.041152300000000003,3,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL42,clozapine,CHEMBL42,4,low,0.0094966800000000004,0,False,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL42,clozapine,CHEMBL42,4,high,0.041152300000000003,3,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL429,labetalol,CHEMBL429,3,low,0.028490000000000001,0,False,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL429,labetalol,CHEMBL429,3,high,0.25641000000000003,0,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL457,gemfibrozil,CHEMBL457,5,low,0.37036999999999998,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL457,gemfibrozil,CHEMBL457,5,high,1.11111,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL468,thalidomide,CHEMBL43452,8,low,0.37036999999999998,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL468,thalidomide,CHEMBL43452,8,high,1.11111,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL500,pindolol,CHEMBL128,2,low,0.0094966800000000004,0,False,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL500,pindolol,CHEMBL128,2,high,0.041152300000000003,3,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL532,erythromycin,CHEMBL1200688,7,low,0.37036999999999998,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL532,erythromycin,CHEMBL1200688,7,high,1.11111,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL549,citalopram,CHEMBL1508,6,low,0.123457,3,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL549,citalopram,CHEMBL1508,6,high,0.25641000000000003,0,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL58,mitoxantrone,CHEMBL41286,8,low,0.040000000000000001,52,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL58,mitoxantrone,CHEMBL41286,8,high,0.15618599999999999,0,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL595,pioglitazone,CHEMBL146624,9,low,0.0094966800000000004,0,False,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL595,pioglitazone,CHEMBL146624,9,high,0.028490000000000001,0,False,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL621,trazodone,CHEMBL621,6,low,0.123457,3,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL621,trazodone,CHEMBL621,6,high,0.25641000000000003,0,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL622,etodolac,CHEMBL1716091,10,low,0.37036999999999998,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL622,etodolac,CHEMBL1716091,10,high,1.11111,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL628,pentoxifylline,CHEMBL1079905,11,low,0.37036999999999998,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL628,pentoxifylline,CHEMBL1079905,11,high,1.11111,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL637,venlafaxine,CHEMBL1118,11,low,0.123457,3,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL637,venlafaxine,CHEMBL1118,11,high,0.37036999999999998,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL640,procainamide,CHEMBL1097,10,low,0.37036999999999998,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL640,procainamide,CHEMBL1097,10,high,1.11111,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL645,bisoprolol,CHEMBL645,9,low,0.041152300000000003,3,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL645,bisoprolol,CHEMBL645,9,high,0.123457,3,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL654,mirtazapine,CHEMBL654,5,low,0.0094966800000000004,0,False,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL654,mirtazapine,CHEMBL654,5,high,0.041152300000000003,3,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL660,amantadine,CHEMBL660,5,low,0.37036999999999998,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL660,amantadine,CHEMBL660,5,high,0.769231,0,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL668,protriptyline,CHEMBL668,4,low,0.041152300000000003,3,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL668,protriptyline,CHEMBL668,4,high,0.085470099999999993,0,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL6966,verapamil,CHEMBL6966,4,low,0.041152300000000003,3,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL6966,verapamil,CHEMBL6966,4,high,0.085470099999999993,0,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL71,chlorpromazine,CHEMBL1206,6,low,0.0094966800000000004,0,False,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL71,chlorpromazine,CHEMBL1206,6,high,0.028490000000000001,0,False,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL713,entecavir anhydrous,CHEMBL713,4,low,0.0094966800000000004,0,False,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL713,entecavir anhydrous,CHEMBL713,4,high,0.028490000000000001,0,False,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL716,quetiapine,CHEMBL716,10,low,0.123457,3,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL716,quetiapine,CHEMBL716,10,high,0.37036999999999998,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL744,riluzole,CHEMBL744,5,low,0.041152300000000003,3,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL744,riluzole,CHEMBL744,5,high,0.123457,3,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL779,tadalafil,CHEMBL779,3,low,0.0094966800000000004,0,False,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL779,tadalafil,CHEMBL779,3,high,0.041152300000000003,3,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL79,lidocaine,CHEMBL79,11,low,0.37036999999999998,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL79,lidocaine,CHEMBL79,11,high,1.11111,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL799,cilostazol,CHEMBL799,6,low,0.041152300000000003,3,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL799,cilostazol,CHEMBL799,6,high,0.085470099999999993,0,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL802,minoxidil,CHEMBL802,4,low,0.0094966800000000004,0,False,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL802,minoxidil,CHEMBL802,4,high,0.028490000000000001,0,False,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL810,temozolomide,CHEMBL810,6,low,0.37036999999999998,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL810,temozolomide,CHEMBL810,6,high,1.11111,2,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL85,risperidone,CHEMBL85,12,low,0.041152300000000003,3,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL85,risperidone,CHEMBL85,12,high,0.123457,3,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL86,metoclopramide,CHEMBL86,2,low,0.041152300000000003,3,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL86,metoclopramide,CHEMBL86,2,high,0.085470099999999993,0,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL894,bupropion,CHEMBL894,4,low,0.028490000000000001,0,False,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL894,bupropion,CHEMBL894,4,high,0.085470099999999993,0,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL914,fexofenadine,CHEMBL914,9,low,0.041152300000000003,3,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL914,fexofenadine,CHEMBL914,9,high,0.123457,3,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL932,dipyridamole,CHEMBL932,8,low,0.0094966800000000004,0,False,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL932,dipyridamole,CHEMBL932,8,high,0.028490000000000001,0,False,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL941,imatinib,CHEMBL1908391,3,low,0.12,52,True,0.040000000000000001,1.11111,lower,alz
+unresolved,CHEMBL941,imatinib,CHEMBL1908391,3,high,0.37036999999999998,2,True,0.040000000000000001,1.11111,lower,alz
+earlier test plan,CHEMBL1185,zolmitriptan,CHEMBL1185,,low,0.0006103515625,0,False,0.040000000000000001,1.11111,lower,alz
+earlier test plan,CHEMBL1185,zolmitriptan,CHEMBL1185,,high,0.00244140625,0,False,0.040000000000000001,1.11111,lower,alz
+earlier test plan,CHEMBL1201212,midodrine,CHEMBL1201212,,low,0.0006103515625,0,False,0.040000000000000001,1.11111,lower,alz
+earlier test plan,CHEMBL1201212,midodrine,CHEMBL1201212,,high,0.00244140625,0,False,0.040000000000000001,1.11111,lower,alz
+earlier test plan,CHEMBL1274,nilutamide,CHEMBL1274,,low,0.0390625,0,False,0.040000000000000001,1.11111,lower,alz
+earlier test plan,CHEMBL1274,nilutamide,CHEMBL1274,,high,0.15625,0,True,0.040000000000000001,1.11111,lower,alz
+earlier test plan,CHEMBL1294,quinidine,CHEMBL1294,,low,0.0390625,0,False,0.040000000000000001,1.11111,lower,alz
+earlier test plan,CHEMBL1294,quinidine,CHEMBL1294,,high,0.15625,0,True,0.040000000000000001,1.11111,lower,alz
+earlier test plan,CHEMBL13,metoprolol,CHEMBL13,,low,0.0390625,0,False,0.040000000000000001,1.11111,lower,alz
+earlier test plan,CHEMBL13,metoprolol,CHEMBL13,,high,0.15625,0,True,0.040000000000000001,1.11111,lower,alz
+earlier test plan,CHEMBL1483,albendazole,CHEMBL1454946,,low,0.0006103515625,0,False,0.040000000000000001,1.11111,lower,alz
+earlier test plan,CHEMBL1483,albendazole,CHEMBL1454946,,high,0.00244140625,0,False,0.040000000000000001,1.11111,lower,alz
+earlier test plan,CHEMBL2028663,dabrafenib,CHEMBL2028663,,low,0.0006103515625,0,False,0.040000000000000001,1.11111,lower,alz
+earlier test plan,CHEMBL2028663,dabrafenib,CHEMBL2028663,,high,0.00244140625,0,False,0.040000000000000001,1.11111,lower,alz
+earlier test plan,CHEMBL255863,nilotinib,CHEMBL255863,,low,0.0006103515625,0,False,0.040000000000000001,1.11111,lower,alz
+earlier test plan,CHEMBL255863,nilotinib,CHEMBL255863,,high,0.00244140625,0,False,0.040000000000000001,1.11111,lower,alz
+earlier test plan,CHEMBL288441,bosutinib,CHEMBL288441,,low,0.0006103515625,0,False,0.040000000000000001,1.11111,lower,alz
+earlier test plan,CHEMBL288441,bosutinib,CHEMBL288441,,high,0.00244140625,0,False,0.040000000000000001,1.11111,lower,alz
+earlier test plan,CHEMBL30,cimetidine,CHEMBL30,,low,0.016,0,False,0.040000000000000001,1.11111,lower,alz
+earlier test plan,CHEMBL30,cimetidine,CHEMBL30,,high,0.13,0,True,0.040000000000000001,1.11111,lower,alz
+earlier test plan,CHEMBL468,thalidomide,CHEMBL43452,,low,0.01,0,False,0.040000000000000001,1.11111,lower,alz
+earlier test plan,CHEMBL468,thalidomide,CHEMBL43452,,high,0.10000000000000001,0,True,0.040000000000000001,1.11111,lower,alz
+earlier test plan,CHEMBL500,pindolol,CHEMBL128,,low,0.0006103515625,0,False,0.040000000000000001,1.11111,lower,alz
+earlier test plan,CHEMBL500,pindolol,CHEMBL128,,high,0.00244140625,0,False,0.040000000000000001,1.11111,lower,alz
+earlier test plan,CHEMBL580,lorazepam,CHEMBL12,,low,0.0006103515625,0,False,0.040000000000000001,1.11111,lower,alz
+earlier test plan,CHEMBL580,lorazepam,CHEMBL12,,high,0.00244140625,0,False,0.040000000000000001,1.11111,lower,alz
+earlier test plan,CHEMBL744,riluzole,CHEMBL744,,low,0.0006103515625,0,False,0.040000000000000001,1.11111,lower,alz
+earlier test plan,CHEMBL744,riluzole,CHEMBL744,,high,0.00244140625,0,False,0.040000000000000001,1.11111,lower,alz
+earlier test plan,CHEMBL79,lidocaine,CHEMBL79,,low,0.0390625,0,False,0.040000000000000001,1.11111,lower,alz
+earlier test plan,CHEMBL79,lidocaine,CHEMBL79,,high,0.15625,0,True,0.040000000000000001,1.11111,lower,alz
+earlier test plan,CHEMBL941,imatinib,CHEMBL1908391,,low,0.0390625,0,False,0.040000000000000001,1.11111,lower,alz
+earlier test plan,CHEMBL941,imatinib,CHEMBL1908391,,high,0.15625,0,True,0.040000000000000001,1.11111,lower,alz
+nearby amounts,CHEMBL468,thalidomide,CHEMBL43452,,low,0.0094966800000000004,0,False,0.040000000000000001,1.11111,lower,alz
+nearby amounts,CHEMBL468,thalidomide,CHEMBL43452,,high,0.085470099999999993,0,True,0.040000000000000001,1.11111,lower,alz
+one more amount,CHEMBL1108,droperidol,CHEMBL1108,,one,0.0094966800000000004,0,False,0.040000000000000001,1.11111,lower,alz
+one more amount,CHEMBL1112,aripiprazole,CHEMBL1112,,one,0.0094966800000000004,0,False,0.040000000000000001,1.11111,lower,alz
+one more amount,CHEMBL1175,duloxetine,CHEMBL1175,,one,0.0094966800000000004,0,False,0.040000000000000001,1.11111,lower,alz
+one more amount,CHEMBL1276308,mifepristone,CHEMBL1276308,,one,0.041152300000000003,3,True,0.040000000000000001,1.11111,lower,alz
+one more amount,CHEMBL1428,nimodipine,CHEMBL1428,,one,0.0094966800000000004,0,False,0.040000000000000001,1.11111,lower,alz
+one more amount,CHEMBL1908360,everolimus,CHEMBL1908360,,one,0.0097656199999999992,0,False,0.040000000000000001,1.11111,lower,alz
+one more amount,CHEMBL2028663,dabrafenib,CHEMBL2028663,,one,0.0094966800000000004,0,False,0.040000000000000001,1.11111,lower,alz
+one more amount,CHEMBL255863,nilotinib,CHEMBL255863,,one,0.0097656199999999992,0,False,0.040000000000000001,1.11111,lower,alz
+one more amount,CHEMBL288441,bosutinib,CHEMBL288441,,one,0.0097656199999999992,0,False,0.040000000000000001,1.11111,lower,alz
+one more amount,CHEMBL301265,pramipexole,CHEMBL301265,,one,0.0094966800000000004,0,False,0.040000000000000001,1.11111,lower,alz
+one more amount,CHEMBL415,clomipramine,CHEMBL11,,one,0.0094966800000000004,0,False,0.040000000000000001,1.11111,lower,alz
+one more amount,CHEMBL505,chlorpheniramine,CHEMBL1004,,one,0.0094966800000000004,0,False,0.040000000000000001,1.11111,lower,alz
+one more amount,CHEMBL589,ropinirole,CHEMBL589,,one,0.0094966800000000004,0,False,0.040000000000000001,1.11111,lower,alz
+one more amount,CHEMBL633,amiodarone,CHEMBL1493396,,one,0.0094966800000000004,0,False,0.040000000000000001,1.11111,lower,alz
+expanded,CHEMBL1201129,decitabine,CHEMBL1201129,12,low,0.12,52,True,0.040000000000000001,10,matched,alz
+expanded,CHEMBL1201129,decitabine,CHEMBL1201129,12,high,0.37,52,True,0.040000000000000001,10,matched,alz
+expanded,CHEMBL1373,modafinil,CHEMBL107400,2,low,3.1000000000000001,0,True,0.040000000000000001,10,matched,alz
+expanded,CHEMBL1373,modafinil,CHEMBL107400,2,high,6.2999999999999998,0,True,0.040000000000000001,10,matched,alz
+expanded,CHEMBL1489,azacitidine,CHEMBL1201129,11,low,0.37,52,True,0.040000000000000001,10,matched,alz
+expanded,CHEMBL1489,azacitidine,CHEMBL1201129,11,high,1.1100000000000001,52,True,0.040000000000000001,10,matched,alz
+expanded,CHEMBL220492,topiramate,CHEMBL220492,2,low,3.1000000000000001,0,True,0.040000000000000001,10,matched,alz
+expanded,CHEMBL220492,topiramate,CHEMBL220492,2,high,6.2999999999999998,0,True,0.040000000000000001,10,matched,alz
+expanded,CHEMBL2216870,idelalisib,CHEMBL2216870,13,low,0.12,52,True,0.040000000000000001,10,matched,alz
+expanded,CHEMBL2216870,idelalisib,CHEMBL2216870,13,high,0.37,52,True,0.040000000000000001,10,matched,alz
+expanded,CHEMBL408513,belinostat,CHEMBL408513,12,low,0.37,52,True,0.040000000000000001,10,matched,alz
+expanded,CHEMBL408513,belinostat,CHEMBL408513,12,high,1.1100000000000001,52,True,0.040000000000000001,10,matched,alz
+expanded,CHEMBL477772,pazopanib,CHEMBL477772,14,low,0.37,52,True,0.040000000000000001,10,matched,alz
+expanded,CHEMBL477772,pazopanib,CHEMBL477772,14,high,1.1100000000000001,52,True,0.040000000000000001,10,matched,alz
+expanded,CHEMBL521686,olaparib,CHEMBL521686,19,low,0.37,52,True,0.040000000000000001,10,matched,alz
+expanded,CHEMBL521686,olaparib,CHEMBL521686,19,high,1.1100000000000001,52,True,0.040000000000000001,10,matched,alz
+expanded,CHEMBL741,lamotrigine,CHEMBL741,2,low,3.1000000000000001,0,True,0.040000000000000001,10,matched,alz
+expanded,CHEMBL741,lamotrigine,CHEMBL741,2,high,6.2999999999999998,0,True,0.040000000000000001,10,matched,alz
+expanded,CHEMBL98,vorinostat,CHEMBL98,9,low,0.12,52,True,0.040000000000000001,10,matched,alz
+expanded,CHEMBL98,vorinostat,CHEMBL98,9,high,0.37036999999999998,2,True,0.040000000000000001,10,matched,alz
+one level,CHEMBL109,valproic acid,CHEMBL109,12,one,10,142,True,0.040000000000000001,10,matched,alz
+one level,CHEMBL113,caffeine,CHEMBL1079905,14,one,10,142,True,0.040000000000000001,10,matched,alz
+one level,CHEMBL1201117,methocarbamol,CHEMBL1201117,9,one,10,142,True,0.040000000000000001,10,matched,alz
+one level,CHEMBL24828,vandetanib,CHEMBL24828,17,one,0.040000000000000001,52,True,0.040000000000000001,10,matched,alz
+one level,CHEMBL29,penicillin g,CHEMBL174,15,one,10,142,True,0.040000000000000001,10,matched,alz
+one level,CHEMBL558,mexiletine,CHEMBL558,6,one,10,142,True,0.040000000000000001,10,matched,alz
+one level,CHEMBL640,procainamide,CHEMBL1097,14,one,10,142,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL106,fluconazole,CHEMBL106,4,low,0.25641000000000003,0,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL106,fluconazole,CHEMBL106,4,high,0.769231,0,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1073,glipizide,CHEMBL1073,7,low,0.0094966800000000004,0,False,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1073,glipizide,CHEMBL1073,7,high,0.028490000000000001,0,False,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL108,carbamazepine,CHEMBL108,11,low,0.37036999999999998,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL108,carbamazepine,CHEMBL108,11,high,1.11111,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL109,valproic acid,CHEMBL109,6,low,0.37036999999999998,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL109,valproic acid,CHEMBL109,6,high,1.11111,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1113,amoxapine,CHEMBL1113,5,low,0.123457,3,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1113,amoxapine,CHEMBL1113,5,high,0.37036999999999998,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL113,caffeine,CHEMBL1079905,10,low,0.37036999999999998,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL113,caffeine,CHEMBL1079905,10,high,1.11111,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1164729,febuxostat,CHEMBL1164729,4,low,0.041152300000000003,3,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1164729,febuxostat,CHEMBL1164729,4,high,0.085470099999999993,0,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL118,celecoxib,CHEMBL118,1,low,0.0094966800000000004,0,False,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL118,celecoxib,CHEMBL118,1,high,0.041152300000000003,3,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1201117,methocarbamol,CHEMBL1201117,5,low,0.37036999999999998,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1201117,methocarbamol,CHEMBL1201117,5,high,1.11111,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1201212,midodrine,CHEMBL1201212,2,low,0.0094966800000000004,0,False,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1201212,midodrine,CHEMBL1201212,2,high,0.041152300000000003,3,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1274,nilutamide,CHEMBL1274,2,low,0.041152300000000003,3,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1274,nilutamide,CHEMBL1274,2,high,0.37036999999999998,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1282,imiquimod,CHEMBL1282,10,low,0.041152300000000003,3,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1282,imiquimod,CHEMBL1282,10,high,0.123457,3,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1294,quinidine,CHEMBL1294,12,low,0.37036999999999998,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1294,quinidine,CHEMBL1294,12,high,1.11111,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL13,metoprolol,CHEMBL13,4,low,0.085470099999999993,0,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL13,metoprolol,CHEMBL13,4,high,0.25641000000000003,0,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1324,tolcapone,CHEMBL1021,5,low,0.0094966800000000004,0,False,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1324,tolcapone,CHEMBL1021,5,high,0.028490000000000001,0,False,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL139,diclofenac,CHEMBL121626,5,low,0.0094966800000000004,0,False,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL139,diclofenac,CHEMBL121626,5,high,0.028490000000000001,0,False,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1431,metformin,CHEMBL1431,13,low,0.37036999999999998,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1431,metformin,CHEMBL1431,13,high,1.11111,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1456,mycophenolate mofetil,CHEMBL1456,4,low,0.25641000000000003,0,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1456,mycophenolate mofetil,CHEMBL1456,4,high,1.11111,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1483,albendazole,CHEMBL1454946,9,low,0.37036999999999998,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1483,albendazole,CHEMBL1454946,9,high,1.11111,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1502,pantoprazole,CHEMBL1219,6,low,0.041356299999999999,0,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1502,pantoprazole,CHEMBL1219,6,high,0.124069,0,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1513,irbesartan,CHEMBL1513,7,low,0.085470099999999993,0,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1513,irbesartan,CHEMBL1513,7,high,0.25641000000000003,0,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1535,hydroxychloroquine,CHEMBL1200596,11,low,0.0390625,0,False,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1535,hydroxychloroquine,CHEMBL1200596,11,high,0.15625,0,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1574,phentermine,CHEMBL1574,3,low,0.028490000000000001,0,False,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1574,phentermine,CHEMBL1574,3,high,0.123457,3,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL19224,papaverine,CHEMBL19224,5,low,0.123457,3,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL19224,papaverine,CHEMBL19224,5,high,0.37036999999999998,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1946170,regorafenib,CHEMBL1336,4,low,0.0094966800000000004,0,False,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL1946170,regorafenib,CHEMBL1336,4,high,0.028490000000000001,0,False,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL24828,vandetanib,CHEMBL24828,2,low,0.0094966800000000004,0,False,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL24828,vandetanib,CHEMBL24828,2,high,0.041152300000000003,3,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL254316,raltegravir,CHEMBL254316,8,low,0.37036999999999998,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL254316,raltegravir,CHEMBL254316,8,high,1.11111,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL264374,bezafibrate,CHEMBL149930,3,low,0.37036999999999998,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL264374,bezafibrate,CHEMBL149930,3,high,0.769231,0,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL29,penicillin g,CHEMBL174,11,low,0.37036999999999998,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL29,penicillin g,CHEMBL174,11,high,1.11111,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL30,cimetidine,CHEMBL30,13,low,0.37036999999999998,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL30,cimetidine,CHEMBL30,13,high,1.11111,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL32,moxifloxacin,CHEMBL15511,31,low,0.10000000000000001,0,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL32,moxifloxacin,CHEMBL15511,31,high,1,0,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL38,tretinoin,CHEMBL38,2,low,0.012999999999999999,0,False,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL38,tretinoin,CHEMBL38,2,high,0.041200000000000001,0,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL406393,deoxycholic acid,CHEMBL1568698,5,low,0.0094966800000000004,0,False,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL406393,deoxycholic acid,CHEMBL1568698,5,high,0.041152300000000003,3,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL409,bicalutamide,CHEMBL409,5,low,0.0094966800000000004,0,False,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL409,bicalutamide,CHEMBL409,5,high,0.041152300000000003,3,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL42,clozapine,CHEMBL42,4,low,0.0094966800000000004,0,False,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL42,clozapine,CHEMBL42,4,high,0.041152300000000003,3,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL429,labetalol,CHEMBL429,3,low,0.028490000000000001,0,False,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL429,labetalol,CHEMBL429,3,high,0.25641000000000003,0,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL457,gemfibrozil,CHEMBL457,5,low,0.37036999999999998,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL457,gemfibrozil,CHEMBL457,5,high,1.11111,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL468,thalidomide,CHEMBL43452,8,low,0.37036999999999998,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL468,thalidomide,CHEMBL43452,8,high,1.11111,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL500,pindolol,CHEMBL128,2,low,0.0094966800000000004,0,False,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL500,pindolol,CHEMBL128,2,high,0.041152300000000003,3,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL532,erythromycin,CHEMBL1200688,7,low,0.37036999999999998,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL532,erythromycin,CHEMBL1200688,7,high,1.11111,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL549,citalopram,CHEMBL1508,6,low,0.123457,3,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL549,citalopram,CHEMBL1508,6,high,0.25641000000000003,0,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL58,mitoxantrone,CHEMBL41286,8,low,0.040000000000000001,52,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL58,mitoxantrone,CHEMBL41286,8,high,0.15618599999999999,0,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL595,pioglitazone,CHEMBL146624,9,low,0.0094966800000000004,0,False,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL595,pioglitazone,CHEMBL146624,9,high,0.028490000000000001,0,False,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL621,trazodone,CHEMBL621,6,low,0.123457,3,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL621,trazodone,CHEMBL621,6,high,0.25641000000000003,0,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL622,etodolac,CHEMBL1716091,10,low,0.37036999999999998,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL622,etodolac,CHEMBL1716091,10,high,1.11111,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL628,pentoxifylline,CHEMBL1079905,11,low,0.37036999999999998,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL628,pentoxifylline,CHEMBL1079905,11,high,1.11111,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL637,venlafaxine,CHEMBL1118,11,low,0.123457,3,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL637,venlafaxine,CHEMBL1118,11,high,0.37036999999999998,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL640,procainamide,CHEMBL1097,10,low,0.37036999999999998,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL640,procainamide,CHEMBL1097,10,high,1.11111,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL645,bisoprolol,CHEMBL645,9,low,0.041152300000000003,3,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL645,bisoprolol,CHEMBL645,9,high,0.123457,3,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL654,mirtazapine,CHEMBL654,5,low,0.0094966800000000004,0,False,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL654,mirtazapine,CHEMBL654,5,high,0.041152300000000003,3,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL660,amantadine,CHEMBL660,5,low,0.37036999999999998,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL660,amantadine,CHEMBL660,5,high,0.769231,0,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL668,protriptyline,CHEMBL668,4,low,0.041152300000000003,3,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL668,protriptyline,CHEMBL668,4,high,0.085470099999999993,0,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL6966,verapamil,CHEMBL6966,4,low,0.041152300000000003,3,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL6966,verapamil,CHEMBL6966,4,high,0.085470099999999993,0,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL71,chlorpromazine,CHEMBL1206,6,low,0.0094966800000000004,0,False,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL71,chlorpromazine,CHEMBL1206,6,high,0.028490000000000001,0,False,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL713,entecavir anhydrous,CHEMBL713,4,low,0.0094966800000000004,0,False,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL713,entecavir anhydrous,CHEMBL713,4,high,0.028490000000000001,0,False,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL716,quetiapine,CHEMBL716,10,low,0.123457,3,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL716,quetiapine,CHEMBL716,10,high,0.37036999999999998,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL744,riluzole,CHEMBL744,5,low,0.041152300000000003,3,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL744,riluzole,CHEMBL744,5,high,0.123457,3,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL779,tadalafil,CHEMBL779,3,low,0.0094966800000000004,0,False,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL779,tadalafil,CHEMBL779,3,high,0.041152300000000003,3,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL79,lidocaine,CHEMBL79,11,low,0.37036999999999998,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL79,lidocaine,CHEMBL79,11,high,1.11111,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL799,cilostazol,CHEMBL799,6,low,0.041152300000000003,3,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL799,cilostazol,CHEMBL799,6,high,0.085470099999999993,0,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL802,minoxidil,CHEMBL802,4,low,0.0094966800000000004,0,False,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL802,minoxidil,CHEMBL802,4,high,0.028490000000000001,0,False,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL810,temozolomide,CHEMBL810,6,low,0.37036999999999998,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL810,temozolomide,CHEMBL810,6,high,1.11111,2,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL85,risperidone,CHEMBL85,12,low,0.041152300000000003,3,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL85,risperidone,CHEMBL85,12,high,0.123457,3,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL86,metoclopramide,CHEMBL86,2,low,0.041152300000000003,3,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL86,metoclopramide,CHEMBL86,2,high,0.085470099999999993,0,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL894,bupropion,CHEMBL894,4,low,0.028490000000000001,0,False,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL894,bupropion,CHEMBL894,4,high,0.085470099999999993,0,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL914,fexofenadine,CHEMBL914,9,low,0.041152300000000003,3,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL914,fexofenadine,CHEMBL914,9,high,0.123457,3,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL932,dipyridamole,CHEMBL932,8,low,0.0094966800000000004,0,False,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL932,dipyridamole,CHEMBL932,8,high,0.028490000000000001,0,False,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL941,imatinib,CHEMBL1908391,3,low,0.12,52,True,0.040000000000000001,10,matched,alz
+unresolved,CHEMBL941,imatinib,CHEMBL1908391,3,high,0.37036999999999998,2,True,0.040000000000000001,10,matched,alz
+earlier test plan,CHEMBL1185,zolmitriptan,CHEMBL1185,,low,0.0006103515625,0,False,0.040000000000000001,10,matched,alz
+earlier test plan,CHEMBL1185,zolmitriptan,CHEMBL1185,,high,0.00244140625,0,False,0.040000000000000001,10,matched,alz
+earlier test plan,CHEMBL1201212,midodrine,CHEMBL1201212,,low,0.0006103515625,0,False,0.040000000000000001,10,matched,alz
+earlier test plan,CHEMBL1201212,midodrine,CHEMBL1201212,,high,0.00244140625,0,False,0.040000000000000001,10,matched,alz
+earlier test plan,CHEMBL1274,nilutamide,CHEMBL1274,,low,0.0390625,0,False,0.040000000000000001,10,matched,alz
+earlier test plan,CHEMBL1274,nilutamide,CHEMBL1274,,high,0.15625,0,True,0.040000000000000001,10,matched,alz
+earlier test plan,CHEMBL1294,quinidine,CHEMBL1294,,low,0.0390625,0,False,0.040000000000000001,10,matched,alz
+earlier test plan,CHEMBL1294,quinidine,CHEMBL1294,,high,0.15625,0,True,0.040000000000000001,10,matched,alz
+earlier test plan,CHEMBL13,metoprolol,CHEMBL13,,low,0.0390625,0,False,0.040000000000000001,10,matched,alz
+earlier test plan,CHEMBL13,metoprolol,CHEMBL13,,high,0.15625,0,True,0.040000000000000001,10,matched,alz
+earlier test plan,CHEMBL1483,albendazole,CHEMBL1454946,,low,0.0006103515625,0,False,0.040000000000000001,10,matched,alz
+earlier test plan,CHEMBL1483,albendazole,CHEMBL1454946,,high,0.00244140625,0,False,0.040000000000000001,10,matched,alz
+earlier test plan,CHEMBL2028663,dabrafenib,CHEMBL2028663,,low,0.0006103515625,0,False,0.040000000000000001,10,matched,alz
+earlier test plan,CHEMBL2028663,dabrafenib,CHEMBL2028663,,high,0.00244140625,0,False,0.040000000000000001,10,matched,alz
+earlier test plan,CHEMBL255863,nilotinib,CHEMBL255863,,low,0.0006103515625,0,False,0.040000000000000001,10,matched,alz
+earlier test plan,CHEMBL255863,nilotinib,CHEMBL255863,,high,0.00244140625,0,False,0.040000000000000001,10,matched,alz
+earlier test plan,CHEMBL288441,bosutinib,CHEMBL288441,,low,0.0006103515625,0,False,0.040000000000000001,10,matched,alz
+earlier test plan,CHEMBL288441,bosutinib,CHEMBL288441,,high,0.00244140625,0,False,0.040000000000000001,10,matched,alz
+earlier test plan,CHEMBL30,cimetidine,CHEMBL30,,low,0.016,0,False,0.040000000000000001,10,matched,alz
+earlier test plan,CHEMBL30,cimetidine,CHEMBL30,,high,0.13,0,True,0.040000000000000001,10,matched,alz
+earlier test plan,CHEMBL468,thalidomide,CHEMBL43452,,low,0.01,0,False,0.040000000000000001,10,matched,alz
+earlier test plan,CHEMBL468,thalidomide,CHEMBL43452,,high,0.10000000000000001,0,True,0.040000000000000001,10,matched,alz
+earlier test plan,CHEMBL500,pindolol,CHEMBL128,,low,0.0006103515625,0,False,0.040000000000000001,10,matched,alz
+earlier test plan,CHEMBL500,pindolol,CHEMBL128,,high,0.00244140625,0,False,0.040000000000000001,10,matched,alz
+earlier test plan,CHEMBL580,lorazepam,CHEMBL12,,low,0.0006103515625,0,False,0.040000000000000001,10,matched,alz
+earlier test plan,CHEMBL580,lorazepam,CHEMBL12,,high,0.00244140625,0,False,0.040000000000000001,10,matched,alz
+earlier test plan,CHEMBL744,riluzole,CHEMBL744,,low,0.0006103515625,0,False,0.040000000000000001,10,matched,alz
+earlier test plan,CHEMBL744,riluzole,CHEMBL744,,high,0.00244140625,0,False,0.040000000000000001,10,matched,alz
+earlier test plan,CHEMBL79,lidocaine,CHEMBL79,,low,0.0390625,0,False,0.040000000000000001,10,matched,alz
+earlier test plan,CHEMBL79,lidocaine,CHEMBL79,,high,0.15625,0,True,0.040000000000000001,10,matched,alz
+earlier test plan,CHEMBL941,imatinib,CHEMBL1908391,,low,0.0390625,0,False,0.040000000000000001,10,matched,alz
+earlier test plan,CHEMBL941,imatinib,CHEMBL1908391,,high,0.15625,0,True,0.040000000000000001,10,matched,alz
+nearby amounts,CHEMBL468,thalidomide,CHEMBL43452,,low,0.0094966800000000004,0,False,0.040000000000000001,10,matched,alz
+nearby amounts,CHEMBL468,thalidomide,CHEMBL43452,,high,0.085470099999999993,0,True,0.040000000000000001,10,matched,alz
+one more amount,CHEMBL1108,droperidol,CHEMBL1108,,one,0.0094966800000000004,0,False,0.040000000000000001,10,matched,alz
+one more amount,CHEMBL1112,aripiprazole,CHEMBL1112,,one,0.0094966800000000004,0,False,0.040000000000000001,10,matched,alz
+one more amount,CHEMBL1175,duloxetine,CHEMBL1175,,one,0.0094966800000000004,0,False,0.040000000000000001,10,matched,alz
+one more amount,CHEMBL1276308,mifepristone,CHEMBL1276308,,one,0.041152300000000003,3,True,0.040000000000000001,10,matched,alz
+one more amount,CHEMBL1428,nimodipine,CHEMBL1428,,one,0.0094966800000000004,0,False,0.040000000000000001,10,matched,alz
+one more amount,CHEMBL1908360,everolimus,CHEMBL1908360,,one,0.0097656199999999992,0,False,0.040000000000000001,10,matched,alz
+one more amount,CHEMBL2028663,dabrafenib,CHEMBL2028663,,one,0.0094966800000000004,0,False,0.040000000000000001,10,matched,alz
+one more amount,CHEMBL255863,nilotinib,CHEMBL255863,,one,0.0097656199999999992,0,False,0.040000000000000001,10,matched,alz
+one more amount,CHEMBL288441,bosutinib,CHEMBL288441,,one,0.0097656199999999992,0,False,0.040000000000000001,10,matched,alz
+one more amount,CHEMBL301265,pramipexole,CHEMBL301265,,one,0.0094966800000000004,0,False,0.040000000000000001,10,matched,alz
+one more amount,CHEMBL415,clomipramine,CHEMBL11,,one,0.0094966800000000004,0,False,0.040000000000000001,10,matched,alz
+one more amount,CHEMBL505,chlorpheniramine,CHEMBL1004,,one,0.0094966800000000004,0,False,0.040000000000000001,10,matched,alz
+one more amount,CHEMBL589,ropinirole,CHEMBL589,,one,0.0094966800000000004,0,False,0.040000000000000001,10,matched,alz
+one more amount,CHEMBL633,amiodarone,CHEMBL1493396,,one,0.0094966800000000004,0,False,0.040000000000000001,10,matched,alz

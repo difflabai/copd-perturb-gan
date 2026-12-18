@@ -25,8 +25,8 @@ def digest(values):
     return hashlib.sha256("\n".join(values).encode()).hexdigest()
 
 
-def read_full(cache, instinfo):
-    # Extract the public compound instances for all held families at 24 hours.
+def read_full(cache, instinfo, *, development=False, parents=593, expected=OLD_IDS):
+    # Extract the public compound instances for the study families at 24 hours.
     sys.path.insert(0, str(scope("copd") / "matched_cells"))
     from fetch import catalogue, check
 
@@ -35,12 +35,13 @@ def read_full(cache, instinfo):
         h = scope(d)
         f = load(h / "growth_transfer/families.csv")
         z = load(h / "matched_cells/cohort.csv")
-        ids.update(f.loc[f.key.isin(z[z.fold.lt(0)].key), "inchikey"])
+        panel = z[z.fold.ge(0)] if development else z[z.fold.lt(0)]
+        ids.update(f.loc[f.key.isin(panel.key), "inchikey"])
     lookup = catalogue.library()
     lookup = lookup[lookup.key.isin(ids)][["pert_id", "key"]].rename(
         columns={"key": "inchikey"}
     )
-    if len(ids) != 593 or set(lookup.inchikey) != ids:
+    if len(ids) != parents or set(lookup.inchikey) != ids:
         raise ValueError("Parents changed")
     check(instinfo)
     cols = [
@@ -83,7 +84,7 @@ def read_full(cache, instinfo):
         .merge(lookup, on="pert_id", validate="m:1")
         .sort_values("sample_id")
     )
-    if digest(f.sample_id) != OLD_IDS or not f.sample_id.is_unique:
+    if digest(f.sample_id) != expected or not f.sample_id.is_unique:
         raise ValueError("Changed LINCS roster")
     cache.mkdir(exist_ok=True, parents=True)
     f.to_parquet(cache / "all.parquet")
