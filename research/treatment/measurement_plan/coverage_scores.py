@@ -35,13 +35,13 @@ RANGE = "c8d2f7aad4c01ac2d11fb4948219ad7f4c9d5919c7212c7102d0bab617dd0600"
 SOURCES = ["first_direct", "later_direct", "first_separate", "later_separate"]
 
 
-def project_sources(d, cache, check):
+def project_sources(d, cache, check, *, out=OUT, expected=RANGE, paired=True):
     root, _ = source(d)
     import project_source as project
 
-    jobs = load(OUT / "design.csv")
+    jobs = load(out / "design.csv")
     jobs = jobs[jobs.disease.eq(d)]
-    rows = load(OUT / "reference_samples.csv")
+    rows = load(out / "reference_samples.csv")
     full = rows[rows.disease.eq(d)]
     x = full.drop(columns="panel").drop_duplicates("sample_id").sort_values("sample_id")
     if (
@@ -54,7 +54,7 @@ def project_sources(d, cache, check):
     with np.load(cache / "instances.npz", allow_pickle=False) as z:
         data = z["values"]
         if (
-            hashlib.sha256(data.tobytes()).hexdigest() != RANGE
+            hashlib.sha256(data.tobytes()).hexdigest() != expected
             or data.dtype != np.float32
             or not np.isfinite(data).all()
             or (data == -666).any()
@@ -82,19 +82,24 @@ def project_sources(d, cache, check):
         raise ValueError("Lost readings")
     for col in project.THRESHOLDS:
         plates[col] = project.project(v, contrast[col].to_numpy())
-    publish(OUT / d / "plates.csv", plates, check)
+    publish(out / d / "plates.csv", plates, check)
     view = project.summarise(plates, v, contrast)
     ask = full[["panel", *GROUP]].drop_duplicates()
     y = ask.merge(view, on=GROUP, validate="m:1", how="left")
-    y = y.merge(
-        jobs[["panel", "key", "low", "high"]], on=["panel", "key"], validate="m:1"
-    )
-    if y.plates.isna().any() or len(y) != jobs.n.sum() * 2:
+    if paired:
+        y = y.merge(
+            jobs[["panel", "key", "low", "high"]], on=["panel", "key"], validate="m:1"
+        )
+    else:
+        if not full.sample_id.is_unique:
+            raise ValueError("Duplicate reference")
+        y = y.merge(jobs[["key", "pert_dose"]], on=["key", "pert_dose"], validate="m:1")
+    if y.plates.isna().any() or len(y) != jobs.n.sum() * (2 if paired else 1):
         raise ValueError("Uncovered line")
     y = y.assign(scope="all", purpose="benchmark").sort_values(
         ["panel", "key", "line", "pert_dose"], ignore_index=True
     )
-    publish(OUT / d / "lines.csv", y, check)
+    publish(out / d / "lines.csv", y, check)
 
 
 def params(d):
