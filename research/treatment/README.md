@@ -14,7 +14,7 @@
 
 **All three top growth signals failed on retest.** We checked all 1,277 entries. Only three of the six compounds tested for cluster size made larger clusters. None has shown better breathing here. [What repeated in the lab](second_donor/README.md)
 
-**We could compare 2,503 pairs of medicines, up from 662.** ParticleGAN picked the stronger gene response 49% and 53% of the time. Simple regression got 53% and CellGemma alone got 56%. The repeat readings agreed on the order only 59% of the time. [Compare two medicines](https://difflabai.github.io/copd-perturb-gan/comparisons/#compare?study=copd) · [Four missing tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=both&disease=copd)
+**We compared 2,503 pairs of medicines, up from 662.** ParticleGAN picked the stronger gene response 49% and 53% of the time. Simple regression got 53% and CellGemma alone got 56%. Lab repeats agreed only 59% of the time. [Compare two medicines](https://difflabai.github.io/copd-perturb-gan/comparisons/#compare?study=copd) · [Which missing results could change the scores?](https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#copd)
 
 **What would change the answer?** Measure whether drugs that score well help airways clear mucus while keeping their protective barrier intact.
 
@@ -24,6 +24,8 @@
 
 <details>
 <summary>Lab results, clinical studies and earlier model comparisons</summary>
+
+**Would more gene results justify switching to the latest ParticleGAN rankings?** No. One run swapped clotrimazole for moclobemide and kept the other nine picks. A hit for any shared drug helps both lists equally. That swap could add at most one hit. We required two. We can settle all 28 differences between ten-drug lists with 14 tests if we keep earlier misses, or 21 if we recheck single misses. [Four shared tests from the two earlier searches](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=both&disease=copd) · [Check the possible outcomes](https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#copd)
 
 Earlier comparison across cells · [See the hidden results](matched_cells/README.md)
 

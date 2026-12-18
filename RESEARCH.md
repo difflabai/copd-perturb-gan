@@ -16,7 +16,7 @@ In the original screen, **170 of 529 medicines** fell short and **359** lacked d
 
 **All three top growth signals failed on retest.** Among 817 compounds we could compare, the first reading picked five signals in five tries in the other donor. The model picked zero. Only two of the five held up with a fresh supply. None has shown better breathing here. [What repeated in the lab](#second-donor)
 
-**We could compare 2,503 pairs of medicines, up from 662.** ParticleGAN picked the stronger gene response 49% and 53% of the time. Simple regression got 53% and CellGemma alone got 56%. The repeat readings agreed on the order only 59% of the time. [Compare two medicines](https://difflabai.github.io/copd-perturb-gan/comparisons/#compare?study=copd) · [Four missing tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=both&disease=copd)
+**We compared 2,503 pairs of medicines, up from 662.** ParticleGAN picked the stronger gene response 49% and 53% of the time. Simple regression got 53% and CellGemma alone got 56%. Lab repeats agreed only 59% of the time. [Compare two medicines](https://difflabai.github.io/copd-perturb-gan/comparisons/#compare?study=copd) · [Which missing results could change the scores?](https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#copd)
 
 1. **Gene activity.** Did the drug move gene activity away from the pattern we saw in damaged airways? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
@@ -58,6 +58,8 @@ We gave 33 methods the same 428 medicines. For each of their ten picks, we compa
 **How reliable are the rankings?** We put two medicines side by side at the same level and asked which moved gene activity further in the desired direction. The first row shows how often the lab repeated the order. The others show how often each model matched the lab.
 
 ![At the high level the first and later plates agreed 64% of the time. At lower levels they agreed 57%. Both ParticleGAN retries matched 57% of the high-level comparisons.](docs/order.svg)
+
+**Would more gene results justify switching to the latest ParticleGAN rankings?** No. One run swapped clotrimazole for moclobemide and kept the other nine picks. A hit for any shared drug helps both lists equally. That swap could add at most one hit. We required two. We can settle all 28 differences between ten-drug lists with 14 tests if we keep earlier misses, or 21 if we recheck single misses. [Four shared tests from the two earlier searches](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=both&disease=copd) · [Check the possible outcomes](https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#copd)
 
 **For 209 of the 359, we need different lab tests.** Even if we changed the blood estimate, every available pair missed the gene target or raised a growth warning. [See what’s missing](#missing-tests)
 
