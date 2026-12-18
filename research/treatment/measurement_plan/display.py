@@ -954,6 +954,65 @@ def training_panel(g, tests):
     )
 
 
+def family_scores():
+    files = {
+        k: pd.concat(
+            [
+                load(HERE / "families" / d / f"{k}.csv").assign(disease=d)
+                for d in DISEASES
+            ],
+            ignore_index=True,
+        )
+        for k in (
+            "scores",
+            "gains",
+            "panels",
+            "observed",
+            "pairs",
+            "decision",
+            "cutoffs",
+            "folds",
+        )
+    }
+    decisions = files["decision"]
+    key = decisions[decisions.primary]
+    if (
+        len(key) != 1
+        or key.disease.item() != "copd"
+        or decisions.ordering.any()
+        or decisions.credit_cellgemma.any()
+        or key[
+            [
+                "questions",
+                "panels",
+                "compounds",
+                "families",
+                "distinct_compound_comparisons",
+                "comparisons",
+                "compounds_passing",
+            ]
+        ].values.tolist()
+        != [[13, 8, 116, 115, 1203, 6748, 0]]
+    ):
+        raise ValueError("Held family conclusion changed")
+    x = files["scores"]
+    t = x[
+        x.direct_open
+        & x.disease.eq("copd")
+        & x.group.eq("exact")
+        & x.weight.eq("question")
+    ].set_index("method")
+    if t.loc[
+        ["Direct ridge", "ParticleGAN 22", "ParticleGAN 251", "CellGemma only"],
+        "accuracy",
+    ].mul(100).round(1).tolist() != [57.9, 55.4, 57.1, 54.6]:
+        raise ValueError("Check ordering figures")
+    m = files["observed"]
+    if len(m) != 1323 or set(m[m.hit].name) != {"sapanisertib"} or m.hit.sum() != 2:
+        raise ValueError("Check single positive")
+    return {"family-" + k: v for k, v in files.items()}
+
+
 def family_panel(g):
     def rows(stem):
         return pd.concat(
@@ -1543,6 +1602,7 @@ def display(check):
         **support_files,
         **train_files,
         **family_files,
+        **family_scores(),
         **matched_panel(),
         "comparisons": g,
         "shared-tests": tests[tests.tests_both],
