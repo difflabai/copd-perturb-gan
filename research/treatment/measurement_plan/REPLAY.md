@@ -38,8 +38,9 @@ python -B exposure.py --check
 python -B margins.py --check
 python -B same_amounts.py --check
 python -B budget.py --check
+python -B repeat_budget.py --check
 python -B display.py --check
-python -B -m unittest test_plan test_responses test_coverage test_single test_gemma test_support test_extend test_family_panels test_family test_head test_budget test_budget_page
+python -B -m unittest test_plan test_responses test_coverage test_single test_gemma test_support test_extend test_family_panels test_family test_head test_budget test_budget_page test_repeat_budget
 ```
 
 For the full plate replay, follow [individual wells](../individual_wells/REPLAY.md) to build the separate target-line cache. Export LINCS as there. Add `--cache "$CACHE"` to the order and per-disease reuse commands to recompute the remaining plate vectors directly from instances.npz. The individual sample order and the 978-gene matrix are checked against the earlier data. The source audit uses the plate and well summaries and verifies hashes in first_options.csv through SHA256SUMS. To rebuild the source cell inputs and ParticleGAN proposals, use [paired levels](../paired_levels/REPLAY.md) and its own separate cache in each checkout.
@@ -216,9 +217,10 @@ Use the same three repositories and thread settings as above, including all file
 
 ```sh
 python -B budget.py --check
-python -B -m unittest test_budget test_budget_page
+python -B repeat_budget.py --check
+python -B -m unittest test_budget test_budget_page test_repeat_budget
 node --check scenario.js
 python -B display.py --check
 ```
 
-To rebuild, omit `--check` on budget.py and then display.py. The latter also writes the [calculator](../../../docs/comparisons/plan.html) with the data, style and script included. Open that file directly to use it offline. The separate links to the report, full tables and methods require their files. See [BUDGET.md](BUDGET.md) for the assumptions, comparison sets and checks.
+To rebuild, omit `--check` on budget.py, repeat_budget.py and then display.py. The latter also writes the [calculator](../../../docs/comparisons/plan.html) with the data, style and script included. Open that file directly to use it offline. The separate links to the report, full tables and methods require their files. See [BUDGET.md](BUDGET.md) for the original calculation and [REPEAT_BUDGET.md](REPEAT_BUDGET.md) for the separate fresh tests after single misses. The second check reads each repository’s individual plate archive at the exact levels in the frozen questions and recomputes their counts against the stored cutoffs.

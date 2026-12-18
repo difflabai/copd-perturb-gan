@@ -325,19 +325,17 @@ footer p{max-width:76ch}
 <p class="tag">What to measure next</p>
 <h2>Which of the 710 gaps matter for comparing our shortlists?</h2>
 <div class="cols"><div>
-<p class="big"><strong>Just 68 could change the score differences.</strong> We compared ten-drug lists across three versions of the search. When two lists share a drug, its result counts for both. Only the drugs they disagree on can change the gap.</p>
-<p>We kept earlier misses and asked how many more tests would settle each difference in gene hits. We can already tell that the latest rankings fall short of our rules for switching. <strong>Only run these tests if we need a more precise score.</strong></p>
-<div class="actions"><a class="go" href="plan.html#try">Try a scenario</a><a href="budget-steps.csv">Download the 68 tests</a></div>
+<p class="big"><strong>68 could change the score differences if we keep earlier misses.</strong> We compared ten-drug lists across three versions of the search. When two lists share a drug, its result counts for both. Only the drugs they disagree on can change the gap.</p>
+<p><strong>What if we check single misses again?</strong> That adds 12 tests. It could change 42 of the 84 differences. Either way, we already know the latest rankings fall short of our rules for switching.</p>
+<div class="actions"><a class="go" href="plan.html#rule">Compare both plans</a><a href="plan.html#try">Try a scenario</a></div>
 </div><figure>
-<h3>How much would we learn?</h3>
-<table><thead><tr><th scope="col">Tests we’d add</th><th scope="col">Score differences known exactly</th></tr></thead>
+<h3>How many tests would we need?</h3>
+<table><thead><tr><th scope="col">How precise?</th><th scope="col">Keep all misses</th><th scope="col">Keep only repeats</th></tr></thead>
 <tbody>
-<tr><th scope="row">None added</th><td>3 of 84</td></tr>
-<tr><th scope="row">First 19</th><td>19 of 84</td></tr>
-<tr><th scope="row">First 55</th><td>49 of 84</td></tr>
-<tr><th scope="row">All 68</th><td>84 of 84</td></tr>
+<tr><th scope="row">Within one hit</th><td>55</td><td>66</td></tr>
+<tr><th scope="row">Exact difference</th><td>68</td><td>80</td></tr>
 </tbody></table>
-<figcaption>At 55, every remaining score difference has just two possible values, one hit apart. These are projected counts. <a href="plan.html">How we chose the tests</a></figcaption></figure>
+<figcaption>“Within one hit” leaves at most two possible answers for every difference, like a tie or a one-hit lead. We can keep the same first 55 in both plans. <a href="budget-steps.csv">Download the 68</a> · <a href="repeat-steps.csv">Download the 80</a></figcaption></figure>
 </div>
 </section>
 <section id="why">

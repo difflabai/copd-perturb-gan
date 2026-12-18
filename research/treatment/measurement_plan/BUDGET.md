@@ -6,6 +6,8 @@ If we want the score differences, **55 tests would narrow every difference to at
 
 [Try your own results](https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#try) · [Download the tests in order](../../../docs/comparisons/budget-steps.csv) · [Plan recorded before this calculation](BUDGET_PLAN.md)
 
+**What if we question a single miss?** Keeping only repeated misses would require 66 tests to bring the scores within one hit or 80 to settle them. The model decision stays the same. [Check the 12 additional results](REPEAT_BUDGET.md)
+
 ## What stops us from switching?
 
 Both runs of the new model had to beat each required alternative by at least **two extra repeat gene hits per ten picks**, without adding a growth warning. These are necessary conditions. A win would still require hits from different chemical families, sufficient growth data, better ordering with uncertainty accounted for and independent confirmation.

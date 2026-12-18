@@ -19,6 +19,12 @@ h1{max-width:16ch}
 .step small,.option small{display:block;color:var(--sub);font-size:.92rem;line-height:1.45;margin-top:.21rem}
 header .wrap{gap:.5rem}
 #try{padding-bottom:1.25rem}
+#assume{max-width:27rem}
+#ruleNote{margin-top:.42rem}
+#rule td{font-size:1.2rem;font-weight:650;color:var(--accent)}
+#rule th{line-height:1.35}
+#rule table{margin-bottom:.65rem}
+#rule figure p{margin-bottom:0}
 .settings{display:grid;grid-template-columns:15rem auto;gap:.9rem;margin:1.2rem 0;align-items:end}
 .settings select{white-space:nowrap;text-overflow:ellipsis}
 .board{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:1.5rem;align-items:start}
@@ -71,16 +77,17 @@ header .wrap{gap:.5rem}
 <p class="tag">Drug search · 18 December 2026</p>
 <h1 id="lead">Which missing tests matter?</h1>
 <p class="big"><strong>We can already rule out switching to the latest ParticleGAN rankings.</strong> Even if every missing gene result favored the new rankings, they would fall short of our rules in all three studies.</p>
-<p>We can still learn which search picked more drugs that pass the gene test. Each picked ten. A hit for a drug that two searches share adds a point to both. <strong>Only the different picks can change who leads.</strong></p>
-<div class="actions"><a class="go" href="#try">Try a scenario</a><a href="budget-steps.csv" download>Get the test list (CSV)</a></div>
+<p>We can still learn which search picked more drugs that pass the gene test. Each picked ten. A hit for a drug shared by two searches adds a point to both. <strong>Only the different picks can change who leads.</strong></p>
+<div class="actions"><a class="go" href="#try">Try a scenario</a><a href="budget-steps.csv" download>Get the 68 tests (CSV)</a></div>
 </div>
 <figure>
-<h2>How many tests would we need?</h2>
+<h2>If we keep all earlier misses</h2>
 <div class="steps">
 <div class="step"><b>19</b><p><strong>Start with the shared tests.</strong><small>All 19 count in both earlier searches. Eighteen also help check the latest one.</small></p></div>
 <div class="step"><b>+36</b><p><strong>At 55, every comparison is close to settled.</strong><small>We’d know 49 of the 84 score differences exactly. Each of the other 35 would have two possible answers, like a tie or a one-hit lead.</small></p></div>
 <div class="step"><b>+13</b><p><strong>At 68, we’d know all 84 differences.</strong><small>These tests cover COPD, osteoporosis and Alzheimer’s. They’re a small part of the 710 missing drug results.</small></p></div>
 </div>
+<p><strong>Want to check single misses again?</strong> That raises 55 to 66 and 68 to 80. <a href="#rule">Compare the two plans</a>.</p>
 <figcaption>One test checks a drug in one study at two amounts, twice each. A hit needs all four gene readings to pass. That alone can’t tell us whether a treatment helps people.</figcaption>
 </figure>
 </section>
@@ -94,12 +101,35 @@ header .wrap{gap:.5rem}
 <p>Of the first 19 tests, only clotrimazole in the lung study and rabeprazole in the bone study have two usable growth readings within the estimated blood range and no nearby warning. These two tests would help check 13 and 10 comparisons, respectively.</p>
 <p class="small">This decision applies to these lists and the evidence on hand. Missing growth data remain unknown. We use separate results for each study. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/BUDGET.md">Read the calculation and limits</a>.</p>
 </section>
+<section id="rule">
+<p class="tag">One assumption worth checking</p>
+<h2>Can we trust a single miss?</h2>
+<div class="cols"><div>
+<p>At the exact amounts on these lists, <strong>12 earlier results rest on single readings</strong>. For nine drugs, the lab measured two amounts just once each. For three, it measured only one amount once. That leaves seven questions in COPD and five in osteoporosis.</p>
+<p>What if we accept a miss only when two plates missed at the same amount? We’d need fresh tests for those 12. That widens the range of possible scores in 42 of 84 comparisons. <strong>It doesn’t change our decision about switching models.</strong></p>
+<p><a href="repeat-steps.csv" download>Download the 80 tests (CSV)</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/REPEAT_BUDGET.md">See the evidence</a></p>
+</div>
+<figure>
+<h3>How many completed tests would we need?</h3>
+<table><thead><tr><th scope="col">If we keep…</th><th scope="col">Within one hit</th><th scope="col">Exact gaps</th></tr></thead>
+<tbody><tr><th scope="row">All misses</th><td>55</td><td>68</td></tr><tr><th scope="row">Only repeat misses</th><td>66</td><td>80</td></tr></tbody></table>
+<p class="small">We compare differences in hit counts for ten-drug lists. “Within one hit” leaves at most two adjacent values.</p>
+<figcaption>We can keep the same first 55. Adding nine fresh checks of single misses and two previously unmeasured drugs gets us to 66. We’d know 47 differences exactly. The other 37 would be within one hit.</figcaption>
+</figure>
+</div>
+</section>
 <section id="try">
 <p class="tag">What if the missing results came in?</p>
 <h2>Try a scenario</h2>
 <p>Pick a study and a comparison. Change any unknown result below to a pass or a miss. Watch how many more hits ParticleGAN could have in its ten picks. <strong>These are hypothetical results.</strong> They stay in this tab and disappear on reload.</p>
 <noscript><p class="note">This calculator needs JavaScript. <a href="budget-bounds.csv">Download the original ranges</a> for all 84 comparisons.</p></noscript>
 <div id="app" hidden>
+<label for="assume">Which earlier misses should we keep?
+<select id="assume" aria-describedby="ruleNote">
+<option value="data">All misses · 68 tests</option>
+<option value="repeat">Only repeat misses · 80 tests</option>
+</select></label>
+<p class="small" id="ruleNote"></p>
 <div class="settings">
 <label for="study">Study<select id="study"><option value="copd">COPD</option><option value="osteo">Osteoporosis</option><option value="alz">Alzheimer’s</option></select></label>
 <label for="pair">Which lists should we compare?<select id="pair"></select></label>
@@ -121,7 +151,7 @@ header .wrap{gap:.5rem}
 <h3>See what each group would settle</h3>
 <p class="small" id="presets"></p>
 <div class="tools" id="actions"></div>
-<p class="small">Each button fills only the unknowns up to that point. Reset clears this study. Try changing one miss to a pass to see who gains.</p>
+<p class="small">Each button fills only unknowns up to that point across the whole study, including hidden rows. Reset clears this study under the current rule. Try changing one miss to a pass to see who gains.</p>
 <label class="choice"><input type="checkbox" id="only">Show only tests that affect this comparison</label>
 </div>
 </div>
@@ -129,7 +159,7 @@ header .wrap{gap:.5rem}
 </section>
 <section id="questions" hidden>
 <h2 id="questionTitle">Missing results</h2>
-<p class="small">Amounts are lab concentrations in micromoles per liter (µM). Growth is a separate check against the estimated blood range. “Insufficient” means we lack two suitable readings without a nearby warning. It does not tell us whether a drug is safe.</p>
+<p class="small">Amounts are lab concentrations in micromoles per liter (µM). For a fresh check, the old misses stay in the record. A new experiment would have to pass all four gene readings. Growth is a separate check against the estimated blood range. “Insufficient” means we lack two suitable readings without a nearby warning. It does not tell us whether a drug is safe.</p>
 <div id="list"></div>
 <p><a href="#try">Back to your scenario</a> · <a href="#all" id="showAll">All differences</a></p>
 </section>
@@ -140,7 +170,7 @@ header .wrap{gap:.5rem}
 </details>
 <section id="limits">
 <h2>What the numbers leave out</h2>
-<p>We keep earlier misses and count only the gap in gene hits. A missing result for a shared pick can leave both totals unknown even when their difference is certain. A gene hit can still come with a growth warning. None of these calculations measures patient benefit.</p>
+<p>We count only the gap in gene hits. A missing result for a shared pick can leave both totals unknown even when their difference is certain. A gene hit can still come with a growth warning. None of these calculations measures patient benefit.</p>
 <details><summary>Where do the 84 comparisons come from?</summary>
 <p>Each study has 28. We compare two ParticleGAN runs with three simpler methods before and after a scoring correction. That gives 12 comparisons. With more training data, we compare both runs with eight alternatives. That adds 16, including checks of what Google’s CellGemma contributed.</p>
 <p>The numbers 22 and 251 identify two starting points for training. “Prior” means we used the earlier model to score the same drugs. “Without CellGemma” uses the same model with its three CellGemma inputs removed. Ridge is a form of regression, a simpler way to predict the gene response.</p>
@@ -150,6 +180,7 @@ header .wrap{gap:.5rem}
 </main>
 <footer class="wrap"><a href="./">Back to study results</a> · <a href="https://github.com/difflabai/copd-perturb-gan/tree/main/research/treatment/measurement_plan">Code and data</a></footer>
 <script type="application/json" id="data">@@SCENARIO@@</script>
+<script type="application/json" id="repeat">@@REPEATS@@</script>
 <script>@@SCRIPT@@</script>
 </body>
 </html>

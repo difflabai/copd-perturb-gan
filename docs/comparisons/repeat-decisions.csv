@@ -1,0 +1,25 @@
+disease,rule,comparators,require_growth,best_common_gain,comparisons,usable_families,enough_families,extra_warnings,minimum_growth_difference
+copd,keep all,five and prior,False,1,12,66,True,0,-1
+copd,keep all,five and prior,True,0,12,66,True,0,-1
+copd,keep all,all latest,False,1,16,66,True,0,-1
+copd,keep all,all latest,True,0,16,66,True,0,-1
+copd,require repeat,five and prior,False,1,12,66,True,0,-1
+copd,require repeat,five and prior,True,0,12,66,True,0,-1
+copd,require repeat,all latest,False,1,16,66,True,0,-1
+copd,require repeat,all latest,True,0,16,66,True,0,-1
+alz,keep all,five and prior,False,5,12,67,True,1,-1
+alz,keep all,five and prior,True,0,12,67,True,1,-1
+alz,keep all,all latest,False,2,16,67,True,1,-1
+alz,keep all,all latest,True,0,16,67,True,1,-1
+alz,require repeat,five and prior,False,5,12,67,True,1,-1
+alz,require repeat,five and prior,True,0,12,67,True,1,-1
+alz,require repeat,all latest,False,2,16,67,True,1,-1
+alz,require repeat,all latest,True,0,16,67,True,1,-1
+osteo,keep all,five and prior,False,0,12,25,False,1,-1
+osteo,keep all,five and prior,True,0,12,25,False,1,-1
+osteo,keep all,all latest,False,0,16,25,False,1,-4
+osteo,keep all,all latest,True,0,16,25,False,1,-4
+osteo,require repeat,five and prior,False,0,12,25,False,1,-1
+osteo,require repeat,five and prior,True,0,12,25,False,1,-1
+osteo,require repeat,all latest,False,0,16,25,False,1,-4
+osteo,require repeat,all latest,True,0,16,25,False,1,-4
