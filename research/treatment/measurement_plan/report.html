@@ -2,8 +2,8 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Can we compare more medicines? · DiffLab</title>
-<meta name="description" content="We expanded drug comparisons in COPD, osteoporosis and Alzheimer’s and checked what we lose with less data. Find any of 710 incomplete comparisons.">
+<title>Did more comparisons uncover a treatment? · DiffLab</title>
+<meta name="description" content="We compared 5,156 pairs in COPD, osteoporosis and Alzheimer’s. Check any pair or look up one of the 710 missing results.">
 <link rel="icon" href="../brand/favicon-32.png">
 <link rel="stylesheet" href="../brand/fonts.css">
 <style>
@@ -88,6 +88,10 @@ article .links{border:0;padding-bottom:0}
 #more{margin-top:1.1rem}
 footer{font-size:.93rem;color:var(--sub);padding:1.4rem 0 3rem}
 footer p{max-width:76ch}
+.pair-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1.3rem 0 1.5rem}
+#pair-result{background:var(--paper);border:1px solid var(--line);border-radius:.6rem;padding:1rem 1.2rem;overflow-wrap:anywhere}
+#pair-result td{max-width:11rem}#pair-result h3{font-size:1.42rem;margin-top:.4rem}#pair-result table{font-size:.93rem}#pair-result .status{color:var(--ink)}
+@media(max-width:620px){.pair-options{grid-template-columns:1fr;gap:.5rem}#pair-result{padding:.9rem}#pair-result table{font-size:.9rem}}
 @media(max-width:820px){.top,.cols{grid-template-columns:1fr;gap:1.2rem}form{grid-template-columns:1fr 1fr}.top h1{max-width:21ch}figure{max-width:none}.top{gap:1.65rem}.wrap{width:min(43rem,91%)}}
 @media(max-width:620px){.wrap{width:90%}header .wrap{gap:.72rem}header .brand{width:6.6rem}header img{width:244px;margin:-.42rem 0 -.42rem -1.1rem}header nav,nav.links{gap:.42rem .95rem}header nav a{font-size:.88rem}#results,form{grid-template-columns:1fr}article{padding:1rem}.reason{grid-template-columns:1fr;gap:.25rem}.reason small{display:inline;padding-left:.5rem}table{font-size:.9rem}thead{font-size:.815rem}th,td{padding:.57rem .23rem}.actions{font-size:.93rem;gap:.6rem 1.1rem}.top{gap:1.4rem}.top h1{font-size:2.24rem;letter-spacing:-.04em}.tag{font-size:.75rem}.statline span{font-size:.9rem}.statline b{font-size:1.16rem}}
 @media(max-width:369px){.statline{font-size:.85rem}.statline b{font-size:1.05rem}.statline span{font-size:.82rem}th,td{font-size:.81rem;overflow-wrap:anywhere}.wrap{width:90%}.reason small{display:block;padding:0}.top h1{font-size:2.03rem}}
@@ -102,30 +106,85 @@ footer p{max-width:76ch}
 <section class="top" aria-labelledby="main">
 <div>
 <p class="tag">Drug search · 18 December 2026</p>
-<h1 id="main">Can we compare more medicines?</h1>
-<p class="big"><strong>Yes. We went from 85 comparisons to 241</strong> by matching the drug amounts more carefully and using measurements in other cells. We checked 14 more with less data.</p>
-<p><strong>No new treatment emerged.</strong> Only one drug showed a repeat gene signal. A separate test raised a warning about cell growth.</p>
-<div class="actions"><a class="go" href="#added">See what changed</a><a href="#why">Which tests matter next?</a></div>
+<h1 id="main">Did more comparisons uncover a treatment?</h1>
+<p class="big"><strong>No new drug passed both lab checks.</strong> We checked 160 medicines across three studies. Only pralatrexate in the osteoporosis study repeated the gene response. Every time it did, the growth test raised a warning.</p>
+<p>We found more ways to compare the same medicines by going back to the amounts the lab had already tested.</p>
+<div class="actions"><a class="go" href="#head">See what we learned</a><a href="#compare">Compare two medicines</a><a href="#why">What to measure next</a></div>
 </div>
 <figure>
-<h2>What existing data can tell us</h2>
-<p class="small">Each comparison covers one medicine for one disease.</p>
-@@GAIN@@
-<figcaption>The last 14 rely on one or two other cell lines. Our <a href="#fewer">check with hidden data</a> shows why those rankings need extra caution.</figcaption>
+<h2>How many pairs could we compare?</h2>
+<p class="small">Both medicines had to be tested at the same two amounts in the same cells.</p>
+@@PAIRGRAPH@@
+<figcaption><strong>3,886 more comparisons</strong> from existing measurements. The same drugs appear in many pairs. We count a pair once per study.</figcaption>
 </figure>
 </section>
-<nav class="links" aria-label="On this page"><a href="#added">New results</a><a href="#fewer">Less data</a><a href="#gemma">CellGemma</a><a href="#training">More training data</a><a href="#families">Same lab conditions</a><a href="#models">Is ParticleGAN helping?</a><a href="#why">19 shared tests</a><a href="#missing">710 gaps</a><a href="#support">Other cells</a><a href="#reuse">What can we skip?</a><a href="#find?show=all">Find a medicine</a><a href="#sources">Sources</a></nav>
+<nav class="links" aria-label="On this page"><a href="#head">Model results</a><a href="#compare">Compare a pair</a><a href="#added">More medicines</a><a href="#fewer">Less data</a><a href="#gemma">CellGemma</a><a href="#training">More training data</a><a href="#families">Same lab conditions</a><a href="#models">Earlier model test</a><a href="#why">19 shared tests</a><a href="#missing">710 gaps</a><a href="#support">Other cells</a><a href="#reuse">What can we skip?</a><a href="#find?show=all">Find a medicine</a><a href="#sources">Sources</a></nav>
+<section id="head">
+<p class="tag">5,156 comparisons · three studies</p>
+<h2>Did ParticleGAN pick the stronger response?</h2>
+<div class="cols">
+<div>
+<p class="big"><strong>About half the time.</strong> Combining CellGemma with other measurements through ParticleGAN gave us no reliable improvement over a simpler model.</p>
+<p><strong>The lab readings agreed on the order only 59% of the time.</strong> For the other 41%, the first reading favored one drug and the remaining readings favored the other.</p>
+<p>Only 27 pairs had one drug that passed the repeat gene test. All 27 involved <a href="#compare?study=osteo&amp;first=CHEMBL1201746&amp;second=CHEMBL112">the same drug, pralatrexate</a>. Both ParticleGAN runs and a simple average picked it every time.</p>
+</div>
+<figure>
+<h3>How often the models got the order right</h3>
+<p class="small">A coin flip averages 50%. The two ParticleGAN runs used different starting points.</p>
+<table aria-label="Accuracy for the stronger gene response by study"><thead><tr><th scope="col">Study</th><th scope="col">Pairs</th><th scope="col">Run 1</th><th scope="col">Run 2</th><th scope="col">Simple model</th></tr></thead><tbody>
+<tr><th scope="row">COPD</th><td>2,503</td><td>49%</td><td>53%</td><td>53%</td></tr>
+<tr><th scope="row">Osteoporosis</th><td>2,633</td><td>54%</td><td>54%</td><td>56%</td></tr>
+<tr><th scope="row">Alzheimer’s</th><td>20</td><td>55%</td><td>35%</td><td>60%</td></tr>
+</tbody></table>
+<figcaption>The simple model used regression on the same inputs. Alzheimer’s had only seven drugs in six families. Its percentages are especially uncertain.</figcaption>
+</figure></div>
+<div class="note"><p><strong>What would help most?</strong> More independent repeats for drugs where the models disagree. We found <a href="#why">19 missing tests</a> that would help check two versions of the search.</p></div>
+<details><summary>How did we find so many more pairs?</summary>
+<p>We used to pick two amounts for each medicine. That left us with 1,270 pairs of medicines with matching amounts and at least three other cell lines in common. We went back to the archive and picked the amounts the two medicines shared. We kept the same rules about which measurements count.</p>
+<p>For instance, the earlier amounts for olaparib and vorinostat didn’t match in the Alzheimer’s study. We found both drugs at 0.12 and 0.37 µM in the same 18 other cell lines. <a href="#compare?study=alz&amp;first=CHEMBL521686&amp;second=CHEMBL98">See the result</a>.</p>
+<p>Across the studies, 160 medicines had enough data to check one or more combinations of two amounts. Of those, 159 had a suitable partner somewhere. Counting each medicine once per study gives us 241 results. The 5,156 comparisons include 4,461 distinct drug pairs because some pairs appear in more than one study. We still lack <a href="#missing">710 results from the original search</a>.</p>
+</details>
+<details><summary>What did CellGemma add?</summary>
+<p>CellGemma alone got 56% right for COPD, 54% for osteoporosis and 60% for Alzheimer’s. In COPD, the estimated range was 49% to 64% when we resampled whole drug families. That includes a coin flip. Removing CellGemma from ParticleGAN helped one run and hurt the other in both larger studies.</p>
+<p>Only 319 of 5,156 pairs had two usable growth readings in range and no nearby warning for both drugs. None of those pairs contained a repeat gene response. These studies cannot show better breathing, fewer fractures or preserved memory.</p>
+<p><a href="head-scores.csv">Accuracy and uncertainty</a> · <a href="head-gains.csv">Differences between models</a> · <a href="head-decision.csv">Decision rules</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/HEAD_TO_HEAD.md">How we checked</a></p>
+</details>
+</section>
+<section id="compare">
+<p class="tag">See the measured results</p>
+<h2>Compare two medicines</h2>
+<p>Choose a study and a medicine. The second list shows drugs from a different family that the lab tested at the same two amounts in at least three of the same other cell lines.</p>
+<div id="pair-picker" hidden>
+<div class="pair-options">
+<label>Study<select id="pair-study"><option value="copd">COPD</option><option value="osteo">Osteoporosis</option><option value="alz">Alzheimer’s</option></select></label>
+<label>First medicine<select id="pair-drug"></select></label>
+<label>Compare with<select id="pair-other"></select></label>
+</div>
+<div class="cols">
+<div><div id="pair-result" role="status"></div><p><a id="pair-link" href="#compare">Link to this pair</a></p></div>
+<div>
+<h3>What would count as a useful result?</h3>
+<p>A drug needs to clear the gene threshold on the first and remaining readings at <strong>both amounts</strong>. A separate test checks cell growth for warning signs.</p>
+<p>The models guessed which drug would have the stronger response on its weakest reading. One drug can rank higher even when both fall short.</p>
+<p class="note"><strong>This is a test of the search.</strong> These measurements cannot show whether either medicine helps people or is safe to take for this disease.</p>
+</div></div></div>
+<noscript><p>For the interactive comparison, enable JavaScript. The complete results are available below.</p></noscript>
+<p class="small"><a href="head-pairs.csv">All pairs and model accuracy</a> · <a href="head-observed.csv">All amounts and growth checks</a> · <a href="head-predictions.csv">Predictions before scoring</a></p>
+</section>
 <section id="added">
 <p class="tag">Testing predictions against real measurements</p>
 <h2>Did any extra drug pass?</h2>
 <div class="cols"><div>
-<p class="big"><strong>No.</strong> The latest check added 15 comparisons in COPD, one in osteoporosis and three in Alzheimer’s. All 19 fell short in the target cells. These are different from the <a href="#why">19 missing tests</a> we propose sharing.</p>
+<p class="big"><strong>No.</strong> The earlier search through the archive added 15 comparisons in COPD, one in osteoporosis and three in Alzheimer’s. All 19 fell short in the target cells. These are different from the <a href="#why">19 missing tests</a> we propose sharing.</p>
 <p>We asked ParticleGAN and simpler methods to predict the results from other cells. We then checked those predictions against measurements the models had not used. This tests the search. We still have <a href="#missing">710 gaps in the original screen</a>.</p>
 </div><div>
 @@GAINCOUNTS@@
 <p class="small">The three counts before “Passed” show how many drug results we could compare. The last column counts drugs that passed both the gene and growth checks. The wider check includes the previous results.</p>
 </div></div>
 <details><summary>How did we get from 85 to 255?</summary>
+<figure><h3>One medicine per study</h3>
+@@GAIN@@
+<figcaption>We used 241 in the latest check. The last 14 had only one or two other cell lines. Our <a href="#fewer">test with hidden data</a> shows why these rankings need extra caution.</figcaption></figure>
 <p>First, we picked two amounts that fit the earlier estimate of free drug in the blood. We could also include drugs missing an older model score. Together those changes took us from 85 to 236. All had measurements at the same two amounts in at least three other cell lines.</p>
 <p>We then replaced one fixed ceiling with each drug’s own blood estimate, up to the limit of the archived tests. That added five. Accepting just one or two other cell lines added 14 more. We kept every earlier score and result. None of the extra 19 has a fully independent set of reference measurements from a different project.</p>
 <p><a href="extra-drugs.csv">The 19 added results</a> · <a href="expanded-results.csv">All 255 results</a> · <a href="expanded-models.csv">How the methods compared</a> · <a href="separate-projects.csv">Checks across projects</a></p>
@@ -228,7 +287,7 @@ footer p{max-width:76ch}
 </details></section>
 <section id="models">
 <p class="tag">Matching the amounts in the earlier 236 results</p>
-<h2>Is ParticleGAN any better?</h2>
+<h2>What did the earlier model test show?</h2>
 <div class="cols">
 <div>
 <p class="big"><strong>Too close to tell.</strong> In the osteoporosis study, ParticleGAN got the order right 64% and 65% of the time. A simple statistical model got 63% right.</p>
@@ -430,6 +489,7 @@ footer p{max-width:76ch}
 <p>For the earlier model comparison, the two levels must be at least twofold apart. Both must have repeats in the same three or more other cell types and fit the earlier lower estimate and a 1.25 µM limit. The wider check uses up to 10 µM within each earlier blood estimate and allows fewer other cell lines. We use the same levels for every method and keep prior misses. The 32 earlier plans use their own levels and evidence rules.</p>
 <nav class="links" aria-label="Analysis sources"><a href="https://github.com/difflabai/copd-perturb-gan/tree/main/research/treatment/measurement_plan">Methods and checks</a><a href="rankings.csv">Six rankings</a><a href="differences.csv">Model comparisons</a><a href="https://github.com/difflabai/copd-perturb-gan/commit/11e8106d5f6618fe60f0a5eba22ac438225a3fe6">Frozen choices</a></nav>
 </footer>
+<script type="application/json" id="pair-records">@@PAIRRECORDS@@</script>
 <script type="application/json" id="records">@@JSON@@</script>
 <script>
 @@SCRIPT@@

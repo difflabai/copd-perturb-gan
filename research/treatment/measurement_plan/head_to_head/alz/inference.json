@@ -1,0 +1,45 @@
+{
+  "different_prompts": 28,
+  "matched_legacy_including_blanks": 2,
+  "model": {
+    "attention": "sdpa",
+    "batch": 1,
+    "hardware": "NVIDIA RTX A6000",
+    "positions": [
+      "pre_source",
+      "last"
+    ],
+    "precision": "bfloat16",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.25.1"
+  },
+  "prompts": 28,
+  "results": {
+    "extra 0.04": {
+      "amounts": 7,
+      "drugs": 7,
+      "missing_at_fixed_ten": 0
+    },
+    "extra 0.12": {
+      "amounts": 4,
+      "drugs": 4,
+      "missing_at_fixed_ten": 0
+    },
+    "extra 0.37": {
+      "amounts": 1,
+      "drugs": 1,
+      "missing_at_fixed_ten": 0
+    },
+    "extra 3.33": {
+      "amounts": 1,
+      "drugs": 1,
+      "missing_at_fixed_ten": 0
+    }
+  },
+  "state_hashes": {
+    "direct": "f830b254a8f16cdebfdcb312104e8db98afbfed39445f1cc514b935f0f2e4c49",
+    "prefix": "164851e9edb6f49d03c8f6ff75bfe415d20b24da3e1f89c938fd2f43589e6506",
+    "separate": "e25596153ff56813e5e3b149a4177ba963ab9d53e52dde61676b2918b450ed18"
+  }
+}

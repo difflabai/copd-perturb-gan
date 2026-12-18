@@ -1,4 +1,6 @@
-# Can we compare more medicines?
+# Did more comparisons uncover a treatment?
+
+**No new drug passed both lab checks.** Looking at all usable amounts gave us **5,156 head-to-head comparisons, up from 1,270**. The first and remaining readings agreed on the order only 59% of the time. ParticleGAN did not improve on simple regression. [Compare any matched pair](https://difflabai.github.io/copd-perturb-gan/comparisons/#compare) · [Results and uncertainty](HEAD_TO_HEAD.md)
 
 **We went from 85 to 241 comparisons using at least three other cell lines.** Checking 14 more drugs with fewer lines was possible, but the rankings became less reliable when we hid data. None of the additional drugs passed both lab checks. [Read the result](COVERAGE.md) · [All 255 comparisons](../../../docs/comparisons/expanded-results.csv)
 

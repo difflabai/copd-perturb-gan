@@ -16,7 +16,7 @@ In the original screen, **170 of 529 medicines** fell short and **359** lacked d
 
 **All three top growth signals failed on retest.** Among 817 compounds we could compare, the first reading picked five signals in five tries in the other donor. The model picked zero. Only two of the five held up with a fresh supply. None has shown better breathing here. [What repeated in the lab](#second-donor)
 
-**Did ParticleGAN help?** At matching drug amounts, two runs got 430 and 427 of 758 comparisons right. Simple regression got 434. [Four missing tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=both&disease=copd) could check both versions of the search.
+**We could compare 2,503 pairs of medicines, up from 662.** ParticleGAN picked the stronger gene response 49% and 53% of the time. Simple regression got 53% and CellGemma alone got 56%. The repeat readings agreed on the order only 59% of the time. [Compare two medicines](https://difflabai.github.io/copd-perturb-gan/comparisons/#compare?study=copd) · [Four missing tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=both&disease=copd)
 
 1. **Gene activity.** Did the drug move gene activity away from the pattern we saw in damaged airways? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
