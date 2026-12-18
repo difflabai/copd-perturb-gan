@@ -109,7 +109,7 @@ footer p{max-width:76ch}
 <h1 id="main">Did more comparisons uncover a treatment?</h1>
 <p class="big"><strong>No new drug passed both lab checks.</strong> We checked 160 medicines across three studies. Only pralatrexate in the osteoporosis study repeated the gene response. Every time it did, the growth test raised a warning.</p>
 <p>We found more ways to compare the same medicines by going back to the amounts the lab had already tested.</p>
-<div class="actions"><a class="go" href="#head">See what we learned</a><a href="#compare">Compare two medicines</a><a href="#why">What to measure next</a></div>
+<div class="actions"><a class="go" href="#head">See what we learned</a><a href="#compare">Compare two medicines</a><a href="#plan">What to measure next</a></div>
 </div>
 <figure>
 <h2>How many pairs could we compare?</h2>
@@ -119,7 +119,7 @@ footer p{max-width:76ch}
 <figcaption><strong>3,886 more comparisons</strong> from existing measurements. The same drugs appear in many pairs. We count a pair once per study.</figcaption>
 </figure>
 </section>
-<nav class="links" aria-label="On this page"><a href="#head">Model results</a><a href="#compare">Compare a pair</a><a href="#added">More medicines</a><a href="#fewer">Less data</a><a href="#gemma">CellGemma</a><a href="#training">More training data</a><a href="#families">Same lab conditions</a><a href="#models">Earlier model test</a><a href="#why">19 shared tests</a><a href="#missing">710 gaps</a><a href="#support">Other cells</a><a href="#reuse">What can we skip?</a><a href="#find?show=all">Find a medicine</a><a href="#sources">Sources</a></nav>
+<nav class="links" aria-label="On this page"><a href="#head">Model results</a><a href="#compare">Compare a pair</a><a href="#added">More medicines</a><a href="#fewer">Less data</a><a href="#gemma">CellGemma</a><a href="#training">More training data</a><a href="#families">Same lab conditions</a><a href="#models">Earlier model test</a><a href="#plan">Which gaps matter?</a><a href="#why">19 shared tests</a><a href="#missing">710 gaps</a><a href="#support">Other cells</a><a href="#reuse">What can we skip?</a><a href="#find?show=all">Find a medicine</a><a href="#sources">Sources</a></nav>
 <section id="head">
 <p class="tag">5,156 comparisons · three studies</p>
 <h2>Did ParticleGAN pick the stronger response?</h2>
@@ -139,7 +139,7 @@ footer p{max-width:76ch}
 </tbody></table>
 <figcaption>The simple model used regression on the same inputs. Alzheimer’s had only seven drugs in six families. Its percentages are especially uncertain.</figcaption>
 </figure></div>
-<div class="note"><p><strong>What would help most?</strong> More independent repeats for drugs where the models disagree. We found <a href="#why">19 missing tests</a> that would help check two versions of the search.</p></div>
+<div class="note"><p><strong>Would the missing results justify switching to the latest ParticleGAN rankings?</strong> No. We checked even the best possible outcomes. <a href="plan.html#decision">See why for each disease</a>.</p></div>
 <details><summary>How did we find so many more pairs?</summary>
 <p>We used to pick two amounts for each medicine. That left us with 1,270 pairs of medicines with matching amounts and at least three other cell lines in common. We went back to the archive and picked the amounts the two medicines shared. We kept the same rules about which measurements count.</p>
 <p>For instance, the earlier amounts for olaparib and vorinostat didn’t match in the Alzheimer’s study. We found both drugs at 0.12 and 0.37 µM in the same 18 other cell lines. <a href="#compare?study=alz&amp;first=CHEMBL521686&amp;second=CHEMBL98">See the result</a>.</p>
@@ -321,13 +321,32 @@ footer p{max-width:76ch}
 <p><a href="matched-pairs.csv">Every matched pair</a> · <a href="matched-order.csv">Ranges and growth checks</a> · <a href="response-scores.csv">All scores</a> · <a href="response-intervals.csv">Uncertainty</a> · <a href="response-shifts.csv">Changes after correction</a></p>
 </details>
 </section>
+<section id="plan">
+<p class="tag">What to measure next</p>
+<h2>Which of the 710 gaps matter for comparing our shortlists?</h2>
+<div class="cols"><div>
+<p class="big"><strong>Just 68 could change the score differences.</strong> We compared ten-drug lists across three versions of the search. When two lists share a drug, its result counts for both. Only the drugs they disagree on can change the gap.</p>
+<p>We kept earlier misses and asked how many more tests would settle each difference in gene hits. We can already tell that the latest rankings fall short of our rules for switching. <strong>Only run these tests if we need a more precise score.</strong></p>
+<div class="actions"><a class="go" href="plan.html#try">Try a scenario</a><a href="budget-steps.csv">Download the 68 tests</a></div>
+</div><figure>
+<h3>How much would we learn?</h3>
+<table><thead><tr><th scope="col">Tests we’d add</th><th scope="col">Score differences known exactly</th></tr></thead>
+<tbody>
+<tr><th scope="row">None added</th><td>3 of 84</td></tr>
+<tr><th scope="row">First 19</th><td>19 of 84</td></tr>
+<tr><th scope="row">First 55</th><td>49 of 84</td></tr>
+<tr><th scope="row">All 68</th><td>84 of 84</td></tr>
+</tbody></table>
+<figcaption>At 55, every remaining score difference has just two possible values, one hit apart. These are projected counts. <a href="plan.html">How we chose the tests</a></figcaption></figure>
+</div>
+</section>
 <section id="why">
-<p class="tag">How to get more from each result</p>
+<p class="tag">The first group · earlier searches</p>
 <h2>Which 19 missing tests could help twice?</h2>
 <div class="cols"><div>
 <p>We compared ParticleGAN with three simpler methods before and after correcting the scores. Each method picked ten medicines per disease. If two methods pick the same drug, a hit adds one point to both. <strong>Only different picks can change the gap.</strong></p>
 <p>We kept earlier misses and counted what was still unknown. On 19 tests, the methods disagree in both versions of the search. A single set of measurements would count in both comparisons.</p>
-<p><a href="#find?show=both">19 shared tests</a> · <a href="#find?show=combined">All 50 tests</a> · <a href="#find?show=shift">27 where ParticleGAN changed its pick</a></p>
+<p><a href="#find?show=both">19 shared tests</a> · <a href="#find?show=combined">50 for the two earlier searches</a> · <a href="#find?show=shift">27 where ParticleGAN changed its pick</a></p>
 </div><div>
 <figure><h3>19 fewer tests by sharing results</h3>
 <div class="statline"><span>Testing the two lists separately</span><b>69</b></div><div class="track" aria-hidden="true"><i class="" style="width:100.00000%"></i></div>

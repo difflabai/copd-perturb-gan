@@ -2,6 +2,8 @@
 
 **No new drug passed both lab checks.** Looking at all usable amounts gave us **5,156 head-to-head comparisons, up from 1,270**. The first and remaining readings agreed on the order only 59% of the time. ParticleGAN did not improve on simple regression. [Compare any matched pair](https://difflabai.github.io/copd-perturb-gan/comparisons/#compare) · [Results and uncertainty](HEAD_TO_HEAD.md)
 
+**We can rule out switching to the latest ParticleGAN rankings without filling all 710 gaps.** Two lists share most of their picks in COPD and osteoporosis. In Alzheimer’s one run added a growth warning. If we want to know the score differences anyway, 55 tests get every difference down to one or two possible values. All 68 settle all 84 differences. [Try a scenario](https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html) · [How we know](BUDGET.md) · [Test list](../../../docs/comparisons/budget-steps.csv)
+
 **We went from 85 to 241 comparisons using at least three other cell lines.** Checking 14 more drugs with fewer lines was possible, but the rankings became less reliable when we hid data. None of the additional drugs passed both lab checks. [Read the result](COVERAGE.md) · [All 255 comparisons](../../../docs/comparisons/expanded-results.csv)
 
 **We can use other cells to make predictions for 258 of the 710 gaps.** We have two amounts for 162 and one usable amount for 96. A prediction still needs a lab check. [Find what’s missing for each medicine](https://difflabai.github.io/copd-perturb-gan/comparisons/#support) · [Which planned tests match?](SUPPORT.md)
@@ -12,9 +14,9 @@
 
 **We’d set aside 75 tests with repeat misses.** That would save 130 readings. In the Alzheimer’s study, a single miss sometimes hid two positives in other samples. [What we learned by hiding repeats](SINGLE.md) · [How the 710 gaps break down](https://difflabai.github.io/copd-perturb-gan/comparisons/#missing)
 
-## Which missing tests matter most?
+## Where do the first 19 tests come from?
 
-**19 tests would help us judge two versions of the drug search.** The original lists need 29 results and the corrected lists need 40. We only need 50 distinct drug and disease tests to learn all six differences in hit counts per disease in each version, if we keep earlier misses. No new medicine passed both lab checks. The original 710 incomplete comparisons remain open.
+**19 tests would help us judge both earlier versions.** Eighteen also check the latest version. The original lists need 29 results and the corrected lists need 40. We only need 50 distinct drug and disease tests to learn all six differences in hit counts per disease in each version, if we keep earlier misses. No new medicine passed both lab checks. The original 710 incomplete comparisons remain open.
 
 [19 shared tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=both) · [All 50](../../../docs/comparisons/all-tests.csv) · [Find a medicine](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=all) · [Reproduce the analysis](REPLAY.md)
 

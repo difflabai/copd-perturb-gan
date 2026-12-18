@@ -7,6 +7,7 @@ from collections import Counter
 
 import pandas as pd
 
+from budget_page import export as export_budget
 from combine import concatenate
 from common import HERE, LABELS, REPO, SLUGS, load, publish
 
@@ -1357,6 +1358,7 @@ def input_note(r, tags):
 
 
 def display(check):
+    export_budget(check)
     g = load(HERE / "gaps.csv")
     stage, first_files = plate_panel()
     g = g.merge(stage, on=["disease", "key"], how="left", validate="1:1")

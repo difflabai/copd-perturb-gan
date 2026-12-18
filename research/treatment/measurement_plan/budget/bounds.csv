@@ -1,0 +1,85 @@
+disease,version,method,reference,group,shared,warnings,reference_warnings,growth_fits,reference_growth_fits,minimum,maximum,width,reopen_minimum,reopen_maximum,after_old_19,after_old_50,after_all_three
+copd,original,ParticleGAN 22,Median,baseline,10,0,0,3,3,0,0,0,0,0,0,0,0
+copd,original,ParticleGAN 22,Direct ridge,baseline,6,0,0,3,3,-1,3,4,-4,4,3,0,3
+copd,original,ParticleGAN 22,Full ridge,baseline,6,0,0,3,3,-1,3,4,-4,4,3,0,3
+copd,original,ParticleGAN 251,Median,baseline,8,1,0,2,3,-1,2,3,-2,2,0,0,0
+copd,original,ParticleGAN 251,Direct ridge,baseline,4,1,0,2,3,-2,5,7,-6,6,3,0,3
+copd,original,ParticleGAN 251,Full ridge,baseline,4,1,0,2,3,-2,5,7,-6,6,3,0,3
+copd,response,ParticleGAN 22,Median,baseline,8,1,0,2,3,-1,2,3,-2,2,0,0,0
+copd,response,ParticleGAN 22,Direct ridge,baseline,8,1,1,2,2,-1,2,3,-2,2,1,0,1
+copd,response,ParticleGAN 22,Full ridge,baseline,8,1,1,2,2,-1,2,3,-2,2,1,0,1
+copd,response,ParticleGAN 251,Median,baseline,7,0,0,2,3,-3,2,5,-3,3,3,0,3
+copd,response,ParticleGAN 251,Direct ridge,baseline,5,0,1,2,2,-4,3,7,-5,5,4,0,4
+copd,response,ParticleGAN 251,Full ridge,baseline,5,0,1,2,2,-4,3,7,-5,5,4,0,4
+copd,matched,ParticleGAN 22,Mean,baseline,7,0,1,3,3,-1,2,3,-3,3,1,0,1
+copd,matched,ParticleGAN 22,Median,baseline,7,0,1,3,2,-2,1,3,-3,3,2,0,2
+copd,matched,ParticleGAN 22,Direct ridge,baseline,7,0,1,3,3,-2,2,4,-3,3,1,0,1
+copd,matched,ParticleGAN 22,Reference ridge,baseline,7,0,1,3,3,-2,2,4,-3,3,1,0,1
+copd,matched,ParticleGAN 22,Full ridge,baseline,7,0,1,3,3,-1,2,3,-3,3,0,0,0
+copd,matched,ParticleGAN 22,Prior ParticleGAN 22,prior,8,0,0,3,2,0,2,2,-2,2,0,0,0
+copd,matched,ParticleGAN 22,CellGemma only,CellGemma,1,0,1,3,1,-2,8,10,-9,9,7,3,7
+copd,matched,ParticleGAN 22,Without CellGemma 22,ablation,8,0,1,3,3,-1,1,2,-2,2,0,0,0
+copd,matched,ParticleGAN 251,Mean,baseline,7,1,1,2,3,-1,3,4,-3,3,3,0,3
+copd,matched,ParticleGAN 251,Median,baseline,7,1,1,2,2,-2,2,4,-3,3,2,0,2
+copd,matched,ParticleGAN 251,Direct ridge,baseline,8,1,1,2,3,-1,2,3,-2,2,1,0,1
+copd,matched,ParticleGAN 251,Reference ridge,baseline,8,1,1,2,3,-1,2,3,-2,2,1,0,1
+copd,matched,ParticleGAN 251,Full ridge,baseline,7,1,1,2,3,-1,3,4,-3,3,2,0,2
+copd,matched,ParticleGAN 251,Prior ParticleGAN 251,prior,9,1,1,2,3,-1,1,2,-1,1,1,0,1
+copd,matched,ParticleGAN 251,CellGemma only,CellGemma,2,1,1,2,1,-1,8,9,-8,8,7,3,7
+copd,matched,ParticleGAN 251,Without CellGemma 251,ablation,9,1,1,2,2,0,1,1,-1,1,1,0,1
+alz,original,ParticleGAN 22,Median,baseline,5,0,0,2,1,-5,5,10,-5,5,3,0,3
+alz,original,ParticleGAN 22,Direct ridge,baseline,8,0,0,2,2,-2,2,4,-2,2,1,0,1
+alz,original,ParticleGAN 22,Full ridge,baseline,6,0,0,2,2,-4,4,8,-4,4,3,0,4
+alz,original,ParticleGAN 251,Median,baseline,5,0,0,1,1,-5,5,10,-5,5,2,0,2
+alz,original,ParticleGAN 251,Direct ridge,baseline,8,0,0,1,2,-2,2,4,-2,2,2,0,2
+alz,original,ParticleGAN 251,Full ridge,baseline,6,0,0,1,2,-4,4,8,-4,4,4,0,5
+alz,response,ParticleGAN 22,Median,baseline,6,2,0,1,1,-4,4,8,-4,4,5,0,5
+alz,response,ParticleGAN 22,Direct ridge,baseline,3,2,1,1,0,-7,7,14,-7,7,7,0,8
+alz,response,ParticleGAN 22,Full ridge,baseline,4,2,0,1,0,-6,6,12,-6,6,9,0,9
+alz,response,ParticleGAN 251,Median,baseline,4,1,0,1,1,-6,6,12,-6,6,7,0,7
+alz,response,ParticleGAN 251,Direct ridge,baseline,1,1,1,1,0,-9,9,18,-9,9,11,0,12
+alz,response,ParticleGAN 251,Full ridge,baseline,3,1,0,1,0,-7,7,14,-7,7,11,0,11
+alz,matched,ParticleGAN 22,Mean,baseline,4,0,1,1,1,-6,6,12,-6,6,8,3,8
+alz,matched,ParticleGAN 22,Median,baseline,2,0,1,1,2,-8,8,16,-8,8,10,3,10
+alz,matched,ParticleGAN 22,Direct ridge,baseline,1,0,0,1,2,-9,9,18,-9,9,9,5,9
+alz,matched,ParticleGAN 22,Reference ridge,baseline,0,0,1,1,0,-10,10,20,-10,10,13,4,13
+alz,matched,ParticleGAN 22,Full ridge,baseline,1,0,1,1,1,-9,9,18,-9,9,11,5,11
+alz,matched,ParticleGAN 22,Prior ParticleGAN 22,prior,0,0,1,1,0,-10,10,20,-10,10,13,4,13
+alz,matched,ParticleGAN 22,CellGemma only,CellGemma,6,0,0,1,1,-4,4,8,-4,4,5,4,5
+alz,matched,ParticleGAN 22,Without CellGemma 22,ablation,5,0,0,1,1,-5,5,10,-5,5,7,3,7
+alz,matched,ParticleGAN 251,Mean,baseline,4,1,1,1,1,-6,6,12,-6,6,10,4,10
+alz,matched,ParticleGAN 251,Median,baseline,2,1,1,1,2,-8,8,16,-8,8,12,6,12
+alz,matched,ParticleGAN 251,Direct ridge,baseline,3,1,0,1,2,-7,7,14,-7,7,11,8,11
+alz,matched,ParticleGAN 251,Reference ridge,baseline,2,1,1,1,0,-8,8,16,-8,8,13,5,13
+alz,matched,ParticleGAN 251,Full ridge,baseline,3,1,1,1,1,-7,7,14,-7,7,11,6,11
+alz,matched,ParticleGAN 251,Prior ParticleGAN 251,prior,4,1,1,1,0,-6,6,12,-6,6,10,5,10
+alz,matched,ParticleGAN 251,CellGemma only,CellGemma,2,1,0,1,1,-8,8,16,-8,8,11,7,11
+alz,matched,ParticleGAN 251,Without CellGemma 251,ablation,8,1,1,1,1,-2,2,4,-2,2,2,1,2
+osteo,original,ParticleGAN 22,Median,baseline,7,1,1,1,1,-3,0,3,-3,3,1,0,1
+osteo,original,ParticleGAN 22,Direct ridge,baseline,4,1,0,1,3,-4,2,6,-6,6,2,0,2
+osteo,original,ParticleGAN 22,Full ridge,baseline,4,1,0,1,3,-4,2,6,-6,6,2,0,2
+osteo,original,ParticleGAN 251,Median,baseline,5,1,1,1,1,-3,1,4,-5,5,2,0,2
+osteo,original,ParticleGAN 251,Direct ridge,baseline,3,1,0,1,3,-4,3,7,-7,7,3,0,3
+osteo,original,ParticleGAN 251,Full ridge,baseline,3,1,0,1,3,-4,3,7,-7,7,3,0,3
+osteo,response,ParticleGAN 22,Median,baseline,8,1,1,1,1,-2,0,2,-2,2,0,0,0
+osteo,response,ParticleGAN 22,Direct ridge,baseline,7,1,0,1,3,-2,1,3,-3,3,0,0,0
+osteo,response,ParticleGAN 22,Full ridge,baseline,7,1,0,1,3,-2,1,3,-3,3,0,0,0
+osteo,response,ParticleGAN 251,Median,baseline,8,0,1,2,1,-2,0,2,-2,2,0,0,0
+osteo,response,ParticleGAN 251,Direct ridge,baseline,9,0,0,2,3,-1,0,1,-1,1,0,0,0
+osteo,response,ParticleGAN 251,Full ridge,baseline,9,0,0,2,3,-1,0,1,-1,1,0,0,0
+osteo,matched,ParticleGAN 22,Mean,baseline,9,2,2,1,2,0,1,1,-1,1,1,1,1
+osteo,matched,ParticleGAN 22,Median,baseline,9,2,1,1,1,0,1,1,-1,1,0,0,0
+osteo,matched,ParticleGAN 22,Direct ridge,baseline,7,2,1,1,1,-2,1,3,-3,3,0,0,0
+osteo,matched,ParticleGAN 22,Reference ridge,baseline,7,2,1,1,1,-2,1,3,-3,3,0,0,0
+osteo,matched,ParticleGAN 22,Full ridge,baseline,6,2,1,1,1,-2,2,4,-4,4,1,0,1
+osteo,matched,ParticleGAN 22,Prior ParticleGAN 22,prior,8,2,1,1,0,-1,1,2,-2,2,0,0,0
+osteo,matched,ParticleGAN 22,CellGemma only,CellGemma,3,2,2,1,5,-3,3,6,-7,7,4,1,4
+osteo,matched,ParticleGAN 22,Without CellGemma 22,ablation,10,2,2,1,1,0,0,0,0,0,0,0,0
+osteo,matched,ParticleGAN 251,Mean,baseline,9,2,2,1,2,0,1,1,-1,1,0,0,0
+osteo,matched,ParticleGAN 251,Median,baseline,8,2,1,1,1,-1,2,3,-2,2,1,1,1
+osteo,matched,ParticleGAN 251,Direct ridge,baseline,7,2,1,1,1,-2,1,3,-3,3,1,1,1
+osteo,matched,ParticleGAN 251,Reference ridge,baseline,7,2,1,1,1,-2,1,3,-3,3,1,1,1
+osteo,matched,ParticleGAN 251,Full ridge,baseline,6,2,1,1,1,-2,2,4,-4,4,2,1,2
+osteo,matched,ParticleGAN 251,Prior ParticleGAN 251,prior,8,2,2,1,1,-1,0,1,-2,2,1,1,1
+osteo,matched,ParticleGAN 251,CellGemma only,CellGemma,3,2,2,1,5,-3,3,6,-7,7,3,0,3
+osteo,matched,ParticleGAN 251,Without CellGemma 251,ablation,10,2,2,1,1,0,0,0,0,0,0,0,0
