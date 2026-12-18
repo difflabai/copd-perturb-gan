@@ -26,6 +26,8 @@ do
   python -B support_score.py "$d" --check
   python -B extend_rank.py "$d" --check --replay
   python -B extend_check.py "$d" --check
+  python -B family_fit.py "$d" --replay --check
+  python -B family_check.py "$d" --check
 done
 python -B family_panels.py --check
 python -B reuse.py all --check
@@ -34,7 +36,7 @@ python -B exposure.py --check
 python -B margins.py --check
 python -B same_amounts.py --check
 python -B display.py --check
-python -B -m unittest test_plan test_responses test_coverage test_single test_gemma test_support test_extend test_family_panels
+python -B -m unittest test_plan test_responses test_coverage test_single test_gemma test_support test_extend test_family_panels test_family
 ```
 
 For the full plate replay, follow [individual wells](../individual_wells/REPLAY.md) to build the separate target-line cache. Export LINCS as there. Add `--cache "$CACHE"` to the order and per-disease reuse commands to recompute the remaining plate vectors directly from instances.npz. The individual sample order and the 978-gene matrix are checked against the earlier data. The source audit uses the plate and well summaries and verifies hashes in first_options.csv through SHA256SUMS. To rebuild the source cell inputs and ParticleGAN proposals, use [paired levels](../paired_levels/REPLAY.md) and its own separate cache in each checkout.
@@ -163,3 +165,23 @@ python -B display.py --check
 ```
 
 The [questions](../../../docs/comparisons/family-matches.csv) retain the exact pair under low and high. For eligible questions, tested_low and tested_high specify the amounts used by the other compounds. The column fixed_three counts families for the exact pair. Nearby_families applies only to questions that lacked 30 exact matches. An empty panel means no check was selected. For the [members](../../../docs/comparisons/family-members.csv), low and high are the actual amounts of those compounds.
+
+### How well do the models predict unseen families?
+
+Set CACHE_FAMILY to a separate folder for the 91,691 profiles. Use the same pinned sources and model cache described above. Do not reuse the extension matrix for this step.
+
+```bash
+mkdir -p "$CACHE_FAMILY"
+python -B family_inputs.py "$CACHE_FAMILY" "$LINCS" "$LEGACY" --workers 6
+for d in copd osteo alz
+do
+  python -B family_fit.py "$d" --cache "$CACHE_FAMILY" --check
+  python -B family_forward.py "$d" --device cuda:0
+  python -B family_fit.py "$d" --replay --check
+  python -B family_fit.py "$d" --check
+  python -B family_check.py "$d" --check
+done
+python -B -m unittest test_family_panels test_family
+```
+
+The first fit command recomputes summaries on the other lines. The second fit command uses stored proposals. The third refits both ParticleGAN searches in every fold, including the same numerical retries. For one fold only add `--fold 0` through `--fold 4`. The forward command verifies saved states and reruns a sample with the cached model. Use an empty vector cache for every forward pass. The last command in the loop requires a verified prediction lock. It reloads the outcomes, re-estimates cutoffs using only training families, and replays all 2,000 family draws.
