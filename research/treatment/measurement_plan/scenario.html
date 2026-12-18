@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Which missing lab results would change the comparison between ten-drug shortlists? Explore three studies and try your own assumptions privately.">
+<title>Which missing tests matter? · DiffLab</title>
+<link rel="icon" href="data:,">
+<style>@@STYLE@@
+:root{--serif:system-ui,sans-serif}
+.wordmark{font-family:var(--serif);font-weight:720;font-size:1.3rem;line-height:1.3;letter-spacing:-.04em}
+.wordmark i{display:inline-block;border-radius:50%;width:.62em;height:.62em;background:#e9a641;margin-right:.35rem}
+h1{max-width:16ch}
+.top .big{margin-top:1.1rem}
+.steps{margin:1rem 0 .4rem}
+.step{border-top:1px solid var(--line);display:grid;grid-template-columns:3.6rem auto;gap:1rem;padding:.85rem 0;align-items:start}
+.step p{margin:0}
+.step b{color:var(--accent);font-size:1.9rem;line-height:1.2;letter-spacing:-.045em}
+.step small,.option small{display:block;color:var(--sub);font-size:.92rem;line-height:1.45;margin-top:.21rem}
+header .wrap{gap:.5rem}
+#try{padding-bottom:1.25rem}
+.settings{display:grid;grid-template-columns:15rem auto;gap:.9rem;margin:1.2rem 0;align-items:end}
+.settings select{white-space:nowrap;text-overflow:ellipsis}
+.board{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:1.5rem;align-items:start}
+.board h3{font-size:1.16rem}
+#stat{font-weight:680;color:var(--accent);margin:0}
+#range{font-weight:720;font-size:2.12rem;line-height:1.2;letter-spacing:-.035em;margin:.4rem 0}
+#suggest{margin:.45rem 0;padding-top:.7rem;border-top:1px solid var(--line);font-size:.97rem}
+.bars{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;margin:.6rem 0}
+.bars .track{height:.55rem;margin-top:.15rem}
+.bars b,.bars span{display:block}
+.bars span{color:var(--sub);font-size:.89rem}
+.tools{display:flex;gap:.5rem;flex-wrap:wrap}
+.tools button{padding:.58rem .8rem;font-size:.95rem;line-height:1.23}
+.secondary{background:transparent;border:1px solid var(--sub);color:var(--ink)}
+.secondary:hover{color:var(--paper)}
+.choice{margin-top:.9rem;display:flex;align-items:flex-start;gap:.5rem;font-size:.96rem;cursor:pointer}
+.choice input{min-height:0;flex-shrink:0;width:1.3rem;height:1.3rem;margin:.15rem 0 0}
+#questions{padding-top:1.3rem}
+#questions h2{font-size:1.45rem}
+#list details{margin:1rem 0 .3rem}
+#list summary{font-size:1.08rem}
+.options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem .9rem}
+.option{display:flex;gap:1rem;align-items:center;justify-content:space-between;background:var(--paper);padding:1rem;border:1px solid var(--line);border-radius:.44rem;overflow-wrap:anywhere}
+.option label{font-size:1.03rem}
+.option select{width:8.3rem;flex-shrink:0;margin:0}
+.option .alert{font-weight:680;color:var(--warn)}
+.sign{font-weight:640;color:var(--accent)}
+#matrix th,#matrix td{vertical-align:middle}
+#matrix th{font-size:.9rem}
+#matrix td:last-child{white-space:nowrap}
+#matrix caption{text-align:left;color:var(--accent);font-weight:700;font-size:1.1rem;margin-bottom:.3em}
+#matrix td:first-child{overflow-wrap:anywhere}
+#matrix table{max-width:46rem}
+#matrix .current{background:var(--tint)}
+#matrix small{display:block;font-size:.86rem;color:var(--sub)}
+#all{padding-bottom:1rem}
+@media(max-width:900px){.board{grid-template-columns:1fr}.settings{grid-template-columns:1fr 2fr}.options{grid-template-columns:1fr}.board figure{padding:1rem}}
+@media(max-width:620px){.settings{grid-template-columns:1fr;gap:.65rem}.step{gap:.7rem;grid-template-columns:3rem auto}.step b{font-size:1.58rem}.option{padding:.85rem;gap:.65rem}#matrix td,#matrix th{font-size:.9rem}#matrix td:last-child{white-space:normal;min-width:5.3rem}#range{font-size:1.8rem}}
+@media(max-width:390px){.option{display:block}.option select{margin-top:.64rem;width:100%}}
+@media print{.tools,.choice,nav{display:none}.options,.board{display:block}.option,figure{break-inside:avoid}body{background:white;color:black}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="wordmark" href="https://difflab.ai/"><i></i>DiffLab</a>
+<nav aria-label="Research"><a href="./">Study results</a><a href="./#compare">Compare two drugs</a></nav>
+</div></header>
+<main class="wrap">
+<section class="top" aria-labelledby="lead">
+<div>
+<p class="tag">Drug search · 18 December 2026</p>
+<h1 id="lead">Which missing tests matter?</h1>
+<p class="big"><strong>We can already rule out switching to the latest ParticleGAN rankings.</strong> Even if every missing gene result favored the new rankings, they would fall short of our rules in all three studies.</p>
+<p>We can still learn which search picked more drugs that pass the gene test. Each picked ten. A hit for a drug that two searches share adds a point to both. <strong>Only the different picks can change who leads.</strong></p>
+<div class="actions"><a class="go" href="#try">Try a scenario</a><a href="budget-steps.csv" download>Get the test list (CSV)</a></div>
+</div>
+<figure>
+<h2>How many tests would we need?</h2>
+<div class="steps">
+<div class="step"><b>19</b><p><strong>Start with the shared tests.</strong><small>All 19 count in both earlier searches. Eighteen also help check the latest one.</small></p></div>
+<div class="step"><b>+36</b><p><strong>At 55, every comparison is close to settled.</strong><small>We’d know 49 of the 84 score differences exactly. Each of the other 35 would have two possible answers, like a tie or a one-hit lead.</small></p></div>
+<div class="step"><b>+13</b><p><strong>At 68, we’d know all 84 differences.</strong><small>These tests cover COPD, osteoporosis and Alzheimer’s. They’re a small part of the 710 missing drug results.</small></p></div>
+</div>
+<figcaption>One test checks a drug in one study at two amounts, twice each. A hit needs all four gene readings to pass. That alone can’t tell us whether a treatment helps people.</figcaption>
+</figure>
+</section>
+<section id="decision">
+<p class="tag">Why we can decide now</p>
+<h2>What stops us from switching?</h2>
+<p>Both runs of the latest model had to find at least two extra hits per ten picks against every required alternative, without adding a cell growth warning. Those were just two of the conditions.</p>
+<div class="reason"><div>COPD</div><p>One run replaced clotrimazole with moclobemide. The other nine picks stayed the same. It could gain <strong>at most one hit</strong> against it.</p></div>
+<div class="reason"><div>Osteoporosis</div><p>Both runs shared nine picks with a simple average. With earlier misses kept, the second run <strong>can’t beat its own earlier version</strong>.</p></div>
+<div class="reason"><div>Alzheimer’s</div><p>Both runs could still gain two hits. But one picked a drug with a <strong>growth warning</strong>, mycophenolate mofetil. A simpler model picked ten drugs with no recorded warning. Missing gene results can’t change that warning.</p></div>
+<p>Of the first 19 tests, only clotrimazole in the lung study and rabeprazole in the bone study have two usable growth readings within the estimated blood range and no nearby warning. These two tests would help check 13 and 10 comparisons, respectively.</p>
+<p class="small">This decision applies to these lists and the evidence on hand. Missing growth data remain unknown. We use separate results for each study. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/BUDGET.md">Read the calculation and limits</a>.</p>
+</section>
+<section id="try">
+<p class="tag">What if the missing results came in?</p>
+<h2>Try a scenario</h2>
+<p>Pick a study and a comparison. Change any unknown result below to a pass or a miss. Watch how many more hits ParticleGAN could have in its ten picks. <strong>These are hypothetical results.</strong> They stay in this tab and disappear on reload.</p>
+<noscript><p class="note">This calculator needs JavaScript. <a href="budget-bounds.csv">Download the original ranges</a> for all 84 comparisons.</p></noscript>
+<div id="app" hidden>
+<div class="settings">
+<label for="study">Study<select id="study"><option value="copd">COPD</option><option value="osteo">Osteoporosis</option><option value="alz">Alzheimer’s</option></select></label>
+<label for="pair">Which lists should we compare?<select id="pair"></select></label>
+</div>
+<div class="board">
+<figure aria-labelledby="resultTitle" aria-live="polite" aria-atomic="true">
+<p id="stat"></p>
+<h3 id="resultTitle">How many more hits per ten picks?</h3>
+<p id="range"></p>
+<p id="explain"></p>
+<p id="suggest"></p>
+<div class="bars">
+<div><b id="tested"></b><span>Results assumed</span><div class="track"><i id="tbar"></i></div></div>
+<div><b id="settled"></b><span>Differences settled</span><div class="track"><i class="last" id="sbar"></i></div></div>
+</div>
+<figcaption><a href="#all" id="see">See all 28 comparisons</a> in this study. A minus sign favors the second list.</figcaption>
+</figure>
+<div>
+<h3>See what each group would settle</h3>
+<p class="small" id="presets"></p>
+<div class="tools" id="actions"></div>
+<p class="small">Each button fills only the unknowns up to that point. Reset clears this study. Try changing one miss to a pass to see who gains.</p>
+<label class="choice"><input type="checkbox" id="only">Show only tests that affect this comparison</label>
+</div>
+</div>
+</div>
+</section>
+<section id="questions" hidden>
+<h2 id="questionTitle">Missing results</h2>
+<p class="small">Amounts are lab concentrations in micromoles per liter (µM). Growth is a separate check against the estimated blood range. “Insufficient” means we lack two suitable readings without a nearby warning. It does not tell us whether a drug is safe.</p>
+<div id="list"></div>
+<p><a href="#try">Back to your scenario</a> · <a href="#all" id="showAll">All differences</a></p>
+</section>
+<details id="all" hidden><summary id="matrixTitle">All differences</summary>
+<p>Each number compares two ten-drug lists. Positive numbers favor the first list. A range means some answers still depend on missing results. Each comparison uses the same assumptions for a given drug and study.</p>
+<div id="matrix"></div>
+<p><a href="#try">Change your assumptions</a></p>
+</details>
+<section id="limits">
+<h2>What the numbers leave out</h2>
+<p>We keep earlier misses and count only the gap in gene hits. A missing result for a shared pick can leave both totals unknown even when their difference is certain. A gene hit can still come with a growth warning. None of these calculations measures patient benefit.</p>
+<details><summary>Where do the 84 comparisons come from?</summary>
+<p>Each study has 28. We compare two ParticleGAN runs with three simpler methods before and after a scoring correction. That gives 12 comparisons. With more training data, we compare both runs with eight alternatives. That adds 16, including checks of what Google’s CellGemma contributed.</p>
+<p>The numbers 22 and 251 identify two starting points for training. “Prior” means we used the earlier model to score the same drugs. “Without CellGemma” uses the same model with its three CellGemma inputs removed. Ridge is a form of regression, a simpler way to predict the gene response.</p>
+<p><a href="budget-picks.csv">All ten picks per list</a> · <a href="budget-effects.csv">What each result changes</a> · <a href="budget-coverage.csv">Other test budgets</a></p>
+</details>
+</section>
+</main>
+<footer class="wrap"><a href="./">Back to study results</a> · <a href="https://github.com/difflabai/copd-perturb-gan/tree/main/research/treatment/measurement_plan">Code and data</a></footer>
+<script type="application/json" id="data">@@SCENARIO@@</script>
+<script>@@SCRIPT@@</script>
+</body>
+</html>

@@ -2,7 +2,7 @@
 
 We fixed the [design](https://github.com/difflabai/copd-perturb-gan/commit/1ff29e81c406809489d1e8470578a2541841ffe9) and [rankings](https://github.com/difflabai/copd-perturb-gan/commit/11e8106d5f6618fe60f0a5eba22ac438225a3fe6) before auditing the incomplete pairs. We specified the [order and other-study checks](https://github.com/difflabai/copd-perturb-gan/commit/e40d12b81fd8adf6216ad580c034f14c6121d11e) after the fixed-order replay. All analyses reuse published measurements and earlier results. No new patient or donor data were collected.
 
-Use the Python 3.11 analysis environment with NumPy 1.26.4 and pandas 1.5.3. Set LUNG, BONE and NEURON to checkouts of the current three reports that include the 2026-12-17-cell-responses round in COPD and osteoporosis and the 2026-12-17-individual-limits round in all three. The original inputs match the versions of [COPD](https://github.com/difflabai/copd-perturb-gan/tree/d5caea571bd8e64ea7fa8321e7cc7403ba2462f5/research/treatment), [osteoporosis](https://github.com/difflabai/osteoporosis-perturb-gan/tree/f475e8cd5598fa8807d22df78474b14e924cec10/research/treatment) and [Alzheimer’s](https://github.com/difflabai/alz-perturb-gan/tree/c727871be190da749b9c355735b2acadae188bf6/research/treatment) recorded in [common.py](common.py). Use one Python process per project to isolate the project-specific modules. Older input-only checkouts do not contain the subsequent round files. The [blood follow-up](EXPOSURE.md) also hashes its cross-project inputs in [exposure_inputs.json](exposure_inputs.json). Source hashes are saved in [inputs.json](inputs.json), plus frozen.json and sources.json in each project folder.
+Use the Python 3.11 analysis environment with NumPy 1.26.4, pandas 1.5.3 and SciPy 1.16.0. Set LUNG, BONE and NEURON to checkouts of the current three reports that include the 2026-12-17-cell-responses round in COPD and osteoporosis and the 2026-12-17-individual-limits round in all three. The original inputs match the versions of [COPD](https://github.com/difflabai/copd-perturb-gan/tree/d5caea571bd8e64ea7fa8321e7cc7403ba2462f5/research/treatment), [osteoporosis](https://github.com/difflabai/osteoporosis-perturb-gan/tree/f475e8cd5598fa8807d22df78474b14e924cec10/research/treatment) and [Alzheimer’s](https://github.com/difflabai/alz-perturb-gan/tree/c727871be190da749b9c355735b2acadae188bf6/research/treatment) recorded in [common.py](common.py). Use one Python process per project to isolate the project-specific modules. Older input-only checkouts do not contain the subsequent round files. The [blood follow-up](EXPOSURE.md) also hashes its cross-project inputs in [exposure_inputs.json](exposure_inputs.json). Source hashes are saved in [inputs.json](inputs.json), plus frozen.json and sources.json in each project folder.
 
 ```sh
 set -e
@@ -37,8 +37,9 @@ python -B combine.py --check
 python -B exposure.py --check
 python -B margins.py --check
 python -B same_amounts.py --check
+python -B budget.py --check
 python -B display.py --check
-python -B -m unittest test_plan test_responses test_coverage test_single test_gemma test_support test_extend test_family_panels test_family test_head
+python -B -m unittest test_plan test_responses test_coverage test_single test_gemma test_support test_extend test_family_panels test_family test_head test_budget test_budget_page
 ```
 
 For the full plate replay, follow [individual wells](../individual_wells/REPLAY.md) to build the separate target-line cache. Export LINCS as there. Add `--cache "$CACHE"` to the order and per-disease reuse commands to recompute the remaining plate vectors directly from instances.npz. The individual sample order and the 978-gene matrix are checked against the earlier data. The source audit uses the plate and well summaries and verifies hashes in first_options.csv through SHA256SUMS. To rebuild the source cell inputs and ParticleGAN proposals, use [paired levels](../paired_levels/REPLAY.md) and its own separate cache in each checkout.
@@ -208,3 +209,16 @@ python -B display.py --check
 ```
 
 The first rank command rebuilds the input lines. The forward command checks all new states and recomputes a sample. Use an empty vector cache for full inference. The second rank command recomputes the existing held predictions, predictions at the new shared levels, and each signed difference before checking the lock. This step uses the two already fitted ParticleGAN weight vectors per study. It does not run an additional search. The last command in the loop checks the locks again before joining the held target and growth readings. It reruns the 2,000 paired family draws.
+
+## Find the smallest follow-up
+
+Use the same three repositories and thread settings as above, including all files through [the shared-amount comparison](HEAD_TO_HEAD.md). This check reads the frozen lists, recomputes which hits are still possible and verifies the earlier pending results. It needs the archived tables in Git and the SciPy mixed-integer solver. It runs on CPU without weights or new inference.
+
+```sh
+python -B budget.py --check
+python -B -m unittest test_budget test_budget_page
+node --check scenario.js
+python -B display.py --check
+```
+
+To rebuild, omit `--check` on budget.py and then display.py. The latter also writes the [calculator](../../../docs/comparisons/plan.html) with the data, style and script included. Open that file directly to use it offline. The separate links to the report, full tables and methods require their files. See [BUDGET.md](BUDGET.md) for the assumptions, comparison sets and checks.

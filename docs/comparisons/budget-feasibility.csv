@@ -1,0 +1,73 @@
+disease,comparators,scenario,families,eligible_families,contrasts,relevant,worst_possible,best_possible,gain_of_two,no_extra_warnings,maximum_extra_warnings,family_minimum,growth_fits_difference_min
+copd,five simple,retain,66,37,10,8,-2,1,False,True,0,True,-1
+copd,five simple,new readings,66,66,10,12,-3,2,True,True,0,True,-1
+copd,five simple,with growth,66,9,10,1,-1,0,False,True,0,True,-1
+copd,five and prior,retain,66,37,12,8,-2,1,False,True,0,True,-1
+copd,five and prior,new readings,66,66,12,13,-3,1,False,True,0,True,-1
+copd,five and prior,with growth,66,9,12,1,-1,0,False,True,0,True,-1
+copd,with CellGemma,retain,66,37,14,12,-2,1,False,True,0,True,-1
+copd,with CellGemma,new readings,66,66,14,22,-9,1,False,True,0,True,-1
+copd,with CellGemma,with growth,66,9,14,2,-1,0,False,True,0,True,-1
+copd,with ablation,retain,66,37,14,8,-2,1,False,True,0,True,-1
+copd,with ablation,new readings,66,66,14,13,-3,1,False,True,0,True,-1
+copd,with ablation,with growth,66,9,14,1,-1,0,False,True,0,True,-1
+copd,all latest,retain,66,37,16,12,-2,1,False,True,0,True,-1
+copd,all latest,new readings,66,66,16,22,-9,1,False,True,0,True,-1
+copd,all latest,with growth,66,9,16,2,-1,0,False,True,0,True,-1
+copd,CellGemma alone,retain,66,37,2,12,-2,8,True,True,0,True,1
+copd,CellGemma alone,new readings,66,66,2,20,-9,8,True,True,0,True,1
+copd,CellGemma alone,with growth,66,9,2,2,0,1,False,True,0,True,1
+copd,ablation alone,retain,66,37,2,3,-1,1,False,True,0,True,0
+copd,ablation alone,new readings,66,66,2,5,-2,1,False,True,0,True,0
+copd,ablation alone,with growth,66,9,2,0,0,0,False,True,0,True,0
+copd,prior alone,retain,66,37,2,3,-1,1,False,True,0,True,-1
+copd,prior alone,new readings,66,66,2,5,-2,1,False,True,0,True,-1
+copd,prior alone,with growth,66,9,2,1,-1,0,False,True,0,True,-1
+alz,five simple,retain,67,67,10,33,-10,5,True,False,1,True,-1
+alz,five simple,new readings,67,67,10,33,-10,5,True,False,1,True,-1
+alz,five simple,with growth,67,10,10,5,-2,0,False,False,1,True,-1
+alz,five and prior,retain,67,67,12,38,-10,5,True,False,1,True,-1
+alz,five and prior,new readings,67,67,12,38,-10,5,True,False,1,True,-1
+alz,five and prior,with growth,67,10,12,5,-2,0,False,False,1,True,-1
+alz,with CellGemma,retain,67,67,14,39,-10,4,True,False,1,True,-1
+alz,with CellGemma,new readings,67,67,14,39,-10,4,True,False,1,True,-1
+alz,with CellGemma,with growth,67,10,14,5,-2,0,False,False,1,True,-1
+alz,with ablation,retain,67,67,14,39,-10,2,True,False,1,True,-1
+alz,with ablation,new readings,67,67,14,39,-10,2,True,False,1,True,-1
+alz,with ablation,with growth,67,10,14,5,-2,0,False,False,1,True,-1
+alz,all latest,retain,67,67,16,40,-10,2,True,False,1,True,-1
+alz,all latest,new readings,67,67,16,40,-10,2,True,False,1,True,-1
+alz,all latest,with growth,67,10,16,5,-2,0,False,False,1,True,-1
+alz,CellGemma alone,retain,67,67,2,19,-8,4,True,False,1,True,0
+alz,CellGemma alone,new readings,67,67,2,19,-8,4,True,False,1,True,0
+alz,CellGemma alone,with growth,67,10,2,2,-1,0,False,False,1,True,0
+alz,ablation alone,retain,67,67,2,14,-5,2,True,True,0,True,0
+alz,ablation alone,new readings,67,67,2,14,-5,2,True,True,0,True,0
+alz,ablation alone,with growth,67,10,2,2,-1,0,False,True,0,True,0
+alz,prior alone,retain,67,67,2,26,-10,6,True,True,0,True,1
+alz,prior alone,new readings,67,67,2,26,-10,6,True,True,0,True,1
+alz,prior alone,with growth,67,10,2,2,0,1,False,True,0,True,1
+osteo,five simple,retain,25,8,10,5,-2,0,False,False,1,False,-1
+osteo,five simple,new readings,25,25,10,10,-4,1,False,False,1,False,-1
+osteo,five simple,with growth,25,2,10,0,0,0,False,False,1,False,-1
+osteo,five and prior,retain,25,8,12,5,-2,0,False,False,1,False,-1
+osteo,five and prior,new readings,25,25,12,12,-4,1,False,False,1,False,-1
+osteo,five and prior,with growth,25,2,12,0,0,0,False,False,1,False,-1
+osteo,with CellGemma,retain,25,8,14,8,-3,0,False,False,1,False,-4
+osteo,with CellGemma,new readings,25,25,14,18,-7,1,False,False,1,False,-4
+osteo,with CellGemma,with growth,25,2,14,1,-1,0,False,False,1,False,-4
+osteo,with ablation,retain,25,8,14,5,-2,0,False,False,1,False,-1
+osteo,with ablation,new readings,25,25,14,12,-4,0,False,False,1,False,-1
+osteo,with ablation,with growth,25,2,14,0,0,0,False,False,1,False,-1
+osteo,all latest,retain,25,8,16,8,-3,0,False,False,1,False,-4
+osteo,all latest,new readings,25,25,16,18,-7,0,False,False,1,False,-4
+osteo,all latest,with growth,25,2,16,1,-1,0,False,False,1,False,-4
+osteo,CellGemma alone,retain,25,8,2,7,-3,3,True,True,0,False,-4
+osteo,CellGemma alone,new readings,25,25,2,15,-7,7,True,True,0,False,-4
+osteo,CellGemma alone,with growth,25,2,2,1,-1,0,False,True,0,False,-4
+osteo,ablation alone,retain,25,8,2,0,0,0,False,True,0,False,0
+osteo,ablation alone,new readings,25,25,2,0,0,0,False,True,0,False,0
+osteo,ablation alone,with growth,25,2,2,0,0,0,False,True,0,False,0
+osteo,prior alone,retain,25,8,2,3,-1,0,False,False,1,False,0
+osteo,prior alone,new readings,25,25,2,7,-2,2,True,False,1,False,0
+osteo,prior alone,with growth,25,2,2,0,0,0,False,False,1,False,0
