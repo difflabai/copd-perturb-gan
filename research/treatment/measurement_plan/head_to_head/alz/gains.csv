@@ -1,0 +1,393 @@
+disease,rule,group,weight,drugs,families,pairs,usable,sole_hits,agreements,repeatable,both_growth,same_plates,usable_families,family_pairs,method,reference,gain,draws,lo,hi,passes
+alz,highest,all,drugs,7,6,20,20,0,12,20,4,10,6,15,ParticleGAN 22,Mean,0.050000000000000044,2000,-0.33333333333333337,0.50113636363635738,False
+alz,highest,all,drugs,7,6,20,20,0,12,20,4,10,6,15,ParticleGAN 22,Median,0.30000000000000004,2000,-0.15789473684210525,0.83472222222221459,False
+alz,highest,all,drugs,7,6,20,20,0,12,20,4,10,6,15,ParticleGAN 22,Direct ridge,0.050000000000000044,2000,-0.23076923076923078,0.44444444444444442,False
+alz,highest,all,drugs,7,6,20,20,0,12,20,4,10,6,15,ParticleGAN 22,Reference ridge,-0.049999999999999933,2000,-0.47368421052631582,0.38461538461538458,False
+alz,highest,all,drugs,7,6,20,20,0,12,20,4,10,6,15,ParticleGAN 22,Full ridge,-0.049999999999999933,2000,-0.45454545454545459,0.38461538461538458,False
+alz,highest,all,drugs,7,6,20,20,0,12,20,4,10,6,15,ParticleGAN 22,chance,0.050000000000000044,2000,-0.32352941176470584,0.5,False
+alz,highest,all,drugs,7,6,20,20,0,12,20,4,10,6,15,ParticleGAN 22,Without CellGemma 22,0.25000000000000006,2000,-0.18181818181818182,0.66666666666666674,False
+alz,highest,all,drugs,7,6,20,20,0,12,20,4,10,6,15,ParticleGAN 251,Mean,-0.15000000000000002,2000,-0.42163742690058476,0,False
+alz,highest,all,drugs,7,6,20,20,0,12,20,4,10,6,15,ParticleGAN 251,Median,0.099999999999999978,2000,-0.20000000000000001,0.61538461538461542,False
+alz,highest,all,drugs,7,6,20,20,0,12,20,4,10,6,15,ParticleGAN 251,Direct ridge,-0.15000000000000002,2000,-0.54545454545454541,0.33333333333333331,False
+alz,highest,all,drugs,7,6,20,20,0,12,20,4,10,6,15,ParticleGAN 251,Reference ridge,-0.25,2000,-0.6875,0.2857142857142857,False
+alz,highest,all,drugs,7,6,20,20,0,12,20,4,10,6,15,ParticleGAN 251,Full ridge,-0.25,2000,-0.66666666666666663,0.27272727272727271,False
+alz,highest,all,drugs,7,6,20,20,0,12,20,4,10,6,15,ParticleGAN 251,chance,-0.15000000000000002,2000,-0.5,0.31818181818181823,False
+alz,highest,all,drugs,7,6,20,20,0,12,20,4,10,6,15,ParticleGAN 251,Without CellGemma 251,0.049999999999999989,2000,-0.36392045454545457,0.3636363636363637,False
+alz,highest,all,families,7,6,20,20,0,12,20,4,10,6,15,ParticleGAN 22,Mean,0.066666666666666652,2000,-0.38461538461538458,0.55555555555555558,False
+alz,highest,all,families,7,6,20,20,0,12,20,4,10,6,15,ParticleGAN 22,Median,0.33333333333333331,2000,-0.18181818181818177,0.83472222222221459,False
+alz,highest,all,families,7,6,20,20,0,12,20,4,10,6,15,ParticleGAN 22,Direct ridge,0.066666666666666652,2000,-0.27272727272727276,0.54545454545454541,False
+alz,highest,all,families,7,6,20,20,0,12,20,4,10,6,15,ParticleGAN 22,Reference ridge,-0.033333333333333326,2000,-0.54545454545454541,0.44444444444444448,False
+alz,highest,all,families,7,6,20,20,0,12,20,4,10,6,15,ParticleGAN 22,Full ridge,-0.033333333333333326,2000,-0.54166666666666674,0.44444444444444448,False
+alz,highest,all,families,7,6,20,20,0,12,20,4,10,6,15,ParticleGAN 22,chance,0.066666666666666652,2000,-0.36392045454545452,0.5,False
+alz,highest,all,families,7,6,20,20,0,12,20,4,10,6,15,ParticleGAN 22,Without CellGemma 22,0.26666666666666666,2000,-0.23076923076923075,0.68181818181818177,False
+alz,highest,all,families,7,6,20,20,0,12,20,4,10,6,15,ParticleGAN 251,Mean,-0.13333333333333336,2000,-0.44444444444444442,0,False
+alz,highest,all,families,7,6,20,20,0,12,20,4,10,6,15,ParticleGAN 251,Median,0.1333333333333333,2000,-0.22222222222222224,0.61538461538461542,False
+alz,highest,all,families,7,6,20,20,0,12,20,4,10,6,15,ParticleGAN 251,Direct ridge,-0.13333333333333336,2000,-0.57692307692307687,0.33333333333333337,False
+alz,highest,all,families,7,6,20,20,0,12,20,4,10,6,15,ParticleGAN 251,Reference ridge,-0.23333333333333334,2000,-0.72727272727272729,0.33333333333333331,False
+alz,highest,all,families,7,6,20,20,0,12,20,4,10,6,15,ParticleGAN 251,Full ridge,-0.23333333333333334,2000,-0.68181818181818177,0.30769230769230771,False
+alz,highest,all,families,7,6,20,20,0,12,20,4,10,6,15,ParticleGAN 251,chance,-0.13333333333333336,2000,-0.5,0.31818181818181823,False
+alz,highest,all,families,7,6,20,20,0,12,20,4,10,6,15,ParticleGAN 251,Without CellGemma 251,0.033333333333333326,2000,-0.44444444444444442,0.36565656565655469,False
+alz,highest,added,drugs,7,6,13,13,0,7,13,3,7,6,12,ParticleGAN 22,Mean,0.23076923076923073,1975,0,0.75,False
+alz,highest,added,drugs,7,6,13,13,0,7,13,3,7,6,12,ParticleGAN 22,Median,0.69230769230769229,1975,0.20000000000000001,1,True
+alz,highest,added,drugs,7,6,13,13,0,7,13,3,7,6,12,ParticleGAN 22,Direct ridge,0.15384615384615385,1975,0,0.59999999999999998,False
+alz,highest,added,drugs,7,6,13,13,0,7,13,3,7,6,12,ParticleGAN 22,Reference ridge,0.15384615384615385,1975,0,0.59999999999999998,False
+alz,highest,added,drugs,7,6,13,13,0,7,13,3,7,6,12,ParticleGAN 22,Full ridge,0.15384615384615385,1975,0,0.59999999999999998,False
+alz,highest,added,drugs,7,6,13,13,0,7,13,3,7,6,12,ParticleGAN 22,chance,0.19230769230769229,1975,-0.29999999999999999,0.5,False
+alz,highest,added,drugs,7,6,13,13,0,7,13,3,7,6,12,ParticleGAN 22,Without CellGemma 22,0.23076923076923073,1975,-0.35303030303030303,0.80000000000000004,False
+alz,highest,added,drugs,7,6,13,13,0,7,13,3,7,6,12,ParticleGAN 251,Mean,0,1975,0,0,False
+alz,highest,added,drugs,7,6,13,13,0,7,13,3,7,6,12,ParticleGAN 251,Median,0.46153846153846156,1975,0,1,False
+alz,highest,added,drugs,7,6,13,13,0,7,13,3,7,6,12,ParticleGAN 251,Direct ridge,-0.076923076923076872,1975,-0.5,0.5,False
+alz,highest,added,drugs,7,6,13,13,0,7,13,3,7,6,12,ParticleGAN 251,Reference ridge,-0.076923076923076872,1975,-0.5,0.5,False
+alz,highest,added,drugs,7,6,13,13,0,7,13,3,7,6,12,ParticleGAN 251,Full ridge,-0.076923076923076872,1975,-0.5,0.5,False
+alz,highest,added,drugs,7,6,13,13,0,7,13,3,7,6,12,ParticleGAN 251,chance,-0.038461538461538436,1975,-0.5,0.5,False
+alz,highest,added,drugs,7,6,13,13,0,7,13,3,7,6,12,ParticleGAN 251,Without CellGemma 251,0,1975,-0.60000000000000009,0.5,False
+alz,highest,added,families,7,6,13,13,0,7,13,3,7,6,12,ParticleGAN 22,Mean,0.20833333333333337,1975,0,0.75,False
+alz,highest,added,families,7,6,13,13,0,7,13,3,7,6,12,ParticleGAN 22,Median,0.70833333333333337,1975,0.20000000000000001,1,True
+alz,highest,added,families,7,6,13,13,0,7,13,3,7,6,12,ParticleGAN 22,Direct ridge,0.16666666666666674,1975,0,0.59999999999999998,False
+alz,highest,added,families,7,6,13,13,0,7,13,3,7,6,12,ParticleGAN 22,Reference ridge,0.16666666666666674,1975,0,0.59999999999999998,False
+alz,highest,added,families,7,6,13,13,0,7,13,3,7,6,12,ParticleGAN 22,Full ridge,0.16666666666666674,1975,0,0.59999999999999998,False
+alz,highest,added,families,7,6,13,13,0,7,13,3,7,6,12,ParticleGAN 22,chance,0.20833333333333337,1975,-0.29999999999999999,0.5,False
+alz,highest,added,families,7,6,13,13,0,7,13,3,7,6,12,ParticleGAN 22,Without CellGemma 22,0.20833333333333337,1975,-0.35303030303030303,0.80000000000000004,False
+alz,highest,added,families,7,6,13,13,0,7,13,3,7,6,12,ParticleGAN 251,Mean,0,1975,0,0,False
+alz,highest,added,families,7,6,13,13,0,7,13,3,7,6,12,ParticleGAN 251,Median,0.5,1975,0,1,False
+alz,highest,added,families,7,6,13,13,0,7,13,3,7,6,12,ParticleGAN 251,Direct ridge,-0.04166666666666663,1975,-0.5,0.5,False
+alz,highest,added,families,7,6,13,13,0,7,13,3,7,6,12,ParticleGAN 251,Reference ridge,-0.04166666666666663,1975,-0.5,0.5,False
+alz,highest,added,families,7,6,13,13,0,7,13,3,7,6,12,ParticleGAN 251,Full ridge,-0.04166666666666663,1975,-0.5,0.5,False
+alz,highest,added,families,7,6,13,13,0,7,13,3,7,6,12,ParticleGAN 251,chance,0,1975,-0.5,0.5,False
+alz,highest,added,families,7,6,13,13,0,7,13,3,7,6,12,ParticleGAN 251,Without CellGemma 251,0,1975,-0.60000000000000009,0.54545454545454541,False
+alz,highest,earlier,drugs,6,5,7,7,0,5,7,1,3,5,7,ParticleGAN 22,Mean,-0.2857142857142857,1912,-1,0,False
+alz,highest,earlier,drugs,6,5,7,7,0,5,7,1,3,5,7,ParticleGAN 22,Median,-0.4285714285714286,1912,-1,0,False
+alz,highest,earlier,drugs,6,5,7,7,0,5,7,1,3,5,7,ParticleGAN 22,Direct ridge,-0.14285714285714285,1912,-1,0,False
+alz,highest,earlier,drugs,6,5,7,7,0,5,7,1,3,5,7,ParticleGAN 22,Reference ridge,-0.4285714285714286,1912,-1,0,False
+alz,highest,earlier,drugs,6,5,7,7,0,5,7,1,3,5,7,ParticleGAN 22,Full ridge,-0.4285714285714286,1912,-1,0,False
+alz,highest,earlier,drugs,6,5,7,7,0,5,7,1,3,5,7,ParticleGAN 22,chance,-0.2142857142857143,1912,-0.5,0.5,False
+alz,highest,earlier,drugs,6,5,7,7,0,5,7,1,3,5,7,ParticleGAN 22,Without CellGemma 22,0.2857142857142857,1912,0,1,False
+alz,highest,earlier,drugs,6,5,7,7,0,5,7,1,3,5,7,ParticleGAN 251,Mean,-0.42857142857142855,1912,-1,0,False
+alz,highest,earlier,drugs,6,5,7,7,0,5,7,1,3,5,7,ParticleGAN 251,Median,-0.5714285714285714,1912,-1,0,False
+alz,highest,earlier,drugs,6,5,7,7,0,5,7,1,3,5,7,ParticleGAN 251,Direct ridge,-0.2857142857142857,1912,-1,0,False
+alz,highest,earlier,drugs,6,5,7,7,0,5,7,1,3,5,7,ParticleGAN 251,Reference ridge,-0.5714285714285714,1912,-1,0,False
+alz,highest,earlier,drugs,6,5,7,7,0,5,7,1,3,5,7,ParticleGAN 251,Full ridge,-0.5714285714285714,1912,-1,0,False
+alz,highest,earlier,drugs,6,5,7,7,0,5,7,1,3,5,7,ParticleGAN 251,chance,-0.35714285714285715,1912,-0.5,0.5,False
+alz,highest,earlier,drugs,6,5,7,7,0,5,7,1,3,5,7,ParticleGAN 251,Without CellGemma 251,0.14285714285714285,1912,0,1,False
+alz,highest,earlier,families,6,5,7,7,0,5,7,1,3,5,7,ParticleGAN 22,Mean,-0.2857142857142857,1912,-1,0,False
+alz,highest,earlier,families,6,5,7,7,0,5,7,1,3,5,7,ParticleGAN 22,Median,-0.4285714285714286,1912,-1,0,False
+alz,highest,earlier,families,6,5,7,7,0,5,7,1,3,5,7,ParticleGAN 22,Direct ridge,-0.14285714285714285,1912,-1,0,False
+alz,highest,earlier,families,6,5,7,7,0,5,7,1,3,5,7,ParticleGAN 22,Reference ridge,-0.4285714285714286,1912,-1,0,False
+alz,highest,earlier,families,6,5,7,7,0,5,7,1,3,5,7,ParticleGAN 22,Full ridge,-0.4285714285714286,1912,-1,0,False
+alz,highest,earlier,families,6,5,7,7,0,5,7,1,3,5,7,ParticleGAN 22,chance,-0.2142857142857143,1912,-0.5,0.5,False
+alz,highest,earlier,families,6,5,7,7,0,5,7,1,3,5,7,ParticleGAN 22,Without CellGemma 22,0.2857142857142857,1912,0,1,False
+alz,highest,earlier,families,6,5,7,7,0,5,7,1,3,5,7,ParticleGAN 251,Mean,-0.42857142857142855,1912,-1,0,False
+alz,highest,earlier,families,6,5,7,7,0,5,7,1,3,5,7,ParticleGAN 251,Median,-0.5714285714285714,1912,-1,0,False
+alz,highest,earlier,families,6,5,7,7,0,5,7,1,3,5,7,ParticleGAN 251,Direct ridge,-0.2857142857142857,1912,-1,0,False
+alz,highest,earlier,families,6,5,7,7,0,5,7,1,3,5,7,ParticleGAN 251,Reference ridge,-0.5714285714285714,1912,-1,0,False
+alz,highest,earlier,families,6,5,7,7,0,5,7,1,3,5,7,ParticleGAN 251,Full ridge,-0.5714285714285714,1912,-1,0,False
+alz,highest,earlier,families,6,5,7,7,0,5,7,1,3,5,7,ParticleGAN 251,chance,-0.35714285714285715,1912,-0.5,0.5,False
+alz,highest,earlier,families,6,5,7,7,0,5,7,1,3,5,7,ParticleGAN 251,Without CellGemma 251,0.14285714285714285,1912,0,1,False
+alz,highest,both growth,drugs,4,4,4,4,0,3,4,4,2,4,4,ParticleGAN 22,Mean,0.25,1651,-1,1,False
+alz,highest,both growth,drugs,4,4,4,4,0,3,4,4,2,4,4,ParticleGAN 22,Median,0.5,1651,-1,1,False
+alz,highest,both growth,drugs,4,4,4,4,0,3,4,4,2,4,4,ParticleGAN 22,Direct ridge,0,1651,0,0,False
+alz,highest,both growth,drugs,4,4,4,4,0,3,4,4,2,4,4,ParticleGAN 22,Reference ridge,-0.25,1651,-1,0,False
+alz,highest,both growth,drugs,4,4,4,4,0,3,4,4,2,4,4,ParticleGAN 22,Full ridge,-0.25,1651,-1,0,False
+alz,highest,both growth,drugs,4,4,4,4,0,3,4,4,2,4,4,ParticleGAN 22,chance,0.25,1651,-0.5,0.5,False
+alz,highest,both growth,drugs,4,4,4,4,0,3,4,4,2,4,4,ParticleGAN 22,Without CellGemma 22,0.75,1651,0,1,False
+alz,highest,both growth,drugs,4,4,4,4,0,3,4,4,2,4,4,ParticleGAN 251,Mean,-0.25,1651,-1,0,False
+alz,highest,both growth,drugs,4,4,4,4,0,3,4,4,2,4,4,ParticleGAN 251,Median,0,1651,-1,1,False
+alz,highest,both growth,drugs,4,4,4,4,0,3,4,4,2,4,4,ParticleGAN 251,Direct ridge,-0.5,1651,-1,0,False
+alz,highest,both growth,drugs,4,4,4,4,0,3,4,4,2,4,4,ParticleGAN 251,Reference ridge,-0.75,1651,-1,0,False
+alz,highest,both growth,drugs,4,4,4,4,0,3,4,4,2,4,4,ParticleGAN 251,Full ridge,-0.75,1651,-1,0,False
+alz,highest,both growth,drugs,4,4,4,4,0,3,4,4,2,4,4,ParticleGAN 251,chance,-0.25,1651,-0.5,0.5,False
+alz,highest,both growth,drugs,4,4,4,4,0,3,4,4,2,4,4,ParticleGAN 251,Without CellGemma 251,0,1651,0,0,False
+alz,highest,both growth,families,4,4,4,4,0,3,4,4,2,4,4,ParticleGAN 22,Mean,0.25,1651,-1,1,False
+alz,highest,both growth,families,4,4,4,4,0,3,4,4,2,4,4,ParticleGAN 22,Median,0.5,1651,-1,1,False
+alz,highest,both growth,families,4,4,4,4,0,3,4,4,2,4,4,ParticleGAN 22,Direct ridge,0,1651,0,0,False
+alz,highest,both growth,families,4,4,4,4,0,3,4,4,2,4,4,ParticleGAN 22,Reference ridge,-0.25,1651,-1,0,False
+alz,highest,both growth,families,4,4,4,4,0,3,4,4,2,4,4,ParticleGAN 22,Full ridge,-0.25,1651,-1,0,False
+alz,highest,both growth,families,4,4,4,4,0,3,4,4,2,4,4,ParticleGAN 22,chance,0.25,1651,-0.5,0.5,False
+alz,highest,both growth,families,4,4,4,4,0,3,4,4,2,4,4,ParticleGAN 22,Without CellGemma 22,0.75,1651,0,1,False
+alz,highest,both growth,families,4,4,4,4,0,3,4,4,2,4,4,ParticleGAN 251,Mean,-0.25,1651,-1,0,False
+alz,highest,both growth,families,4,4,4,4,0,3,4,4,2,4,4,ParticleGAN 251,Median,0,1651,-1,1,False
+alz,highest,both growth,families,4,4,4,4,0,3,4,4,2,4,4,ParticleGAN 251,Direct ridge,-0.5,1651,-1,0,False
+alz,highest,both growth,families,4,4,4,4,0,3,4,4,2,4,4,ParticleGAN 251,Reference ridge,-0.75,1651,-1,0,False
+alz,highest,both growth,families,4,4,4,4,0,3,4,4,2,4,4,ParticleGAN 251,Full ridge,-0.75,1651,-1,0,False
+alz,highest,both growth,families,4,4,4,4,0,3,4,4,2,4,4,ParticleGAN 251,chance,-0.25,1651,-0.5,0.5,False
+alz,highest,both growth,families,4,4,4,4,0,3,4,4,2,4,4,ParticleGAN 251,Without CellGemma 251,0,1651,0,0,False
+alz,highest,same plates,drugs,7,6,10,10,0,7,10,2,10,6,7,ParticleGAN 22,Mean,0.19999999999999996,1977,-0.44444444444444442,1,False
+alz,highest,same plates,drugs,7,6,10,10,0,7,10,2,10,6,7,ParticleGAN 22,Median,0.59999999999999998,1977,0.25,1,True
+alz,highest,same plates,drugs,7,6,10,10,0,7,10,2,10,6,7,ParticleGAN 22,Direct ridge,0.099999999999999978,1977,-0.5,1,False
+alz,highest,same plates,drugs,7,6,10,10,0,7,10,2,10,6,7,ParticleGAN 22,Reference ridge,0,1977,-0.56785714285714284,1,False
+alz,highest,same plates,drugs,7,6,10,10,0,7,10,2,10,6,7,ParticleGAN 22,Full ridge,0.099999999999999978,1977,-0.5,1,False
+alz,highest,same plates,drugs,7,6,10,10,0,7,10,2,10,6,7,ParticleGAN 22,chance,0.19999999999999996,1977,-0.25,0.5,False
+alz,highest,same plates,drugs,7,6,10,10,0,7,10,2,10,6,7,ParticleGAN 22,Without CellGemma 22,0.39999999999999997,1977,0,1,False
+alz,highest,same plates,drugs,7,6,10,10,0,7,10,2,10,6,7,ParticleGAN 251,Mean,-0.20000000000000001,1977,-0.5,0,False
+alz,highest,same plates,drugs,7,6,10,10,0,7,10,2,10,6,7,ParticleGAN 251,Median,0.19999999999999998,1977,0,1,False
+alz,highest,same plates,drugs,7,6,10,10,0,7,10,2,10,6,7,ParticleGAN 251,Direct ridge,-0.29999999999999999,1977,-1,1,False
+alz,highest,same plates,drugs,7,6,10,10,0,7,10,2,10,6,7,ParticleGAN 251,Reference ridge,-0.39999999999999997,1977,-1,1,False
+alz,highest,same plates,drugs,7,6,10,10,0,7,10,2,10,6,7,ParticleGAN 251,Full ridge,-0.29999999999999999,1977,-1,1,False
+alz,highest,same plates,drugs,7,6,10,10,0,7,10,2,10,6,7,ParticleGAN 251,chance,-0.20000000000000001,1977,-0.5,0.5,False
+alz,highest,same plates,drugs,7,6,10,10,0,7,10,2,10,6,7,ParticleGAN 251,Without CellGemma 251,0,1977,-0.80000000000000004,0.44444444444444448,False
+alz,highest,same plates,families,7,6,10,10,0,7,10,2,10,6,7,ParticleGAN 22,Mean,0.28571428571428575,1977,-0.40000000000000002,1,False
+alz,highest,same plates,families,7,6,10,10,0,7,10,2,10,6,7,ParticleGAN 22,Median,0.6428571428571429,1977,0.22727272727272727,1,True
+alz,highest,same plates,families,7,6,10,10,0,7,10,2,10,6,7,ParticleGAN 22,Direct ridge,0.1428571428571429,1977,-0.54545454545454541,1,False
+alz,highest,same plates,families,7,6,10,10,0,7,10,2,10,6,7,ParticleGAN 22,Reference ridge,0.071428571428571397,1977,-0.64285714285714279,1,False
+alz,highest,same plates,families,7,6,10,10,0,7,10,2,10,6,7,ParticleGAN 22,Full ridge,0.1428571428571429,1977,-0.54545454545454541,1,False
+alz,highest,same plates,families,7,6,10,10,0,7,10,2,10,6,7,ParticleGAN 22,chance,0.2142857142857143,1977,-0.25,0.5,False
+alz,highest,same plates,families,7,6,10,10,0,7,10,2,10,6,7,ParticleGAN 22,Without CellGemma 22,0.4285714285714286,1977,0,1,False
+alz,highest,same plates,families,7,6,10,10,0,7,10,2,10,6,7,ParticleGAN 251,Mean,-0.14285714285714285,1977,-0.5,0,False
+alz,highest,same plates,families,7,6,10,10,0,7,10,2,10,6,7,ParticleGAN 251,Median,0.21428571428571427,1977,0,1,False
+alz,highest,same plates,families,7,6,10,10,0,7,10,2,10,6,7,ParticleGAN 251,Direct ridge,-0.2857142857142857,1977,-1,1,False
+alz,highest,same plates,families,7,6,10,10,0,7,10,2,10,6,7,ParticleGAN 251,Reference ridge,-0.35714285714285721,1977,-1,1,False
+alz,highest,same plates,families,7,6,10,10,0,7,10,2,10,6,7,ParticleGAN 251,Full ridge,-0.2857142857142857,1977,-1,1,False
+alz,highest,same plates,families,7,6,10,10,0,7,10,2,10,6,7,ParticleGAN 251,chance,-0.2142857142857143,1977,-0.5,0.5,False
+alz,highest,same plates,families,7,6,10,10,0,7,10,2,10,6,7,ParticleGAN 251,Without CellGemma 251,-0.071428571428571452,1977,-0.80000000000000004,0.39999999999999997,False
+alz,highest,stable order,drugs,7,6,12,12,0,12,12,3,7,6,10,ParticleGAN 22,Mean,0,1941,-0.39999999999999997,0.59999999999999998,False
+alz,highest,stable order,drugs,7,6,12,12,0,12,12,3,7,6,10,ParticleGAN 22,Median,0.25,1941,-0.20714285714285713,1,False
+alz,highest,stable order,drugs,7,6,12,12,0,12,12,3,7,6,10,ParticleGAN 22,Direct ridge,0,1941,-0.5,1,False
+alz,highest,stable order,drugs,7,6,12,12,0,12,12,3,7,6,10,ParticleGAN 22,Reference ridge,-0.16666666666666663,1941,-0.75,1,False
+alz,highest,stable order,drugs,7,6,12,12,0,12,12,3,7,6,10,ParticleGAN 22,Full ridge,-0.16666666666666663,1941,-0.75,1,False
+alz,highest,stable order,drugs,7,6,12,12,0,12,12,3,7,6,10,ParticleGAN 22,chance,0,1941,-0.3888888888888889,0.5,False
+alz,highest,stable order,drugs,7,6,12,12,0,12,12,3,7,6,10,ParticleGAN 22,Without CellGemma 22,0.33333333333333337,1941,0,1,False
+alz,highest,stable order,drugs,7,6,12,12,0,12,12,3,7,6,10,ParticleGAN 251,Mean,-0.25,1941,-0.59999999999999998,0,False
+alz,highest,stable order,drugs,7,6,12,12,0,12,12,3,7,6,10,ParticleGAN 251,Median,0,1941,-0.59999999999999998,1,False
+alz,highest,stable order,drugs,7,6,12,12,0,12,12,3,7,6,10,ParticleGAN 251,Direct ridge,-0.25,1941,-1,1,False
+alz,highest,stable order,drugs,7,6,12,12,0,12,12,3,7,6,10,ParticleGAN 251,Reference ridge,-0.41666666666666663,1941,-1,1,False
+alz,highest,stable order,drugs,7,6,12,12,0,12,12,3,7,6,10,ParticleGAN 251,Full ridge,-0.41666666666666663,1941,-1,1,False
+alz,highest,stable order,drugs,7,6,12,12,0,12,12,3,7,6,10,ParticleGAN 251,chance,-0.25,1941,-0.5,0.5,False
+alz,highest,stable order,drugs,7,6,12,12,0,12,12,3,7,6,10,ParticleGAN 251,Without CellGemma 251,0.083333333333333343,1941,0,0.25,False
+alz,highest,stable order,families,7,6,12,12,0,12,12,3,7,6,10,ParticleGAN 22,Mean,0.049999999999999989,1941,-0.45454545454545459,0.61111111111111116,False
+alz,highest,stable order,families,7,6,12,12,0,12,12,3,7,6,10,ParticleGAN 22,Median,0.25,1941,-0.27777777777777785,1,False
+alz,highest,stable order,families,7,6,12,12,0,12,12,3,7,6,10,ParticleGAN 22,Direct ridge,0,1941,-0.5,1,False
+alz,highest,stable order,families,7,6,12,12,0,12,12,3,7,6,10,ParticleGAN 22,Reference ridge,-0.15000000000000002,1941,-0.75,1,False
+alz,highest,stable order,families,7,6,12,12,0,12,12,3,7,6,10,ParticleGAN 22,Full ridge,-0.15000000000000002,1941,-0.75,1,False
+alz,highest,stable order,families,7,6,12,12,0,12,12,3,7,6,10,ParticleGAN 22,chance,0,1941,-0.40909090909090906,0.5,False
+alz,highest,stable order,families,7,6,12,12,0,12,12,3,7,6,10,ParticleGAN 22,Without CellGemma 22,0.40000000000000002,1941,0,1,False
+alz,highest,stable order,families,7,6,12,12,0,12,12,3,7,6,10,ParticleGAN 251,Mean,-0.25,1941,-0.63636363636363635,0,False
+alz,highest,stable order,families,7,6,12,12,0,12,12,3,7,6,10,ParticleGAN 251,Median,-0.049999999999999989,1941,-0.59999999999999998,1,False
+alz,highest,stable order,families,7,6,12,12,0,12,12,3,7,6,10,ParticleGAN 251,Direct ridge,-0.29999999999999999,1941,-1,1,False
+alz,highest,stable order,families,7,6,12,12,0,12,12,3,7,6,10,ParticleGAN 251,Reference ridge,-0.45000000000000001,1941,-1,1,False
+alz,highest,stable order,families,7,6,12,12,0,12,12,3,7,6,10,ParticleGAN 251,Full ridge,-0.45000000000000001,1941,-1,1,False
+alz,highest,stable order,families,7,6,12,12,0,12,12,3,7,6,10,ParticleGAN 251,chance,-0.29999999999999999,1941,-0.5,0.5,False
+alz,highest,stable order,families,7,6,12,12,0,12,12,3,7,6,10,ParticleGAN 251,Without CellGemma 251,0.050000000000000017,1941,0,0.16666666666666666,False
+alz,highest,single hit,drugs,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 22,Mean,,0,,,False
+alz,highest,single hit,drugs,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 22,Median,,0,,,False
+alz,highest,single hit,drugs,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 22,Direct ridge,,0,,,False
+alz,highest,single hit,drugs,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 22,Reference ridge,,0,,,False
+alz,highest,single hit,drugs,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 22,Full ridge,,0,,,False
+alz,highest,single hit,drugs,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 22,chance,,0,,,False
+alz,highest,single hit,drugs,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 22,Without CellGemma 22,,0,,,False
+alz,highest,single hit,drugs,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 251,Mean,,0,,,False
+alz,highest,single hit,drugs,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 251,Median,,0,,,False
+alz,highest,single hit,drugs,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 251,Direct ridge,,0,,,False
+alz,highest,single hit,drugs,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 251,Reference ridge,,0,,,False
+alz,highest,single hit,drugs,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 251,Full ridge,,0,,,False
+alz,highest,single hit,drugs,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 251,chance,,0,,,False
+alz,highest,single hit,drugs,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 251,Without CellGemma 251,,0,,,False
+alz,highest,single hit,families,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 22,Mean,,0,,,False
+alz,highest,single hit,families,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 22,Median,,0,,,False
+alz,highest,single hit,families,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 22,Direct ridge,,0,,,False
+alz,highest,single hit,families,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 22,Reference ridge,,0,,,False
+alz,highest,single hit,families,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 22,Full ridge,,0,,,False
+alz,highest,single hit,families,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 22,chance,,0,,,False
+alz,highest,single hit,families,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 22,Without CellGemma 22,,0,,,False
+alz,highest,single hit,families,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 251,Mean,,0,,,False
+alz,highest,single hit,families,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 251,Median,,0,,,False
+alz,highest,single hit,families,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 251,Direct ridge,,0,,,False
+alz,highest,single hit,families,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 251,Reference ridge,,0,,,False
+alz,highest,single hit,families,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 251,Full ridge,,0,,,False
+alz,highest,single hit,families,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 251,chance,,0,,,False
+alz,highest,single hit,families,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 251,Without CellGemma 251,,0,,,False
+alz,most lines,all,drugs,7,6,20,20,0,11,20,6,10,6,15,ParticleGAN 22,Mean,0.20000000000000001,2000,0,0.58333333333333337,False
+alz,most lines,all,drugs,7,6,20,20,0,11,20,6,10,6,15,ParticleGAN 22,Median,0.25,2000,-0.20000000000000001,0.72727272727272729,False
+alz,most lines,all,drugs,7,6,20,20,0,11,20,6,10,6,15,ParticleGAN 22,Direct ridge,0.049999999999999989,2000,-0.28607142857142859,0.61538461538461542,False
+alz,most lines,all,drugs,7,6,20,20,0,11,20,6,10,6,15,ParticleGAN 22,Reference ridge,0.049999999999999989,2000,-0.27305194805194799,0.5,False
+alz,most lines,all,drugs,7,6,20,20,0,11,20,6,10,6,15,ParticleGAN 22,Full ridge,0.049999999999999989,2000,-0.28607142857142859,0.61538461538461542,False
+alz,most lines,all,drugs,7,6,20,20,0,11,20,6,10,6,15,ParticleGAN 22,chance,0,2000,-0.5,0.38888888888888884,False
+alz,most lines,all,drugs,7,6,20,20,0,11,20,6,10,6,15,ParticleGAN 22,Without CellGemma 22,0.099999999999999978,2000,-0.63636363636363646,0.63636363636363646,False
+alz,most lines,all,drugs,7,6,20,20,0,11,20,6,10,6,15,ParticleGAN 251,Mean,0,2000,-0.19999999999999996,0.30769230769230771,False
+alz,most lines,all,drugs,7,6,20,20,0,11,20,6,10,6,15,ParticleGAN 251,Median,0.049999999999999989,2000,-0.30000000000000004,0.46153846153846156,False
+alz,most lines,all,drugs,7,6,20,20,0,11,20,6,10,6,15,ParticleGAN 251,Direct ridge,-0.15000000000000002,2000,-0.5,0.46153846153846156,False
+alz,most lines,all,drugs,7,6,20,20,0,11,20,6,10,6,15,ParticleGAN 251,Reference ridge,-0.15000000000000002,2000,-0.54545454545454541,0.27272727272727282,False
+alz,most lines,all,drugs,7,6,20,20,0,11,20,6,10,6,15,ParticleGAN 251,Full ridge,-0.15000000000000002,2000,-0.5,0.46153846153846156,False
+alz,most lines,all,drugs,7,6,20,20,0,11,20,6,10,6,15,ParticleGAN 251,chance,-0.20000000000000001,2000,-0.5,0.16666666666666663,False
+alz,most lines,all,drugs,7,6,20,20,0,11,20,6,10,6,15,ParticleGAN 251,Without CellGemma 251,0.049999999999999989,2000,-0.36363636363636359,0.41666666666666669,False
+alz,most lines,all,families,7,6,20,20,0,11,20,6,10,6,15,ParticleGAN 22,Mean,0.23333333333333334,2000,0,0.66666666666666663,False
+alz,most lines,all,families,7,6,20,20,0,11,20,6,10,6,15,ParticleGAN 22,Median,0.26666666666666666,2000,-0.26923076923076922,0.77272727272727271,False
+alz,most lines,all,families,7,6,20,20,0,11,20,6,10,6,15,ParticleGAN 22,Direct ridge,0.099999999999999978,2000,-0.30769230769230765,0.61538461538461542,False
+alz,most lines,all,families,7,6,20,20,0,11,20,6,10,6,15,ParticleGAN 22,Reference ridge,0.066666666666666652,2000,-0.30769230769230765,0.54545454545454541,False
+alz,most lines,all,families,7,6,20,20,0,11,20,6,10,6,15,ParticleGAN 22,Full ridge,0.099999999999999978,2000,-0.30769230769230765,0.61538461538461542,False
+alz,most lines,all,families,7,6,20,20,0,11,20,6,10,6,15,ParticleGAN 22,chance,0,2000,-0.5,0.40909090909090906,False
+alz,most lines,all,families,7,6,20,20,0,11,20,6,10,6,15,ParticleGAN 22,Without CellGemma 22,0.066666666666666652,2000,-0.63636363636363646,0.69230769230769229,False
+alz,most lines,all,families,7,6,20,20,0,11,20,6,10,6,15,ParticleGAN 251,Mean,0.033333333333333326,2000,-0.16666666666666663,0.33333333333333331,False
+alz,most lines,all,families,7,6,20,20,0,11,20,6,10,6,15,ParticleGAN 251,Median,0.066666666666666652,2000,-0.33333333333333331,0.5,False
+alz,most lines,all,families,7,6,20,20,0,11,20,6,10,6,15,ParticleGAN 251,Direct ridge,-0.10000000000000003,2000,-0.54545454545454541,0.46153846153846156,False
+alz,most lines,all,families,7,6,20,20,0,11,20,6,10,6,15,ParticleGAN 251,Reference ridge,-0.13333333333333336,2000,-0.57692307692307687,0.30769230769230771,False
+alz,most lines,all,families,7,6,20,20,0,11,20,6,10,6,15,ParticleGAN 251,Full ridge,-0.10000000000000003,2000,-0.54545454545454541,0.46153846153846156,False
+alz,most lines,all,families,7,6,20,20,0,11,20,6,10,6,15,ParticleGAN 251,chance,-0.20000000000000001,2000,-0.5,0.18181818181818177,False
+alz,most lines,all,families,7,6,20,20,0,11,20,6,10,6,15,ParticleGAN 251,Without CellGemma 251,0.033333333333333326,2000,-0.38461538461538464,0.54545454545454541,False
+alz,most lines,added,drugs,7,6,13,13,0,8,13,3,7,6,12,ParticleGAN 22,Mean,0.30769230769230765,1975,0,0.80000000000000004,False
+alz,most lines,added,drugs,7,6,13,13,0,8,13,3,7,6,12,ParticleGAN 22,Median,0.53846153846153844,1975,-0.20000000000000001,1,False
+alz,most lines,added,drugs,7,6,13,13,0,8,13,3,7,6,12,ParticleGAN 22,Direct ridge,0.23076923076923073,1975,0,0.80000000000000004,False
+alz,most lines,added,drugs,7,6,13,13,0,8,13,3,7,6,12,ParticleGAN 22,Reference ridge,0.15384615384615385,1975,0,0.66666666666666663,False
+alz,most lines,added,drugs,7,6,13,13,0,8,13,3,7,6,12,ParticleGAN 22,Full ridge,0.23076923076923073,1975,0,0.80000000000000004,False
+alz,most lines,added,drugs,7,6,13,13,0,8,13,3,7,6,12,ParticleGAN 22,chance,0.19230769230769229,1975,-0.29999999999999999,0.5,False
+alz,most lines,added,drugs,7,6,13,13,0,8,13,3,7,6,12,ParticleGAN 22,Without CellGemma 22,0.23076923076923073,1975,-0.54545454545454553,1,False
+alz,most lines,added,drugs,7,6,13,13,0,8,13,3,7,6,12,ParticleGAN 251,Mean,0.076923076923076927,1975,0,0.42857142857142855,False
+alz,most lines,added,drugs,7,6,13,13,0,8,13,3,7,6,12,ParticleGAN 251,Median,0.30769230769230771,1975,-0.40000000000000002,1,False
+alz,most lines,added,drugs,7,6,13,13,0,8,13,3,7,6,12,ParticleGAN 251,Direct ridge,0,1975,-0.39999999999999997,0.60000000000000009,False
+alz,most lines,added,drugs,7,6,13,13,0,8,13,3,7,6,12,ParticleGAN 251,Reference ridge,-0.076923076923076872,1975,-0.47058823529411764,0.33333333333333337,False
+alz,most lines,added,drugs,7,6,13,13,0,8,13,3,7,6,12,ParticleGAN 251,Full ridge,0,1975,-0.39999999999999997,0.60000000000000009,False
+alz,most lines,added,drugs,7,6,13,13,0,8,13,3,7,6,12,ParticleGAN 251,chance,-0.038461538461538436,1975,-0.5,0.5,False
+alz,most lines,added,drugs,7,6,13,13,0,8,13,3,7,6,12,ParticleGAN 251,Without CellGemma 251,0.15384615384615385,1975,-0.44444444444444448,0.66666666666666663,False
+alz,most lines,added,families,7,6,13,13,0,8,13,3,7,6,12,ParticleGAN 22,Mean,0.29166666666666669,1975,0,0.80000000000000004,False
+alz,most lines,added,families,7,6,13,13,0,8,13,3,7,6,12,ParticleGAN 22,Median,0.54166666666666674,1975,-0.20000000000000001,1,False
+alz,most lines,added,families,7,6,13,13,0,8,13,3,7,6,12,ParticleGAN 22,Direct ridge,0.25000000000000006,1975,0,0.80000000000000004,False
+alz,most lines,added,families,7,6,13,13,0,8,13,3,7,6,12,ParticleGAN 22,Reference ridge,0.16666666666666674,1975,0,0.66666666666666663,False
+alz,most lines,added,families,7,6,13,13,0,8,13,3,7,6,12,ParticleGAN 22,Full ridge,0.25000000000000006,1975,0,0.80000000000000004,False
+alz,most lines,added,families,7,6,13,13,0,8,13,3,7,6,12,ParticleGAN 22,chance,0.20833333333333337,1975,-0.29999999999999999,0.5,False
+alz,most lines,added,families,7,6,13,13,0,8,13,3,7,6,12,ParticleGAN 22,Without CellGemma 22,0.20833333333333337,1975,-0.54545454545454553,1,False
+alz,most lines,added,families,7,6,13,13,0,8,13,3,7,6,12,ParticleGAN 251,Mean,0.083333333333333315,1975,0,0.5,False
+alz,most lines,added,families,7,6,13,13,0,8,13,3,7,6,12,ParticleGAN 251,Median,0.33333333333333337,1975,-0.40000000000000002,1,False
+alz,most lines,added,families,7,6,13,13,0,8,13,3,7,6,12,ParticleGAN 251,Direct ridge,0.041666666666666685,1975,-0.38461538461538458,0.60000000000000009,False
+alz,most lines,added,families,7,6,13,13,0,8,13,3,7,6,12,ParticleGAN 251,Reference ridge,-0.04166666666666663,1975,-0.45454545454545459,0.36363636363636365,False
+alz,most lines,added,families,7,6,13,13,0,8,13,3,7,6,12,ParticleGAN 251,Full ridge,0.041666666666666685,1975,-0.38461538461538458,0.60000000000000009,False
+alz,most lines,added,families,7,6,13,13,0,8,13,3,7,6,12,ParticleGAN 251,chance,0,1975,-0.5,0.5,False
+alz,most lines,added,families,7,6,13,13,0,8,13,3,7,6,12,ParticleGAN 251,Without CellGemma 251,0.16666666666666669,1975,-0.44444444444444448,0.66666666666666663,False
+alz,most lines,earlier,drugs,6,5,7,7,0,3,7,3,3,5,7,ParticleGAN 22,Mean,0,1912,0,0,False
+alz,most lines,earlier,drugs,6,5,7,7,0,3,7,3,3,5,7,ParticleGAN 22,Median,-0.2857142857142857,1912,-1,0,False
+alz,most lines,earlier,drugs,6,5,7,7,0,3,7,3,3,5,7,ParticleGAN 22,Direct ridge,-0.2857142857142857,1912,-1,0,False
+alz,most lines,earlier,drugs,6,5,7,7,0,3,7,3,3,5,7,ParticleGAN 22,Reference ridge,-0.14285714285714285,1912,-1,0,False
+alz,most lines,earlier,drugs,6,5,7,7,0,3,7,3,3,5,7,ParticleGAN 22,Full ridge,-0.2857142857142857,1912,-1,0,False
+alz,most lines,earlier,drugs,6,5,7,7,0,3,7,3,3,5,7,ParticleGAN 22,chance,-0.35714285714285715,1912,-0.5,0.16666666666666663,False
+alz,most lines,earlier,drugs,6,5,7,7,0,3,7,3,3,5,7,ParticleGAN 22,Without CellGemma 22,-0.14285714285714285,1912,-1,0.66666666666666663,False
+alz,most lines,earlier,drugs,6,5,7,7,0,3,7,3,3,5,7,ParticleGAN 251,Mean,-0.14285714285714285,1912,-0.66666666666666663,0,False
+alz,most lines,earlier,drugs,6,5,7,7,0,3,7,3,3,5,7,ParticleGAN 251,Median,-0.42857142857142855,1912,-1,0,False
+alz,most lines,earlier,drugs,6,5,7,7,0,3,7,3,3,5,7,ParticleGAN 251,Direct ridge,-0.42857142857142855,1912,-1,0,False
+alz,most lines,earlier,drugs,6,5,7,7,0,3,7,3,3,5,7,ParticleGAN 251,Reference ridge,-0.2857142857142857,1912,-1,0,False
+alz,most lines,earlier,drugs,6,5,7,7,0,3,7,3,3,5,7,ParticleGAN 251,Full ridge,-0.42857142857142855,1912,-1,0,False
+alz,most lines,earlier,drugs,6,5,7,7,0,3,7,3,3,5,7,ParticleGAN 251,chance,-0.5,1912,-0.5,-0.5,False
+alz,most lines,earlier,drugs,6,5,7,7,0,3,7,3,3,5,7,ParticleGAN 251,Without CellGemma 251,-0.14285714285714285,1912,-1,0,False
+alz,most lines,earlier,families,6,5,7,7,0,3,7,3,3,5,7,ParticleGAN 22,Mean,0,1912,0,0,False
+alz,most lines,earlier,families,6,5,7,7,0,3,7,3,3,5,7,ParticleGAN 22,Median,-0.2857142857142857,1912,-1,0,False
+alz,most lines,earlier,families,6,5,7,7,0,3,7,3,3,5,7,ParticleGAN 22,Direct ridge,-0.2857142857142857,1912,-1,0,False
+alz,most lines,earlier,families,6,5,7,7,0,3,7,3,3,5,7,ParticleGAN 22,Reference ridge,-0.14285714285714285,1912,-1,0,False
+alz,most lines,earlier,families,6,5,7,7,0,3,7,3,3,5,7,ParticleGAN 22,Full ridge,-0.2857142857142857,1912,-1,0,False
+alz,most lines,earlier,families,6,5,7,7,0,3,7,3,3,5,7,ParticleGAN 22,chance,-0.35714285714285715,1912,-0.5,0.16666666666666663,False
+alz,most lines,earlier,families,6,5,7,7,0,3,7,3,3,5,7,ParticleGAN 22,Without CellGemma 22,-0.14285714285714285,1912,-1,0.66666666666666663,False
+alz,most lines,earlier,families,6,5,7,7,0,3,7,3,3,5,7,ParticleGAN 251,Mean,-0.14285714285714285,1912,-0.66666666666666663,0,False
+alz,most lines,earlier,families,6,5,7,7,0,3,7,3,3,5,7,ParticleGAN 251,Median,-0.42857142857142855,1912,-1,0,False
+alz,most lines,earlier,families,6,5,7,7,0,3,7,3,3,5,7,ParticleGAN 251,Direct ridge,-0.42857142857142855,1912,-1,0,False
+alz,most lines,earlier,families,6,5,7,7,0,3,7,3,3,5,7,ParticleGAN 251,Reference ridge,-0.2857142857142857,1912,-1,0,False
+alz,most lines,earlier,families,6,5,7,7,0,3,7,3,3,5,7,ParticleGAN 251,Full ridge,-0.42857142857142855,1912,-1,0,False
+alz,most lines,earlier,families,6,5,7,7,0,3,7,3,3,5,7,ParticleGAN 251,chance,-0.5,1912,-0.5,-0.5,False
+alz,most lines,earlier,families,6,5,7,7,0,3,7,3,3,5,7,ParticleGAN 251,Without CellGemma 251,-0.14285714285714285,1912,-1,0,False
+alz,most lines,both growth,drugs,4,4,6,6,0,3,6,6,3,4,6,ParticleGAN 22,Mean,0.5,1885,0,1,False
+alz,most lines,both growth,drugs,4,4,6,6,0,3,6,6,3,4,6,ParticleGAN 22,Median,0.33333333333333337,1885,-1,1,False
+alz,most lines,both growth,drugs,4,4,6,6,0,3,6,6,3,4,6,ParticleGAN 22,Direct ridge,0,1885,-1,1,False
+alz,most lines,both growth,drugs,4,4,6,6,0,3,6,6,3,4,6,ParticleGAN 22,Reference ridge,0.16666666666666669,1885,0,1,False
+alz,most lines,both growth,drugs,4,4,6,6,0,3,6,6,3,4,6,ParticleGAN 22,Full ridge,0,1885,-1,1,False
+alz,most lines,both growth,drugs,4,4,6,6,0,3,6,6,3,4,6,ParticleGAN 22,chance,0,1885,-0.5,0.5,False
+alz,most lines,both growth,drugs,4,4,6,6,0,3,6,6,3,4,6,ParticleGAN 22,Without CellGemma 22,0.33333333333333337,1885,-1,1,False
+alz,most lines,both growth,drugs,4,4,6,6,0,3,6,6,3,4,6,ParticleGAN 251,Mean,0.16666666666666666,1885,0,1,False
+alz,most lines,both growth,drugs,4,4,6,6,0,3,6,6,3,4,6,ParticleGAN 251,Median,0,1885,-1,1,False
+alz,most lines,both growth,drugs,4,4,6,6,0,3,6,6,3,4,6,ParticleGAN 251,Direct ridge,-0.33333333333333337,1885,-1,1,False
+alz,most lines,both growth,drugs,4,4,6,6,0,3,6,6,3,4,6,ParticleGAN 251,Reference ridge,-0.16666666666666666,1885,-1,1,False
+alz,most lines,both growth,drugs,4,4,6,6,0,3,6,6,3,4,6,ParticleGAN 251,Full ridge,-0.33333333333333337,1885,-1,1,False
+alz,most lines,both growth,drugs,4,4,6,6,0,3,6,6,3,4,6,ParticleGAN 251,chance,-0.33333333333333337,1885,-0.5,0.5,False
+alz,most lines,both growth,drugs,4,4,6,6,0,3,6,6,3,4,6,ParticleGAN 251,Without CellGemma 251,0,1885,-1,1,False
+alz,most lines,both growth,families,4,4,6,6,0,3,6,6,3,4,6,ParticleGAN 22,Mean,0.5,1885,0,1,False
+alz,most lines,both growth,families,4,4,6,6,0,3,6,6,3,4,6,ParticleGAN 22,Median,0.33333333333333337,1885,-1,1,False
+alz,most lines,both growth,families,4,4,6,6,0,3,6,6,3,4,6,ParticleGAN 22,Direct ridge,0,1885,-1,1,False
+alz,most lines,both growth,families,4,4,6,6,0,3,6,6,3,4,6,ParticleGAN 22,Reference ridge,0.16666666666666669,1885,0,1,False
+alz,most lines,both growth,families,4,4,6,6,0,3,6,6,3,4,6,ParticleGAN 22,Full ridge,0,1885,-1,1,False
+alz,most lines,both growth,families,4,4,6,6,0,3,6,6,3,4,6,ParticleGAN 22,chance,0,1885,-0.5,0.5,False
+alz,most lines,both growth,families,4,4,6,6,0,3,6,6,3,4,6,ParticleGAN 22,Without CellGemma 22,0.33333333333333337,1885,-1,1,False
+alz,most lines,both growth,families,4,4,6,6,0,3,6,6,3,4,6,ParticleGAN 251,Mean,0.16666666666666666,1885,0,1,False
+alz,most lines,both growth,families,4,4,6,6,0,3,6,6,3,4,6,ParticleGAN 251,Median,0,1885,-1,1,False
+alz,most lines,both growth,families,4,4,6,6,0,3,6,6,3,4,6,ParticleGAN 251,Direct ridge,-0.33333333333333337,1885,-1,1,False
+alz,most lines,both growth,families,4,4,6,6,0,3,6,6,3,4,6,ParticleGAN 251,Reference ridge,-0.16666666666666666,1885,-1,1,False
+alz,most lines,both growth,families,4,4,6,6,0,3,6,6,3,4,6,ParticleGAN 251,Full ridge,-0.33333333333333337,1885,-1,1,False
+alz,most lines,both growth,families,4,4,6,6,0,3,6,6,3,4,6,ParticleGAN 251,chance,-0.33333333333333337,1885,-0.5,0.5,False
+alz,most lines,both growth,families,4,4,6,6,0,3,6,6,3,4,6,ParticleGAN 251,Without CellGemma 251,0,1885,-1,1,False
+alz,most lines,same plates,drugs,7,6,10,10,0,6,10,3,10,6,7,ParticleGAN 22,Mean,0.29999999999999993,1977,0,1,False
+alz,most lines,same plates,drugs,7,6,10,10,0,6,10,3,10,6,7,ParticleGAN 22,Median,0.49999999999999994,1977,0,1,False
+alz,most lines,same plates,drugs,7,6,10,10,0,6,10,3,10,6,7,ParticleGAN 22,Direct ridge,0.099999999999999978,1977,-0.5,1,False
+alz,most lines,same plates,drugs,7,6,10,10,0,6,10,3,10,6,7,ParticleGAN 22,Reference ridge,0,1977,-0.54545454545454541,1,False
+alz,most lines,same plates,drugs,7,6,10,10,0,6,10,3,10,6,7,ParticleGAN 22,Full ridge,0.099999999999999978,1977,-0.5,1,False
+alz,most lines,same plates,drugs,7,6,10,10,0,6,10,3,10,6,7,ParticleGAN 22,chance,0.19999999999999996,1977,-0.25,0.5,False
+alz,most lines,same plates,drugs,7,6,10,10,0,6,10,3,10,6,7,ParticleGAN 22,Without CellGemma 22,0.39999999999999997,1977,0,1,False
+alz,most lines,same plates,drugs,7,6,10,10,0,6,10,3,10,6,7,ParticleGAN 251,Mean,-0.10000000000000003,1977,-0.5,0,False
+alz,most lines,same plates,drugs,7,6,10,10,0,6,10,3,10,6,7,ParticleGAN 251,Median,0.099999999999999978,1977,0,0.44444444444444442,False
+alz,most lines,same plates,drugs,7,6,10,10,0,6,10,3,10,6,7,ParticleGAN 251,Direct ridge,-0.29999999999999999,1977,-1,0.80000000000000004,False
+alz,most lines,same plates,drugs,7,6,10,10,0,6,10,3,10,6,7,ParticleGAN 251,Reference ridge,-0.39999999999999997,1977,-1,0,False
+alz,most lines,same plates,drugs,7,6,10,10,0,6,10,3,10,6,7,ParticleGAN 251,Full ridge,-0.29999999999999999,1977,-1,0.80000000000000004,False
+alz,most lines,same plates,drugs,7,6,10,10,0,6,10,3,10,6,7,ParticleGAN 251,chance,-0.20000000000000001,1977,-0.5,0.30000000000000004,False
+alz,most lines,same plates,drugs,7,6,10,10,0,6,10,3,10,6,7,ParticleGAN 251,Without CellGemma 251,0.099999999999999978,1977,0,0.44444444444444442,False
+alz,most lines,same plates,families,7,6,10,10,0,6,10,3,10,6,7,ParticleGAN 22,Mean,0.35714285714285715,1977,0,1,False
+alz,most lines,same plates,families,7,6,10,10,0,6,10,3,10,6,7,ParticleGAN 22,Median,0.5,1977,0,1,False
+alz,most lines,same plates,families,7,6,10,10,0,6,10,3,10,6,7,ParticleGAN 22,Direct ridge,0.1428571428571429,1977,-0.54545454545454541,1,False
+alz,most lines,same plates,families,7,6,10,10,0,6,10,3,10,6,7,ParticleGAN 22,Reference ridge,0,1977,-0.54545454545454541,1,False
+alz,most lines,same plates,families,7,6,10,10,0,6,10,3,10,6,7,ParticleGAN 22,Full ridge,0.1428571428571429,1977,-0.54545454545454541,1,False
+alz,most lines,same plates,families,7,6,10,10,0,6,10,3,10,6,7,ParticleGAN 22,chance,0.2142857142857143,1977,-0.25,0.5,False
+alz,most lines,same plates,families,7,6,10,10,0,6,10,3,10,6,7,ParticleGAN 22,Without CellGemma 22,0.4285714285714286,1977,0,1,False
+alz,most lines,same plates,families,7,6,10,10,0,6,10,3,10,6,7,ParticleGAN 251,Mean,-0.071428571428571452,1977,-0.5,0,False
+alz,most lines,same plates,families,7,6,10,10,0,6,10,3,10,6,7,ParticleGAN 251,Median,0.071428571428571425,1977,0,0.40000000000000002,False
+alz,most lines,same plates,families,7,6,10,10,0,6,10,3,10,6,7,ParticleGAN 251,Direct ridge,-0.2857142857142857,1977,-1,0.80000000000000004,False
+alz,most lines,same plates,families,7,6,10,10,0,6,10,3,10,6,7,ParticleGAN 251,Reference ridge,-0.4285714285714286,1977,-1,0,False
+alz,most lines,same plates,families,7,6,10,10,0,6,10,3,10,6,7,ParticleGAN 251,Full ridge,-0.2857142857142857,1977,-1,0.80000000000000004,False
+alz,most lines,same plates,families,7,6,10,10,0,6,10,3,10,6,7,ParticleGAN 251,chance,-0.2142857142857143,1977,-0.5,0.30000000000000004,False
+alz,most lines,same plates,families,7,6,10,10,0,6,10,3,10,6,7,ParticleGAN 251,Without CellGemma 251,0.071428571428571425,1977,0,0.40000000000000002,False
+alz,most lines,stable order,drugs,7,6,11,11,0,11,11,3,6,6,10,ParticleGAN 22,Mean,0.18181818181818182,1958,0,0.72727272727272729,False
+alz,most lines,stable order,drugs,7,6,11,11,0,11,11,3,6,6,10,ParticleGAN 22,Median,0.27272727272727271,1958,-0.66666666666666663,1,False
+alz,most lines,stable order,drugs,7,6,11,11,0,11,11,3,6,6,10,ParticleGAN 22,Direct ridge,-0.090909090909090939,1958,-0.66666666666666663,0.66666666666666674,False
+alz,most lines,stable order,drugs,7,6,11,11,0,11,11,3,6,6,10,ParticleGAN 22,Reference ridge,-0.090909090909090939,1958,-0.66666666666666663,0,False
+alz,most lines,stable order,drugs,7,6,11,11,0,11,11,3,6,6,10,ParticleGAN 22,Full ridge,-0.090909090909090939,1958,-0.66666666666666663,0.66666666666666674,False
+alz,most lines,stable order,drugs,7,6,11,11,0,11,11,3,6,6,10,ParticleGAN 22,chance,0.13636363636363635,1958,-0.5,0.5,False
+alz,most lines,stable order,drugs,7,6,11,11,0,11,11,3,6,6,10,ParticleGAN 22,Without CellGemma 22,0.27272727272727271,1958,-0.66666666666666663,1,False
+alz,most lines,stable order,drugs,7,6,11,11,0,11,11,3,6,6,10,ParticleGAN 251,Mean,-0.090909090909090884,1958,-0.39999999999999997,0,False
+alz,most lines,stable order,drugs,7,6,11,11,0,11,11,3,6,6,10,ParticleGAN 251,Median,0,1958,-0.67291666666666639,0.66666666666666674,False
+alz,most lines,stable order,drugs,7,6,11,11,0,11,11,3,6,6,10,ParticleGAN 251,Direct ridge,-0.36363636363636365,1958,-1,0.66666666666666674,False
+alz,most lines,stable order,drugs,7,6,11,11,0,11,11,3,6,6,10,ParticleGAN 251,Reference ridge,-0.36363636363636365,1958,-1,0,False
+alz,most lines,stable order,drugs,7,6,11,11,0,11,11,3,6,6,10,ParticleGAN 251,Full ridge,-0.36363636363636365,1958,-1,0.66666666666666674,False
+alz,most lines,stable order,drugs,7,6,11,11,0,11,11,3,6,6,10,ParticleGAN 251,chance,-0.13636363636363635,1958,-0.5,0.5,False
+alz,most lines,stable order,drugs,7,6,11,11,0,11,11,3,6,6,10,ParticleGAN 251,Without CellGemma 251,0.18181818181818182,1958,0,0.66666666666666674,False
+alz,most lines,stable order,families,7,6,11,11,0,11,11,3,6,6,10,ParticleGAN 22,Mean,0.20000000000000001,1958,0,0.75,False
+alz,most lines,stable order,families,7,6,11,11,0,11,11,3,6,6,10,ParticleGAN 22,Median,0.30000000000000004,1958,-0.66666666666666663,1,False
+alz,most lines,stable order,families,7,6,11,11,0,11,11,3,6,6,10,ParticleGAN 22,Direct ridge,-0.049999999999999933,1958,-0.66666666666666663,0.66666666666666674,False
+alz,most lines,stable order,families,7,6,11,11,0,11,11,3,6,6,10,ParticleGAN 22,Reference ridge,-0.099999999999999978,1958,-0.66666666666666663,0,False
+alz,most lines,stable order,families,7,6,11,11,0,11,11,3,6,6,10,ParticleGAN 22,Full ridge,-0.049999999999999933,1958,-0.66666666666666663,0.66666666666666674,False
+alz,most lines,stable order,families,7,6,11,11,0,11,11,3,6,6,10,ParticleGAN 22,chance,0.15000000000000002,1958,-0.5,0.5,False
+alz,most lines,stable order,families,7,6,11,11,0,11,11,3,6,6,10,ParticleGAN 22,Without CellGemma 22,0.30000000000000004,1958,-0.66666666666666663,1,False
+alz,most lines,stable order,families,7,6,11,11,0,11,11,3,6,6,10,ParticleGAN 251,Mean,-0.10000000000000003,1958,-0.5,0,False
+alz,most lines,stable order,families,7,6,11,11,0,11,11,3,6,6,10,ParticleGAN 251,Median,0,1958,-0.75,0.66666666666666674,False
+alz,most lines,stable order,families,7,6,11,11,0,11,11,3,6,6,10,ParticleGAN 251,Direct ridge,-0.34999999999999998,1958,-1,0.66666666666666674,False
+alz,most lines,stable order,families,7,6,11,11,0,11,11,3,6,6,10,ParticleGAN 251,Reference ridge,-0.40000000000000002,1958,-1,0,False
+alz,most lines,stable order,families,7,6,11,11,0,11,11,3,6,6,10,ParticleGAN 251,Full ridge,-0.34999999999999998,1958,-1,0.66666666666666674,False
+alz,most lines,stable order,families,7,6,11,11,0,11,11,3,6,6,10,ParticleGAN 251,chance,-0.15000000000000002,1958,-0.5,0.5,False
+alz,most lines,stable order,families,7,6,11,11,0,11,11,3,6,6,10,ParticleGAN 251,Without CellGemma 251,0.19999999999999998,1958,0,0.66666666666666674,False
+alz,most lines,single hit,drugs,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 22,Mean,,0,,,False
+alz,most lines,single hit,drugs,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 22,Median,,0,,,False
+alz,most lines,single hit,drugs,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 22,Direct ridge,,0,,,False
+alz,most lines,single hit,drugs,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 22,Reference ridge,,0,,,False
+alz,most lines,single hit,drugs,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 22,Full ridge,,0,,,False
+alz,most lines,single hit,drugs,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 22,chance,,0,,,False
+alz,most lines,single hit,drugs,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 22,Without CellGemma 22,,0,,,False
+alz,most lines,single hit,drugs,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 251,Mean,,0,,,False
+alz,most lines,single hit,drugs,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 251,Median,,0,,,False
+alz,most lines,single hit,drugs,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 251,Direct ridge,,0,,,False
+alz,most lines,single hit,drugs,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 251,Reference ridge,,0,,,False
+alz,most lines,single hit,drugs,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 251,Full ridge,,0,,,False
+alz,most lines,single hit,drugs,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 251,chance,,0,,,False
+alz,most lines,single hit,drugs,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 251,Without CellGemma 251,,0,,,False
+alz,most lines,single hit,families,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 22,Mean,,0,,,False
+alz,most lines,single hit,families,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 22,Median,,0,,,False
+alz,most lines,single hit,families,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 22,Direct ridge,,0,,,False
+alz,most lines,single hit,families,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 22,Reference ridge,,0,,,False
+alz,most lines,single hit,families,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 22,Full ridge,,0,,,False
+alz,most lines,single hit,families,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 22,chance,,0,,,False
+alz,most lines,single hit,families,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 22,Without CellGemma 22,,0,,,False
+alz,most lines,single hit,families,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 251,Mean,,0,,,False
+alz,most lines,single hit,families,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 251,Median,,0,,,False
+alz,most lines,single hit,families,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 251,Direct ridge,,0,,,False
+alz,most lines,single hit,families,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 251,Reference ridge,,0,,,False
+alz,most lines,single hit,families,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 251,Full ridge,,0,,,False
+alz,most lines,single hit,families,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 251,chance,,0,,,False
+alz,most lines,single hit,families,0,0,0,0,0,0,0,0,0,0,0,ParticleGAN 251,Without CellGemma 251,,0,,,False

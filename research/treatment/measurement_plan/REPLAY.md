@@ -28,6 +28,8 @@ do
   python -B extend_check.py "$d" --check
   python -B family_fit.py "$d" --replay --check
   python -B family_check.py "$d" --check
+  python -B head_rank.py "$d" --check
+  python -B head_check.py "$d" --check
 done
 python -B family_panels.py --check
 python -B reuse.py all --check
@@ -36,7 +38,7 @@ python -B exposure.py --check
 python -B margins.py --check
 python -B same_amounts.py --check
 python -B display.py --check
-python -B -m unittest test_plan test_responses test_coverage test_single test_gemma test_support test_extend test_family_panels test_family
+python -B -m unittest test_plan test_responses test_coverage test_single test_gemma test_support test_extend test_family_panels test_family test_head
 ```
 
 For the full plate replay, follow [individual wells](../individual_wells/REPLAY.md) to build the separate target-line cache. Export LINCS as there. Add `--cache "$CACHE"` to the order and per-disease reuse commands to recompute the remaining plate vectors directly from instances.npz. The individual sample order and the 978-gene matrix are checked against the earlier data. The source audit uses the plate and well summaries and verifies hashes in first_options.csv through SHA256SUMS. To rebuild the source cell inputs and ParticleGAN proposals, use [paired levels](../paired_levels/REPLAY.md) and its own separate cache in each checkout.
@@ -185,3 +187,24 @@ python -B -m unittest test_family_panels test_family
 ```
 
 The first fit command recomputes summaries on the other lines. The second fit command uses stored proposals. The third refits both ParticleGAN searches in every fold, including the same numerical retries. For one fold only add `--fold 0` through `--fold 4`. The forward command verifies saved states and reruns a sample with the cached model. Use an empty vector cache for every forward pass. The last command in the loop requires a verified prediction lock. It reloads the outcomes, re-estimates cutoffs using only training families, and replays all 2,000 family draws.
+
+## Compare drugs at shared amounts
+
+For the [head-to-head analysis](HEAD_TO_HEAD.md) use the 24-hour metadata in CACHE_EXTRA and the saved matched predictors in extension. Use a new matrix cache for the 20,699 source profiles. The commands that use --workers fetch archive rows. The offline check at the top of this document uses saved states and line summaries.
+
+```bash
+mkdir -p "$CACHE_PAIRS"
+python -B head_inputs.py "$CACHE_EXTRA" "$LINCS" "$LEGACY" --check
+python -B head_inputs.py "$CACHE_PAIRS" "$LINCS" "$LEGACY" --workers 6
+for d in copd osteo alz
+do
+  python -B head_rank.py "$d" --cache "$CACHE_PAIRS" --check
+  python -B head_forward.py "$d" --device cuda:0
+  python -B head_rank.py "$d" --check
+  python -B head_check.py "$d" --check
+done
+python -B -m unittest test_head
+python -B display.py --check
+```
+
+The first rank command rebuilds the input lines. The forward command checks all new states and recomputes a sample. Use an empty vector cache for full inference. The second rank command recomputes the existing held predictions, predictions at the new shared levels, and each signed difference before checking the lock. This step uses the two already fitted ParticleGAN weight vectors per study. It does not run an additional search. The last command in the loop checks the locks again before joining the held target and growth readings. It reruns the 2,000 paired family draws.

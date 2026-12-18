@@ -954,6 +954,166 @@ def training_panel(g, tests):
     )
 
 
+def head_records(data):
+    # Tabular data remain available as plain CSV. Use compact indices for
+    # the in-page comparison, retaining exact printed concentration strings.
+    examples = {
+        "copd": ["CHEMBL1542", "CHEMBL31"],
+        "osteo": ["CHEMBL521686", "CHEMBL98"],
+        "alz": ["CHEMBL521686", "CHEMBL98"],
+    }
+    models = {
+        "ParticleGAN 22": "ParticleGAN · run 1",
+        "ParticleGAN 251": "ParticleGAN · run 2",
+        "CellGemma only": "CellGemma alone",
+        "Full ridge": "Regression with all inputs",
+        "Median": "Middle reading",
+    }
+    values = {}
+    for d in DISEASES:
+        pairs = data["pairs"]
+        t = pairs[pairs.disease.eq(d) & pairs.rule.eq("highest")]
+        ids = set(t.a) | set(t.b)
+        m = data["observed"]
+        u = m[m.disease.eq(d) & m.previous & m.key.isin(ids)]
+        names = {
+            r.key: [pretty(r.name), fmt(r.low), fmt(r.high)] for r in u.itertuples()
+        }
+        lines = sorted(set(t.lines))
+        cells = {g: i for i, g in enumerate(lines)}
+        p = data["predictions"]
+        v = p[p.disease.eq(d) & p.rule.eq("highest")]
+        cols = ["a", "b", "low", "high", "lines", "n", "earlier"]
+        if (
+            u.cutoff.nunique() != 1
+            or set(names) != ids
+            or len(u) != len(names)
+            or not v[cols].equals(t[cols])
+            or t.duplicated(["a", "b"]).any()
+        ):
+            raise ValueError("Mismatched pair records")
+        result = {}
+        for row, pred in zip(t.to_dict("records"), v.to_dict("records"), strict=True):
+
+            def growth(k, row=row):
+                return 2 if row["warning_" + k] else int(row["under_peak_" + k])
+
+            def sign(x):
+                return 1 if x > 0 else -1 if x < 0 else 0
+
+            orders = [sign(pred[k]) for k in models]
+            if any(
+                0.5 + 0.5 * int(row["minimum_order"]) * order != row[k]
+                for k, order in zip(models, orders, strict=True)
+                if row["minimum_order"]
+            ):
+                raise ValueError("Discordant predictions")
+            if any(float(fmt(row[s])) != row[s] for s in ("low", "high")):
+                raise ValueError("Display amount would be rounded")
+            result[row["a"] + "|" + row["b"]] = [
+                fmt(row["low"]),
+                fmt(row["high"]),
+                cells[row["lines"]],
+                int(row["earlier"]),
+                int(row["minimum_order"]),
+                f"{row['minimum_a']:.5g}",
+                f"{row['minimum_b']:.5g}",
+                int(row["pass_direct_a"]),
+                int(row["pass_direct_b"]),
+                int(row["stable"]),
+                growth("a"),
+                growth("b"),
+                int(row["shared"]),
+                *orders,
+            ]
+        if "|".join(sorted(examples[d])) not in result or len(result) != len(t):
+            raise ValueError("Missing default comparison")
+        values[d] = {
+            "names": names,
+            "lines": lines,
+            "example": examples[d],
+            "pairs": result,
+            "methods": list(models.values()),
+            "cutoff": fmt(u.cutoff.iloc[0]),
+        }
+    return json.dumps(
+        values, ensure_ascii=False, allow_nan=False, separators=(",", ":")
+    ).replace("<", "\\u003c")
+
+
+def head_panel():
+    data = {
+        k: pd.concat(
+            [
+                load(HERE / "head_to_head" / d / f"{k}.csv").assign(disease=d)
+                for d in DISEASES
+            ],
+            ignore_index=True,
+        )
+        for k in (
+            "scores",
+            "gains",
+            "predictions",
+            "observed",
+            "pairs",
+            "decision",
+            "design",
+        )
+    }
+    z = data["decision"]
+    a = z[z.primary].set_index("disease").loc[DISEASES]
+    p = data["pairs"]
+    t = p[p.rule.eq("highest")]
+    new = t[~t.earlier]
+    if (
+        a.pairs.tolist() != [2503, 2633, 20]
+        or a.drugs.tolist() != [111, 121, 7]
+        or a.families.tolist() != [101, 112, 6]
+        or len(new) != 3886
+        or t.earlier.sum() != 1270
+        or len(data["observed"]) != 2520
+    ):
+        raise ValueError("Check matching")
+    obs = data["observed"]
+    hit = obs[obs.pass_direct]
+    if (
+        len(hit) != 3
+        or set(hit.name) != {"pralatrexate"}
+        or set(hit.disease) != {"osteo"}
+        or not hit.warning.all()
+        or not obs.pass_direct.equals(obs.pass_generated)
+        or obs.key.nunique() != 160
+        or len(set(t.a) | set(t.b)) != 159
+        or int(t.stable.sum()) != 3061
+        or int(t.sole_hit.sum()) != 27
+        or t.both_clear.sum() != 319
+        or t.shared.sum() != 692
+        or z.ordering.any()
+        or z.credit_cellgemma.any()
+    ):
+        raise ValueError("Check head-to-head conclusion")
+    scores = data["scores"]
+    part = scores[
+        scores.rule.eq("highest") & scores.group.eq("all") & scores.weight.eq("drugs")
+    ]
+    methods = ["ParticleGAN 22", "ParticleGAN 251", "CellGemma only", "Full ridge"]
+    if part.pivot(index="disease", columns="method", values="correct").loc[
+        DISEASES, methods
+    ].values.tolist() != [
+        [1237, 1318, 1405, 1333],
+        [1423, 1416, 1418, 1472],
+        [11, 7, 12, 12],
+    ]:
+        raise ValueError("Verify percentages")
+    chart = bars(
+        [
+            ("One choice per medicine", int(t.earlier.sum()), ""),
+            ("A match for each pair", len(t), "last"),
+        ]
+    )
+    return chart, head_records(data), {"head-" + k: v for k, v in data.items()}
+
+
 def family_scores():
     files = {
         k: pd.concat(
@@ -1342,6 +1502,7 @@ def display(check):
     g, support_files = support_panel(g)
     g, train_graph, train_files = training_panel(g, tests)
     g, family_files = family_panel(g)
+    graph, comparisons, head_files = head_panel()
     records = [status(r) for r in g.itertuples()]
     records.sort(
         key=lambda v: (
@@ -1497,6 +1658,8 @@ def display(check):
     )
     for key, part in {
         "BUDGET": table,
+        "PAIRGRAPH": graph,
+        "PAIRRECORDS": comparisons,
         "TRAINING": train_graph,
         "FAMILY": bars(
             [
@@ -1555,7 +1718,9 @@ def display(check):
         "JSON": json.dumps(
             records, ensure_ascii=False, allow_nan=False, separators=(",", ":")
         ).replace("<", "\\u003c"),
-        "SCRIPT": (HERE / "search.js").read_text(),
+        "SCRIPT": (HERE / "search.js").read_text()
+        + "\n"
+        + (HERE / "compare.js").read_text(),
     }.items():
         if page.count("@@" + key + "@@") != 1:
             raise ValueError(key)
@@ -1602,6 +1767,7 @@ def display(check):
         **support_files,
         **train_files,
         **family_files,
+        **head_files,
         **family_scores(),
         **matched_panel(),
         "comparisons": g,
