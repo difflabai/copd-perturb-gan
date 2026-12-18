@@ -954,6 +954,121 @@ def training_panel(g, tests):
     )
 
 
+def family_panel(g):
+    def rows(stem):
+        return pd.concat(
+            [
+                load(HERE / "families" / d / f"{stem}.csv").assign(disease=d)
+                for d in DISEASES
+            ],
+            ignore_index=True,
+        )
+
+    q = rows("questions")
+    members = rows("members")
+    exact = q[q.group.eq("exact")]
+    primary = exact[exact.direct_open]
+    near = q[q.group.eq("nearby")]
+    one = primary[primary.under_peak & ~primary.warning]
+    checks = [
+        ("previous_both", 18),
+        ("previous_fixed", 12),
+        ("three_lines", 77),
+        ("three_shared", 29),
+        ("fixed_three", 21),
+    ]
+    if (
+        len(q) != 162
+        or q.direct_open.sum() != 114
+        or len(q[q.n.lt(3)]) != 23
+        or any(q[k].ge(30).sum() != v for k, v in checks)
+        or exact.groupby("disease").size().to_dict() != {"copd": 15, "osteo": 6}
+        or len(primary) != 13
+        or not primary.disease.eq("copd").all()
+        or one.name.tolist() != ["papaverine"]
+        or one[["previous_fixed", "fixed_three"]].values.tolist() != [[2, 98]]
+        or q[q.name.eq("rabeprazole")][
+            ["both", "three_lines", "three_shared", "fixed_three"]
+        ].values.tolist()
+        != [[35, 24, 9, 6]]
+        or not q.fixed_three.ge(30).equals(q.group.eq("exact"))
+        or not q.nearby_families.ge(30).equals(q.group.eq("nearby"))
+        or len(near) != 14
+        or not near.disease.eq("alz").all()
+        or not near.direct_open.all()
+        or not near.low.eq(0.37037).all()
+        or not near.high.eq(1.11111).all()
+        or not near.tested_low.eq(0.37).all()
+        or not near.tested_high.eq(1.11).all()
+        or members.duplicated(["disease", "panel", "family"]).any()
+        or members.panel.nunique() != 21
+        or len(members) != 1323
+        or not q.loc[q.panel.notna(), "panel"]
+        .map(members.groupby("panel").size())
+        .eq(q.families.dropna())
+        .all()
+    ):
+        raise ValueError("Recheck matches on two amounts in the same three cells")
+    keys = [
+        "disease",
+        "key",
+        "name",
+        "family",
+        "training_low",
+        "training_high",
+        "matched_families",
+    ]
+    cols = [
+        "n",
+        "direct_open",
+        "previous_both",
+        "previous_fixed",
+        "both",
+        "three_lines",
+        "three_shared",
+        "fixed_three",
+        "nearby_families",
+        "tested_low",
+        "tested_high",
+        "cells",
+    ]
+    info = q.rename(columns={"low": "training_low", "high": "training_high"})[
+        keys + cols
+    ]
+    g = g.merge(
+        info.rename(columns={k: "panel_" + k for k in cols}),
+        on=keys,
+        how="left",
+        validate="1:1",
+    )
+    if not g.panel_fixed_three.notna().equals(g.available_input.eq("two levels")):
+        raise ValueError("Incomplete query join")
+    return g, {"family-matches": q, "family-members": members}
+
+
+def panel_note(r, tags):
+    if r.panel_three_lines >= 30:
+        tags.append("samedoses")
+    if r.panel_three_shared >= 30:
+        tags.append("sharedlines")
+    if r.panel_fixed_three >= 30:
+        tags.append("samecells")
+        if r.panel_direct_open:
+            tags.append("openmatch")
+    if r.panel_nearby_families >= 30:
+        tags.append("nearbycells")
+    if r.panel_n < 3:
+        return " This drug has fewer than three other cell lines with both amounts."
+    n = int(r.panel_fixed_three)
+    word = "family" if n == 1 else "families"
+    text = f" In the wider archive, {n} other drug {word} had both exact amounts in the same three cell lines."
+    if r.panel_nearby_families >= 30:
+        text += f" At nearby amounts ({fmt(r.panel_tested_low)} and {fmt(r.panel_tested_high)} µM), {int(r.panel_nearby_families)} families match."
+    if r.panel_fixed_three >= 30 or r.panel_nearby_families >= 30:
+        text += " The three lines were " + r.panel_cells.replace("|", ", ") + "."
+    return text
+
+
 def input_note(r, tags):
     if r.available_input == "identity or exposure":
         return ""
@@ -971,6 +1086,7 @@ def input_note(r, tags):
         note += f" After adding data, the models trained on {int(r.families_low)} drug {'family' if r.families_low == 1 else 'families'} at the lower amount and {int(r.families_high)} at the higher amount."
         if not r.matched_within:
             note += " At least one amount is still outside the training range."
+        note += panel_note(r, tags)
     elif r.available_input == "one level":
         tags.append("oneref")
         note = f"Other cells give us a prediction at {fmt(r.at_one_uM)} µM using {plural(r.references_at_one, 'cell line')}."
@@ -1166,6 +1282,7 @@ def display(check):
         raise ValueError("New comparisons overlap original")
     g, support_files = support_panel(g)
     g, train_graph, train_files = training_panel(g, tests)
+    g, family_files = family_panel(g)
     records = [status(r) for r in g.itertuples()]
     records.sort(
         key=lambda v: (
@@ -1203,6 +1320,11 @@ def display(check):
         inrange=139,
         several=56,
         stillbelow=182,
+        samedoses=77,
+        sharedlines=29,
+        samecells=21,
+        openmatch=13,
+        nearbycells=14,
         oneref=96,
         newone=59,
         once=20,
@@ -1317,6 +1439,25 @@ def display(check):
     for key, part in {
         "BUDGET": table,
         "TRAINING": train_graph,
+        "FAMILY": bars(
+            [
+                (
+                    '<a href="#find?show=samedoses">Both amounts, any three lines</a>',
+                    tags["samedoses"],
+                    "",
+                ),
+                (
+                    '<a href="#find?show=sharedlines">Three lines in common with the drug</a>',
+                    tags["sharedlines"],
+                    "",
+                ),
+                (
+                    '<a href="#find?show=samecells">Same three lines for every drug</a>',
+                    tags["samecells"],
+                    "last",
+                ),
+            ]
+        ),
         "GAINCOUNTS": gaincounts,
         "GAIN": gain,
         "HIDDEN": retention,
@@ -1401,6 +1542,7 @@ def display(check):
         **first_files,
         **support_files,
         **train_files,
+        **family_files,
         **matched_panel(),
         "comparisons": g,
         "shared-tests": tests[tests.tests_both],

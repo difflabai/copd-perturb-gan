@@ -6,6 +6,8 @@
 
 **We found training examples at 578 of 600 amounts, up from 393.** CellGemma moved the only repeated signal from 20th to 5th. Both ParticleGAN runs already ranked it 2nd and the middle reading from other cells put it 1st. No new signal emerged. [What extra data changed](EXTEND.md) · [90 checks at one amount](GEMMA.md)
 
+**For 13 open COPD tests, up from seven, we found other drugs measured under the same conditions.** We can use those experiments to check the models. [See which tests match](FAMILIES.md)
+
 **We’d set aside 75 tests with repeat misses.** That would save 130 readings. In the Alzheimer’s study, a single miss sometimes hid two positives in other samples. [What we learned by hiding repeats](SINGLE.md) · [How the 710 gaps break down](https://difflabai.github.io/copd-perturb-gan/comparisons/#missing)
 
 ## Which missing tests matter most?

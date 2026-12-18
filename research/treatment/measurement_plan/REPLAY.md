@@ -27,13 +27,14 @@ do
   python -B extend_rank.py "$d" --check --replay
   python -B extend_check.py "$d" --check
 done
+python -B family_panels.py --check
 python -B reuse.py all --check
 python -B combine.py --check
 python -B exposure.py --check
 python -B margins.py --check
 python -B same_amounts.py --check
 python -B display.py --check
-python -B -m unittest test_plan test_responses test_coverage test_single test_gemma test_support test_extend
+python -B -m unittest test_plan test_responses test_coverage test_single test_gemma test_support test_extend test_family_panels
 ```
 
 For the full plate replay, follow [individual wells](../individual_wells/REPLAY.md) to build the separate target-line cache. Export LINCS as there. Add `--cache "$CACHE"` to the order and per-disease reuse commands to recompute the remaining plate vectors directly from instances.npz. The individual sample order and the 978-gene matrix are checked against the earlier data. The source audit uses the plate and well summaries and verifies hashes in first_options.csv through SHA256SUMS. To rebuild the source cell inputs and ParticleGAN proposals, use [paired levels](../paired_levels/REPLAY.md) and its own separate cache in each checkout.
@@ -149,3 +150,16 @@ python -B display.py --check
 ```
 
 The command with `--replay` uses the saved generator proposals. Omitting it retrains the 12 ParticleGAN searches and checks the logs, including the [failed orders](RETRY.md). The GPU command checks all saved states and recomputes a sample. Use an empty vectors cache for a full inference run. Keep the original predictions and manifests in a separate checkout if creating a new study. The rank files are locked before scoring. Use the raw CSV amounts without rounding.
+
+## Compare other families
+
+The [matching table](FAMILIES.md) uses the same 24-hour metadata and exact family assignments as the extension above. Use its CACHE_EXTEND directory with the pinned development sample index. These commands use no gene outcomes for choosing panels.
+
+```bash
+python -B family_inputs.py "$CACHE_EXTEND" "$LINCS" "$LEGACY" --check
+python -B family_panels.py --check
+python -B -m unittest test_family_panels
+python -B display.py --check
+```
+
+The [questions](../../../docs/comparisons/family-matches.csv) retain the exact pair under low and high. For eligible questions, tested_low and tested_high specify the amounts used by the other compounds. The column fixed_three counts families for the exact pair. Nearby_families applies only to questions that lacked 30 exact matches. An empty panel means no check was selected. For the [members](../../../docs/comparisons/family-members.csv), low and high are the actual amounts of those compounds.

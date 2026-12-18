@@ -114,7 +114,7 @@ footer p{max-width:76ch}
 <figcaption>The last 14 rely on one or two other cell lines. Our <a href="#fewer">check with hidden data</a> shows why those rankings need extra caution.</figcaption>
 </figure>
 </section>
-<nav class="links" aria-label="On this page"><a href="#added">New results</a><a href="#fewer">Less data</a><a href="#gemma">CellGemma</a><a href="#training">More training data</a><a href="#models">Is ParticleGAN helping?</a><a href="#why">19 shared tests</a><a href="#missing">710 gaps</a><a href="#support">Other cells</a><a href="#reuse">What can we skip?</a><a href="#find?show=all">Find a medicine</a><a href="#sources">Sources</a></nav>
+<nav class="links" aria-label="On this page"><a href="#added">New results</a><a href="#fewer">Less data</a><a href="#gemma">CellGemma</a><a href="#training">More training data</a><a href="#families">Same lab conditions</a><a href="#models">Is ParticleGAN helping?</a><a href="#why">19 shared tests</a><a href="#missing">710 gaps</a><a href="#support">Other cells</a><a href="#reuse">What can we skip?</a><a href="#find?show=all">Find a medicine</a><a href="#sources">Sources</a></nav>
 <section id="added">
 <p class="tag">Testing predictions against real measurements</p>
 <h2>Did any extra drug pass?</h2>
@@ -202,6 +202,23 @@ footer p{max-width:76ch}
 <details><summary>Where are the scores and the predictions?</summary>
 <p>These are checks against earlier results. We saved predictions before scoring them. Reusing known outcomes limits what we can learn. Neither model found an additional repeat signal.</p>
 <p><a href="training-results.csv">Drug ranks</a> · <a href="training-scores.csv">Accuracy</a> · <a href="training-gains.csv">Changes and uncertainty</a> · <a href="training-by-amount.csv">Compare at one amount</a> · <a href="training-readings.csv">All 600 amounts</a> · <a href="training-levels.csv">Training matches</a> · <a href="training-gaps.csv">Open predictions</a> · <a href="training-slots.csv">Changes to the top ten</a> · <a href="training-tests.csv">50 tests</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/EXTEND.md">Methods and limits</a></p>
+</details></section>
+<section id="families">
+<p class="tag">Matching the lab conditions</p>
+<h2>Can we check the models while we wait for missing results?</h2>
+<div class="cols"><div>
+<p class="big"><strong>For 13 open COPD tests we found enough similar experiments to check the models.</strong> That’s up from seven. We can hide results for other drugs tested at both amounts in the same three cell lines.</p>
+<p><strong>Papaverine</strong> went from two matching drug families to 98. It’s the only one of those 13 with two growth readings in range and no warning in our check. We still need four gene readings in lung cells. This gives us no evidence that it helps people breathe.</p>
+<p>In the osteoporosis study, all six matches already had a miss at one of the amounts. For Alzheimer’s we found 14 matches only at <a href="#find?show=nearbycells">slightly different amounts</a>. We keep them separate.</p>
+</div><figure>
+<h3>Which missing tests can we check this way?</h3>
+<p class="small">Each step keeps tests with at least 30 other drug families. Each family must have a compound measured at both amounts.</p>
+@@FAMILY@@
+<figcaption>Of the 21 exact matches, eight already have a miss. For the remaining <a href="#find?show=openmatch">13</a>, we can check the search method. We still need to measure the drugs themselves.</figcaption>
+</figure></div>
+<details><summary>Why does it matter which cells we use?</summary>
+<p>For rabeprazole in the bone study, 35 drug families have both amounts. Only 24 have both in at least three other cell lines. Requiring the same three lines as rabeprazole for every comparison leaves <strong>six</strong>. It’s still useful for comparing two shortlists, but we can’t reliably check their accuracy this way.</p>
+<p>For 14 Alzheimer’s tests the comparison drugs had readings at 0.37 and 1.11 µM. The missing tests use 0.37037 and 1.11111 µM. We kept the recorded numbers separate. <a href="family-matches.csv">All 162 matches and gaps</a> · <a href="family-members.csv">Which families qualify</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/FAMILIES.md">How we counted</a></p>
 </details></section>
 <section id="models">
 <p class="tag">Matching the amounts in the earlier 236 results</p>
@@ -375,6 +392,11 @@ footer p{max-width:76ch}
 <option value="both">19 shared tests</option><option value="extension">24 newly ranked gaps</option><option value="excluded">13 with a previous miss</option><option value="untested">11 still untested</option><option value="withgrowth">Six with growth readings</option><option value="combined">All 50 model tests</option><option value="stable">Five unchanged disagreements</option><option value="growthboth">Two with growth checks</option><option value="shift">27 changed ParticleGAN picks</option><option value="flagged">Four growth warnings</option><option value="first">29 original tests</option><option value="new">40 revised tests</option><option value="all">All incomplete tests</option><option value="four">Four original growth checks</option><option value="shared">Shared lower-level plans</option><option value="plan">32 existing plans</option><option value="earlier">Earlier list disagreements</option><option value="signals">Other lab signals</option><option value="repeated">Repeated misses</option><option value="other">138 earlier pairs in other cells</option><option value="onelevel">80 with one repeated level</option><option value="single">57 with single readings only</option><option value="absent">415 with no reading in range</option><option value="archive">137 with earlier readings</option><option value="skip">136 we could set aside</option><option value="strict">75 with repeat misses</option><option value="updated">Five blood updates</option><option value="blood">Original blood or identity checks</option>
 <optgroup label="Evidence from other cells">
 <option value="tworef">162 · Two amounts in other cells</option>
+<option value="samedoses">77 · Same amounts in other families</option>
+<option value="sharedlines">29 · At least three lines in common</option>
+<option value="samecells">21 · Same three lines at both amounts</option>
+<option value="openmatch">13 · Exact matches without a prior miss</option>
+<option value="nearbycells">14 · Nearby amounts in the neural study</option>
 <option value="oneref">96 · One usable amount in other cells</option>
 <option value="newone">59 · New single-amount predictions</option>
 <option value="once">20 · New predictions with one reading</option>
