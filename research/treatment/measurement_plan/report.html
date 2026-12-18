@@ -205,17 +205,23 @@ footer p{max-width:76ch}
 </details></section>
 <section id="families">
 <p class="tag">Matching the lab conditions</p>
-<h2>Can we check the models while we wait for missing results?</h2>
+<h2>Could the models spot the stronger response?</h2>
 <div class="cols"><div>
-<p class="big"><strong>For 13 open COPD tests we found enough similar experiments to check the models.</strong> That’s up from seven. We can hide results for other drugs tested at both amounts in the same three cell lines.</p>
+<p class="big"><strong>A simple model got 58% right. ParticleGAN got 55% and 57%.</strong> For 13 missing COPD tests, up from seven, we found enough other compounds tested at both amounts in the same three cell lines. We hid their results in lung cells and asked which of two compounds had a stronger response.</p>
+<p><strong>All 116 comparison compounds fell short.</strong> We learned how well the models can rank two misses. We still don’t know how often they’d pick a drug that passes.</p>
 <p><strong>Papaverine</strong> went from two matching drug families to 98. It’s the only one of those 13 with two growth readings in range and no warning in our check. We still need four gene readings in lung cells. This gives us no evidence that it helps people breathe.</p>
 <p>In the osteoporosis study, all six matches already had a miss at one of the amounts. For Alzheimer’s we found 14 matches only at <a href="#find?show=nearbycells">slightly different amounts</a>. We keep them separate.</p>
 </div><figure>
 <h3>Which missing tests can we check this way?</h3>
 <p class="small">Each step keeps tests with at least 30 other drug families. Each family must have a compound measured at both amounts.</p>
 @@FAMILY@@
-<figcaption>Of the 21 exact matches, eight already have a miss. For the remaining <a href="#find?show=openmatch">13</a>, we can check the search method. We still need to measure the drugs themselves.</figcaption>
+<figcaption>Of the 21 exact matches, eight already have a miss. We tested the search under the conditions of the <a href="#find?show=openmatch">13 open questions</a>. Those drugs still need their own measurements.</figcaption>
 </figure></div>
+<details><summary>How did we check the predictions?</summary>
+<p>We hid entire families of related compounds at a time. The 13 questions shared eight sets of lab conditions. We asked which compound had a stronger response even on its weakest reading, then averaged the percentage right across the 13 questions.</p>
+<p>Across 1,203 different pairs, the same compounds appear many times. We estimated uncertainty by counting whole families together. Both ParticleGAN runs beat a coin flip, but neither beat the simple model. Adding CellGemma to ParticleGAN made less than one percentage point of difference in either run.</p>
+<p><a href="family-scores.csv">Accuracy</a> · <a href="family-gains.csv">Differences and uncertainty</a> · <a href="family-observed.csv">Measured results</a> · <a href="family-pairs.csv">Each pair</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/FAMILIES.md">All three studies</a></p>
+</details>
 <details><summary>Why does it matter which cells we use?</summary>
 <p>For rabeprazole in the bone study, 35 drug families have both amounts. Only 24 have both in at least three other cell lines. Requiring the same three lines as rabeprazole for every comparison leaves <strong>six</strong>. It’s still useful for comparing two shortlists, but we can’t reliably check their accuracy this way.</p>
 <p>For 14 Alzheimer’s tests the comparison drugs had readings at 0.37 and 1.11 µM. The missing tests use 0.37037 and 1.11111 µM. We kept the recorded numbers separate. <a href="family-matches.csv">All 162 matches and gaps</a> · <a href="family-members.csv">Which families qualify</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/FAMILIES.md">How we counted</a></p>
