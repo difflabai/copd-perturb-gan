@@ -114,7 +114,7 @@ footer p{max-width:76ch}
 <figcaption>The last 14 rely on one or two other cell lines. Our <a href="#fewer">check with hidden data</a> shows why those rankings need extra caution.</figcaption>
 </figure>
 </section>
-<nav class="links" aria-label="On this page"><a href="#added">New results</a><a href="#fewer">Less data</a><a href="#gemma">CellGemma</a><a href="#models">Is ParticleGAN helping?</a><a href="#why">19 shared tests</a><a href="#missing">710 gaps</a><a href="#support">Other cells</a><a href="#reuse">What can we skip?</a><a href="#find?show=all">Find a medicine</a><a href="#sources">Sources</a></nav>
+<nav class="links" aria-label="On this page"><a href="#added">New results</a><a href="#fewer">Less data</a><a href="#gemma">CellGemma</a><a href="#training">More training data</a><a href="#models">Is ParticleGAN helping?</a><a href="#why">19 shared tests</a><a href="#missing">710 gaps</a><a href="#support">Other cells</a><a href="#reuse">What can we skip?</a><a href="#find?show=all">Find a medicine</a><a href="#sources">Sources</a></nav>
 <section id="added">
 <p class="tag">Testing predictions against real measurements</p>
 <h2>Did any extra drug pass?</h2>
@@ -166,14 +166,14 @@ footer p{max-width:76ch}
 <p>We could check <strong>90 more predictions</strong> at one amount. That covered 50 COPD, 33 osteoporosis and 7 Alzheimer’s comparisons. None met the gene target twice. With no successes to find, this test couldn’t tell us which method finds more.</p>
 <p>We already knew that 80 had a miss elsewhere in the analysis. The other ten had fallen short in the original search. This adds no new reason to rule out a medicine.</p>
 </div><figure>
-<h3>Where did the one signal rank?</h3>
+<h3>Where did the one signal rank at first?</h3>
 <p>In a <strong>separate check at two amounts</strong>, pralatrexate was the only drug to meet the gene target. Here’s where it ranked among 122 drugs in the bone study.</p>
 <table><thead><tr><th scope="col">Method</th><th scope="col">Rank</th><th scope="col">Top ten?</th></tr></thead>
 <tbody><tr><th scope="row">Middle reading from other cells</th><td>1</td><td>Yes</td></tr>
 <tr><th scope="row">ParticleGAN with CellGemma</th><td>2</td><td>Yes</td></tr>
 <tr><th scope="row">ParticleGAN with CellGemma switched off</th><td>2</td><td>Yes</td></tr>
 <tr><th scope="row">CellGemma on its own</th><td>20</td><td>No</td></tr></tbody></table>
-<figcaption>Both ParticleGAN runs agreed. Pralatrexate raised a cell growth warning. This gene result gives us no reason to try it for osteoporosis.</figcaption>
+<figcaption>Both ParticleGAN runs agreed. <a href="#training">See what changed with more training data.</a> Pralatrexate raised a cell growth warning. This gene result gives us no reason to try it for osteoporosis.</figcaption>
 </figure></div>
 <details><summary>What did matching the exact amounts change?</summary>
 <p>The old CellGemma files covered 190 of 255 comparisons at a fixed amount. We can now score all 255 at both amounts. Removing CellGemma from the combined model changed some picks, but neither run found an extra signal. The simpler methods all found the same one.</p>
@@ -181,6 +181,28 @@ footer p{max-width:76ch}
 <p><a href="one-amount.csv">90 single amounts</a> · <a href="gemma-pairs.csv">255 pairs</a> · <a href="gemma-scores.csv">How each method did</a> · <a href="gemma-gaps.csv">162 predictions without complete results</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/GEMMA.md">What we tested</a></p>
 </details>
 </section>
+<section id="training">
+<p class="tag">More training data</p>
+<h2>Did better matches help us pick a drug?</h2>
+<div class="cols"><div>
+<p class="big"><strong>No new drug passed. One model got better at finding the signal we knew about.</strong> The earlier analysis used just two amounts per training drug. We went back for results at the amounts the models had missed.</p>
+<p>With the extra data, CellGemma on its own moved pralatrexate from <strong>20th to 5th</strong> in the bone study. ParticleGAN kept it 2nd. The middle reading from other cells still put it 1st. The growth warning remains.</p>
+<p>We also checked 56 bone drugs at amounts below the old training range. Neither ParticleGAN run reliably improved the order. Only four Alzheimer’s drugs and no COPD drugs qualified for that check.</p>
+</div><figure>
+<h3>How often did training include the exact amount?</h3>
+<p class="small">Out of 600 drug amounts we could check</p>
+@@TRAINING@@
+<figcaption>The 255 two-amount comparisons give 510 readings to predict. Another 90 have one amount each. A match means at least one other drug family was measured at that amount. The models never trained on the drug being checked or its family.</figcaption>
+</figure></div>
+<details><summary>How much does this help with the 710 gaps?</summary>
+<p>Of the <a href="#find?show=tworef">162 gaps with two amounts in other cells</a>, we can now place <a href="#find?show=inrange">139 within the training range</a>. For <a href="#find?show=bothtrained">119 we have exact examples at both amounts</a>, up from 65. Only <a href="#find?show=several">56 have at least three drug families at each</a>. All still need a lab result.</p>
+<p>For <a href="#find?show=stillbelow">182 of the 415 with no reading</a>, even the highest amount in the earlier blood estimate remains below the new training range. None of the 32 planned tests has an exact training match at both amounts.</p>
+<p>In the Alzheimer’s study, adding these data changed all ten picks for one ParticleGAN run and six for the other. We need the missing measurements to tell which list was better.</p>
+</details>
+<details><summary>Where are the scores and the predictions?</summary>
+<p>These are checks against earlier results. We saved predictions before scoring them. Reusing known outcomes limits what we can learn. Neither model found an additional repeat signal.</p>
+<p><a href="training-results.csv">Drug ranks</a> · <a href="training-scores.csv">Accuracy</a> · <a href="training-gains.csv">Changes and uncertainty</a> · <a href="training-by-amount.csv">Compare at one amount</a> · <a href="training-readings.csv">All 600 amounts</a> · <a href="training-levels.csv">Training matches</a> · <a href="training-gaps.csv">Open predictions</a> · <a href="training-slots.csv">Changes to the top ten</a> · <a href="training-tests.csv">50 tests</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/EXTEND.md">Methods and limits</a></p>
+</details></section>
 <section id="models">
 <p class="tag">Matching the amounts in the earlier 236 results</p>
 <h2>Is ParticleGAN any better?</h2>
@@ -222,6 +244,7 @@ footer p{max-width:76ch}
 </div></div>
 <details><summary>Which test best checks the models?</summary>
 <p><strong>Rabeprazole in the osteoporosis study.</strong> Of the <a href="#find?show=stable">five tests where the same methods still disagree</a>, only rabeprazole also has two nearby growth readings within our blood estimate and no warning on that check. Both regressions picked it twice. Both ParticleGAN runs left it out twice.</p>
+<p>The <a href="#training">new training data</a> include 43 other drug families at the lower amount and 86 at the higher one. Previously there were none at either amount. Both updated ParticleGAN runs still left rabeprazole out. <a href="training-tests.csv">Compare the 50 tests</a></p>
 <p>That makes it useful to check the models. <strong>This is no reason to take rabeprazole for osteoporosis.</strong> Its <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1eb38279-0237-4967-be7a-c53a826c1138">label warns about possible fracture risk</a> with high doses or long use.</p>
 <p>Of the other 18 shared tests, only clotrimazole in the lung study also cleared this limited growth check. Its blood estimate needs confirmation. Two drugs raised growth warnings and 15 lack enough matching growth data. A growth check cannot establish safety.</p>
 <p><a href="shared-tests.csv">Download the 19</a> · <a href="all-tests.csv">All 50</a> · <a href="joined-ranks.csv">All 138 rankings</a></p>
@@ -328,7 +351,7 @@ footer p{max-width:76ch}
 </figure></div>
 <details><summary>Why can’t we just predict a lower amount?</summary>
 <p>In 415 comparisons the target cells had no reading under the earlier blood estimate. For <a href="#find?show=below">314 of them</a>, even the highest amount in that estimate was below the lowest used to train our original predictor. Only 85 of the 415 could fit two amounts far enough apart inside its training range.</p>
-<p>We tried allowing different cell lines at the two amounts, or keeping just one plate per line. Neither recovered another pair. We’d have to collect data at lower amounts to check those predictions.</p>
+<p>We tried allowing different cell lines at the two amounts, or keeping just one plate per line. Neither recovered another pair. We found <a href="#training">more low amounts for training</a>. The target cells still need testing.</p>
 </details>
 <details><summary>Do these amounts match the 32 existing test plans?</summary>
 <p><a href="#find?show=exactplan"><strong>Only imatinib in the Alzheimer’s study</strong></a> has repeats in the same other cells at both planned amounts. We found 11 such cell lines. Both amounts were below the original training range. The target cells still lack both results.</p>
@@ -357,7 +380,11 @@ footer p{max-width:76ch}
 <option value="once">20 · New predictions with one reading</option>
 <option value="nonehere">39 · New predictions with no reading</option>
 <option value="noref">294 · No repeat in other cells</option>
-<option value="below">314 · No reading and below training range</option>
+<option value="below">314 · Below original training range</option>
+<option value="stillbelow">182 · Still below training range</option>
+<option value="inrange">139 · Both amounts in training range</option>
+<option value="bothtrained">119 · Exact examples at both amounts</option>
+<option value="several">56 · At least three families at each amount</option>
 <option value="exactplan">1 · Exact match to plan</option>
 <option value="nearplan">3 · Near the planned pair</option>
 </optgroup>

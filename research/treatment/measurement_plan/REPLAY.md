@@ -24,6 +24,8 @@ do
   python -B gemma_rank.py "$d" --replay --check
   python -B gemma_check.py "$d" --check
   python -B support_score.py "$d" --check
+  python -B extend_rank.py "$d" --check --replay
+  python -B extend_check.py "$d" --check
 done
 python -B reuse.py all --check
 python -B combine.py --check
@@ -31,7 +33,7 @@ python -B exposure.py --check
 python -B margins.py --check
 python -B same_amounts.py --check
 python -B display.py --check
-python -B -m unittest test_plan test_responses test_coverage test_single test_gemma test_support
+python -B -m unittest test_plan test_responses test_coverage test_single test_gemma test_support test_extend
 ```
 
 For the full plate replay, follow [individual wells](../individual_wells/REPLAY.md) to build the separate target-line cache. Export LINCS as there. Add `--cache "$CACHE"` to the order and per-disease reuse commands to recompute the remaining plate vectors directly from instances.npz. The individual sample order and the 978-gene matrix are checked against the earlier data. The source audit uses the plate and well summaries and verifies hashes in first_options.csv through SHA256SUMS. To rebuild the source cell inputs and ParticleGAN proposals, use [paired levels](../paired_levels/REPLAY.md) and its own separate cache in each checkout.
@@ -124,3 +126,26 @@ done
 ```
 
 The offline check above recomputes scores from the saved embeddings and line summaries. The matrix check recomputes the additional line summaries for the 59 drug and disease pairs. The planned and nearby levels use the [previous measured lines](../matched_cells/REPLAY.md). We require the same frozen training inputs, model choices, and successful regeneration of all previous held scores. The original, lower and higher level tags are preserved. Only the rows with a measured pair in other cells can have both combined predictions.
+
+## Train at more amounts
+
+Use the same environment, 24-hour archive, training profiles and GPU checks as above. The [results](EXTEND.md) use the 2026-12-18-lower-amounts round in osteoporosis and Alzheimer’s. COPD had no eligible low held amount. Use a new cache with its own development sample index.
+
+```bash
+export CACHE_EXTEND
+mkdir -p "$CACHE_EXTEND"
+python -B extend_inputs.py "$CACHE_EXTEND" "$LINCS" "$LEGACY" --instinfo "$INSTINFO"
+python -B extend_inputs.py "$CACHE_EXTEND" "$LINCS" "$LEGACY" --check
+python -B extend_inputs.py "$CACHE_EXTEND" "$LINCS" "$LEGACY" --workers 6
+for d in copd osteo alz
+do
+  python -B extend_rank.py "$d" --cache "$CACHE_EXTEND" --check
+  python -B extend_forward.py "$d" --device cuda:0
+  python -B extend_rank.py "$d" --check --replay
+  python -B extend_rank.py "$d" --check
+  python -B extend_check.py "$d" --check
+done
+python -B display.py --check
+```
+
+The command with `--replay` uses the saved generator proposals. Omitting it retrains the 12 ParticleGAN searches and checks the logs, including the [failed orders](RETRY.md). The GPU command checks all saved states and recomputes a sample. Use an empty vectors cache for a full inference run. Keep the original predictions and manifests in a separate checkout if creating a new study. The rank files are locked before scoring. Use the raw CSV amounts without rounding.

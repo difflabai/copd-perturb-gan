@@ -809,6 +809,151 @@ def support_panel(g):
     return g, {"available-inputs": idx, "one-predictions": extra, "plan-inputs": plans}
 
 
+def training_panel(g, tests):
+    def collect(name):
+        return pd.concat(
+            [load(HERE / "extension" / d / (name + ".csv")) for d in DISEASES],
+            ignore_index=True,
+        )
+
+    tab = collect("training_support")
+    obs = collect("observed")
+    pending = collect("pending")
+    gains = collect("gains")
+    stages = ["previous", "lower", "matched"]
+    names = ["ParticleGAN 22", "ParticleGAN 251"]
+    use = tab[tab.comparison.isin(["expanded", "one level"])]
+    counts = (
+        use.assign(exact=use.same_families.gt(0), several=use.same_families.ge(3))
+        .groupby("training")
+        .agg({"key": "size", "exact": "sum", "several": "sum", "within": "sum"})
+        .loc[stages]
+    )
+    pair = pending[pending.training.eq("matched")]
+    pos = obs[obs.pass_direct].set_index("training").loc[stages]
+    m = obs[obs.comparison.eq("lowest tested") & obs.training.eq("lower")]
+    rank = gains[
+        gains.comparison.eq("lowest tested")
+        & gains.subset.eq("all")
+        & gains.training.eq("lower")
+        & gains.method.isin(names)
+        & gains.reference_training.eq("previous")
+        & gains.disease.eq("osteo")
+    ]
+    if (
+        counts.values.tolist()
+        != [[600, 393, 341, 489], [600, 466, 414, 562], [600, 578, 526, 600]]
+        or len(obs) != 3 * (255 + 90 + 60)
+        or pos.name.tolist() != ["pralatrexate"] * 3
+        or not pos.nearby_warning.all()
+        or pos[
+            ["Rank Median", "Rank CellGemma only", *["Rank " + name for name in names]]
+        ].values.tolist()
+        != [[1, 20, 2, 2], [1, 11, 2, 2], [1, 5, 2, 2]]
+        or m.groupby("disease").size().to_dict() != {"osteo": 56, "alz": 4}
+        or m.pass_generated.any()
+        or not rank.method.eq(rank.reference).all()
+        or len(rank) != 2
+        or rank.lo.ge(0).any()
+        or rank.hi.le(0).any()
+        or rank.ordering.any()
+        or rank.gain.any()
+        or len(pair) != 162
+        or pair.previous_families.gt(0).sum() != 65
+        or pair.previous_families.ge(3).sum() != 26
+        or pair.previous_within.sum() != 99
+    ):
+        raise ValueError("Recheck restored amounts and outcome comparisons")
+    for d in DISEASES:
+        verdict = json.loads((HERE / "extension" / d / "decision.json").read_text())
+        if verdict.pop("enough") != (d == "osteo") or any(verdict.values()):
+            raise ValueError("Reconsider amount training")
+    current = tab[tab.training.eq("matched")]
+    selected = current[current.comparison.eq("unresolved")]
+    columns = ["disease", "key", "name"]
+    z = selected.pivot(index=columns, columns="side", values="same_families").rename(
+        columns={"low": "families_low", "high": "families_high"}
+    )
+    p = pair[
+        [
+            *columns,
+            "low",
+            "high",
+            "previous_families",
+            "matched_families",
+            "matched_within",
+        ]
+    ].join(z, on=columns, validate="1:1")
+    if not p.matched_families.eq(
+        p[["families_low", "families_high"]].min(axis=1)
+    ).all():
+        raise ValueError("Count families separately at each amount")
+    x = tests.merge(p, on=[*columns, "low", "high"], validate="1:1")
+    y = x[x.tests_both]
+    strongest = y[y.matched_families.ge(3) & y.under_peak & ~y.warning]
+    if (
+        len(x) != 50
+        or len(y) != 19
+        or y.matched_families.ge(3).sum() != 5
+        or strongest.name.tolist() != ["rabeprazole"]
+        or strongest[["families_low", "families_high"]].values.tolist() != [[43, 86]]
+    ):
+        raise ValueError("Check shared tests at matched amounts")
+    limits = current.groupby("disease").minimum.first()
+    g = g.merge(
+        p.rename(columns={"low": "training_low", "high": "training_high"}),
+        on=columns,
+        how="left",
+        validate="1:1",
+    )
+    if not (
+        g.low.fillna(g.extra_low).equals(g.training_low)
+        and g.high.fillna(g.extra_high).equals(g.training_high)
+        and g.matched_within.notna().equals(g.available_input.eq("two levels"))
+    ):
+        raise ValueError("Unmatched query")
+    g["new_training_min"] = g.disease.map(limits)
+    g["below_new_min"] = g.free_peak.lt(g.new_training_min).where(g.minimum.notna())
+    g["new_range_for_two"] = g.free_peak.ge(2 * g.new_training_min).where(
+        g.minimum.notna()
+    )
+    pl = current[current.comparison.eq("earlier test plan")]
+    if (
+        len(pl) != 64
+        or pl.same_families.gt(0).sum() != 1
+        or pl.groupby(columns).within.all().sum() != 6
+        or g.loc[g.stage.eq("no level"), "new_range_for_two"].sum() != 201
+    ):
+        raise ValueError("Update planning ranges")
+    chart = bars(
+        [
+            ("Original training data", int(counts.loc["previous", "exact"]), ""),
+            ("Added lower amounts", int(counts.loc["lower", "exact"]), ""),
+            (
+                "Added all available matches",
+                int(counts.loc["matched", "exact"]),
+                "last",
+            ),
+            ("All amounts to check", len(use) // 3, ""),
+        ]
+    )
+    return (
+        g,
+        chart,
+        {
+            "training-levels": tab,
+            "training-results": obs,
+            "training-gaps": pending,
+            "training-scores": collect("scores"),
+            "training-gains": gains,
+            "training-by-amount": collect("by_amount"),
+            "training-slots": collect("pending_counts"),
+            "training-tests": x,
+            "training-readings": collect("amounts"),
+        },
+    )
+
+
 def input_note(r, tags):
     if r.available_input == "identity or exposure":
         return ""
@@ -816,7 +961,16 @@ def input_note(r, tags):
         tags.append("below")
     if r.available_input == "two levels":
         tags.append("tworef")
+        if r.matched_within:
+            tags.append("inrange")
+        if r.matched_families >= 1:
+            tags.append("bothtrained")
+        if r.matched_families >= 3:
+            tags.append("several")
         note = "Other cells have enough repeat readings for a two-amount prediction."
+        note += f" After adding data, the models trained on {int(r.families_low)} drug {'family' if r.families_low == 1 else 'families'} at the lower amount and {int(r.families_high)} at the higher amount."
+        if not r.matched_within:
+            note += " At least one amount is still outside the training range."
     elif r.available_input == "one level":
         tags.append("oneref")
         note = f"Other cells give us a prediction at {fmt(r.at_one_uM)} µM using {plural(r.references_at_one, 'cell line')}."
@@ -845,6 +999,13 @@ def input_note(r, tags):
         raise ValueError("Unknown support group")
     if r.stage == "no level" and r.below_training:
         note += f" The estimated free peak was below the lowest amount used to train the original model ({fmt(r.train_min)} µM)."
+        if r.below_new_min:
+            tags.append("stillbelow")
+            note += (
+                f" It is still below the new minimum of {fmt(r.new_training_min)} µM."
+            )
+        else:
+            note += " It now falls inside the training range."
     if pd.notna(r.plan_low):
         if pd.notna(r.near_n):
             if r.plan_shared_lines:
@@ -1004,6 +1165,7 @@ def display(check):
     if g.extra_n.notna().sum() != 24 or g[g.extra_n.notna()].references.notna().any():
         raise ValueError("New comparisons overlap original")
     g, support_files = support_panel(g)
+    g, train_graph, train_files = training_panel(g, tests)
     records = [status(r) for r in g.itertuples()]
     records.sort(
         key=lambda v: (
@@ -1037,6 +1199,10 @@ def display(check):
         single=57,
         absent=415,
         tworef=162,
+        bothtrained=119,
+        inrange=139,
+        several=56,
+        stillbelow=182,
         oneref=96,
         newone=59,
         once=20,
@@ -1150,6 +1316,7 @@ def display(check):
     )
     for key, part in {
         "BUDGET": table,
+        "TRAINING": train_graph,
         "GAINCOUNTS": gaincounts,
         "GAIN": gain,
         "HIDDEN": retention,
@@ -1233,6 +1400,7 @@ def display(check):
         **extra_files,
         **first_files,
         **support_files,
+        **train_files,
         **matched_panel(),
         "comparisons": g,
         "shared-tests": tests[tests.tests_both],

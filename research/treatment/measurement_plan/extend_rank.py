@@ -175,7 +175,13 @@ def register(d, picks, check):
         len(v) != min(10, SIZES[d]) for v in pairs.values()
     ):
         raise ValueError("Incomplete lower shortlists")
-    publish(f / "PROTOCOL.md", (HERE / "EXTEND_PLAN.md").read_text(), check)
+    # The two other repositories do not contain the original sibling files.
+    # Only expand the link destinations in the copies, keeping the locked plan intact.
+    report = "https://github.com/difflabai/copd-perturb-gan/blob/6425847ca16ca215faf60cafeaa760a9c38911aa/research/treatment/measurement_plan/"
+    protocol = (HERE / "EXTEND_PLAN.md").read_text()
+    for filename in ("GEMMA.md", "GEMMA_PLAN.md"):
+        protocol = protocol.replace(f"]({filename})", f"]({report}{filename})")
+    publish(f / "PROTOCOL.md", protocol, check)
     publish(f / "picks.json", pairs, check)
     publish(
         f / "round.json",
