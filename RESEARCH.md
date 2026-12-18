@@ -8,7 +8,7 @@ In the original screen, **170 of 529 medicines** fell short and **359** lacked d
 
 ![COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.](docs/decision.svg)
 
-**We checked 123 medicines at two amounts, up from 45.** None passed the repeat gene test. [Another 50 had repeats at one amount](https://difflabai.github.io/copd-perturb-gan/comparisons/#gemma). None passed there either. [How we found more comparisons](https://difflabai.github.io/copd-perturb-gan/comparisons/#added)
+**We checked 123 medicines at two amounts, up from 45.** None passed the repeat gene test. [Another 50 fell short at one amount](https://difflabai.github.io/copd-perturb-gan/comparisons/#gemma). For 65 of the 68 incomplete pairs, [we now have training examples at both amounts](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=bothtrained&disease=copd). We still need results in the lung cells.
 
 **Losartan is worth studying for serious flare-ups.** Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. [Compare the two trials](#trial-events)
 

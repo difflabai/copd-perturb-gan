@@ -1,0 +1,75 @@
+{
+  "different_prompts": 1134,
+  "matched_legacy_including_blanks": 364,
+  "model": {
+    "attention": "sdpa",
+    "batch": 1,
+    "hardware": "NVIDIA RTX A6000",
+    "positions": [
+      "pre_source",
+      "last"
+    ],
+    "precision": "bfloat16",
+    "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.25.1"
+  },
+  "prompts": 1134,
+  "results": {
+    "added 0.00949668": {
+      "amounts": 43,
+      "drugs": 43,
+      "missing_at_fixed_ten": 0
+    },
+    "added 0.00976562": {
+      "amounts": 24,
+      "drugs": 24,
+      "missing_at_fixed_ten": 0
+    },
+    "added 0.00976563": {
+      "amounts": 14,
+      "drugs": 14,
+      "missing_at_fixed_ten": 0
+    },
+    "added 0.01": {
+      "amounts": 1,
+      "drugs": 1,
+      "missing_at_fixed_ten": 0
+    },
+    "added 0.02849": {
+      "amounts": 43,
+      "drugs": 43,
+      "missing_at_fixed_ten": 0
+    },
+    "added 0.0390625": {
+      "amounts": 38,
+      "drugs": 38,
+      "missing_at_fixed_ten": 0
+    },
+    "added 0.0411523": {
+      "amounts": 87,
+      "drugs": 87,
+      "missing_at_fixed_ten": 0
+    },
+    "added 0.0854701": {
+      "amounts": 44,
+      "drugs": 44,
+      "missing_at_fixed_ten": 0
+    },
+    "added 10.0": {
+      "amounts": 181,
+      "drugs": 181,
+      "missing_at_fixed_ten": 0
+    },
+    "added 3.33333": {
+      "amounts": 91,
+      "drugs": 91,
+      "missing_at_fixed_ten": 0
+    }
+  },
+  "state_hashes": {
+    "direct": "e696c855a169643bf3e168cf2608d7e141240347a0a704421f80811bc77d11f8",
+    "prefix": "99876eba141a14e7cc6fbe7d1275b43bfef67b45d66ed79f0ae5d382983caf3f",
+    "separate": "5a6d61c0f65f2a385629d27d2883154220c17f0ecf474c9e950c1efa289fcff1"
+  }
+}

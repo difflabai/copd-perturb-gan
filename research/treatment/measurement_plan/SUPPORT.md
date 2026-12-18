@@ -14,6 +14,8 @@
 
 Each comparison covers one medicine and disease. The table uses the earlier estimate for free drug in blood and the original material review. [Five subsequent blood estimates](EXPOSURE.md) are separate. Blood levels do not establish exposure in the target tissue.
 
+**We then added more training examples.** Of the 162 incomplete pairs, 119 now have examples at both amounts, up from 65. [What the extra data changed](EXTEND.md)
+
 ## What would we measure next?
 
 For answering whether a search method finds more hits, [19 shared tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#why) still inform both versions. For checking the model **at the levels in the earlier test plans**, there is just one exact match.

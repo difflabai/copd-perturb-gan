@@ -4,6 +4,8 @@
 
 **Keep the lab measurements from other cells.** In a separate check of 255 two-amount comparisons, the only repeat signal came from pralatrexate in the bone study. The middle reading across other cell lines ranked it first. Both ParticleGAN runs ranked it second, with or without CellGemma. CellGemma on its own ranked it twentieth, outside the ten choices. Pralatrexate also raised a cell growth warning. We found no reason to change treatment.
 
+**Update.** With [more training examples](EXTEND.md), CellGemma alone moved pralatrexate from 20th to 5th. The original comparison follows.
+
 [Read the short version](https://difflabai.github.io/copd-perturb-gan/comparisons/#gemma) · [90 one-amount results](../../../docs/comparisons/one-amount.csv) · [255 two-amount results](../../../docs/comparisons/gemma-pairs.csv) · [Reproduce this](REPLAY.md#match-cellgemma-to-concentrations-in-the-archive)
 
 ## Which comparisons did we gain?
