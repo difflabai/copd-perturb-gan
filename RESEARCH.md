@@ -16,7 +16,7 @@ In the original screen, **170 of 529 medicines** fell short and **359** lacked d
 
 **All three top growth signals failed on retest.** Among 817 compounds we could compare, the first reading picked five signals in five tries in the other donor. The model picked zero. Only two of the five held up with a fresh supply. None has shown better breathing here. [What repeated in the lab](#second-donor)
 
-**We compared 2,503 pairs of medicines, up from 662.** ParticleGAN picked the stronger gene response 49% and 53% of the time. Simple regression got 53% and CellGemma alone got 56%. Lab repeats agreed only 59% of the time. [Compare two medicines](https://difflabai.github.io/copd-perturb-gan/comparisons/#compare?study=copd) · [Which missing results could change the scores?](https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#copd)
+**We found better matches for 2,503 pairs of medicines.** Restoring missing tests gave a typical pair 101 comparable drug families, up from four. ParticleGAN picked the stronger gene response 55% and 56% of the time. A simple rule got 56%. [Compare the models](https://difflabai.github.io/copd-perturb-gan/comparisons/#matching) · [Compare any pair](https://difflabai.github.io/copd-perturb-gan/comparisons/#compare?study=copd) · [Which missing results matter?](https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#copd)
 
 1. **Gene activity.** Did the drug move gene activity away from the pattern we saw in damaged airways? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
@@ -55,11 +55,11 @@ We gave 33 methods the same 428 medicines. For each of their ten picks, we compa
 
 **Repeat tests agreed on which drug had the stronger gene effect 64% of the time.** At lower concentrations that fell to 57%. Both ParticleGAN retries found crizotinib. The growth reading was low and the drug missed the comparison that accounted for smoking history. [Did the order repeat?](research/treatment/plate_order/README.md)
 
-**How reliable are the rankings?** We put two medicines side by side at the same level and asked which moved gene activity further in the desired direction. The first row shows how often the lab repeated the order. The others show how often each model matched the lab.
+**How reliable were the earlier rankings?** We put two medicines side by side at the same level and asked which moved gene activity further in the desired direction. The first row shows how often the lab repeated the order. The others show how often each model matched the lab.
 
 ![At the high level the first and later plates agreed 64% of the time. At lower levels they agreed 57%. Both ParticleGAN retries matched 57% of the high-level comparisons.](docs/order.svg)
 
-**The new ParticleGAN recipe tried more options.** In 24 tries it proposed about 20 different top-ten lists, up from about one. On 2,503 pairs, its two runs picked the stronger gene response 51% and 47% of the time. Regression got 53%. [Compare the searches](https://difflabai.github.io/copd-perturb-gan/comparisons/#proposals)
+**We found too few good examples to learn from.** Only three compounds passed the repeat gene test in the first stage of training. All three had a growth warning. [What we could learn](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/MATCHING.md) · [Earlier search](https://difflabai.github.io/copd-perturb-gan/comparisons/#proposals)
 
 **Did ParticleGAN 0.19.0 learn the difference between groups?** The new model learned the difference between lung cells from smokers with and without COPD. The direction reversed in the independent study. We can’t use it to choose a drug. [See the donor test](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/UPGRADE.md)
 

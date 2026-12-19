@@ -43,6 +43,18 @@ figure h2{font-size:1.4rem;margin-top:0}
 .track{height:.9rem;background:var(--dim);border-radius:.18rem;overflow:hidden;margin-top:.32rem}
 .track i{display:block;height:100%;background:var(--bar)}
 .track i.last{background:var(--accent)}
+.reach{display:grid;grid-template-columns:3.4rem 1fr 3rem;gap:.5rem;align-items:center;margin:.35rem 0;font-size:.93rem}
+.reach b{text-align:right}
+.reach .track{margin:0}
+#matching figure h3{margin-top:0}
+#matching .statline{margin-top:1.15rem}
+#matching .statline span{font-size:.89rem;color:var(--sub)}
+#matching .cols{margin-bottom:1.5rem}
+.match-table{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:.5rem 2rem;margin:1.1rem 0}
+.match-table table{margin:.5rem 0;line-height:1.3}
+.match-table caption{color:var(--accent);font-size:1.08rem;font-weight:700;text-align:left;padding-bottom:.2rem}
+.match-table td{white-space:nowrap}
+@media(min-width:821px) and (max-width:1020px){.match-table{grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.match-table table{font-size:.87rem}}
 figcaption{border-top:1px solid var(--line);margin-top:1.2rem;padding-top:.85rem}
 .links{padding:.75rem 0;border-bottom:1px solid var(--line);font-size:.93rem}
 .links a{padding:.2rem .1rem;font-weight:550}
@@ -109,7 +121,7 @@ footer p{max-width:76ch}
 <h1 id="main">Did more comparisons uncover a treatment?</h1>
 <p class="big"><strong>No new drug passed both lab checks.</strong> We checked 160 medicines across three studies. Only pralatrexate in the osteoporosis study repeated the gene response. Every time it did, the growth test raised a warning.</p>
 <p>We found more ways to compare the same medicines by going back to the amounts the lab had already tested.</p>
-<div class="actions"><a class="go" href="#proposals">See what we learned</a><a href="#compare">Compare two medicines</a><a href="#plan">What to measure next</a></div>
+<div class="actions"><a class="go" href="#matching">Did more data help?</a><a href="#compare">Compare two medicines</a><a href="#plan">What to measure next</a></div>
 </div>
 <figure>
 <h2>How many pairs could we compare?</h2>
@@ -118,9 +130,35 @@ footer p{max-width:76ch}
 <figcaption><strong>3,886 more comparisons</strong> from existing measurements. The same drugs appear in many pairs. We count a pair once per study.</figcaption>
 </figure>
 </section>
-<nav class="links" aria-label="On this page"><a href="#proposals">New model</a><a href="#head">Earlier results</a><a href="#compare">Compare a pair</a><a href="#added">More medicines</a><a href="#fewer">Less data</a><a href="#gemma">CellGemma</a><a href="#training">More training data</a><a href="#families">Same lab conditions</a><a href="#models">Earlier model test</a><a href="#plan">Which gaps matter?</a><a href="#why">19 shared tests</a><a href="#missing">710 gaps</a><a href="#support">Other cells</a><a href="#reuse">What can we skip?</a><a href="#find?show=all">Find a medicine</a><a href="#sources">Sources</a></nav>
+<nav class="links" aria-label="On this page"><a href="#matching">Better training data</a><a href="#proposals">Model update</a><a href="#head">Earlier results</a><a href="#compare">Compare a pair</a><a href="#added">More medicines</a><a href="#fewer">Less data</a><a href="#gemma">CellGemma</a><a href="#training">More training data</a><a href="#families">Same lab conditions</a><a href="#models">Earlier model test</a><a href="#plan">Which gaps matter?</a><a href="#why">19 shared tests</a><a href="#missing">710 gaps</a><a href="#support">Other cells</a><a href="#reuse">What can we skip?</a><a href="#find?show=all">Find a medicine</a><a href="#sources">Sources</a></nav>
+<section id="matching">
+<p class="tag">ParticleGAN 0.19.0 · Better training data</p>
+<h2>We found more matches. Did they help?</h2>
+<div class="cols">
+<div>
+<p class="big"><strong>We can make a fairer comparison now.</strong> We recovered tests at 1,509 more combinations of compound and amount. We looked for compounds tested at the same two amounts and on at least three of the same cell lines as each pair of medicines.</p>
+<p>For a typical COPD pair we went from <strong>4 matching chemical families to 101</strong>. The bone study went from 6 to 18. In the neural study the problem is how few medicines we can test the predictions on.</p>
+<p><strong>We still lack good examples of success.</strong> In the first stage of training, just three COPD compounds and two bone compounds repeated the gene change at both amounts. Every one raised a growth warning. None passed the gene test in neural cells.</p>
+</div>
+<figure>
+<h3>Pairs with 30 or more matching families</h3>
+<p class="small">A family is a group of chemically related drugs. We counted each training family once per pair.</p>
+@@MATCHPLOT@@
+<figcaption>The same compounds turn up in many pairs. Almost all the additional readings came from families we already had.</figcaption>
+</figure>
+</div>
+<h3>How often did we pick the stronger gene response?</h3>
+<p>We taught ParticleGAN to compare two drugs at once. The simple rule learned from the same examples. We also averaged three predictions from Google’s CellGemma. Neither ParticleGAN run reliably beat the simpler methods.</p>
+<div class="match-table">@@MATCHROWS@@</div>
+<p class="small">The two ParticleGAN runs had different starting points. A coin flip averages 50%. We could compare 2,503 pairs in COPD and 2,633 in osteoporosis. The 20 Alzheimer’s comparisons used just seven drugs. A higher score can mean choosing the better of two drugs that both failed.</p>
+<details><summary>How much confidence should we put in these results?</summary>
+<p>We kept the test medicines and their relatives out of training. We used two different random starts and counted whole chemical families when estimating uncertainty. In COPD the 95% ranges for ParticleGAN were 48.9–61.3% and 50.5–61.7%. The range for the simple rule was 49.9–61.2%. Neither run had a clear advantage over that rule in a direct comparison.</p>
+<p>We used the same 5,156 questions as before. Only 27 had one drug pass the repeat gene test. They all involved pralatrexate. The two new searches picked it 25 and 14 times. A simple average of other cell readings picked it all 27 times. Every apparent success had a growth warning.</p>
+<p><a href="training-matches.csv">Training coverage</a> · <a href="training-signals.csv">Positive examples</a> · <a href="matched-accuracy.csv">All results</a> · <a href="matched-changes.csv">Paired differences</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/MATCHING.md">How we tested it</a></p>
+</details>
+</section>
 <section id="proposals">
-<p class="tag">ParticleGAN 0.19.0 · 19 December 2026</p>
+<p class="tag">Earlier search · ParticleGAN 0.19.0</p>
 <h2>More choices. Did we pick better drugs?</h2>
 <div class="cols">
 <div>
@@ -138,7 +176,7 @@ footer p{max-width:76ch}
 <figcaption>A new list counts only if at least one drug changes. Even an untrained network produces many different lists. This chart measures variety. The table measures accuracy.</figcaption>
 </figure></div>
 <details><summary>What did the software change?</summary>
-<p>Switching to the latest package with the original settings reproduced all 36 earlier searches exactly. We had to change the recipe to get different lists. We show the new recipe with a linear output. Five of 180 searches failed, all using the older recipe with a linear output. We kept each failure in the record.</p>
+<p>Switching to 0.19.0 with the original settings reproduced all 36 earlier searches exactly. We had to change the recipe to get different lists. We show the new recipe with a linear output. Five of 180 searches failed, all using the older recipe with a linear output. We kept each failure in the record.</p>
 <p>None of the tested versions met our rule for replacing a simpler model. In bone cells the new runs found the one repeated signal, just as the average did. That drug had a growth warning. There were no repeated signals in either of the other studies at the matched amounts.</p>
 <p><a href="proposal-accuracy.csv">Accuracy and uncertainty</a> · <a href="proposal-search.csv">Search results</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/PROPOSALS.md">All methods, failures and checks</a></p>
 </details>

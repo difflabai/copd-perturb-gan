@@ -247,3 +247,45 @@ python -B proposal_freeze.py "$CACHE_PG" --check
 ```
 
 Use `--workers N --worker I` on the fit command with I from zero through N minus one to distribute the work. `--resume` skips saved files, including failed fits. The [older snapshot](https://github.com/difflabai/copd-perturb-gan/tree/888c9ed187d99d80be3c947cbb0be9406d703f58/research/treatment/measurement_plan) records the earlier 0.18.1 environment. [What changed](PROPOSALS.md) · [How to check the current package](../MODELS.md)
+
+## Test better training examples
+
+The [registered comparison](MATCHING_PLAN.md) uses the same three project checkouts and one-thread settings as above. The matrix operations use NumPy 1.26.4 and SciPy 1.16.0. The commands below verify the CellGemma archives, recreate the nested fits, check the development comparisons, use the published generator draws and independently repeat selection and scoring. They do not require a GPU or model download.
+
+```bash
+export CUDA_VISIBLE_DEVICES=""
+unset MKL_CBWR
+for d in copd osteo alz
+do
+  python -B matching_inputs.py "$d" --check
+  python -B matching_pairs.py "$d" --check
+  python -B matching_freeze.py "$d" --check
+done
+python -B matching_score.py --check
+python -B matching_examples.py --check
+python -B -m unittest test_matching test_matching_results
+python -B display.py --check
+```
+
+To train the 24 models again on the released wheel, use a fresh directory.
+
+```bash
+FITS="$(mktemp -d)"
+for d in copd osteo alz
+do
+  for variant in lines rows pairs fitted
+  do
+    for seed in 22 251
+    do
+      python -B matching_search.py "$d" "$variant" "$seed" "$FITS"
+    done
+  done
+  python -B matching_freeze.py "$d" --directory "$FITS" --check
+done
+```
+
+[Predictions](https://github.com/difflabai/copd-perturb-gan/tree/368484da424649b2e2fa01cbc9eecaffc6dd257d/research/treatment/measurement_plan/matching) are signed score differences for A minus B. A positive score picks A. The sign uses the smaller of two level scores after combining features. The fitted directions use differences of feature minima only when creating the examples. For each disease, `training` contains the resampled-family entry percentage, earlier line count and cross-fitted features. `examples`, `keep`, and `choose` are the initial folds 0–2, fold 3 and fold 4 respectively. In their edge files each row records a drug pair with its two amounts, shared lines, observed order and weight. The last four columns index rows of the corresponding levels file from zero. We keep one line in the row summaries even when only one qualifies, but the paired searches always require three common lines. For the line-only diagnostic we hold the exact earlier three CellGemma scores fixed.
+
+Coverage columns give family counts by old rows and lines (`old`), old rows with all eligible lines (`lines`) and the complete development panel (`full`). The three suffixes stand for both amounts, three or more matching lines and every line in the question. The outcomes in `observations` are development rows only. `split` checks the first and remaining plates at both concentrations. The additional `every` test requires the aggregate and all individual plates to pass separately. The growth labels come from [the earlier screen](../wider_plates/evidence.py). `distinct` requires two different growth concentrations, both clear. We count a warning when the nearest eligible growth measurement within twofold falls below 80% in the panel or, for COPD, in A549. Missing information is retained as unknown in the absence of a warning.
+
+In [primary.csv](matching/primary.csv), the 95% limits and accuracy use fractions. Correct drug-pair counts give half credit for ties. The two ordering runs have suffixes 22 and 251. `Pair fit` uses a single fitted direction without generator updates. `Earlier` indicates the previous training panel. `restored` indicates extra lines on the earlier amounts. The earlier linear ParticleGAN searches are labeled `prior`. The [differences](matching/changes.csv) subtract the reference from the named method within each family draw. The [decision table](matching/decisions.csv) applies the thresholds to both seeds. Only `highest,all,drugs` is primary. All other groups and both weighting rules are in [scores](matching/scores.csv.gz) and [contrasts](matching/contrasts.csv.gz).

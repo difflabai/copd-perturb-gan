@@ -43,6 +43,18 @@ figure h2{font-size:1.4rem;margin-top:0}
 .track{height:.9rem;background:var(--dim);border-radius:.18rem;overflow:hidden;margin-top:.32rem}
 .track i{display:block;height:100%;background:var(--bar)}
 .track i.last{background:var(--accent)}
+.reach{display:grid;grid-template-columns:3.4rem 1fr 3rem;gap:.5rem;align-items:center;margin:.35rem 0;font-size:.93rem}
+.reach b{text-align:right}
+.reach .track{margin:0}
+#matching figure h3{margin-top:0}
+#matching .statline{margin-top:1.15rem}
+#matching .statline span{font-size:.89rem;color:var(--sub)}
+#matching .cols{margin-bottom:1.5rem}
+.match-table{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:.5rem 2rem;margin:1.1rem 0}
+.match-table table{margin:.5rem 0;line-height:1.3}
+.match-table caption{color:var(--accent);font-size:1.08rem;font-weight:700;text-align:left;padding-bottom:.2rem}
+.match-table td{white-space:nowrap}
+@media(min-width:821px) and (max-width:1020px){.match-table{grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.match-table table{font-size:.87rem}}
 figcaption{border-top:1px solid var(--line);margin-top:1.2rem;padding-top:.85rem}
 .links{padding:.75rem 0;border-bottom:1px solid var(--line);font-size:.93rem}
 .links a{padding:.2rem .1rem;font-weight:550}

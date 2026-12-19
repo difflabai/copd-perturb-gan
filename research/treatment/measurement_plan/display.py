@@ -1042,6 +1042,107 @@ def head_records(data):
     ).replace("<", "\\u003c")
 
 
+def matching_panel():
+    base = HERE / "matching"
+    q = load(base / "primary.csv")
+    delta = load(base / "changes.csv")
+    calls = load(base / "decisions.csv")
+    counts = load(base / "counts.csv")
+    examples = load(base / "examples.csv")
+    selected = calls[
+        calls.rule.eq("highest") & calls.group.eq("all") & calls.weight.eq("drugs")
+    ]
+    inputs = examples[
+        examples.panel.eq("examples")
+        & examples.test.eq("split")
+        & examples.view.eq("direct")
+    ].set_index("disease")
+    t = q.pivot(index="disease", columns="method", values="accuracy").loc[DISEASES]
+    scores = [
+        "fitted ParticleGAN 22",
+        "fitted ParticleGAN 251",
+        "Pair fit",
+        "CellGemma only",
+    ]
+    if (
+        len(selected) != 12
+        or selected[["stage_gain", "credit", "prefer"]].any().any()
+        or inputs.loc[DISEASES, "positive_drugs"].tolist() != [3, 2, 0]
+        or not inputs.all_warnings.eq(inputs.positive_drugs).all()
+        or (t[scores] * 100).round(1).values.tolist()
+        != [[55, 56, 55.6, 55.9], [53.7, 52.9, 51, 53.5], [55, 40, 55, 65]]
+    ):
+        raise ValueError("Review conclusions about training data")
+    hit = counts[counts.rule.eq("highest") & counts.group.eq("all")].set_index(
+        "disease"
+    )
+    plots = []
+    summary = []
+    table = []
+    for i, d in enumerate(DISEASES):
+        block = load(base / d / "coverage.csv.gz")
+        pairs = block[block.rule.eq("highest")]
+        completion = load(base / d / "completion.csv")
+        if (
+            len(completion) != 8
+            or not completion.status.eq("completed").all()
+            or len(pairs) != hit.at[d, "pairs"]
+        ):
+            raise ValueError("Changed test scope")
+        start, end = [int(pairs[c + "_three"].ge(30).sum()) for c in ("old", "full")]
+        typical = [int(pairs[c + "_three"].median()) for c in ("old", "full")]
+        if [start, end, len(pairs), *typical] != [
+            [695, 1979, 2503, 4, 101],
+            [357, 886, 2633, 6, 18],
+            [20, 20, 20, 52, 52],
+        ][i]:
+            raise ValueError("Training coverage changed")
+        x = load(base / d / "training.csv.gz")
+        n = int(x.prior_n.gt(0).sum())
+        summary.append(
+            {
+                "disease": d,
+                "test_pairs": len(pairs),
+                "previous_amounts": n,
+                "complete_amounts": len(x),
+                "previous_typical": typical[0],
+                "complete_typical": typical[1],
+                "earlier_above_minimum": start,
+                "now_above_minimum": end,
+                "training_positives": inputs.at[d, "positive_drugs"],
+                "growth_warnings": inputs.at[d, "all_warnings"],
+            }
+        )
+        bars = []
+        for tag, num in (("Before", start), ("Now", end)):
+            mark = "last" if tag == "Now" else ""
+            bars.append(
+                f'<div class="reach"><span>{tag}</span><div class="track" aria-hidden="true"><i class="{mark}" style="width:{num / len(pairs) * 100:.4f}%"></i></div><b>{num:,}</b></div>'
+            )
+        plots.append(
+            f'<div class="statline"><strong>{LABELS[d]}</strong><span>out of {len(pairs):,}</span></div>'
+            + "".join(bars)
+        )
+        table.append(
+            f"<table><caption>{LABELS[d]}</caption><tbody>"
+            f'<tr><th scope="row">ParticleGAN</th><td>{t.at[d, scores[0]]:.1%} / {t.at[d, scores[1]]:.1%}</td></tr>'
+            f'<tr><th scope="row">Simple rule</th><td>{t.at[d, scores[2]]:.1%}</td></tr>'
+            f'<tr><th scope="row">CellGemma alone</th><td>{t.at[d, scores[3]]:.1%}</td></tr></tbody></table>'
+        )
+    if sum(r["complete_amounts"] - r["previous_amounts"] for r in summary) != 1509:
+        raise ValueError("Restoration count")
+    return (
+        "\n".join(plots),
+        "\n".join(table),
+        {
+            "training-matches": pd.DataFrame(summary),
+            "matched-accuracy": q,
+            "matched-changes": delta,
+            "training-signals": examples,
+        },
+    )
+
+
 def proposal_panel():
     f = HERE / "proposals"
     decisions = load(f / "decision.csv")
@@ -1553,6 +1654,7 @@ def display(check):
     g, support_files = support_panel(g)
     g, train_graph, train_files = training_panel(g, tests)
     g, family_files = family_panel(g)
+    matched_plot, matched_rows, matched_files = matching_panel()
     new_bars, new_rows, proposal_files = proposal_panel()
     graph, comparisons, head_files = head_panel()
     records = [status(r) for r in g.itertuples()]
@@ -1711,6 +1813,8 @@ def display(check):
     for key, part in {
         "BUDGET": table,
         "PAIRGRAPH": graph,
+        "MATCHPLOT": matched_plot,
+        "MATCHROWS": matched_rows,
         "PROPOSALROWS": new_rows,
         "PROPOSALBARS": new_bars,
         "PAIRRECORDS": comparisons,
@@ -1822,6 +1926,7 @@ def display(check):
         **train_files,
         **family_files,
         **head_files,
+        **matched_files,
         **proposal_files,
         **family_scores(),
         **matched_panel(),
