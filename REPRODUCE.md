@@ -1,6 +1,10 @@
 # Reproduce the smoking-related COPD pilot
 
-The [current treatment runs](research/treatment/current_v17/README.md) use ParticleGAN 0.19.0 with the ALZ Unified v17 recipe. The commands below replay the earlier EMPF pilot. For that historical version only, install `particlegan==0.10.0` after the project requirements in a separate environment.
+For the [current ParticleGAN 0.19.0 training comparison](research/treatment/current_v17/RELEASE.md#run-the-current-training-comparison), run `python scripts/train.py` after preparing the source matrices. It uses the Unified v21 recipe by default. Use `--recipe unified_v17` for the same mixed training with the ALZ recipe. Use `--verify-only` to check saved models without downloading data.
+
+## Earlier EMPF experiments
+
+The commands below replay the earlier EMPF pilot. For that historical version only, install `particlegan==0.10.0` after the project requirements in a separate environment.
 
 Run from the repository root with Python 3.11. The local environment is available at `.venv/bin/python`. A clean installation needs a CUDA-enabled PyTorch build for CellGemma. The CPU analyses and saved-checkpoint replay use the same environment. The original run used PyTorch 2.14.1+cu130 and an RTX A6000 for the Google model. The frozen local ParticleGAN wheel and the PyPI 0.10.0 wheel contained identical Python source in all 93 modules. The drug panel contains the PubChem identifiers and exact molecular structures. [Requirements](requirements.txt) · [Chemical structures](data/compounds.csv)
 
@@ -28,7 +32,7 @@ done
 python scripts/compare_arms.py
 ```
 
-For a new fit after preparing the cohort, `python scripts/train.py --workers 6` prepares the folds and trains the corrected all-cell model with nested duration selection. The explicit pilot flag above reproduces the historical comparison.
+After preparing the cohort, `python scripts/train.py --arm native_all --workers 6` prepares the folds and trains the corrected all-cell model with nested duration selection. The explicit pilot flag above reproduces the historical comparison.
 
 The acquisition manifest pins 28 public inputs by URL, byte count and SHA-256. `fetch.py --verify-only` checks the local copies. GEO sometimes republishes series matrices with revised metadata and HGNC updates its orthology table. Drugs@FDA updates its archive regularly. A digest mismatch requires reviewing and versioning the new source before reusing these results. The five human cohorts and the mouse experiment retain their source terms. [Input manifest](data/sources.json)
 

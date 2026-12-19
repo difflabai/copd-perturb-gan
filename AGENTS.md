@@ -6,7 +6,7 @@ Choose work by the treatment decision it could change. Distinguish drug-specific
 
 Use a baseline that could plausibly win. Fit preprocessing within training donors, hold out whole donors or compounds according to the claim, and freeze the decision rule before inspecting the reserved outcomes. Check learning curves and retain negative results. Record active drug exposure, toxicity and the functional observation that would justify further study.
 
-The COPD ParticleGAN training entry point is `scripts/train.py`. It supplies categorical diagnosis labels to the released EMPF penalty and draws from all eligible training cells with equal donor weight. The [conditioning audit](protocols/conditional.md) and `scripts/conditional_checks.py` document the original integration error and its regression checks.
+Use `scripts/train.py` for the [current training comparison](research/treatment/current_v17/RELEASE.md#run-the-current-training-comparison). It gives both groups equal space in each update and passes labels on every draw. The historical EMPF runs use explicit `--arm` or `--pilot` options. See the [conditioning audit](protocols/conditional.md) and `scripts/conditional_checks.py` for that earlier study.
 
 Follow Mikkel's authenticated Ember/Ada worker instructions and use the current session's private Babel mailbox. Start with the [project report](README.md) and the [frozen study design and amendments](protocols/pilot.md).
 

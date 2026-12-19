@@ -1,6 +1,8 @@
 """Donor-held-out conditional ParticleGAN benchmark in training-defined AT2 PC space.
 
-Conditional networks follow Differential AI Lab's ALZ paper_watch/alztest/harness.py
+By default refit the current study with both diagnoses in each update.
+The explicit --pilot and --arm options retain the EMPF reproduction paths.
+Historical conditional networks follow Differential AI Lab's ALZ paper_watch/alztest/harness.py
 (03897c5, MIT license in ALZ-LICENSE). These fits start with new weights.
 """
 
@@ -246,6 +248,9 @@ def prepare_folds(*, run_pilot):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    import train_particlegan
+
+    train_particlegan.add_options(parser)
     group = parser.add_mutually_exclusive_group()
     group.add_argument(
         "--pilot",
@@ -255,16 +260,21 @@ def main():
     group.add_argument(
         "--arm",
         choices=ARMS,
-        default="native_all",
-        help="Duration-selected training arm",
+        help="Reproduce a historical EMPF duration experiment",
     )
-    parser.add_argument("--workers", type=int, default=6)
     args = parser.parse_args()
+    if not args.pilot and args.arm is None:
+        train_particlegan.run(args)
+        return
+    if args.verify_only or args.source is not None or args.recipe is not None:
+        parser.error(
+            "Use --recipe, --source and --verify-only with current training only"
+        )
     prepare_folds(run_pilot=args.pilot)
     if not args.pilot:
         from duration import run
 
-        run(args.arm, args.workers)
+        run(args.arm, 6 if args.workers is None else args.workers)
 
 
 if __name__ == "__main__":
