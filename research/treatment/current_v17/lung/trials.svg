@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="376" viewBox="0 0 680 376" role="img" aria-labelledby="title desc">
+<title id="title">Which of the four had a favorable trial result?</title>
+<desc id="desc">ParticleGAN and a measured average each selected exactly the same four molecules when paired with CellGemma. Two favorable results, one unfavorable or inconclusive and one unresolved.</desc>
+<rect width="680" height="376" rx="16" fill="#f5f8f7"/>
+<g fill="#153635" font-family="system-ui,sans-serif">
+<text x="25" y="41" font-size="24" font-weight="700">Both methods picked the same four drugs</text>
+<text x="25" y="72" font-size="17">Each had 14 drugs to choose from and used CellGemma.</text>
+<g font-size="17" font-weight="650">
+<text x="25" y="118">Drug selected</text>
+<text x="250" y="118" text-anchor="middle">ParticleGAN</text>
+<text x="410" y="118" text-anchor="middle">Average</text>
+<text x="524" y="118">Trial result</text>
+</g>
+<path d="M24 130H656M24 177H656M24 224H656M24 271H656M24 318H656" stroke="#c9d9d6"/>
+<g font-size="19">
+<g transform="translate(0,160)">
+<text x="25">Indacaterol</text>
+<g stroke="#1d6263" fill="none" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"><path d="M241 -6l6 6 12 -14M401 -6l6 6 12 -14"/></g>
+<text x="524" font-weight="600" fill="#006558">Favorable</text>
+</g>
+<g transform="translate(0,207)">
+<text x="25">Ensifentrine</text>
+<g stroke="#1d6263" fill="none" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"><path d="M241 -6l6 6 12 -14M401 -6l6 6 12 -14"/></g>
+<text x="524" font-weight="600" fill="#006558">Favorable</text>
+</g>
+<g transform="translate(0,254)">
+<text x="25">AZD1981</text>
+<g stroke="#1d6263" fill="none" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"><path d="M241 -6l6 6 12 -14M401 -6l6 6 12 -14"/></g>
+<text x="524" font-weight="600" fill="#983f2a">Missed</text>
+</g>
+<g transform="translate(0,301)">
+<text x="25">Budesonide</text>
+<g stroke="#1d6263" fill="none" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"><path d="M241 -6l6 6 12 -14M401 -6l6 6 12 -14"/></g>
+<text x="524" font-weight="600" fill="#695732">Unresolved</text>
+</g>
+</g>
+<text x="25" y="352" font-size="16">One prespecified measure per trial. A miss applies to that comparison only.</text>
+</g></svg>

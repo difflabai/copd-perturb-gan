@@ -12,9 +12,9 @@
 
 **Matching smoking history helped us spot a drug response.** In a separate trial, our revised gene score picked up a change after adding budesonide. The original score pointed the other way. [What changed in 36 people](tissue_check/README.md)
 
-**All three top growth signals failed on retest.** We checked all 1,277 entries. Only three of the six compounds tested for cluster size made larger clusters. None has shown better breathing here. [What repeated in the lab](second_donor/README.md)
+**Our gene score tracked lung function in a second study.** It didn’t help choose a drug. With CellGemma, ParticleGAN and a simple average picked the same four. Two had a favorable trial result, one missed and one was unclear. [See which four](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/LUNG.md)
 
-**We found better matches for 2,503 pairs of medicines.** Restoring missing tests gave a typical pair 101 comparable drug families, up from four. ParticleGAN picked the stronger gene response 55% and 56% of the time. A simple rule got 56%. [Compare the models](https://difflabai.github.io/copd-perturb-gan/comparisons/#matching) · [Compare any pair](https://difflabai.github.io/copd-perturb-gan/comparisons/#compare?study=copd) · [Which missing results matter?](https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#copd)
+**All three top growth signals failed on retest.** We checked all 1,277 entries. Only three of the six compounds tested for cluster size made larger clusters. None has shown better breathing here. [What repeated in the lab](second_donor/README.md)
 
 **What would change the answer?** Measure whether drugs that score well help airways clear mucus while keeping their protective barrier intact.
 
@@ -25,9 +25,11 @@
 <details>
 <summary>Lab results, clinical studies and earlier model comparisons</summary>
 
+**We found better matches for 2,503 pairs of medicines.** Restoring missing tests gave a typical pair 101 comparable drug families, up from four. ParticleGAN picked the stronger gene response 55% and 56% of the time. A simple rule got 56%. The drugs shared lab batches with training examples. [Compare the models](https://difflabai.github.io/copd-perturb-gan/comparisons/#matching) · [Compare any pair](https://difflabai.github.io/copd-perturb-gan/comparisons/#compare?study=copd) · [Which missing results matter?](https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#copd)
+
 **We found too few good examples to learn from.** Only three compounds passed the repeat gene test in the first stage of training. All three had a growth warning. [What we could learn](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/MATCHING.md) · [Earlier search](https://difflabai.github.io/copd-perturb-gan/comparisons/#proposals)
 
-**Did ParticleGAN 0.19.0 learn the difference between groups?** The new model learned the difference between lung cells from smokers with and without COPD. The direction reversed in the independent study. We can’t use it to choose a drug. [See the donor test](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/UPGRADE.md)
+**We fixed how the model learns from two groups of alveolar cells.** It now picks up the difference between training samples from smokers with and without COPD. In a second study of just four people, both the model and the measured average pointed the wrong way. We can’t use that signal to choose a drug. [Check ParticleGAN 0.19.0](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/LABELS.md)
 
 **Could more gene results settle the earlier ParticleGAN comparison?** No. One run swapped clotrimazole for moclobemide and kept the other nine picks. A hit for any shared drug helps both lists equally. That swap could add at most one hit. We required two. We can settle all 28 differences between ten-drug lists with 14 tests if we keep earlier misses, or 21 if we recheck single misses. [Four shared tests from the two earlier searches](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=both&disease=copd) · [Check the possible outcomes](https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#copd)
 

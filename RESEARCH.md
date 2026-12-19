@@ -14,9 +14,9 @@ In the original screen, **170 of 529 medicines** fell short and **359** lacked d
 
 **Matching smoking history helped us spot a drug response.** In a separate trial, our revised gene score picked up a change after adding budesonide. The original score pointed the other way. [What changed in 36 people](#tissue-check)
 
-**All three top growth signals failed on retest.** Among 817 compounds we could compare, the first reading picked five signals in five tries in the other donor. The model picked zero. Only two of the five held up with a fresh supply. None has shown better breathing here. [What repeated in the lab](#second-donor)
+**Our gene score tracked lung function in a second study.** It didn’t help choose a drug. With CellGemma, ParticleGAN and a simple average picked the same four. Two had a favorable trial result, one missed and one was unclear. [See which four](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/LUNG.md)
 
-**We found better matches for 2,503 pairs of medicines.** Restoring missing tests gave a typical pair 101 comparable drug families, up from four. ParticleGAN picked the stronger gene response 55% and 56% of the time. A simple rule got 56%. [Compare the models](https://difflabai.github.io/copd-perturb-gan/comparisons/#matching) · [Compare any pair](https://difflabai.github.io/copd-perturb-gan/comparisons/#compare?study=copd) · [Which missing results matter?](https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#copd)
+**All three top growth signals failed on retest.** Among 817 compounds we could compare, the first reading picked five signals in five tries in the other donor. The model picked zero. Only two of the five held up with a fresh supply. None has shown better breathing here. [What repeated in the lab](#second-donor)
 
 1. **Gene activity.** Did the drug move gene activity away from the pattern we saw in damaged airways? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
@@ -59,9 +59,11 @@ We gave 33 methods the same 428 medicines. For each of their ten picks, we compa
 
 ![At the high level the first and later plates agreed 64% of the time. At lower levels they agreed 57%. Both ParticleGAN retries matched 57% of the high-level comparisons.](docs/order.svg)
 
+**We found better matches for 2,503 pairs of medicines.** Restoring missing tests gave a typical pair 101 comparable drug families, up from four. ParticleGAN picked the stronger gene response 55% and 56% of the time. A simple rule got 56%. The drugs shared lab batches with training examples. [Compare the models](https://difflabai.github.io/copd-perturb-gan/comparisons/#matching) · [Compare any pair](https://difflabai.github.io/copd-perturb-gan/comparisons/#compare?study=copd) · [Which missing results matter?](https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#copd)
+
 **We found too few good examples to learn from.** Only three compounds passed the repeat gene test in the first stage of training. All three had a growth warning. [What we could learn](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/MATCHING.md) · [Earlier search](https://difflabai.github.io/copd-perturb-gan/comparisons/#proposals)
 
-**Did ParticleGAN 0.19.0 learn the difference between groups?** The new model learned the difference between lung cells from smokers with and without COPD. The direction reversed in the independent study. We can’t use it to choose a drug. [See the donor test](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/UPGRADE.md)
+**We fixed how the model learns from two groups of alveolar cells.** It now picks up the difference between training samples from smokers with and without COPD. In a second study of just four people, both the model and the measured average pointed the wrong way. We can’t use that signal to choose a drug. [Check ParticleGAN 0.19.0](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/LABELS.md)
 
 **Could more gene results settle the earlier ParticleGAN comparison?** No. One run swapped clotrimazole for moclobemide and kept the other nine picks. A hit for any shared drug helps both lists equally. That swap could add at most one hit. We required two. We can settle all 28 differences between ten-drug lists with 14 tests if we keep earlier misses, or 21 if we recheck single misses. [Four shared tests from the two earlier searches](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=both&disease=copd) · [Check the possible outcomes](https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#copd)
 
@@ -1662,6 +1664,77 @@ Growth Z above 1.96 in each of two donors. Retrospective. Five slots per method 
 | Smoking groups | 0 / 5 | 0 |
 | Three neighbors | 0 / 5 | 0 |
 | Training mean | 0 / 5 | 0 |
+
+### COPD · whole lung and drug predictions from CellGemma
+
+A prespecified trial outcome favored the medicine over placebo at nominal P below 0.05 or with a 95% interval excluding no effect. Retrospective check on the same 14 known trials. No additional patients or independent treatment test. The lists break ties by drug ID. [Source](research/treatment/current_v17/LUNG_PLAN.md) · [Registered lists](research/rounds/2026-12-19-lung-molecules/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Morgan similarity | 4 / 4 | 0 |
+| Same target and action | 4 / 4 | 0 |
+| Shared mechanism target | 4 / 4 | 0 |
+| Enrollment | 3 / 4 | 0 |
+| Other indications | 3 / 4 | 1 |
+| Target popularity | 3 / 4 | 1 |
+| CellGemma · separate state | 3 / 4 | 1 |
+| ParticleGAN with CellGemma, ChemBERTa and tau network | 3 / 4 | 0 |
+| Measured state with the same networks | 3 / 4 | 0 |
+| Joint state with the same networks | 3 / 4 | 0 |
+| Reference state with the same networks | 3 / 4 | 0 |
+| ChemBERTa and tau network | 3 / 4 | 0 |
+| Separate state with ChemBERTa only | 3 / 4 | 0 |
+| Separate state with tau network only | 3 / 4 | 0 |
+| ChemBERTa | 3 / 4 | 0 |
+| Tau and viability network | 3 / 4 | 0 |
+| Whole lung · ParticleGAN 21, shared + CellGemma | 2 / 4 | 1 |
+| Whole lung · ParticleGAN 17, shared + CellGemma | 2 / 4 | 1 |
+| Whole lung · ParticleGAN 21, separate + CellGemma | 2 / 4 | 1 |
+| Whole lung · ParticleGAN 17, separate + CellGemma | 2 / 4 | 1 |
+| Whole lung · measured + CellGemma | 2 / 4 | 1 |
+| Whole lung · measured in eight dimensions + CellGemma | 2 / 4 | 1 |
+| Airway · measured | 2 / 4 | 0 |
+| Airway · joint | 2 / 4 | 0 |
+| Airway · separate | 2 / 4 | 0 |
+| Airway · reconstruction | 2 / 4 | 0 |
+| Reference abundance | 2 / 4 | 1 |
+| CellGemma · measured state | 2 / 4 | 1 |
+| Before cell profile with the same networks | 2 / 4 | 0 |
+| CellGemma features · separate | 2 / 4 | 1 |
+| CellGemma features · joint | 2 / 4 | 1 |
+| CellGemma features · measured | 2 / 4 | 1 |
+| CellGemma features · reference | 2 / 4 | 1 |
+| CellGemma features · before profile | 2 / 4 | 0 |
+| Alveolar · measured | 1 / 4 | 1 |
+| Alveolar · joint | 1 / 4 | 1 |
+| Alveolar · separate | 1 / 4 | 1 |
+| Alveolar · reconstruction | 1 / 4 | 1 |
+| CellGemma · joint state | 1 / 4 | 0 |
+
+### COPD · whole lung and mapped targets
+
+A prespecified trial outcome favored the medicine over placebo at nominal P below 0.05 or with a 95% interval excluding no effect. Retrospective check on the same 21 known trials. No additional patients or independent treatment test. The lists break ties by drug ID. [Source](research/treatment/current_v17/LUNG_PLAN.md) · [Registered lists](research/rounds/2026-12-19-lung-programs/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Other indications | 4 / 5 | 1 |
+| Target popularity | 4 / 5 | 1 |
+| Whole lung · measured | 3 / 5 | 0 |
+| Enrollment | 3 / 5 | 0 |
+| Reference abundance | 3 / 5 | 1 |
+| Airway · measured | 2 / 5 | 0 |
+| Airway · separate | 2 / 5 | 0 |
+| Airway · reconstruction | 2 / 5 | 0 |
+| Whole lung · ParticleGAN 21, shared | 1 / 5 | 0 |
+| Whole lung · ParticleGAN 17, shared | 1 / 5 | 0 |
+| Whole lung · ParticleGAN 21, separate | 1 / 5 | 0 |
+| Whole lung · ParticleGAN 17, separate | 1 / 5 | 0 |
+| Whole lung · measured in eight dimensions | 1 / 5 | 0 |
+| Airway · joint | 1 / 5 | 0 |
+| Alveolar · measured | 1 / 5 | 0 |
+| Alveolar · joint | 1 / 5 | 0 |
+| Alveolar · separate | 1 / 5 | 1 |
+| Alveolar · reconstruction | 1 / 5 | 1 |
 
 <!-- end follow-ups -->
 

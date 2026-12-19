@@ -49,8 +49,8 @@
       <p><strong>We checked 123 medicines at two amounts, up from 45.</strong> None passed the repeat gene test. <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#gemma">Another 50 fell short at one amount</a>. For 65 of the 68 incomplete pairs, <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=bothtrained&amp;disease=copd">we now have training examples at both amounts</a>. We still need results in the lung cells.</p>
 <p><strong>Losartan is worth studying for serious flare-ups.</strong> Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. <a href="#trial-events">Compare the two trials</a></p>
 <p><strong>Matching smoking history helped us spot a drug response.</strong> In a separate trial, our revised gene score picked up a change after adding budesonide. The original score pointed the other way. <a href="#tissue-check">What changed in 36 people</a></p>
+<p><strong>Our gene score tracked lung function in a second study.</strong> It didn’t help choose a drug. With CellGemma, ParticleGAN and a simple average picked the same four. Two had a favorable trial result, one missed and one was unclear. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/LUNG.md">See which four</a></p>
 <p><strong>All three top growth signals failed on retest.</strong> Among 817 compounds we could compare, the first reading picked five signals in five tries in the other donor. The model picked zero. Only two of the five held up with a fresh supply. None has shown better breathing here. <a href="#second-donor">What repeated in the lab</a></p>
-<p><strong>We found better matches for 2,503 pairs of medicines.</strong> Restoring missing tests gave a typical pair 101 comparable drug families, up from four. ParticleGAN picked the stronger gene response 55% and 56% of the time. A simple rule got 56%. <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#matching">Compare the models</a> · <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#compare?study=copd">Compare any pair</a> · <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#copd">Which missing results matter?</a></p>
 
       <details id="checks">
         <summary>What were the two checks?</summary>
@@ -123,8 +123,9 @@
         <details><summary>View as a table</summary><table><caption>Which drug changed gene activity more?</caption><thead><tr><th scope="col">Comparison</th><th scope="col">High level</th><th scope="col">Lower levels</th></tr></thead><tbody><tr><th scope="row">Lab repeats</th><td>63.7%</td><td>57.1%</td></tr><tr><th scope="row">Other cells</th><td>56.9%</td><td>53.4%</td></tr><tr><th scope="row">Regression</th><td>57.5%</td><td>54.0%</td></tr><tr><th scope="row">ParticleGAN 1</th><td>56.5%</td><td>53.8%</td></tr><tr><th scope="row">ParticleGAN 2</th><td>56.9%</td><td>54.4%</td></tr></tbody></table></details>
         <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/plate_order/orders.csv">Source data</a>
       </figcaption>
-    </figure><p><strong>We found too few good examples to learn from.</strong> Only three compounds passed the repeat gene test in the first stage of training. All three had a growth warning. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/MATCHING.md">What we could learn</a> · <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#proposals">Earlier search</a></p>
-<p><strong>Did ParticleGAN 0.19.0 learn the difference between groups?</strong> The new model learned the difference between lung cells from smokers with and without COPD. The direction reversed in the independent study. We can’t use it to choose a drug. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/UPGRADE.md">See the donor test</a></p>
+    </figure><p><strong>We found better matches for 2,503 pairs of medicines.</strong> Restoring missing tests gave a typical pair 101 comparable drug families, up from four. ParticleGAN picked the stronger gene response 55% and 56% of the time. A simple rule got 56%. The drugs shared lab batches with training examples. <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#matching">Compare the models</a> · <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#compare?study=copd">Compare any pair</a> · <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#copd">Which missing results matter?</a></p>
+<p><strong>We found too few good examples to learn from.</strong> Only three compounds passed the repeat gene test in the first stage of training. All three had a growth warning. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/MATCHING.md">What we could learn</a> · <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#proposals">Earlier search</a></p>
+<p><strong>We fixed how the model learns from two groups of alveolar cells.</strong> It now picks up the difference between training samples from smokers with and without COPD. In a second study of just four people, both the model and the measured average pointed the wrong way. We can’t use that signal to choose a drug. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/LABELS.md">Check ParticleGAN 0.19.0</a></p>
 <p><strong>Could more gene results settle the earlier ParticleGAN comparison?</strong> No. One run swapped clotrimazole for moclobemide and kept the other nine picks. A hit for any shared drug helps both lists equally. That swap could add at most one hit. We required two. We can settle all 28 differences between ten-drug lists with 14 tests if we keep earlier misses, or 21 if we recheck single misses. <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=both&amp;disease=copd">Four shared tests from the two earlier searches</a> · <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#copd">Check the possible outcomes</a></p>
 <p><strong>For 209 of the 359, we need different lab tests.</strong> Even if we changed the blood estimate, every available pair missed the gene target or raised a growth warning. <a href="#missing-tests">See what’s missing</a></p>
 <p><strong>Can we use a six-hour test to fill a gap?</strong> It spotted 6 of 23 gene changes we saw at 24 hours. It also flagged 10 that fell short later. <a href="#time-check">Compare the same drug levels</a></p>
@@ -7435,6 +7436,321 @@
 <td>Training mean</td>
 <td style="text-align: right;">0 / 5</td>
 <td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="copd--whole-lung-and-drug-predictions-from-cellgemma" class="level3">
+<h3>COPD · whole lung and drug predictions from CellGemma</h3>
+<p>A prespecified trial outcome favored the medicine over placebo at nominal P below 0.05 or with a 95% interval excluding no effect. Retrospective check on the same 14 known trials. No additional patients or independent treatment test. The lists break ties by drug ID. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/LUNG_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-19-lung-molecules/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Morgan similarity</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Same target and action</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Shared mechanism target</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Enrollment</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Other indications</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Target popularity</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma · separate state</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN with CellGemma, ChemBERTa and tau network</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured state with the same networks</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Joint state with the same networks</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reference state with the same networks</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ChemBERTa and tau network</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate state with ChemBERTa only</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate state with tau network only</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ChemBERTa</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Tau and viability network</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Whole lung · ParticleGAN 21, shared + CellGemma</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Whole lung · ParticleGAN 17, shared + CellGemma</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Whole lung · ParticleGAN 21, separate + CellGemma</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Whole lung · ParticleGAN 17, separate + CellGemma</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Whole lung · measured + CellGemma</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Whole lung · measured in eight dimensions + CellGemma</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Airway · measured</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Airway · joint</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Airway · separate</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Airway · reconstruction</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reference abundance</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma · measured state</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Before cell profile with the same networks</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma features · separate</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma features · joint</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma features · measured</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma features · reference</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma features · before profile</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Alveolar · measured</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Alveolar · joint</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Alveolar · separate</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Alveolar · reconstruction</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma · joint state</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="copd--whole-lung-and-mapped-targets" class="level3">
+<h3>COPD · whole lung and mapped targets</h3>
+<p>A prespecified trial outcome favored the medicine over placebo at nominal P below 0.05 or with a 95% interval excluding no effect. Retrospective check on the same 21 known trials. No additional patients or independent treatment test. The lists break ties by drug ID. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/LUNG_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-19-lung-programs/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Other indications</td>
+<td style="text-align: right;">4 / 5</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Target popularity</td>
+<td style="text-align: right;">4 / 5</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Whole lung · measured</td>
+<td style="text-align: right;">3 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Enrollment</td>
+<td style="text-align: right;">3 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reference abundance</td>
+<td style="text-align: right;">3 / 5</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Airway · measured</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Airway · separate</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Airway · reconstruction</td>
+<td style="text-align: right;">2 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Whole lung · ParticleGAN 21, shared</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Whole lung · ParticleGAN 17, shared</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Whole lung · ParticleGAN 21, separate</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Whole lung · ParticleGAN 17, separate</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Whole lung · measured in eight dimensions</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Airway · joint</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Alveolar · measured</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Alveolar · joint</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Alveolar · separate</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Alveolar · reconstruction</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">1</td>
 </tr>
 </tbody>
 </table>
