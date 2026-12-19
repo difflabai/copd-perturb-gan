@@ -1042,6 +1042,55 @@ def head_records(data):
     ).replace("<", "\\u003c")
 
 
+def proposal_panel():
+    f = HERE / "proposals"
+    decisions = load(f / "decision.csv")
+    attempts = load(f / "completion.csv")
+    sets = load(f / "diversity.csv")
+    measures = load(f / "scores.csv")
+    exact = measures[
+        measures.primary & measures.scope.eq("complete") & measures.test.eq("head")
+    ]
+    table = exact.pivot(index="study", columns="method", values="accuracy").loc[
+        DISEASES
+    ]
+    arms = ["v21-linear 22", "v21-linear 251", "Full ridge"]
+    counts = sets[sets.panel.eq("family")].set_index("arm")
+    if (
+        decisions.ordering.any()
+        or decisions.generator.any()
+        or len(attempts) != 180
+        or attempts[attempts.status.ne("completed")].arm.value_counts().to_dict()
+        != {"v17-linear": 5}
+        or not counts.loc[["v17-tanh", "v21-linear"], "finished"].eq(30).all()
+        or counts.loc[["v17-tanh", "v21-linear"], "drug_lists"].round(2).tolist()
+        != [1.17, 20.17]
+        or (table[arms] * 100).round(1).values.tolist()
+        != [[50.9, 47.4, 53.3], [53.7, 54.8, 55.9], [40, 35, 60]]
+    ):
+        raise ValueError("Review the ParticleGAN conclusion")
+    bars = []
+    for arm, label in [
+        ("v17-tanh", "Earlier recipe"),
+        ("v21-linear", "New recipe"),
+        ("Untrained", "Before any training"),
+    ]:
+        n = counts.at[arm, "drug_lists"]
+        mark = "last" if arm == "v21-linear" else ""
+        bars.append(
+            f'<div class="statline"><span>{label}</span><b>{n:.1f}</b></div><div aria-hidden="true" class="track"><i class="{mark}" style="width:{n / 24 * 100:.4f}%"></i></div>'
+        )
+    cells = []
+    for k, row in table.iterrows():
+        rates = "".join(f"<td>{row[name]:.1%}</td>" for name in arms)
+        cells.append(f'<tr><th scope="row">{LABELS[k]}</th>{rates}</tr>')
+    return (
+        "\n".join(bars),
+        "\n".join(cells),
+        {"proposal-accuracy": exact, "proposal-search": sets},
+    )
+
+
 def head_panel():
     data = {
         k: pd.concat(
@@ -1504,6 +1553,7 @@ def display(check):
     g, support_files = support_panel(g)
     g, train_graph, train_files = training_panel(g, tests)
     g, family_files = family_panel(g)
+    new_bars, new_rows, proposal_files = proposal_panel()
     graph, comparisons, head_files = head_panel()
     records = [status(r) for r in g.itertuples()]
     records.sort(
@@ -1661,6 +1711,8 @@ def display(check):
     for key, part in {
         "BUDGET": table,
         "PAIRGRAPH": graph,
+        "PROPOSALROWS": new_rows,
+        "PROPOSALBARS": new_bars,
         "PAIRRECORDS": comparisons,
         "TRAINING": train_graph,
         "FAMILY": bars(
@@ -1770,6 +1822,7 @@ def display(check):
         **train_files,
         **family_files,
         **head_files,
+        **proposal_files,
         **family_scores(),
         **matched_panel(),
         "comparisons": g,

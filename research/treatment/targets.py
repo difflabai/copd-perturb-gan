@@ -17,7 +17,7 @@ ROOT = HERE.parents[1]
 
 @torch.no_grad()
 def generator_direction():
-    assert version("particlegan") == "0.18.1"
+    assert version("particlegan") == "0.19.0"
     spec = configuration(HERE)
     assert spec["recipe"] == "unified_v17"
     params = spec["variants"]["primary"]

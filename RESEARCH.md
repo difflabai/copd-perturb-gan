@@ -59,7 +59,11 @@ We gave 33 methods the same 428 medicines. For each of their ten picks, we compa
 
 ![At the high level the first and later plates agreed 64% of the time. At lower levels they agreed 57%. Both ParticleGAN retries matched 57% of the high-level comparisons.](docs/order.svg)
 
-**Would more gene results justify switching to the latest ParticleGAN rankings?** No. One run swapped clotrimazole for moclobemide and kept the other nine picks. A hit for any shared drug helps both lists equally. That swap could add at most one hit. We required two. We can settle all 28 differences between ten-drug lists with 14 tests if we keep earlier misses, or 21 if we recheck single misses. [Four shared tests from the two earlier searches](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=both&disease=copd) · [Check the possible outcomes](https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#copd)
+**The new ParticleGAN recipe tried more options.** In 24 tries it proposed about 20 different top-ten lists, up from about one. On 2,503 pairs, its two runs picked the stronger gene response 51% and 47% of the time. Regression got 53%. [Compare the searches](https://difflabai.github.io/copd-perturb-gan/comparisons/#proposals)
+
+**Did ParticleGAN 0.19.0 learn the difference between groups?** The new model learned the difference between lung cells from smokers with and without COPD. The direction reversed in the independent study. We can’t use it to choose a drug. [See the donor test](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/UPGRADE.md)
+
+**Could more gene results settle the earlier ParticleGAN comparison?** No. One run swapped clotrimazole for moclobemide and kept the other nine picks. A hit for any shared drug helps both lists equally. That swap could add at most one hit. We required two. We can settle all 28 differences between ten-drug lists with 14 tests if we keep earlier misses, or 21 if we recheck single misses. [Four shared tests from the two earlier searches](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=both&disease=copd) · [Check the possible outcomes](https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#copd)
 
 **For 209 of the 359, we need different lab tests.** Even if we changed the blood estimate, every available pair missed the gene target or raised a growth warning. [See what’s missing](#missing-tests)
 
@@ -69,7 +73,7 @@ We gave 33 methods the same 428 medicines. For each of their ten picks, we compa
 
 **Two early hits didn’t repeat.** Vorinostat and nadolol cleared our gene target at six hours in one lab. Both missed at 24 hours in another. Neither test measured breathing. [See the chart](#donor-check)
 
-ParticleGAN 0.18.1 helped us combine four clues about each drug. We used its chemical structure, predictions from our trained models, Google’s CellGemma results and measurements in other cells. ParticleGAN also generated cell profiles for CellGemma. We saved each method’s ten choices before checking them against the lab results.
+In the earlier search we used ParticleGAN 0.18.1 to combine four clues about each drug. We used its chemical structure, predictions from our trained models, Google’s CellGemma results and measurements in other cells. ParticleGAN also generated cell profiles for CellGemma. We saved each method’s ten choices before checking them against the lab results.
 
 The earlier test counted a single gene result. Chemical similarity found four in ten and ParticleGAN found one in ten in each run. [Original scores](research/treatment/repurpose/performance.csv)
 

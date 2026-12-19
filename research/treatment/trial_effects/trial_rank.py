@@ -97,7 +97,7 @@ def structures(d, drugs):
 
 def model_tables(s):
     source = therapy(s).parent
-    if VERSION != "0.18.1" or configuration()["recipe"] != "unified_v17":
+    if VERSION != "0.19.0" or configuration()["recipe"] != "unified_v17":
         raise ValueError("ParticleGAN release or formulation mismatch")
     for ref in pd.read_csv(source / "human_targets/model_inputs.csv").itertuples():
         if (

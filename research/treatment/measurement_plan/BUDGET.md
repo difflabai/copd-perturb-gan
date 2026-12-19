@@ -1,6 +1,6 @@
 # Which missing tests matter?
 
-**We don’t need more gene results to decide whether to switch to the latest ParticleGAN rankings.** None of the three studies can meet the [rules we set for switching](EXTEND_PLAN.md) on these ten-drug lists with the existing growth data. If that’s the only decision, stop here.
+**We don’t need more gene results to decide whether to switch to the 18 December ParticleGAN rankings.** None of the three studies can meet the [rules we set for switching](EXTEND_PLAN.md) on these ten-drug lists with the existing growth data. If that’s the only decision, stop here.
 
 If we want the score differences, **55 tests would narrow every difference to at most two adjacent values. All 68 would settle every difference.** That’s out of 710 gaps in the original drug search. These are lab checks. The other gaps may matter to a new search or to an individual drug. We have not measured any of the 68. Knowing which search found more gene hits cannot tell us whether a drug will help patients.
 
@@ -37,7 +37,7 @@ One test checks one drug in a single study at two fixed amounts. All four gene r
 | Alzheimer’s | 11 | 26 | 9 | 46 |
 | **All studies** | **19** | **36** | **13** | **68** |
 
-1. **Start with the 19 shared tests** if we still want the earlier comparisons. All 19 help both earlier searches. Eighteen also check the latest version. We’d know 19 of 84 differences exactly, up from three today. The widest remaining range would still span 13 hits.
+1. **Start with the 19 shared tests** if we still want the earlier comparisons. All 19 help both earlier searches. Eighteen also check the third version. We’d know 19 of 84 differences exactly, up from three today. The widest remaining range would still span 13 hits.
 2. **Add 36 tests for a total of 55.** We’d know 49 differences exactly, including 18 in COPD, 23 in osteoporosis and eight in Alzheimer’s. Each of the other 35 would have two possible values one apart, such as a tie or a one-hit lead. We can guarantee this before seeing any new results. If our goal were to finish as many comparisons as possible, a simpler order by number of comparisons affected would finish 63 at the same cost, but could leave some ranges three hits wide.
 3. **Add 13 more only if exact differences matter.** Measuring all three sets separately would take 29 + 40 + 60 tests. Sharing the same results removes 61 duplicate tests. The two earlier searches need 50 distinct tests and the latest needs 60. They share 42. If the earlier 50 have already been run, we need 11 additional tests to get within one hit or 18 for exact differences.
 

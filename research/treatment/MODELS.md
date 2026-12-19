@@ -1,8 +1,10 @@
 # Which ParticleGAN and formulation ran?
 
-The current treatment cell-profile fits in all three projects use [ParticleGAN 0.18.1](https://pypi.org/project/particlegan/0.18.1/) and the same [ALZ Unified v17 settings](formulation.json). We checked the latest published version on 15 December 2026. The active file gives the current release and wheel. We keep the [archived source](formulation.source.json) byte for byte to verify provenance. All recipe settings must match exactly. A checkpoint carries the source hash and its own actual training release. The running package version is checked separately in [the training code](current_v17/v17.py) and against each saved model. The wheel SHA-256 is `6376c5f4698f4a7979edca83673beae8c64060eb024c1145489747b0e6128385`.
+The reference cell-profile fits in all three projects use [ParticleGAN 0.19.0](https://pypi.org/project/particlegan/0.19.0/) and the same [ALZ Unified v17 settings](formulation.json). We checked the latest published version on 19 December 2026. The active file gives the current release and wheel. We keep the [archived source](formulation.source.json) byte for byte to verify provenance. All recipe settings must match exactly. A checkpoint carries the source hash and its own actual training release. The running package version is checked separately in [the training code](current_v17/v17.py) and against each saved model. The wheel SHA-256 is `c2e5b72b48c23f96ed63e1dff03a1dbc17fe6a707843c09b1b2050c4cb0727a4`.
 
 **The release change did not change any stored cell profile.** Of 134 runs, all matched at all three checkpoints, with 2,406 matching fields across the files. See [lung](current_v17/RELEASE.md), [bone](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/RELEASE.md) and [brain](https://github.com/difflabai/alz-perturb-gan/blob/main/research/treatment/current_v17/RELEASE.md).
+
+**What about the new default?** We trained 18 additional pairs of models with Unified v21 after it passed a known test with separate groups. It learned the differences in the training donors. The held-out results gave no reason to replace measured averages in [lung](current_v17/UPGRADE.md), [bone](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/UPGRADE.md) or [brain](https://github.com/difflabai/alz-perturb-gan/blob/main/research/treatment/current_v17/UPGRADE.md). Training one shared model failed the artificial test and stopped there. These checks are separate from the refits below.
 
 | Training group | Splits | Joint fits | Pairs of separate fits |
 | --- | ---: | ---: | ---: |
@@ -18,7 +20,11 @@ Across 32 tissue and fold combinations we reproduced the final outputs from **64
 
 We also [trained baseline outcome models in people](https://github.com/difflabai/alz-perturb-gan/blob/89456b8/research/treatment/monitoring/fit_checks.csv) with both settings from ALZ. The 54 original runs record 0.18.0. All 54 were replayed and [trained again on 0.18.1](https://github.com/difflabai/alz-perturb-gan/blob/main/research/treatment/monitoring/fit_checks_181.csv). The two variants gave identical draws at matched checkpoints. We count them as a single result.
 
-The [N-acetylcysteine study](acetylcysteine/README.md) adds 12 separate participant-level runs on 0.18.0 with the primary v17 settings. These cover three folds, two training sizes and two seeds. We checked all [36 sets of draws](acetylcysteine/fit_checks.csv) from private weights and [retrained on 0.18.1](acetylcysteine/fit_checks_181.csv) with identical draws. This is a time-to-first-event comparison, separate from the tissue models above.
+The [N-acetylcysteine study](acetylcysteine/README.md) adds 12 separate participant-level runs on 0.18.0 with the primary v17 settings. These cover three folds, two training sizes and two seeds. We checked all [36 sets of draws](acetylcysteine/fit_checks.csv) from private weights, [retrained on 0.18.1](acetylcysteine/fit_checks_181.csv) and [repeated all 12 on 0.19.0](acetylcysteine/fit_checks_190.csv) with identical draws. This is a time-to-first-event comparison, separate from the tissue models above.
+
+## Drug rankings on 0.19.0
+
+We ran [180 searches](measurement_plan/PROPOSALS.md) with the same 16 inputs. Switching the package alone reproduced every one of the 36 prior searches at every checkpoint. With Unified v21 and a linear output, 24 attempts generated about 20 different top-ten lists, up from about one. Five v17 linear runs failed. No option reliably improved the order of measured responses.
 
 ## Earlier uses of the generator
 
@@ -38,10 +44,10 @@ Run this check from the COPD treatment directory in the [pinned environment](req
 python -B verify_models.py "$LUNG" "$BONE" "$NEURON"
 ```
 
-[The script](verify_models.py) checks the installed release, dependency pins, recipe digest, source agreement, training digests between fits, checkpoint structure and numerical replay. It uses no individual records. Rebuilding each split from the original donors is a separate check in each linked analysis. We also [refit six COPD controls](current_v17/refit.py) on 0.18.1 with the original omitted penalty label. All six matched the archived generator parameters and particle centers exactly. These six controls are additional to the table. [Google CellGemma](generate.py) supplies a separate, frozen comparator.
+[The script](verify_models.py) checks the installed release, dependency pins, recipe digest, source agreement, training digests between fits, checkpoint structure and numerical replay. It uses no individual records. Rebuilding each split from the original donors is a separate check in each linked analysis. We also [refit six COPD controls](current_v17/refit.py) on 0.19.0 with the original omitted penalty label. All six matched the archived generator parameters and particle centers exactly. These six controls are additional to the table. [Google CellGemma](generate.py) supplies a separate, frozen comparator.
 
-To check the package itself, obtain the [published wheel](https://pypi.org/project/particlegan/0.18.1/#files) and run [the wheel audit](verify_wheel.py) with the interpreter used for the analysis. It checks the SHA-256, the import path and every installed Python file. All **269 files** matched in the shared treatment environment. The optional `--latest` flag also compares the version and hash with live PyPI metadata. A mismatch stops the check. Keep the old environment for replay and test the new release before using it for inference.
+To check the package itself, obtain the [published wheel](https://pypi.org/project/particlegan/0.19.0/#files) and run [the wheel audit](verify_wheel.py) with the interpreter used for the analysis. It checks the SHA-256, the import path and every installed Python file. All **280 files** matched in the shared treatment environment. The optional `--latest` flag also compares the version and hash with live PyPI metadata. A mismatch stops the check. Keep the old environment for replay and test the new release before using it for inference.
 
 ```sh
-python -B verify_wheel.py /path/to/particlegan-0.18.1-py3-none-any.whl --latest
+python -B verify_wheel.py /path/to/particlegan-0.19.0-py3-none-any.whl --latest
 ```

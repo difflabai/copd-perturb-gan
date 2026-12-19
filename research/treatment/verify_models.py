@@ -15,7 +15,7 @@ from independent import replay as replay_separate
 from refit import replay_control
 from v17 import SEEDS, SPEC_HASH, VERSION, configuration, replay
 
-RELEASE = "0.18.1"
+RELEASE = "0.19.0"
 COUNTS = {
     "lung": {"current_v17": 3, "basal": 4, "cilia": 10},
     "bone": {"current_v17": 3},

@@ -74,7 +74,19 @@ def checkpoint_config(cfg, cache, train):
     # The original signatures bind the entire formulation, including the wheel SHA.
     # Select the historical metadata only for replay of existing historical states.
     complete = all((cache / f"{step}.npz").is_file() for step in STEPS)
-    if train or not complete or (cache / "release.txt").exists():
+    marker = cache / "release.txt"
+    if (
+        not train
+        and complete
+        and marker.exists()
+        and marker.read_text().strip() == "0.18.1"
+    ):
+        return {
+            **cfg,
+            "release": "0.18.1",
+            "wheel_sha256": "6376c5f4698f4a7979edca83673beae8c64060eb024c1145489747b0e6128385",
+        }
+    if train or not complete or marker.exists():
         if (
             not train
             and complete
@@ -190,6 +202,9 @@ def verify_fits(rows, write):
     if releases == {ARCHIVE_RELEASE}:
         save("fit_checks.csv", rows, False)
         return
+    if releases == {"0.18.1"}:
+        save("fit_checks_181.csv", rows, False)
+        return
     if releases != {VERSION}:
         raise ValueError("Mixed or unrecognized releases")
     # The training signature includes package and wheel. Compare each new signature
@@ -207,7 +222,14 @@ def verify_fits(rows, write):
     )
     skip = ["training", "release"]
     pd.testing.assert_frame_equal(old.drop(columns=skip), now.drop(columns=skip))
-    save("fit_checks_181.csv", rows, write)
+    prior = pd.read_csv(Path(__file__).with_name("fit_checks_181.csv"), dtype=str)
+    if (
+        set(prior.release) != {"0.18.1"}
+        or (rows.training.to_numpy() == prior.training.to_numpy()).any()
+    ):
+        raise ValueError("Expected distinct signatures from the previous release")
+    pd.testing.assert_frame_equal(prior.drop(columns=skip), now.drop(columns=skip))
+    save("fit_checks_190.csv", rows, write)
 
 
 def predictions(data, folds, train, write):

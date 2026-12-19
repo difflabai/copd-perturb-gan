@@ -224,3 +224,26 @@ python -B display.py --check
 ```
 
 To rebuild, omit `--check` on budget.py, repeat_budget.py and then display.py. The latter also writes the [calculator](../../../docs/comparisons/plan.html) with the data, style and script included. Open that file directly to use it offline. The separate links to the report, full tables and methods require their files. See [BUDGET.md](BUDGET.md) for the original calculation and [REPEAT_BUDGET.md](REPEAT_BUDGET.md) for the separate fresh tests after single misses. The second check reads each repository’s individual plate archive at the exact levels in the frozen questions and recomputes their counts against the stored cutoffs.
+
+## Repeat the 0.19.0 proposal test
+
+Use the [current 0.19.0 environment](../requirements.txt) with one CPU thread as above. The first command restores the entire draw archive into a temporary directory and independently repeats selection and prediction without training. The second reuses the published assays. Both verify the checked-in files.
+
+```sh
+export CUDA_VISIBLE_DEVICES=""
+unset MKL_CBWR
+python -B proposal_freeze.py
+python -B proposal_score.py --check
+python -B -m unittest test_proposals
+```
+
+For a full refit allocate a separate cache. The two training commands can take hours. The first 14 runs are synthetic. Each of the next 180 searches reads development scores only. The final command checks every intermediate draw, choice and prediction against the archived run. Different linear algebra implementations may change the search. Keep all numerical failures.
+
+```sh
+CACHE_PG="$(mktemp -d)"
+python -B proposal_model.py "$CACHE_PG/positive" $(seq 0 13)
+python -B proposal_fit.py "$CACHE_PG"
+python -B proposal_freeze.py "$CACHE_PG" --check
+```
+
+Use `--workers N --worker I` on the fit command with I from zero through N minus one to distribute the work. `--resume` skips saved files, including failed fits. The [older snapshot](https://github.com/difflabai/copd-perturb-gan/tree/888c9ed187d99d80be3c947cbb0be9406d703f58/research/treatment/measurement_plan) records the earlier 0.18.1 environment. [What changed](PROPOSALS.md) · [How to check the current package](../MODELS.md)

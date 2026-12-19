@@ -10,8 +10,8 @@ from zipfile import ZipFile
 
 import particlegan
 
-RELEASE = "0.18.1"
-WHEEL_SHA256 = "6376c5f4698f4a7979edca83673beae8c64060eb024c1145489747b0e6128385"
+RELEASE = "0.19.0"
+WHEEL_SHA256 = "c2e5b72b48c23f96ed63e1dff03a1dbc17fe6a707843c09b1b2050c4cb0727a4"
 
 
 def published(data):
@@ -55,7 +55,7 @@ def audit(wheel):
             for top in {x.split("/")[0] for x in parts}
             for p in (package.parent / top).rglob("*.py")
         }
-        if set(parts) != installed or len(parts) != 269:
+        if not parts or set(parts) != installed or len(set(parts)) != len(parts):
             raise ValueError("Wrong set of ParticleGAN files")
         for name in parts:
             if z.read(name) != (package.parent / name).read_bytes():
