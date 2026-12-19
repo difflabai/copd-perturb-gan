@@ -57,7 +57,7 @@ details{border-top:1px solid var(--line);margin-top:1rem}
 .cards .box{margin:0}
 .cards{margin:.7rem 0 1.2rem}
 #labSummary{font-weight:600;margin:0 0 1rem}
-#summary{max-width:none}
+#summary{max-width:none;margin-top:.9rem}
 .result{font-weight:700;color:var(--accent)}
 table{width:100%;border-collapse:collapse;font-size:.93rem;margin:1rem 0;overflow-wrap:anywhere}
 th,td{font-weight:500;border-bottom:1px solid var(--line);padding:.55rem;text-align:left}
@@ -159,77 +159,153 @@ footer p{margin:.35rem 0;max-width:76ch}
 <script id="evidence" type="application/json">@@DATA@@</script>
 <script>
 "use strict";
-const data=JSON.parse(document.getElementById("evidence").textContent)
-const el=id=>document.getElementById(id)
-const esc=s=>String(s).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;")
-const fmt=v=>v===null?"Missing":String(Number(v.toPrecision(4)))
-const percent=x=>x===null?"Missing":(x<80?'<span class="warning">'+fmt(x)+'%*</span>':fmt(x)+'%')
-function bars(chart) {
- return chart.rows.map((x,i)=>'<div class="'+(x.method.startsWith('ParticleGAN')?'gen':'ctrl')+'"><div class="stat"><span>'+x.method.replace('¹',chart===hero?'':'¹')+'</span><b>'+x.hits+' / 10</b></div><div class="ticks" aria-hidden="true">'+Array.from({length:10},(_,k)=>'<span class="tick'+(k<x.hits?' yes':'')+'"></span>').join('')+'</div></div>').join('')
+const el = id => document.getElementById(id)
+const data = JSON.parse(el("evidence").textContent)
+const fmt = value => value === null ? "Missing" : String(Number(value.toPrecision(4)))
+function make(tag, text, className) {
+    const node = document.createElement(tag)
+    if (text !== undefined) node.textContent = text
+    if (className) node.className = className
+    return node
 }
-const hero={rows:data.charts['Sanger/earlier/all'].rows.filter((_,i)=>i!==2)}
-el('hero').innerHTML=bars(hero)
+function percent(value) {
+    if (value === null) return "Missing"
+    if (value < 80) return make("span", fmt(value) + "%*", "warning")
+    return fmt(value) + "%"
+}
+function table(caption, fields, entries, labelRows = false) {
+    const grid = make("table")
+    grid.createCaption().textContent = caption
+    const head = grid.createTHead().insertRow()
+    for (const field of fields) head.append(make("th", field))
+    const body = grid.createTBody()
+    for (const values of entries) {
+        const row = body.insertRow()
+        values.forEach((value, i) => {
+            const cell = make(labelRows && i === 0 ? "th" : "td")
+            cell.append(value)
+            row.append(cell)
+        })
+    }
+    return grid
+}
+function bars(target, rows) {
+    const output = el(target)
+    output.replaceChildren()
+    for (const x of rows) {
+        const line = make("div", undefined, x.method.startsWith("ParticleGAN") ? "gen" : "ctrl")
+        const stat = make("div", undefined, "stat")
+        stat.append(make("span", x.method), make("b", x.hits + " / 10"))
+        const ticks = make("div", undefined, "ticks")
+        ticks.setAttribute("aria-hidden", "true")
+        for (let k = 0; k < 10; k++) ticks.append(make("span", undefined, k < x.hits ? "tick yes" : "tick"))
+        line.append(stat, ticks)
+        output.append(line)
+    }
+}
+const example = data.charts["Sanger/earlier/all"]
+bars("hero", example.rows.filter((_, i) => i !== 2))
 let current
-function choices(){
- const item=current.rows[Number(el('method').value)]
- el('choices').innerHTML='<table><caption>'+item.hits+' warnings in ten picks</caption><thead><tr><th>Medicine</th><th>µM</th><th>Signal</th></tr></thead><tbody>'+item.picks.map(x=>'<tr><td>'+esc(x.name)+'</td><td>'+fmt(x.level)+'</td><td>'+percent(x.ptc)+'</td></tr>').join('')+'</tbody></table><small>* Growth warning in this lab</small>'
+function choices() {
+    const item = current.rows[Number(el("method").value)]
+    const amounts = item.picks.map(x => [x.name, fmt(x.level), percent(x.ptc)])
+    el("choices").replaceChildren(
+        table(item.hits + " warnings in ten picks", ["Medicine", "µM", "Signal"], amounts),
+        make("small", "* Growth warning in this lab")
+    )
 }
-function compare(){
- const keys=['lab','training','range'].map(k=>el(k).value)
- current=data.charts[keys.join('/')]
- el('coverage').textContent='Across '+current.n+' tests, '+current.warnings+' of '+current.drugs+' medicines had a warning at one or more amounts. Each method could pick ten medicines and one amount per medicine.'
- el('bars').innerHTML=bars(current)
- el('prob').innerHTML='<table><caption>Probability error on all '+current.n+' tests</caption><thead><tr><th>How we chose</th><th>Error</th></tr></thead><tbody>'+current.rows.map(r=>'<tr><td>'+r.method+'</td><td>'+r.error.toFixed(4)+'</td></tr>').join('')+'</tbody></table>'
- choices()
+function compare() {
+    const keys = ["lab", "training", "range"].map(id => el(id).value)
+    current = data.charts[keys.join("/")]
+    el("coverage").textContent = "Across " + current.n + " tests, " + current.warnings + " of " + current.drugs +
+        " medicines had a warning at one or more amounts. Each method could pick ten medicines and one amount per medicine."
+    bars("bars", current.rows)
+    el("prob").replaceChildren(table(
+        "Probability error on all " + current.n + " tests", ["How we chose", "Error"],
+        current.rows.map(r => [r.method, r.error.toFixed(4)])
+    ))
+    choices()
 }
-el('method').innerHTML=data.charts['Sanger/earlier/all'].rows.map((r,i)=>'<option value="'+i+'">'+r.method+'</option>').join('')
-el('method').value='1'
-el('method').onchange=choices
-for (const id of ['range','training','lab'])el(id).onchange=compare
+el("method").replaceChildren(...example.rows.map((r, i) => new Option(r.method, String(i))))
+el("method").value = "1"
+el("method").onchange = choices
+for (const id of ["range", "training", "lab"]) el(id).onchange = compare
 compare()
-const examples={copd:'papaverine',osteo:'regorafenib',alz:'tretinoin'}
-const notes={
- 'copd/papaverine':'An earlier PRISM screen covered both amounts. The NCI data below cover only the lower one. We would check the higher one separately before interpreting a gene change.',
- 'osteo/regorafenib':'The higher reading fits one blood estimate but exceeds the lower estimate. A growth test cannot show whether bone formation and strength are preserved.',
- 'osteo/bortezomib':'This medicine also missed the earlier gene target at the lower level. We would set this pair aside.',
- 'osteo/capivasertib':'The panel average missed a drop in the THP1 line. We would keep that warning.',
- 'alz/tretinoin':'Another study counted only 76% and 79% as many immature nerve cells as its reference at nearby levels. That warning still matters. <a href="https://github.com/difflabai/alz-perturb-gan/blob/main/research/treatment/outside_growth/README.md">See the separate test</a>.',
- 'copd/lapatinib':'The growth results cover both levels. Only 16 chemical families match the planned three cell lines at both amounts. A different amount can give a different result.'
+const examples = {copd:"papaverine", osteo:"regorafenib", alz:"tretinoin"}
+const notes = {
+    "copd/papaverine": "An earlier PRISM screen covered both amounts. The NCI data below cover only the lower one. We would check the higher one separately before interpreting a gene change.",
+    "osteo/regorafenib": "The higher reading fits one blood estimate but exceeds the lower estimate. A growth test cannot show whether bone formation and strength are preserved.",
+    "osteo/bortezomib": "This medicine also missed the earlier gene target at the lower level. We would set this pair aside.",
+    "osteo/capivasertib": "The panel average missed a drop in the THP1 line. We would keep that warning.",
+    "alz/tretinoin": "Another study counted only 76% and 79% as many immature nerve cells as its reference at nearby levels. That warning still matters.",
+    "copd/lapatinib": "The growth results cover both levels. Only 16 chemical families match the planned three cell lines at both amounts. A different amount can give a different result."
 }
-const source=s=>s==='legacy'?'NCI · earlier test':s==='HTS384'?'NCI · HTS384':s==='CTRP'?'CTRP':s.replace('GDSC1-','Sanger 1 · ').replace('GDSC2-','Sanger 2 · ').replace(/-NC-[01]-/,' · sample ').replace('s-NA','s · time unknown')
-function inspect(update){
- const d=el('disease').value
- const q=data.questions.find(x=>x.disease===d&&x.key===el('drug').value)
- const note=notes[d+'/'+q.name]
- const why=q.review?'Keep the growth warning.':!q.direct_open?'An earlier gene test already fell short.':!q.ptc_pair?'We still need a matched pair in these labs.':!q.both_in_range?'The match exceeds the blood estimate.':'Two growth readings are available.'
- const coverage=q.ptc_pair?'We found both amounts in '+q.readings.filter(t=>t.ptc_pair).length+' of '+q.readings.length+' matching protocols.':q.readings.length?'We found only part of a pair in these labs.':'None of these labs had an eligible result near either amount.'
- const tissue=d==='alz'?'These panels have no nerve cell result.':d==='copd'?'The lung line A549 comes from a tumor.':'THP1 is the blood cancer line used in the gene screen.'
- let label=d==='copd'?'A549':d==='osteo'?'THP1':''
- el('summary').innerHTML='<p class="callout'+(q.review||!q.direct_open||q.name==='tretinoin'?' alert':'')+'"><strong>'+why+'</strong> '+(note||coverage)+'</p><p>Planned levels <strong>'+fmt(q.low)+' and '+fmt(q.high)+' µM</strong>. Estimated peak in blood '+(q.lower_reference===q.peak?fmt(q.peak):fmt(q.lower_reference)+' to '+fmt(q.peak))+' µM.</p><p class="small">'+tissue+' None of these is a test of whether the medicine helps people.</p>'
- let text=q.readings.map(t=>'<table><caption>'+esc(source(t.source))+'</caption><thead><tr><th>Measurement</th><th>Lower</th><th>Higher</th></tr></thead><tbody><tr><th>Actual µM</th><td>'+fmt(t.low_test)+'</td><td>'+fmt(t.high_test)+'</td></tr><tr><th>Lab median</th><td>'+percent(t.low_ptc)+'</td><td>'+percent(t.high_ptc)+'</td></tr>'+(label?'<tr><th>'+label+'</th><td>'+percent(t.low_line)+'</td><td>'+percent(t.high_line)+'</td></tr>':'')+'</tbody></table>').join('')
- if(q.readings.length)text+='<p class="small">* Below 80% of the control signal. A missing reading leaves the question open. The same level cannot count twice.</p>'
- if(q.earlier_warning&&!q.ptc_flag&&!q.line_flag)text+='<p>An earlier growth test raised a warning outside the readings shown here.</p>'
- if(q.review&&!q.direct_open&&q.name!=='bortezomib')text+='<p>A gene reading at one of these levels also fell short.</p>'
- el('rows').innerHTML=text
- if(update&&window.location.protocol!=='file:')history.replaceState(null,"","#find?"+new URLSearchParams({disease:d,drug:q.key}))
+function source(s) {
+    if (s === "legacy") return "NCI · earlier test"
+    if (s === "HTS384") return "NCI · HTS384"
+    return s.replace("GDSC1-", "Sanger 1 · ").replace("GDSC2-", "Sanger 2 · ")
+        .replace(/-NC-[01]-/, " · sample ").replace("s-NA", "s · time unknown")
 }
-function select(key,update=true){
- const d=el('disease').value
- const z=data.questions.filter(x=>x.disease===d)
- el('drug').replaceChildren(...z.map(x=>new Option(x.name,x.key)))
- el('drug').value=(z.find(x=>x.key===key)||z.find(x=>x.name===examples[d])).key
- inspect(update)
+function inspect(update) {
+    const disease = el("disease").value
+    const q = data.questions.find(x => x.disease === disease && x.key === el("drug").value)
+    const note = notes[disease + "/" + q.name]
+    const why = q.review ? "Keep the growth warning." :
+        !q.direct_open ? "An earlier gene test already fell short." :
+        !q.ptc_pair ? "We still need a matched pair in these labs." :
+        !q.both_in_range ? "The match exceeds the blood estimate." : "Two growth readings are available."
+    const coverage = q.ptc_pair ? "We found both amounts in " + q.readings.filter(t => t.ptc_pair).length +
+        " of " + q.readings.length + " matching protocols." :
+        q.readings.length ? "We found only part of a pair in these labs." : "None of these labs had an eligible result near either amount."
+    const tissue = disease === "alz" ? "These panels have no nerve cell result." :
+        disease === "copd" ? "The lung line A549 comes from a tumor." : "THP1 is the blood cancer line used in the gene screen."
+    const label = disease === "copd" ? "A549" : disease === "osteo" ? "THP1" : ""
+    const limit = q.lower_reference === q.peak ? fmt(q.peak) : fmt(q.lower_reference) + " to " + fmt(q.peak)
+    const alert = q.review || !q.direct_open || q.name === "tretinoin"
+    const lead = make("p", undefined, alert ? "callout alert" : "callout")
+    lead.append(make("strong", why), " ", note || coverage)
+    if (disease === "alz" && q.name === "tretinoin") {
+        const link = make("a", "See the separate test")
+        link.href = "https://github.com/difflabai/alz-perturb-gan/blob/main/research/treatment/outside_growth/README.md"
+        lead.append(" ", link, ".")
+    }
+    const levels = make("p")
+    levels.append("Planned levels ", make("strong", fmt(q.low) + " and " + fmt(q.high) + " µM"),
+        ". Estimated peak in blood " + limit + " µM.")
+    el("summary").replaceChildren(lead, levels,
+        make("p", tissue + " None of these is a test of whether the medicine helps people.", "small"))
+    const rows = el("rows")
+    rows.replaceChildren()
+    for (const t of q.readings) {
+        const values = [
+            ["Actual µM", fmt(t.low_test), fmt(t.high_test)],
+            ["Lab median", percent(t.low_ptc), percent(t.high_ptc)]
+        ]
+        if (label) values.push([label, percent(t.low_line), percent(t.high_line)])
+        rows.append(table(source(t.source), ["Measurement", "Lower", "Higher"], values, true))
+    }
+    if (q.readings.length) rows.append(make("p", "* Below 80% of the control signal. A missing reading leaves the question open. The same level cannot count twice.", "small"))
+    if (q.earlier_warning && !q.ptc_flag && !q.line_flag) rows.append(make("p", "An earlier growth test raised a warning outside the readings shown here."))
+    if (q.review && !q.direct_open && q.name !== "bortezomib") rows.append(make("p", "A gene reading at one of these levels also fell short."))
+    if (update && location.protocol !== "file:") history.replaceState(null, "", "#find?" + new URLSearchParams({disease, drug:q.key}))
 }
-function route(){
- if(el('drug').options.length&&!location.hash.startsWith('#find?'))return
- const params=new URLSearchParams(location.hash.split('?')[1]||'')
- const d=params.get('disease')
- if(Object.keys(examples).includes(d))el('disease').value=d
- select(params.get('drug'),false)
- if(location.hash.startsWith('#find?'))el('find').scrollIntoView()
+function select(key, update = true) {
+    const disease = el("disease").value
+    const rows = data.questions.filter(x => x.disease === disease)
+    el("drug").replaceChildren(...rows.map(x => new Option(x.name, x.key)))
+    el("drug").value = (rows.find(x => x.key === key) || rows.find(x => x.name === examples[disease])).key
+    inspect(update)
 }
-el('disease').onchange=()=>select(null)
-el('drug').onchange=()=>inspect(true)
-addEventListener('hashchange',route)
+function route() {
+    if (el("drug").options.length && !location.hash.startsWith("#find?")) return
+    const params = new URLSearchParams(location.hash.split("?")[1] || "")
+    const d = params.get("disease")
+    if (Object.keys(examples).includes(d)) el("disease").value = d
+    select(params.get("drug"), false)
+    if (location.hash.startsWith("#find?")) el("find").scrollIntoView()
+}
+el("disease").onchange = () => select(null)
+el("drug").onchange = () => inspect(true)
+addEventListener("hashchange", route)
 route()
 </script></body></html>
