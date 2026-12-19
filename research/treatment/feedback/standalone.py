@@ -76,8 +76,8 @@ def main():
     if args.train:
         from importlib.metadata import version
 
-        if version("particlegan") != "0.18.1":
-            raise ValueError("Use ParticleGAN 0.18.1")
+        if version("particlegan") != "0.19.0":
+            raise ValueError("Use ParticleGAN 0.19.0")
         v = independent(x)
         print(d["target"], d["population"], fingerprint(v))
         np.testing.assert_array_equal(v, np.asarray(d["draws"]))

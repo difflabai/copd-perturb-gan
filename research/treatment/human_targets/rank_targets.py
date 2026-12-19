@@ -179,7 +179,7 @@ def prepare(study, genes, medicine, write):
 if __name__ == "__main__":
     write = cli(__doc__)
     torch.set_num_threads(1)
-    if configuration()["recipe"] != "unified_v17" or VERSION != "0.18.1":
+    if configuration()["recipe"] != "unified_v17" or VERSION != "0.19.0":
         raise RuntimeError("Require current ALZ formulation")
     g, m = symbols(), mechanisms()
     for name in PROJECTS:

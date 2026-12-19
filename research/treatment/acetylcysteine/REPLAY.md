@@ -2,7 +2,7 @@
 
 The [analysis plan](https://github.com/difflabai/copd-perturb-gan/blob/97746f8/research/treatment/acetylcysteine/PROTOCOL.md) preceded model fitting. [d393215](https://github.com/difflabai/copd-perturb-gan/tree/d393215/research/treatment/acetylcysteine) fixes all forecasts before outcome comparisons. The published aggregate results were known. The later optional inspection callback in `forecast.py` leaves every draw and estimate unchanged.
 
-Use the [research environment](../requirements.txt) plus statsmodels 0.15.0 for the Cox cross-check and all three projects at the 0.18.1 refit or later. Use the [shared implementation](https://github.com/difflabai/alz-perturb-gan/tree/main/research/treatment/monitoring) on CPU. It checks all three formulation files and ParticleGAN 0.18.1. Keep the public [source workbook](https://pmc-oa-opendata.s3.amazonaws.com/PMC11442465.1/41467_2024_51079_MOESM4_ESM.xlsx) and all fitted weights in a local directory outside git. The loader downloads and verifies the workbook. With existing weights, omit the first line containing `--train`. No flags are needed to reproduce and compare the results. With the new release, `--write` refreshes the separate refit log only after matching every original draw and forecast.
+Use the [research environment](../requirements.txt) plus statsmodels 0.15.0 for the Cox cross-check and all three projects at the 0.19.0 refit. Use the [shared implementation](https://github.com/difflabai/alz-perturb-gan/tree/main/research/treatment/monitoring) on CPU. It checks all three formulation files and ParticleGAN 0.19.0. Keep the public [source workbook](https://pmc-oa-opendata.s3.amazonaws.com/PMC11442465.1/41467_2024_51079_MOESM4_ESM.xlsx) and all fitted weights in a local directory outside git. The loader downloads and verifies the workbook. With existing weights, omit the first line containing `--train`. No flags are needed to reproduce and compare the results. With the new release, `--write` refreshes the separate refit log only after matching every original draw and forecast.
 
 ```bash
 export LUNG=/path/to/copd-perturb-gan BONE=/path/to/osteoporosis-perturb-gan AD=/path/to/alz-perturb-gan
@@ -23,7 +23,7 @@ The graphic uses Matplotlib 3.10.9 and DejaVu Sans. Font rendering can affect th
 
 ## Package check
 
-We reran all 12 fits in an empty private directory. The [0.18.1 log](fit_checks_181.csv) matches all original unrounded draw hashes and all 84 aggregate forecasts. The release and training hashes changed because the latter include the wheel and version. An old cache has no release file and must verify the original signed checkpoint. New caches have a release file. Use a fresh directory for new fits. The loader rejects a mix of releases.
+We reran all 12 fits in an empty private directory. The [0.18.1 log](fit_checks_181.csv) and [0.19.0 log](fit_checks_190.csv) match all original unrounded draw hashes and all 84 aggregate forecasts. The release and training hashes changed because the latter include the wheel and version. An old cache has no release file and must verify the original signed checkpoint. New caches have a release file. Use a fresh directory for new fits. The loader rejects a mix of releases.
 
 ## Input checks
 

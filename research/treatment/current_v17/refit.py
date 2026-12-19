@@ -1,4 +1,4 @@
-"""Re-fit the historical lung comparator on ParticleGAN 0.18.1 without using its weights."""
+"""Re-fit the historical lung comparator on ParticleGAN 0.19.0 without using its weights."""
 
 import argparse
 import hashlib

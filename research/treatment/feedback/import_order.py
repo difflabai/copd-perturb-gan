@@ -25,7 +25,7 @@ def run(first, probe, write):
 
     from standalone import fingerprint, independent
 
-    if version("particlegan") != "0.18.1":
+    if version("particlegan") != "0.19.0":
         raise ValueError("Check the release")
     examples = json.loads((HERE / "examples.json").read_text())
     torch.set_num_threads(1)

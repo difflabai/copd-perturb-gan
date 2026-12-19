@@ -105,11 +105,11 @@ footer p{max-width:76ch}
 <main class="wrap">
 <section class="top" aria-labelledby="main">
 <div>
-<p class="tag">Drug search · 18 December 2026</p>
+<p class="tag">Drug search · 19 December 2026</p>
 <h1 id="main">Did more comparisons uncover a treatment?</h1>
 <p class="big"><strong>No new drug passed both lab checks.</strong> We checked 160 medicines across three studies. Only pralatrexate in the osteoporosis study repeated the gene response. Every time it did, the growth test raised a warning.</p>
 <p>We found more ways to compare the same medicines by going back to the amounts the lab had already tested.</p>
-<div class="actions"><a class="go" href="#head">See what we learned</a><a href="#compare">Compare two medicines</a><a href="#plan">What to measure next</a></div>
+<div class="actions"><a class="go" href="#proposals">See what we learned</a><a href="#compare">Compare two medicines</a><a href="#plan">What to measure next</a></div>
 </div>
 <figure>
 <h2>How many pairs could we compare?</h2>
@@ -118,9 +118,33 @@ footer p{max-width:76ch}
 <figcaption><strong>3,886 more comparisons</strong> from existing measurements. The same drugs appear in many pairs. We count a pair once per study.</figcaption>
 </figure>
 </section>
-<nav class="links" aria-label="On this page"><a href="#head">Model results</a><a href="#compare">Compare a pair</a><a href="#added">More medicines</a><a href="#fewer">Less data</a><a href="#gemma">CellGemma</a><a href="#training">More training data</a><a href="#families">Same lab conditions</a><a href="#models">Earlier model test</a><a href="#plan">Which gaps matter?</a><a href="#why">19 shared tests</a><a href="#missing">710 gaps</a><a href="#support">Other cells</a><a href="#reuse">What can we skip?</a><a href="#find?show=all">Find a medicine</a><a href="#sources">Sources</a></nav>
+<nav class="links" aria-label="On this page"><a href="#proposals">New model</a><a href="#head">Earlier results</a><a href="#compare">Compare a pair</a><a href="#added">More medicines</a><a href="#fewer">Less data</a><a href="#gemma">CellGemma</a><a href="#training">More training data</a><a href="#families">Same lab conditions</a><a href="#models">Earlier model test</a><a href="#plan">Which gaps matter?</a><a href="#why">19 shared tests</a><a href="#missing">710 gaps</a><a href="#support">Other cells</a><a href="#reuse">What can we skip?</a><a href="#find?show=all">Find a medicine</a><a href="#sources">Sources</a></nav>
+<section id="proposals">
+<p class="tag">ParticleGAN 0.19.0 · 19 December 2026</p>
+<h2>More choices. Did we pick better drugs?</h2>
+<div class="cols">
+<div>
+<p class="big"><strong>We fixed a problem with the search.</strong> We asked for 24 ways to combine the clues from our models, other cells and Google’s CellGemma. Almost every try used to return the same ten drugs. The new recipe gave us about 20 different lists.</p>
+<p><strong>The extra choices didn’t improve accuracy.</strong> We asked which drug had the stronger repeat gene response in the same 5,156 comparisons. Here’s how often the new model got it right.</p>
+<table aria-label="New ParticleGAN search versus regression on the same drug pairs">
+<thead><tr><th scope="col">Study</th><th scope="col">Run 1</th><th scope="col">Run 2</th><th scope="col">Regression</th></tr></thead>
+<tbody>@@PROPOSALROWS@@</tbody></table>
+<p class="small">The two runs started with different random numbers. A coin flip averages 50%. Only seven drugs could be compared in Alzheimer’s.</p>
+</div>
+<figure>
+<h3>Different top-ten lists out of 24</h3>
+<p class="small">Average across 30 searches on training data</p>
+@@PROPOSALBARS@@
+<figcaption>A new list counts only if at least one drug changes. Even an untrained network produces many different lists. This chart measures variety. The table measures accuracy.</figcaption>
+</figure></div>
+<details><summary>What did the software change?</summary>
+<p>Switching to the latest package with the original settings reproduced all 36 earlier searches exactly. We had to change the recipe to get different lists. We show the new recipe with a linear output. Five of 180 searches failed, all using the older recipe with a linear output. We kept each failure in the record.</p>
+<p>None of the tested versions met our rule for replacing a simpler model. In bone cells the new runs found the one repeated signal, just as the average did. That drug had a growth warning. There were no repeated signals in either of the other studies at the matched amounts.</p>
+<p><a href="proposal-accuracy.csv">Accuracy and uncertainty</a> · <a href="proposal-search.csv">Search results</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/PROPOSALS.md">All methods, failures and checks</a></p>
+</details>
+</section>
 <section id="head">
-<p class="tag">5,156 comparisons · three studies</p>
+<p class="tag">Earlier model · 5,156 comparisons · three studies</p>
 <h2>Did ParticleGAN pick the stronger response?</h2>
 <div class="cols">
 <div>
@@ -138,7 +162,7 @@ footer p{max-width:76ch}
 </tbody></table>
 <figcaption>The simple model used regression on the same inputs. Alzheimer’s had only seven drugs in six families. Its percentages are especially uncertain.</figcaption>
 </figure></div>
-<div class="note"><p><strong>Would the missing results justify switching to the latest ParticleGAN rankings?</strong> No. We checked even the best possible outcomes. <a href="plan.html#decision">See why for each disease</a>.</p></div>
+<div class="note"><p><strong>Would the missing results justify switching to these earlier ParticleGAN rankings?</strong> No. We checked even the best possible outcomes. <a href="plan.html#decision">See why for each disease</a>.</p></div>
 <details><summary>How did we find so many more pairs?</summary>
 <p>We used to pick two amounts for each medicine. That left us with 1,270 pairs of medicines with matching amounts and at least three other cell lines in common. We went back to the archive and picked the amounts the two medicines shared. We kept the same rules about which measurements count.</p>
 <p>For instance, the earlier amounts for olaparib and vorinostat didn’t match in the Alzheimer’s study. We found both drugs at 0.12 and 0.37 µM in the same 18 other cell lines. <a href="#compare?study=alz&amp;first=CHEMBL521686&amp;second=CHEMBL98">See the result</a>.</p>
@@ -315,7 +339,7 @@ footer p{max-width:76ch}
 <h2>Which of the 710 gaps matter for comparing our shortlists?</h2>
 <div class="cols"><div>
 <p class="big"><strong>68 could change the score differences if we keep earlier misses.</strong> We compared ten-drug lists across three versions of the search. When two lists share a drug, its result counts for both. Only the drugs they disagree on can change the gap.</p>
-<p><strong>What if we check single misses again?</strong> That adds 12 tests. It could change 42 of the 84 differences. Either way, we already know the latest rankings fall short of our rules for switching.</p>
+<p><strong>What if we check single misses again?</strong> That adds 12 tests. It could change 42 of the 84 differences. Either way, we already know those earlier rankings fall short of our rules for switching.</p>
 <div class="actions"><a class="go" href="plan.html#rule">Compare both plans</a><a href="plan.html#try">Try a scenario</a></div>
 </div><figure>
 <h3>How many tests would we need?</h3>

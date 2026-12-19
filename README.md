@@ -25,7 +25,11 @@
 <details>
 <summary>Lab results, clinical studies and earlier model comparisons</summary>
 
-**Would more gene results justify switching to the latest ParticleGAN rankings?** No. One run swapped clotrimazole for moclobemide and kept the other nine picks. A hit for any shared drug helps both lists equally. That swap could add at most one hit. We required two. We can settle all 28 differences between ten-drug lists with 14 tests if we keep earlier misses, or 21 if we recheck single misses. [Four shared tests from the two earlier searches](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=both&disease=copd) · [Check the possible outcomes](https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#copd)
+**The new ParticleGAN recipe tried more options.** In 24 tries it proposed about 20 different top-ten lists, up from about one. On 2,503 pairs, its two runs picked the stronger gene response 51% and 47% of the time. Regression got 53%. [Compare the searches](https://difflabai.github.io/copd-perturb-gan/comparisons/#proposals)
+
+**Did ParticleGAN 0.19.0 learn the difference between groups?** The new model learned the difference between lung cells from smokers with and without COPD. The direction reversed in the independent study. We can’t use it to choose a drug. [See the donor test](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/UPGRADE.md)
+
+**Could more gene results settle the earlier ParticleGAN comparison?** No. One run swapped clotrimazole for moclobemide and kept the other nine picks. A hit for any shared drug helps both lists equally. That swap could add at most one hit. We required two. We can settle all 28 differences between ten-drug lists with 14 tests if we keep earlier misses, or 21 if we recheck single misses. [Four shared tests from the two earlier searches](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=both&disease=copd) · [Check the possible outcomes](https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#copd)
 
 Earlier comparison across cells · [See the hidden results](research/treatment/matched_cells/README.md)
 

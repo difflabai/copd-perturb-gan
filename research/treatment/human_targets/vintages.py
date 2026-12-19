@@ -254,7 +254,7 @@ def review(study, d, t, labels, ev, meds, write):
 
 
 def run(write):
-    if configuration()["recipe"] != "unified_v17" or VERSION != "0.18.1":
+    if configuration()["recipe"] != "unified_v17" or VERSION != "0.19.0":
         raise ValueError("Expected ALZ settings")
     inputs = {s: original(s) for s in PROJECTS}
     ids = set().union(*(set(x.target) for x, _ in inputs.values()))

@@ -2,7 +2,9 @@
 
 **No new drug passed both lab checks.** Looking at all usable amounts gave us **5,156 head-to-head comparisons, up from 1,270**. The first and remaining readings agreed on the order only 59% of the time. ParticleGAN did not improve on simple regression. [Compare any matched pair](https://difflabai.github.io/copd-perturb-gan/comparisons/#compare) · [Results and uncertainty](HEAD_TO_HEAD.md)
 
-**We can rule out switching to the latest ParticleGAN rankings without filling all 710 gaps.** Two lists share most of their picks in COPD and osteoporosis. In Alzheimer’s one run added a growth warning. If we keep all earlier misses, 55 tests get every difference down to one or two possible values. All 68 settle all 84 differences. If we [recheck single misses](REPEAT_BUDGET.md), those counts become 66 and 80. The decision stays the same. [Try a scenario](https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html) · [How we know](BUDGET.md) · [Test list](../../../docs/comparisons/budget-steps.csv)
+**ParticleGAN 0.19.0 fixed the repeated lists.** Out of 24 attempts, the new recipe proposed about 20 different top tens, up from about one. It still didn’t beat regression reliably. [Compare the runs](https://difflabai.github.io/copd-perturb-gan/comparisons/#proposals) · [What changed](PROPOSALS.md)
+
+**We can rule out switching to the 18 December rankings without filling all 710 gaps.** Two lists share most of their picks in COPD and osteoporosis. In Alzheimer’s one run added a growth warning. If we keep all earlier misses, 55 tests get every difference down to one or two possible values. All 68 settle all 84 differences. If we [recheck single misses](REPEAT_BUDGET.md), those counts become 66 and 80. The decision stays the same. [Try a scenario](https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html) · [How we know](BUDGET.md) · [Test list](../../../docs/comparisons/budget-steps.csv)
 
 **We went from 85 to 241 comparisons using at least three other cell lines.** Checking 14 more drugs with fewer lines was possible, but the rankings became less reliable when we hid data. None of the additional drugs passed both lab checks. [Read the result](COVERAGE.md) · [All 255 comparisons](../../../docs/comparisons/expanded-results.csv)
 
@@ -16,7 +18,7 @@
 
 ## Where do the first 19 tests come from?
 
-**19 tests would help us judge both earlier versions.** Eighteen also check the latest version. The original lists need 29 results and the corrected lists need 40. We only need 50 distinct drug and disease tests to learn all six differences in hit counts per disease in each version, if we keep earlier misses. No new medicine passed both lab checks. The original 710 incomplete comparisons remain open.
+**19 tests would help us judge both earlier versions.** Eighteen also check the third version. The original lists need 29 results and the corrected lists need 40. We only need 50 distinct drug and disease tests to learn all six differences in hit counts per disease in each version, if we keep earlier misses. No new medicine passed both lab checks. The original 710 incomplete comparisons remain open.
 
 [19 shared tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=both) · [All 50](../../../docs/comparisons/all-tests.csv) · [Find a medicine](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=all) · [Reproduce the analysis](REPLAY.md)
 
