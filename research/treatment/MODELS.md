@@ -18,13 +18,15 @@ The reference cell-profile fits in all three projects use [ParticleGAN 0.19.0](h
 
 Across 32 tissue and fold combinations we reproduced the final outputs from **64 joint fits and 64 pairs of separate fits**. The same two seeds were used per split. Each pair shares the 3,000 updates between its two models. Different fits, seeds and particles add no biological replication. The neuron and astrocyte analysis reuses neuronal donors and keeps each donor in the same fold across both cell types.
 
-We also [trained baseline outcome models in people](https://github.com/difflabai/alz-perturb-gan/blob/89456b8/research/treatment/monitoring/fit_checks.csv) with both settings from ALZ. The 54 original runs record 0.18.0. All 54 were replayed and [trained again on 0.18.1](https://github.com/difflabai/alz-perturb-gan/blob/main/research/treatment/monitoring/fit_checks_181.csv). The two variants gave identical draws at matched checkpoints. We count them as a single result.
+We also [trained baseline outcome models in people](https://github.com/difflabai/alz-perturb-gan/blob/89456b8/research/treatment/monitoring/fit_checks.csv) with both settings from ALZ. The 54 original runs record 0.18.0. All 54 were replayed and [trained again on 0.18.1](https://github.com/difflabai/alz-perturb-gan/blob/main/research/treatment/monitoring/fit_checks_181.csv). The [0.19.0 refit](https://github.com/difflabai/alz-perturb-gan/blob/53617f1ac83aa32384a196acf880a45fbb40713c/research/treatment/monitoring/fit_checks_190.csv) matched all 162 checkpoint records apart from the version. The two variants gave identical draws at matched checkpoints. We count them as a single result.
 
 The [N-acetylcysteine study](acetylcysteine/README.md) adds 12 separate participant-level runs on 0.18.0 with the primary v17 settings. These cover three folds, two training sizes and two seeds. We checked all [36 sets of draws](acetylcysteine/fit_checks.csv) from private weights, [retrained on 0.18.1](acetylcysteine/fit_checks_181.csv) and [repeated all 12 on 0.19.0](acetylcysteine/fit_checks_190.csv) with identical draws. This is a time-to-first-event comparison, separate from the tissue models above.
 
 ## Drug rankings on 0.19.0
 
 We ran [180 searches](measurement_plan/PROPOSALS.md) with the same 16 inputs. Switching the package alone reproduced every one of the 36 prior searches at every checkpoint. With Unified v21 and a linear output, 24 attempts generated about 20 different top-ten lists, up from about one. Five v17 linear runs failed. No option reliably improved the order of measured responses.
+
+We [tested 24 more searches](measurement_plan/MATCHING.md) on the original medicine pairs. We recovered 1,509 training amounts, aligned the comparison between two drugs and supplied fitted examples. The two final COPD runs reached 55.0% and 56.0%. The fitted examples averaged 56.2% and 56.0% without the generator.
 
 ## Earlier uses of the generator
 

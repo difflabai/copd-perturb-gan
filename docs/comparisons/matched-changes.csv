@@ -1,0 +1,400 @@
+disease,rule,group,weight,comparisons,families,family_pairs,search,seed,method,question,reference,gain,draws,lo,hi,passes
+copd,highest,all,drugs,2503,101,2088,lines,22,lines ParticleGAN 22,gain over prior stage,prior ParticleGAN 22,-0.02157411106671997,2000,-0.054444517471009986,0.0096161265432098391,False
+copd,highest,all,drugs,2503,101,2088,lines,22,lines ParticleGAN 22,over baselines,Mean,-0.026767878545745083,2000,-0.056290209201524388,0,False
+copd,highest,all,drugs,2503,101,2088,lines,22,lines ParticleGAN 22,over baselines,Median,-0.027566919696364323,2000,-0.071002094315690323,0.0098946397177091285,False
+copd,highest,all,drugs,2503,101,2088,lines,22,lines ParticleGAN 22,over baselines,Direct ridge,-0.025169796244506604,2000,-0.052734538452960347,0,False
+copd,highest,all,drugs,2503,101,2088,lines,22,lines ParticleGAN 22,over baselines,Reference ridge,-0.028365960846983562,2000,-0.058552795383449922,-0.0016184225062174835,False
+copd,highest,all,drugs,2503,101,2088,lines,22,lines ParticleGAN 22,over baselines,Full ridge,-0.035157810627247266,2000,-0.06822489036604254,-0.0052569741855917739,False
+copd,highest,all,drugs,2503,101,2088,lines,22,lines ParticleGAN 22,over baselines,chance,-0.012185377546943654,2000,-0.072090112628522079,0.045953644970592837,False
+copd,highest,all,drugs,2503,101,2088,lines,22,lines ParticleGAN 22,over controls,lines Starting examples 22,-0.033959248901318351,2000,-0.085993864381677818,0.012147126380004442,False
+copd,highest,all,drugs,2503,101,2088,lines,22,lines ParticleGAN 22,over controls,lines Example mean 22,-0.013583699560527351,2000,-0.048174493562737376,0.018821193448970108,False
+copd,highest,all,drugs,2503,101,2088,lines,22,lines ParticleGAN 22,over controls,lines Uniform 22,-0.049141030763084237,2000,-0.11304737683531245,0.011587963701508736,False
+copd,highest,all,drugs,2503,101,2088,lines,22,lines ParticleGAN 22,over controls,lines Gaussian 22,-0.013184178985217676,2000,-0.056142550239347944,0.034578583081635507,False
+copd,highest,all,drugs,2503,101,2088,lines,22,lines ParticleGAN 22,over controls,lines Untrained 22,-0.043148222133439884,2000,-0.11318749905855482,0.024186786700102259,False
+copd,highest,all,drugs,2503,101,2088,lines,22,lines ParticleGAN 22,over controls,Pair fit,-0.068318018377946432,2000,-0.13003191095476044,-0.009471507251339115,False
+copd,highest,all,drugs,2503,101,2088,lines,22,lines ParticleGAN 22,with CellGemma,lines Without CellGemma 22,-0.027566919696364323,2000,-0.056658254315031846,-0.0026783880906340097,False
+copd,highest,all,drugs,2503,101,2088,lines,251,lines ParticleGAN 251,gain over prior stage,prior ParticleGAN 251,0.031961646024770307,2000,-0.0064815719596388668,0.072369510043721316,False
+copd,highest,all,drugs,2503,101,2088,lines,251,lines ParticleGAN 251,over baselines,Mean,-0.0083899320815021827,2000,-0.042225490196078477,0.024738929335150463,False
+copd,highest,all,drugs,2503,101,2088,lines,251,lines ParticleGAN 251,over baselines,Median,-0.0091889732321214224,2000,-0.054497756335089395,0.032187744720816328,False
+copd,highest,all,drugs,2503,101,2088,lines,251,lines ParticleGAN 251,over baselines,Direct ridge,-0.0067918497802637035,2000,-0.034666107845844285,0.021225668397480347,False
+copd,highest,all,drugs,2503,101,2088,lines,251,lines ParticleGAN 251,over baselines,Reference ridge,-0.009988014382740662,2000,-0.042674666299154521,0.023057708730210881,False
+copd,highest,all,drugs,2503,101,2088,lines,251,lines ParticleGAN 251,over baselines,Full ridge,-0.016779864163004365,2000,-0.049153225138791307,0.013897171253822537,False
+copd,highest,all,drugs,2503,101,2088,lines,251,lines ParticleGAN 251,over baselines,chance,0.006192568917299246,2000,-0.048396348609140827,0.060117852690850376,False
+copd,highest,all,drugs,2503,101,2088,lines,251,lines ParticleGAN 251,over controls,lines Starting examples 251,-0.035956851777866561,2000,-0.094686283550498615,0.017180942834200089,False
+copd,highest,all,drugs,2503,101,2088,lines,251,lines ParticleGAN 251,over controls,lines Example mean 251,-0.019976028765481435,2000,-0.053854128317741487,0.011962022801658105,False
+copd,highest,all,drugs,2503,101,2088,lines,251,lines ParticleGAN 251,over controls,lines Uniform 251,0.037554934079105096,2000,-0.017304395911324925,0.095183369151046013,False
+copd,highest,all,drugs,2503,101,2088,lines,251,lines ParticleGAN 251,over controls,lines Gaussian 251,-0.02117459049141035,2000,-0.057194688520355787,0.011196927198972377,False
+copd,highest,all,drugs,2503,101,2088,lines,251,lines ParticleGAN 251,over controls,lines Untrained 251,-0.068318018377946488,2000,-0.14351332134865311,-0.0015495273540198507,False
+copd,highest,all,drugs,2503,101,2088,lines,251,lines ParticleGAN 251,over controls,Pair fit,-0.049940071913703532,2000,-0.1137624604501556,0.0085032190756948161,False
+copd,highest,all,drugs,2503,101,2088,lines,251,lines ParticleGAN 251,with CellGemma,lines Without CellGemma 251,-0.0031961646024770696,2000,-0.026472836891432198,0.019446269284253432,False
+copd,highest,all,drugs,2503,101,2088,rows,22,rows ParticleGAN 22,gain over prior stage,lines ParticleGAN 22,-0.015181781861765886,2000,-0.052517537832518994,0.0197476356870902,False
+copd,highest,all,drugs,2503,101,2088,rows,22,rows ParticleGAN 22,all additional data,prior ParticleGAN 22,-0.036755892928485856,2000,-0.078199059447180877,0.0046904633591697579,False
+copd,highest,all,drugs,2503,101,2088,rows,22,rows ParticleGAN 22,over baselines,Mean,-0.041949660407510969,2000,-0.093707568779072437,0.0070557548683591077,False
+copd,highest,all,drugs,2503,101,2088,rows,22,rows ParticleGAN 22,over baselines,Median,-0.042748701558130209,2000,-0.098034771679933005,0.0082508167722306174,False
+copd,highest,all,drugs,2503,101,2088,rows,22,rows ParticleGAN 22,over baselines,Direct ridge,-0.04035157810627249,2000,-0.086200575754683997,0.0013351755338969476,False
+copd,highest,all,drugs,2503,101,2088,rows,22,rows ParticleGAN 22,over baselines,Reference ridge,-0.043547742708749448,2000,-0.09041361227197138,-0.0031853850351213388,False
+copd,highest,all,drugs,2503,101,2088,rows,22,rows ParticleGAN 22,over baselines,Full ridge,-0.050339592489013152,2000,-0.10156415987960339,-0.0047008735698250443,False
+copd,highest,all,drugs,2503,101,2088,rows,22,rows ParticleGAN 22,over baselines,chance,-0.02736715940870954,2000,-0.093210849931871217,0.036928686728928836,False
+copd,highest,all,drugs,2503,101,2088,rows,22,rows ParticleGAN 22,over controls,rows Starting examples 22,-0.035956851777866505,2000,-0.073028359252036101,0.00032373754690230176,False
+copd,highest,all,drugs,2503,101,2088,rows,22,rows ParticleGAN 22,over controls,rows Example mean 22,-0.031162604874150956,2000,-0.082897942231715371,0.020331473362561438,False
+copd,highest,all,drugs,2503,101,2088,rows,22,rows ParticleGAN 22,over controls,rows Uniform 22,-0.076707950459448615,2000,-0.16255342084458788,0.0062227922270289048,False
+copd,highest,all,drugs,2503,101,2088,rows,22,rows ParticleGAN 22,over controls,rows Gaussian 22,-0.016779864163004365,2000,-0.067723987405181055,0.027766790766939702,False
+copd,highest,all,drugs,2503,101,2088,rows,22,rows ParticleGAN 22,over controls,rows Untrained 22,-0.059528565721134685,2000,-0.14239965733866364,0.020283337124224542,False
+copd,highest,all,drugs,2503,101,2088,rows,22,rows ParticleGAN 22,over controls,Pair fit,-0.083499800239712318,2000,-0.1609804755975088,-0.0094840444496151529,False
+copd,highest,all,drugs,2503,101,2088,rows,22,rows ParticleGAN 22,with CellGemma,rows Without CellGemma 22,-0.043148222133439884,2000,-0.089870827967213462,-0.00063663075416271774,False
+copd,highest,all,drugs,2503,101,2088,rows,251,rows ParticleGAN 251,gain over prior stage,lines ParticleGAN 251,-0.04115061925689173,2000,-0.085204758609000258,0,False
+copd,highest,all,drugs,2503,101,2088,rows,251,rows ParticleGAN 251,all additional data,prior ParticleGAN 251,-0.0091889732321214224,2000,-0.031045308752956899,0.011470510163223278,False
+copd,highest,all,drugs,2503,101,2088,rows,251,rows ParticleGAN 251,over baselines,Mean,-0.049540551338393912,2000,-0.10581732912859837,0.0027312875908637874,False
+copd,highest,all,drugs,2503,101,2088,rows,251,rows ParticleGAN 251,over baselines,Median,-0.050339592489013152,2000,-0.10727119961941206,0.0023477977438920534,False
+copd,highest,all,drugs,2503,101,2088,rows,251,rows ParticleGAN 251,over baselines,Direct ridge,-0.047942469037155433,2000,-0.096085786269716131,-0.0029175739475265595,False
+copd,highest,all,drugs,2503,101,2088,rows,251,rows ParticleGAN 251,over baselines,Reference ridge,-0.051138633639632392,2000,-0.10195676769154166,-0.0038030759127086213,False
+copd,highest,all,drugs,2503,101,2088,rows,251,rows ParticleGAN 251,over baselines,Full ridge,-0.057930483419896095,2000,-0.11192534101835595,-0.0077058301155555117,False
+copd,highest,all,drugs,2503,101,2088,rows,251,rows ParticleGAN 251,over baselines,chance,-0.034958050339592484,2000,-0.097186667038584779,0.024827892115390816,False
+copd,highest,all,drugs,2503,101,2088,rows,251,rows ParticleGAN 251,over controls,rows Starting examples 251,-0.073112265281661981,2000,-0.1329715217521068,-0.016106908215627411,False
+copd,highest,all,drugs,2503,101,2088,rows,251,rows ParticleGAN 251,over controls,rows Example mean 251,-0.063523771474230883,2000,-0.12520480028658432,-0.003768585547704712,False
+copd,highest,all,drugs,2503,101,2088,rows,251,rows ParticleGAN 251,over controls,rows Uniform 251,-0.0039952057530962537,2000,-0.049767128487297058,0.038963758481957905,False
+copd,highest,all,drugs,2503,101,2088,rows,251,rows ParticleGAN 251,over controls,rows Gaussian 251,-0.067119456652017628,2000,-0.12662125070685026,-0.012181258921465845,False
+copd,highest,all,drugs,2503,101,2088,rows,251,rows ParticleGAN 251,over controls,rows Untrained 251,-0.086296444266879713,2000,-0.15678826484345249,-0.02208314822731295,False
+copd,highest,all,drugs,2503,101,2088,rows,251,rows ParticleGAN 251,over controls,Pair fit,-0.091090691170595262,2000,-0.17030955810339357,-0.014371242731842038,False
+copd,highest,all,drugs,2503,101,2088,rows,251,rows ParticleGAN 251,with CellGemma,rows Without CellGemma 251,-0.043947263284059124,2000,-0.094741238060983862,0.0058283658662735905,False
+copd,highest,all,drugs,2503,101,2088,pairs,22,pairs ParticleGAN 22,gain over prior stage,rows ParticleGAN 22,0.01877746703955252,2000,-0.0056392549188555938,0.044211471164007379,False
+copd,highest,all,drugs,2503,101,2088,pairs,22,pairs ParticleGAN 22,over baselines,Mean,-0.023172193367958449,2000,-0.070353257537547093,0.018272054062148373,False
+copd,highest,all,drugs,2503,101,2088,pairs,22,pairs ParticleGAN 22,over baselines,Median,-0.023971234518577689,2000,-0.078160983953092858,0.022288070406776876,False
+copd,highest,all,drugs,2503,101,2088,pairs,22,pairs ParticleGAN 22,over baselines,Direct ridge,-0.02157411106671997,2000,-0.057851126499997164,0.011785359582146679,False
+copd,highest,all,drugs,2503,101,2088,pairs,22,pairs ParticleGAN 22,over baselines,Reference ridge,-0.024770275669196928,2000,-0.065217320164803722,0.012385781079917481,False
+copd,highest,all,drugs,2503,101,2088,pairs,22,pairs ParticleGAN 22,over baselines,Full ridge,-0.031562125449460632,2000,-0.0743072732571608,0.0092127954938036813,False
+copd,highest,all,drugs,2503,101,2088,pairs,22,pairs ParticleGAN 22,over baselines,chance,-0.0085896923691570204,2000,-0.070868926523215733,0.050784718384191588,False
+copd,highest,all,drugs,2503,101,2088,pairs,22,pairs ParticleGAN 22,over controls,pairs Starting examples 22,-0.028765481422293238,2000,-0.083462448072410711,0.023996503273781999,False
+copd,highest,all,drugs,2503,101,2088,pairs,22,pairs ParticleGAN 22,over controls,pairs Example mean 22,-0.019576508190171815,2000,-0.073143256564928386,0.030691417610925434,False
+copd,highest,all,drugs,2503,101,2088,pairs,22,pairs ParticleGAN 22,over controls,pairs Uniform 22,-0.057930483419896095,2000,-0.13349844312542572,0.014499503323909143,False
+copd,highest,all,drugs,2503,101,2088,pairs,22,pairs ParticleGAN 22,over controls,pairs Gaussian 22,0.0083899320815021827,2000,-0.026764318100567591,0.048041421287303807,False
+copd,highest,all,drugs,2503,101,2088,pairs,22,pairs ParticleGAN 22,over controls,pairs Untrained 22,-0.040751098681582165,2000,-0.11723902479397476,0.030233807206718248,False
+copd,highest,all,drugs,2503,101,2088,pairs,22,pairs ParticleGAN 22,over controls,Pair fit,-0.064722333200159798,2000,-0.13451112061591106,-0.0012108999915764543,False
+copd,highest,all,drugs,2503,101,2088,pairs,22,pairs ParticleGAN 22,with CellGemma,pairs Without CellGemma 22,-0.025968837395125843,2000,-0.060228648057730552,0.00721814176914287,False
+copd,highest,all,drugs,2503,101,2088,pairs,251,pairs ParticleGAN 251,gain over prior stage,rows ParticleGAN 251,0.10547343188174191,2000,0.021714400101949142,0.18744135316263047,True
+copd,highest,all,drugs,2503,101,2088,pairs,251,pairs ParticleGAN 251,over baselines,Mean,0.055932880543347996,2000,0.0061108491678061715,0.10860668907244299,True
+copd,highest,all,drugs,2503,101,2088,pairs,251,pairs ParticleGAN 251,over baselines,Median,0.055133839392728756,2000,0.0020470312204309603,0.11018069039913685,True
+copd,highest,all,drugs,2503,101,2088,pairs,251,pairs ParticleGAN 251,over baselines,Direct ridge,0.057530962844586475,2000,-0.0028300962828394908,0.11887755472089094,False
+copd,highest,all,drugs,2503,101,2088,pairs,251,pairs ParticleGAN 251,over baselines,Reference ridge,0.054334798242109517,2000,-0.00488131369148444,0.11649760075011026,False
+copd,highest,all,drugs,2503,101,2088,pairs,251,pairs ParticleGAN 251,over baselines,Full ridge,0.047542948461845813,2000,-0.0069016333550093404,0.10337245732509083,False
+copd,highest,all,drugs,2503,101,2088,pairs,251,pairs ParticleGAN 251,over baselines,chance,0.070515381542149425,2000,0.016866202361202398,0.12518212141711668,True
+copd,highest,all,drugs,2503,101,2088,pairs,251,pairs ParticleGAN 251,over controls,pairs Starting examples 251,0.0047942469037155488,2000,-0.038149828691885032,0.049205954881209116,False
+copd,highest,all,drugs,2503,101,2088,pairs,251,pairs ParticleGAN 251,over controls,pairs Example mean 251,0.033160207750699167,2000,-0.010608972735552752,0.080992489944695822,False
+copd,highest,all,drugs,2503,101,2088,pairs,251,pairs ParticleGAN 251,over controls,pairs Uniform 251,0.10147822612864565,2000,0.017478832455316274,0.189138023010234,True
+copd,highest,all,drugs,2503,101,2088,pairs,251,pairs ParticleGAN 251,over controls,pairs Gaussian 251,0.054734318817419081,2000,-0.0203067582362895,0.13388199723724051,False
+copd,highest,all,drugs,2503,101,2088,pairs,251,pairs ParticleGAN 251,over controls,pairs Untrained 251,-0.0071913703555732678,2000,-0.038538675043668244,0.018795944873720955,False
+copd,highest,all,drugs,2503,101,2088,pairs,251,pairs ParticleGAN 251,over controls,Pair fit,0.014382740711146647,2000,-0.038201542231453119,0.066732506860266202,False
+copd,highest,all,drugs,2503,101,2088,pairs,251,pairs ParticleGAN 251,with CellGemma,pairs Without CellGemma 251,0.049940071913703532,2000,-0.010939584586810326,0.11030283900626535,False
+copd,highest,all,drugs,2503,101,2088,fitted,22,fitted ParticleGAN 22,gain over prior stage,pairs ParticleGAN 22,0.05833000399520577,2000,0.0011142921070863376,0.11808631465710437,True
+copd,highest,all,drugs,2503,101,2088,fitted,22,fitted ParticleGAN 22,over baselines,Mean,0.035157810627247321,2000,-0.024614456709352049,0.094765326917946535,False
+copd,highest,all,drugs,2503,101,2088,fitted,22,fitted ParticleGAN 22,over baselines,Median,0.034358769476628082,2000,-0.026979131751407221,0.09345147624604469,False
+copd,highest,all,drugs,2503,101,2088,fitted,22,fitted ParticleGAN 22,over baselines,Direct ridge,0.0367558929284858,2000,-0.019491240828370202,0.090450813953052767,False
+copd,highest,all,drugs,2503,101,2088,fitted,22,fitted ParticleGAN 22,over baselines,Reference ridge,0.033559728326008842,2000,-0.021666882316946641,0.087281299536488999,False
+copd,highest,all,drugs,2503,101,2088,fitted,22,fitted ParticleGAN 22,over baselines,Full ridge,0.026767878545745138,2000,-0.033766716592921166,0.082118928713952932,False
+copd,highest,all,drugs,2503,101,2088,fitted,22,fitted ParticleGAN 22,over baselines,chance,0.04974031162604875,2000,-0.011100079486003453,0.11255408606395575,False
+copd,highest,all,drugs,2503,101,2088,fitted,22,fitted ParticleGAN 22,over controls,fitted Starting examples 22,0.0075908909308829431,2000,-0.010401073100468098,0.028134212429180926,False
+copd,highest,all,drugs,2503,101,2088,fitted,22,fitted ParticleGAN 22,over controls,fitted Example mean 22,-0.012385137834598492,2000,-0.062583350209843194,0.03105997869898168,False
+copd,highest,all,drugs,2503,101,2088,fitted,22,fitted ParticleGAN 22,over controls,fitted Uniform 22,0.00039952057530967533,2000,-0.069461469023185077,0.064621248706450488,False
+copd,highest,all,drugs,2503,101,2088,fitted,22,fitted ParticleGAN 22,over controls,fitted Gaussian 22,-0.027966440271673942,2000,-0.097614199464600981,0.036497229442049833,False
+copd,highest,all,drugs,2503,101,2088,fitted,22,fitted ParticleGAN 22,over controls,fitted Untrained 22,0.017578905313623605,2000,-0.050985643062050542,0.082954306112228302,False
+copd,highest,all,drugs,2503,101,2088,fitted,22,fitted ParticleGAN 22,over controls,Pair fit,-0.0063923292049540281,2000,-0.051504453561380753,0.033592041381837301,False
+copd,highest,all,drugs,2503,101,2088,fitted,22,fitted ParticleGAN 22,with CellGemma,fitted Without CellGemma 22,0.022373152217339154,2000,-0.027220876236624274,0.071303804278616961,False
+copd,highest,all,drugs,2503,101,2088,fitted,251,fitted ParticleGAN 251,gain over prior stage,pairs ParticleGAN 251,-0.010787055533360013,2000,-0.043503969811234965,0.023088785046728826,False
+copd,highest,all,drugs,2503,101,2088,fitted,251,fitted ParticleGAN 251,over baselines,Mean,0.045145825009987983,2000,-0.0046644424640189495,0.09762689780730284,False
+copd,highest,all,drugs,2503,101,2088,fitted,251,fitted ParticleGAN 251,over baselines,Median,0.044346783859368744,2000,-0.016394959909906838,0.10706264335751045,False
+copd,highest,all,drugs,2503,101,2088,fitted,251,fitted ParticleGAN 251,over baselines,Direct ridge,0.046743907311226462,2000,-0.01199681346122294,0.10796220596566918,False
+copd,highest,all,drugs,2503,101,2088,fitted,251,fitted ParticleGAN 251,over baselines,Reference ridge,0.043547742708749504,2000,-0.012978111978849707,0.10640548314315126,False
+copd,highest,all,drugs,2503,101,2088,fitted,251,fitted ParticleGAN 251,over baselines,Full ridge,0.0367558929284858,2000,-0.01312710239530723,0.093294081824238068,False
+copd,highest,all,drugs,2503,101,2088,fitted,251,fitted ParticleGAN 251,over baselines,chance,0.059728326008789412,2000,0.0048022032123845428,0.11704911460722575,True
+copd,highest,all,drugs,2503,101,2088,fitted,251,fitted ParticleGAN 251,over controls,fitted Starting examples 251,0.021973631642029479,2000,-0.031242995007350664,0.07944822065924835,False
+copd,highest,all,drugs,2503,101,2088,fitted,251,fitted ParticleGAN 251,over controls,fitted Example mean 251,-0.00039952057530967533,2000,-0.034688658341862619,0.037575854187714273,False
+copd,highest,all,drugs,2503,101,2088,fitted,251,fitted ParticleGAN 251,over controls,fitted Uniform 251,0.090691170595285642,2000,0.0080258499803277962,0.18320958826871545,True
+copd,highest,all,drugs,2503,101,2088,fitted,251,fitted ParticleGAN 251,over controls,fitted Gaussian 251,0.0015980823012384793,2000,-0.045438838493395521,0.048401689970563544,False
+copd,highest,all,drugs,2503,101,2088,fitted,251,fitted ParticleGAN 251,over controls,fitted Untrained 251,-0.01797842588893328,2000,-0.052091578594451252,0.015353211501956491,False
+copd,highest,all,drugs,2503,101,2088,fitted,251,fitted ParticleGAN 251,over controls,Pair fit,0.0035956851777866339,2000,-0.031239332989513487,0.041141300615060189,False
+copd,highest,all,drugs,2503,101,2088,fitted,251,fitted ParticleGAN 251,with CellGemma,fitted Without CellGemma 251,0.043547742708749504,2000,-0.0053053705838763815,0.097595311388286601,False
+copd,highest,all,drugs,2503,101,2088,regression,0,Direct ridge,training size,Earlier Direct ridge,-0.00079904115061923964,2000,-0.013068900681802158,0.012343436900040108,False
+copd,highest,all,drugs,2503,101,2088,regression,0,Direct ridge,training size,Direct ridge restored,-0.0015980823012384793,2000,-0.015540270191125079,0.011802709805840307,False
+copd,highest,all,drugs,2503,101,2088,regression,0,Direct ridge,training size,Direct ridge 25,0.0055932880543347885,2000,-0.019715806975261027,0.029652523132235938,False
+copd,highest,all,drugs,2503,101,2088,regression,0,Direct ridge,training size,Direct ridge 50,0.00039952057530967533,2000,-0.022777356103147108,0.020865250580816428,False
+copd,highest,all,drugs,2503,101,2088,regression,0,Direct ridge,training size,Direct ridge 75,0.0015980823012385903,2000,-0.013854136223557032,0.015847526478623756,False
+copd,highest,all,drugs,2503,101,2088,regression,0,Reference ridge,training size,Earlier Reference ridge,-0.0023971234518578299,2000,-0.023169666279982116,0.017091485479060777,False
+copd,highest,all,drugs,2503,101,2088,regression,0,Reference ridge,training size,Reference ridge restored,0.00039952057530956431,2000,-0.018018650165803316,0.018272184507600469,False
+copd,highest,all,drugs,2503,101,2088,regression,0,Reference ridge,training size,Reference ridge 25,0,2000,-0.03115522034411862,0.029159541779897557,False
+copd,highest,all,drugs,2503,101,2088,regression,0,Reference ridge,training size,Reference ridge 50,-0.0027966440271673942,2000,-0.024485594030139259,0.019517182501945219,False
+copd,highest,all,drugs,2503,101,2088,regression,0,Reference ridge,training size,Reference ridge 75,-0.001198561725928915,2000,-0.015951670758538983,0.014510854652716065,False
+copd,highest,all,drugs,2503,101,2088,regression,0,Full ridge,training size,Earlier Full ridge,-0.0095884938074310977,2000,-0.029323366126377488,0.008581429315383202,False
+copd,highest,all,drugs,2503,101,2088,regression,0,Full ridge,training size,Full ridge restored,-0.0055932880543347885,2000,-0.025688550325552662,0.01261514570805532,False
+copd,highest,all,drugs,2503,101,2088,regression,0,Full ridge,training size,Full ridge 25,-0.013184178985217732,2000,-0.057953848205949024,0.029522659821203067,False
+copd,highest,all,drugs,2503,101,2088,regression,0,Full ridge,training size,Full ridge 50,-0.009988014382740773,2000,-0.03572609830697971,0.014162850805574213,False
+copd,highest,all,drugs,2503,101,2088,regression,0,Full ridge,training size,Full ridge 75,-0.0015980823012385903,2000,-0.021310136611253316,0.017224060060323364,False
+copd,highest,all,drugs,2503,101,2088,regression,0,Reference ridge,representation,Direct ridge,0.0031961646024769585,2000,-0.019016923278277118,0.023915390346983149,False
+copd,highest,all,drugs,2503,101,2088,regression,0,Full ridge,representation,Reference ridge,0.0067918497802637035,2000,-0.013309427832556075,0.027976816517195177,False
+copd,highest,all,drugs,2503,101,2088,regression,0,CellGemma only,representation,chance,0.058529764282860608,2000,-0.0059514781918090006,0.1277479604980678,False
+copd,highest,all,drugs,2503,101,2088,regression,0,Pair fit,representation,Full ridge,0.033160207750699167,2000,-0.014155567890211749,0.085266060442421521,False
+alz,highest,all,drugs,20,6,15,lines,22,lines ParticleGAN 22,gain over prior stage,prior ParticleGAN 22,-0.10000000000000003,2000,-0.36921052631578949,0.14303571428571329,False
+alz,highest,all,drugs,20,6,15,lines,22,lines ParticleGAN 22,over baselines,Mean,-0.20000000000000001,2000,-0.57214285714285706,0.14303571428571329,False
+alz,highest,all,drugs,20,6,15,lines,22,lines ParticleGAN 22,over baselines,Median,0.049999999999999989,2000,-0.35714285714285715,0.5,False
+alz,highest,all,drugs,20,6,15,lines,22,lines ParticleGAN 22,over baselines,Direct ridge,-0.20000000000000001,2000,-0.75,0.27272727272727282,False
+alz,highest,all,drugs,20,6,15,lines,22,lines ParticleGAN 22,over baselines,Reference ridge,-0.29999999999999999,2000,-0.82352941176470584,0.18181818181818188,False
+alz,highest,all,drugs,20,6,15,lines,22,lines ParticleGAN 22,over baselines,Full ridge,-0.29999999999999999,2000,-0.8125,0,False
+alz,highest,all,drugs,20,6,15,lines,22,lines ParticleGAN 22,over baselines,chance,-0.20000000000000001,2000,-0.5,0.1428571428571429,False
+alz,highest,all,drugs,20,6,15,lines,22,lines ParticleGAN 22,over controls,lines Starting examples 22,-0.10000000000000003,2000,-0.44444444444444442,0,False
+alz,highest,all,drugs,20,6,15,lines,22,lines ParticleGAN 22,over controls,lines Example mean 22,-0.10000000000000003,2000,-0.47058823529411759,0.19047619047619047,False
+alz,highest,all,drugs,20,6,15,lines,22,lines ParticleGAN 22,over controls,lines Uniform 22,-0.25000000000000006,2000,-0.64705882352941169,0,False
+alz,highest,all,drugs,20,6,15,lines,22,lines ParticleGAN 22,over controls,lines Gaussian 22,-0.20000000000000001,2000,-0.54545454545454541,0,False
+alz,highest,all,drugs,20,6,15,lines,22,lines ParticleGAN 22,over controls,lines Untrained 22,-0.25000000000000006,2000,-0.66666666666666663,0.1878124999999983,False
+alz,highest,all,drugs,20,6,15,lines,22,lines ParticleGAN 22,over controls,Pair fit,-0.25000000000000006,2000,-0.857936507936508,0.45454545454545453,False
+alz,highest,all,drugs,20,6,15,lines,22,lines ParticleGAN 22,with CellGemma,lines Without CellGemma 22,0.049999999999999989,2000,0,0.19999999999999996,False
+alz,highest,all,drugs,20,6,15,lines,251,lines ParticleGAN 251,gain over prior stage,prior ParticleGAN 251,0.20000000000000007,2000,-0.16666666666666674,0.5625,False
+alz,highest,all,drugs,20,6,15,lines,251,lines ParticleGAN 251,over baselines,Mean,0.050000000000000044,2000,-0.27272727272727282,0.46153846153846156,False
+alz,highest,all,drugs,20,6,15,lines,251,lines ParticleGAN 251,over baselines,Median,0.30000000000000004,2000,-0.15384615384615385,0.88888888888888884,False
+alz,highest,all,drugs,20,6,15,lines,251,lines ParticleGAN 251,over baselines,Direct ridge,0.050000000000000044,2000,-0.38461538461538464,0.58333333333333337,False
+alz,highest,all,drugs,20,6,15,lines,251,lines ParticleGAN 251,over baselines,Reference ridge,-0.049999999999999933,2000,-0.38461538461538469,0.46153846153846156,False
+alz,highest,all,drugs,20,6,15,lines,251,lines ParticleGAN 251,over baselines,Full ridge,-0.049999999999999933,2000,-0.30769230769230771,0.33333333333333331,False
+alz,highest,all,drugs,20,6,15,lines,251,lines ParticleGAN 251,over baselines,chance,0.050000000000000044,2000,-0.31818181818181818,0.5,False
+alz,highest,all,drugs,20,6,15,lines,251,lines ParticleGAN 251,over controls,lines Starting examples 251,-0.099999999999999978,2000,-0.46153846153846156,0.2857142857142857,False
+alz,highest,all,drugs,20,6,15,lines,251,lines ParticleGAN 251,over controls,lines Example mean 251,0.20000000000000007,2000,0,0.54545454545454541,False
+alz,highest,all,drugs,20,6,15,lines,251,lines ParticleGAN 251,over controls,lines Uniform 251,0,2000,-0.54545454545454553,0.61538461538461542,False
+alz,highest,all,drugs,20,6,15,lines,251,lines ParticleGAN 251,over controls,lines Gaussian 251,0.20000000000000007,2000,0,0.58333333333333337,False
+alz,highest,all,drugs,20,6,15,lines,251,lines ParticleGAN 251,over controls,lines Untrained 251,0,2000,-0.375,0.54545454545454541,False
+alz,highest,all,drugs,20,6,15,lines,251,lines ParticleGAN 251,over controls,Pair fit,0,2000,-0.59999999999999998,0.75,False
+alz,highest,all,drugs,20,6,15,lines,251,lines ParticleGAN 251,with CellGemma,lines Without CellGemma 251,0.10000000000000003,2000,-0.22222222222222221,0.44444444444444442,False
+alz,highest,all,drugs,20,6,15,rows,22,rows ParticleGAN 22,gain over prior stage,lines ParticleGAN 22,0.20000000000000001,2000,0,0.54545454545454541,False
+alz,highest,all,drugs,20,6,15,rows,22,rows ParticleGAN 22,all additional data,prior ParticleGAN 22,0.099999999999999978,2000,0,0.33333333333333337,False
+alz,highest,all,drugs,20,6,15,rows,22,rows ParticleGAN 22,over baselines,Mean,0,2000,-0.5,0.55000000000000004,False
+alz,highest,all,drugs,20,6,15,rows,22,rows ParticleGAN 22,over baselines,Median,0.25,2000,-0.23529411764705882,0.81264204545454466,False
+alz,highest,all,drugs,20,6,15,rows,22,rows ParticleGAN 22,over baselines,Direct ridge,0,2000,-0.47058823529411759,0.50073529411764306,False
+alz,highest,all,drugs,20,6,15,rows,22,rows ParticleGAN 22,over baselines,Reference ridge,-0.099999999999999978,2000,-0.44444444444444442,0.33333333333333331,False
+alz,highest,all,drugs,20,6,15,rows,22,rows ParticleGAN 22,over baselines,Full ridge,-0.099999999999999978,2000,-0.40000000000000002,0.17674632352941019,False
+alz,highest,all,drugs,20,6,15,rows,22,rows ParticleGAN 22,over baselines,chance,0,2000,-0.39473684210526316,0.34999999999999998,False
+alz,highest,all,drugs,20,6,15,rows,22,rows ParticleGAN 22,over controls,rows Starting examples 22,0,2000,-0.19047619047619047,0.19047619047619047,False
+alz,highest,all,drugs,20,6,15,rows,22,rows ParticleGAN 22,over controls,rows Example mean 22,0.15000000000000002,2000,-0.24999999999999994,0.54610389610389265,False
+alz,highest,all,drugs,20,6,15,rows,22,rows ParticleGAN 22,over controls,rows Uniform 22,0.049999999999999989,2000,-0.33333333333333331,0.54545454545454541,False
+alz,highest,all,drugs,20,6,15,rows,22,rows ParticleGAN 22,over controls,rows Gaussian 22,-0.050000000000000044,2000,-0.30769230769230771,0.1875,False
+alz,highest,all,drugs,20,6,15,rows,22,rows ParticleGAN 22,over controls,rows Untrained 22,0.099999999999999978,2000,-0.38095238095238093,0.5,False
+alz,highest,all,drugs,20,6,15,rows,22,rows ParticleGAN 22,over controls,Pair fit,-0.050000000000000044,2000,-0.69999999999999996,0.5625,False
+alz,highest,all,drugs,20,6,15,rows,22,rows ParticleGAN 22,with CellGemma,rows Without CellGemma 22,0.25,2000,0,0.72727272727272729,False
+alz,highest,all,drugs,20,6,15,rows,251,rows ParticleGAN 251,gain over prior stage,lines ParticleGAN 251,-0.10000000000000003,2000,-0.44444444444444442,0.22222222222222221,False
+alz,highest,all,drugs,20,6,15,rows,251,rows ParticleGAN 251,all additional data,prior ParticleGAN 251,0.10000000000000003,2000,0,0.31578947368421051,False
+alz,highest,all,drugs,20,6,15,rows,251,rows ParticleGAN 251,over baselines,Mean,-0.049999999999999989,2000,-0.39999999999999997,0.25,False
+alz,highest,all,drugs,20,6,15,rows,251,rows ParticleGAN 251,over baselines,Median,0.20000000000000001,2000,-0.20088235294117643,0.72784090909090604,False
+alz,highest,all,drugs,20,6,15,rows,251,rows ParticleGAN 251,over baselines,Direct ridge,-0.049999999999999989,2000,-0.5625,0.72727272727272729,False
+alz,highest,all,drugs,20,6,15,rows,251,rows ParticleGAN 251,over baselines,Reference ridge,-0.14999999999999997,2000,-0.5625,0.38461538461538464,False
+alz,highest,all,drugs,20,6,15,rows,251,rows ParticleGAN 251,over baselines,Full ridge,-0.14999999999999997,2000,-0.54570707070707081,0.38461538461538464,False
+alz,highest,all,drugs,20,6,15,rows,251,rows ParticleGAN 251,over baselines,chance,-0.049999999999999989,2000,-0.3888888888888889,0.39473684210526316,False
+alz,highest,all,drugs,20,6,15,rows,251,rows ParticleGAN 251,over controls,rows Starting examples 251,-0.049999999999999989,2000,-0.46153846153846151,0.22222222222222221,False
+alz,highest,all,drugs,20,6,15,rows,251,rows ParticleGAN 251,over controls,rows Example mean 251,0.10000000000000003,2000,-0.22222222222222227,0.44444444444444442,False
+alz,highest,all,drugs,20,6,15,rows,251,rows ParticleGAN 251,over controls,rows Uniform 251,-0.14999999999999997,2000,-0.55625000000000002,0,False
+alz,highest,all,drugs,20,6,15,rows,251,rows ParticleGAN 251,over controls,rows Gaussian 251,-0.10000000000000003,2000,-0.55625000000000002,0.27305194805194638,False
+alz,highest,all,drugs,20,6,15,rows,251,rows ParticleGAN 251,over controls,rows Untrained 251,-0.14999999999999997,2000,-0.54570707070707081,0.38461538461538464,False
+alz,highest,all,drugs,20,6,15,rows,251,rows ParticleGAN 251,over controls,Pair fit,-0.10000000000000003,2000,-0.70588235294117641,0.66666666666666674,False
+alz,highest,all,drugs,20,6,15,rows,251,rows ParticleGAN 251,with CellGemma,rows Without CellGemma 251,0.049999999999999989,2000,0,0.19047619047619052,False
+alz,highest,all,drugs,20,6,15,pairs,22,pairs ParticleGAN 22,gain over prior stage,rows ParticleGAN 22,0.050000000000000044,2000,-0.38095238095238093,0.5,False
+alz,highest,all,drugs,20,6,15,pairs,22,pairs ParticleGAN 22,over baselines,Mean,0.050000000000000044,2000,-0.31578947368421051,0.58333333333333326,False
+alz,highest,all,drugs,20,6,15,pairs,22,pairs ParticleGAN 22,over baselines,Median,0.30000000000000004,2000,-0.095238095238095233,0.83333333333333337,False
+alz,highest,all,drugs,20,6,15,pairs,22,pairs ParticleGAN 22,over baselines,Direct ridge,0.050000000000000044,2000,-0.33333333333333337,0.81818181818181823,False
+alz,highest,all,drugs,20,6,15,pairs,22,pairs ParticleGAN 22,over baselines,Reference ridge,-0.049999999999999933,2000,-0.40000000000000002,0.38461538461538458,False
+alz,highest,all,drugs,20,6,15,pairs,22,pairs ParticleGAN 22,over baselines,Full ridge,-0.049999999999999933,2000,-0.38888888888888884,0.46153846153846151,False
+alz,highest,all,drugs,20,6,15,pairs,22,pairs ParticleGAN 22,over baselines,chance,0.050000000000000044,2000,-0.31818181818181818,0.5,False
+alz,highest,all,drugs,20,6,15,pairs,22,pairs ParticleGAN 22,over controls,pairs Starting examples 22,0.10000000000000003,2000,-0.2857142857142857,0.63636363636363646,False
+alz,highest,all,drugs,20,6,15,pairs,22,pairs ParticleGAN 22,over controls,pairs Example mean 22,0,2000,-0.52981283422459891,0.66666666666666663,False
+alz,highest,all,drugs,20,6,15,pairs,22,pairs ParticleGAN 22,over controls,pairs Uniform 22,0.050000000000000044,2000,-0.27272727272727276,0.58333333333333326,False
+alz,highest,all,drugs,20,6,15,pairs,22,pairs ParticleGAN 22,over controls,pairs Gaussian 22,0.15000000000000002,2000,-0.4705882352941177,0.88888888888888884,False
+alz,highest,all,drugs,20,6,15,pairs,22,pairs ParticleGAN 22,over controls,pairs Untrained 22,-0.049999999999999933,2000,-0.59999999999999998,0.66666666666666663,False
+alz,highest,all,drugs,20,6,15,pairs,22,pairs ParticleGAN 22,over controls,Pair fit,0,2000,-0.52941176470588225,0.72727272727272729,False
+alz,highest,all,drugs,20,6,15,pairs,22,pairs ParticleGAN 22,with CellGemma,pairs Without CellGemma 22,0.050000000000000044,2000,0,0.30769230769230771,False
+alz,highest,all,drugs,20,6,15,pairs,251,pairs ParticleGAN 251,gain over prior stage,rows ParticleGAN 251,-0.049999999999999989,2000,-0.44444444444444442,0.33382352941176202,False
+alz,highest,all,drugs,20,6,15,pairs,251,pairs ParticleGAN 251,over baselines,Mean,-0.099999999999999978,2000,-0.35294117647058826,0,False
+alz,highest,all,drugs,20,6,15,pairs,251,pairs ParticleGAN 251,over baselines,Median,0.15000000000000002,2000,-0.18181818181818182,0.61538461538461542,False
+alz,highest,all,drugs,20,6,15,pairs,251,pairs ParticleGAN 251,over baselines,Direct ridge,-0.099999999999999978,2000,-0.66666666666666663,0.46153846153846156,False
+alz,highest,all,drugs,20,6,15,pairs,251,pairs ParticleGAN 251,over baselines,Reference ridge,-0.19999999999999996,2000,-0.69230769230769229,0.38461538461538464,False
+alz,highest,all,drugs,20,6,15,pairs,251,pairs ParticleGAN 251,over baselines,Full ridge,-0.19999999999999996,2000,-0.64705882352941169,0.33333333333333331,False
+alz,highest,all,drugs,20,6,15,pairs,251,pairs ParticleGAN 251,over baselines,chance,-0.099999999999999978,2000,-0.5,0.34999999999999998,False
+alz,highest,all,drugs,20,6,15,pairs,251,pairs ParticleGAN 251,over controls,pairs Starting examples 251,0,2000,-0.63636363636363646,0.75,False
+alz,highest,all,drugs,20,6,15,pairs,251,pairs ParticleGAN 251,over controls,pairs Example mean 251,-0.099999999999999978,2000,-0.64705882352941169,0.45454545454545459,False
+alz,highest,all,drugs,20,6,15,pairs,251,pairs ParticleGAN 251,over controls,pairs Uniform 251,-0.25,2000,-0.61666666666666659,0,False
+alz,highest,all,drugs,20,6,15,pairs,251,pairs ParticleGAN 251,over controls,pairs Gaussian 251,-0.049999999999999989,2000,-0.47368421052631582,0.5625,False
+alz,highest,all,drugs,20,6,15,pairs,251,pairs ParticleGAN 251,over controls,pairs Untrained 251,-0.15000000000000002,2000,-0.6428571428571429,0.46153846153846156,False
+alz,highest,all,drugs,20,6,15,pairs,251,pairs ParticleGAN 251,over controls,Pair fit,-0.15000000000000002,2000,-0.70641711229946513,0.63636363636363646,False
+alz,highest,all,drugs,20,6,15,pairs,251,pairs ParticleGAN 251,with CellGemma,pairs Without CellGemma 251,0.10000000000000003,2000,0,0.5,False
+alz,highest,all,drugs,20,6,15,fitted,22,fitted ParticleGAN 22,gain over prior stage,pairs ParticleGAN 22,0,2000,-0.72727272727272729,0.52631578947368418,False
+alz,highest,all,drugs,20,6,15,fitted,22,fitted ParticleGAN 22,over baselines,Mean,0.050000000000000044,2000,-0.77777777777777768,0.66666666666666663,False
+alz,highest,all,drugs,20,6,15,fitted,22,fitted ParticleGAN 22,over baselines,Median,0.30000000000000004,2000,-0.33333333333333331,0.69318181818181335,False
+alz,highest,all,drugs,20,6,15,fitted,22,fitted ParticleGAN 22,over baselines,Direct ridge,0.050000000000000044,2000,-0.5011363636363636,0.58823529411764708,False
+alz,highest,all,drugs,20,6,15,fitted,22,fitted ParticleGAN 22,over baselines,Reference ridge,-0.049999999999999933,2000,-0.61538461538461542,0.52941176470588225,False
+alz,highest,all,drugs,20,6,15,fitted,22,fitted ParticleGAN 22,over baselines,Full ridge,-0.049999999999999933,2000,-0.66718750000000004,0.54545454545454541,False
+alz,highest,all,drugs,20,6,15,fitted,22,fitted ParticleGAN 22,over baselines,chance,0.050000000000000044,2000,-0.5,0.34210526315789469,False
+alz,highest,all,drugs,20,6,15,fitted,22,fitted ParticleGAN 22,over controls,fitted Starting examples 22,0.15000000000000002,2000,-0.18352272727272717,0.42105263157894735,False
+alz,highest,all,drugs,20,6,15,fitted,22,fitted ParticleGAN 22,over controls,fitted Example mean 22,0.10000000000000003,2000,-0.17674632352941169,0.44444444444444442,False
+alz,highest,all,drugs,20,6,15,fitted,22,fitted ParticleGAN 22,over controls,fitted Uniform 22,0.050000000000000044,2000,-0.53846153846153855,0.42105263157894735,False
+alz,highest,all,drugs,20,6,15,fitted,22,fitted ParticleGAN 22,over controls,fitted Gaussian 22,0.15000000000000002,2000,-0.17674632352941169,0.52941176470588236,False
+alz,highest,all,drugs,20,6,15,fitted,22,fitted ParticleGAN 22,over controls,fitted Untrained 22,-0.049999999999999933,2000,-0.61538461538461542,0.31578947368421056,False
+alz,highest,all,drugs,20,6,15,fitted,22,fitted ParticleGAN 22,over controls,Pair fit,0,2000,-0.19047619047619047,0.19047619047619052,False
+alz,highest,all,drugs,20,6,15,fitted,22,fitted ParticleGAN 22,with CellGemma,fitted Without CellGemma 22,0.10000000000000003,2000,0,0.33333333333333331,False
+alz,highest,all,drugs,20,6,15,fitted,251,fitted ParticleGAN 251,gain over prior stage,pairs ParticleGAN 251,0,2000,-0.63636363636363646,0.5,False
+alz,highest,all,drugs,20,6,15,fitted,251,fitted ParticleGAN 251,over baselines,Mean,-0.099999999999999978,2000,-0.83333333333333337,0.5,False
+alz,highest,all,drugs,20,6,15,fitted,251,fitted ParticleGAN 251,over baselines,Median,0.15000000000000002,2000,-0.41666666666666669,0.5,False
+alz,highest,all,drugs,20,6,15,fitted,251,fitted ParticleGAN 251,over baselines,Direct ridge,-0.099999999999999978,2000,-0.54545454545454541,0.375,False
+alz,highest,all,drugs,20,6,15,fitted,251,fitted ParticleGAN 251,over baselines,Reference ridge,-0.19999999999999996,2000,-0.81818181818181823,0.39999999999999997,False
+alz,highest,all,drugs,20,6,15,fitted,251,fitted ParticleGAN 251,over baselines,Full ridge,-0.19999999999999996,2000,-0.72727272727272729,0.39999999999999997,False
+alz,highest,all,drugs,20,6,15,fitted,251,fitted ParticleGAN 251,over baselines,chance,-0.099999999999999978,2000,-0.5,0.22727272727272729,False
+alz,highest,all,drugs,20,6,15,fitted,251,fitted ParticleGAN 251,over controls,fitted Starting examples 251,0.050000000000000044,2000,-0.19047619047619047,0.31578947368421051,False
+alz,highest,all,drugs,20,6,15,fitted,251,fitted ParticleGAN 251,over controls,fitted Example mean 251,-0.099999999999999978,2000,-0.5,0.10526315789473684,False
+alz,highest,all,drugs,20,6,15,fitted,251,fitted ParticleGAN 251,over controls,fitted Uniform 251,-0.25,2000,-1,0.28571428571428575,False
+alz,highest,all,drugs,20,6,15,fitted,251,fitted ParticleGAN 251,over controls,fitted Gaussian 251,0.050000000000000044,2000,0,0.19047619047619047,False
+alz,highest,all,drugs,20,6,15,fitted,251,fitted ParticleGAN 251,over controls,fitted Untrained 251,-0.15000000000000002,2000,-0.77777777777777768,0.41176470588235298,False
+alz,highest,all,drugs,20,6,15,fitted,251,fitted ParticleGAN 251,over controls,Pair fit,-0.15000000000000002,2000,-0.5,0,False
+alz,highest,all,drugs,20,6,15,fitted,251,fitted ParticleGAN 251,with CellGemma,fitted Without CellGemma 251,0.050000000000000044,2000,0,0.19999999999999996,False
+alz,highest,all,drugs,20,6,15,regression,0,Direct ridge,training size,Earlier Direct ridge,0,2000,-0.45454545454545453,0.38461538461538464,False
+alz,highest,all,drugs,20,6,15,regression,0,Direct ridge,training size,Direct ridge restored,0,2000,-0.45454545454545453,0.38461538461538464,False
+alz,highest,all,drugs,20,6,15,regression,0,Direct ridge,training size,Direct ridge 25,-0.099999999999999978,2000,-0.72727272727272729,0.39999999999999997,False
+alz,highest,all,drugs,20,6,15,regression,0,Direct ridge,training size,Direct ridge 50,-0.19999999999999996,2000,-0.63636363636363646,0.11228070175437962,False
+alz,highest,all,drugs,20,6,15,regression,0,Direct ridge,training size,Direct ridge 75,0.049999999999999989,2000,-0.19047619047619047,0.31578947368421056,False
+alz,highest,all,drugs,20,6,15,regression,0,Reference ridge,training size,Earlier Reference ridge,0,2000,-0.27272727272727282,0.2857142857142857,False
+alz,highest,all,drugs,20,6,15,regression,0,Reference ridge,training size,Reference ridge restored,0,2000,-0.27272727272727282,0.2857142857142857,False
+alz,highest,all,drugs,20,6,15,regression,0,Reference ridge,training size,Reference ridge 25,0.14999999999999997,2000,0,0.35714285714285715,False
+alz,highest,all,drugs,20,6,15,regression,0,Reference ridge,training size,Reference ridge 50,0.099999999999999978,2000,-0.27272727272727271,0.33333333333333331,False
+alz,highest,all,drugs,20,6,15,regression,0,Reference ridge,training size,Reference ridge 75,0.14999999999999997,2000,0,0.35714285714285715,False
+alz,highest,all,drugs,20,6,15,regression,0,Full ridge,training size,Earlier Full ridge,0,2000,-0.33333333333333331,0.31578947368421051,False
+alz,highest,all,drugs,20,6,15,regression,0,Full ridge,training size,Full ridge restored,0,2000,-0.33333333333333331,0.31578947368421051,False
+alz,highest,all,drugs,20,6,15,regression,0,Full ridge,training size,Full ridge 25,0.25,2000,0,0.72727272727272729,False
+alz,highest,all,drugs,20,6,15,regression,0,Full ridge,training size,Full ridge 50,0.099999999999999978,2000,0,0.29999999999999999,False
+alz,highest,all,drugs,20,6,15,regression,0,Full ridge,training size,Full ridge 75,0.099999999999999978,2000,0,0.29999999999999999,False
+alz,highest,all,drugs,20,6,15,regression,0,Reference ridge,representation,Direct ridge,0.099999999999999978,2000,-0.28626373626373619,0.52981283422459668,False
+alz,highest,all,drugs,20,6,15,regression,0,Full ridge,representation,Reference ridge,0,2000,-0.27272727272727271,0.27272727272727282,False
+alz,highest,all,drugs,20,6,15,regression,0,CellGemma only,representation,chance,0.15000000000000002,2000,-0.22727272727272729,0.5,False
+alz,highest,all,drugs,20,6,15,regression,0,Pair fit,representation,Full ridge,-0.049999999999999933,2000,-0.66666666666666663,0.57184873949579607,False
+osteo,highest,all,drugs,2633,112,2395,lines,22,lines ParticleGAN 22,gain over prior stage,prior ParticleGAN 22,0.01898974553740973,2000,-0.014061705957941218,0.051689289889247349,False
+osteo,highest,all,drugs,2633,112,2395,lines,22,lines ParticleGAN 22,over baselines,Mean,0.023167489555639853,2000,-0.0096024371908061869,0.057200244228839105,False
+osteo,highest,all,drugs,2633,112,2395,lines,22,lines ParticleGAN 22,over baselines,Median,0.020129130269654349,2000,-0.0055273163232670893,0.045862095543635358,False
+osteo,highest,all,drugs,2633,112,2395,lines,22,lines ParticleGAN 22,over baselines,Direct ridge,0.0083554880364602457,2000,-0.02577549303285916,0.046361008042000003,False
+osteo,highest,all,drugs,2633,112,2395,lines,22,lines ParticleGAN 22,over baselines,Reference ridge,0.0053171287504747422,2000,-0.029784721339395092,0.042954430593649784,False
+osteo,highest,all,drugs,2633,112,2395,lines,22,lines ParticleGAN 22,over baselines,Full ridge,0.0060767185719711181,2000,-0.027927316971152822,0.044368192266766936,False
+osteo,highest,all,drugs,2633,112,2395,lines,22,lines ParticleGAN 22,over baselines,chance,0.056399544246107047,2000,0.0037966349259947576,0.11017602521234483,True
+osteo,highest,all,drugs,2633,112,2395,lines,22,lines ParticleGAN 22,over controls,lines Starting examples 22,0.012153437143942236,2000,-0.022936605410233561,0.047518533952368089,False
+osteo,highest,all,drugs,2633,112,2395,lines,22,lines ParticleGAN 22,over controls,lines Example mean 22,0.018609950626661598,2000,-0.013856428096199493,0.050336788381409883,False
+osteo,highest,all,drugs,2633,112,2395,lines,22,lines ParticleGAN 22,over controls,lines Uniform 22,0.025066464109380848,2000,-0.0076347201683918953,0.058096059738634138,False
+osteo,highest,all,drugs,2633,112,2395,lines,22,lines ParticleGAN 22,over controls,lines Gaussian 22,0.0026585643752373711,2000,-0.033650929440826295,0.036133854171839383,False
+osteo,highest,all,drugs,2633,112,2395,lines,22,lines ParticleGAN 22,over controls,lines Untrained 22,-0.0083554880364603568,2000,-0.073250720609753545,0.060595060349147967,False
+osteo,highest,all,drugs,2633,112,2395,lines,22,lines ParticleGAN 22,over controls,Pair fit,0.045955184200531685,2000,-0.0141100035781089,0.10470215529068339,False
+osteo,highest,all,drugs,2633,112,2395,lines,22,lines ParticleGAN 22,with CellGemma,lines Without CellGemma 22,0.0026585643752373711,2000,-0.016027316478911834,0.020206422668540915,False
+osteo,highest,all,drugs,2633,112,2395,lines,251,lines ParticleGAN 251,gain over prior stage,prior ParticleGAN 251,0.0083554880364603568,2000,-0.015292876677822156,0.032706574954836379,False
+osteo,highest,all,drugs,2633,112,2395,lines,251,lines ParticleGAN 251,over baselines,Mean,0.022787694644891721,2000,-0.016081732301872421,0.060863197752534397,False
+osteo,highest,all,drugs,2633,112,2395,lines,251,lines ParticleGAN 251,over baselines,Median,0.019749335358906217,2000,-0.018709176932458813,0.058174824030119435,False
+osteo,highest,all,drugs,2633,112,2395,lines,251,lines ParticleGAN 251,over baselines,Direct ridge,0.0079756931257121133,2000,-0.030316014267691063,0.044178196421532784,False
+osteo,highest,all,drugs,2633,112,2395,lines,251,lines ParticleGAN 251,over baselines,Reference ridge,0.0049373338397266098,2000,-0.034579768928743079,0.043055653324698344,False
+osteo,highest,all,drugs,2633,112,2395,lines,251,lines ParticleGAN 251,over baselines,Full ridge,0.0056969236612229857,2000,-0.030119385877875181,0.042401290989215391,False
+osteo,highest,all,drugs,2633,112,2395,lines,251,lines ParticleGAN 251,over baselines,chance,0.056019749335358915,2000,0.0077058470259315174,0.10458110017892781,True
+osteo,highest,all,drugs,2633,112,2395,lines,251,lines ParticleGAN 251,over controls,lines Starting examples 251,-0.00037979491074813243,2000,-0.0094851695714145787,0.0091644751002179156,False
+osteo,highest,all,drugs,2633,112,2395,lines,251,lines ParticleGAN 251,over controls,lines Example mean 251,0.017090770983668846,2000,-0.0156160711872818,0.050208636471981864,False
+osteo,highest,all,drugs,2633,112,2395,lines,251,lines ParticleGAN 251,over controls,lines Uniform 251,-0.021648309912647212,2000,-0.066435817401482661,0.022300094902796393,False
+osteo,highest,all,drugs,2633,112,2395,lines,251,lines ParticleGAN 251,over controls,lines Gaussian 251,0.0079756931257121133,2000,-0.049434790322496459,0.062399884759435281,False
+osteo,highest,all,drugs,2633,112,2395,lines,251,lines ParticleGAN 251,over controls,lines Untrained 251,-0.006836308393467494,2000,-0.051058263312189198,0.040807099987402499,False
+osteo,highest,all,drugs,2633,112,2395,lines,251,lines ParticleGAN 251,over controls,Pair fit,0.045575389289783552,2000,-0.025261404116445153,0.11384004154427102,False
+osteo,highest,all,drugs,2633,112,2395,lines,251,lines ParticleGAN 251,with CellGemma,lines Without CellGemma 251,0.0098746676794531085,2000,-0.023221845376474169,0.043480702371186439,False
+osteo,highest,all,drugs,2633,112,2395,rows,22,rows ParticleGAN 22,gain over prior stage,lines ParticleGAN 22,-0.013292821876186856,2000,-0.051321781241534921,0.023753960234020693,False
+osteo,highest,all,drugs,2633,112,2395,rows,22,rows ParticleGAN 22,all additional data,prior ParticleGAN 22,0.0056969236612228746,2000,-0.023708927181672543,0.03672282407360411,False
+osteo,highest,all,drugs,2633,112,2395,rows,22,rows ParticleGAN 22,over baselines,Mean,0.0098746676794529975,2000,-0.02071837258503445,0.042144968100519972,False
+osteo,highest,all,drugs,2633,112,2395,rows,22,rows ParticleGAN 22,over baselines,Median,0.006836308393467494,2000,-0.028615939317129045,0.04141675914176722,False
+osteo,highest,all,drugs,2633,112,2395,rows,22,rows ParticleGAN 22,over baselines,Direct ridge,-0.0049373338397266098,2000,-0.02769581646067645,0.018196108478609495,False
+osteo,highest,all,drugs,2633,112,2395,rows,22,rows ParticleGAN 22,over baselines,Reference ridge,-0.0079756931257121133,2000,-0.031907396529026223,0.016720741330594445,False
+osteo,highest,all,drugs,2633,112,2395,rows,22,rows ParticleGAN 22,over baselines,Full ridge,-0.0072161033042157374,2000,-0.031568686818136252,0.017656791866811638,False
+osteo,highest,all,drugs,2633,112,2395,rows,22,rows ParticleGAN 22,over baselines,chance,0.043106722369920192,2000,-0.010224043959074346,0.097911668650459333,False
+osteo,highest,all,drugs,2633,112,2395,rows,22,rows ParticleGAN 22,over controls,rows Starting examples 22,-0.0011393847322446193,2000,-0.013467887857075995,0.010428694371107239,False
+osteo,highest,all,drugs,2633,112,2395,rows,22,rows ParticleGAN 22,over controls,rows Example mean 22,0.0022787694644891276,2000,-0.030265458132099823,0.033543080364761182,False
+osteo,highest,all,drugs,2633,112,2395,rows,22,rows ParticleGAN 22,over controls,rows Uniform 22,-0.0026585643752373711,2000,-0.055990369123037793,0.052326644786918751,False
+osteo,highest,all,drugs,2633,112,2395,rows,22,rows ParticleGAN 22,over controls,rows Gaussian 22,-0.0091150778579567326,2000,-0.046421078786781901,0.029049466032445161,False
+osteo,highest,all,drugs,2633,112,2395,rows,22,rows ParticleGAN 22,over controls,rows Untrained 22,-0.0083554880364603568,2000,-0.047965700683957661,0.031662665709060386,False
+osteo,highest,all,drugs,2633,112,2395,rows,22,rows ParticleGAN 22,over controls,Pair fit,0.032662362324344829,2000,-0.034003194190709282,0.095484983510296842,False
+osteo,highest,all,drugs,2633,112,2395,rows,22,rows ParticleGAN 22,with CellGemma,rows Without CellGemma 22,0.0011393847322445083,2000,-0.012520459339002341,0.015751360991177073,False
+osteo,highest,all,drugs,2633,112,2395,rows,251,rows ParticleGAN 251,gain over prior stage,lines ParticleGAN 251,-0.019369540448157974,2000,-0.045740087819717869,0.0077787661781399181,False
+osteo,highest,all,drugs,2633,112,2395,rows,251,rows ParticleGAN 251,all additional data,prior ParticleGAN 251,-0.011014052411697617,2000,-0.033740392910360038,0.0092431705984434807,False
+osteo,highest,all,drugs,2633,112,2395,rows,251,rows ParticleGAN 251,over baselines,Mean,0.003418154196733747,2000,-0.026970909762371785,0.032649834861022978,False
+osteo,highest,all,drugs,2633,112,2395,rows,251,rows ParticleGAN 251,over baselines,Median,0.00037979491074824345,2000,-0.033905381243493786,0.033654027603403198,False
+osteo,highest,all,drugs,2633,112,2395,rows,251,rows ParticleGAN 251,over baselines,Direct ridge,-0.01139384732244586,2000,-0.044548893231452849,0.02280910856360862,False
+osteo,highest,all,drugs,2633,112,2395,rows,251,rows ParticleGAN 251,over baselines,Reference ridge,-0.014432206608431364,2000,-0.047393630465919677,0.018913021878130216,False
+osteo,highest,all,drugs,2633,112,2395,rows,251,rows ParticleGAN 251,over baselines,Full ridge,-0.013672616786934988,2000,-0.044151539097842529,0.019084577235377032,False
+osteo,highest,all,drugs,2633,112,2395,rows,251,rows ParticleGAN 251,over baselines,chance,0.036650208887200941,2000,-0.012021095024683081,0.086656340832724998,False
+osteo,highest,all,drugs,2633,112,2395,rows,251,rows ParticleGAN 251,over controls,rows Starting examples 251,-0.0064565134827192505,2000,-0.024746672814014214,0.011874458390982431,False
+osteo,highest,all,drugs,2633,112,2395,rows,251,rows ParticleGAN 251,over controls,rows Example mean 251,-0.0056969236612228746,2000,-0.032590879399223005,0.022458791028632952,False
+osteo,highest,all,drugs,2633,112,2395,rows,251,rows ParticleGAN 251,over controls,rows Uniform 251,-0.033042157235093073,2000,-0.077908657959191538,0.012751842112730685,False
+osteo,highest,all,drugs,2633,112,2395,rows,251,rows ParticleGAN 251,over controls,rows Gaussian 251,-0.01898974553740973,2000,-0.056313316483075283,0.018563635271540563,False
+osteo,highest,all,drugs,2633,112,2395,rows,251,rows ParticleGAN 251,over controls,rows Untrained 251,-0.0087352829472084892,2000,-0.054269187602520912,0.038760808312652453,False
+osteo,highest,all,drugs,2633,112,2395,rows,251,rows ParticleGAN 251,over controls,Pair fit,0.026205848841625579,2000,-0.04171894733456729,0.092459406188169696,False
+osteo,highest,all,drugs,2633,112,2395,rows,251,rows ParticleGAN 251,with CellGemma,rows Without CellGemma 251,-0.0030383592859855035,2000,-0.028341844800057154,0.023499887235521249,False
+osteo,highest,all,drugs,2633,112,2395,pairs,22,pairs ParticleGAN 22,gain over prior stage,rows ParticleGAN 22,-0.019369540448157974,2000,-0.078988284701734204,0.039414096375576031,False
+osteo,highest,all,drugs,2633,112,2395,pairs,22,pairs ParticleGAN 22,over baselines,Mean,-0.0094948727687049761,2000,-0.065037172101022472,0.043464219326859808,False
+osteo,highest,all,drugs,2633,112,2395,pairs,22,pairs ParticleGAN 22,over baselines,Median,-0.01253323205469048,2000,-0.065725746545832742,0.039204624920533997,False
+osteo,highest,all,drugs,2633,112,2395,pairs,22,pairs ParticleGAN 22,over baselines,Direct ridge,-0.024306874287884583,2000,-0.08044189082991797,0.034154508191866217,False
+osteo,highest,all,drugs,2633,112,2395,pairs,22,pairs ParticleGAN 22,over baselines,Reference ridge,-0.027345233573870087,2000,-0.083473277509244839,0.029956730769230708,False
+osteo,highest,all,drugs,2633,112,2395,pairs,22,pairs ParticleGAN 22,over baselines,Full ridge,-0.026585643752373711,2000,-0.085526994667719944,0.034889789949872692,False
+osteo,highest,all,drugs,2633,112,2395,pairs,22,pairs ParticleGAN 22,over baselines,chance,0.023737181921762218,2000,-0.028358376034950165,0.073342639671649057,False
+osteo,highest,all,drugs,2633,112,2395,pairs,22,pairs ParticleGAN 22,over controls,pairs Starting examples 22,0.0083554880364602457,2000,-0.033287936129195457,0.050406038953955269,False
+osteo,highest,all,drugs,2633,112,2395,pairs,22,pairs ParticleGAN 22,over controls,pairs Example mean 22,-0.015571591340676094,2000,-0.060823062908584302,0.031257427614520272,False
+osteo,highest,all,drugs,2633,112,2395,pairs,22,pairs ParticleGAN 22,over controls,pairs Uniform 22,-0.037599696164071439,2000,-0.097365726901210772,0.022679730869873446,False
+osteo,highest,all,drugs,2633,112,2395,pairs,22,pairs ParticleGAN 22,over controls,pairs Gaussian 22,-0.00037979491074824345,2000,-0.036652361787033967,0.036603745651910387,False
+osteo,highest,all,drugs,2633,112,2395,pairs,22,pairs ParticleGAN 22,over controls,pairs Untrained 22,-0.0440562096467908,2000,-0.11151374262741208,0.024865510409254363,False
+osteo,highest,all,drugs,2633,112,2395,pairs,22,pairs ParticleGAN 22,over controls,Pair fit,0.013292821876186856,2000,-0.031441325594031733,0.060267655531254564,False
+osteo,highest,all,drugs,2633,112,2395,pairs,22,pairs ParticleGAN 22,with CellGemma,pairs Without CellGemma 22,-0.01253323205469048,2000,-0.051120581761684894,0.024678269788794893,False
+osteo,highest,all,drugs,2633,112,2395,pairs,251,pairs ParticleGAN 251,gain over prior stage,rows ParticleGAN 251,-0.01253323205469048,2000,-0.086128732117975976,0.056814491941495307,False
+osteo,highest,all,drugs,2633,112,2395,pairs,251,pairs ParticleGAN 251,over baselines,Mean,-0.0091150778579567326,2000,-0.082760024478956321,0.066701425226357261,False
+osteo,highest,all,drugs,2633,112,2395,pairs,251,pairs ParticleGAN 251,over baselines,Median,-0.012153437143942236,2000,-0.077264371630700476,0.056951281079441959,False
+osteo,highest,all,drugs,2633,112,2395,pairs,251,pairs ParticleGAN 251,over baselines,Direct ridge,-0.02392707937713634,2000,-0.092904503148159942,0.045006411513884584,False
+osteo,highest,all,drugs,2633,112,2395,pairs,251,pairs ParticleGAN 251,over baselines,Reference ridge,-0.026965438663121843,2000,-0.095757245457716356,0.040908406645383262,False
+osteo,highest,all,drugs,2633,112,2395,pairs,251,pairs ParticleGAN 251,over baselines,Full ridge,-0.026205848841625468,2000,-0.098584199903667735,0.04519231980926168,False
+osteo,highest,all,drugs,2633,112,2395,pairs,251,pairs ParticleGAN 251,over baselines,chance,0.024116976832510462,2000,-0.026911844679818341,0.072120670501249109,False
+osteo,highest,all,drugs,2633,112,2395,pairs,251,pairs ParticleGAN 251,over controls,pairs Starting examples 251,0.01633118116217247,2000,0.00035557986870889455,0.033739176789415105,True
+osteo,highest,all,drugs,2633,112,2395,pairs,251,pairs ParticleGAN 251,over controls,pairs Example mean 251,-0.01253323205469048,2000,-0.071863288605327119,0.045257575757575691,False
+osteo,highest,all,drugs,2633,112,2395,pairs,251,pairs ParticleGAN 251,over controls,pairs Uniform 251,0.047094568932776304,2000,-0.023944694698719547,0.11581138554901926,False
+osteo,highest,all,drugs,2633,112,2395,pairs,251,pairs ParticleGAN 251,over controls,pairs Gaussian 251,-0.014812001519179607,2000,-0.063962705570596662,0.031351375795364962,False
+osteo,highest,all,drugs,2633,112,2395,pairs,251,pairs ParticleGAN 251,over controls,pairs Untrained 251,-0.031902772502848453,2000,-0.097104411419378492,0.032014083196292557,False
+osteo,highest,all,drugs,2633,112,2395,pairs,251,pairs ParticleGAN 251,over controls,Pair fit,0.013672616786935099,2000,-0.022628048648765449,0.050198695363314914,False
+osteo,highest,all,drugs,2633,112,2395,pairs,251,pairs ParticleGAN 251,with CellGemma,pairs Without CellGemma 251,-0.032662362324344829,2000,-0.096061380122165516,0.029018690315386585,False
+osteo,highest,all,drugs,2633,112,2395,fitted,22,fitted ParticleGAN 22,gain over prior stage,pairs ParticleGAN 22,0.012913026965438723,2000,-0.034675285732352838,0.056808246312392022,False
+osteo,highest,all,drugs,2633,112,2395,fitted,22,fitted ParticleGAN 22,over baselines,Mean,0.003418154196733747,2000,-0.052681867692497872,0.060926682886205979,False
+osteo,highest,all,drugs,2633,112,2395,fitted,22,fitted ParticleGAN 22,over baselines,Median,0.00037979491074824345,2000,-0.052199397878204538,0.052939220192673123,False
+osteo,highest,all,drugs,2633,112,2395,fitted,22,fitted ParticleGAN 22,over baselines,Direct ridge,-0.01139384732244586,2000,-0.067184720174268936,0.044844943759421572,False
+osteo,highest,all,drugs,2633,112,2395,fitted,22,fitted ParticleGAN 22,over baselines,Reference ridge,-0.014432206608431364,2000,-0.070542407449075709,0.039240042063573816,False
+osteo,highest,all,drugs,2633,112,2395,fitted,22,fitted ParticleGAN 22,over baselines,Full ridge,-0.013672616786934988,2000,-0.071054550562244856,0.042890853193659137,False
+osteo,highest,all,drugs,2633,112,2395,fitted,22,fitted ParticleGAN 22,over baselines,chance,0.036650208887200941,2000,-0.018864374066237432,0.089744783904619985,False
+osteo,highest,all,drugs,2633,112,2395,fitted,22,fitted ParticleGAN 22,over controls,fitted Starting examples 22,0.013292821876186856,2000,-0.010566087585055119,0.038194663098236804,False
+osteo,highest,all,drugs,2633,112,2395,fitted,22,fitted ParticleGAN 22,over controls,fitted Example mean 22,0.010254462590201352,2000,-0.016174768388382221,0.037567460260102513,False
+osteo,highest,all,drugs,2633,112,2395,fitted,22,fitted ParticleGAN 22,over controls,fitted Uniform 22,-0.024686669198632716,2000,-0.086684301141717393,0.034087353722947217,False
+osteo,highest,all,drugs,2633,112,2395,fitted,22,fitted ParticleGAN 22,over controls,fitted Gaussian 22,-0.026205848841625468,2000,-0.06761624096818411,0.012825917193318262,False
+osteo,highest,all,drugs,2633,112,2395,fitted,22,fitted ParticleGAN 22,over controls,fitted Untrained 22,-0.031143182681352077,2000,-0.10917693270259812,0.045405575100171791,False
+osteo,highest,all,drugs,2633,112,2395,fitted,22,fitted ParticleGAN 22,over controls,Pair fit,0.026205848841625579,2000,-0.011144265846296368,0.065295672634829605,False
+osteo,highest,all,drugs,2633,112,2395,fitted,22,fitted ParticleGAN 22,with CellGemma,fitted Without CellGemma 22,-0.02772502848461833,2000,-0.078160955644754657,0.022343246385963283,False
+osteo,highest,all,drugs,2633,112,2395,fitted,251,fitted ParticleGAN 251,gain over prior stage,pairs ParticleGAN 251,0.0053171287504747422,2000,-0.030082607316299418,0.040702836835978175,False
+osteo,highest,all,drugs,2633,112,2395,fitted,251,fitted ParticleGAN 251,over baselines,Mean,-0.0037979491074819904,2000,-0.072957876812639266,0.067731883495553258,False
+osteo,highest,all,drugs,2633,112,2395,fitted,251,fitted ParticleGAN 251,over baselines,Median,-0.006836308393467494,2000,-0.071939857969009161,0.058086690453204116,False
+osteo,highest,all,drugs,2633,112,2395,fitted,251,fitted ParticleGAN 251,over baselines,Direct ridge,-0.018609950626661598,2000,-0.084078656945010419,0.047948995488295849,False
+osteo,highest,all,drugs,2633,112,2395,fitted,251,fitted ParticleGAN 251,over baselines,Reference ridge,-0.021648309912647101,2000,-0.086891742242349412,0.045068650367468974,False
+osteo,highest,all,drugs,2633,112,2395,fitted,251,fitted ParticleGAN 251,over baselines,Full ridge,-0.020888720091150725,2000,-0.086827106010720079,0.046422047583257478,False
+osteo,highest,all,drugs,2633,112,2395,fitted,251,fitted ParticleGAN 251,over baselines,chance,0.029434105582985204,2000,-0.016546597763600117,0.076170119997725105,False
+osteo,highest,all,drugs,2633,112,2395,fitted,251,fitted ParticleGAN 251,over controls,fitted Starting examples 251,-0.0037979491074819904,2000,-0.019188645248878221,0.010053994762932748,False
+osteo,highest,all,drugs,2633,112,2395,fitted,251,fitted ParticleGAN 251,over controls,fitted Example mean 251,0.014432206608431475,2000,-0.030109812123060881,0.058025753378835268,False
+osteo,highest,all,drugs,2633,112,2395,fitted,251,fitted ParticleGAN 251,over controls,fitted Uniform 251,0.052411697683251046,2000,-0.020715435445611653,0.12464369639649113,False
+osteo,highest,all,drugs,2633,112,2395,fitted,251,fitted ParticleGAN 251,over controls,fitted Gaussian 251,-0.00037979491074813243,2000,-0.035281231279480664,0.036830226966053661,False
+osteo,highest,all,drugs,2633,112,2395,fitted,251,fitted ParticleGAN 251,over controls,fitted Untrained 251,-0.026585643752373711,2000,-0.082996196403872791,0.029956123973114101,False
+osteo,highest,all,drugs,2633,112,2395,fitted,251,fitted ParticleGAN 251,over controls,Pair fit,0.018989745537409841,2000,-0.028772163050207137,0.064480401579135288,False
+osteo,highest,all,drugs,2633,112,2395,fitted,251,fitted ParticleGAN 251,with CellGemma,fitted Without CellGemma 251,-0.012913026965438612,2000,-0.063337451869238642,0.034668848696071668,False
+osteo,highest,all,drugs,2633,112,2395,regression,0,Direct ridge,training size,Earlier Direct ridge,-0.0030383592859855035,2000,-0.018852919500166938,0.012126117153388712,False
+osteo,highest,all,drugs,2633,112,2395,regression,0,Direct ridge,training size,Direct ridge restored,-0.003418154196733747,2000,-0.017915530086504566,0.0095074763308751146,False
+osteo,highest,all,drugs,2633,112,2395,regression,0,Direct ridge,training size,Direct ridge 25,-0.012153437143942236,2000,-0.030515769644053312,0.0061384835651267962,False
+osteo,highest,all,drugs,2633,112,2395,regression,0,Direct ridge,training size,Direct ridge 50,-0.017850360805165222,2000,-0.043427371908607938,0.0052696449135331263,False
+osteo,highest,all,drugs,2633,112,2395,regression,0,Direct ridge,training size,Direct ridge 75,0.0022787694644892387,2000,-0.007613952010513644,0.011865426931872083,False
+osteo,highest,all,drugs,2633,112,2395,regression,0,Reference ridge,training size,Earlier Reference ridge,-0.0022787694644892387,2000,-0.018046333047660807,0.012954556693412729,False
+osteo,highest,all,drugs,2633,112,2395,regression,0,Reference ridge,training size,Reference ridge restored,-0.00037979491074824345,2000,-0.013340389893734535,0.012521233373399434,False
+osteo,highest,all,drugs,2633,112,2395,regression,0,Reference ridge,training size,Reference ridge 25,-0.013672616786935099,2000,-0.031799677017396964,0.0026079962509345791,False
+osteo,highest,all,drugs,2633,112,2395,regression,0,Reference ridge,training size,Reference ridge 50,-0.013672616786935099,2000,-0.037260682237369044,0.008715732574508717,False
+osteo,highest,all,drugs,2633,112,2395,regression,0,Reference ridge,training size,Reference ridge 75,0.0030383592859855035,2000,-0.0058498380096582364,0.011291634176501874,False
+osteo,highest,all,drugs,2633,112,2395,regression,0,Full ridge,training size,Earlier Full ridge,-0.0087352829472086002,2000,-0.024974219406971823,0.0068203376657683459,False
+osteo,highest,all,drugs,2633,112,2395,regression,0,Full ridge,training size,Full ridge restored,-0.0056969236612229857,2000,-0.019963955637707999,0.0089505754269857997,False
+osteo,highest,all,drugs,2633,112,2395,regression,0,Full ridge,training size,Full ridge 25,-0.0072161033042157374,2000,-0.027604976671850689,0.012983522447279726,False
+osteo,highest,all,drugs,2633,112,2395,regression,0,Full ridge,training size,Full ridge 50,-0.022787694644891832,2000,-0.051559662077348765,0.0036377986993345189,False
+osteo,highest,all,drugs,2633,112,2395,regression,0,Full ridge,training size,Full ridge 75,0.0060767185719711181,2000,-0.011769989568980019,0.023538386631982357,False
+osteo,highest,all,drugs,2633,112,2395,regression,0,Reference ridge,representation,Direct ridge,0.0030383592859855035,2000,-0.010555418812397768,0.016339535309386987,False
+osteo,highest,all,drugs,2633,112,2395,regression,0,Full ridge,representation,Reference ridge,-0.00075958982149637588,2000,-0.014169904291845647,0.01218872490365811,False
+osteo,highest,all,drugs,2633,112,2395,regression,0,CellGemma only,representation,chance,0.034751234333459946,2000,-0.026763364784560109,0.097882985636364037,False
+osteo,highest,all,drugs,2633,112,2395,regression,0,Pair fit,representation,Full ridge,-0.039878465628560567,2000,-0.10465702973617308,0.029620003231296935,False

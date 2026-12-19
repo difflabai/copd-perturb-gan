@@ -14,7 +14,7 @@
 
 **All three top growth signals failed on retest.** We checked all 1,277 entries. Only three of the six compounds tested for cluster size made larger clusters. None has shown better breathing here. [What repeated in the lab](second_donor/README.md)
 
-**We compared 2,503 pairs of medicines, up from 662.** ParticleGAN picked the stronger gene response 49% and 53% of the time. Simple regression got 53% and CellGemma alone got 56%. Lab repeats agreed only 59% of the time. [Compare two medicines](https://difflabai.github.io/copd-perturb-gan/comparisons/#compare?study=copd) · [Which missing results could change the scores?](https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#copd)
+**We found better matches for 2,503 pairs of medicines.** Restoring missing tests gave a typical pair 101 comparable drug families, up from four. ParticleGAN picked the stronger gene response 55% and 56% of the time. A simple rule got 56%. [Compare the models](https://difflabai.github.io/copd-perturb-gan/comparisons/#matching) · [Compare any pair](https://difflabai.github.io/copd-perturb-gan/comparisons/#compare?study=copd) · [Which missing results matter?](https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#copd)
 
 **What would change the answer?** Measure whether drugs that score well help airways clear mucus while keeping their protective barrier intact.
 
@@ -25,7 +25,7 @@
 <details>
 <summary>Lab results, clinical studies and earlier model comparisons</summary>
 
-**The new ParticleGAN recipe tried more options.** In 24 tries it proposed about 20 different top-ten lists, up from about one. On 2,503 pairs, its two runs picked the stronger gene response 51% and 47% of the time. Regression got 53%. [Compare the searches](https://difflabai.github.io/copd-perturb-gan/comparisons/#proposals)
+**We found too few good examples to learn from.** Only three compounds passed the repeat gene test in the first stage of training. All three had a growth warning. [What we could learn](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/MATCHING.md) · [Earlier search](https://difflabai.github.io/copd-perturb-gan/comparisons/#proposals)
 
 **Did ParticleGAN 0.19.0 learn the difference between groups?** The new model learned the difference between lung cells from smokers with and without COPD. The direction reversed in the independent study. We can’t use it to choose a drug. [See the donor test](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/UPGRADE.md)
 

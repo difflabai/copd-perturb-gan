@@ -2,6 +2,8 @@
 
 **No new drug passed both lab checks.** Looking at all usable amounts gave us **5,156 head-to-head comparisons, up from 1,270**. The first and remaining readings agreed on the order only 59% of the time. ParticleGAN did not improve on simple regression. [Compare any matched pair](https://difflabai.github.io/copd-perturb-gan/comparisons/#compare) · [Results and uncertainty](HEAD_TO_HEAD.md)
 
+**Finding 1,509 missing measurements gave us better comparisons.** A typical COPD pair had 101 matching training families, up from four. The two new ParticleGAN runs got 55% and 56% right. A simple rule got 56%. None of the five positive compounds used to start the matched searches was free of growth warnings. [Compare the studies](https://difflabai.github.io/copd-perturb-gan/comparisons/#matching) · [What we tried](MATCHING.md)
+
 **ParticleGAN 0.19.0 fixed the repeated lists.** Out of 24 attempts, the new recipe proposed about 20 different top tens, up from about one. It still didn’t beat regression reliably. [Compare the runs](https://difflabai.github.io/copd-perturb-gan/comparisons/#proposals) · [What changed](PROPOSALS.md)
 
 **We can rule out switching to the 18 December rankings without filling all 710 gaps.** Two lists share most of their picks in COPD and osteoporosis. In Alzheimer’s one run added a growth warning. If we keep all earlier misses, 55 tests get every difference down to one or two possible values. All 68 settle all 84 differences. If we [recheck single misses](REPEAT_BUDGET.md), those counts become 66 and 80. The decision stays the same. [Try a scenario](https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html) · [How we know](BUDGET.md) · [Test list](../../../docs/comparisons/budget-steps.csv)
