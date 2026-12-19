@@ -2,6 +2,10 @@
 
 **No new drug passed both lab checks.** Looking at all usable amounts gave us **5,156 head-to-head comparisons, up from 1,270**. The first and remaining readings agreed on the order only 59% of the time. ParticleGAN did not improve on simple regression. [Compare any matched pair](https://difflabai.github.io/copd-perturb-gan/comparisons/#compare) · [Results and uncertainty](HEAD_TO_HEAD.md)
 
+**We tested 325 more compounds. None repeated the required gene response at both amounts.** We can now check neural predictions on 45 chemical families. A simple average got 56.7% right. ParticleGAN got 55.5% and 53.3%. [Different families](OUTSIDE.md) · [Coverage for 162 questions](EXPANDED.md)
+
+**Keeping lab batches separate cut the lung score from about 55% to 50%.** Correcting how we taught the search helped on a problem with a known answer. Real measurements still left us short of usable examples. Removing just as much training data at random often hurt too. [Compare the tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#batches) · [What we changed](BATCH.md)
+
 **Finding 1,509 missing measurements gave us better comparisons.** A typical COPD pair had 101 matching training families, up from four. The two new ParticleGAN runs got 55% and 56% right. A simple rule got 56%. None of the five positive compounds used to start the matched searches was free of growth warnings. [Compare the studies](https://difflabai.github.io/copd-perturb-gan/comparisons/#matching) · [What we tried](MATCHING.md)
 
 **ParticleGAN 0.19.0 fixed the repeated lists.** Out of 24 attempts, the new recipe proposed about 20 different top tens, up from about one. It still didn’t beat regression reliably. [Compare the runs](https://difflabai.github.io/copd-perturb-gan/comparisons/#proposals) · [What changed](PROPOSALS.md)

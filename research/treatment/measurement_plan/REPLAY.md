@@ -289,3 +289,90 @@ done
 Coverage columns give family counts by old rows and lines (`old`), old rows with all eligible lines (`lines`) and the complete development panel (`full`). The three suffixes stand for both amounts, three or more matching lines and every line in the question. The outcomes in `observations` are development rows only. `split` checks the first and remaining plates at both concentrations. The additional `every` test requires the aggregate and all individual plates to pass separately. The growth labels come from [the earlier screen](../wider_plates/evidence.py). `distinct` requires two different growth concentrations, both clear. We count a warning when the nearest eligible growth measurement within twofold falls below 80% in the panel or, for COPD, in A549. Missing information is retained as unknown in the absence of a warning.
 
 In [primary.csv](matching/primary.csv), the 95% limits and accuracy use fractions. Correct drug-pair counts give half credit for ties. The two ordering runs have suffixes 22 and 251. `Pair fit` uses a single fitted direction without generator updates. `Earlier` indicates the previous training panel. `restored` indicates extra lines on the earlier amounts. The earlier linear ParticleGAN searches are labeled `prior`. The [differences](matching/changes.csv) subtract the reference from the named method within each family draw. The [decision table](matching/decisions.csv) applies the thresholds to both seeds. Only `highest,all,drugs` is primary. All other groups and both weighting rules are in [scores](matching/scores.csv.gz) and [contrasts](matching/contrasts.csv.gz).
+
+## Extra families and batch checks
+
+Run in this directory with the environment and sibling data pins used above. Use single-thread libraries, PYTHONHASHSEED=0, and ParticleGAN 0.19.0 from [the verified wheel](../current_v17/UPGRADE.md). The following score checks use saved predictions and require no model downloads.
+
+```bash
+set -e
+export CUDA_VISIBLE_DEVICES=""
+unset MKL_CBWR
+for job in expanded_support expanded_score expanded_check batch_metadata batch_control batch_score thinning_score outside_score
+do
+  python -B "$job.py" --check
+done
+python -B -m unittest test_expanded test_batch test_thinning test_outside test_additional_page
+python -B display.py --check
+```
+
+For a full replay start with the 24-hour sources, LINCS, LEGACY, INSTINFO and offline CellGemma snapshot used above. Use one accessible GPU with the recorded environment for the inference steps. The first two commands per panel build a new sample index and verify the archived design. Fetching reads the selected measurements. Projection checks each other-line response. Omit the inference checks only when replaying from the published states. A new private state cache for the outer test forces fresh model calls.
+
+```bash
+export CUDA_VISIBLE_DEVICES=0
+WORK19="$(mktemp -d)"
+for panel in expanded outside
+do
+  work="$WORK19/$panel"
+  mkdir -p "$work"
+  python -B "${panel}_inputs.py" "$work" --index "$INSTINFO"
+  python -B "${panel}_inputs.py" "$work" --build "$LINCS" "$LEGACY" --check
+  python -B "${panel}_inputs.py" "$work" --fetch "$LINCS"
+  for d in copd osteo alz
+  do
+    python -B "${panel}_inputs.py" "$work" --project "$d" --check
+    if test "$panel" = expanded
+    then
+      python -B expanded_inputs.py "$work" --infer "$d" --check
+    else
+      mkdir -p "$work/forward/$d"
+      python -B outside_forward.py "$d" "$work/forward/$d" --check
+    fi
+  done
+done
+```
+
+The first transfer test uses the earlier matched search, with all its inputs held fixed. For the second one add the new records to training, repeat the three searches, then run the controls and exclusions. Use a fresh scratch directory for the generated folds. On scratch inputs the first call to batch_inputs.py and thinning.py must populate the cache. These calls rewrite the corresponding summaries, so use a clean checkout and check the manifest at the end.
+
+```bash
+export CUDA_VISIBLE_DEVICES=""
+unset MKL_CBWR
+WORK19="$(mktemp -d)"
+python -B batch_control.py --refit --check
+for d in copd osteo alz
+do
+  python -B expanded_freeze.py "$d" --check
+  python -B expanded_training.py "$d" --prepare --check
+  for variant in rows pairs fitted
+  do
+    for seed in 22 251
+    do
+      python -B expanded_training.py "$d" --fit "$variant" --seed "$seed" --directory "$WORK19/fits"
+    done
+  done
+  python -B expanded_training.py "$d" --freeze --directory "$WORK19/fits" --check
+  python -B batch_inputs.py "$d" "$WORK19/batch"
+  for g in full 0 1 2 3 4 5
+  do
+    python -B batch_learn.py "$d" "$g" "$WORK19/batch" --check
+  done
+  python -B batch_freeze.py "$d" "$WORK19/batch" --check
+  for pattern in amount together
+  do
+    for seed in 20261219 20261220 20261221
+    do
+      draw="$pattern-$seed"
+      python -B thinning.py "$d" "$draw" "$WORK19/thin"
+      for g in 0 1 2 3 4 5
+      do
+        python -B thinning_freeze.py "$d" "$draw" "$WORK19/thin" --group "$g" --check
+      done
+      python -B thinning_freeze.py "$d" "$draw" "$WORK19/thin" --check
+    done
+  done
+  python -B outside_freeze.py "$d" --check
+done
+sha256sum --check --quiet SHA256SUMS
+```
+
+In [expanded](EXPANDED.md), [batches](BATCH.md), [thinning](THINNING_PLAN.md) and [outside](OUTSIDE.md), scores and confidence limits are fractions. For the medicine results use the highest matched amounts, all questions and equal drug-pair weights. For transfer use the design weights. The two numbers in a method name identify random starts. Zero means a measured absence where the count is defined. A missing value in a decision column marks an inapplicable comparison. The outside signal file has only its header because none passed.
