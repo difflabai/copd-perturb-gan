@@ -1,0 +1,473 @@
+panel,subset,programs,slots,positive,negative,missing,rule,label,ap,hard_pass,hard_fail,hard_unknown,ties_pass,ties_fail,ties_unknown,shared
+programs,all,21,5,9,11,1,lung_v21-mixed,"Whole lung · ParticleGAN 21, shared",0.44856711915535447,1,4,0,1,4,0,5
+programs,all,21,5,9,11,1,lung_v17-mixed,"Whole lung · ParticleGAN 17, shared",0.46993464052287581,1,4,0,1,4,0,5
+programs,all,21,5,9,11,1,lung_v21-separate,"Whole lung · ParticleGAN 21, separate",0.46993464052287581,1,4,0,1,4,0,5
+programs,all,21,5,9,11,1,lung_v17-separate,"Whole lung · ParticleGAN 17, separate",0.44856711915535447,1,4,0,1,4,0,5
+programs,all,21,5,9,11,1,lung_direct,Whole lung · measured,0.61251167133520079,3,2,0,3,2,0,1
+programs,all,21,5,9,11,1,lung_empirical,Whole lung · measured in eight dimensions,0.44856711915535447,1,4,0,1,4,0,5
+programs,all,21,5,9,11,1,direct,Airway · measured,0.54728234728234726,2,3,0,2,3,0,1
+programs,all,21,5,9,11,1,conditional,Airway · joint,0.38915343915343914,1,4,0,1.3333333333333333,3.6666666666666665,0,3
+programs,all,21,5,9,11,1,separate,Airway · separate,0.55925925925925923,2,3,0,2,3,0,1
+programs,all,21,5,9,11,1,empirical,Airway · reconstruction,0.54728234728234726,2,3,0,2,3,0,1
+programs,all,21,5,9,11,1,enrolled,Enrollment,0.65150112233445578,3,2,0,3,2,0,1
+programs,all,21,5,9,11,1,other,Other indications,0.92222222222222217,4,0,1,4,0,1,0
+programs,all,21,5,9,11,1,popularity,Target popularity,0.91929824561403506,4,0,1,4,0,1,0
+programs,all,21,5,9,11,1,abundance,Reference abundance,0.6237373737373737,3,1,1,3,1,1,0
+programs,all,21,5,9,11,1,at2_direct,Alveolar · measured,0.57244607244607248,1,4,0,1,4,0,5
+programs,all,21,5,9,11,1,at2_conditional,Alveolar · joint,0.54232804232804233,1,4,0,1,4,0,5
+programs,all,21,5,9,11,1,at2_separate,Alveolar · separate,0.62911162911162921,1,3,1,1,3,1,4
+programs,all,21,5,9,11,1,at2_empirical,Alveolar · reconstruction,0.62911162911162921,1,3,1,1,3,1,4
+programs,all,21,5,9,11,1,uniform,Uniform expectation,,2.1428571428571428,2.6190476190476191,0.23809523809523808,2.1428571428571428,2.6190476190476191,0.23809523809523808,1.1904761904761902
+programs,covered,18,5,9,9,0,lung_v21-mixed,"Whole lung · ParticleGAN 21, shared",0.44856711915535447,1,4,0,1,4,0,5
+programs,covered,18,5,9,9,0,lung_v17-mixed,"Whole lung · ParticleGAN 17, shared",0.46993464052287581,1,4,0,1,4,0,5
+programs,covered,18,5,9,9,0,lung_v21-separate,"Whole lung · ParticleGAN 21, separate",0.46993464052287581,1,4,0,1,4,0,5
+programs,covered,18,5,9,9,0,lung_v17-separate,"Whole lung · ParticleGAN 17, separate",0.44856711915535447,1,4,0,1,4,0,5
+programs,covered,18,5,9,9,0,lung_direct,Whole lung · measured,0.61251167133520079,3,2,0,3,2,0,1
+programs,covered,18,5,9,9,0,lung_empirical,Whole lung · measured in eight dimensions,0.44856711915535447,1,4,0,1,4,0,5
+programs,covered,18,5,9,9,0,direct,Airway · measured,0.5871794871794872,2,3,0,2,3,0,1
+programs,covered,18,5,9,9,0,conditional,Airway · joint,0.43897306397306396,1,4,0,1.6666666666666665,3.333333333333333,0,4
+programs,covered,18,5,9,9,0,separate,Airway · separate,0.59211775878442541,2,3,0,2,3,0,1
+programs,covered,18,5,9,9,0,empirical,Airway · reconstruction,0.5871794871794872,2,3,0,2,3,0,1
+programs,covered,18,5,9,9,0,enrolled,Enrollment,0.6892154142154141,3,2,0,3,2,0,1
+programs,covered,18,5,9,9,0,other,Other indications,0.92222222222222228,5,0,0,5,0,0,0
+programs,covered,18,5,9,9,0,popularity,Target popularity,0.9254901960784313,5,0,0,5,0,0,0
+programs,covered,18,5,9,9,0,abundance,Reference abundance,0.65555555555555556,3,2,0,3,2,0,1
+programs,covered,18,5,9,9,0,at2_direct,Alveolar · measured,0.57244607244607248,1,4,0,1,4,0,5
+programs,covered,18,5,9,9,0,at2_conditional,Alveolar · joint,0.5698005698005697,1,4,0,1,4,0,5
+programs,covered,18,5,9,9,0,at2_separate,Alveolar · separate,0.62911162911162921,2,3,0,2,3,0,4
+programs,covered,18,5,9,9,0,at2_empirical,Alveolar · reconstruction,0.62911162911162921,2,3,0,2,3,0,4
+programs,covered,18,5,9,9,0,uniform,Uniform expectation,,2.5,2.5,0,2.5,2.5,0,1.3888888888888888
+programs,omit_ADRB2,19,5,7,11,1,lung_v21-mixed,"Whole lung · ParticleGAN 21, shared",0.42490842490842495,1,4,0,1,4,0,5
+programs,omit_ADRB2,19,5,7,11,1,lung_v17-mixed,"Whole lung · ParticleGAN 17, shared",0.45238095238095238,1,4,0,1,4,0,5
+programs,omit_ADRB2,19,5,7,11,1,lung_v21-separate,"Whole lung · ParticleGAN 21, separate",0.45238095238095238,1,4,0,1,4,0,5
+programs,omit_ADRB2,19,5,7,11,1,lung_v17-separate,"Whole lung · ParticleGAN 17, separate",0.42490842490842495,1,4,0,1,4,0,5
+programs,omit_ADRB2,19,5,7,11,1,lung_direct,Whole lung · measured,0.64413265306122447,3,2,0,3,2,0,1
+programs,omit_ADRB2,19,5,7,11,1,lung_empirical,Whole lung · measured in eight dimensions,0.42490842490842495,1,4,0,1,4,0,5
+programs,omit_ADRB2,19,5,7,11,1,direct,Airway · measured,0.3155067155067155,1,4,0,1,4,0,1
+programs,omit_ADRB2,19,5,7,11,1,conditional,Airway · joint,0.34637188208616776,1,4,0,1.3333333333333333,3.6666666666666665,0,3
+programs,omit_ADRB2,19,5,7,11,1,separate,Airway · separate,0.32661782661782657,1,4,0,1,4,0,1
+programs,omit_ADRB2,19,5,7,11,1,empirical,Airway · reconstruction,0.3155067155067155,1,4,0,1,4,0,1
+programs,omit_ADRB2,19,5,7,11,1,enrolled,Enrollment,0.64926739926739918,3,2,0,3,2,0,1
+programs,omit_ADRB2,19,5,7,11,1,other,Other indications,0.8839285714285714,4,0,1,4,0,1,0
+programs,omit_ADRB2,19,5,7,11,1,popularity,Target popularity,0.88025210084033612,4,0,1,4,0,1,0
+programs,omit_ADRB2,19,5,7,11,1,abundance,Reference abundance,0.45238095238095238,1,3,1,1,3,1,2
+programs,omit_ADRB2,19,5,7,11,1,at2_direct,Alveolar · measured,0.54978354978354971,1,4,0,1,4,0,5
+programs,omit_ADRB2,19,5,7,11,1,at2_conditional,Alveolar · joint,0.51190476190476186,1,4,0,1,4,0,5
+programs,omit_ADRB2,19,5,7,11,1,at2_separate,Alveolar · separate,0.61471861471861478,1,3,1,1,3,1,4
+programs,omit_ADRB2,19,5,7,11,1,at2_empirical,Alveolar · reconstruction,0.61471861471861478,1,3,1,1,3,1,4
+programs,omit_ADRB2,19,5,7,11,1,uniform,Uniform expectation,,1.8421052631578945,2.8947368421052628,0.26315789473684209,1.8421052631578945,2.8947368421052628,0.26315789473684209,1.3157894736842106
+programs,omit_CHRM3,16,5,4,11,1,lung_v21-mixed,"Whole lung · ParticleGAN 21, shared",0.26969696969696966,1,4,0,1,4,0,5
+programs,omit_CHRM3,16,5,4,11,1,lung_v17-mixed,"Whole lung · ParticleGAN 17, shared",0.26969696969696966,1,4,0,1,4,0,5
+programs,omit_CHRM3,16,5,4,11,1,lung_v21-separate,"Whole lung · ParticleGAN 21, separate",0.26969696969696966,1,4,0,1,4,0,5
+programs,omit_CHRM3,16,5,4,11,1,lung_v17-separate,"Whole lung · ParticleGAN 17, separate",0.26969696969696966,1,4,0,1,4,0,5
+programs,omit_CHRM3,16,5,4,11,1,lung_direct,Whole lung · measured,0.23763736263736263,0,5,0,0.33333333333333331,4.6666666666666661,0,3
+programs,omit_CHRM3,16,5,4,11,1,lung_empirical,Whole lung · measured in eight dimensions,0.26969696969696966,1,4,0,1,4,0,5
+programs,omit_CHRM3,16,5,4,11,1,direct,Airway · measured,0.64642857142857135,2,3,0,2,3,0,1
+programs,omit_CHRM3,16,5,4,11,1,conditional,Airway · joint,0.28598484848484851,0,5,0,0.66666666666666663,4.333333333333333,0,4
+programs,omit_CHRM3,16,5,4,11,1,separate,Airway · separate,0.65476190476190477,2,3,0,2,3,0,1
+programs,omit_CHRM3,16,5,4,11,1,empirical,Airway · reconstruction,0.64642857142857135,2,3,0,2,3,0,1
+programs,omit_CHRM3,16,5,4,11,1,enrolled,Enrollment,0.46825396825396826,2,3,0,2,3,0,2
+programs,omit_CHRM3,16,5,4,11,1,other,Other indications,0.72692307692307701,2,2,1,2.6666666666666665,1.3333333333333333,1,2
+programs,omit_CHRM3,16,5,4,11,1,popularity,Target popularity,0.72142857142857142,2,2,1,2,2,1,0
+programs,omit_CHRM3,16,5,4,11,1,abundance,Reference abundance,0.84090909090909094,3,1,1,3,1,1,0
+programs,omit_CHRM3,16,5,4,11,1,at2_direct,Alveolar · measured,0.42261904761904762,1,4,0,1,4,0,5
+programs,omit_CHRM3,16,5,4,11,1,at2_conditional,Alveolar · joint,0.41666666666666663,1,4,0,1,4,0,5
+programs,omit_CHRM3,16,5,4,11,1,at2_separate,Alveolar · separate,0.45833333333333331,1,3,1,1,3,1,4
+programs,omit_CHRM3,16,5,4,11,1,at2_empirical,Alveolar · reconstruction,0.45833333333333331,1,3,1,1,3,1,4
+programs,omit_CHRM3,16,5,4,11,1,uniform,Uniform expectation,,1.25,3.4375,0.3125,1.25,3.4375,0.3125,1.5625
+programs,omit_PDE4A,18,5,8,9,1,lung_v21-mixed,"Whole lung · ParticleGAN 21, shared",0.51854395604395598,0,5,0,0,5,0,5
+programs,omit_PDE4A,18,5,8,9,1,lung_v17-mixed,"Whole lung · ParticleGAN 17, shared",0.5532661782661783,1,4,0,1,4,0,4
+programs,omit_PDE4A,18,5,8,9,1,lung_v21-separate,"Whole lung · ParticleGAN 21, separate",0.5532661782661783,1,4,0,1,4,0,4
+programs,omit_PDE4A,18,5,8,9,1,lung_v17-separate,"Whole lung · ParticleGAN 17, separate",0.51854395604395598,0,5,0,0,5,0,5
+programs,omit_PDE4A,18,5,8,9,1,lung_direct,Whole lung · measured,0.63809523809523805,3,2,0,3,2,0,2
+programs,omit_PDE4A,18,5,8,9,1,lung_empirical,Whole lung · measured in eight dimensions,0.51854395604395598,0,5,0,0,5,0,5
+programs,omit_PDE4A,18,5,8,9,1,direct,Airway · measured,0.580532212885154,2,3,0,2,3,0,2
+programs,omit_PDE4A,18,5,8,9,1,conditional,Airway · joint,0.41932189542483655,1,4,0,1,4,0,2
+programs,omit_PDE4A,18,5,8,9,1,separate,Airway · separate,0.58946078431372551,2,3,0,2,3,0,2
+programs,omit_PDE4A,18,5,8,9,1,empirical,Airway · reconstruction,0.580532212885154,2,3,0,2,3,0,2
+programs,omit_PDE4A,18,5,8,9,1,enrolled,Enrollment,0.72960927960927957,3,2,0,3,2,0,0
+programs,omit_PDE4A,18,5,8,9,1,other,Other indications,0.94166666666666665,4,0,1,4,0,1,0
+programs,omit_PDE4A,18,5,8,9,1,popularity,Target popularity,0.9375,4,0,1,4,0,1,0
+programs,omit_PDE4A,18,5,8,9,1,abundance,Reference abundance,0.66911764705882359,3,1,1,3,1,1,1
+programs,omit_PDE4A,18,5,8,9,1,at2_direct,Alveolar · measured,0.69999999999999996,2,2,1,2,2,1,2
+programs,omit_PDE4A,18,5,8,9,1,at2_conditional,Alveolar · joint,0.64621212121212124,2,2,1,2,2,1,2
+programs,omit_PDE4A,18,5,8,9,1,at2_separate,Alveolar · separate,0.81354166666666661,3,1,1,3,1,1,1
+programs,omit_PDE4A,18,5,8,9,1,at2_empirical,Alveolar · reconstruction,0.81354166666666661,3,1,1,3,1,1,1
+programs,omit_PDE4A,18,5,8,9,1,uniform,Uniform expectation,,2.2222222222222223,2.5,0.27777777777777779,2.2222222222222223,2.5,0.27777777777777779,1.3888888888888888
+programs,omit_PDE4B,18,5,8,9,1,lung_v21-mixed,"Whole lung · ParticleGAN 21, shared",0.51854395604395598,0,5,0,0,5,0,5
+programs,omit_PDE4B,18,5,8,9,1,lung_v17-mixed,"Whole lung · ParticleGAN 17, shared",0.5532661782661783,1,4,0,1,4,0,4
+programs,omit_PDE4B,18,5,8,9,1,lung_v21-separate,"Whole lung · ParticleGAN 21, separate",0.5532661782661783,1,4,0,1,4,0,4
+programs,omit_PDE4B,18,5,8,9,1,lung_v17-separate,"Whole lung · ParticleGAN 17, separate",0.51854395604395598,0,5,0,0,5,0,5
+programs,omit_PDE4B,18,5,8,9,1,lung_direct,Whole lung · measured,0.63809523809523805,3,2,0,3,2,0,2
+programs,omit_PDE4B,18,5,8,9,1,lung_empirical,Whole lung · measured in eight dimensions,0.51854395604395598,0,5,0,0,5,0,5
+programs,omit_PDE4B,18,5,8,9,1,direct,Airway · measured,0.580532212885154,2,3,0,2,3,0,2
+programs,omit_PDE4B,18,5,8,9,1,conditional,Airway · joint,0.41932189542483655,1,4,0,1,4,0,2
+programs,omit_PDE4B,18,5,8,9,1,separate,Airway · separate,0.58946078431372551,2,3,0,2,3,0,2
+programs,omit_PDE4B,18,5,8,9,1,empirical,Airway · reconstruction,0.580532212885154,2,3,0,2,3,0,2
+programs,omit_PDE4B,18,5,8,9,1,enrolled,Enrollment,0.72960927960927957,3,2,0,3,2,0,0
+programs,omit_PDE4B,18,5,8,9,1,other,Other indications,0.94166666666666665,4,0,1,4,0,1,0
+programs,omit_PDE4B,18,5,8,9,1,popularity,Target popularity,0.9375,4,0,1,4,0,1,0
+programs,omit_PDE4B,18,5,8,9,1,abundance,Reference abundance,0.66911764705882359,3,1,1,3,1,1,1
+programs,omit_PDE4B,18,5,8,9,1,at2_direct,Alveolar · measured,0.69999999999999996,2,2,1,2,2,1,2
+programs,omit_PDE4B,18,5,8,9,1,at2_conditional,Alveolar · joint,0.64621212121212124,2,2,1,2,2,1,2
+programs,omit_PDE4B,18,5,8,9,1,at2_separate,Alveolar · separate,0.81354166666666661,3,1,1,3,1,1,1
+programs,omit_PDE4B,18,5,8,9,1,at2_empirical,Alveolar · reconstruction,0.81354166666666661,3,1,1,3,1,1,1
+programs,omit_PDE4B,18,5,8,9,1,uniform,Uniform expectation,,2.2222222222222223,2.5,0.27777777777777779,2.2222222222222223,2.5,0.27777777777777779,1.3888888888888888
+programs,omit_PDE4C,18,5,8,9,1,lung_v21-mixed,"Whole lung · ParticleGAN 21, shared",0.51854395604395598,0,5,0,0,5,0,5
+programs,omit_PDE4C,18,5,8,9,1,lung_v17-mixed,"Whole lung · ParticleGAN 17, shared",0.5532661782661783,1,4,0,1,4,0,4
+programs,omit_PDE4C,18,5,8,9,1,lung_v21-separate,"Whole lung · ParticleGAN 21, separate",0.5532661782661783,1,4,0,1,4,0,4
+programs,omit_PDE4C,18,5,8,9,1,lung_v17-separate,"Whole lung · ParticleGAN 17, separate",0.51854395604395598,0,5,0,0,5,0,5
+programs,omit_PDE4C,18,5,8,9,1,lung_direct,Whole lung · measured,0.63809523809523805,3,2,0,3,2,0,2
+programs,omit_PDE4C,18,5,8,9,1,lung_empirical,Whole lung · measured in eight dimensions,0.51854395604395598,0,5,0,0,5,0,5
+programs,omit_PDE4C,18,5,8,9,1,direct,Airway · measured,0.580532212885154,2,3,0,2,3,0,2
+programs,omit_PDE4C,18,5,8,9,1,conditional,Airway · joint,0.41932189542483655,1,4,0,1,4,0,2
+programs,omit_PDE4C,18,5,8,9,1,separate,Airway · separate,0.58946078431372551,2,3,0,2,3,0,2
+programs,omit_PDE4C,18,5,8,9,1,empirical,Airway · reconstruction,0.580532212885154,2,3,0,2,3,0,2
+programs,omit_PDE4C,18,5,8,9,1,enrolled,Enrollment,0.72960927960927957,3,2,0,3,2,0,0
+programs,omit_PDE4C,18,5,8,9,1,other,Other indications,0.94166666666666665,4,0,1,4,0,1,0
+programs,omit_PDE4C,18,5,8,9,1,popularity,Target popularity,0.9375,4,0,1,4,0,1,0
+programs,omit_PDE4C,18,5,8,9,1,abundance,Reference abundance,0.66911764705882359,3,1,1,3,1,1,1
+programs,omit_PDE4C,18,5,8,9,1,at2_direct,Alveolar · measured,0.69999999999999996,2,2,1,2,2,1,2
+programs,omit_PDE4C,18,5,8,9,1,at2_conditional,Alveolar · joint,0.64621212121212124,2,2,1,2,2,1,2
+programs,omit_PDE4C,18,5,8,9,1,at2_separate,Alveolar · separate,0.81354166666666661,3,1,1,3,1,1,1
+programs,omit_PDE4C,18,5,8,9,1,at2_empirical,Alveolar · reconstruction,0.81354166666666661,3,1,1,3,1,1,1
+programs,omit_PDE4C,18,5,8,9,1,uniform,Uniform expectation,,2.2222222222222223,2.5,0.27777777777777779,2.2222222222222223,2.5,0.27777777777777779,1.3888888888888888
+programs,omit_PDE4D,18,5,8,9,1,lung_v21-mixed,"Whole lung · ParticleGAN 21, shared",0.51854395604395598,0,5,0,0,5,0,5
+programs,omit_PDE4D,18,5,8,9,1,lung_v17-mixed,"Whole lung · ParticleGAN 17, shared",0.5532661782661783,1,4,0,1,4,0,4
+programs,omit_PDE4D,18,5,8,9,1,lung_v21-separate,"Whole lung · ParticleGAN 21, separate",0.5532661782661783,1,4,0,1,4,0,4
+programs,omit_PDE4D,18,5,8,9,1,lung_v17-separate,"Whole lung · ParticleGAN 17, separate",0.51854395604395598,0,5,0,0,5,0,5
+programs,omit_PDE4D,18,5,8,9,1,lung_direct,Whole lung · measured,0.63809523809523805,3,2,0,3,2,0,2
+programs,omit_PDE4D,18,5,8,9,1,lung_empirical,Whole lung · measured in eight dimensions,0.51854395604395598,0,5,0,0,5,0,5
+programs,omit_PDE4D,18,5,8,9,1,direct,Airway · measured,0.580532212885154,2,3,0,2,3,0,2
+programs,omit_PDE4D,18,5,8,9,1,conditional,Airway · joint,0.41932189542483655,1,4,0,1,4,0,2
+programs,omit_PDE4D,18,5,8,9,1,separate,Airway · separate,0.58946078431372551,2,3,0,2,3,0,2
+programs,omit_PDE4D,18,5,8,9,1,empirical,Airway · reconstruction,0.580532212885154,2,3,0,2,3,0,2
+programs,omit_PDE4D,18,5,8,9,1,enrolled,Enrollment,0.72960927960927957,3,2,0,3,2,0,0
+programs,omit_PDE4D,18,5,8,9,1,other,Other indications,0.94166666666666665,4,0,1,4,0,1,0
+programs,omit_PDE4D,18,5,8,9,1,popularity,Target popularity,0.9375,4,0,1,4,0,1,0
+programs,omit_PDE4D,18,5,8,9,1,abundance,Reference abundance,0.66911764705882359,3,1,1,3,1,1,1
+programs,omit_PDE4D,18,5,8,9,1,at2_direct,Alveolar · measured,0.69999999999999996,2,2,1,2,2,1,2
+programs,omit_PDE4D,18,5,8,9,1,at2_conditional,Alveolar · joint,0.64621212121212124,2,2,1,2,2,1,2
+programs,omit_PDE4D,18,5,8,9,1,at2_separate,Alveolar · separate,0.81354166666666661,3,1,1,3,1,1,1
+programs,omit_PDE4D,18,5,8,9,1,at2_empirical,Alveolar · reconstruction,0.81354166666666661,3,1,1,3,1,1,1
+programs,omit_PDE4D,18,5,8,9,1,uniform,Uniform expectation,,2.2222222222222223,2.5,0.27777777777777779,2.2222222222222223,2.5,0.27777777777777779,1.3888888888888888
+molecules,all,14,4,8,5,1,lung_v21-mixed,"Whole lung · ParticleGAN 21, shared + CellGemma",0.75926434676434684,2,1,1,2,1,1,4
+molecules,all,14,4,8,5,1,lung_v17-mixed,"Whole lung · ParticleGAN 17, shared + CellGemma",0.75926434676434684,2,1,1,2,1,1,4
+molecules,all,14,4,8,5,1,lung_v21-separate,"Whole lung · ParticleGAN 21, separate + CellGemma",0.74259768009768012,2,1,1,2,1,1,4
+molecules,all,14,4,8,5,1,lung_v17-separate,"Whole lung · ParticleGAN 17, separate + CellGemma",0.75926434676434684,2,1,1,2,1,1,4
+molecules,all,14,4,8,5,1,lung_direct,Whole lung · measured + CellGemma,0.74259768009768012,2,1,1,2,1,1,4
+molecules,all,14,4,8,5,1,lung_empirical,Whole lung · measured in eight dimensions + CellGemma,0.74259768009768012,2,1,1,2,1,1,4
+molecules,all,14,4,8,5,1,direct,Airway · measured,0.69519230769230766,2,2,0,2,2,0,2
+molecules,all,14,4,8,5,1,conditional,Airway · joint,0.6380494505494505,2,2,0,2,2,0,1
+molecules,all,14,4,8,5,1,separate,Airway · separate,0.69519230769230766,2,2,0,2,2,0,2
+molecules,all,14,4,8,5,1,empirical,Airway · reconstruction,0.69519230769230766,2,2,0,2,2,0,2
+molecules,all,14,4,8,5,1,enrolled,Enrollment,0.76567460317460323,3,1,0,3,1,0,1
+molecules,all,14,4,8,5,1,other,Other indications,0.97499999999999998,3,0,1,3,0,1,2
+molecules,all,14,4,8,5,1,popularity,Target popularity,0.97499999999999998,3,0,1,3,0,1,2
+molecules,all,14,4,8,5,1,abundance,Reference abundance,0.69711538461538458,2,1,1,2,1,1,3
+molecules,all,14,4,8,5,1,at2_direct,Alveolar · measured,0.69166666666666665,1,2,1,1,2,1,2
+molecules,all,14,4,8,5,1,at2_conditional,Alveolar · joint,0.69166666666666665,1,2,1,1,2,1,2
+molecules,all,14,4,8,5,1,at2_separate,Alveolar · separate,0.69166666666666665,1,2,1,1,2,1,2
+molecules,all,14,4,8,5,1,at2_empirical,Alveolar · reconstruction,0.69166666666666665,1,2,1,1,2,1,2
+molecules,all,14,4,8,5,1,cell_separate,CellGemma · separate state,0.7388548951048951,3,0,1,3,0,1,2
+molecules,all,14,4,8,5,1,cell_conditional,CellGemma · joint state,0.63480998168498171,1,3,0,1,3,0,0
+molecules,all,14,4,8,5,1,cell_direct,CellGemma · measured state,0.56385489510489517,2,1,1,2,1,1,2
+molecules,all,14,4,8,5,1,fusion,"ParticleGAN with CellGemma, ChemBERTa and tau network",0.77013888888888882,3,1,0,3,1,0,3
+molecules,all,14,4,8,5,1,measured_mix,Measured state with the same networks,0.78055555555555567,3,1,0,3,1,0,3
+molecules,all,14,4,8,5,1,joint_mix,Joint state with the same networks,0.75595238095238104,3,1,0,3,1,0,2
+molecules,all,14,4,8,5,1,reference_mix,Reference state with the same networks,0.75595238095238104,3,1,0,3,1,0,2
+molecules,all,14,4,8,5,1,prefix_mix,Before cell profile with the same networks,0.75579212454212452,2,2,0,2,2,0,1
+molecules,all,14,4,8,5,1,chem_only,ChemBERTa and tau network,0.78181818181818175,3,1,0,3,1,0,2
+molecules,all,14,4,8,5,1,omit_tau,Separate state with ChemBERTa only,0.72454212454212452,3,1,0,3,1,0,2
+molecules,all,14,4,8,5,1,omit_bert,Separate state with tau network only,0.77746212121212122,3,1,0,3,1,0,2
+molecules,all,14,4,8,5,1,fingerprint,Morgan similarity,0.95833333333333326,4,0,0,4,0,0,0
+molecules,all,14,4,8,5,1,action,Same target and action,0.95192307692307687,4,0,0,4,0,0,1
+molecules,all,14,4,8,5,1,target,Shared mechanism target,0.95192307692307687,4,0,0,4,0,0,1
+molecules,all,14,4,8,5,1,chemberta,ChemBERTa,0.65558712121212126,3,1,0,3,1,0,2
+molecules,all,14,4,8,5,1,assay,Tau and viability network,0.77604166666666663,3,1,0,3,1,0,0
+molecules,all,14,4,8,5,1,cg_separate,CellGemma features · separate,0.73267045454545454,2,1,1,2,1,1,3
+molecules,all,14,4,8,5,1,cg_conditional,CellGemma features · joint,0.728720238095238,2,1,1,2,1,1,2
+molecules,all,14,4,8,5,1,cg_direct,CellGemma features · measured,0.75937499999999991,2,1,1,2,1,1,3
+molecules,all,14,4,8,5,1,cg_reference,CellGemma features · reference,0.728720238095238,2,1,1,2,1,1,2
+molecules,all,14,4,8,5,1,prefix,CellGemma features · before profile,0.57079933954933959,2,2,0,2,2,0,0
+molecules,all,14,4,8,5,1,uniform,Uniform expectation,,2.2857142857142856,1.4285714285714284,0.2857142857142857,2.2857142857142856,1.4285714285714284,0.2857142857142857,1.1428571428571428
+molecules,covered,13,4,8,5,0,lung_v21-mixed,"Whole lung · ParticleGAN 21, shared + CellGemma",0.75926434676434684,3,1,0,3,1,0,4
+molecules,covered,13,4,8,5,0,lung_v17-mixed,"Whole lung · ParticleGAN 17, shared + CellGemma",0.75926434676434684,3,1,0,3,1,0,4
+molecules,covered,13,4,8,5,0,lung_v21-separate,"Whole lung · ParticleGAN 21, separate + CellGemma",0.74259768009768012,3,1,0,3,1,0,4
+molecules,covered,13,4,8,5,0,lung_v17-separate,"Whole lung · ParticleGAN 17, separate + CellGemma",0.75926434676434684,3,1,0,3,1,0,4
+molecules,covered,13,4,8,5,0,lung_direct,Whole lung · measured + CellGemma,0.74259768009768012,3,1,0,3,1,0,4
+molecules,covered,13,4,8,5,0,lung_empirical,Whole lung · measured in eight dimensions + CellGemma,0.74259768009768012,3,1,0,3,1,0,4
+molecules,covered,13,4,8,5,0,direct,Airway · measured,0.69519230769230766,2,2,0,2,2,0,2
+molecules,covered,13,4,8,5,0,conditional,Airway · joint,0.6380494505494505,2,2,0,2,2,0,1
+molecules,covered,13,4,8,5,0,separate,Airway · separate,0.69519230769230766,2,2,0,2,2,0,2
+molecules,covered,13,4,8,5,0,empirical,Airway · reconstruction,0.69519230769230766,2,2,0,2,2,0,2
+molecules,covered,13,4,8,5,0,enrolled,Enrollment,0.76567460317460323,3,1,0,3,1,0,2
+molecules,covered,13,4,8,5,0,other,Other indications,0.97499999999999998,4,0,0,4,0,0,2
+molecules,covered,13,4,8,5,0,popularity,Target popularity,0.97499999999999998,4,0,0,4,0,0,2
+molecules,covered,13,4,8,5,0,abundance,Reference abundance,0.69711538461538458,2,2,0,2.3333333333333335,1.6666666666666665,0,2
+molecules,covered,13,4,8,5,0,at2_direct,Alveolar · measured,0.69166666666666665,2,2,0,2,2,0,2
+molecules,covered,13,4,8,5,0,at2_conditional,Alveolar · joint,0.69166666666666665,2,2,0,2,2,0,2
+molecules,covered,13,4,8,5,0,at2_separate,Alveolar · separate,0.69166666666666665,2,2,0,2,2,0,2
+molecules,covered,13,4,8,5,0,at2_empirical,Alveolar · reconstruction,0.69166666666666665,2,2,0,2,2,0,2
+molecules,covered,13,4,8,5,0,cell_separate,CellGemma · separate state,0.7388548951048951,3,1,0,3,1,0,2
+molecules,covered,13,4,8,5,0,cell_conditional,CellGemma · joint state,0.63480998168498171,1,3,0,1,3,0,0
+molecules,covered,13,4,8,5,0,cell_direct,CellGemma · measured state,0.56385489510489517,2,2,0,2,2,0,2
+molecules,covered,13,4,8,5,0,fusion,"ParticleGAN with CellGemma, ChemBERTa and tau network",0.77013888888888882,3,1,0,3,1,0,3
+molecules,covered,13,4,8,5,0,measured_mix,Measured state with the same networks,0.78055555555555567,3,1,0,3,1,0,3
+molecules,covered,13,4,8,5,0,joint_mix,Joint state with the same networks,0.75595238095238104,3,1,0,3,1,0,2
+molecules,covered,13,4,8,5,0,reference_mix,Reference state with the same networks,0.75595238095238104,3,1,0,3,1,0,2
+molecules,covered,13,4,8,5,0,prefix_mix,Before cell profile with the same networks,0.75579212454212452,2,2,0,2,2,0,1
+molecules,covered,13,4,8,5,0,chem_only,ChemBERTa and tau network,0.78181818181818175,3,1,0,3,1,0,2
+molecules,covered,13,4,8,5,0,omit_tau,Separate state with ChemBERTa only,0.72454212454212452,3,1,0,3,1,0,2
+molecules,covered,13,4,8,5,0,omit_bert,Separate state with tau network only,0.77746212121212122,3,1,0,3,1,0,2
+molecules,covered,13,4,8,5,0,fingerprint,Morgan similarity,0.95833333333333326,4,0,0,4,0,0,1
+molecules,covered,13,4,8,5,0,action,Same target and action,0.95192307692307687,4,0,0,4,0,0,2
+molecules,covered,13,4,8,5,0,target,Shared mechanism target,0.95192307692307687,4,0,0,4,0,0,2
+molecules,covered,13,4,8,5,0,chemberta,ChemBERTa,0.65558712121212126,3,1,0,3,1,0,2
+molecules,covered,13,4,8,5,0,assay,Tau and viability network,0.77604166666666663,3,1,0,3,1,0,1
+molecules,covered,13,4,8,5,0,cg_separate,CellGemma features · separate,0.73267045454545454,2,2,0,2,2,0,2
+molecules,covered,13,4,8,5,0,cg_conditional,CellGemma features · joint,0.728720238095238,2,2,0,2,2,0,2
+molecules,covered,13,4,8,5,0,cg_direct,CellGemma features · measured,0.75937499999999991,3,1,0,3,1,0,2
+molecules,covered,13,4,8,5,0,cg_reference,CellGemma features · reference,0.728720238095238,2,2,0,2,2,0,2
+molecules,covered,13,4,8,5,0,prefix,CellGemma features · before profile,0.57079933954933959,2,2,0,2,2,0,0
+molecules,covered,13,4,8,5,0,uniform,Uniform expectation,,2.4615384615384617,1.5384615384615385,0,2.4615384615384617,1.5384615384615385,0,1.2307692307692308
+molecules,omit_ADRB2,12,4,6,5,1,lung_v21-mixed,"Whole lung · ParticleGAN 21, shared + CellGemma",0.64051226551226559,2,1,1,2,1,1,4
+molecules,omit_ADRB2,12,4,6,5,1,lung_v17-mixed,"Whole lung · ParticleGAN 17, shared + CellGemma",0.64051226551226559,2,1,1,2,1,1,4
+molecules,omit_ADRB2,12,4,6,5,1,lung_v21-separate,"Whole lung · ParticleGAN 21, separate + CellGemma",0.61551226551226557,2,1,1,2,1,1,4
+molecules,omit_ADRB2,12,4,6,5,1,lung_v17-separate,"Whole lung · ParticleGAN 17, separate + CellGemma",0.64051226551226559,2,1,1,2,1,1,4
+molecules,omit_ADRB2,12,4,6,5,1,lung_direct,Whole lung · measured + CellGemma,0.61551226551226557,2,1,1,2,1,1,4
+molecules,omit_ADRB2,12,4,6,5,1,lung_empirical,Whole lung · measured in eight dimensions + CellGemma,0.61551226551226557,2,1,1,2,1,1,4
+molecules,omit_ADRB2,12,4,6,5,1,direct,Airway · measured,0.47474747474747481,1,3,0,1.3333333333333333,2.6666666666666665,0,1
+molecules,omit_ADRB2,12,4,6,5,1,conditional,Airway · joint,0.61363636363636365,2,2,0,2,2,0,1
+molecules,omit_ADRB2,12,4,6,5,1,separate,Airway · separate,0.47474747474747481,1,2,1,1,2,1,2
+molecules,omit_ADRB2,12,4,6,5,1,empirical,Airway · reconstruction,0.47474747474747481,1,3,0,1.3333333333333333,2.6666666666666665,0,1
+molecules,omit_ADRB2,12,4,6,5,1,enrolled,Enrollment,0.7579365079365078,3,1,0,3,1,0,2
+molecules,omit_ADRB2,12,4,6,5,1,other,Other indications,0.95833333333333337,3,0,1,3,0,1,2
+molecules,omit_ADRB2,12,4,6,5,1,popularity,Target popularity,0.95833333333333337,3,0,1,3,0,1,2
+molecules,omit_ADRB2,12,4,6,5,1,abundance,Reference abundance,0.49621212121212122,0,3,1,0.66666666666666663,2.333333333333333,1,2
+molecules,omit_ADRB2,12,4,6,5,1,at2_direct,Alveolar · measured,0.68055555555555558,1,2,1,1,2,1,2
+molecules,omit_ADRB2,12,4,6,5,1,at2_conditional,Alveolar · joint,0.68055555555555558,1,2,1,1,2,1,2
+molecules,omit_ADRB2,12,4,6,5,1,at2_separate,Alveolar · separate,0.68055555555555558,1,2,1,1,2,1,2
+molecules,omit_ADRB2,12,4,6,5,1,at2_empirical,Alveolar · reconstruction,0.68055555555555558,1,2,1,1,2,1,2
+molecules,omit_ADRB2,12,4,6,5,1,cell_separate,CellGemma · separate state,0.78535353535353536,3,0,1,3,0,1,3
+molecules,omit_ADRB2,12,4,6,5,1,cell_conditional,CellGemma · joint state,0.60698051948051945,1,3,0,1,3,0,0
+molecules,omit_ADRB2,12,4,6,5,1,cell_direct,CellGemma · measured state,0.55202020202020197,2,1,1,2,1,1,3
+molecules,omit_ADRB2,12,4,6,5,1,fusion,"ParticleGAN with CellGemma, ChemBERTa and tau network",0.74087301587301591,3,1,0,3,1,0,2
+molecules,omit_ADRB2,12,4,6,5,1,measured_mix,Measured state with the same networks,0.75515873015873014,3,1,0,3,1,0,2
+molecules,omit_ADRB2,12,4,6,5,1,joint_mix,Joint state with the same networks,0.71805555555555556,3,1,0,3,1,0,2
+molecules,omit_ADRB2,12,4,6,5,1,reference_mix,Reference state with the same networks,0.71805555555555556,3,1,0,3,1,0,2
+molecules,omit_ADRB2,12,4,6,5,1,prefix_mix,Before cell profile with the same networks,0.77460317460317452,2,2,0,2,2,0,1
+molecules,omit_ADRB2,12,4,6,5,1,chem_only,ChemBERTa and tau network,0.6958333333333333,3,1,0,3,1,0,1
+molecules,omit_ADRB2,12,4,6,5,1,omit_tau,Separate state with ChemBERTa only,0.6472582972582972,2,2,0,2,2,0,2
+molecules,omit_ADRB2,12,4,6,5,1,omit_bert,Separate state with tau network only,0.72797619047619055,2,2,0,2,2,0,2
+molecules,omit_ADRB2,12,4,6,5,1,fingerprint,Morgan similarity,0.93333333333333335,4,0,0,4,0,0,1
+molecules,omit_ADRB2,12,4,6,5,1,action,Same target and action,0.92424242424242431,4,0,0,4,0,0,1
+molecules,omit_ADRB2,12,4,6,5,1,target,Shared mechanism target,0.92424242424242431,4,0,0,4,0,0,1
+molecules,omit_ADRB2,12,4,6,5,1,chemberta,ChemBERTa,0.5537037037037037,2,2,0,2,2,0,1
+molecules,omit_ADRB2,12,4,6,5,1,assay,Tau and viability network,0.80694444444444435,3,1,0,3,1,0,1
+molecules,omit_ADRB2,12,4,6,5,1,cg_separate,CellGemma features · separate,0.7044973544973544,2,1,1,2,1,1,3
+molecules,omit_ADRB2,12,4,6,5,1,cg_conditional,CellGemma features · joint,0.71607142857142847,2,1,1,2,1,1,2
+molecules,omit_ADRB2,12,4,6,5,1,cg_direct,CellGemma features · measured,0.71607142857142847,2,1,1,2,1,1,3
+molecules,omit_ADRB2,12,4,6,5,1,cg_reference,CellGemma features · reference,0.71607142857142847,2,1,1,2,1,1,2
+molecules,omit_ADRB2,12,4,6,5,1,prefix,CellGemma features · before profile,0.56127946127946127,2,2,0,2,2,0,0
+molecules,omit_ADRB2,12,4,6,5,1,uniform,Uniform expectation,,1.9999999999999998,1.6666666666666665,0.33333333333333331,1.9999999999999998,1.6666666666666665,0.33333333333333331,1.3333333333333333
+molecules,omit_CHRM3,9,4,3,5,1,lung_v21-mixed,"Whole lung · ParticleGAN 21, shared + CellGemma",0.75555555555555554,2,1,1,2,1,1,4
+molecules,omit_CHRM3,9,4,3,5,1,lung_v17-mixed,"Whole lung · ParticleGAN 17, shared + CellGemma",0.75555555555555554,2,1,1,2,1,1,4
+molecules,omit_CHRM3,9,4,3,5,1,lung_v21-separate,"Whole lung · ParticleGAN 21, separate + CellGemma",0.75555555555555554,2,1,1,2,1,1,4
+molecules,omit_CHRM3,9,4,3,5,1,lung_v17-separate,"Whole lung · ParticleGAN 17, separate + CellGemma",0.75555555555555554,2,1,1,2,1,1,4
+molecules,omit_CHRM3,9,4,3,5,1,lung_direct,Whole lung · measured + CellGemma,0.75555555555555554,2,1,1,2,1,1,4
+molecules,omit_CHRM3,9,4,3,5,1,lung_empirical,Whole lung · measured in eight dimensions + CellGemma,0.75555555555555554,2,1,1,2,1,1,4
+molecules,omit_CHRM3,9,4,3,5,1,direct,Airway · measured,0.80952380952380953,2,2,0,2,2,0,2
+molecules,omit_CHRM3,9,4,3,5,1,conditional,Airway · joint,0.44444444444444448,1,3,0,1,3,0,2
+molecules,omit_CHRM3,9,4,3,5,1,separate,Airway · separate,0.80952380952380953,2,2,0,2,2,0,2
+molecules,omit_CHRM3,9,4,3,5,1,empirical,Airway · reconstruction,0.80952380952380953,2,2,0,2,2,0,2
+molecules,omit_CHRM3,9,4,3,5,1,enrolled,Enrollment,0.53333333333333333,2,2,0,2,2,0,1
+molecules,omit_CHRM3,9,4,3,5,1,other,Other indications,0.8666666666666667,2,1,1,2.3333333333333335,0.66666666666666663,1,2
+molecules,omit_CHRM3,9,4,3,5,1,popularity,Target popularity,0.8666666666666667,2,1,1,2,1,1,2
+molecules,omit_CHRM3,9,4,3,5,1,abundance,Reference abundance,0.83333333333333326,2,1,1,2,1,1,3
+molecules,omit_CHRM3,9,4,3,5,1,at2_direct,Alveolar · measured,0.51111111111111107,1,2,1,1,2,1,2
+molecules,omit_CHRM3,9,4,3,5,1,at2_conditional,Alveolar · joint,0.51111111111111107,1,2,1,1,2,1,2
+molecules,omit_CHRM3,9,4,3,5,1,at2_separate,Alveolar · separate,0.51111111111111107,1,2,1,1,2,1,2
+molecules,omit_CHRM3,9,4,3,5,1,at2_empirical,Alveolar · reconstruction,0.51111111111111107,1,2,1,1,2,1,2
+molecules,omit_CHRM3,9,4,3,5,1,cell_separate,CellGemma · separate state,0.5535714285714286,1,2,1,1,2,1,2
+molecules,omit_CHRM3,9,4,3,5,1,cell_conditional,CellGemma · joint state,0.38333333333333336,1,3,0,1,3,0,1
+molecules,omit_CHRM3,9,4,3,5,1,cell_direct,CellGemma · measured state,0.38690476190476186,1,2,1,1,2,1,2
+molecules,omit_CHRM3,9,4,3,5,1,fusion,"ParticleGAN with CellGemma, ChemBERTa and tau network",0.58888888888888891,2,2,0,2,2,0,3
+molecules,omit_CHRM3,9,4,3,5,1,measured_mix,Measured state with the same networks,0.58888888888888891,2,2,0,2,2,0,3
+molecules,omit_CHRM3,9,4,3,5,1,joint_mix,Joint state with the same networks,0.5888888888888888,2,2,0,2,2,0,3
+molecules,omit_CHRM3,9,4,3,5,1,reference_mix,Reference state with the same networks,0.5888888888888888,2,2,0,2,2,0,3
+molecules,omit_CHRM3,9,4,3,5,1,prefix_mix,Before cell profile with the same networks,0.40277777777777779,2,2,0,2,2,0,3
+molecules,omit_CHRM3,9,4,3,5,1,chem_only,ChemBERTa and tau network,0.66666666666666674,1,3,0,1,3,0,2
+molecules,omit_CHRM3,9,4,3,5,1,omit_tau,Separate state with ChemBERTa only,0.63888888888888884,3,1,0,3,1,0,3
+molecules,omit_CHRM3,9,4,3,5,1,omit_bert,Separate state with tau network only,0.80952380952380953,2,2,0,2,2,0,3
+molecules,omit_CHRM3,9,4,3,5,1,fingerprint,Morgan similarity,0.80952380952380953,2,2,0,2,2,0,1
+molecules,omit_CHRM3,9,4,3,5,1,action,Same target and action,0.79166666666666663,2,1,1,2.2857142857142856,1.4285714285714284,0.2857142857142857,2
+molecules,omit_CHRM3,9,4,3,5,1,target,Shared mechanism target,0.79166666666666663,2,1,1,2.2857142857142856,1.4285714285714284,0.2857142857142857,2
+molecules,omit_CHRM3,9,4,3,5,1,chemberta,ChemBERTa,0.53174603174603174,2,2,0,2,2,0,2
+molecules,omit_CHRM3,9,4,3,5,1,assay,Tau and viability network,0.35952380952380952,1,3,0,1,3,0,2
+molecules,omit_CHRM3,9,4,3,5,1,cg_separate,CellGemma features · separate,0.69999999999999996,1,2,1,1,2,1,3
+molecules,omit_CHRM3,9,4,3,5,1,cg_conditional,CellGemma features · joint,0.66666666666666674,1,2,1,1,2,1,3
+molecules,omit_CHRM3,9,4,3,5,1,cg_direct,CellGemma features · measured,0.75555555555555554,2,1,1,2,1,1,3
+molecules,omit_CHRM3,9,4,3,5,1,cg_reference,CellGemma features · reference,0.66666666666666674,1,2,1,1,2,1,3
+molecules,omit_CHRM3,9,4,3,5,1,prefix,CellGemma features · before profile,0.33134920634920634,1,3,0,1,3,0,2
+molecules,omit_CHRM3,9,4,3,5,1,uniform,Uniform expectation,,1.3333333333333333,2.2222222222222223,0.44444444444444442,1.3333333333333333,2.2222222222222223,0.44444444444444442,1.7777777777777777
+molecules,omit_PDE4A,11,4,7,3,1,lung_v21-mixed,"Whole lung · ParticleGAN 21, shared + CellGemma",0.74965986394557826,2,1,1,2,1,1,4
+molecules,omit_PDE4A,11,4,7,3,1,lung_v17-mixed,"Whole lung · ParticleGAN 17, shared + CellGemma",0.74965986394557826,2,1,1,2,1,1,4
+molecules,omit_PDE4A,11,4,7,3,1,lung_v21-separate,"Whole lung · ParticleGAN 21, separate + CellGemma",0.72823129251700669,2,1,1,2,1,1,4
+molecules,omit_PDE4A,11,4,7,3,1,lung_v17-separate,"Whole lung · ParticleGAN 17, separate + CellGemma",0.74965986394557826,2,1,1,2,1,1,4
+molecules,omit_PDE4A,11,4,7,3,1,lung_direct,Whole lung · measured + CellGemma,0.72823129251700669,2,1,1,2,1,1,4
+molecules,omit_PDE4A,11,4,7,3,1,lung_empirical,Whole lung · measured in eight dimensions + CellGemma,0.72823129251700669,2,1,1,2,1,1,4
+molecules,omit_PDE4A,11,4,7,3,1,direct,Airway · measured,0.77142857142857135,2,2,0,2,2,0,2
+molecules,omit_PDE4A,11,4,7,3,1,conditional,Airway · joint,0.75714285714285712,3,1,0,3,1,0,2
+molecules,omit_PDE4A,11,4,7,3,1,separate,Airway · separate,0.77142857142857135,2,2,0,2,2,0,2
+molecules,omit_PDE4A,11,4,7,3,1,empirical,Airway · reconstruction,0.77142857142857135,2,2,0,2,2,0,2
+molecules,omit_PDE4A,11,4,7,3,1,enrolled,Enrollment,0.87363945578231283,3,1,0,3,1,0,1
+molecules,omit_PDE4A,11,4,7,3,1,other,Other indications,1,3,0,1,3.0000000000000004,0,1,2
+molecules,omit_PDE4A,11,4,7,3,1,popularity,Target popularity,1,3,0,1,3.0000000000000004,0,1,2
+molecules,omit_PDE4A,11,4,7,3,1,abundance,Reference abundance,0.7857142857142857,2,1,1,2,1,1,3
+molecules,omit_PDE4A,11,4,7,3,1,at2_direct,Alveolar · measured,1,3,0,1,3.0000000000000004,0,1,2
+molecules,omit_PDE4A,11,4,7,3,1,at2_conditional,Alveolar · joint,1,3,0,1,3.0000000000000004,0,1,2
+molecules,omit_PDE4A,11,4,7,3,1,at2_separate,Alveolar · separate,1,3,0,1,3.0000000000000004,0,1,2
+molecules,omit_PDE4A,11,4,7,3,1,at2_empirical,Alveolar · reconstruction,1,3,0,1,3.0000000000000004,0,1,2
+molecules,omit_PDE4A,11,4,7,3,1,cell_separate,CellGemma · separate state,0.75901360544217678,2,1,1,2,1,1,2
+molecules,omit_PDE4A,11,4,7,3,1,cell_conditional,CellGemma · joint state,0.80102040816326525,2,1,1,2,1,1,1
+molecules,omit_PDE4A,11,4,7,3,1,cell_direct,CellGemma · measured state,0.60425170068027201,2,1,1,2,1,1,2
+molecules,omit_PDE4A,11,4,7,3,1,fusion,"ParticleGAN with CellGemma, ChemBERTa and tau network",0.75646258503401365,3,1,0,3,1,0,2
+molecules,omit_PDE4A,11,4,7,3,1,measured_mix,Measured state with the same networks,0.76870748299319724,3,1,0,3,1,0,2
+molecules,omit_PDE4A,11,4,7,3,1,joint_mix,Joint state with the same networks,0.74965986394557826,3,1,0,3,1,0,2
+molecules,omit_PDE4A,11,4,7,3,1,reference_mix,Reference state with the same networks,0.74965986394557826,3,1,0,3,1,0,2
+molecules,omit_PDE4A,11,4,7,3,1,prefix_mix,Before cell profile with the same networks,0.77585034013605436,2,2,0,2,2,0,1
+molecules,omit_PDE4A,11,4,7,3,1,chem_only,ChemBERTa and tau network,0.80873015873015874,3,1,0,3,1,0,2
+molecules,omit_PDE4A,11,4,7,3,1,omit_tau,Separate state with ChemBERTa only,0.73775510204081618,3,1,0,3,1,0,2
+molecules,omit_PDE4A,11,4,7,3,1,omit_bert,Separate state with tau network only,0.73350340136054415,2,2,0,2,2,0,2
+molecules,omit_PDE4A,11,4,7,3,1,fingerprint,Morgan similarity,1,4,0,0,4,0,0,1
+molecules,omit_PDE4A,11,4,7,3,1,action,Same target and action,1,4,0,0,3.9999999999999991,0,0,2
+molecules,omit_PDE4A,11,4,7,3,1,target,Shared mechanism target,1,4,0,0,3.9999999999999991,0,0,2
+molecules,omit_PDE4A,11,4,7,3,1,chemberta,ChemBERTa,0.72539682539682548,3,1,0,3,1,0,2
+molecules,omit_PDE4A,11,4,7,3,1,assay,Tau and viability network,0.81632653061224492,3,1,0,3,1,0,1
+molecules,omit_PDE4A,11,4,7,3,1,cg_separate,CellGemma features · separate,0.66615646258503403,1,2,1,1,2,1,2
+molecules,omit_PDE4A,11,4,7,3,1,cg_conditional,CellGemma features · joint,0.65187074829931957,1,2,1,1,2,1,2
+molecules,omit_PDE4A,11,4,7,3,1,cg_direct,CellGemma features · measured,0.68996598639455775,2,1,1,2,1,1,2
+molecules,omit_PDE4A,11,4,7,3,1,cg_reference,CellGemma features · reference,0.65187074829931957,1,2,1,1,2,1,2
+molecules,omit_PDE4A,11,4,7,3,1,prefix,CellGemma features · before profile,0.60425170068027201,2,2,0,2,2,0,1
+molecules,omit_PDE4A,11,4,7,3,1,uniform,Uniform expectation,,2.5454545454545459,1.0909090909090908,0.36363636363636365,2.5454545454545459,1.0909090909090908,0.36363636363636365,1.4545454545454546
+molecules,omit_PDE4B,11,4,7,3,1,lung_v21-mixed,"Whole lung · ParticleGAN 21, shared + CellGemma",0.74965986394557826,2,1,1,2,1,1,4
+molecules,omit_PDE4B,11,4,7,3,1,lung_v17-mixed,"Whole lung · ParticleGAN 17, shared + CellGemma",0.74965986394557826,2,1,1,2,1,1,4
+molecules,omit_PDE4B,11,4,7,3,1,lung_v21-separate,"Whole lung · ParticleGAN 21, separate + CellGemma",0.72823129251700669,2,1,1,2,1,1,4
+molecules,omit_PDE4B,11,4,7,3,1,lung_v17-separate,"Whole lung · ParticleGAN 17, separate + CellGemma",0.74965986394557826,2,1,1,2,1,1,4
+molecules,omit_PDE4B,11,4,7,3,1,lung_direct,Whole lung · measured + CellGemma,0.72823129251700669,2,1,1,2,1,1,4
+molecules,omit_PDE4B,11,4,7,3,1,lung_empirical,Whole lung · measured in eight dimensions + CellGemma,0.72823129251700669,2,1,1,2,1,1,4
+molecules,omit_PDE4B,11,4,7,3,1,direct,Airway · measured,0.77142857142857135,2,2,0,2,2,0,2
+molecules,omit_PDE4B,11,4,7,3,1,conditional,Airway · joint,0.75714285714285712,3,1,0,3,1,0,2
+molecules,omit_PDE4B,11,4,7,3,1,separate,Airway · separate,0.77142857142857135,2,2,0,2,2,0,2
+molecules,omit_PDE4B,11,4,7,3,1,empirical,Airway · reconstruction,0.77142857142857135,2,2,0,2,2,0,2
+molecules,omit_PDE4B,11,4,7,3,1,enrolled,Enrollment,0.87363945578231283,3,1,0,3,1,0,1
+molecules,omit_PDE4B,11,4,7,3,1,other,Other indications,1,3,0,1,3.0000000000000004,0,1,2
+molecules,omit_PDE4B,11,4,7,3,1,popularity,Target popularity,1,3,0,1,3.0000000000000004,0,1,2
+molecules,omit_PDE4B,11,4,7,3,1,abundance,Reference abundance,0.7857142857142857,2,1,1,2,1,1,3
+molecules,omit_PDE4B,11,4,7,3,1,at2_direct,Alveolar · measured,1,3,0,1,3.0000000000000004,0,1,2
+molecules,omit_PDE4B,11,4,7,3,1,at2_conditional,Alveolar · joint,1,3,0,1,3.0000000000000004,0,1,2
+molecules,omit_PDE4B,11,4,7,3,1,at2_separate,Alveolar · separate,1,3,0,1,3.0000000000000004,0,1,2
+molecules,omit_PDE4B,11,4,7,3,1,at2_empirical,Alveolar · reconstruction,1,3,0,1,3.0000000000000004,0,1,2
+molecules,omit_PDE4B,11,4,7,3,1,cell_separate,CellGemma · separate state,0.75901360544217678,2,1,1,2,1,1,2
+molecules,omit_PDE4B,11,4,7,3,1,cell_conditional,CellGemma · joint state,0.80102040816326525,2,1,1,2,1,1,1
+molecules,omit_PDE4B,11,4,7,3,1,cell_direct,CellGemma · measured state,0.60425170068027201,2,1,1,2,1,1,2
+molecules,omit_PDE4B,11,4,7,3,1,fusion,"ParticleGAN with CellGemma, ChemBERTa and tau network",0.75646258503401365,3,1,0,3,1,0,2
+molecules,omit_PDE4B,11,4,7,3,1,measured_mix,Measured state with the same networks,0.76870748299319724,3,1,0,3,1,0,2
+molecules,omit_PDE4B,11,4,7,3,1,joint_mix,Joint state with the same networks,0.74965986394557826,3,1,0,3,1,0,2
+molecules,omit_PDE4B,11,4,7,3,1,reference_mix,Reference state with the same networks,0.74965986394557826,3,1,0,3,1,0,2
+molecules,omit_PDE4B,11,4,7,3,1,prefix_mix,Before cell profile with the same networks,0.77585034013605436,2,2,0,2,2,0,1
+molecules,omit_PDE4B,11,4,7,3,1,chem_only,ChemBERTa and tau network,0.80873015873015874,3,1,0,3,1,0,2
+molecules,omit_PDE4B,11,4,7,3,1,omit_tau,Separate state with ChemBERTa only,0.73775510204081618,3,1,0,3,1,0,2
+molecules,omit_PDE4B,11,4,7,3,1,omit_bert,Separate state with tau network only,0.73350340136054415,2,2,0,2,2,0,2
+molecules,omit_PDE4B,11,4,7,3,1,fingerprint,Morgan similarity,1,4,0,0,4,0,0,1
+molecules,omit_PDE4B,11,4,7,3,1,action,Same target and action,1,4,0,0,3.9999999999999991,0,0,2
+molecules,omit_PDE4B,11,4,7,3,1,target,Shared mechanism target,1,4,0,0,3.9999999999999991,0,0,2
+molecules,omit_PDE4B,11,4,7,3,1,chemberta,ChemBERTa,0.72539682539682548,3,1,0,3,1,0,2
+molecules,omit_PDE4B,11,4,7,3,1,assay,Tau and viability network,0.81632653061224492,3,1,0,3,1,0,1
+molecules,omit_PDE4B,11,4,7,3,1,cg_separate,CellGemma features · separate,0.66615646258503403,1,2,1,1,2,1,2
+molecules,omit_PDE4B,11,4,7,3,1,cg_conditional,CellGemma features · joint,0.65187074829931957,1,2,1,1,2,1,2
+molecules,omit_PDE4B,11,4,7,3,1,cg_direct,CellGemma features · measured,0.68996598639455775,2,1,1,2,1,1,2
+molecules,omit_PDE4B,11,4,7,3,1,cg_reference,CellGemma features · reference,0.65187074829931957,1,2,1,1,2,1,2
+molecules,omit_PDE4B,11,4,7,3,1,prefix,CellGemma features · before profile,0.60425170068027201,2,2,0,2,2,0,1
+molecules,omit_PDE4B,11,4,7,3,1,uniform,Uniform expectation,,2.5454545454545459,1.0909090909090908,0.36363636363636365,2.5454545454545459,1.0909090909090908,0.36363636363636365,1.4545454545454546
+molecules,omit_PDE4C,11,4,7,3,1,lung_v21-mixed,"Whole lung · ParticleGAN 21, shared + CellGemma",0.74965986394557826,2,1,1,2,1,1,4
+molecules,omit_PDE4C,11,4,7,3,1,lung_v17-mixed,"Whole lung · ParticleGAN 17, shared + CellGemma",0.74965986394557826,2,1,1,2,1,1,4
+molecules,omit_PDE4C,11,4,7,3,1,lung_v21-separate,"Whole lung · ParticleGAN 21, separate + CellGemma",0.72823129251700669,2,1,1,2,1,1,4
+molecules,omit_PDE4C,11,4,7,3,1,lung_v17-separate,"Whole lung · ParticleGAN 17, separate + CellGemma",0.74965986394557826,2,1,1,2,1,1,4
+molecules,omit_PDE4C,11,4,7,3,1,lung_direct,Whole lung · measured + CellGemma,0.72823129251700669,2,1,1,2,1,1,4
+molecules,omit_PDE4C,11,4,7,3,1,lung_empirical,Whole lung · measured in eight dimensions + CellGemma,0.72823129251700669,2,1,1,2,1,1,4
+molecules,omit_PDE4C,11,4,7,3,1,direct,Airway · measured,0.77142857142857135,2,2,0,2,2,0,2
+molecules,omit_PDE4C,11,4,7,3,1,conditional,Airway · joint,0.75714285714285712,3,1,0,3,1,0,2
+molecules,omit_PDE4C,11,4,7,3,1,separate,Airway · separate,0.77142857142857135,2,2,0,2,2,0,2
+molecules,omit_PDE4C,11,4,7,3,1,empirical,Airway · reconstruction,0.77142857142857135,2,2,0,2,2,0,2
+molecules,omit_PDE4C,11,4,7,3,1,enrolled,Enrollment,0.87363945578231283,3,1,0,3,1,0,1
+molecules,omit_PDE4C,11,4,7,3,1,other,Other indications,1,3,0,1,3.0000000000000004,0,1,2
+molecules,omit_PDE4C,11,4,7,3,1,popularity,Target popularity,1,3,0,1,3.0000000000000004,0,1,2
+molecules,omit_PDE4C,11,4,7,3,1,abundance,Reference abundance,0.7857142857142857,2,1,1,2,1,1,3
+molecules,omit_PDE4C,11,4,7,3,1,at2_direct,Alveolar · measured,1,3,0,1,3.0000000000000004,0,1,2
+molecules,omit_PDE4C,11,4,7,3,1,at2_conditional,Alveolar · joint,1,3,0,1,3.0000000000000004,0,1,2
+molecules,omit_PDE4C,11,4,7,3,1,at2_separate,Alveolar · separate,1,3,0,1,3.0000000000000004,0,1,2
+molecules,omit_PDE4C,11,4,7,3,1,at2_empirical,Alveolar · reconstruction,1,3,0,1,3.0000000000000004,0,1,2
+molecules,omit_PDE4C,11,4,7,3,1,cell_separate,CellGemma · separate state,0.75901360544217678,2,1,1,2,1,1,2
+molecules,omit_PDE4C,11,4,7,3,1,cell_conditional,CellGemma · joint state,0.80102040816326525,2,1,1,2,1,1,1
+molecules,omit_PDE4C,11,4,7,3,1,cell_direct,CellGemma · measured state,0.60425170068027201,2,1,1,2,1,1,2
+molecules,omit_PDE4C,11,4,7,3,1,fusion,"ParticleGAN with CellGemma, ChemBERTa and tau network",0.75646258503401365,3,1,0,3,1,0,2
+molecules,omit_PDE4C,11,4,7,3,1,measured_mix,Measured state with the same networks,0.76870748299319724,3,1,0,3,1,0,2
+molecules,omit_PDE4C,11,4,7,3,1,joint_mix,Joint state with the same networks,0.74965986394557826,3,1,0,3,1,0,2
+molecules,omit_PDE4C,11,4,7,3,1,reference_mix,Reference state with the same networks,0.74965986394557826,3,1,0,3,1,0,2
+molecules,omit_PDE4C,11,4,7,3,1,prefix_mix,Before cell profile with the same networks,0.77585034013605436,2,2,0,2,2,0,1
+molecules,omit_PDE4C,11,4,7,3,1,chem_only,ChemBERTa and tau network,0.80873015873015874,3,1,0,3,1,0,2
+molecules,omit_PDE4C,11,4,7,3,1,omit_tau,Separate state with ChemBERTa only,0.73775510204081618,3,1,0,3,1,0,2
+molecules,omit_PDE4C,11,4,7,3,1,omit_bert,Separate state with tau network only,0.73350340136054415,2,2,0,2,2,0,2
+molecules,omit_PDE4C,11,4,7,3,1,fingerprint,Morgan similarity,1,4,0,0,4,0,0,1
+molecules,omit_PDE4C,11,4,7,3,1,action,Same target and action,1,4,0,0,3.9999999999999991,0,0,2
+molecules,omit_PDE4C,11,4,7,3,1,target,Shared mechanism target,1,4,0,0,3.9999999999999991,0,0,2
+molecules,omit_PDE4C,11,4,7,3,1,chemberta,ChemBERTa,0.72539682539682548,3,1,0,3,1,0,2
+molecules,omit_PDE4C,11,4,7,3,1,assay,Tau and viability network,0.81632653061224492,3,1,0,3,1,0,1
+molecules,omit_PDE4C,11,4,7,3,1,cg_separate,CellGemma features · separate,0.66615646258503403,1,2,1,1,2,1,2
+molecules,omit_PDE4C,11,4,7,3,1,cg_conditional,CellGemma features · joint,0.65187074829931957,1,2,1,1,2,1,2
+molecules,omit_PDE4C,11,4,7,3,1,cg_direct,CellGemma features · measured,0.68996598639455775,2,1,1,2,1,1,2
+molecules,omit_PDE4C,11,4,7,3,1,cg_reference,CellGemma features · reference,0.65187074829931957,1,2,1,1,2,1,2
+molecules,omit_PDE4C,11,4,7,3,1,prefix,CellGemma features · before profile,0.60425170068027201,2,2,0,2,2,0,1
+molecules,omit_PDE4C,11,4,7,3,1,uniform,Uniform expectation,,2.5454545454545459,1.0909090909090908,0.36363636363636365,2.5454545454545459,1.0909090909090908,0.36363636363636365,1.4545454545454546
+molecules,omit_PDE4D,11,4,7,3,1,lung_v21-mixed,"Whole lung · ParticleGAN 21, shared + CellGemma",0.74965986394557826,2,1,1,2,1,1,4
+molecules,omit_PDE4D,11,4,7,3,1,lung_v17-mixed,"Whole lung · ParticleGAN 17, shared + CellGemma",0.74965986394557826,2,1,1,2,1,1,4
+molecules,omit_PDE4D,11,4,7,3,1,lung_v21-separate,"Whole lung · ParticleGAN 21, separate + CellGemma",0.72823129251700669,2,1,1,2,1,1,4
+molecules,omit_PDE4D,11,4,7,3,1,lung_v17-separate,"Whole lung · ParticleGAN 17, separate + CellGemma",0.74965986394557826,2,1,1,2,1,1,4
+molecules,omit_PDE4D,11,4,7,3,1,lung_direct,Whole lung · measured + CellGemma,0.72823129251700669,2,1,1,2,1,1,4
+molecules,omit_PDE4D,11,4,7,3,1,lung_empirical,Whole lung · measured in eight dimensions + CellGemma,0.72823129251700669,2,1,1,2,1,1,4
+molecules,omit_PDE4D,11,4,7,3,1,direct,Airway · measured,0.77142857142857135,2,2,0,2,2,0,2
+molecules,omit_PDE4D,11,4,7,3,1,conditional,Airway · joint,0.75714285714285712,3,1,0,3,1,0,2
+molecules,omit_PDE4D,11,4,7,3,1,separate,Airway · separate,0.77142857142857135,2,2,0,2,2,0,2
+molecules,omit_PDE4D,11,4,7,3,1,empirical,Airway · reconstruction,0.77142857142857135,2,2,0,2,2,0,2
+molecules,omit_PDE4D,11,4,7,3,1,enrolled,Enrollment,0.87363945578231283,3,1,0,3,1,0,1
+molecules,omit_PDE4D,11,4,7,3,1,other,Other indications,1,3,0,1,3.0000000000000004,0,1,2
+molecules,omit_PDE4D,11,4,7,3,1,popularity,Target popularity,1,3,0,1,3.0000000000000004,0,1,2
+molecules,omit_PDE4D,11,4,7,3,1,abundance,Reference abundance,0.7857142857142857,2,1,1,2,1,1,3
+molecules,omit_PDE4D,11,4,7,3,1,at2_direct,Alveolar · measured,1,3,0,1,3.0000000000000004,0,1,2
+molecules,omit_PDE4D,11,4,7,3,1,at2_conditional,Alveolar · joint,1,3,0,1,3.0000000000000004,0,1,2
+molecules,omit_PDE4D,11,4,7,3,1,at2_separate,Alveolar · separate,1,3,0,1,3.0000000000000004,0,1,2
+molecules,omit_PDE4D,11,4,7,3,1,at2_empirical,Alveolar · reconstruction,1,3,0,1,3.0000000000000004,0,1,2
+molecules,omit_PDE4D,11,4,7,3,1,cell_separate,CellGemma · separate state,0.75901360544217678,2,1,1,2,1,1,2
+molecules,omit_PDE4D,11,4,7,3,1,cell_conditional,CellGemma · joint state,0.80102040816326525,2,1,1,2,1,1,1
+molecules,omit_PDE4D,11,4,7,3,1,cell_direct,CellGemma · measured state,0.60425170068027201,2,1,1,2,1,1,2
+molecules,omit_PDE4D,11,4,7,3,1,fusion,"ParticleGAN with CellGemma, ChemBERTa and tau network",0.75646258503401365,3,1,0,3,1,0,2
+molecules,omit_PDE4D,11,4,7,3,1,measured_mix,Measured state with the same networks,0.76870748299319724,3,1,0,3,1,0,2
+molecules,omit_PDE4D,11,4,7,3,1,joint_mix,Joint state with the same networks,0.74965986394557826,3,1,0,3,1,0,2
+molecules,omit_PDE4D,11,4,7,3,1,reference_mix,Reference state with the same networks,0.74965986394557826,3,1,0,3,1,0,2
+molecules,omit_PDE4D,11,4,7,3,1,prefix_mix,Before cell profile with the same networks,0.77585034013605436,2,2,0,2,2,0,1
+molecules,omit_PDE4D,11,4,7,3,1,chem_only,ChemBERTa and tau network,0.80873015873015874,3,1,0,3,1,0,2
+molecules,omit_PDE4D,11,4,7,3,1,omit_tau,Separate state with ChemBERTa only,0.73775510204081618,3,1,0,3,1,0,2
+molecules,omit_PDE4D,11,4,7,3,1,omit_bert,Separate state with tau network only,0.73350340136054415,2,2,0,2,2,0,2
+molecules,omit_PDE4D,11,4,7,3,1,fingerprint,Morgan similarity,1,4,0,0,4,0,0,1
+molecules,omit_PDE4D,11,4,7,3,1,action,Same target and action,1,4,0,0,3.9999999999999991,0,0,2
+molecules,omit_PDE4D,11,4,7,3,1,target,Shared mechanism target,1,4,0,0,3.9999999999999991,0,0,2
+molecules,omit_PDE4D,11,4,7,3,1,chemberta,ChemBERTa,0.72539682539682548,3,1,0,3,1,0,2
+molecules,omit_PDE4D,11,4,7,3,1,assay,Tau and viability network,0.81632653061224492,3,1,0,3,1,0,1
+molecules,omit_PDE4D,11,4,7,3,1,cg_separate,CellGemma features · separate,0.66615646258503403,1,2,1,1,2,1,2
+molecules,omit_PDE4D,11,4,7,3,1,cg_conditional,CellGemma features · joint,0.65187074829931957,1,2,1,1,2,1,2
+molecules,omit_PDE4D,11,4,7,3,1,cg_direct,CellGemma features · measured,0.68996598639455775,2,1,1,2,1,1,2
+molecules,omit_PDE4D,11,4,7,3,1,cg_reference,CellGemma features · reference,0.65187074829931957,1,2,1,1,2,1,2
+molecules,omit_PDE4D,11,4,7,3,1,prefix,CellGemma features · before profile,0.60425170068027201,2,2,0,2,2,0,1
+molecules,omit_PDE4D,11,4,7,3,1,uniform,Uniform expectation,,2.5454545454545459,1.0909090909090908,0.36363636363636365,2.5454545454545459,1.0909090909090908,0.36363636363636365,1.4545454545454546
