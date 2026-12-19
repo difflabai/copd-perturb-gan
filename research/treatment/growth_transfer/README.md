@@ -1,5 +1,11 @@
 # Can we spot a misleading growth test?
 
+**Does another lab see a warning?** The full growth curve caught seven in ten picks. Both ParticleGAN runs caught six. Of 68 planned COPD experiments, four have results near both amounts in these labs. We still lack a second check at the higher amount for papaverine. [Look up papaverine](https://difflabai.github.io/copd-perturb-gan/growth-check/#find?disease=copd&drug=CHEMBL19224)
+
+**ParticleGAN 0.19.0** completed all 60 growth searches with the new settings. We kept 134 of 142 Sanger training measurements on separate cell lines and plates. [Compare all three panels](https://difflabai.github.io/copd-perturb-gan/growth-check/#compare) · [How we separated the samples](COMPARABLE.md)
+
+## Earlier results with the original settings
+
 **Use the full set of growth readings when choosing what to recheck.** In tests on medicines left out of training, we caught more warnings by looking across drug levels. A simple model matched ParticleGAN on this task. We found no reason to use a prediction to fill a missing test.
 
 In the COPD search, Sanger had growth data near both levels for bosutinib, palbociclib and methotrexate. An older test raises a concern about palbociclib and selumetinib.

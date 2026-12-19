@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How many warnings did we catch? · DiffLab</title>
+<meta name="description" content="We compared actual growth readings for COPD, osteoporosis and Alzheimer’s drug experiments. Look up 162 proposed tests or see ten predictions at a time.">
+<link rel="icon" href="../brand/favicon-32.png">
+<link rel="stylesheet" href="../brand/fonts.css">
+<style>
+:root{color-scheme:light dark;--bg:#f5f8fa;--paper:white;--ink:#192c44;--sub:#465976;--accent:#076560;--link:#005eaf;--line:#cdd8e2;--tint:#e3f2ee;--bar:#38587b;--dim:#dfe7ef;--warn:#86490d;--soft:#fff2d9;--serif:"Space Grotesk",Inter,sans-serif}
+@media(prefers-color-scheme:dark){:root{--bg:#101c2e;--paper:#172842;--ink:#f3f6ff;--sub:#c0cfe2;--accent:#7ee6cb;--link:#97cfff;--line:#425975;--tint:#173a3b;--bar:#a0c4ec;--dim:#304964;--warn:#ffca81;--soft:#42301e}}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--bg);font:1rem/1.56 Inter,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+a,button,select,summary{touch-action:manipulation}
+:focus-visible{outline:3px solid var(--link);outline-offset:4px}
+header{background:#192c44;border-bottom:3px solid #e9a641}
+header .wrap,nav,.actions{display:flex;flex-wrap:wrap;gap:.35rem 1rem;align-items:center}
+header .wrap{justify-content:space-between;padding-block:.85rem}
+header a{color:#f5f8fd;text-decoration:none;font-size:.92rem;font-weight:600}
+header .brand{display:block;width:9rem;overflow:hidden}header img{display:block;width:302px;margin:-.45rem 0 -.45rem -1.4rem;height:auto}
+.wrap{width:min(66rem,91%);margin:auto}
+h1,h2,h3{font-family:var(--serif);line-height:1.1;letter-spacing:-.035em;text-wrap:balance;margin:.35em 0}
+h1{font-size:clamp(2rem,4.6vw,3.8rem);max-width:23ch}h2{font-size:clamp(1.48rem,2.9vw,2.25rem)}h3{font-size:1.25rem}
+section,footer{padding:clamp(1.2rem,3.7vw,2.7rem) 0;scroll-margin-top:1rem}
+section+section,footer{border-top:1px solid var(--line)}
+p{max-width:68ch;margin:.65rem 0 1rem}
+.tag,dt{color:var(--accent);font-weight:750;letter-spacing:.085em;text-transform:uppercase;font-size:.79rem}
+.tag{margin:0 0 .52rem}
+.grid,.two,.selects,.cards{display:grid;gap:1.1rem}
+.grid{grid-template-columns:.95fr 1.12fr;gap:2.6rem;align-items:center}
+.grid>*{min-width:0}
+.two{grid-template-columns:1fr 1fr}.selects,.cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+.panel,.fig,.box{background:var(--paper);border:1px solid var(--line);border-radius:1rem;padding:clamp(1rem,2.5vw,1.6rem);min-width:0;margin:0}
+.panel,.box{margin:1rem 0}
+.big{font-size:clamp(1.07rem,1.7vw,1.23rem);line-height:1.5}
+.small,figcaption,small{font-size:.9rem;color:var(--sub);line-height:1.48}
+.fig h2{font-size:1.38rem;letter-spacing:-.02em;margin:.35rem 0 1rem}
+.fig p{margin:.25rem 0}
+.tick{width:100%;border-radius:.27rem;min-height:1.6rem;background:var(--dim);border:1px solid transparent}
+.tick.yes{background:var(--accent)}.ctrl .tick.yes{background:var(--bar)}
+.ticks{display:grid;grid-template-columns:repeat(10,1fr);gap:.27rem;margin:.25rem 0 .9rem}
+.stat{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem;font-size:.99rem}
+.stat b{white-space:nowrap}
+label{display:flex;flex-direction:column;gap:.35rem;align-items:stretch;font-weight:650;font-size:.91rem}
+select{font:inherit;font-weight:500;padding:.67rem .75rem;border:1px solid var(--sub);background:var(--paper);border-radius:.55rem;color:var(--ink);width:100%;max-width:100%}
+.actions{font-weight:600;font-size:.97rem;gap:.65rem 1.25rem}
+summary{font-weight:650;cursor:pointer;color:var(--link);padding:.6rem 0}
+details{border-top:1px solid var(--line);margin-top:1rem}
+.callout{background:var(--tint);border-left:.28rem solid var(--accent);padding:.8rem 1rem;border-radius:.35rem;margin:1rem 0;max-width:none}
+.alert{background:var(--soft);border-left-color:var(--warn)}
+.panel>:last-child,.box>:last-child{margin-bottom:0}
+.panel p:first-child{margin-top:0}
+.box strong{font-size:1.35rem;font-family:var(--serif);display:block}
+.box small{display:block}
+.box .tag{font-size:.76rem;margin-bottom:.35rem}
+.cards .box{margin:0}
+.cards{margin:.7rem 0 1.2rem}
+#labSummary{font-weight:600;margin:0 0 1rem}
+#summary{max-width:none;margin-top:.9rem}
+.result{font-weight:700;color:var(--accent)}
+table{width:100%;border-collapse:collapse;font-size:.93rem;margin:1rem 0;overflow-wrap:anywhere}
+th,td{font-weight:500;border-bottom:1px solid var(--line);padding:.55rem;text-align:left}
+th{font-weight:650}
+td:last-child,th:last-child{text-align:right}
+caption{text-align:left;font-weight:700;margin-bottom:.4rem}
+#rows table{table-layout:fixed}
+#rows td,#rows th{vertical-align:top}
+#rows tr> *:first-child{width:39%}
+#rows tr> *:nth-child(2){text-align:right}
+.warning{font-weight:750;color:var(--warn)}
+.resultbox{padding:1rem;background:var(--tint);border-radius:.75rem}
+#compare .grid{grid-template-columns:1.03fr 1fr;gap:2rem;align-items:start}
+#compare .panel{margin:0}
+#choices{margin-top:1rem}
+mark{background:var(--soft);color:var(--warn);font-weight:700;padding:.12rem .35rem;border-radius:.25rem}
+footer p{margin:.35rem 0;max-width:76ch}
+@media(max-width:840px){.grid,#compare .grid{grid-template-columns:minmax(0,1fr);gap:1rem}.wrap{max-width:43rem}.selects,.cards{gap:.68rem}.selects{grid-template-columns:1fr 1fr}.selects>*:first-child{grid-column:1/-1}.box{padding:.85rem}}
+@media(max-width:600px){.two,.cards,.selects{grid-template-columns:minmax(0,1fr)}header .wrap{gap:.5rem}header nav{gap:.4rem .88rem}header a{font-size:.86rem}section{padding:1.65rem 0}.fig h2{font-size:1.25rem}td,th{padding:.46rem .16rem}table{font-size:.86rem}.stat{font-size:.91rem}.box strong{font-size:1.2rem}.box .tag{margin:.05rem 0}.ticks{gap:.22rem}.tick{min-height:1.25rem}.cards .box{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:.5rem}.box small{grid-column:1/-1}.box p{margin:.12rem 0}}
+@media(max-width:370px){.stat{font-size:.85rem}header nav{column-gap:.51rem}header a{font-size:.8rem}table{font-size:.81rem}.panel,.fig{padding:.85rem}.cards .box{display:block}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="https://difflab.ai/" aria-label="DiffLab home"><img src="../brand/lockup-dark.png" alt="DiffLab"></a>
+<nav aria-label="Research projects"><a href="../">COPD</a><a href="https://difflabai.github.io/osteoporosis-perturb-gan/">Osteoporosis</a><a href="https://difflabai.github.io/alz-perturb-gan/">Alzheimer’s</a></nav></div></header>
+<main class="wrap">
+<section class="grid" aria-labelledby="opening">
+<div>
+<p class="tag">Drug search · Lab check</p>
+<h1 id="opening">Could fewer cells fool our drug screen?</h1>
+<p class="big"><strong>It’s possible. A second lab can flag the risk.</strong> A drug can change a gene reading simply by slowing cell growth. We checked for drops in growth that the first screen missed.</p>
+<p>Using growth at several amounts caught <strong>seven warnings in ten picks</strong>. Both ParticleGAN runs found six. We’d keep the growth curve for this test.</p>
+<p><strong>No drug moved up the treatment list.</strong> This check tells us which lab results to question. It can’t show whether a drug helps a person.</p>
+<nav class="actions" aria-label="Jump to a result"><a href="#find">Look up a medicine</a><a href="#compare">Compare ten picks</a></nav>
+</div>
+<figure class="fig">
+<p class="tag">Sanger 2 · 34 medicines</p>
+<h2>Warnings found in ten picks</h2>
+<div id="hero"></div>
+<figcaption>Each block is one medicine. Filled blocks show a warning at the amount the method chose. The two runs started with different random numbers.</figcaption>
+</figure>
+</section>
+<noscript><p>For the full tables without JavaScript see <a href="@@URL@@COMPARABLE.md">the study report</a> and <a href="pairs.csv">all drug levels</a>.</p></noscript>
+<section id="find" aria-labelledby="lookup">
+<p class="tag">The missing tests</p><h2 id="lookup">Do we have another growth reading?</h2>
+<p>Of 162 proposed tests, we found a match near both amounts for <strong>19</strong>. The other 143 lack at least one reading from the same test. Some measurements also appeared in earlier reports. We counted each proposed test once.</p>
+<div class="cards">
+<div class="box"><p class="tag">COPD</p><strong>4 of 68</strong><small>All four have a lung cell line reading.</small></div>
+<div class="box"><p class="tag">Osteoporosis</p><strong>6 of 26</strong><small>All six have a reading in the cell line we used.</small></div>
+<div class="box"><p class="tag">Alzheimer’s</p><strong>9 of 68</strong><small>None tests nerve cells in this comparison.</small></div>
+</div>
+<div class="panel">
+<div class="two">
+<label>Study<select id="disease"><option value="copd">COPD</option><option value="osteo">Osteoporosis</option><option value="alz">Alzheimer’s</option></select></label>
+<label>Medicine<select id="drug"></select></label>
+</div>
+<div id="summary" aria-live="polite"></div>
+<div id="rows"></div>
+<small>Levels are in micromoles per liter (µM). We looked up the nearest amount within a factor of two, with a different reading required for each. The blood limit is an estimate for unbound drug. Neither the test amount nor this limit is a dose to take.</small>
+</div>
+<p class="small">These are the 162 comparisons with enough information to plan two levels. A single medicine can appear in two studies. The displayed labs include NCI, CTRP and Sanger. A warning elsewhere still counts. <a href="../comparisons/#batches">What happened in the gene screen?</a></p>
+</section>
+<section id="compare" aria-labelledby="budget">
+<p class="tag">One test per medicine</p><h2 id="budget">Where would we spend ten tests?</h2>
+<p>A warning means another lab recorded less than 80% of its control signal where the original screen recorded at least 80%. That’s a reason to check the reading. We don’t know whether the cells died, grew more slowly or produced a weaker signal.</p>
+<div class="panel">
+<div class="selects">
+<label>Test panel<select id="lab"><option value="Sanger">Sanger 2 · solvent control</option><option value="NCI and CTRP">NCI and CTRP</option><option value="GDSC1">Sanger 1 · untreated control</option></select></label>
+<label>Training data<select id="training"><option value="earlier">Original studies</option><option value="matched">Add Sanger training data</option></select></label>
+<label>Lab amounts<select id="range"><option value="all">All eligible amounts</option><option value="within">Within blood estimate</option></select></label>
+</div>
+<p class="callout" id="coverage" aria-live="polite"></p>
+<div class="grid">
+<div><div id="bars"></div><p class="small">¹ The simple combination uses 14 predictions without generated cell profiles. The curve uses the original growth results at several amounts.</p></div>
+<div>
+<div class="resultbox">
+<label>Show the ten picks for<select id="method"></select></label>
+<div id="choices" aria-live="polite"></div>
+</div>
+<p class="small">Each row shows what the second lab measured as a percentage of its controls at the amount selected. A value below 80% flags a warning. Rounding happens after that decision.</p>
+</div>
+</div>
+<details><summary>How often did the probabilities miss?</summary><div id="prob"></div><p class="small">Average squared error gives each medicine the same weight. Lower is better. A model can choose the same ten as another method and give less accurate probabilities. <a href="learning.csv">Download the training curves</a>.</p></details>
+</div>
+</section>
+<section id="split"><p class="tag">How we checked the comparison</p><h2>Can we keep the data and separate the labs’ plates?</h2>
+<p><strong>We kept 134 of 142 training measurements in each direction.</strong> Removing all shared plates at once left only four. Instead, we divided the Sanger cell lines in two. We used one group for training on other compounds, and the other group to test the listed medicines. Then we swapped them.</p>
+<div class="cards">
+<div class="box"><p class="tag">Shared plates</p><strong>0</strong><small>No Sanger cell line crossed over either.</small></div>
+<div class="box"><p class="tag">Sanger 2</p><strong>183 of 184</strong><small>Both groups gave the same answer about a growth warning.</small></div>
+<div class="box"><p class="tag">Sanger 1</p><strong>351 of 355</strong><small>The groups agreed here too. These tests use a different control.</small></div>
+</div>
+<p>The original studies covered 155 training drugs. Adding both Sanger screens supplied 428 more results but only four new training drugs. ParticleGAN 0.19.0 completed all 60 searches under the revised settings. It still predicted warnings too often. We found no reliable advantage over simpler rules.</p>
+<p class="small">This retrospective analysis reuses published outcomes. The two groups are drawn from one lab. Drugs and labs overlap across panels, so the counts cannot be added. The model never trained on a listed medicine or its chemical family.</p>
+<nav class="actions" aria-label="Research links"><a href="@@URL@@COMPARABLE.md">Full results and corrections</a><a href="@@URL@@COMPARABLE_PLAN.md">Study plan</a><a href="@@URL@@COMPARABLE_REPLAY.md">Reproduce the results</a></nav>
+</section></main>
+<footer class="wrap"><strong>DiffLab · Drug search</strong><p class="small">No clinical recommendation follows from these cell tests. Real benefit would mean easier breathing and fewer flare-ups, fewer fractures, or preserving memory and everyday activities with acceptable harms.</p>
+<nav aria-label="Source data" class="actions"><a href="by_question.csv">162 questions</a><a href="pairs.csv">Measurements by lab</a><a href="agreement.csv">Agreement</a><a href="../searches/">All three searches</a></nav></footer>
+<script id="evidence" type="application/json">@@DATA@@</script>
+<script>
+"use strict";
+const el = id => document.getElementById(id)
+const data = JSON.parse(el("evidence").textContent)
+const fmt = value => value === null ? "Missing" : String(Number(value.toPrecision(4)))
+function make(tag, text, className) {
+    const node = document.createElement(tag)
+    if (text !== undefined) node.textContent = text
+    if (className) node.className = className
+    return node
+}
+function percent(value) {
+    if (value === null) return "Missing"
+    if (value < 80) return make("span", fmt(value) + "%*", "warning")
+    return fmt(value) + "%"
+}
+function table(caption, fields, entries, labelRows = false) {
+    const grid = make("table")
+    grid.createCaption().textContent = caption
+    const head = grid.createTHead().insertRow()
+    for (const field of fields) head.append(make("th", field))
+    const body = grid.createTBody()
+    for (const values of entries) {
+        const row = body.insertRow()
+        values.forEach((value, i) => {
+            const cell = make(labelRows && i === 0 ? "th" : "td")
+            cell.append(value)
+            row.append(cell)
+        })
+    }
+    return grid
+}
+function bars(target, rows) {
+    const output = el(target)
+    output.replaceChildren()
+    for (const x of rows) {
+        const line = make("div", undefined, x.method.startsWith("ParticleGAN") ? "gen" : "ctrl")
+        const stat = make("div", undefined, "stat")
+        stat.append(make("span", x.method), make("b", x.hits + " / 10"))
+        const ticks = make("div", undefined, "ticks")
+        ticks.setAttribute("aria-hidden", "true")
+        for (let k = 0; k < 10; k++) ticks.append(make("span", undefined, k < x.hits ? "tick yes" : "tick"))
+        line.append(stat, ticks)
+        output.append(line)
+    }
+}
+const example = data.charts["Sanger/earlier/all"]
+bars("hero", example.rows.filter((_, i) => i !== 2))
+let current
+function choices() {
+    const item = current.rows[Number(el("method").value)]
+    const amounts = item.picks.map(x => [x.name, fmt(x.level), percent(x.ptc)])
+    el("choices").replaceChildren(
+        table(item.hits + " warnings in ten picks", ["Medicine", "µM", "Signal"], amounts),
+        make("small", "* Growth warning in this lab")
+    )
+}
+function compare() {
+    const keys = ["lab", "training", "range"].map(id => el(id).value)
+    current = data.charts[keys.join("/")]
+    el("coverage").textContent = "Across " + current.n + " tests, " + current.warnings + " of " + current.drugs +
+        " medicines had a warning at one or more amounts. Each method could pick ten medicines and one amount per medicine."
+    bars("bars", current.rows)
+    el("prob").replaceChildren(table(
+        "Probability error on all " + current.n + " tests", ["How we chose", "Error"],
+        current.rows.map(r => [r.method, r.error.toFixed(4)])
+    ))
+    choices()
+}
+el("method").replaceChildren(...example.rows.map((r, i) => new Option(r.method, String(i))))
+el("method").value = "1"
+el("method").onchange = choices
+for (const id of ["range", "training", "lab"]) el(id).onchange = compare
+compare()
+const examples = {copd:"papaverine", osteo:"regorafenib", alz:"tretinoin"}
+const notes = {
+    "copd/papaverine": "An earlier PRISM screen covered both amounts. The NCI data below cover only the lower one. We would check the higher one separately before interpreting a gene change.",
+    "osteo/regorafenib": "The higher reading fits one blood estimate but exceeds the lower estimate. A growth test cannot show whether bone formation and strength are preserved.",
+    "osteo/bortezomib": "This medicine also missed the earlier gene target at the lower level. We would set this pair aside.",
+    "osteo/capivasertib": "The panel average missed a drop in the THP1 line. We would keep that warning.",
+    "alz/tretinoin": "Another study counted only 76% and 79% as many immature nerve cells as its reference at nearby levels. That warning still matters.",
+    "copd/lapatinib": "The growth results cover both levels. Only 16 chemical families match the planned three cell lines at both amounts. A different amount can give a different result."
+}
+function source(s) {
+    if (s === "legacy") return "NCI · earlier test"
+    if (s === "HTS384") return "NCI · HTS384"
+    return s.replace("GDSC1-", "Sanger 1 · ").replace("GDSC2-", "Sanger 2 · ")
+        .replace(/-NC-[01]-/, " · sample ").replace("s-NA", "s · time unknown")
+}
+function inspect(update) {
+    const disease = el("disease").value
+    const q = data.questions.find(x => x.disease === disease && x.key === el("drug").value)
+    const note = notes[disease + "/" + q.name]
+    const why = q.review ? "Keep the growth warning." :
+        !q.direct_open ? "An earlier gene test already fell short." :
+        !q.ptc_pair ? "We still need a matched pair in these labs." :
+        !q.both_in_range ? "The match exceeds the blood estimate." : "Two growth readings are available."
+    const coverage = q.ptc_pair ? "We found both amounts in " + q.readings.filter(t => t.ptc_pair).length +
+        " of " + q.readings.length + " matching protocols." :
+        q.readings.length ? "We found only part of a pair in these labs." : "None of these labs had an eligible result near either amount."
+    const tissue = disease === "alz" ? "These panels have no nerve cell result." :
+        disease === "copd" ? "The lung line A549 comes from a tumor." : "THP1 is the blood cancer line used in the gene screen."
+    const label = disease === "copd" ? "A549" : disease === "osteo" ? "THP1" : ""
+    const limit = q.lower_reference === q.peak ? fmt(q.peak) : fmt(q.lower_reference) + " to " + fmt(q.peak)
+    const alert = q.review || !q.direct_open || q.name === "tretinoin"
+    const lead = make("p", undefined, alert ? "callout alert" : "callout")
+    lead.append(make("strong", why), " ", note || coverage)
+    if (disease === "alz" && q.name === "tretinoin") {
+        const link = make("a", "See the separate test")
+        link.href = "https://github.com/difflabai/alz-perturb-gan/blob/main/research/treatment/outside_growth/README.md"
+        lead.append(" ", link, ".")
+    }
+    const levels = make("p")
+    levels.append("Planned levels ", make("strong", fmt(q.low) + " and " + fmt(q.high) + " µM"),
+        ". Estimated peak in blood " + limit + " µM.")
+    el("summary").replaceChildren(lead, levels,
+        make("p", tissue + " None of these is a test of whether the medicine helps people.", "small"))
+    const rows = el("rows")
+    rows.replaceChildren()
+    for (const t of q.readings) {
+        const values = [
+            ["Actual µM", fmt(t.low_test), fmt(t.high_test)],
+            ["Lab median", percent(t.low_ptc), percent(t.high_ptc)]
+        ]
+        if (label) values.push([label, percent(t.low_line), percent(t.high_line)])
+        rows.append(table(source(t.source), ["Measurement", "Lower", "Higher"], values, true))
+    }
+    if (q.readings.length) rows.append(make("p", "* Below 80% of the control signal. A missing reading leaves the question open. The same level cannot count twice.", "small"))
+    if (q.earlier_warning && !q.ptc_flag && !q.line_flag) rows.append(make("p", "An earlier growth test raised a warning outside the readings shown here."))
+    if (q.review && !q.direct_open && q.name !== "bortezomib") rows.append(make("p", "A gene reading at one of these levels also fell short."))
+    if (update && location.protocol !== "file:") history.replaceState(null, "", "#find?" + new URLSearchParams({disease, drug:q.key}))
+}
+function select(key, update = true) {
+    const disease = el("disease").value
+    const rows = data.questions.filter(x => x.disease === disease)
+    el("drug").replaceChildren(...rows.map(x => new Option(x.name, x.key)))
+    el("drug").value = (rows.find(x => x.key === key) || rows.find(x => x.name === examples[disease])).key
+    inspect(update)
+}
+function route() {
+    if (el("drug").options.length && !location.hash.startsWith("#find?")) return
+    const params = new URLSearchParams(location.hash.split("?")[1] || "")
+    const d = params.get("disease")
+    if (Object.keys(examples).includes(d)) el("disease").value = d
+    select(params.get("drug"), false)
+    if (location.hash.startsWith("#find?")) el("find").scrollIntoView()
+}
+el("disease").onchange = () => select(null)
+el("drug").onchange = () => inspect(true)
+addEventListener("hashchange", route)
+route()
+</script></body></html>

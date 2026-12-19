@@ -87,7 +87,7 @@ Using measured cell profiles in place of the generated ones left the repeat coun
 
 **Can we predict what’s missing?** We hid 2,063 lower readings for 303 medicines. In ten picks, ParticleGAN found two positive readings. A simpler method found three. A second lung cell study let us check four more medicines separately. None gave a reliable lead. [See the comparison](research/treatment/levels/README.md)
 
-**Can we catch a bad growth reading?** Across the three searches, ParticleGAN and a simpler model each caught six warnings in ten checks. Picking by one reading caught two. In another lab only two medicines raised warnings and both models caught them. [How we checked the models](research/treatment/growth_transfer/README.md)
+**Does another lab see a warning?** The full growth curve caught seven in ten picks. Both ParticleGAN runs caught six. Of 68 planned COPD experiments, four have results near both amounts in these labs. We still lack a second check at the higher amount for papaverine. [Look up papaverine](https://difflabai.github.io/copd-perturb-gan/growth-check/#find?disease=copd&drug=CHEMBL19224)
 
 **Can other cells fill the gap?** We tried using other cells to estimate the missing gene readings. They missed the only two-level gene result among 148 medicines we could check. [Check the evidence](research/treatment/paired_cells/README.md)
 
@@ -1737,6 +1737,900 @@ A prespecified trial outcome favored the medicine over placebo at nominal P belo
 | Alveolar · joint | 1 / 5 | 0 |
 | Alveolar · separate | 1 / 5 | 1 |
 | Alveolar · reconstruction | 1 / 5 | 1 |
+
+### Can we spot a growth warning in another test? Sanger with untreated controls
+
+A hit means growth below 80% of control on a second test. It flags an issue for review. Retrospective check on 43 compounds. Each list selects ten distinct compounds at a specific level. A growth result cannot establish patient benefit. [Source](research/treatment/growth_transfer/COMPARABLE_PLAN.md) · [Registered lists](research/rounds/2026-12-19-recheck-gdsc1/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| More lab data · Curve | 9 / 10 | 0 |
+| More lab data · Stack | 9 / 10 | 0 |
+| More lab data · Stack without generated | 9 / 10 | 0 |
+| More lab data · fitted ParticleGAN 1200 22 | 9 / 10 | 0 |
+| More lab data · fitted ParticleGAN 1200 251 | 9 / 10 | 0 |
+| More lab data · original ParticleGAN 1200 251 | 9 / 10 | 0 |
+| Original training · Best component | 9 / 10 | 0 |
+| Original training · CellGemma measured | 9 / 10 | 0 |
+| Original training · Curve | 9 / 10 | 0 |
+| Original training · Stack | 9 / 10 | 0 |
+| Original training · Stack without generated | 9 / 10 | 0 |
+| Original training · Trees | 9 / 10 | 0 |
+| Original training · fitted ParticleGAN 1200 22 | 9 / 10 | 0 |
+| Original training · fitted ParticleGAN 1200 251 | 9 / 10 | 0 |
+| Original training · original ParticleGAN 1200 22 | 9 / 10 | 0 |
+| Original training · original ParticleGAN 1200 251 | 9 / 10 | 0 |
+| Original training · v17 ParticleGAN repeat | 9 / 10 | 0 |
+| Original training · v17 Reordered diagnostic | 9 / 10 | 0 |
+| Separate lab coding · Best component | 9 / 10 | 0 |
+| Separate lab coding · CellGemma measured | 9 / 10 | 0 |
+| Separate lab coding · Curve | 9 / 10 | 0 |
+| Separate lab coding · Stack | 9 / 10 | 0 |
+| Separate lab coding · Stack without generated | 9 / 10 | 0 |
+| Separate lab coding · Trees | 9 / 10 | 0 |
+| Separate lab coding · fitted ParticleGAN 1200 22 | 9 / 10 | 0 |
+| Separate lab coding · fitted ParticleGAN 1200 251 | 9 / 10 | 0 |
+| Separate lab coding · original ParticleGAN 1200 22 | 9 / 10 | 0 |
+| Separate lab coding · original ParticleGAN 1200 251 | 9 / 10 | 0 |
+| Exclude shared scans · Best component | 8 / 10 | 0 |
+| Exclude shared scans · CellGemma generated | 8 / 10 | 0 |
+| Exclude shared scans · CellGemma measured | 8 / 10 | 0 |
+| Exclude shared scans · Trees | 8 / 10 | 0 |
+| Exclude shared scans · original ParticleGAN 1200 251 | 8 / 10 | 0 |
+| More lab data · Best component | 8 / 10 | 0 |
+| More lab data · CellGemma measured | 8 / 10 | 0 |
+| More lab data · Distribution | 8 / 10 | 0 |
+| More lab data · Trees | 8 / 10 | 0 |
+| More lab data · Uniform | 8 / 10 | 0 |
+| More lab data · original ParticleGAN 1200 22 | 8 / 10 | 0 |
+| Original training · CellGemma generated | 8 / 10 | 0 |
+| Separate lab coding · CellGemma generated | 8 / 10 | 0 |
+| More lab data · CellGemma generated | 7 / 10 | 0 |
+| Original training · Distribution | 7 / 10 | 0 |
+| Original training · Uniform | 7 / 10 | 0 |
+| Separate lab coding · Distribution | 7 / 10 | 0 |
+| Separate lab coding · Uniform | 7 / 10 | 0 |
+| Exclude shared scans · Stack | 5 / 10 | 0 |
+| Exclude shared scans · Stack without generated | 5 / 10 | 0 |
+| Exclude shared scans · fitted ParticleGAN 1200 251 | 5 / 10 | 0 |
+| Exclude shared scans · Highest level | 4 / 10 | 0 |
+| Exclude shared scans · fitted ParticleGAN 1200 22 | 4 / 10 | 0 |
+| Exclude shared scans · original ParticleGAN 1200 22 | 4 / 10 | 0 |
+| More lab data · Highest level | 4 / 10 | 0 |
+| Original training · Highest level | 4 / 10 | 0 |
+| Separate lab coding · Highest level | 4 / 10 | 0 |
+| Exclude shared scans · Curve | 3 / 10 | 0 |
+| Exclude shared scans · Distribution | 2 / 10 | 0 |
+| Exclude shared scans · Lowest PRISM median | 2 / 10 | 0 |
+| Exclude shared scans · Median | 2 / 10 | 0 |
+| Exclude shared scans · Uniform | 2 / 10 | 0 |
+| More lab data · Lowest PRISM median | 2 / 10 | 0 |
+| More lab data · Median | 2 / 10 | 0 |
+| Original training · Lowest PRISM median | 2 / 10 | 0 |
+| Original training · Median | 2 / 10 | 0 |
+| Separate lab coding · Lowest PRISM median | 2 / 10 | 0 |
+| Separate lab coding · Median | 2 / 10 | 0 |
+
+### Can we spot a growth warning in another test? Sanger with untreated controls · held cell group A
+
+A hit means growth below 80% of control on a second test. It flags an issue for review. Retrospective check on 43 compounds. Each list selects ten distinct compounds at a specific level. A growth result cannot establish patient benefit. [Source](research/treatment/growth_transfer/CELL_SPLIT_PLAN.md) · [Registered lists](research/rounds/2026-12-19-recheck-gdsc1-cells-a/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Held cell group A · Curve | 9 / 10 | 0 |
+| Held cell group A · original ParticleGAN 1200 22 | 9 / 10 | 0 |
+| Original training · Curve | 9 / 10 | 0 |
+| Original training · original ParticleGAN 1200 22 | 9 / 10 | 0 |
+| Original training · original ParticleGAN 1200 251 | 9 / 10 | 0 |
+| Original training · v17 ParticleGAN repeat | 9 / 10 | 0 |
+| Original training · v17 Reordered diagnostic | 9 / 10 | 0 |
+| Separate lab coding · Curve | 9 / 10 | 0 |
+| Separate lab coding · fitted ParticleGAN 1200 22 | 9 / 10 | 0 |
+| Separate lab coding · original ParticleGAN 1200 22 | 9 / 10 | 0 |
+| Separate lab coding · original ParticleGAN 1200 251 | 9 / 10 | 0 |
+| Held cell group A · Best component | 8 / 10 | 0 |
+| Held cell group A · Stack | 8 / 10 | 0 |
+| Held cell group A · Stack without generated | 8 / 10 | 0 |
+| Held cell group A · Trees | 8 / 10 | 0 |
+| Held cell group A · Uniform | 8 / 10 | 0 |
+| Held cell group A · fitted ParticleGAN 1200 22 | 8 / 10 | 0 |
+| Held cell group A · fitted ParticleGAN 1200 251 | 8 / 10 | 0 |
+| Held cell group A · original ParticleGAN 1200 251 | 8 / 10 | 0 |
+| Original training · Best component | 8 / 10 | 0 |
+| Original training · CellGemma measured | 8 / 10 | 0 |
+| Original training · Stack | 8 / 10 | 0 |
+| Original training · Stack without generated | 8 / 10 | 0 |
+| Original training · Trees | 8 / 10 | 0 |
+| Original training · fitted ParticleGAN 1200 22 | 8 / 10 | 0 |
+| Original training · fitted ParticleGAN 1200 251 | 8 / 10 | 0 |
+| Separate lab coding · Best component | 8 / 10 | 0 |
+| Separate lab coding · CellGemma measured | 8 / 10 | 0 |
+| Separate lab coding · Stack | 8 / 10 | 0 |
+| Separate lab coding · Stack without generated | 8 / 10 | 0 |
+| Separate lab coding · Trees | 8 / 10 | 0 |
+| Separate lab coding · fitted ParticleGAN 1200 251 | 8 / 10 | 0 |
+| Held cell group A · CellGemma measured | 7 / 10 | 0 |
+| Held cell group A · Distribution | 7 / 10 | 0 |
+| Original training · CellGemma generated | 7 / 10 | 0 |
+| Original training · Distribution | 7 / 10 | 0 |
+| Original training · Uniform | 7 / 10 | 0 |
+| Separate lab coding · CellGemma generated | 7 / 10 | 0 |
+| Separate lab coding · Distribution | 7 / 10 | 0 |
+| Separate lab coding · Uniform | 7 / 10 | 0 |
+| Held cell group A · CellGemma generated | 6 / 10 | 0 |
+| Held cell group A · Highest level | 3 / 10 | 0 |
+| Original training · Highest level | 3 / 10 | 0 |
+| Separate lab coding · Highest level | 3 / 10 | 0 |
+| Held cell group A · Lowest PRISM median | 2 / 10 | 0 |
+| Held cell group A · Median | 2 / 10 | 0 |
+| Original training · Lowest PRISM median | 2 / 10 | 0 |
+| Original training · Median | 2 / 10 | 0 |
+| Separate lab coding · Lowest PRISM median | 2 / 10 | 0 |
+| Separate lab coding · Median | 2 / 10 | 0 |
+
+### Can we spot a growth warning in another test? Sanger with untreated controls · held cell group B
+
+A hit means growth below 80% of control on a second test. It flags an issue for review. Retrospective check on 43 compounds. Each list selects ten distinct compounds at a specific level. A growth result cannot establish patient benefit. [Source](research/treatment/growth_transfer/CELL_SPLIT_PLAN.md) · [Registered lists](research/rounds/2026-12-19-recheck-gdsc1-cells-b/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Held cell group B · Curve | 9 / 10 | 0 |
+| Held cell group B · Stack | 9 / 10 | 0 |
+| Held cell group B · Stack without generated | 9 / 10 | 0 |
+| Held cell group B · fitted ParticleGAN 1200 22 | 9 / 10 | 0 |
+| Held cell group B · fitted ParticleGAN 1200 251 | 9 / 10 | 0 |
+| Held cell group B · original ParticleGAN 1200 22 | 9 / 10 | 0 |
+| Original training · CellGemma measured | 9 / 10 | 0 |
+| Original training · Curve | 9 / 10 | 0 |
+| Original training · Stack | 9 / 10 | 0 |
+| Original training · Stack without generated | 9 / 10 | 0 |
+| Original training · fitted ParticleGAN 1200 22 | 9 / 10 | 0 |
+| Original training · fitted ParticleGAN 1200 251 | 9 / 10 | 0 |
+| Original training · original ParticleGAN 1200 22 | 9 / 10 | 0 |
+| Original training · original ParticleGAN 1200 251 | 9 / 10 | 0 |
+| Original training · v17 ParticleGAN repeat | 9 / 10 | 0 |
+| Original training · v17 Reordered diagnostic | 9 / 10 | 0 |
+| Separate lab coding · CellGemma measured | 9 / 10 | 0 |
+| Separate lab coding · Curve | 9 / 10 | 0 |
+| Separate lab coding · Stack | 9 / 10 | 0 |
+| Separate lab coding · Stack without generated | 9 / 10 | 0 |
+| Separate lab coding · fitted ParticleGAN 1200 22 | 9 / 10 | 0 |
+| Separate lab coding · fitted ParticleGAN 1200 251 | 9 / 10 | 0 |
+| Separate lab coding · original ParticleGAN 1200 22 | 9 / 10 | 0 |
+| Separate lab coding · original ParticleGAN 1200 251 | 9 / 10 | 0 |
+| Held cell group B · Best component | 8 / 10 | 0 |
+| Held cell group B · CellGemma measured | 8 / 10 | 0 |
+| Held cell group B · Distribution | 8 / 10 | 0 |
+| Held cell group B · Trees | 8 / 10 | 0 |
+| Held cell group B · Uniform | 8 / 10 | 0 |
+| Held cell group B · original ParticleGAN 1200 251 | 8 / 10 | 0 |
+| Original training · Best component | 8 / 10 | 0 |
+| Original training · CellGemma generated | 8 / 10 | 0 |
+| Original training · Trees | 8 / 10 | 0 |
+| Separate lab coding · Best component | 8 / 10 | 0 |
+| Separate lab coding · CellGemma generated | 8 / 10 | 0 |
+| Separate lab coding · Trees | 8 / 10 | 0 |
+| Held cell group B · CellGemma generated | 7 / 10 | 0 |
+| Original training · Distribution | 7 / 10 | 0 |
+| Original training · Uniform | 7 / 10 | 0 |
+| Separate lab coding · Distribution | 7 / 10 | 0 |
+| Separate lab coding · Uniform | 7 / 10 | 0 |
+| Held cell group B · Highest level | 3 / 10 | 0 |
+| Original training · Highest level | 3 / 10 | 0 |
+| Separate lab coding · Highest level | 3 / 10 | 0 |
+| Held cell group B · Lowest PRISM median | 2 / 10 | 0 |
+| Held cell group B · Median | 2 / 10 | 0 |
+| Original training · Lowest PRISM median | 2 / 10 | 0 |
+| Original training · Median | 2 / 10 | 0 |
+| Separate lab coding · Lowest PRISM median | 2 / 10 | 0 |
+| Separate lab coding · Median | 2 / 10 | 0 |
+
+### Can we spot a growth warning in another test? Sanger with solvent controls
+
+A hit means growth below 80% of control on a second test. It flags an issue for review. Retrospective check on 34 compounds. Each list selects ten distinct compounds at a specific level. A growth result cannot establish patient benefit. [Source](research/treatment/growth_transfer/COMPARABLE_PLAN.md) · [Registered lists](research/rounds/2026-12-19-recheck-gdsc2/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Exclude shared scans · Distribution | 8 / 10 | 0 |
+| Exclude shared scans · Uniform | 8 / 10 | 0 |
+| More lab data · CellGemma measured | 8 / 10 | 0 |
+| More lab data · Distribution | 8 / 10 | 0 |
+| More lab data · Uniform | 8 / 10 | 0 |
+| Original training · Uniform | 8 / 10 | 0 |
+| Original training · v17 ParticleGAN repeat | 8 / 10 | 0 |
+| Separate lab coding · Uniform | 8 / 10 | 0 |
+| Exclude shared scans · CellGemma generated | 7 / 10 | 0 |
+| Exclude shared scans · CellGemma measured | 7 / 10 | 0 |
+| Exclude shared scans · Curve | 7 / 10 | 0 |
+| Exclude shared scans · original ParticleGAN 1200 251 | 7 / 10 | 0 |
+| More lab data · CellGemma generated | 7 / 10 | 0 |
+| More lab data · Curve | 7 / 10 | 0 |
+| More lab data · original ParticleGAN 1200 22 | 7 / 10 | 0 |
+| More lab data · original ParticleGAN 1200 251 | 7 / 10 | 0 |
+| Original training · CellGemma generated | 7 / 10 | 0 |
+| Original training · CellGemma measured | 7 / 10 | 0 |
+| Original training · Curve | 7 / 10 | 0 |
+| Original training · Distribution | 7 / 10 | 0 |
+| Original training · original ParticleGAN 1200 22 | 7 / 10 | 0 |
+| Original training · original ParticleGAN 1200 251 | 7 / 10 | 0 |
+| Original training · v17 Reordered diagnostic | 7 / 10 | 0 |
+| Separate lab coding · CellGemma generated | 7 / 10 | 0 |
+| Separate lab coding · CellGemma measured | 7 / 10 | 0 |
+| Separate lab coding · Curve | 7 / 10 | 0 |
+| Separate lab coding · Distribution | 7 / 10 | 0 |
+| Separate lab coding · original ParticleGAN 1200 22 | 7 / 10 | 0 |
+| Separate lab coding · original ParticleGAN 1200 251 | 7 / 10 | 0 |
+| Exclude shared scans · original ParticleGAN 1200 22 | 6 / 10 | 0 |
+| More lab data · Stack without generated | 6 / 10 | 0 |
+| More lab data · fitted ParticleGAN 1200 251 | 6 / 10 | 0 |
+| Original training · Stack | 6 / 10 | 0 |
+| Original training · fitted ParticleGAN 1200 22 | 6 / 10 | 0 |
+| Original training · fitted ParticleGAN 1200 251 | 6 / 10 | 0 |
+| Separate lab coding · Stack | 6 / 10 | 0 |
+| Separate lab coding · fitted ParticleGAN 1200 22 | 6 / 10 | 0 |
+| Exclude shared scans · fitted ParticleGAN 1200 22 | 5 / 10 | 0 |
+| Exclude shared scans · fitted ParticleGAN 1200 251 | 5 / 10 | 0 |
+| More lab data · Best component | 5 / 10 | 0 |
+| More lab data · Stack | 5 / 10 | 0 |
+| More lab data · Trees | 5 / 10 | 0 |
+| More lab data · fitted ParticleGAN 1200 22 | 5 / 10 | 0 |
+| Original training · Stack without generated | 5 / 10 | 0 |
+| Separate lab coding · Stack without generated | 5 / 10 | 0 |
+| Separate lab coding · fitted ParticleGAN 1200 251 | 5 / 10 | 0 |
+| Exclude shared scans · Highest level | 4 / 10 | 0 |
+| Exclude shared scans · Stack | 4 / 10 | 0 |
+| Exclude shared scans · Stack without generated | 4 / 10 | 0 |
+| More lab data · Highest level | 4 / 10 | 0 |
+| Original training · Highest level | 4 / 10 | 0 |
+| Separate lab coding · Highest level | 4 / 10 | 0 |
+| Exclude shared scans · Best component | 3 / 10 | 0 |
+| Exclude shared scans · Lowest PRISM median | 3 / 10 | 0 |
+| Exclude shared scans · Median | 3 / 10 | 0 |
+| Exclude shared scans · Trees | 3 / 10 | 0 |
+| More lab data · Lowest PRISM median | 3 / 10 | 0 |
+| More lab data · Median | 3 / 10 | 0 |
+| Original training · Best component | 3 / 10 | 0 |
+| Original training · Lowest PRISM median | 3 / 10 | 0 |
+| Original training · Median | 3 / 10 | 0 |
+| Original training · Trees | 3 / 10 | 0 |
+| Separate lab coding · Best component | 3 / 10 | 0 |
+| Separate lab coding · Lowest PRISM median | 3 / 10 | 0 |
+| Separate lab coding · Median | 3 / 10 | 0 |
+| Separate lab coding · Trees | 3 / 10 | 0 |
+
+### Can we spot a growth warning in another test? Sanger with solvent controls · held cell group A
+
+A hit means growth below 80% of control on a second test. It flags an issue for review. Retrospective check on 34 compounds. Each list selects ten distinct compounds at a specific level. A growth result cannot establish patient benefit. [Source](research/treatment/growth_transfer/CELL_SPLIT_PLAN.md) · [Registered lists](research/rounds/2026-12-19-recheck-gdsc2-cells-a/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Held cell group A · Uniform | 8 / 10 | 0 |
+| Original training · Uniform | 8 / 10 | 0 |
+| Original training · v17 ParticleGAN repeat | 8 / 10 | 0 |
+| Separate lab coding · Uniform | 8 / 10 | 0 |
+| Held cell group A · CellGemma generated | 7 / 10 | 0 |
+| Held cell group A · CellGemma measured | 7 / 10 | 0 |
+| Held cell group A · Curve | 7 / 10 | 0 |
+| Held cell group A · Distribution | 7 / 10 | 0 |
+| Held cell group A · original ParticleGAN 1200 22 | 7 / 10 | 0 |
+| Original training · CellGemma generated | 7 / 10 | 0 |
+| Original training · CellGemma measured | 7 / 10 | 0 |
+| Original training · Curve | 7 / 10 | 0 |
+| Original training · Distribution | 7 / 10 | 0 |
+| Original training · original ParticleGAN 1200 22 | 7 / 10 | 0 |
+| Original training · original ParticleGAN 1200 251 | 7 / 10 | 0 |
+| Original training · v17 Reordered diagnostic | 7 / 10 | 0 |
+| Separate lab coding · CellGemma generated | 7 / 10 | 0 |
+| Separate lab coding · CellGemma measured | 7 / 10 | 0 |
+| Separate lab coding · Curve | 7 / 10 | 0 |
+| Separate lab coding · Distribution | 7 / 10 | 0 |
+| Separate lab coding · original ParticleGAN 1200 22 | 7 / 10 | 0 |
+| Separate lab coding · original ParticleGAN 1200 251 | 7 / 10 | 0 |
+| Held cell group A · Best component | 6 / 10 | 0 |
+| Held cell group A · Stack | 6 / 10 | 0 |
+| Held cell group A · Stack without generated | 6 / 10 | 0 |
+| Held cell group A · Trees | 6 / 10 | 0 |
+| Held cell group A · fitted ParticleGAN 1200 22 | 6 / 10 | 0 |
+| Held cell group A · fitted ParticleGAN 1200 251 | 6 / 10 | 0 |
+| Held cell group A · original ParticleGAN 1200 251 | 6 / 10 | 0 |
+| Original training · Stack | 6 / 10 | 0 |
+| Original training · Stack without generated | 6 / 10 | 0 |
+| Original training · fitted ParticleGAN 1200 22 | 6 / 10 | 0 |
+| Original training · fitted ParticleGAN 1200 251 | 6 / 10 | 0 |
+| Separate lab coding · Stack | 6 / 10 | 0 |
+| Separate lab coding · Stack without generated | 6 / 10 | 0 |
+| Separate lab coding · fitted ParticleGAN 1200 22 | 6 / 10 | 0 |
+| Separate lab coding · fitted ParticleGAN 1200 251 | 6 / 10 | 0 |
+| Held cell group A · Highest level | 4 / 10 | 0 |
+| Original training · Highest level | 4 / 10 | 0 |
+| Separate lab coding · Highest level | 4 / 10 | 0 |
+| Held cell group A · Lowest PRISM median | 3 / 10 | 0 |
+| Held cell group A · Median | 3 / 10 | 0 |
+| Original training · Best component | 3 / 10 | 0 |
+| Original training · Lowest PRISM median | 3 / 10 | 0 |
+| Original training · Median | 3 / 10 | 0 |
+| Original training · Trees | 3 / 10 | 0 |
+| Separate lab coding · Best component | 3 / 10 | 0 |
+| Separate lab coding · Lowest PRISM median | 3 / 10 | 0 |
+| Separate lab coding · Median | 3 / 10 | 0 |
+| Separate lab coding · Trees | 3 / 10 | 0 |
+
+### Can we spot a growth warning in another test? Sanger with solvent controls · held cell group B
+
+A hit means growth below 80% of control on a second test. It flags an issue for review. Retrospective check on 34 compounds. Each list selects ten distinct compounds at a specific level. A growth result cannot establish patient benefit. [Source](research/treatment/growth_transfer/CELL_SPLIT_PLAN.md) · [Registered lists](research/rounds/2026-12-19-recheck-gdsc2-cells-b/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Held cell group B · CellGemma measured | 8 / 10 | 0 |
+| Held cell group B · Uniform | 8 / 10 | 0 |
+| Held cell group B · original ParticleGAN 1200 22 | 8 / 10 | 0 |
+| Original training · Uniform | 8 / 10 | 0 |
+| Original training · v17 ParticleGAN repeat | 8 / 10 | 0 |
+| Separate lab coding · Uniform | 8 / 10 | 0 |
+| Held cell group B · CellGemma generated | 7 / 10 | 0 |
+| Held cell group B · Curve | 7 / 10 | 0 |
+| Held cell group B · Distribution | 7 / 10 | 0 |
+| Held cell group B · original ParticleGAN 1200 251 | 7 / 10 | 0 |
+| Original training · CellGemma generated | 7 / 10 | 0 |
+| Original training · CellGemma measured | 7 / 10 | 0 |
+| Original training · Curve | 7 / 10 | 0 |
+| Original training · Distribution | 7 / 10 | 0 |
+| Original training · original ParticleGAN 1200 22 | 7 / 10 | 0 |
+| Original training · original ParticleGAN 1200 251 | 7 / 10 | 0 |
+| Original training · v17 Reordered diagnostic | 7 / 10 | 0 |
+| Separate lab coding · CellGemma generated | 7 / 10 | 0 |
+| Separate lab coding · CellGemma measured | 7 / 10 | 0 |
+| Separate lab coding · Curve | 7 / 10 | 0 |
+| Separate lab coding · Distribution | 7 / 10 | 0 |
+| Separate lab coding · original ParticleGAN 1200 22 | 7 / 10 | 0 |
+| Separate lab coding · original ParticleGAN 1200 251 | 7 / 10 | 0 |
+| Held cell group B · Best component | 6 / 10 | 0 |
+| Held cell group B · Stack | 6 / 10 | 0 |
+| Held cell group B · Stack without generated | 6 / 10 | 0 |
+| Held cell group B · Trees | 6 / 10 | 0 |
+| Held cell group B · fitted ParticleGAN 1200 22 | 6 / 10 | 0 |
+| Held cell group B · fitted ParticleGAN 1200 251 | 6 / 10 | 0 |
+| Original training · Stack | 6 / 10 | 0 |
+| Original training · Stack without generated | 6 / 10 | 0 |
+| Original training · fitted ParticleGAN 1200 22 | 6 / 10 | 0 |
+| Original training · fitted ParticleGAN 1200 251 | 6 / 10 | 0 |
+| Separate lab coding · Stack | 6 / 10 | 0 |
+| Separate lab coding · Stack without generated | 6 / 10 | 0 |
+| Separate lab coding · fitted ParticleGAN 1200 22 | 6 / 10 | 0 |
+| Separate lab coding · fitted ParticleGAN 1200 251 | 6 / 10 | 0 |
+| Held cell group B · Highest level | 4 / 10 | 0 |
+| Original training · Highest level | 4 / 10 | 0 |
+| Separate lab coding · Highest level | 4 / 10 | 0 |
+| Held cell group B · Lowest PRISM median | 3 / 10 | 0 |
+| Held cell group B · Median | 3 / 10 | 0 |
+| Original training · Best component | 3 / 10 | 0 |
+| Original training · Lowest PRISM median | 3 / 10 | 0 |
+| Original training · Median | 3 / 10 | 0 |
+| Original training · Trees | 3 / 10 | 0 |
+| Separate lab coding · Best component | 3 / 10 | 0 |
+| Separate lab coding · Lowest PRISM median | 3 / 10 | 0 |
+| Separate lab coding · Median | 3 / 10 | 0 |
+| Separate lab coding · Trees | 3 / 10 | 0 |
+
+### Can we spot a growth warning in another test? NCI and CTRP
+
+A hit means growth below 80% of control on a second test. It flags an issue for review. Retrospective check on 104 compounds. Each list selects ten distinct compounds at a specific level. A growth result cannot establish patient benefit. [Source](research/treatment/growth_transfer/COMPARABLE_PLAN.md) · [Registered lists](research/rounds/2026-12-19-recheck-other-labs/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Exclude shared scans · CellGemma generated | 10 / 10 | 0 |
+| Exclude shared scans · CellGemma measured | 10 / 10 | 0 |
+| Exclude shared scans · Stack | 10 / 10 | 0 |
+| Exclude shared scans · Uniform | 10 / 10 | 0 |
+| Exclude shared scans · fitted ParticleGAN 1200 251 | 10 / 10 | 0 |
+| Exclude shared scans · original ParticleGAN 1200 22 | 10 / 10 | 0 |
+| Exclude shared scans · original ParticleGAN 1200 251 | 10 / 10 | 0 |
+| More lab data · Curve | 10 / 10 | 0 |
+| More lab data · Uniform | 10 / 10 | 0 |
+| More lab data · original ParticleGAN 1200 22 | 10 / 10 | 0 |
+| More lab data · original ParticleGAN 1200 251 | 10 / 10 | 0 |
+| Original training · CellGemma generated | 10 / 10 | 0 |
+| Original training · CellGemma measured | 10 / 10 | 0 |
+| Original training · Stack without generated | 10 / 10 | 0 |
+| Original training · Uniform | 10 / 10 | 0 |
+| Original training · fitted ParticleGAN 1200 251 | 10 / 10 | 0 |
+| Original training · original ParticleGAN 1200 22 | 10 / 10 | 0 |
+| Original training · original ParticleGAN 1200 251 | 10 / 10 | 0 |
+| Original training · v17 ParticleGAN repeat | 10 / 10 | 0 |
+| Original training · v17 Reordered diagnostic | 10 / 10 | 0 |
+| Separate lab coding · CellGemma generated | 10 / 10 | 0 |
+| Separate lab coding · Stack | 10 / 10 | 0 |
+| Separate lab coding · Stack without generated | 10 / 10 | 0 |
+| Separate lab coding · Uniform | 10 / 10 | 0 |
+| Separate lab coding · fitted ParticleGAN 1200 22 | 10 / 10 | 0 |
+| Separate lab coding · fitted ParticleGAN 1200 251 | 10 / 10 | 0 |
+| Separate lab coding · original ParticleGAN 1200 22 | 10 / 10 | 0 |
+| Separate lab coding · original ParticleGAN 1200 251 | 10 / 10 | 0 |
+| Exclude shared scans · Curve | 9 / 10 | 0 |
+| Exclude shared scans · Distribution | 9 / 10 | 0 |
+| Exclude shared scans · Stack without generated | 9 / 10 | 0 |
+| Exclude shared scans · fitted ParticleGAN 1200 22 | 9 / 10 | 0 |
+| More lab data · CellGemma generated | 9 / 10 | 0 |
+| More lab data · CellGemma measured | 9 / 10 | 0 |
+| More lab data · Distribution | 9 / 10 | 0 |
+| More lab data · Stack | 9 / 10 | 0 |
+| More lab data · Stack without generated | 9 / 10 | 0 |
+| More lab data · fitted ParticleGAN 1200 22 | 9 / 10 | 0 |
+| Original training · Best component | 9 / 10 | 0 |
+| Original training · Curve | 9 / 10 | 0 |
+| Original training · Distribution | 9 / 10 | 0 |
+| Original training · Stack | 9 / 10 | 0 |
+| Original training · Trees | 9 / 10 | 0 |
+| Original training · fitted ParticleGAN 1200 22 | 9 / 10 | 0 |
+| Separate lab coding · Best component | 9 / 10 | 0 |
+| Separate lab coding · CellGemma measured | 9 / 10 | 0 |
+| Separate lab coding · Curve | 9 / 10 | 0 |
+| Separate lab coding · Distribution | 9 / 10 | 0 |
+| Separate lab coding · Trees | 9 / 10 | 0 |
+| More lab data · Best component | 8 / 10 | 0 |
+| More lab data · Trees | 8 / 10 | 0 |
+| More lab data · fitted ParticleGAN 1200 251 | 8 / 10 | 0 |
+| Exclude shared scans · Best component | 7 / 10 | 0 |
+| Exclude shared scans · Trees | 7 / 10 | 0 |
+| Exclude shared scans · Highest level | 4 / 10 | 0 |
+| Exclude shared scans · Lowest PRISM median | 4 / 10 | 0 |
+| Exclude shared scans · Median | 4 / 10 | 0 |
+| More lab data · Highest level | 4 / 10 | 0 |
+| More lab data · Lowest PRISM median | 4 / 10 | 0 |
+| More lab data · Median | 4 / 10 | 0 |
+| Original training · Highest level | 4 / 10 | 0 |
+| Original training · Lowest PRISM median | 4 / 10 | 0 |
+| Original training · Median | 4 / 10 | 0 |
+| Separate lab coding · Highest level | 4 / 10 | 0 |
+| Separate lab coding · Lowest PRISM median | 4 / 10 | 0 |
+| Separate lab coding · Median | 4 / 10 | 0 |
+
+### Corrected lab indicators · Sanger with untreated controls
+
+A hit means growth below 80% of control on a second test. It flags an issue for review. Retrospective check on 43 compounds. Each list selects ten distinct compounds at a specific level. A growth result cannot establish patient benefit. Replayed after seeing the earlier results. Same medicines and outcomes. [Source](research/treatment/growth_transfer/SOURCE_FIX.md) · [Registered lists](research/rounds/2026-12-19-source-gdsc1/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| More lab data · Curve | 9 / 10 | 0 |
+| More lab data · Stack | 9 / 10 | 0 |
+| More lab data · Stack without generated | 9 / 10 | 0 |
+| More lab data · fitted ParticleGAN 1200 22 | 9 / 10 | 0 |
+| More lab data · fitted ParticleGAN 1200 251 | 9 / 10 | 0 |
+| More lab data · original ParticleGAN 1200 22 | 9 / 10 | 0 |
+| More lab data · original ParticleGAN 1200 251 | 9 / 10 | 0 |
+| Original training · Best component | 9 / 10 | 0 |
+| Original training · CellGemma measured | 9 / 10 | 0 |
+| Original training · Curve | 9 / 10 | 0 |
+| Original training · Stack | 9 / 10 | 0 |
+| Original training · Stack without generated | 9 / 10 | 0 |
+| Original training · Trees | 9 / 10 | 0 |
+| Original training · fitted ParticleGAN 1200 22 | 9 / 10 | 0 |
+| Original training · fitted ParticleGAN 1200 251 | 9 / 10 | 0 |
+| Original training · original ParticleGAN 1200 22 | 9 / 10 | 0 |
+| Original training · original ParticleGAN 1200 251 | 9 / 10 | 0 |
+| Original training · v17 ParticleGAN repeat | 9 / 10 | 0 |
+| Original training · v17 Reordered diagnostic | 9 / 10 | 0 |
+| Separate lab coding · Best component | 9 / 10 | 0 |
+| Separate lab coding · CellGemma measured | 9 / 10 | 0 |
+| Separate lab coding · Curve | 9 / 10 | 0 |
+| Separate lab coding · Stack | 9 / 10 | 0 |
+| Separate lab coding · Stack without generated | 9 / 10 | 0 |
+| Separate lab coding · Trees | 9 / 10 | 0 |
+| Separate lab coding · fitted ParticleGAN 1200 22 | 9 / 10 | 0 |
+| Separate lab coding · fitted ParticleGAN 1200 251 | 9 / 10 | 0 |
+| Separate lab coding · original ParticleGAN 1200 22 | 9 / 10 | 0 |
+| Separate lab coding · original ParticleGAN 1200 251 | 9 / 10 | 0 |
+| Exclude shared scans · Best component | 8 / 10 | 0 |
+| Exclude shared scans · CellGemma generated | 8 / 10 | 0 |
+| Exclude shared scans · CellGemma measured | 8 / 10 | 0 |
+| Exclude shared scans · Trees | 8 / 10 | 0 |
+| Exclude shared scans · original ParticleGAN 1200 251 | 8 / 10 | 0 |
+| More lab data · Best component | 8 / 10 | 0 |
+| More lab data · CellGemma measured | 8 / 10 | 0 |
+| More lab data · Distribution | 8 / 10 | 0 |
+| More lab data · Trees | 8 / 10 | 0 |
+| More lab data · Uniform | 8 / 10 | 0 |
+| Original training · CellGemma generated | 8 / 10 | 0 |
+| Separate lab coding · CellGemma generated | 8 / 10 | 0 |
+| More lab data · CellGemma generated | 7 / 10 | 0 |
+| Original training · Distribution | 7 / 10 | 0 |
+| Original training · Uniform | 7 / 10 | 0 |
+| Separate lab coding · Distribution | 7 / 10 | 0 |
+| Separate lab coding · Uniform | 7 / 10 | 0 |
+| Exclude shared scans · Highest level | 4 / 10 | 0 |
+| Exclude shared scans · Stack | 4 / 10 | 0 |
+| Exclude shared scans · Stack without generated | 4 / 10 | 0 |
+| Exclude shared scans · fitted ParticleGAN 1200 22 | 4 / 10 | 0 |
+| Exclude shared scans · fitted ParticleGAN 1200 251 | 4 / 10 | 0 |
+| More lab data · Highest level | 4 / 10 | 0 |
+| Original training · Highest level | 4 / 10 | 0 |
+| Separate lab coding · Highest level | 4 / 10 | 0 |
+| Exclude shared scans · Curve | 3 / 10 | 0 |
+| Exclude shared scans · original ParticleGAN 1200 22 | 3 / 10 | 0 |
+| Exclude shared scans · Distribution | 2 / 10 | 0 |
+| Exclude shared scans · Lowest PRISM median | 2 / 10 | 0 |
+| Exclude shared scans · Median | 2 / 10 | 0 |
+| Exclude shared scans · Uniform | 2 / 10 | 0 |
+| More lab data · Lowest PRISM median | 2 / 10 | 0 |
+| More lab data · Median | 2 / 10 | 0 |
+| Original training · Lowest PRISM median | 2 / 10 | 0 |
+| Original training · Median | 2 / 10 | 0 |
+| Separate lab coding · Lowest PRISM median | 2 / 10 | 0 |
+| Separate lab coding · Median | 2 / 10 | 0 |
+
+### Corrected lab indicators · Sanger with untreated controls · held cell group A
+
+A hit means growth below 80% of control on a second test. It flags an issue for review. Retrospective check on 43 compounds. Each list selects ten distinct compounds at a specific level. A growth result cannot establish patient benefit. Replayed after seeing the earlier results. Same medicines and outcomes. [Source](research/treatment/growth_transfer/SOURCE_FIX.md) · [Registered lists](research/rounds/2026-12-19-source-gdsc1-cells-a/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Held cell group A · Curve | 9 / 10 | 0 |
+| Held cell group A · original ParticleGAN 1200 22 | 9 / 10 | 0 |
+| Original training · Curve | 9 / 10 | 0 |
+| Original training · original ParticleGAN 1200 22 | 9 / 10 | 0 |
+| Original training · original ParticleGAN 1200 251 | 9 / 10 | 0 |
+| Original training · v17 ParticleGAN repeat | 9 / 10 | 0 |
+| Original training · v17 Reordered diagnostic | 9 / 10 | 0 |
+| Separate lab coding · Curve | 9 / 10 | 0 |
+| Separate lab coding · fitted ParticleGAN 1200 22 | 9 / 10 | 0 |
+| Separate lab coding · original ParticleGAN 1200 22 | 9 / 10 | 0 |
+| Separate lab coding · original ParticleGAN 1200 251 | 9 / 10 | 0 |
+| Held cell group A · Best component | 8 / 10 | 0 |
+| Held cell group A · Stack | 8 / 10 | 0 |
+| Held cell group A · Stack without generated | 8 / 10 | 0 |
+| Held cell group A · Trees | 8 / 10 | 0 |
+| Held cell group A · Uniform | 8 / 10 | 0 |
+| Held cell group A · fitted ParticleGAN 1200 251 | 8 / 10 | 0 |
+| Held cell group A · original ParticleGAN 1200 251 | 8 / 10 | 0 |
+| Original training · Best component | 8 / 10 | 0 |
+| Original training · CellGemma measured | 8 / 10 | 0 |
+| Original training · Stack | 8 / 10 | 0 |
+| Original training · Stack without generated | 8 / 10 | 0 |
+| Original training · Trees | 8 / 10 | 0 |
+| Original training · fitted ParticleGAN 1200 22 | 8 / 10 | 0 |
+| Original training · fitted ParticleGAN 1200 251 | 8 / 10 | 0 |
+| Separate lab coding · Best component | 8 / 10 | 0 |
+| Separate lab coding · CellGemma measured | 8 / 10 | 0 |
+| Separate lab coding · Stack | 8 / 10 | 0 |
+| Separate lab coding · Stack without generated | 8 / 10 | 0 |
+| Separate lab coding · Trees | 8 / 10 | 0 |
+| Separate lab coding · fitted ParticleGAN 1200 251 | 8 / 10 | 0 |
+| Held cell group A · CellGemma measured | 7 / 10 | 0 |
+| Held cell group A · Distribution | 7 / 10 | 0 |
+| Held cell group A · fitted ParticleGAN 1200 22 | 7 / 10 | 0 |
+| Original training · CellGemma generated | 7 / 10 | 0 |
+| Original training · Distribution | 7 / 10 | 0 |
+| Original training · Uniform | 7 / 10 | 0 |
+| Separate lab coding · CellGemma generated | 7 / 10 | 0 |
+| Separate lab coding · Distribution | 7 / 10 | 0 |
+| Separate lab coding · Uniform | 7 / 10 | 0 |
+| Held cell group A · CellGemma generated | 6 / 10 | 0 |
+| Held cell group A · Highest level | 3 / 10 | 0 |
+| Original training · Highest level | 3 / 10 | 0 |
+| Separate lab coding · Highest level | 3 / 10 | 0 |
+| Held cell group A · Lowest PRISM median | 2 / 10 | 0 |
+| Held cell group A · Median | 2 / 10 | 0 |
+| Original training · Lowest PRISM median | 2 / 10 | 0 |
+| Original training · Median | 2 / 10 | 0 |
+| Separate lab coding · Lowest PRISM median | 2 / 10 | 0 |
+| Separate lab coding · Median | 2 / 10 | 0 |
+
+### Corrected lab indicators · Sanger with untreated controls · held cell group B
+
+A hit means growth below 80% of control on a second test. It flags an issue for review. Retrospective check on 43 compounds. Each list selects ten distinct compounds at a specific level. A growth result cannot establish patient benefit. Replayed after seeing the earlier results. Same medicines and outcomes. [Source](research/treatment/growth_transfer/SOURCE_FIX.md) · [Registered lists](research/rounds/2026-12-19-source-gdsc1-cells-b/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Held cell group B · Curve | 9 / 10 | 0 |
+| Held cell group B · Stack | 9 / 10 | 0 |
+| Held cell group B · Stack without generated | 9 / 10 | 0 |
+| Held cell group B · fitted ParticleGAN 1200 251 | 9 / 10 | 0 |
+| Held cell group B · original ParticleGAN 1200 22 | 9 / 10 | 0 |
+| Original training · CellGemma measured | 9 / 10 | 0 |
+| Original training · Curve | 9 / 10 | 0 |
+| Original training · Stack | 9 / 10 | 0 |
+| Original training · Stack without generated | 9 / 10 | 0 |
+| Original training · fitted ParticleGAN 1200 22 | 9 / 10 | 0 |
+| Original training · fitted ParticleGAN 1200 251 | 9 / 10 | 0 |
+| Original training · original ParticleGAN 1200 22 | 9 / 10 | 0 |
+| Original training · original ParticleGAN 1200 251 | 9 / 10 | 0 |
+| Original training · v17 ParticleGAN repeat | 9 / 10 | 0 |
+| Original training · v17 Reordered diagnostic | 9 / 10 | 0 |
+| Separate lab coding · CellGemma measured | 9 / 10 | 0 |
+| Separate lab coding · Curve | 9 / 10 | 0 |
+| Separate lab coding · Stack | 9 / 10 | 0 |
+| Separate lab coding · Stack without generated | 9 / 10 | 0 |
+| Separate lab coding · fitted ParticleGAN 1200 22 | 9 / 10 | 0 |
+| Separate lab coding · fitted ParticleGAN 1200 251 | 9 / 10 | 0 |
+| Separate lab coding · original ParticleGAN 1200 22 | 9 / 10 | 0 |
+| Separate lab coding · original ParticleGAN 1200 251 | 9 / 10 | 0 |
+| Held cell group B · Best component | 8 / 10 | 0 |
+| Held cell group B · CellGemma measured | 8 / 10 | 0 |
+| Held cell group B · Distribution | 8 / 10 | 0 |
+| Held cell group B · Trees | 8 / 10 | 0 |
+| Held cell group B · Uniform | 8 / 10 | 0 |
+| Held cell group B · fitted ParticleGAN 1200 22 | 8 / 10 | 0 |
+| Held cell group B · original ParticleGAN 1200 251 | 8 / 10 | 0 |
+| Original training · Best component | 8 / 10 | 0 |
+| Original training · CellGemma generated | 8 / 10 | 0 |
+| Original training · Trees | 8 / 10 | 0 |
+| Separate lab coding · Best component | 8 / 10 | 0 |
+| Separate lab coding · CellGemma generated | 8 / 10 | 0 |
+| Separate lab coding · Trees | 8 / 10 | 0 |
+| Held cell group B · CellGemma generated | 7 / 10 | 0 |
+| Original training · Distribution | 7 / 10 | 0 |
+| Original training · Uniform | 7 / 10 | 0 |
+| Separate lab coding · Distribution | 7 / 10 | 0 |
+| Separate lab coding · Uniform | 7 / 10 | 0 |
+| Held cell group B · Highest level | 3 / 10 | 0 |
+| Original training · Highest level | 3 / 10 | 0 |
+| Separate lab coding · Highest level | 3 / 10 | 0 |
+| Held cell group B · Lowest PRISM median | 2 / 10 | 0 |
+| Held cell group B · Median | 2 / 10 | 0 |
+| Original training · Lowest PRISM median | 2 / 10 | 0 |
+| Original training · Median | 2 / 10 | 0 |
+| Separate lab coding · Lowest PRISM median | 2 / 10 | 0 |
+| Separate lab coding · Median | 2 / 10 | 0 |
+
+### Corrected lab indicators · Sanger with solvent controls
+
+A hit means growth below 80% of control on a second test. It flags an issue for review. Retrospective check on 34 compounds. Each list selects ten distinct compounds at a specific level. A growth result cannot establish patient benefit. Replayed after seeing the earlier results. Same medicines and outcomes. [Source](research/treatment/growth_transfer/SOURCE_FIX.md) · [Registered lists](research/rounds/2026-12-19-source-gdsc2/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Exclude shared scans · original ParticleGAN 1200 22 | 9 / 10 | 0 |
+| Exclude shared scans · Distribution | 8 / 10 | 0 |
+| Exclude shared scans · Uniform | 8 / 10 | 0 |
+| More lab data · CellGemma measured | 8 / 10 | 0 |
+| More lab data · Distribution | 8 / 10 | 0 |
+| More lab data · Uniform | 8 / 10 | 0 |
+| More lab data · original ParticleGAN 1200 22 | 8 / 10 | 0 |
+| Original training · Uniform | 8 / 10 | 0 |
+| Original training · v17 ParticleGAN repeat | 8 / 10 | 0 |
+| Separate lab coding · Uniform | 8 / 10 | 0 |
+| Exclude shared scans · CellGemma generated | 7 / 10 | 0 |
+| Exclude shared scans · CellGemma measured | 7 / 10 | 0 |
+| Exclude shared scans · Curve | 7 / 10 | 0 |
+| Exclude shared scans · original ParticleGAN 1200 251 | 7 / 10 | 0 |
+| More lab data · CellGemma generated | 7 / 10 | 0 |
+| More lab data · Curve | 7 / 10 | 0 |
+| Original training · CellGemma generated | 7 / 10 | 0 |
+| Original training · CellGemma measured | 7 / 10 | 0 |
+| Original training · Curve | 7 / 10 | 0 |
+| Original training · Distribution | 7 / 10 | 0 |
+| Original training · original ParticleGAN 1200 22 | 7 / 10 | 0 |
+| Original training · original ParticleGAN 1200 251 | 7 / 10 | 0 |
+| Original training · v17 Reordered diagnostic | 7 / 10 | 0 |
+| Separate lab coding · CellGemma generated | 7 / 10 | 0 |
+| Separate lab coding · CellGemma measured | 7 / 10 | 0 |
+| Separate lab coding · Curve | 7 / 10 | 0 |
+| Separate lab coding · Distribution | 7 / 10 | 0 |
+| Separate lab coding · original ParticleGAN 1200 22 | 7 / 10 | 0 |
+| Separate lab coding · original ParticleGAN 1200 251 | 7 / 10 | 0 |
+| More lab data · Stack without generated | 6 / 10 | 0 |
+| More lab data · fitted ParticleGAN 1200 22 | 6 / 10 | 0 |
+| More lab data · fitted ParticleGAN 1200 251 | 6 / 10 | 0 |
+| More lab data · original ParticleGAN 1200 251 | 6 / 10 | 0 |
+| Original training · Stack | 6 / 10 | 0 |
+| Original training · fitted ParticleGAN 1200 22 | 6 / 10 | 0 |
+| Original training · fitted ParticleGAN 1200 251 | 6 / 10 | 0 |
+| Separate lab coding · Stack | 6 / 10 | 0 |
+| Separate lab coding · fitted ParticleGAN 1200 22 | 6 / 10 | 0 |
+| Exclude shared scans · fitted ParticleGAN 1200 22 | 5 / 10 | 0 |
+| More lab data · Best component | 5 / 10 | 0 |
+| More lab data · Stack | 5 / 10 | 0 |
+| More lab data · Trees | 5 / 10 | 0 |
+| Original training · Stack without generated | 5 / 10 | 0 |
+| Separate lab coding · Stack without generated | 5 / 10 | 0 |
+| Separate lab coding · fitted ParticleGAN 1200 251 | 5 / 10 | 0 |
+| Exclude shared scans · Highest level | 4 / 10 | 0 |
+| Exclude shared scans · Stack | 4 / 10 | 0 |
+| Exclude shared scans · Stack without generated | 4 / 10 | 0 |
+| More lab data · Highest level | 4 / 10 | 0 |
+| Original training · Highest level | 4 / 10 | 0 |
+| Separate lab coding · Highest level | 4 / 10 | 0 |
+| Exclude shared scans · Best component | 3 / 10 | 0 |
+| Exclude shared scans · Lowest PRISM median | 3 / 10 | 0 |
+| Exclude shared scans · Median | 3 / 10 | 0 |
+| Exclude shared scans · Trees | 3 / 10 | 0 |
+| Exclude shared scans · fitted ParticleGAN 1200 251 | 3 / 10 | 0 |
+| More lab data · Lowest PRISM median | 3 / 10 | 0 |
+| More lab data · Median | 3 / 10 | 0 |
+| Original training · Best component | 3 / 10 | 0 |
+| Original training · Lowest PRISM median | 3 / 10 | 0 |
+| Original training · Median | 3 / 10 | 0 |
+| Original training · Trees | 3 / 10 | 0 |
+| Separate lab coding · Best component | 3 / 10 | 0 |
+| Separate lab coding · Lowest PRISM median | 3 / 10 | 0 |
+| Separate lab coding · Median | 3 / 10 | 0 |
+| Separate lab coding · Trees | 3 / 10 | 0 |
+
+### Corrected lab indicators · Sanger with solvent controls · held cell group A
+
+A hit means growth below 80% of control on a second test. It flags an issue for review. Retrospective check on 34 compounds. Each list selects ten distinct compounds at a specific level. A growth result cannot establish patient benefit. Replayed after seeing the earlier results. Same medicines and outcomes. [Source](research/treatment/growth_transfer/SOURCE_FIX.md) · [Registered lists](research/rounds/2026-12-19-source-gdsc2-cells-a/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Held cell group A · Uniform | 8 / 10 | 0 |
+| Original training · Uniform | 8 / 10 | 0 |
+| Original training · v17 ParticleGAN repeat | 8 / 10 | 0 |
+| Separate lab coding · Uniform | 8 / 10 | 0 |
+| Held cell group A · CellGemma generated | 7 / 10 | 0 |
+| Held cell group A · CellGemma measured | 7 / 10 | 0 |
+| Held cell group A · Curve | 7 / 10 | 0 |
+| Held cell group A · Distribution | 7 / 10 | 0 |
+| Held cell group A · fitted ParticleGAN 1200 22 | 7 / 10 | 0 |
+| Held cell group A · original ParticleGAN 1200 22 | 7 / 10 | 0 |
+| Original training · CellGemma generated | 7 / 10 | 0 |
+| Original training · CellGemma measured | 7 / 10 | 0 |
+| Original training · Curve | 7 / 10 | 0 |
+| Original training · Distribution | 7 / 10 | 0 |
+| Original training · original ParticleGAN 1200 22 | 7 / 10 | 0 |
+| Original training · original ParticleGAN 1200 251 | 7 / 10 | 0 |
+| Original training · v17 Reordered diagnostic | 7 / 10 | 0 |
+| Separate lab coding · CellGemma generated | 7 / 10 | 0 |
+| Separate lab coding · CellGemma measured | 7 / 10 | 0 |
+| Separate lab coding · Curve | 7 / 10 | 0 |
+| Separate lab coding · Distribution | 7 / 10 | 0 |
+| Separate lab coding · original ParticleGAN 1200 22 | 7 / 10 | 0 |
+| Separate lab coding · original ParticleGAN 1200 251 | 7 / 10 | 0 |
+| Held cell group A · Best component | 6 / 10 | 0 |
+| Held cell group A · Stack | 6 / 10 | 0 |
+| Held cell group A · Stack without generated | 6 / 10 | 0 |
+| Held cell group A · Trees | 6 / 10 | 0 |
+| Held cell group A · fitted ParticleGAN 1200 251 | 6 / 10 | 0 |
+| Held cell group A · original ParticleGAN 1200 251 | 6 / 10 | 0 |
+| Original training · Stack | 6 / 10 | 0 |
+| Original training · Stack without generated | 6 / 10 | 0 |
+| Original training · fitted ParticleGAN 1200 22 | 6 / 10 | 0 |
+| Original training · fitted ParticleGAN 1200 251 | 6 / 10 | 0 |
+| Separate lab coding · Stack | 6 / 10 | 0 |
+| Separate lab coding · Stack without generated | 6 / 10 | 0 |
+| Separate lab coding · fitted ParticleGAN 1200 22 | 6 / 10 | 0 |
+| Separate lab coding · fitted ParticleGAN 1200 251 | 6 / 10 | 0 |
+| Held cell group A · Highest level | 4 / 10 | 0 |
+| Original training · Highest level | 4 / 10 | 0 |
+| Separate lab coding · Highest level | 4 / 10 | 0 |
+| Held cell group A · Lowest PRISM median | 3 / 10 | 0 |
+| Held cell group A · Median | 3 / 10 | 0 |
+| Original training · Best component | 3 / 10 | 0 |
+| Original training · Lowest PRISM median | 3 / 10 | 0 |
+| Original training · Median | 3 / 10 | 0 |
+| Original training · Trees | 3 / 10 | 0 |
+| Separate lab coding · Best component | 3 / 10 | 0 |
+| Separate lab coding · Lowest PRISM median | 3 / 10 | 0 |
+| Separate lab coding · Median | 3 / 10 | 0 |
+| Separate lab coding · Trees | 3 / 10 | 0 |
+
+### Corrected lab indicators · Sanger with solvent controls · held cell group B
+
+A hit means growth below 80% of control on a second test. It flags an issue for review. Retrospective check on 34 compounds. Each list selects ten distinct compounds at a specific level. A growth result cannot establish patient benefit. Replayed after seeing the earlier results. Same medicines and outcomes. [Source](research/treatment/growth_transfer/SOURCE_FIX.md) · [Registered lists](research/rounds/2026-12-19-source-gdsc2-cells-b/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Held cell group B · CellGemma measured | 8 / 10 | 0 |
+| Held cell group B · Uniform | 8 / 10 | 0 |
+| Original training · Uniform | 8 / 10 | 0 |
+| Original training · v17 ParticleGAN repeat | 8 / 10 | 0 |
+| Separate lab coding · Uniform | 8 / 10 | 0 |
+| Held cell group B · CellGemma generated | 7 / 10 | 0 |
+| Held cell group B · Curve | 7 / 10 | 0 |
+| Held cell group B · Distribution | 7 / 10 | 0 |
+| Held cell group B · original ParticleGAN 1200 22 | 7 / 10 | 0 |
+| Held cell group B · original ParticleGAN 1200 251 | 7 / 10 | 0 |
+| Original training · CellGemma generated | 7 / 10 | 0 |
+| Original training · CellGemma measured | 7 / 10 | 0 |
+| Original training · Curve | 7 / 10 | 0 |
+| Original training · Distribution | 7 / 10 | 0 |
+| Original training · original ParticleGAN 1200 22 | 7 / 10 | 0 |
+| Original training · original ParticleGAN 1200 251 | 7 / 10 | 0 |
+| Original training · v17 Reordered diagnostic | 7 / 10 | 0 |
+| Separate lab coding · CellGemma generated | 7 / 10 | 0 |
+| Separate lab coding · CellGemma measured | 7 / 10 | 0 |
+| Separate lab coding · Curve | 7 / 10 | 0 |
+| Separate lab coding · Distribution | 7 / 10 | 0 |
+| Separate lab coding · original ParticleGAN 1200 22 | 7 / 10 | 0 |
+| Separate lab coding · original ParticleGAN 1200 251 | 7 / 10 | 0 |
+| Held cell group B · Best component | 6 / 10 | 0 |
+| Held cell group B · Stack | 6 / 10 | 0 |
+| Held cell group B · Stack without generated | 6 / 10 | 0 |
+| Held cell group B · Trees | 6 / 10 | 0 |
+| Held cell group B · fitted ParticleGAN 1200 22 | 6 / 10 | 0 |
+| Held cell group B · fitted ParticleGAN 1200 251 | 6 / 10 | 0 |
+| Original training · Stack | 6 / 10 | 0 |
+| Original training · Stack without generated | 6 / 10 | 0 |
+| Original training · fitted ParticleGAN 1200 22 | 6 / 10 | 0 |
+| Original training · fitted ParticleGAN 1200 251 | 6 / 10 | 0 |
+| Separate lab coding · Stack | 6 / 10 | 0 |
+| Separate lab coding · Stack without generated | 6 / 10 | 0 |
+| Separate lab coding · fitted ParticleGAN 1200 22 | 6 / 10 | 0 |
+| Separate lab coding · fitted ParticleGAN 1200 251 | 6 / 10 | 0 |
+| Held cell group B · Highest level | 4 / 10 | 0 |
+| Original training · Highest level | 4 / 10 | 0 |
+| Separate lab coding · Highest level | 4 / 10 | 0 |
+| Held cell group B · Lowest PRISM median | 3 / 10 | 0 |
+| Held cell group B · Median | 3 / 10 | 0 |
+| Original training · Best component | 3 / 10 | 0 |
+| Original training · Lowest PRISM median | 3 / 10 | 0 |
+| Original training · Median | 3 / 10 | 0 |
+| Original training · Trees | 3 / 10 | 0 |
+| Separate lab coding · Best component | 3 / 10 | 0 |
+| Separate lab coding · Lowest PRISM median | 3 / 10 | 0 |
+| Separate lab coding · Median | 3 / 10 | 0 |
+| Separate lab coding · Trees | 3 / 10 | 0 |
+
+### Corrected lab indicators · NCI and CTRP
+
+A hit means growth below 80% of control on a second test. It flags an issue for review. Retrospective check on 104 compounds. Each list selects ten distinct compounds at a specific level. A growth result cannot establish patient benefit. Replayed after seeing the earlier results. Same medicines and outcomes. [Source](research/treatment/growth_transfer/SOURCE_FIX.md) · [Registered lists](research/rounds/2026-12-19-source-other-labs/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Exclude shared scans · CellGemma generated | 10 / 10 | 0 |
+| Exclude shared scans · CellGemma measured | 10 / 10 | 0 |
+| Exclude shared scans · Stack | 10 / 10 | 0 |
+| Exclude shared scans · Uniform | 10 / 10 | 0 |
+| Exclude shared scans · original ParticleGAN 1200 22 | 10 / 10 | 0 |
+| Exclude shared scans · original ParticleGAN 1200 251 | 10 / 10 | 0 |
+| More lab data · Curve | 10 / 10 | 0 |
+| More lab data · Uniform | 10 / 10 | 0 |
+| More lab data · fitted ParticleGAN 1200 22 | 10 / 10 | 0 |
+| More lab data · original ParticleGAN 1200 22 | 10 / 10 | 0 |
+| More lab data · original ParticleGAN 1200 251 | 10 / 10 | 0 |
+| Original training · CellGemma generated | 10 / 10 | 0 |
+| Original training · CellGemma measured | 10 / 10 | 0 |
+| Original training · Stack without generated | 10 / 10 | 0 |
+| Original training · Uniform | 10 / 10 | 0 |
+| Original training · fitted ParticleGAN 1200 251 | 10 / 10 | 0 |
+| Original training · original ParticleGAN 1200 22 | 10 / 10 | 0 |
+| Original training · original ParticleGAN 1200 251 | 10 / 10 | 0 |
+| Original training · v17 ParticleGAN repeat | 10 / 10 | 0 |
+| Original training · v17 Reordered diagnostic | 10 / 10 | 0 |
+| Separate lab coding · CellGemma generated | 10 / 10 | 0 |
+| Separate lab coding · Stack | 10 / 10 | 0 |
+| Separate lab coding · Stack without generated | 10 / 10 | 0 |
+| Separate lab coding · Uniform | 10 / 10 | 0 |
+| Separate lab coding · fitted ParticleGAN 1200 22 | 10 / 10 | 0 |
+| Separate lab coding · fitted ParticleGAN 1200 251 | 10 / 10 | 0 |
+| Separate lab coding · original ParticleGAN 1200 22 | 10 / 10 | 0 |
+| Separate lab coding · original ParticleGAN 1200 251 | 10 / 10 | 0 |
+| Exclude shared scans · Curve | 9 / 10 | 0 |
+| Exclude shared scans · Distribution | 9 / 10 | 0 |
+| Exclude shared scans · Stack without generated | 9 / 10 | 0 |
+| Exclude shared scans · fitted ParticleGAN 1200 22 | 9 / 10 | 0 |
+| Exclude shared scans · fitted ParticleGAN 1200 251 | 9 / 10 | 0 |
+| More lab data · CellGemma generated | 9 / 10 | 0 |
+| More lab data · CellGemma measured | 9 / 10 | 0 |
+| More lab data · Distribution | 9 / 10 | 0 |
+| More lab data · Stack | 9 / 10 | 0 |
+| More lab data · Stack without generated | 9 / 10 | 0 |
+| More lab data · fitted ParticleGAN 1200 251 | 9 / 10 | 0 |
+| Original training · Best component | 9 / 10 | 0 |
+| Original training · Curve | 9 / 10 | 0 |
+| Original training · Distribution | 9 / 10 | 0 |
+| Original training · Stack | 9 / 10 | 0 |
+| Original training · Trees | 9 / 10 | 0 |
+| Original training · fitted ParticleGAN 1200 22 | 9 / 10 | 0 |
+| Separate lab coding · Best component | 9 / 10 | 0 |
+| Separate lab coding · CellGemma measured | 9 / 10 | 0 |
+| Separate lab coding · Curve | 9 / 10 | 0 |
+| Separate lab coding · Distribution | 9 / 10 | 0 |
+| Separate lab coding · Trees | 9 / 10 | 0 |
+| More lab data · Best component | 8 / 10 | 0 |
+| More lab data · Trees | 8 / 10 | 0 |
+| Exclude shared scans · Best component | 7 / 10 | 0 |
+| Exclude shared scans · Trees | 7 / 10 | 0 |
+| Exclude shared scans · Highest level | 4 / 10 | 0 |
+| Exclude shared scans · Lowest PRISM median | 4 / 10 | 0 |
+| Exclude shared scans · Median | 4 / 10 | 0 |
+| More lab data · Highest level | 4 / 10 | 0 |
+| More lab data · Lowest PRISM median | 4 / 10 | 0 |
+| More lab data · Median | 4 / 10 | 0 |
+| Original training · Highest level | 4 / 10 | 0 |
+| Original training · Lowest PRISM median | 4 / 10 | 0 |
+| Original training · Median | 4 / 10 | 0 |
+| Separate lab coding · Highest level | 4 / 10 | 0 |
+| Separate lab coding · Lowest PRISM median | 4 / 10 | 0 |
+| Separate lab coding · Median | 4 / 10 | 0 |
 
 <!-- end follow-ups -->
 
