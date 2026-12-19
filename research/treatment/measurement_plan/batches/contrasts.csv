@@ -1,0 +1,893 @@
+disease,panel,weight,comparisons,total,families,family_pairs,complete,view,form,seed,method,question,reference,gain,draws,lo,hi,passes
+copd,all,drugs,2503,2503,101,2088,True,full,original,22,full original ParticleGAN 22,simple,full Mean,0.026767878545745138,2000,-0.010922941557839844,0.067733569201247248,False
+copd,all,drugs,2503,2503,101,2088,True,full,original,22,full original ParticleGAN 22,simple,full Median,0.025968837395125899,2000,-0.020870726073255675,0.076391120394172243,False
+copd,all,drugs,2503,2503,101,2088,True,full,original,22,full original ParticleGAN 22,simple,full Direct ridge,0.027566919696364489,2000,-0.011498584533756549,0.070323823859822762,False
+copd,all,drugs,2503,2503,101,2088,True,full,original,22,full original ParticleGAN 22,simple,full Reference ridge,0.023971234518577855,2000,-0.017030782216477667,0.067630771697110903,False
+copd,all,drugs,2503,2503,101,2088,True,full,original,22,full original ParticleGAN 22,simple,full Full ridge,0.0083899320815022937,2000,-0.024585995628373849,0.043868725138933251,False
+copd,all,drugs,2503,2503,101,2088,True,full,original,22,full original ParticleGAN 22,simple,chance,0.041350379544546678,2000,-0.015584931542009316,0.095366648007732424,False
+copd,all,drugs,2503,2503,101,2088,True,full,original,22,full original ParticleGAN 22,controls,full original Starting examples 22,-0.0031961646024770696,2000,-0.041754488908772737,0.0307669540512749,False
+copd,all,drugs,2503,2503,101,2088,True,full,original,22,full original ParticleGAN 22,controls,full original Example mean 22,-0.01638034358769469,2000,-0.043293303949041198,0.0087009113228396964,False
+copd,all,drugs,2503,2503,101,2088,True,full,original,22,full original ParticleGAN 22,controls,full original Uniform 22,0.064722333200159854,2000,-0.0048653198653193005,0.14005998974910985,False
+copd,all,drugs,2503,2503,101,2088,True,full,original,22,full original ParticleGAN 22,controls,full original Gaussian 22,-0.011186576108669466,2000,-0.049734093775972016,0.020957448750140915,False
+copd,all,drugs,2503,2503,101,2088,True,full,original,22,full original ParticleGAN 22,controls,full original Untrained 22,0.010787055533360013,2000,-0.047227879085379378,0.06297394101618968,False
+copd,all,drugs,2503,2503,101,2088,True,full,original,22,full original ParticleGAN 22,controls,full original Pair fit,-0.021574111066719914,2000,-0.049375305333765017,0.0047755090740536875,False
+copd,all,drugs,2503,2503,101,2088,True,full,original,22,full original ParticleGAN 22,controls,full aligned Pair fit,-0.017578905313623605,2000,-0.048879947451529522,0.011566997594607494,False
+copd,all,drugs,2503,2503,101,2088,True,full,original,22,full original ParticleGAN 22,network,full original Without CellGemma 22,0.026368357970435574,2000,-0.012195241934709913,0.065092625978178262,False
+copd,all,drugs,2503,2503,101,2088,True,full,original,22,full original ParticleGAN 22,network,full CellGemma only,-0.012385137834598381,2000,-0.082104071047873137,0.051952471743188948,False
+copd,all,drugs,2503,2503,101,2088,True,full,original,251,full original ParticleGAN 251,simple,full Mean,0.03995205753096287,2000,-0.0035637732454911831,0.086370100699694849,False
+copd,all,drugs,2503,2503,101,2088,True,full,original,251,full original ParticleGAN 251,simple,full Median,0.03915301638034363,2000,-0.014247320049866844,0.094458626959865497,False
+copd,all,drugs,2503,2503,101,2088,True,full,original,251,full original ParticleGAN 251,simple,full Direct ridge,0.040751098681582221,2000,-0.001369589485500494,0.086114476742899432,False
+copd,all,drugs,2503,2503,101,2088,True,full,original,251,full original ParticleGAN 251,simple,full Reference ridge,0.037155413503795587,2000,-0.0079172086166960972,0.086006283521971955,False
+copd,all,drugs,2503,2503,101,2088,True,full,original,251,full original ParticleGAN 251,simple,full Full ridge,0.021574111066720025,2000,-0.021187697837156919,0.064035066486880579,False
+copd,all,drugs,2503,2503,101,2088,True,full,original,251,full original ParticleGAN 251,simple,chance,0.05453455852976441,2000,-0.0043895153513638166,0.10999171118497235,False
+copd,all,drugs,2503,2503,101,2088,True,full,original,251,full original ParticleGAN 251,controls,full original Starting examples 251,0.015181781861765886,2000,-0.010393506539356353,0.043049782075162635,False
+copd,all,drugs,2503,2503,101,2088,True,full,original,251,full original ParticleGAN 251,controls,full original Example mean 251,-0.00079904115061923964,2000,-0.020180764538759451,0.018261386217311874,False
+copd,all,drugs,2503,2503,101,2088,True,full,original,251,full original ParticleGAN 251,controls,full original Uniform 251,0.077107471034758346,2000,0.0060020092229720878,0.15293134299509747,True
+copd,all,drugs,2503,2503,101,2088,True,full,original,251,full original ParticleGAN 251,controls,full original Gaussian 251,0.016779864163004476,2000,-0.0090842175581118036,0.042377122885597106,False
+copd,all,drugs,2503,2503,101,2088,True,full,original,251,full original ParticleGAN 251,controls,full original Untrained 251,0.010787055533360013,2000,-0.027693816335948487,0.04965137340543456,False
+copd,all,drugs,2503,2503,101,2088,True,full,original,251,full original ParticleGAN 251,controls,full original Pair fit,-0.0083899320815021827,2000,-0.031565579573754964,0.012034354180133849,False
+copd,all,drugs,2503,2503,101,2088,True,full,original,251,full original ParticleGAN 251,controls,full aligned Pair fit,-0.0043947263284058735,2000,-0.03097697163900695,0.020835148083624036,False
+copd,all,drugs,2503,2503,101,2088,True,full,original,251,full original ParticleGAN 251,network,full original Without CellGemma 251,0.037554934079105151,2000,0.0042421366758236684,0.074602807173503996,True
+copd,all,drugs,2503,2503,101,2088,True,full,original,251,full original ParticleGAN 251,network,full CellGemma only,0.00079904115061935066,2000,-0.06907461901458424,0.067153231959885859,False
+copd,all,drugs,2503,2503,101,2088,True,full,aligned,22,full aligned ParticleGAN 22,simple,full Mean,0.022373152217339154,2000,-0.017649019972910258,0.061527177842317739,False
+copd,all,drugs,2503,2503,101,2088,True,full,aligned,22,full aligned ParticleGAN 22,simple,full Median,0.021574111066719914,2000,-0.02968805133704611,0.070550760673503105,False
+copd,all,drugs,2503,2503,101,2088,True,full,aligned,22,full aligned ParticleGAN 22,simple,full Direct ridge,0.023172193367958505,2000,-0.017934304019248597,0.06702423884772625,False
+copd,all,drugs,2503,2503,101,2088,True,full,aligned,22,full aligned ParticleGAN 22,simple,full Reference ridge,0.019576508190171871,2000,-0.024946738264879781,0.067888278139544359,False
+copd,all,drugs,2503,2503,101,2088,True,full,aligned,22,full aligned ParticleGAN 22,simple,full Full ridge,0.0039952057530963092,2000,-0.038752824209206248,0.048403482367593904,False
+copd,all,drugs,2503,2503,101,2088,True,full,aligned,22,full aligned ParticleGAN 22,simple,chance,0.036955653216140694,2000,-0.017388120776232967,0.091313459663408647,False
+copd,all,drugs,2503,2503,101,2088,True,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Starting examples 22,0.022772672792648829,2000,-0.0047263399017036549,0.048614862893943921,False
+copd,all,drugs,2503,2503,101,2088,True,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Example mean 22,-0.022772672792648829,2000,-0.0573462427918595,0.011326072033286894,False
+copd,all,drugs,2503,2503,101,2088,True,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Uniform 22,0.060327606871753869,2000,-0.0077786337914781912,0.13369319754894202,False
+copd,all,drugs,2503,2503,101,2088,True,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Gaussian 22,0.00039952057530956431,2000,-0.043846400496484444,0.040460520479652283,False
+copd,all,drugs,2503,2503,101,2088,True,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Untrained 22,0.0063923292049540281,2000,-0.041389718475401557,0.052438580334852526,False
+copd,all,drugs,2503,2503,101,2088,True,full,aligned,22,full aligned ParticleGAN 22,controls,full original Pair fit,-0.025968837395125899,2000,-0.062365106339674209,0.0076481569556322284,False
+copd,all,drugs,2503,2503,101,2088,True,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Pair fit,-0.02197363164202959,2000,-0.057132030425850799,0.012392937618988737,False
+copd,all,drugs,2503,2503,101,2088,True,full,aligned,22,full aligned ParticleGAN 22,network,full aligned Without CellGemma 22,0.019976028765481435,2000,-0.0038830870535088045,0.044445692883895077,False
+copd,all,drugs,2503,2503,101,2088,True,full,aligned,22,full aligned ParticleGAN 22,network,full CellGemma only,-0.016779864163004365,2000,-0.087681727936466405,0.051276266919953725,False
+copd,all,drugs,2503,2503,101,2088,True,full,aligned,22,full aligned ParticleGAN 22,fit,full original ParticleGAN 22,-0.0043947263284059845,2000,-0.034085223134988595,0.025477778170340314,False
+copd,all,drugs,2503,2503,101,2088,True,full,aligned,251,full aligned ParticleGAN 251,simple,full Mean,0.049540551338393857,2000,-0.0016360718752362279,0.1006866397445271,False
+copd,all,drugs,2503,2503,101,2088,True,full,aligned,251,full aligned ParticleGAN 251,simple,full Median,0.048741510187774617,2000,-0.011138709081004941,0.10819166033268697,False
+copd,all,drugs,2503,2503,101,2088,True,full,aligned,251,full aligned ParticleGAN 251,simple,full Direct ridge,0.050339592489013207,2000,-0.0040239214306770632,0.10837655232030963,False
+copd,all,drugs,2503,2503,101,2088,True,full,aligned,251,full aligned ParticleGAN 251,simple,full Reference ridge,0.046743907311226573,2000,-0.011751209007779434,0.10763568802907084,False
+copd,all,drugs,2503,2503,101,2088,True,full,aligned,251,full aligned ParticleGAN 251,simple,full Full ridge,0.031162604874151012,2000,-0.018702889095731843,0.08190830115830286,False
+copd,all,drugs,2503,2503,101,2088,True,full,aligned,251,full aligned ParticleGAN 251,simple,chance,0.064123052337195396,2000,0.0081476320698961185,0.1196626719928976,True
+copd,all,drugs,2503,2503,101,2088,True,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Starting examples 251,0.0055932880543347885,2000,-0.019913543049506335,0.030267807769406622,False
+copd,all,drugs,2503,2503,101,2088,True,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Example mean 251,0.0051937674790251132,2000,-0.026483817040519036,0.038182593335540943,False
+copd,all,drugs,2503,2503,101,2088,True,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Uniform 251,0.086695964842189333,2000,0.003054773244919015,0.17265101092316662,True
+copd,all,drugs,2503,2503,101,2088,True,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Gaussian 251,0.0019976028765481546,2000,-0.017974537862682969,0.021559729241281519,False
+copd,all,drugs,2503,2503,101,2088,True,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Untrained 251,0.020375549340790999,2000,-0.018297944154376192,0.059337771247740548,False
+copd,all,drugs,2503,2503,101,2088,True,full,aligned,251,full aligned ParticleGAN 251,controls,full original Pair fit,0.0011985617259288039,2000,-0.028991594017679125,0.032458241473728777,False
+copd,all,drugs,2503,2503,101,2088,True,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Pair fit,0.0051937674790251132,2000,-0.016949152542372732,0.028355722693694709,False
+copd,all,drugs,2503,2503,101,2088,True,full,aligned,251,full aligned ParticleGAN 251,network,full aligned Without CellGemma 251,0.039552536955653195,2000,-0.0042401775992022776,0.086296098436727878,False
+copd,all,drugs,2503,2503,101,2088,True,full,aligned,251,full aligned ParticleGAN 251,network,full CellGemma only,0.010387534958050337,2000,-0.045527098179129775,0.063086405951825672,False
+copd,all,drugs,2503,2503,101,2088,True,full,aligned,251,full aligned ParticleGAN 251,fit,full original ParticleGAN 251,0.0095884938074309867,2000,-0.025397767415571162,0.04867140563203793,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,original,22,excluded original ParticleGAN 22,simple,excluded Mean,-0.018777467039552576,2000,-0.076245460044742086,0.03658269572698828,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,original,22,excluded original ParticleGAN 22,simple,excluded Median,-0.019576508190171815,2000,-0.076011462411252784,0.030717320150743677,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,original,22,excluded original ParticleGAN 22,simple,excluded Direct ridge,-0.013583699560527351,2000,-0.068896432046178846,0.04255445045952435,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,original,22,excluded original ParticleGAN 22,simple,excluded Reference ridge,-0.013983220135836916,2000,-0.073325590101575341,0.042005086357768548,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,original,22,excluded original ParticleGAN 22,simple,excluded Full ridge,-0.038353975229724335,2000,-0.107439167455062,0.028370407577497085,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,original,22,excluded original ParticleGAN 22,simple,chance,-0.0041949660407510359,2000,-0.056102776950352207,0.046577578259987013,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Starting examples 22,0.0075908909308829986,2000,-0.023381893383870464,0.037843929125245299,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Example mean 22,0.0035956851777866894,2000,-0.037647779765559893,0.039765730254084891,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Uniform 22,-0.012385137834598436,2000,-0.082863935418976492,0.056637240538151036,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Gaussian 22,0.0047942469037155488,2000,-0.027106642411383598,0.035912504965153649,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Untrained 22,-0.015581302437075395,2000,-0.072793624924059719,0.039950566593187492,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Pair fit,-0.0083899320815021272,2000,-0.057376327018798946,0.036021638402743326,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,original,22,excluded original ParticleGAN 22,controls,excluded aligned Pair fit,-0.011186576108669521,2000,-0.062684313630277821,0.041447458388305047,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,original,22,excluded original ParticleGAN 22,network,excluded original Without CellGemma 22,-0.041949660407510969,2000,-0.097101874170740593,0.014767331427632063,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,original,22,excluded original ParticleGAN 22,network,excluded CellGemma only,-0.051138633639632392,2000,-0.15076966446243867,0.048497213762715763,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,original,22,excluded original ParticleGAN 22,batch,full original ParticleGAN 22,-0.045545345585297714,2000,-0.11736284513805466,0.026084343163047061,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,original,251,excluded original ParticleGAN 251,simple,excluded Mean,-0.011186576108669688,2000,-0.066379218076407731,0.041896323672437751,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,original,251,excluded original ParticleGAN 251,simple,excluded Median,-0.011985617259288928,2000,-0.068663742295798177,0.038599071796649863,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,original,251,excluded original ParticleGAN 251,simple,excluded Direct ridge,-0.0059928086296444638,2000,-0.054261049866327737,0.043386180658094672,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,original,251,excluded original ParticleGAN 251,simple,excluded Reference ridge,-0.0063923292049540281,2000,-0.060090657487053195,0.045502257366602385,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,original,251,excluded original ParticleGAN 251,simple,excluded Full ridge,-0.030763084298841448,2000,-0.090785772742445911,0.028322164186459251,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,original,251,excluded original ParticleGAN 251,simple,chance,0.0033959248901318517,2000,-0.0475896155262353,0.052245250583773876,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Starting examples 251,-0.0035956851777866339,2000,-0.029514899335610141,0.021323273633313117,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Example mean 251,0.0071913703555732678,2000,-0.027884227522456343,0.041163699322355848,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Uniform 251,0.0051937674790251132,2000,-0.049509377569047046,0.059606118225059491,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Gaussian 251,0.011586096683979197,2000,-0.015284882883620201,0.039605924878201963,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Untrained 251,-0.012784658409908167,2000,-0.071779919919780791,0.042789547857986478,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Pair fit,-0.00079904115061923964,2000,-0.038082456314301051,0.034748739978433002,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,original,251,excluded original ParticleGAN 251,controls,excluded aligned Pair fit,-0.0035956851777866339,2000,-0.047040307123314681,0.042374364221420706,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,original,251,excluded original ParticleGAN 251,network,excluded original Without CellGemma 251,-0.039552536955653195,2000,-0.082895230954004404,0.0036310338925029649,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,original,251,excluded original ParticleGAN 251,network,excluded CellGemma only,-0.043547742708749504,2000,-0.13702250925490397,0.045742036129472738,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,original,251,excluded original ParticleGAN 251,batch,full original ParticleGAN 251,-0.051138633639632558,2000,-0.11701459939699593,0.01138147120685366,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,excluded Mean,-0.023172193367958505,2000,-0.08201628968430999,0.035572983679482882,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,excluded Median,-0.023971234518577744,2000,-0.080261803072440255,0.029486338687389861,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,excluded Direct ridge,-0.01797842588893328,2000,-0.073591699194107713,0.038641564180479267,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,excluded Reference ridge,-0.018377946464242845,2000,-0.076844968193067104,0.038671084330638247,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,excluded Full ridge,-0.042748701558130264,2000,-0.10849367017410302,0.023577586699954901,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,chance,-0.0085896923691569649,2000,-0.061398481184827894,0.041219895151338018,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Starting examples 22,0.0031961646024770141,2000,-0.038735321421393576,0.043668426538565341,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Example mean 22,-0.004394726328405929,2000,-0.0534999397305237,0.043081373855206967,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Uniform 22,-0.016779864163004365,2000,-0.08121326518861742,0.04441688991997763,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Gaussian 22,0.0015980823012384793,2000,-0.045771684831971013,0.047790037709891667,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Untrained 22,-0.019976028765481324,2000,-0.074938403157680897,0.03114413933337588,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded original Pair fit,-0.012784658409908056,2000,-0.061365090459022026,0.034222400926768211,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Pair fit,-0.01558130243707545,2000,-0.069892719287879948,0.039093504080637567,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,network,excluded aligned Without CellGemma 22,-0.0011985617259288595,2000,-0.048089205758610074,0.048672899993518391,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,network,excluded CellGemma only,-0.055533359968038321,2000,-0.15192307692307597,0.037574296926320049,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,fit,excluded original ParticleGAN 22,-0.004394726328405929,2000,-0.041325149477380953,0.033809533450505129,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,batch,full aligned ParticleGAN 22,-0.045545345585297659,2000,-0.11504239606713776,0.02475377444163818,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,excluded Mean,-0.012784658409908167,2000,-0.073462599164340572,0.042574965778109874,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,excluded Median,-0.013583699560527407,2000,-0.073163164198731687,0.037678252621589144,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,excluded Direct ridge,-0.0075908909308829431,2000,-0.064967985172079704,0.044677506867020232,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,excluded Reference ridge,-0.0079904115061925074,2000,-0.067602874518567502,0.046263386621138644,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,excluded Full ridge,-0.032361166600079927,2000,-0.09902682122646464,0.028359027550037191,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,chance,0.0017978425888933725,2000,-0.048673010229774272,0.049329741645743261,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Starting examples 251,0.0047942469037155488,2000,-0.023326968867209634,0.030627921964434122,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Example mean 251,-0.001198561725928915,2000,-0.04329528615057715,0.038376922431554689,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Uniform 251,0.0035956851777866339,2000,-0.040882251941163614,0.046631980765328054,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Gaussian 251,0.031961646024770252,2000,-0.0057758984401516901,0.072065261920087137,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Untrained 251,-0.014382740711146647,2000,-0.070434387058097792,0.03474453965279771,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded original Pair fit,-0.0023971234518577189,2000,-0.045531710968307507,0.039093550168468223,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Pair fit,-0.0051937674790251132,2000,-0.053803180407594714,0.040463504374223025,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,network,excluded aligned Without CellGemma 251,-0.02357171394326818,2000,-0.061562377594984827,0.013296992876225168,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,network,excluded CellGemma only,-0.045145825009987983,2000,-0.13767333759137032,0.047532841021156867,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,fit,excluded original ParticleGAN 251,-0.0015980823012384793,2000,-0.036862364005932485,0.032558488095173178,False
+copd,all,drugs,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,batch,full aligned ParticleGAN 251,-0.062325209748302024,2000,-0.14000061559993804,0.0093048791624746,False
+copd,all,families,2503,2503,101,2088,True,full,original,22,full original ParticleGAN 22,simple,full Mean,0.027900170285227732,2000,-0.011891590678824513,0.071345871654643109,False
+copd,all,families,2503,2503,101,2088,True,full,original,22,full original ParticleGAN 22,simple,full Median,0.021008939974457297,2000,-0.027656009283211894,0.07429695005593244,False
+copd,all,families,2503,2503,101,2088,True,full,original,22,full original ParticleGAN 22,simple,full Direct ridge,0.030920072371221741,2000,-0.0077919011989747459,0.072528163579877389,False
+copd,all,families,2503,2503,101,2088,True,full,original,22,full original ParticleGAN 22,simple,full Reference ridge,0.02554544487015753,2000,-0.015761938864778578,0.070283012023216795,False
+copd,all,families,2503,2503,101,2088,True,full,original,22,full original ParticleGAN 22,simple,full Full ridge,0.0065453384418902028,2000,-0.026806245252288155,0.043712596312098347,False
+copd,all,families,2503,2503,101,2088,True,full,original,22,full original ParticleGAN 22,simple,chance,0.037893784589186907,2000,-0.019941079346249349,0.094187652724833884,False
+copd,all,families,2503,2503,101,2088,True,full,original,22,full original ParticleGAN 22,controls,full original Starting examples 22,-0.0036504895700297801,2000,-0.044893066986311209,0.032967539693471,False
+copd,all,families,2503,2503,101,2088,True,full,original,22,full original ParticleGAN 22,controls,full original Example mean 22,-0.013574925500212887,2000,-0.042065147841496391,0.011084990500316852,False
+copd,all,families,2503,2503,101,2088,True,full,original,22,full original ParticleGAN 22,controls,full original Uniform 22,0.069228927203065171,2000,-0.0015015258980495881,0.14532590178159369,False
+copd,all,families,2503,2503,101,2088,True,full,original,22,full original ParticleGAN 22,controls,full original Gaussian 22,-0.013189123031076999,2000,-0.053153045397845704,0.022030145569471696,False
+copd,all,families,2503,2503,101,2088,True,full,original,22,full original ParticleGAN 22,controls,full original Untrained 22,0.0010988718603661685,2000,-0.056590344959743855,0.055069096245565975,False
+copd,all,families,2503,2503,101,2088,True,full,original,22,full original ParticleGAN 22,controls,full original Pair fit,-0.019960621541081247,2000,-0.049595123782800454,0.0056252582763209984,False
+copd,all,families,2503,2503,101,2088,True,full,original,22,full original ParticleGAN 22,controls,full aligned Pair fit,-0.014628565346956113,2000,-0.046821205639289903,0.012693570905428843,False
+copd,all,families,2503,2503,101,2088,True,full,original,22,full original ParticleGAN 22,network,full original Without CellGemma 22,0.028881971051511357,2000,-0.0092701580338125956,0.068183608058607167,False
+copd,all,families,2503,2503,101,2088,True,full,original,22,full original ParticleGAN 22,network,full CellGemma only,-0.024752554278416383,2000,-0.092147416884843195,0.037256069939704962,False
+copd,all,families,2503,2503,101,2088,True,full,original,251,full original ParticleGAN 251,simple,full Mean,0.03484993614303955,2000,-0.011109758132115899,0.083343133598404742,False
+copd,all,families,2503,2503,101,2088,True,full,original,251,full original ParticleGAN 251,simple,full Median,0.027958705832269115,2000,-0.027167511573727016,0.087267895851863175,False
+copd,all,families,2503,2503,101,2088,True,full,original,251,full original ParticleGAN 251,simple,full Direct ridge,0.037869838229033559,2000,-0.0045286759286659777,0.08407597779557871,False
+copd,all,families,2503,2503,101,2088,True,full,original,251,full original ParticleGAN 251,simple,full Reference ridge,0.032495210727969348,2000,-0.015394431499227101,0.082928304322232943,False
+copd,all,families,2503,2503,101,2088,True,full,original,251,full original ParticleGAN 251,simple,full Full ridge,0.013495104299702021,2000,-0.028765040283897193,0.056909735356100645,False
+copd,all,families,2503,2503,101,2088,True,full,original,251,full original ParticleGAN 251,simple,chance,0.044843550446998726,2000,-0.013463982200201443,0.10139396816122838,False
+copd,all,families,2503,2503,101,2088,True,full,original,251,full original ParticleGAN 251,controls,full original Starting examples 251,0.017228075776926421,2000,-0.0093769247420609179,0.04520077065733321,False
+copd,all,families,2503,2503,101,2088,True,full,original,251,full original ParticleGAN 251,controls,full original Example mean 251,-0.004669540229885083,2000,-0.024211164251018609,0.014367301116466901,False
+copd,all,families,2503,2503,101,2088,True,full,original,251,full original ParticleGAN 251,controls,full original Uniform 251,0.073728182205193726,2000,0.00062047466886488067,0.15094720765329911,True
+copd,all,families,2503,2503,101,2088,True,full,original,251,full original ParticleGAN 251,controls,full original Gaussian 251,0.014048531289910682,2000,-0.012901644805020367,0.042024121914849291,False
+copd,all,families,2503,2503,101,2088,True,full,original,251,full original ParticleGAN 251,controls,full original Untrained 251,0.003594614729672263,2000,-0.03607425409384022,0.044405715848350839,False
+copd,all,families,2503,2503,101,2088,True,full,original,251,full original ParticleGAN 251,controls,full original Pair fit,-0.013010855683269429,2000,-0.036570768848952905,0.0076700870148478867,False
+copd,all,families,2503,2503,101,2088,True,full,original,251,full original ParticleGAN 251,controls,full aligned Pair fit,-0.0076787994891442946,2000,-0.034401021724949715,0.016370356046314805,False
+copd,all,families,2503,2503,101,2088,True,full,original,251,full original ParticleGAN 251,network,full original Without CellGemma 251,0.039447637292464921,2000,0.0057122803685522435,0.077403971517401235,True
+copd,all,families,2503,2503,101,2088,True,full,original,251,full original ParticleGAN 251,network,full CellGemma only,-0.017802788420604565,2000,-0.082819917665227699,0.042671464004990924,False
+copd,all,families,2503,2503,101,2088,True,full,aligned,22,full aligned ParticleGAN 22,simple,full Mean,0.019934014474244366,2000,-0.022564330340281727,0.061405098274307839,False
+copd,all,families,2503,2503,101,2088,True,full,aligned,22,full aligned ParticleGAN 22,simple,full Median,0.013042784163473931,2000,-0.040790010286793639,0.064553624118498021,False
+copd,all,families,2503,2503,101,2088,True,full,aligned,22,full aligned ParticleGAN 22,simple,full Direct ridge,0.022953916560238374,2000,-0.020690122554771755,0.068112271236958635,False
+copd,all,families,2503,2503,101,2088,True,full,aligned,22,full aligned ParticleGAN 22,simple,full Reference ridge,0.017579289059174164,2000,-0.029351096771138542,0.066629958973802847,False
+copd,all,families,2503,2503,101,2088,True,full,aligned,22,full aligned ParticleGAN 22,simple,full Full ridge,-0.0014208173690931636,2000,-0.045457228088248321,0.04355930476307647,False
+copd,all,families,2503,2503,101,2088,True,full,aligned,22,full aligned ParticleGAN 22,simple,chance,0.029927628778203541,2000,-0.026965694378835635,0.086766924070958887,False
+copd,all,families,2503,2503,101,2088,True,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Starting examples 22,0.023150808854831895,2000,-0.0049187162803993401,0.049759089904110529,False
+copd,all,families,2503,2503,101,2088,True,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Example mean 22,-0.023792039165602352,2000,-0.058430259542586613,0.011221129529129027,False
+copd,all,families,2503,2503,101,2088,True,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Uniform 22,0.061262771392081805,2000,-0.0078902049876154647,0.13417927472168723,False
+copd,all,families,2503,2503,101,2088,True,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Gaussian 22,-0.0063564282673477246,2000,-0.050764793538245631,0.036252881542994025,False
+copd,all,families,2503,2503,101,2088,True,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Untrained 22,-0.0068672839506171979,2000,-0.052705462180665449,0.03862796770485339,False
+copd,all,families,2503,2503,101,2088,True,full,aligned,22,full aligned ParticleGAN 22,controls,full original Pair fit,-0.027926777352064613,2000,-0.06683408767571962,0.0075663237918744382,False
+copd,all,families,2503,2503,101,2088,True,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Pair fit,-0.022594721157939479,2000,-0.05891842937435611,0.011997544117468761,False
+copd,all,families,2503,2503,101,2088,True,full,aligned,22,full aligned ParticleGAN 22,network,full aligned Without CellGemma 22,0.020460834397616146,2000,-0.0041884585037635725,0.046126073489749751,False
+copd,all,families,2503,2503,101,2088,True,full,aligned,22,full aligned ParticleGAN 22,network,full CellGemma only,-0.03271871008939975,2000,-0.10056613316687163,0.031059782767045626,False
+copd,all,families,2503,2503,101,2088,True,full,aligned,22,full aligned ParticleGAN 22,fit,full original ParticleGAN 22,-0.0079661558109833663,2000,-0.039093197487882897,0.022946082754650571,False
+copd,all,families,2503,2503,101,2088,True,full,aligned,251,full aligned ParticleGAN 251,simple,full Mean,0.049587590464027276,2000,-0.0014571659665563034,0.10278944132478728,False
+copd,all,families,2503,2503,101,2088,True,full,aligned,251,full aligned ParticleGAN 251,simple,full Median,0.04269636015325684,2000,-0.017662182657550551,0.10604260737840364,False
+copd,all,families,2503,2503,101,2088,True,full,aligned,251,full aligned ParticleGAN 251,simple,full Direct ridge,0.052607492550021284,2000,-0.0019337844752416371,0.11159985129735191,False
+copd,all,families,2503,2503,101,2088,True,full,aligned,251,full aligned ParticleGAN 251,simple,full Reference ridge,0.047232865048957073,2000,-0.012295795660869278,0.10843593144614126,False
+copd,all,families,2503,2503,101,2088,True,full,aligned,251,full aligned ParticleGAN 251,simple,full Full ridge,0.028232758620689746,2000,-0.022150332442153631,0.081017074649697776,False
+copd,all,families,2503,2503,101,2088,True,full,aligned,251,full aligned ParticleGAN 251,simple,chance,0.059581204767986451,2000,0.0025823203193272148,0.11624321199545491,True
+copd,all,families,2503,2503,101,2088,True,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Starting examples 251,0.0051032354193274454,2000,-0.020880107050086638,0.03059700104939525,False
+copd,all,families,2503,2503,101,2088,True,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Example mean 251,0.0084557258407833569,2000,-0.024440708488285553,0.042146120070027604,False
+copd,all,families,2503,2503,101,2088,True,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Uniform 251,0.088465836526181452,2000,0.0056591505535996496,0.17167387051993949,True
+copd,all,families,2503,2503,101,2088,True,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Gaussian 251,0.0023254576415496775,2000,-0.019788014194913876,0.022772587156434824,False
+copd,all,families,2503,2503,101,2088,True,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Untrained 251,0.018332269050659988,2000,-0.021068321290582087,0.057464120659705992,False
+copd,all,families,2503,2503,101,2088,True,full,aligned,251,full aligned ParticleGAN 251,controls,full original Pair fit,0.0017267986377182964,2000,-0.030685256865476525,0.033794000516611883,False
+copd,all,families,2503,2503,101,2088,True,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Pair fit,0.0070588548318434308,2000,-0.017391284678558345,0.03117909266972926,False
+copd,all,families,2503,2503,101,2088,True,full,aligned,251,full aligned ParticleGAN 251,network,full aligned Without CellGemma 251,0.044590783312047799,2000,0.0038279142537688319,0.088864036481787395,True
+copd,all,families,2503,2503,101,2088,True,full,aligned,251,full aligned ParticleGAN 251,network,full CellGemma only,-0.0030651340996168397,2000,-0.054661079740437754,0.048780539001863507,False
+copd,all,families,2503,2503,101,2088,True,full,aligned,251,full aligned ParticleGAN 251,fit,full original ParticleGAN 251,0.014737654320987725,2000,-0.019773596789620006,0.054220071639714928,False
+copd,all,families,2503,2503,101,2088,True,excluded,original,22,excluded original ParticleGAN 22,simple,excluded Mean,-0.019279480630055357,2000,-0.077638195542832494,0.037741151686790909,False
+copd,all,families,2503,2503,101,2088,True,excluded,original,22,excluded original ParticleGAN 22,simple,excluded Median,-0.026170710940825792,2000,-0.082569356934316412,0.027139239791521858,False
+copd,all,families,2503,2503,101,2088,True,excluded,original,22,excluded original ParticleGAN 22,simple,excluded Direct ridge,-0.01129469987228604,2000,-0.069685505255983646,0.04704220536077456,False
+copd,all,families,2503,2503,101,2088,True,excluded,original,22,excluded original ParticleGAN 22,simple,excluded Reference ridge,-0.010062792677735133,2000,-0.070018749299183267,0.048250599699986692,False
+copd,all,families,2503,2503,101,2088,True,excluded,original,22,excluded original ParticleGAN 22,simple,excluded Full ridge,-0.037194018731375067,2000,-0.10734399181030133,0.031803312611038581,False
+copd,all,families,2503,2503,101,2088,True,excluded,original,22,excluded original ParticleGAN 22,simple,chance,-0.0092858663260961816,2000,-0.061266029097696031,0.039741434169549839,False
+copd,all,families,2503,2503,101,2088,True,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Starting examples 22,0.0056646445295870929,2000,-0.026140404214334084,0.039063959758113984,False
+copd,all,families,2503,2503,101,2088,True,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Example mean 22,0.0034855257556407615,2000,-0.038870839439430094,0.04260649842692002,False
+copd,all,families,2503,2503,101,2088,True,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Uniform 22,-0.020873243933588692,2000,-0.086627929882392443,0.044571326187288318,False
+copd,all,families,2503,2503,101,2088,True,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Gaussian 22,0.003214133673903885,2000,-0.029444400424390973,0.034669089300977715,False
+copd,all,families,2503,2503,101,2088,True,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Untrained 22,-0.016240953597275398,2000,-0.072861590101939058,0.035322524500834451,False
+copd,all,families,2503,2503,101,2088,True,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Pair fit,-0.0091714559386972816,2000,-0.058865610778749071,0.036179177776743628,False
+copd,all,families,2503,2503,101,2088,True,excluded,original,22,excluded original ParticleGAN 22,controls,excluded aligned Pair fit,-0.01126277139208165,2000,-0.064952089555817105,0.043503825503522803,False
+copd,all,families,2503,2503,101,2088,True,excluded,original,22,excluded original ParticleGAN 22,network,excluded original Without CellGemma 22,-0.039692422307364805,2000,-0.099352133309168478,0.019161943545902466,False
+copd,all,families,2503,2503,101,2088,True,excluded,original,22,excluded original ParticleGAN 22,network,excluded CellGemma only,-0.059057045551298426,2000,-0.16076769501340893,0.037501501507550626,False
+copd,all,families,2503,2503,101,2088,True,excluded,original,22,excluded original ParticleGAN 22,batch,full original ParticleGAN 22,-0.047179650915283089,2000,-0.12033957249896245,0.02586352027362691,False
+copd,all,families,2503,2503,101,2088,True,excluded,original,251,excluded original ParticleGAN 251,simple,excluded Mean,-0.0095120263942103378,2000,-0.067716669557783785,0.046433442062751996,False
+copd,all,families,2503,2503,101,2088,True,excluded,original,251,excluded original ParticleGAN 251,simple,excluded Median,-0.016403256704980773,2000,-0.074175452955186919,0.038273885216755885,False
+copd,all,families,2503,2503,101,2088,True,excluded,original,251,excluded original ParticleGAN 251,simple,excluded Direct ridge,-0.0015272456364410214,2000,-0.052543419771443625,0.048589231240105481,False
+copd,all,families,2503,2503,101,2088,True,excluded,original,251,excluded original ParticleGAN 251,simple,excluded Reference ridge,-0.00029533844189011393,2000,-0.054851375538297865,0.05355337479003975,False
+copd,all,families,2503,2503,101,2088,True,excluded,original,251,excluded original ParticleGAN 251,simple,excluded Full ridge,-0.027426564495530048,2000,-0.090020353322598931,0.035246177785887171,False
+copd,all,families,2503,2503,101,2088,True,excluded,original,251,excluded original ParticleGAN 251,simple,chance,0.00048158790974883736,2000,-0.050340700014307085,0.04935442507437228,False
+copd,all,families,2503,2503,101,2088,True,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Starting examples 251,-0.0034163473818645818,2000,-0.031341331137590051,0.02442861734455283,False
+copd,all,families,2503,2503,101,2088,True,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Example mean 251,0.0087377607492550302,2000,-0.029047112234797584,0.044961453937095976,False
+copd,all,families,2503,2503,101,2088,True,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Uniform 251,0.0059041081311196342,2000,-0.051075598869675491,0.062548716211690503,False
+copd,all,families,2503,2503,101,2088,True,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Gaussian 251,0.010147935291613397,2000,-0.019064802061210216,0.039652271669468483,False
+copd,all,families,2503,2503,101,2088,True,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Untrained 251,-0.014269369944657218,2000,-0.077289557512360524,0.042155018932270347,False
+copd,all,families,2503,2503,101,2088,True,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Pair fit,0.00059599829714773733,2000,-0.037722437603960143,0.038116318072281892,False
+copd,all,families,2503,2503,101,2088,True,excluded,original,251,excluded original ParticleGAN 251,controls,excluded aligned Pair fit,-0.0014953171562366308,2000,-0.045957617172555303,0.047197297902063728,False
+copd,all,families,2503,2503,101,2088,True,excluded,original,251,excluded original ParticleGAN 251,network,excluded original Without CellGemma 251,-0.035884951042997049,2000,-0.081459013757827978,0.0090454424985885983,False
+copd,all,families,2503,2503,101,2088,True,excluded,original,251,excluded original ParticleGAN 251,network,excluded CellGemma only,-0.049289591315453407,2000,-0.13958764179449307,0.039733595398543257,False
+copd,all,families,2503,2503,101,2088,True,excluded,original,251,excluded original ParticleGAN 251,batch,full original ParticleGAN 251,-0.044361962537249888,2000,-0.1132277804926938,0.01977858573174042,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,excluded Mean,-0.023674968071519864,2000,-0.085415318888101138,0.03843538574699179,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,excluded Median,-0.030566198382290299,2000,-0.090263039304312551,0.028606356129606887,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,excluded Direct ridge,-0.015690187313750548,2000,-0.075936597092429711,0.043774667815876064,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,excluded Reference ridge,-0.01445828011919964,2000,-0.076904218640218278,0.045557468478479954,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,excluded Full ridge,-0.041589506172839574,2000,-0.1091198011016518,0.027036699246953372,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,chance,-0.013681353767560689,2000,-0.067073750372551311,0.038531529819100005,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Starting examples 22,0.0019077266922094549,2000,-0.041319189131034377,0.044026812502373953,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Example mean 22,-0.0036398467432949833,2000,-0.053604639082829933,0.045507949713893804,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Uniform 22,-0.025268731375053199,2000,-0.08835111993584592,0.035863719215665321,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Gaussian 22,-0.0012452107279693481,2000,-0.049764814924822764,0.047204484880661451,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Untrained 22,-0.020636441038739906,2000,-0.076291921355666772,0.033545971136187513,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded original Pair fit,-0.013566943380161789,2000,-0.064377807569249976,0.035301589138316401,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Pair fit,-0.015658258833546157,2000,-0.07234505221390708,0.042775995776792052,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,network,excluded aligned Without CellGemma 22,0.0024744572158365563,2000,-0.04508336561774523,0.05292845627128534,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,network,excluded CellGemma only,-0.063452532992762933,2000,-0.15724832522614582,0.030102686019352488,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,fit,excluded original ParticleGAN 22,-0.0043954874414645073,2000,-0.044047827756437466,0.03610371814475017,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,22,excluded aligned ParticleGAN 22,batch,full aligned ParticleGAN 22,-0.04360898254576423,2000,-0.11583180197691968,0.029596393525211366,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,excluded Mean,-0.011949233716475161,2000,-0.074878248875733855,0.046105558220431234,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,excluded Median,-0.018840464027245596,2000,-0.080959058939069004,0.03843351023383252,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,excluded Direct ridge,-0.0039644529587058441,2000,-0.063195146719665307,0.052156841844999594,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,excluded Reference ridge,-0.0027325457641549367,2000,-0.064083952688290646,0.055331042468019544,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,excluded Full ridge,-0.029863771817794871,2000,-0.098631352156172483,0.03489115274355227,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,chance,-0.0019556194125159854,2000,-0.049557399553087252,0.045163639252242614,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Starting examples 251,0.0028735632183908288,2000,-0.02726148805485288,0.029854321745351992,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Example mean 251,0.0016629416773095151,2000,-0.040500586141065366,0.041588718360787834,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Uniform 251,0.0034669008088548114,2000,-0.043596714658324744,0.048855821446245895,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Gaussian 251,0.036640591741166462,2000,-0.0014004200053084502,0.0759661929100547,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Untrained 251,-0.01670657726692204,2000,-0.071685081967627337,0.033860029706752844,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded original Pair fit,-0.0018412090251170854,2000,-0.04564299453872267,0.041037809587292987,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Pair fit,-0.0039325244785014535,2000,-0.052070409416758119,0.041365766524051696,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,network,excluded aligned Without CellGemma 251,-0.019353980417198824,2000,-0.058317185166240619,0.017388644871882561,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,network,excluded CellGemma only,-0.05172679863771823,2000,-0.14356443973065999,0.037510908267697762,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,fit,excluded original ParticleGAN 251,-0.0024372073222648227,2000,-0.038843510528761872,0.031317954261116242,False
+copd,all,families,2503,2503,101,2088,True,excluded,aligned,251,excluded aligned ParticleGAN 251,batch,full aligned ParticleGAN 251,-0.061536824180502436,2000,-0.14123080211437342,0.014838885493425789,False
+alz,all,drugs,20,20,6,15,False,full,original,22,full original ParticleGAN 22,simple,full Mean,0.050000000000000044,2000,-0.33333333333333337,0.46153846153846151,False
+alz,all,drugs,20,20,6,15,False,full,original,22,full original ParticleGAN 22,simple,full Median,0.29999999999999999,2000,-0.090909090909090939,0.81818181818181823,False
+alz,all,drugs,20,20,6,15,False,full,original,22,full original ParticleGAN 22,simple,full Direct ridge,0,2000,-0.41176470588235287,0.46153846153846151,False
+alz,all,drugs,20,20,6,15,False,full,original,22,full original ParticleGAN 22,simple,full Reference ridge,-0.050000000000000044,2000,-0.44444444444444442,0.33333333333333337,False
+alz,all,drugs,20,20,6,15,False,full,original,22,full original ParticleGAN 22,simple,full Full ridge,-0.050000000000000044,2000,-0.31578947368421062,0.33333333333333331,False
+alz,all,drugs,20,20,6,15,False,full,original,22,full original ParticleGAN 22,simple,chance,0.049999999999999933,2000,-0.26470588235294118,0.39473684210526316,False
+alz,all,drugs,20,20,6,15,False,full,original,22,full original ParticleGAN 22,controls,full original Starting examples 22,-0.15000000000000013,2000,-0.5,0.28690476190475533,False
+alz,all,drugs,20,20,6,15,False,full,original,22,full original ParticleGAN 22,controls,full original Example mean 22,0.050000000000000044,2000,-0.27272727272727271,0.38461538461538469,False
+alz,all,drugs,20,20,6,15,False,full,original,22,full original ParticleGAN 22,controls,full original Uniform 22,0.25,2000,-0.27272727272727271,0.72727272727272729,False
+alz,all,drugs,20,20,6,15,False,full,original,22,full original ParticleGAN 22,controls,full original Gaussian 22,-0.050000000000000044,2000,-0.31578947368421062,0.33333333333333331,False
+alz,all,drugs,20,20,6,15,False,full,original,22,full original ParticleGAN 22,controls,full original Untrained 22,0.10000000000000003,2000,-0.41176470588235298,0.81818181818181823,False
+alz,all,drugs,20,20,6,15,False,full,original,22,full original ParticleGAN 22,controls,full original Pair fit,0.050000000000000044,2000,-0.27272727272727271,0.38461538461538469,False
+alz,all,drugs,20,20,6,15,False,full,original,22,full original ParticleGAN 22,controls,full aligned Pair fit,0.10000000000000003,2000,-0.30000000000000004,0.61538461538461542,False
+alz,all,drugs,20,20,6,15,False,full,original,22,full original ParticleGAN 22,network,full original Without CellGemma 22,0.15000000000000002,2000,0,0.44444444444444448,False
+alz,all,drugs,20,20,6,15,False,full,original,22,full original ParticleGAN 22,network,full CellGemma only,-0.050000000000000044,2000,-0.19047619047619047,0,False
+alz,all,drugs,20,20,6,15,False,full,original,251,full original ParticleGAN 251,simple,full Mean,0.15000000000000013,2000,-0.33333333333333331,0.61538461538461531,False
+alz,all,drugs,20,20,6,15,False,full,original,251,full original ParticleGAN 251,simple,full Median,0.40000000000000008,2000,-0.095238095238095177,0.88888888888888884,False
+alz,all,drugs,20,20,6,15,False,full,original,251,full original ParticleGAN 251,simple,full Direct ridge,0.10000000000000009,2000,-0.35294117647058815,0.5625,False
+alz,all,drugs,20,20,6,15,False,full,original,251,full original ParticleGAN 251,simple,full Reference ridge,0.050000000000000044,2000,0,0.3076923076923076,False
+alz,all,drugs,20,20,6,15,False,full,original,251,full original ParticleGAN 251,simple,full Full ridge,0.050000000000000044,2000,0,0.3076923076923076,False
+alz,all,drugs,20,20,6,15,False,full,original,251,full original ParticleGAN 251,simple,chance,0.15000000000000002,2000,-0.29999999999999999,0.5,False
+alz,all,drugs,20,20,6,15,False,full,original,251,full original ParticleGAN 251,controls,full original Starting examples 251,0,2000,0,0,False
+alz,all,drugs,20,20,6,15,False,full,original,251,full original ParticleGAN 251,controls,full original Example mean 251,0.20000000000000012,2000,0,0.55555555555555558,False
+alz,all,drugs,20,20,6,15,False,full,original,251,full original ParticleGAN 251,controls,full original Uniform 251,0.050000000000000044,2000,-0.4458333333333333,0.61538461538461531,False
+alz,all,drugs,20,20,6,15,False,full,original,251,full original ParticleGAN 251,controls,full original Gaussian 251,0.050000000000000044,2000,-0.5718487394957984,0.58333333333333348,False
+alz,all,drugs,20,20,6,15,False,full,original,251,full original ParticleGAN 251,controls,full original Untrained 251,0.20000000000000012,2000,0,0.58413461538461109,False
+alz,all,drugs,20,20,6,15,False,full,original,251,full original ParticleGAN 251,controls,full original Pair fit,0.15000000000000013,2000,0,0.50073529411764306,False
+alz,all,drugs,20,20,6,15,False,full,original,251,full original ParticleGAN 251,controls,full aligned Pair fit,0.20000000000000012,2000,-0.18750000000000011,0.64705882352941191,False
+alz,all,drugs,20,20,6,15,False,full,original,251,full original ParticleGAN 251,network,full original Without CellGemma 251,0.15000000000000013,2000,0,0.44444444444444442,False
+alz,all,drugs,20,20,6,15,False,full,original,251,full original ParticleGAN 251,network,full CellGemma only,0.050000000000000044,2000,-0.27272727272727276,0.38611111111110291,False
+alz,all,drugs,20,20,6,15,False,full,aligned,22,full aligned ParticleGAN 22,simple,full Mean,0.050000000000000044,2000,-0.72727272727272729,0.80000000000000004,False
+alz,all,drugs,20,20,6,15,False,full,aligned,22,full aligned ParticleGAN 22,simple,full Median,0.29999999999999999,2000,-0.39999999999999991,1,False
+alz,all,drugs,20,20,6,15,False,full,aligned,22,full aligned ParticleGAN 22,simple,full Direct ridge,0,2000,-0.54545454545454541,0.39999999999999991,False
+alz,all,drugs,20,20,6,15,False,full,aligned,22,full aligned ParticleGAN 22,simple,full Reference ridge,-0.050000000000000044,2000,-0.73684210526315785,0.57161654135338247,False
+alz,all,drugs,20,20,6,15,False,full,aligned,22,full aligned ParticleGAN 22,simple,full Full ridge,-0.050000000000000044,2000,-0.72784090909090904,0.54545454545454541,False
+alz,all,drugs,20,20,6,15,False,full,aligned,22,full aligned ParticleGAN 22,simple,chance,0.049999999999999933,2000,-0.3888888888888889,0.5,False
+alz,all,drugs,20,20,6,15,False,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Starting examples 22,-0.10000000000000009,2000,-0.44444444444444448,0.27272727272727271,False
+alz,all,drugs,20,20,6,15,False,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Example mean 22,0,2000,-0.30769230769230771,0.30031249999999832,False
+alz,all,drugs,20,20,6,15,False,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Uniform 22,0.25,2000,-0.3636363636363637,1,False
+alz,all,drugs,20,20,6,15,False,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Gaussian 22,0.050000000000000044,2000,-0.40000000000000008,0.54545454545454541,False
+alz,all,drugs,20,20,6,15,False,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Untrained 22,0.10000000000000003,2000,-0.33333333333333343,0.72784090909090604,False
+alz,all,drugs,20,20,6,15,False,full,aligned,22,full aligned ParticleGAN 22,controls,full original Pair fit,0.050000000000000044,2000,-0.60000000000000009,0.59999999999999998,False
+alz,all,drugs,20,20,6,15,False,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Pair fit,0.10000000000000003,2000,-0.31578947368421051,0.60062499999999663,False
+alz,all,drugs,20,20,6,15,False,full,aligned,22,full aligned ParticleGAN 22,network,full aligned Without CellGemma 22,0.19999999999999996,2000,-0.19047619047619047,0.72784090909090604,False
+alz,all,drugs,20,20,6,15,False,full,aligned,22,full aligned ParticleGAN 22,network,full CellGemma only,-0.050000000000000044,2000,-0.76470588235294124,0.54556818181818112,False
+alz,all,drugs,20,20,6,15,False,full,aligned,22,full aligned ParticleGAN 22,fit,full original ParticleGAN 22,0,2000,-0.70641711229946513,0.58852941176470441,False
+alz,all,drugs,20,20,6,15,False,full,aligned,251,full aligned ParticleGAN 251,simple,full Mean,0,2000,-0.81818181818181823,0.71461038961038792,False
+alz,all,drugs,20,20,6,15,False,full,aligned,251,full aligned ParticleGAN 251,simple,full Median,0.24999999999999994,2000,-0.35294117647058815,0.75000000000000011,False
+alz,all,drugs,20,20,6,15,False,full,aligned,251,full aligned ParticleGAN 251,simple,full Direct ridge,-0.050000000000000044,2000,-0.5,0.2942647058823521,False
+alz,all,drugs,20,20,6,15,False,full,aligned,251,full aligned ParticleGAN 251,simple,full Reference ridge,-0.10000000000000009,2000,-0.75,0.52941176470588225,False
+alz,all,drugs,20,20,6,15,False,full,aligned,251,full aligned ParticleGAN 251,simple,full Full ridge,-0.10000000000000009,2000,-0.72727272727272729,0.47058823529411764,False
+alz,all,drugs,20,20,6,15,False,full,aligned,251,full aligned ParticleGAN 251,simple,chance,-1.1102230246251565e-16,2000,-0.5,0.34999999999999987,False
+alz,all,drugs,20,20,6,15,False,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Starting examples 251,0,2000,0,0,False
+alz,all,drugs,20,20,6,15,False,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Example mean 251,-0.050000000000000044,2000,-0.31578947368421051,0.1875,False
+alz,all,drugs,20,20,6,15,False,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Uniform 251,-0.10000000000000009,2000,-0.6875,0.43767361111111025,False
+alz,all,drugs,20,20,6,15,False,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Gaussian 251,0.14999999999999991,2000,-0.14285714285714285,0.54556818181818123,False
+alz,all,drugs,20,20,6,15,False,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Untrained 251,0.049999999999999989,2000,-0.55555555555555536,0.54545454545454553,False
+alz,all,drugs,20,20,6,15,False,full,aligned,251,full aligned ParticleGAN 251,controls,full original Pair fit,0,2000,-0.55555555555555558,0.57894736842105265,False
+alz,all,drugs,20,20,6,15,False,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Pair fit,0.049999999999999989,2000,-0.44444444444444448,0.60062499999999663,False
+alz,all,drugs,20,20,6,15,False,full,aligned,251,full aligned ParticleGAN 251,network,full aligned Without CellGemma 251,0,2000,0,0,False
+alz,all,drugs,20,20,6,15,False,full,aligned,251,full aligned ParticleGAN 251,network,full CellGemma only,-0.10000000000000009,2000,-0.81818181818181823,0.4743421052631544,False
+alz,all,drugs,20,20,6,15,False,full,aligned,251,full aligned ParticleGAN 251,fit,full original ParticleGAN 251,-0.15000000000000013,2000,-0.83333333333333337,0.47058823529411764,False
+alz,all,families,20,20,6,15,False,full,original,22,full original ParticleGAN 22,simple,full Mean,0.066666666666666652,2000,-0.36363636363636365,0.49999999999999989,False
+alz,all,families,20,20,6,15,False,full,original,22,full original ParticleGAN 22,simple,full Median,0.33333333333333331,2000,-0.11538461538461542,0.81818181818181823,False
+alz,all,families,20,20,6,15,False,full,original,22,full original ParticleGAN 22,simple,full Direct ridge,0.033333333333333326,2000,-0.50096153846153846,0.5454545454545453,False
+alz,all,families,20,20,6,15,False,full,original,22,full original ParticleGAN 22,simple,full Reference ridge,-0.033333333333333326,2000,-0.5,0.3636363636363637,False
+alz,all,families,20,20,6,15,False,full,original,22,full original ParticleGAN 22,simple,full Full ridge,-0.033333333333333326,2000,-0.34615384615384626,0.33333333333333337,False
+alz,all,families,20,20,6,15,False,full,original,22,full original ParticleGAN 22,simple,chance,0.066666666666666652,2000,-0.29232954545454537,0.40909090909090906,False
+alz,all,families,20,20,6,15,False,full,original,22,full original ParticleGAN 22,controls,full original Starting examples 22,-0.1333333333333333,2000,-0.54545454545454541,0.33333333333333337,False
+alz,all,families,20,20,6,15,False,full,original,22,full original ParticleGAN 22,controls,full original Example mean 22,0.066666666666666652,2000,-0.30769230769230776,0.44444444444444448,False
+alz,all,families,20,20,6,15,False,full,original,22,full original ParticleGAN 22,controls,full original Uniform 22,0.26666666666666666,2000,-0.30769230769230765,0.72727272727272729,False
+alz,all,families,20,20,6,15,False,full,original,22,full original ParticleGAN 22,controls,full original Gaussian 22,-0.033333333333333326,2000,-0.34615384615384626,0.33333333333333337,False
+alz,all,families,20,20,6,15,False,full,original,22,full original ParticleGAN 22,controls,full original Untrained 22,0.16666666666666663,2000,-0.41666666666666663,0.81818181818181823,False
+alz,all,families,20,20,6,15,False,full,original,22,full original ParticleGAN 22,controls,full original Pair fit,0.066666666666666652,2000,-0.30769230769230776,0.44444444444444448,False
+alz,all,families,20,20,6,15,False,full,original,22,full original ParticleGAN 22,controls,full aligned Pair fit,0.13333333333333336,2000,-0.33333333333333331,0.66666666666666663,False
+alz,all,families,20,20,6,15,False,full,original,22,full original ParticleGAN 22,network,full original Without CellGemma 22,0.16666666666666663,2000,0,0.54545454545454541,False
+alz,all,families,20,20,6,15,False,full,original,22,full original ParticleGAN 22,network,full CellGemma only,-0.033333333333333326,2000,-0.15384615384615385,0,False
+alz,all,families,20,20,6,15,False,full,original,251,full original ParticleGAN 251,simple,full Mean,0.16666666666666663,2000,-0.33333333333333337,0.68181818181818188,False
+alz,all,families,20,20,6,15,False,full,original,251,full original ParticleGAN 251,simple,full Median,0.43333333333333329,2000,-0.076923076923076927,0.90909090909090906,False
+alz,all,families,20,20,6,15,False,full,original,251,full original ParticleGAN 251,simple,full Direct ridge,0.1333333333333333,2000,-0.38461538461538447,0.625,False
+alz,all,families,20,20,6,15,False,full,original,251,full original ParticleGAN 251,simple,full Reference ridge,0.066666666666666652,2000,0,0.30769230769230771,False
+alz,all,families,20,20,6,15,False,full,original,251,full original ParticleGAN 251,simple,full Full ridge,0.066666666666666652,2000,0,0.30769230769230782,False
+alz,all,families,20,20,6,15,False,full,original,251,full original ParticleGAN 251,simple,chance,0.16666666666666663,2000,-0.31818181818181818,0.5,False
+alz,all,families,20,20,6,15,False,full,original,251,full original ParticleGAN 251,controls,full original Starting examples 251,0,2000,0,0,False
+alz,all,families,20,20,6,15,False,full,original,251,full original ParticleGAN 251,controls,full original Example mean 251,0.19999999999999996,2000,0,0.61590909090908807,False
+alz,all,families,20,20,6,15,False,full,original,251,full original ParticleGAN 251,controls,full original Uniform 251,0.099999999999999978,2000,-0.46249999999999991,0.65384615384615374,False
+alz,all,families,20,20,6,15,False,full,original,251,full original ParticleGAN 251,controls,full original Gaussian 251,0.066666666666666652,2000,-0.54570707070707081,0.66666666666666663,False
+alz,all,families,20,20,6,15,False,full,original,251,full original ParticleGAN 251,controls,full original Untrained 251,0.23333333333333328,2000,0,0.61538461538461542,False
+alz,all,families,20,20,6,15,False,full,original,251,full original ParticleGAN 251,controls,full original Pair fit,0.16666666666666663,2000,0,0.54545454545454541,False
+alz,all,families,20,20,6,15,False,full,original,251,full original ParticleGAN 251,controls,full aligned Pair fit,0.23333333333333334,2000,-0.13636363636363635,0.75,False
+alz,all,families,20,20,6,15,False,full,original,251,full original ParticleGAN 251,network,full original Without CellGemma 251,0.16666666666666663,2000,0,0.5011363636363575,False
+alz,all,families,20,20,6,15,False,full,original,251,full original ParticleGAN 251,network,full CellGemma only,0.066666666666666652,2000,-0.33333333333333331,0.44444444444444442,False
+alz,all,families,20,20,6,15,False,full,aligned,22,full aligned ParticleGAN 22,simple,full Mean,0.033333333333333326,2000,-0.72727272727272729,0.77777777777777779,False
+alz,all,families,20,20,6,15,False,full,aligned,22,full aligned ParticleGAN 22,simple,full Median,0.29999999999999999,2000,-0.5,1,False
+alz,all,families,20,20,6,15,False,full,aligned,22,full aligned ParticleGAN 22,simple,full Direct ridge,0,2000,-0.54545454545454541,0.41666666666666674,False
+alz,all,families,20,20,6,15,False,full,aligned,22,full aligned ParticleGAN 22,simple,full Reference ridge,-0.066666666666666652,2000,-0.72727272727272729,0.54545454545454553,False
+alz,all,families,20,20,6,15,False,full,aligned,22,full aligned ParticleGAN 22,simple,full Full ridge,-0.066666666666666652,2000,-0.77812499999999996,0.54545454545454541,False
+alz,all,families,20,20,6,15,False,full,aligned,22,full aligned ParticleGAN 22,simple,chance,0.033333333333333326,2000,-0.40909090909090912,0.5,False
+alz,all,families,20,20,6,15,False,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Starting examples 22,-0.066666666666666652,2000,-0.44444444444444448,0.3076923076923076,False
+alz,all,families,20,20,6,15,False,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Example mean 22,-0.033333333333333326,2000,-0.30769230769230776,0.25,False
+alz,all,families,20,20,6,15,False,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Uniform 22,0.23333333333333334,2000,-0.36496212121212118,1,False
+alz,all,families,20,20,6,15,False,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Gaussian 22,0.033333333333333381,2000,-0.40909090909090901,0.5,False
+alz,all,families,20,20,6,15,False,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Untrained 22,0.1333333333333333,2000,-0.41682692307692309,0.72784090909090604,False
+alz,all,families,20,20,6,15,False,full,aligned,22,full aligned ParticleGAN 22,controls,full original Pair fit,0.033333333333333326,2000,-0.66666666666666674,0.63636363636363635,False
+alz,all,families,20,20,6,15,False,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Pair fit,0.10000000000000003,2000,-0.33333333333333331,0.59090909090909094,False
+alz,all,families,20,20,6,15,False,full,aligned,22,full aligned ParticleGAN 22,network,full aligned Without CellGemma 22,0.20000000000000001,2000,-0.15384615384615385,0.77812499999999807,False
+alz,all,families,20,20,6,15,False,full,aligned,22,full aligned ParticleGAN 22,network,full CellGemma only,-0.066666666666666652,2000,-0.79166666666666663,0.54545454545454541,False
+alz,all,families,20,20,6,15,False,full,aligned,22,full aligned ParticleGAN 22,fit,full original ParticleGAN 22,-0.033333333333333326,2000,-0.72727272727272729,0.58333333333333337,False
+alz,all,families,20,20,6,15,False,full,aligned,251,full aligned ParticleGAN 251,simple,full Mean,-0.033333333333333326,2000,-0.81818181818181812,0.72727272727272729,False
+alz,all,families,20,20,6,15,False,full,aligned,251,full aligned ParticleGAN 251,simple,full Median,0.23333333333333334,2000,-0.46153846153846145,0.81818181818181812,False
+alz,all,families,20,20,6,15,False,full,aligned,251,full aligned ParticleGAN 251,simple,full Direct ridge,-0.066666666666666652,2000,-0.5,0.30769230769230771,False
+alz,all,families,20,20,6,15,False,full,aligned,251,full aligned ParticleGAN 251,simple,full Reference ridge,-0.1333333333333333,2000,-0.81818181818181812,0.54545454545454553,False
+alz,all,families,20,20,6,15,False,full,aligned,251,full aligned ParticleGAN 251,simple,full Full ridge,-0.1333333333333333,2000,-0.72727272727272729,0.5,False
+alz,all,families,20,20,6,15,False,full,aligned,251,full aligned ParticleGAN 251,simple,chance,-0.033333333333333326,2000,-0.5,0.36363636363636365,False
+alz,all,families,20,20,6,15,False,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Starting examples 251,0,2000,0,0,False
+alz,all,families,20,20,6,15,False,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Example mean 251,-0.066666666666666652,2000,-0.30769230769230771,0.13636363636363635,False
+alz,all,families,20,20,6,15,False,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Uniform 251,-0.099999999999999978,2000,-0.72727272727272729,0.5,False
+alz,all,families,20,20,6,15,False,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Gaussian 251,0.1333333333333333,2000,-0.12499999999999994,0.54545454545454541,False
+alz,all,families,20,20,6,15,False,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Untrained 251,0.033333333333333326,2000,-0.63636363636363635,0.58333333333333337,False
+alz,all,families,20,20,6,15,False,full,aligned,251,full aligned ParticleGAN 251,controls,full original Pair fit,-0.033333333333333326,2000,-0.63636363636363635,0.54659090909090291,False
+alz,all,families,20,20,6,15,False,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Pair fit,0.033333333333333381,2000,-0.45454545454545453,0.66666666666666674,False
+alz,all,families,20,20,6,15,False,full,aligned,251,full aligned ParticleGAN 251,network,full aligned Without CellGemma 251,0,2000,0,0,False
+alz,all,families,20,20,6,15,False,full,aligned,251,full aligned ParticleGAN 251,network,full CellGemma only,-0.1333333333333333,2000,-0.86363636363636365,0.54166666666666674,False
+alz,all,families,20,20,6,15,False,full,aligned,251,full aligned ParticleGAN 251,fit,full original ParticleGAN 251,-0.19999999999999996,2000,-0.86392045454545452,0.5,False
+alz,matched,drugs,9,20,4,6,False,full,original,22,full original ParticleGAN 22,simple,full Mean,0.22222222222222232,1865,-0.5,1,False
+alz,matched,drugs,9,20,4,6,False,full,original,22,full original ParticleGAN 22,simple,full Median,0.55555555555555558,1865,0,1,False
+alz,matched,drugs,9,20,4,6,False,full,original,22,full original ParticleGAN 22,simple,full Direct ridge,0,1865,-1,1,False
+alz,matched,drugs,9,20,4,6,False,full,original,22,full original ParticleGAN 22,simple,full Reference ridge,-0.11111111111111094,1865,-1,1,False
+alz,matched,drugs,9,20,4,6,False,full,original,22,full original ParticleGAN 22,simple,full Full ridge,-0.2222222222222221,1865,-1,0,False
+alz,matched,drugs,9,20,4,6,False,full,original,22,full original ParticleGAN 22,simple,chance,0.16666666666666674,1865,-0.5,0.5,False
+alz,matched,drugs,9,20,4,6,False,full,original,22,full original ParticleGAN 22,controls,full original Starting examples 22,0,1865,-1,1,False
+alz,matched,drugs,9,20,4,6,False,full,original,22,full original ParticleGAN 22,controls,full original Example mean 22,0,1865,-1,1,False
+alz,matched,drugs,9,20,4,6,False,full,original,22,full original ParticleGAN 22,controls,full original Uniform 22,0.44444444444444453,1865,0,1,False
+alz,matched,drugs,9,20,4,6,False,full,original,22,full original ParticleGAN 22,controls,full original Gaussian 22,-0.2222222222222221,1865,-1,0,False
+alz,matched,drugs,9,20,4,6,False,full,original,22,full original ParticleGAN 22,controls,full original Untrained 22,0.22222222222222232,1865,-0.5,1,False
+alz,matched,drugs,9,20,4,6,False,full,original,22,full original ParticleGAN 22,controls,full original Pair fit,0,1865,-1,1,False
+alz,matched,drugs,9,20,4,6,False,full,original,22,full original ParticleGAN 22,controls,full aligned Pair fit,0,1865,-1,1,False
+alz,matched,drugs,9,20,4,6,False,full,original,22,full original ParticleGAN 22,network,full original Without CellGemma 22,0.22222222222222232,1865,0,1,False
+alz,matched,drugs,9,20,4,6,False,full,original,22,full original ParticleGAN 22,network,full CellGemma only,-0.11111111111111094,1865,-0.5,0,False
+alz,matched,drugs,9,20,4,6,False,full,original,251,full original ParticleGAN 251,simple,full Mean,0.44444444444444442,1865,0,1,False
+alz,matched,drugs,9,20,4,6,False,full,original,251,full original ParticleGAN 251,simple,full Median,0.77777777777777768,1865,0.5,1,True
+alz,matched,drugs,9,20,4,6,False,full,original,251,full original ParticleGAN 251,simple,full Direct ridge,0.2222222222222221,1865,0,1,False
+alz,matched,drugs,9,20,4,6,False,full,original,251,full original ParticleGAN 251,simple,full Reference ridge,0.11111111111111116,1865,0,1,False
+alz,matched,drugs,9,20,4,6,False,full,original,251,full original ParticleGAN 251,simple,full Full ridge,0,1865,0,0,False
+alz,matched,drugs,9,20,4,6,False,full,original,251,full original ParticleGAN 251,simple,chance,0.38888888888888884,1865,0,0.5,False
+alz,matched,drugs,9,20,4,6,False,full,original,251,full original ParticleGAN 251,controls,full original Starting examples 251,0,1865,0,0,False
+alz,matched,drugs,9,20,4,6,False,full,original,251,full original ParticleGAN 251,controls,full original Example mean 251,0.2222222222222221,1865,0,1,False
+alz,matched,drugs,9,20,4,6,False,full,original,251,full original ParticleGAN 251,controls,full original Uniform 251,0.22222222222222221,1865,0,1,False
+alz,matched,drugs,9,20,4,6,False,full,original,251,full original ParticleGAN 251,controls,full original Gaussian 251,0.33333333333333326,1865,0,1,False
+alz,matched,drugs,9,20,4,6,False,full,original,251,full original ParticleGAN 251,controls,full original Untrained 251,0.2222222222222221,1865,0,1,False
+alz,matched,drugs,9,20,4,6,False,full,original,251,full original ParticleGAN 251,controls,full original Pair fit,0.2222222222222221,1865,0,1,False
+alz,matched,drugs,9,20,4,6,False,full,original,251,full original ParticleGAN 251,controls,full aligned Pair fit,0.2222222222222221,1865,-0.5,1,False
+alz,matched,drugs,9,20,4,6,False,full,original,251,full original ParticleGAN 251,network,full original Without CellGemma 251,0.11111111111111116,1865,0,1,False
+alz,matched,drugs,9,20,4,6,False,full,original,251,full original ParticleGAN 251,network,full CellGemma only,0.11111111111111116,1865,0,1,False
+alz,matched,drugs,9,20,4,6,False,full,aligned,22,full aligned ParticleGAN 22,simple,full Mean,0.11111111111111116,1865,-1,1,False
+alz,matched,drugs,9,20,4,6,False,full,aligned,22,full aligned ParticleGAN 22,simple,full Median,0.44444444444444448,1865,-0.5,1,False
+alz,matched,drugs,9,20,4,6,False,full,aligned,22,full aligned ParticleGAN 22,simple,full Direct ridge,-0.11111111111111116,1865,-1,0.5,False
+alz,matched,drugs,9,20,4,6,False,full,aligned,22,full aligned ParticleGAN 22,simple,full Reference ridge,-0.2222222222222221,1865,-1,0.5,False
+alz,matched,drugs,9,20,4,6,False,full,aligned,22,full aligned ParticleGAN 22,simple,full Full ridge,-0.33333333333333326,1865,-1,0.5,False
+alz,matched,drugs,9,20,4,6,False,full,aligned,22,full aligned ParticleGAN 22,simple,chance,0.05555555555555558,1865,-0.5,0.5,False
+alz,matched,drugs,9,20,4,6,False,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Starting examples 22,-0.2222222222222221,1865,-1,0,False
+alz,matched,drugs,9,20,4,6,False,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Example mean 22,-0.11111111111111116,1865,-0.5,0,False
+alz,matched,drugs,9,20,4,6,False,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Uniform 22,0.33333333333333337,1865,-0.5,1,False
+alz,matched,drugs,9,20,4,6,False,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Gaussian 22,-0.11111111111111116,1865,-1,0.5,False
+alz,matched,drugs,9,20,4,6,False,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Untrained 22,0.11111111111111116,1865,-1,1,False
+alz,matched,drugs,9,20,4,6,False,full,aligned,22,full aligned ParticleGAN 22,controls,full original Pair fit,-0.11111111111111116,1865,-1,0.5,False
+alz,matched,drugs,9,20,4,6,False,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Pair fit,-0.11111111111111116,1865,-0.5,0,False
+alz,matched,drugs,9,20,4,6,False,full,aligned,22,full aligned ParticleGAN 22,network,full aligned Without CellGemma 22,0.33333333333333337,1865,-0.5,1,False
+alz,matched,drugs,9,20,4,6,False,full,aligned,22,full aligned ParticleGAN 22,network,full CellGemma only,-0.2222222222222221,1865,-1,1,False
+alz,matched,drugs,9,20,4,6,False,full,aligned,22,full aligned ParticleGAN 22,fit,full original ParticleGAN 22,-0.11111111111111116,1865,-1,1,False
+alz,matched,drugs,9,20,4,6,False,full,aligned,251,full aligned ParticleGAN 251,simple,full Mean,0.11111111111111116,1865,-1,1,False
+alz,matched,drugs,9,20,4,6,False,full,aligned,251,full aligned ParticleGAN 251,simple,full Median,0.44444444444444448,1865,0,1,False
+alz,matched,drugs,9,20,4,6,False,full,aligned,251,full aligned ParticleGAN 251,simple,full Direct ridge,-0.11111111111111116,1865,-0.5,0.5,False
+alz,matched,drugs,9,20,4,6,False,full,aligned,251,full aligned ParticleGAN 251,simple,full Reference ridge,-0.2222222222222221,1865,-1,0.5,False
+alz,matched,drugs,9,20,4,6,False,full,aligned,251,full aligned ParticleGAN 251,simple,full Full ridge,-0.33333333333333326,1865,-1,0.5,False
+alz,matched,drugs,9,20,4,6,False,full,aligned,251,full aligned ParticleGAN 251,simple,chance,0.05555555555555558,1865,-0.5,0.5,False
+alz,matched,drugs,9,20,4,6,False,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Starting examples 251,0,1865,0,0,False
+alz,matched,drugs,9,20,4,6,False,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Example mean 251,-0.11111111111111116,1865,-0.5,0,False
+alz,matched,drugs,9,20,4,6,False,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Uniform 251,-0.11111111111111105,1865,-1,1,False
+alz,matched,drugs,9,20,4,6,False,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Gaussian 251,0.22222222222222227,1865,-0.5,1,False
+alz,matched,drugs,9,20,4,6,False,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Untrained 251,-0.11111111111111116,1865,-1,1,False
+alz,matched,drugs,9,20,4,6,False,full,aligned,251,full aligned ParticleGAN 251,controls,full original Pair fit,-0.11111111111111116,1865,-0.5,0.5,False
+alz,matched,drugs,9,20,4,6,False,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Pair fit,-0.11111111111111116,1865,-0.5,0,False
+alz,matched,drugs,9,20,4,6,False,full,aligned,251,full aligned ParticleGAN 251,network,full aligned Without CellGemma 251,0,1865,0,0,False
+alz,matched,drugs,9,20,4,6,False,full,aligned,251,full aligned ParticleGAN 251,network,full CellGemma only,-0.2222222222222221,1865,-1,1,False
+alz,matched,drugs,9,20,4,6,False,full,aligned,251,full aligned ParticleGAN 251,fit,full original ParticleGAN 251,-0.33333333333333326,1865,-1,0.5,False
+alz,matched,drugs,9,20,4,6,False,excluded,original,22,excluded original ParticleGAN 22,simple,excluded Mean,0,1865,-1,1,False
+alz,matched,drugs,9,20,4,6,False,excluded,original,22,excluded original ParticleGAN 22,simple,excluded Median,0.33333333333333331,1865,0,1,False
+alz,matched,drugs,9,20,4,6,False,excluded,original,22,excluded original ParticleGAN 22,simple,excluded Direct ridge,-0.22222222222222232,1865,-1,0,False
+alz,matched,drugs,9,20,4,6,False,excluded,original,22,excluded original ParticleGAN 22,simple,excluded Reference ridge,-0.33333333333333326,1865,-1,0,False
+alz,matched,drugs,9,20,4,6,False,excluded,original,22,excluded original ParticleGAN 22,simple,excluded Full ridge,-0.44444444444444442,1865,-1,0,False
+alz,matched,drugs,9,20,4,6,False,excluded,original,22,excluded original ParticleGAN 22,simple,chance,-0.05555555555555558,1865,-0.5,0.5,False
+alz,matched,drugs,9,20,4,6,False,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Starting examples 22,0,1865,-0.5,0.5,False
+alz,matched,drugs,9,20,4,6,False,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Example mean 22,-0.11111111111111116,1865,-0.5,0,False
+alz,matched,drugs,9,20,4,6,False,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Uniform 22,-0.22222222222222232,1865,-1,0.5,False
+alz,matched,drugs,9,20,4,6,False,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Gaussian 22,0.1111111111111111,1865,0,0.5,False
+alz,matched,drugs,9,20,4,6,False,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Untrained 22,-0.11111111111111116,1865,-0.5,0,False
+alz,matched,drugs,9,20,4,6,False,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Pair fit,-0.11111111111111116,1865,-0.5,0,False
+alz,matched,drugs,9,20,4,6,False,excluded,original,22,excluded original ParticleGAN 22,controls,excluded aligned Pair fit,0.1111111111111111,1865,-0.5,1,False
+alz,matched,drugs,9,20,4,6,False,excluded,original,22,excluded original ParticleGAN 22,network,excluded original Without CellGemma 22,0,1865,-0.5,0.5,False
+alz,matched,drugs,9,20,4,6,False,excluded,original,22,excluded original ParticleGAN 22,network,excluded CellGemma only,-0.22222222222222232,1865,-1,1,False
+alz,matched,drugs,9,20,4,6,False,excluded,original,22,excluded original ParticleGAN 22,batch,full original ParticleGAN 22,-0.22222222222222232,1865,-1,1,False
+alz,matched,drugs,9,20,4,6,False,excluded,original,251,excluded original ParticleGAN 251,simple,excluded Mean,0.22222222222222221,1865,-0.5,1,False
+alz,matched,drugs,9,20,4,6,False,excluded,original,251,excluded original ParticleGAN 251,simple,excluded Median,0.55555555555555558,1865,0,1,False
+alz,matched,drugs,9,20,4,6,False,excluded,original,251,excluded original ParticleGAN 251,simple,excluded Direct ridge,-1.1102230246251565e-16,1865,-1,0.5,False
+alz,matched,drugs,9,20,4,6,False,excluded,original,251,excluded original ParticleGAN 251,simple,excluded Reference ridge,-0.11111111111111105,1865,-1,0.5,False
+alz,matched,drugs,9,20,4,6,False,excluded,original,251,excluded original ParticleGAN 251,simple,excluded Full ridge,-0.22222222222222221,1865,-1,0.5,False
+alz,matched,drugs,9,20,4,6,False,excluded,original,251,excluded original ParticleGAN 251,simple,chance,0.16666666666666663,1865,-0.5,0.5,False
+alz,matched,drugs,9,20,4,6,False,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Starting examples 251,0.33333333333333331,1865,0,1,False
+alz,matched,drugs,9,20,4,6,False,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Example mean 251,0.11111111111111105,1865,0,0.5,False
+alz,matched,drugs,9,20,4,6,False,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Uniform 251,0.11111111111111105,1865,-0.5,1,False
+alz,matched,drugs,9,20,4,6,False,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Gaussian 251,0.11111111111111105,1865,0,0.5,False
+alz,matched,drugs,9,20,4,6,False,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Untrained 251,0.22222222222222221,1865,0,1,False
+alz,matched,drugs,9,20,4,6,False,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Pair fit,0.11111111111111105,1865,0,0.5,False
+alz,matched,drugs,9,20,4,6,False,excluded,original,251,excluded original ParticleGAN 251,controls,excluded aligned Pair fit,0.33333333333333331,1865,0,1,False
+alz,matched,drugs,9,20,4,6,False,excluded,original,251,excluded original ParticleGAN 251,network,excluded original Without CellGemma 251,0.22222222222222221,1865,0,0.5,False
+alz,matched,drugs,9,20,4,6,False,excluded,original,251,excluded original ParticleGAN 251,network,excluded CellGemma only,-1.1102230246251565e-16,1865,-1,1,False
+alz,matched,drugs,9,20,4,6,False,excluded,original,251,excluded original ParticleGAN 251,batch,full original ParticleGAN 251,-0.22222222222222221,1865,-1,0.5,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,excluded Mean,0,1865,-1,1,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,excluded Median,0.33333333333333331,1865,0,1,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,excluded Direct ridge,-0.22222222222222232,1865,-1,0.5,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,excluded Reference ridge,-0.33333333333333326,1865,-1,0.5,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,excluded Full ridge,-0.44444444444444442,1865,-1,0.5,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,chance,-0.05555555555555558,1865,-0.5,0.5,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Starting examples 22,-0.11111111111111116,1865,-1,0,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Example mean 22,0,1865,0,0,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Uniform 22,-0.22222222222222232,1865,-1,1,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Gaussian 22,-0.22222222222222232,1865,-1,0,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Untrained 22,-0.11111111111111116,1865,-0.5,0.5,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded original Pair fit,-0.11111111111111116,1865,-0.5,0,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Pair fit,0.1111111111111111,1865,0,0.5,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,network,excluded aligned Without CellGemma 22,-0.11111111111111116,1865,-1,0,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,network,excluded CellGemma only,-0.22222222222222232,1865,-1,1,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,fit,excluded original ParticleGAN 22,0,1865,-0.5,0.5,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,batch,full aligned ParticleGAN 22,-0.11111111111111116,1865,-1,0.5,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,excluded Mean,0.11111111111111116,1865,-1,1,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,excluded Median,0.44444444444444448,1865,0,1,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,excluded Direct ridge,-0.11111111111111116,1865,-0.5,0.5,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,excluded Reference ridge,-0.2222222222222221,1865,-1,0.5,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,excluded Full ridge,-0.33333333333333326,1865,-1,0.5,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,chance,0.05555555555555558,1865,-0.5,0.5,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Starting examples 251,0.11111111111111116,1865,-0.5,1,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Example mean 251,0.11111111111111116,1865,0,1,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Uniform 251,0,1865,-1,1,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Gaussian 251,0.33333333333333337,1865,0,1,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Untrained 251,0.11111111111111116,1865,-0.5,1,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded original Pair fit,0,1865,-0.5,1,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Pair fit,0.22222222222222227,1865,0,1,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,network,excluded aligned Without CellGemma 251,0,1865,0,0,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,network,excluded CellGemma only,-0.11111111111111116,1865,-1,1,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,fit,excluded original ParticleGAN 251,-0.11111111111111105,1865,-0.5,1,False
+alz,matched,drugs,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,batch,full aligned ParticleGAN 251,0,1865,0,0,False
+alz,matched,families,9,20,4,6,False,full,original,22,full original ParticleGAN 22,simple,full Mean,0.33333333333333337,1865,-0.5,1,False
+alz,matched,families,9,20,4,6,False,full,original,22,full original ParticleGAN 22,simple,full Median,0.58333333333333337,1865,0,1,False
+alz,matched,families,9,20,4,6,False,full,original,22,full original ParticleGAN 22,simple,full Direct ridge,0,1865,-1,1,False
+alz,matched,families,9,20,4,6,False,full,original,22,full original ParticleGAN 22,simple,full Reference ridge,-0.083333333333333259,1865,-1,1,False
+alz,matched,families,9,20,4,6,False,full,original,22,full original ParticleGAN 22,simple,full Full ridge,-0.25,1865,-1,0,False
+alz,matched,families,9,20,4,6,False,full,original,22,full original ParticleGAN 22,simple,chance,0.16666666666666674,1865,-0.5,0.5,False
+alz,matched,families,9,20,4,6,False,full,original,22,full original ParticleGAN 22,controls,full original Starting examples 22,0,1865,-1,1,False
+alz,matched,families,9,20,4,6,False,full,original,22,full original ParticleGAN 22,controls,full original Example mean 22,0,1865,-1,1,False
+alz,matched,families,9,20,4,6,False,full,original,22,full original ParticleGAN 22,controls,full original Uniform 22,0.5,1865,0,1,False
+alz,matched,families,9,20,4,6,False,full,original,22,full original ParticleGAN 22,controls,full original Gaussian 22,-0.25,1865,-1,0,False
+alz,matched,families,9,20,4,6,False,full,original,22,full original ParticleGAN 22,controls,full original Untrained 22,0.25000000000000006,1865,-0.5,1,False
+alz,matched,families,9,20,4,6,False,full,original,22,full original ParticleGAN 22,controls,full original Pair fit,0,1865,-1,1,False
+alz,matched,families,9,20,4,6,False,full,original,22,full original ParticleGAN 22,controls,full aligned Pair fit,0,1865,-1,1,False
+alz,matched,families,9,20,4,6,False,full,original,22,full original ParticleGAN 22,network,full original Without CellGemma 22,0.25000000000000006,1865,0,1,False
+alz,matched,families,9,20,4,6,False,full,original,22,full original ParticleGAN 22,network,full CellGemma only,-0.083333333333333259,1865,-0.5,0,False
+alz,matched,families,9,20,4,6,False,full,original,251,full original ParticleGAN 251,simple,full Mean,0.58333333333333337,1865,0,1,False
+alz,matched,families,9,20,4,6,False,full,original,251,full original ParticleGAN 251,simple,full Median,0.83333333333333337,1865,0.5,1,True
+alz,matched,families,9,20,4,6,False,full,original,251,full original ParticleGAN 251,simple,full Direct ridge,0.25,1865,0,1,False
+alz,matched,families,9,20,4,6,False,full,original,251,full original ParticleGAN 251,simple,full Reference ridge,0.16666666666666674,1865,0,1,False
+alz,matched,families,9,20,4,6,False,full,original,251,full original ParticleGAN 251,simple,full Full ridge,0,1865,0,0,False
+alz,matched,families,9,20,4,6,False,full,original,251,full original ParticleGAN 251,simple,chance,0.41666666666666674,1865,0,0.5,False
+alz,matched,families,9,20,4,6,False,full,original,251,full original ParticleGAN 251,controls,full original Starting examples 251,0,1865,0,0,False
+alz,matched,families,9,20,4,6,False,full,original,251,full original ParticleGAN 251,controls,full original Example mean 251,0.25,1865,0,1,False
+alz,matched,families,9,20,4,6,False,full,original,251,full original ParticleGAN 251,controls,full original Uniform 251,0.25,1865,0,1,False
+alz,matched,families,9,20,4,6,False,full,original,251,full original ParticleGAN 251,controls,full original Gaussian 251,0.33333333333333337,1865,0,1,False
+alz,matched,families,9,20,4,6,False,full,original,251,full original ParticleGAN 251,controls,full original Untrained 251,0.25,1865,0,1,False
+alz,matched,families,9,20,4,6,False,full,original,251,full original ParticleGAN 251,controls,full original Pair fit,0.25,1865,0,1,False
+alz,matched,families,9,20,4,6,False,full,original,251,full original ParticleGAN 251,controls,full aligned Pair fit,0.25,1865,-0.5,1,False
+alz,matched,families,9,20,4,6,False,full,original,251,full original ParticleGAN 251,network,full original Without CellGemma 251,0.16666666666666674,1865,0,1,False
+alz,matched,families,9,20,4,6,False,full,original,251,full original ParticleGAN 251,network,full CellGemma only,0.16666666666666674,1865,0,1,False
+alz,matched,families,9,20,4,6,False,full,aligned,22,full aligned ParticleGAN 22,simple,full Mean,0.25,1865,-1,1,False
+alz,matched,families,9,20,4,6,False,full,aligned,22,full aligned ParticleGAN 22,simple,full Median,0.5,1865,-0.5,1,False
+alz,matched,families,9,20,4,6,False,full,aligned,22,full aligned ParticleGAN 22,simple,full Direct ridge,-0.08333333333333337,1865,-1,0.5,False
+alz,matched,families,9,20,4,6,False,full,aligned,22,full aligned ParticleGAN 22,simple,full Reference ridge,-0.16666666666666663,1865,-1,0.5,False
+alz,matched,families,9,20,4,6,False,full,aligned,22,full aligned ParticleGAN 22,simple,full Full ridge,-0.33333333333333337,1865,-1,0.5,False
+alz,matched,families,9,20,4,6,False,full,aligned,22,full aligned ParticleGAN 22,simple,chance,0.08333333333333337,1865,-0.5,0.5,False
+alz,matched,families,9,20,4,6,False,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Starting examples 22,-0.16666666666666663,1865,-1,0,False
+alz,matched,families,9,20,4,6,False,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Example mean 22,-0.08333333333333337,1865,-0.5,0,False
+alz,matched,families,9,20,4,6,False,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Uniform 22,0.41666666666666669,1865,-0.5,1,False
+alz,matched,families,9,20,4,6,False,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Gaussian 22,-0.08333333333333337,1865,-1,0.5,False
+alz,matched,families,9,20,4,6,False,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Untrained 22,0.16666666666666669,1865,-1,1,False
+alz,matched,families,9,20,4,6,False,full,aligned,22,full aligned ParticleGAN 22,controls,full original Pair fit,-0.08333333333333337,1865,-1,0.5,False
+alz,matched,families,9,20,4,6,False,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Pair fit,-0.08333333333333337,1865,-0.5,0,False
+alz,matched,families,9,20,4,6,False,full,aligned,22,full aligned ParticleGAN 22,network,full aligned Without CellGemma 22,0.33333333333333331,1865,-0.5,1,False
+alz,matched,families,9,20,4,6,False,full,aligned,22,full aligned ParticleGAN 22,network,full CellGemma only,-0.16666666666666663,1865,-1,1,False
+alz,matched,families,9,20,4,6,False,full,aligned,22,full aligned ParticleGAN 22,fit,full original ParticleGAN 22,-0.08333333333333337,1865,-1,1,False
+alz,matched,families,9,20,4,6,False,full,aligned,251,full aligned ParticleGAN 251,simple,full Mean,0.25,1865,-1,1,False
+alz,matched,families,9,20,4,6,False,full,aligned,251,full aligned ParticleGAN 251,simple,full Median,0.5,1865,0,1,False
+alz,matched,families,9,20,4,6,False,full,aligned,251,full aligned ParticleGAN 251,simple,full Direct ridge,-0.08333333333333337,1865,-0.5,0.5,False
+alz,matched,families,9,20,4,6,False,full,aligned,251,full aligned ParticleGAN 251,simple,full Reference ridge,-0.16666666666666663,1865,-1,0.5,False
+alz,matched,families,9,20,4,6,False,full,aligned,251,full aligned ParticleGAN 251,simple,full Full ridge,-0.33333333333333337,1865,-1,0.5,False
+alz,matched,families,9,20,4,6,False,full,aligned,251,full aligned ParticleGAN 251,simple,chance,0.08333333333333337,1865,-0.5,0.5,False
+alz,matched,families,9,20,4,6,False,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Starting examples 251,0,1865,0,0,False
+alz,matched,families,9,20,4,6,False,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Example mean 251,-0.08333333333333337,1865,-0.5,0,False
+alz,matched,families,9,20,4,6,False,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Uniform 251,-0.08333333333333337,1865,-1,1,False
+alz,matched,families,9,20,4,6,False,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Gaussian 251,0.25,1865,-0.5,1,False
+alz,matched,families,9,20,4,6,False,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Untrained 251,-0.08333333333333337,1865,-1,1,False
+alz,matched,families,9,20,4,6,False,full,aligned,251,full aligned ParticleGAN 251,controls,full original Pair fit,-0.08333333333333337,1865,-0.5,0.5,False
+alz,matched,families,9,20,4,6,False,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Pair fit,-0.08333333333333337,1865,-0.5,0,False
+alz,matched,families,9,20,4,6,False,full,aligned,251,full aligned ParticleGAN 251,network,full aligned Without CellGemma 251,0,1865,0,0,False
+alz,matched,families,9,20,4,6,False,full,aligned,251,full aligned ParticleGAN 251,network,full CellGemma only,-0.16666666666666663,1865,-1,1,False
+alz,matched,families,9,20,4,6,False,full,aligned,251,full aligned ParticleGAN 251,fit,full original ParticleGAN 251,-0.33333333333333337,1865,-1,0.5,False
+alz,matched,families,9,20,4,6,False,excluded,original,22,excluded original ParticleGAN 22,simple,excluded Mean,0.083333333333333315,1865,-1,1,False
+alz,matched,families,9,20,4,6,False,excluded,original,22,excluded original ParticleGAN 22,simple,excluded Median,0.33333333333333337,1865,0,1,False
+alz,matched,families,9,20,4,6,False,excluded,original,22,excluded original ParticleGAN 22,simple,excluded Direct ridge,-0.25000000000000006,1865,-1,0,False
+alz,matched,families,9,20,4,6,False,excluded,original,22,excluded original ParticleGAN 22,simple,excluded Reference ridge,-0.33333333333333331,1865,-1,0,False
+alz,matched,families,9,20,4,6,False,excluded,original,22,excluded original ParticleGAN 22,simple,excluded Full ridge,-0.5,1865,-1,0,False
+alz,matched,families,9,20,4,6,False,excluded,original,22,excluded original ParticleGAN 22,simple,chance,-0.083333333333333315,1865,-0.5,0.5,False
+alz,matched,families,9,20,4,6,False,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Starting examples 22,0,1865,-0.5,0.5,False
+alz,matched,families,9,20,4,6,False,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Example mean 22,-0.083333333333333426,1865,-0.5,0,False
+alz,matched,families,9,20,4,6,False,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Uniform 22,-0.33333333333333331,1865,-1,0.5,False
+alz,matched,families,9,20,4,6,False,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Gaussian 22,0.083333333333333315,1865,0,0.5,False
+alz,matched,families,9,20,4,6,False,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Untrained 22,-0.083333333333333426,1865,-0.5,0,False
+alz,matched,families,9,20,4,6,False,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Pair fit,-0.083333333333333426,1865,-0.5,0,False
+alz,matched,families,9,20,4,6,False,excluded,original,22,excluded original ParticleGAN 22,controls,excluded aligned Pair fit,0.083333333333333315,1865,-0.5,1,False
+alz,matched,families,9,20,4,6,False,excluded,original,22,excluded original ParticleGAN 22,network,excluded original Without CellGemma 22,0,1865,-0.5,0.5,False
+alz,matched,families,9,20,4,6,False,excluded,original,22,excluded original ParticleGAN 22,network,excluded CellGemma only,-0.25000000000000006,1865,-1,1,False
+alz,matched,families,9,20,4,6,False,excluded,original,22,excluded original ParticleGAN 22,batch,full original ParticleGAN 22,-0.25000000000000006,1865,-1,1,False
+alz,matched,families,9,20,4,6,False,excluded,original,251,excluded original ParticleGAN 251,simple,excluded Mean,0.25,1865,-0.5,1,False
+alz,matched,families,9,20,4,6,False,excluded,original,251,excluded original ParticleGAN 251,simple,excluded Median,0.5,1865,0,1,False
+alz,matched,families,9,20,4,6,False,excluded,original,251,excluded original ParticleGAN 251,simple,excluded Direct ridge,-0.08333333333333337,1865,-1,0.5,False
+alz,matched,families,9,20,4,6,False,excluded,original,251,excluded original ParticleGAN 251,simple,excluded Reference ridge,-0.16666666666666663,1865,-1,0.5,False
+alz,matched,families,9,20,4,6,False,excluded,original,251,excluded original ParticleGAN 251,simple,excluded Full ridge,-0.33333333333333337,1865,-1,0.5,False
+alz,matched,families,9,20,4,6,False,excluded,original,251,excluded original ParticleGAN 251,simple,chance,0.08333333333333337,1865,-0.5,0.5,False
+alz,matched,families,9,20,4,6,False,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Starting examples 251,0.25,1865,0,1,False
+alz,matched,families,9,20,4,6,False,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Example mean 251,0.083333333333333259,1865,0,0.5,False
+alz,matched,families,9,20,4,6,False,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Uniform 251,0.16666666666666669,1865,-0.5,1,False
+alz,matched,families,9,20,4,6,False,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Gaussian 251,0.083333333333333259,1865,0,0.5,False
+alz,matched,families,9,20,4,6,False,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Untrained 251,0.16666666666666669,1865,0,1,False
+alz,matched,families,9,20,4,6,False,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Pair fit,0.083333333333333259,1865,0,0.5,False
+alz,matched,families,9,20,4,6,False,excluded,original,251,excluded original ParticleGAN 251,controls,excluded aligned Pair fit,0.25,1865,0,1,False
+alz,matched,families,9,20,4,6,False,excluded,original,251,excluded original ParticleGAN 251,network,excluded original Without CellGemma 251,0.16666666666666669,1865,0,0.5,False
+alz,matched,families,9,20,4,6,False,excluded,original,251,excluded original ParticleGAN 251,network,excluded CellGemma only,-0.08333333333333337,1865,-1,1,False
+alz,matched,families,9,20,4,6,False,excluded,original,251,excluded original ParticleGAN 251,batch,full original ParticleGAN 251,-0.33333333333333337,1865,-1,0.5,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,excluded Mean,0.083333333333333315,1865,-1,1,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,excluded Median,0.33333333333333337,1865,0,1,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,excluded Direct ridge,-0.25000000000000006,1865,-1,0.5,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,excluded Reference ridge,-0.33333333333333331,1865,-1,0.5,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,excluded Full ridge,-0.5,1865,-1,0.5,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,chance,-0.083333333333333315,1865,-0.5,0.5,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Starting examples 22,-0.16666666666666669,1865,-1,0,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Example mean 22,0,1865,0,0,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Uniform 22,-0.33333333333333331,1865,-1,1,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Gaussian 22,-0.25000000000000006,1865,-1,0,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Untrained 22,-0.083333333333333426,1865,-0.5,0.5,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded original Pair fit,-0.083333333333333426,1865,-0.5,0,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Pair fit,0.083333333333333315,1865,0,0.5,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,network,excluded aligned Without CellGemma 22,-0.16666666666666669,1865,-1,0,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,network,excluded CellGemma only,-0.25000000000000006,1865,-1,1,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,fit,excluded original ParticleGAN 22,0,1865,-0.5,0.5,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,22,excluded aligned ParticleGAN 22,batch,full aligned ParticleGAN 22,-0.16666666666666669,1865,-1,0.5,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,excluded Mean,0.25,1865,-1,1,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,excluded Median,0.5,1865,0,1,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,excluded Direct ridge,-0.08333333333333337,1865,-0.5,0.5,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,excluded Reference ridge,-0.16666666666666663,1865,-1,0.5,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,excluded Full ridge,-0.33333333333333337,1865,-1,0.5,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,chance,0.08333333333333337,1865,-0.5,0.5,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Starting examples 251,0.16666666666666669,1865,-0.5,1,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Example mean 251,0.16666666666666669,1865,0,1,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Uniform 251,0.16666666666666669,1865,-1,1,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Gaussian 251,0.33333333333333331,1865,0,1,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Untrained 251,0.16666666666666669,1865,-0.5,1,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded original Pair fit,0.083333333333333259,1865,-0.5,1,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Pair fit,0.25,1865,0,1,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,network,excluded aligned Without CellGemma 251,0,1865,0,0,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,network,excluded CellGemma only,-0.08333333333333337,1865,-1,1,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,fit,excluded original ParticleGAN 251,0,1865,-0.5,1,False
+alz,matched,families,9,20,4,6,False,excluded,aligned,251,excluded aligned ParticleGAN 251,batch,full aligned ParticleGAN 251,0,1865,0,0,False
+osteo,all,drugs,2633,2633,112,2395,True,full,original,22,full original ParticleGAN 22,simple,full Mean,0.0041777440182301229,2000,-0.057456664542142287,0.07068915011873185,False
+osteo,all,drugs,2633,2633,112,2395,True,full,original,22,full original ParticleGAN 22,simple,full Median,0.0011393847322446193,2000,-0.064384945163219576,0.068798420398251139,False
+osteo,all,drugs,2633,2633,112,2395,True,full,original,22,full original ParticleGAN 22,simple,full Direct ridge,-0.015571591340676094,2000,-0.077568458425927314,0.046249702361403189,False
+osteo,all,drugs,2633,2633,112,2395,True,full,original,22,full original ParticleGAN 22,simple,full Reference ridge,-0.020129130269654349,2000,-0.083405521350357462,0.043339854860424673,False
+osteo,all,drugs,2633,2633,112,2395,True,full,original,22,full original ParticleGAN 22,simple,full Full ridge,-0.019369540448157863,2000,-0.084938224832868239,0.04615244415544708,False
+osteo,all,drugs,2633,2633,112,2395,True,full,original,22,full original ParticleGAN 22,simple,chance,0.037409798708697428,2000,-0.01657430855062797,0.087032909687299362,False
+osteo,all,drugs,2633,2633,112,2395,True,full,original,22,full original ParticleGAN 22,controls,full original Starting examples 22,-0.012913026965438612,2000,-0.045697352260214222,0.017803965617055523,False
+osteo,all,drugs,2633,2633,112,2395,True,full,original,22,full original ParticleGAN 22,controls,full original Example mean 22,-0.014052411697683231,2000,-0.054290947681142759,0.024929922656637703,False
+osteo,all,drugs,2633,2633,112,2395,True,full,original,22,full original ParticleGAN 22,controls,full original Uniform 22,0.030003797949107569,2000,-0.046967972610336563,0.10634818497905354,False
+osteo,all,drugs,2633,2633,112,2395,True,full,original,22,full original ParticleGAN 22,controls,full original Gaussian 22,-0.010634257500949484,2000,-0.049946841139362728,0.027586053487899314,False
+osteo,all,drugs,2633,2633,112,2395,True,full,original,22,full original ParticleGAN 22,controls,full original Untrained 22,-0.019749335358906106,2000,-0.090735505723753107,0.051432875975250536,False
+osteo,all,drugs,2633,2633,112,2395,True,full,original,22,full original ParticleGAN 22,controls,full original Pair fit,-0.018230155715913354,2000,-0.054971107003546037,0.015727076058417201,False
+osteo,all,drugs,2633,2633,112,2395,True,full,original,22,full original ParticleGAN 22,controls,full aligned Pair fit,-0.012913026965438612,2000,-0.049906259799184088,0.024441452350708378,False
+osteo,all,drugs,2633,2633,112,2395,True,full,original,22,full original ParticleGAN 22,network,full original Without CellGemma 22,0.0026585643752373711,2000,-0.05139257745570399,0.056695366131809172,False
+osteo,all,drugs,2633,2633,112,2395,True,full,original,22,full original ParticleGAN 22,network,full CellGemma only,0.048233953665020923,2000,-0.048761617953724135,0.14072565625205363,False
+osteo,all,drugs,2633,2633,112,2395,True,full,original,251,full original ParticleGAN 251,simple,full Mean,0.014812001519179607,2000,-0.03659221931898355,0.063220778367193309,False
+osteo,all,drugs,2633,2633,112,2395,True,full,original,251,full original ParticleGAN 251,simple,full Median,0.011773642233194104,2000,-0.036657856912402767,0.061385673987992523,False
+osteo,all,drugs,2633,2633,112,2395,True,full,original,251,full original ParticleGAN 251,simple,full Direct ridge,-0.0049373338397266098,2000,-0.057146521712576143,0.048898148785996243,False
+osteo,all,drugs,2633,2633,112,2395,True,full,original,251,full original ParticleGAN 251,simple,full Reference ridge,-0.0094948727687048651,2000,-0.059632988151506236,0.041917749257747508,False
+osteo,all,drugs,2633,2633,112,2395,True,full,original,251,full original ParticleGAN 251,simple,full Full ridge,-0.0087352829472083782,2000,-0.065207122093024178,0.049022430079505096,False
+osteo,all,drugs,2633,2633,112,2395,True,full,original,251,full original ParticleGAN 251,simple,chance,0.048044056209646913,2000,-0.0037732031763719944,0.10139898478023215,False
+osteo,all,drugs,2633,2633,112,2395,True,full,original,251,full original ParticleGAN 251,controls,full original Starting examples 251,0.0026585643752374821,2000,-0.015760294080921364,0.022351106165803825,False
+osteo,all,drugs,2633,2633,112,2395,True,full,original,251,full original ParticleGAN 251,controls,full original Example mean 251,-0.01139384732244586,2000,-0.047899779136464489,0.02329155412179577,False
+osteo,all,drugs,2633,2633,112,2395,True,full,original,251,full original ParticleGAN 251,controls,full original Uniform 251,-0.017850360805165222,2000,-0.077436234647440219,0.042844284428442882,False
+osteo,all,drugs,2633,2633,112,2395,True,full,original,251,full original ParticleGAN 251,controls,full original Gaussian 251,0.00037979491074813243,2000,-0.028795798326270633,0.029885366977330522,False
+osteo,all,drugs,2633,2633,112,2395,True,full,original,251,full original ParticleGAN 251,controls,full original Untrained 251,0.0053171287504747422,2000,-0.055739729142172595,0.066533059563018762,False
+osteo,all,drugs,2633,2633,112,2395,True,full,original,251,full original ParticleGAN 251,controls,full original Pair fit,-0.0075958982149638699,2000,-0.044403632525666377,0.028381078782864087,False
+osteo,all,drugs,2633,2633,112,2395,True,full,original,251,full original ParticleGAN 251,controls,full aligned Pair fit,-0.0022787694644891276,2000,-0.039360716836189254,0.03458185814171242,False
+osteo,all,drugs,2633,2633,112,2395,True,full,original,251,full original ParticleGAN 251,network,full original Without CellGemma 251,0.00075958982149637588,2000,-0.034787058300847808,0.03404061276943797,False
+osteo,all,drugs,2633,2633,112,2395,True,full,original,251,full original ParticleGAN 251,network,full CellGemma only,0.058868211165970408,2000,-0.017694830069897718,0.13278179230466744,False
+osteo,all,drugs,2633,2633,112,2395,True,full,aligned,22,full aligned ParticleGAN 22,simple,full Mean,0.032662362324344829,2000,-0.035213580332570278,0.10029706043047371,False
+osteo,all,drugs,2633,2633,112,2395,True,full,aligned,22,full aligned ParticleGAN 22,simple,full Median,0.029624003038359326,2000,-0.034078484187510985,0.092259841588945637,False
+osteo,all,drugs,2633,2633,112,2395,True,full,aligned,22,full aligned ParticleGAN 22,simple,full Direct ridge,0.012913026965438612,2000,-0.04650305534795874,0.071644750050191622,False
+osteo,all,drugs,2633,2633,112,2395,True,full,aligned,22,full aligned ParticleGAN 22,simple,full Reference ridge,0.0083554880364603568,2000,-0.051721856683569052,0.065643909450235127,False
+osteo,all,drugs,2633,2633,112,2395,True,full,aligned,22,full aligned ParticleGAN 22,simple,full Full ridge,0.0091150778579568437,2000,-0.054518196254397341,0.071487887388186927,False
+osteo,all,drugs,2633,2633,112,2395,True,full,aligned,22,full aligned ParticleGAN 22,simple,chance,0.065894417014812134,2000,0.011088866978389298,0.11661558529909248,True
+osteo,all,drugs,2633,2633,112,2395,True,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Starting examples 22,0,2000,-0.016303545816892941,0.016583342476545904,False
+osteo,all,drugs,2633,2633,112,2395,True,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Example mean 22,0.013672616786935099,2000,-0.026834897665445296,0.054874399519783068,False
+osteo,all,drugs,2633,2633,112,2395,True,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Uniform 22,0.058488416255222275,2000,-0.016507124616675257,0.12845303441704625,False
+osteo,all,drugs,2633,2633,112,2395,True,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Gaussian 22,0.0094948727687048651,2000,-0.021041651024851647,0.038607929532957642,False
+osteo,all,drugs,2633,2633,112,2395,True,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Untrained 22,0.0087352829472086002,2000,-0.047072522385022526,0.066219891771205214,False
+osteo,all,drugs,2633,2633,112,2395,True,full,aligned,22,full aligned ParticleGAN 22,controls,full original Pair fit,0.010254462590201352,2000,-0.033046083150637715,0.052650894464323646,False
+osteo,all,drugs,2633,2633,112,2395,True,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Pair fit,0.015571591340676094,2000,-0.02549742144112653,0.057334022235685414,False
+osteo,all,drugs,2633,2633,112,2395,True,full,aligned,22,full aligned ParticleGAN 22,network,full aligned Without CellGemma 22,-0.0011393847322445083,2000,-0.052036519403469685,0.049732075961643432,False
+osteo,all,drugs,2633,2633,112,2395,True,full,aligned,22,full aligned ParticleGAN 22,network,full CellGemma only,0.07671857197113563,2000,-0.0041178618163471483,0.15622057643059106,False
+osteo,all,drugs,2633,2633,112,2395,True,full,aligned,22,full aligned ParticleGAN 22,fit,full original ParticleGAN 22,0.028484618306114706,2000,-0.024492545360608457,0.079942092771185469,False
+osteo,all,drugs,2633,2633,112,2395,True,full,aligned,251,full aligned ParticleGAN 251,simple,full Mean,0.020129130269654238,2000,-0.018474660024692145,0.060437895210619492,False
+osteo,all,drugs,2633,2633,112,2395,True,full,aligned,251,full aligned ParticleGAN 251,simple,full Median,0.017090770983668735,2000,-0.030396406685501278,0.064529015475718862,False
+osteo,all,drugs,2633,2633,112,2395,True,full,aligned,251,full aligned ParticleGAN 251,simple,full Direct ridge,0.00037979491074802141,2000,-0.041562202125869113,0.045096159726708461,False
+osteo,all,drugs,2633,2633,112,2395,True,full,aligned,251,full aligned ParticleGAN 251,simple,full Reference ridge,-0.0041777440182302339,2000,-0.047523184639009945,0.041523817657603962,False
+osteo,all,drugs,2633,2633,112,2395,True,full,aligned,251,full aligned ParticleGAN 251,simple,full Full ridge,-0.003418154196733747,2000,-0.046624847566166375,0.039230177762745955,False
+osteo,all,drugs,2633,2633,112,2395,True,full,aligned,251,full aligned ParticleGAN 251,simple,chance,0.053361184960121544,2000,-0.002187570948986257,0.11123288902923968,False
+osteo,all,drugs,2633,2633,112,2395,True,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Starting examples 251,0.0018989745537408842,2000,-0.05636895917011836,0.06111197676110449,False
+osteo,all,drugs,2633,2633,112,2395,True,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Example mean 251,-0.0053171287504747422,2000,-0.056360449358060054,0.044761285743959316,False
+osteo,all,drugs,2633,2633,112,2395,True,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Uniform 251,-0.012533232054690591,2000,-0.067804830317262546,0.041449866075300074,False
+osteo,all,drugs,2633,2633,112,2395,True,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Gaussian 251,-0.0015191796429929738,2000,-0.061373031685518747,0.061298856600434826,False
+osteo,all,drugs,2633,2633,112,2395,True,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Untrained 251,0.010634257500949373,2000,-0.053632198876500572,0.075202071340249615,False
+osteo,all,drugs,2633,2633,112,2395,True,full,aligned,251,full aligned ParticleGAN 251,controls,full original Pair fit,-0.0022787694644892387,2000,-0.054990683393370397,0.049112087949033031,False
+osteo,all,drugs,2633,2633,112,2395,True,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Pair fit,0.0030383592859855035,2000,-0.047838867102261845,0.052720650042028784,False
+osteo,all,drugs,2633,2633,112,2395,True,full,aligned,251,full aligned ParticleGAN 251,network,full aligned Without CellGemma 251,0.014052411697683231,2000,-0.019704854964467309,0.047700677916042669,False
+osteo,all,drugs,2633,2633,112,2395,True,full,aligned,251,full aligned ParticleGAN 251,network,full CellGemma only,0.064185339916445039,2000,-0.016993273332602903,0.14459751909729077,False
+osteo,all,drugs,2633,2633,112,2395,True,full,aligned,251,full aligned ParticleGAN 251,fit,full original ParticleGAN 251,0.0053171287504746312,2000,-0.047392493263335791,0.058135231345357134,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,original,22,excluded original ParticleGAN 22,simple,excluded Mean,0.017090770983668735,2000,-0.035382514743346749,0.069565567682372403,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,original,22,excluded original ParticleGAN 22,simple,excluded Median,0.014052411697683231,2000,-0.037982963580723048,0.06422413869662183,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,original,22,excluded original ParticleGAN 22,simple,excluded Direct ridge,0.0083554880364602457,2000,-0.040704068680781552,0.056771546363078365,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,original,22,excluded original ParticleGAN 22,simple,excluded Reference ridge,0.0087352829472084892,2000,-0.042354563034120961,0.057475506293906541,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,original,22,excluded original ParticleGAN 22,simple,excluded Full ridge,0.0060767185719711181,2000,-0.047224434586447123,0.05519318303947629,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,original,22,excluded original ParticleGAN 22,simple,chance,0.05032282567413604,2000,0.0013946139632423002,0.099401632553894795,True
+osteo,all,drugs,2633,2633,112,2395,True,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Starting examples 22,0.017850360805165222,2000,-0.024563812094439169,0.058320917479434242,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Example mean 22,0.028104823395366463,2000,-0.01759347339883955,0.076934322986954268,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Uniform 22,0.031143182681351966,2000,-0.028738297536264862,0.091425060277106729,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Gaussian 22,0.023167489555639964,2000,-0.011515673992008018,0.058536424679153154,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Untrained 22,0.014812001519179607,2000,-0.041307061054910041,0.06847202159126127,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Pair fit,0.034181541967337581,2000,-0.013439875862406563,0.082306120425953533,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,original,22,excluded original ParticleGAN 22,controls,excluded aligned Pair fit,0.032662362324344829,2000,-0.010630313363239188,0.077864010790287014,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,original,22,excluded original ParticleGAN 22,network,excluded original Without CellGemma 22,0.0015191796429927518,2000,-0.039824596540307788,0.042560790273556678,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,original,22,excluded original ParticleGAN 22,network,excluded CellGemma only,0.050132928218761919,2000,-0.036232564950101583,0.1310725044734857,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,original,22,excluded original ParticleGAN 22,batch,full original ParticleGAN 22,0.012913026965438612,2000,-0.031459970632711193,0.061821661558290275,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,original,251,excluded original ParticleGAN 251,simple,excluded Mean,-0.0083554880364603568,2000,-0.065631600759683273,0.050985440086958649,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,original,251,excluded original ParticleGAN 251,simple,excluded Median,-0.01139384732244586,2000,-0.069663533304852671,0.046272719153306184,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,original,251,excluded original ParticleGAN 251,simple,excluded Direct ridge,-0.017090770983668846,2000,-0.074116729092047709,0.040097501636807455,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,original,251,excluded original ParticleGAN 251,simple,excluded Reference ridge,-0.016710976072920602,2000,-0.073800258495230323,0.039065881215693182,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,original,251,excluded original ParticleGAN 251,simple,excluded Full ridge,-0.019369540448157974,2000,-0.079822051318983386,0.0390388526361473,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,original,251,excluded original ParticleGAN 251,simple,chance,0.024876566654006949,2000,-0.025409018155217553,0.07687163602945267,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Starting examples 251,0.013292821876186856,2000,-0.028738181510429076,0.053102560974417908,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Example mean 251,0.010254462590201352,2000,-0.027692071026723067,0.049844370627689663,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Uniform 251,-0.022787694644891832,2000,-0.083102564126856293,0.038956663685326978,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Gaussian 251,0.0030383592859856146,2000,-0.043631932004846247,0.052202759290409836,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Untrained 251,0.0056969236612229857,2000,-0.067833785348424075,0.078864433053813299,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Pair fit,0.0087352829472084892,2000,-0.028361122138415171,0.045672589366190453,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,original,251,excluded original ParticleGAN 251,controls,excluded aligned Pair fit,0.0072161033042157374,2000,-0.025480342961759897,0.041595237520365987,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,original,251,excluded original ParticleGAN 251,network,excluded original Without CellGemma 251,-0.0083554880364602457,2000,-0.051647361585187561,0.035556965479601306,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,original,251,excluded original ParticleGAN 251,network,excluded CellGemma only,0.024686669198632827,2000,-0.063721515574379606,0.10852720212721105,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,original,251,excluded original ParticleGAN 251,batch,full original ParticleGAN 251,-0.023167489555639964,2000,-0.065054001410213155,0.017328701878860011,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,excluded Mean,0.041777440182301451,2000,-0.0099821910496592919,0.094547254350317564,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,excluded Median,0.038739080896315947,2000,-0.0095435399360561356,0.087834046674547889,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,excluded Direct ridge,0.033042157235092962,2000,-0.015224610998096385,0.083053554672409144,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,excluded Reference ridge,0.033421952145841205,2000,-0.015049516548938765,0.081459754467950687,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,excluded Full ridge,0.030763387770603834,2000,-0.019767767705898935,0.079629963382537125,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,chance,0.075009494872768756,2000,0.021737757437068343,0.12539000809202536,True
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Starting examples 22,0.027345233573869976,2000,-0.013265518729629588,0.067505081400826922,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Example mean 22,0.055070262058488417,2000,0.0050444075333710868,0.102853868692447,True
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Uniform 22,0.055829851879984682,2000,0.000709399870835856,0.11295598099740622,True
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Gaussian 22,0.027725028484618219,2000,-0.010119467746169813,0.066882953851824328,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Untrained 22,0.039498670717812323,2000,-0.01471256287607226,0.092723082688466893,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded original Pair fit,0.058868211165970297,2000,0.006272375652704415,0.10942177583437089,True
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Pair fit,0.057349031522977545,2000,0.010613729054001559,0.10319418576288271,True
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,network,excluded aligned Without CellGemma 22,0.012153437143942236,2000,-0.02462237415767618,0.048401040821618176,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,network,excluded CellGemma only,0.074819597417394634,2000,-0.0095798293173979827,0.15348759592137035,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,fit,excluded original ParticleGAN 22,0.024686669198632716,2000,-0.0045969675945125212,0.055483237978860553,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,batch,full aligned ParticleGAN 22,0.0091150778579566216,2000,-0.040218330221840869,0.060698449538395496,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,excluded Mean,-0.018609950626661709,2000,-0.077866448044918074,0.042660223263790667,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,excluded Median,-0.021648309912647212,2000,-0.080233251778238396,0.037460729977316455,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,excluded Direct ridge,-0.027345233573870198,2000,-0.087034603560500245,0.032337341791846247,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,excluded Reference ridge,-0.026965438663121954,2000,-0.085387635449931887,0.031842735775570605,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,excluded Full ridge,-0.029624003038359326,2000,-0.094191419565493137,0.030979816798633958,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,chance,0.014622104063805597,2000,-0.035174431441820801,0.066349825357428824,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Starting examples 251,0.00037979491074824345,2000,-0.045009341637010272,0.042598521901359161,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Example mean 251,-0.0053171287504747422,2000,-0.04525183675437372,0.033465217992260002,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Uniform 251,-0.033042157235093184,2000,-0.094656898285447114,0.029120395992229632,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Gaussian 251,-0.0011393847322447304,2000,-0.037948934543097092,0.038774679367782207,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Untrained 251,-0.0045575389289783663,2000,-0.076477083305199409,0.072692226621388398,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded original Pair fit,-0.0015191796429928628,2000,-0.042760303782922962,0.039292563394438568,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Pair fit,-0.0030383592859856146,2000,-0.03693630173461724,0.030586214470762388,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,network,excluded aligned Without CellGemma 251,-0.0075958982149639809,2000,-0.053897308913694285,0.035825967361200542,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,network,excluded CellGemma only,0.014432206608431475,2000,-0.075871262641304366,0.10230509098419734,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,fit,excluded original ParticleGAN 251,-0.010254462590201352,2000,-0.046541461181326856,0.028344967877350941,False
+osteo,all,drugs,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,batch,full aligned ParticleGAN 251,-0.038739080896315947,2000,-0.10089119599103502,0.019110139553661584,False
+osteo,all,families,2633,2633,112,2395,True,full,original,22,full original ParticleGAN 22,simple,full Mean,-0.007341684064022358,2000,-0.063842722671232102,0.0536261195146659,False
+osteo,all,families,2633,2633,112,2395,True,full,original,22,full original ParticleGAN 22,simple,full Median,-0.012421711899791354,2000,-0.072372483398067317,0.049605242548589008,False
+osteo,all,families,2633,2633,112,2395,True,full,original,22,full original ParticleGAN 22,simple,full Direct ridge,-0.02599164926931119,2000,-0.08471171644514694,0.031926549086161903,False
+osteo,all,families,2633,2633,112,2395,True,full,original,22,full original ParticleGAN 22,simple,full Reference ridge,-0.030967292971468385,2000,-0.08955661219986806,0.026947934103833449,False
+osteo,all,families,2633,2633,112,2395,True,full,original,22,full original ParticleGAN 22,simple,full Full ridge,-0.03121085594989581,2000,-0.092321685947458723,0.029269316429238263,False
+osteo,all,families,2633,2633,112,2395,True,full,original,22,full original ParticleGAN 22,simple,chance,0.025817675713291521,2000,-0.025472698298417282,0.075128266862445128,False
+osteo,all,families,2633,2633,112,2395,True,full,original,22,full original ParticleGAN 22,controls,full original Starting examples 22,-0.01524008350730699,2000,-0.049901268124972926,0.016869187852809796,False
+osteo,all,families,2633,2633,112,2395,True,full,original,22,full original ParticleGAN 22,controls,full original Example mean 22,-0.017536534446764174,2000,-0.059706527018720958,0.022774601455090197,False
+osteo,all,families,2633,2633,112,2395,True,full,original,22,full original ParticleGAN 22,controls,full original Uniform 22,0.01443980514961718,2000,-0.056684113599073917,0.085946799925481279,False
+osteo,all,families,2633,2633,112,2395,True,full,original,22,full original ParticleGAN 22,controls,full original Gaussian 22,-0.014439805149617291,2000,-0.054532696058821634,0.024454662985097329,False
+osteo,all,families,2633,2633,112,2395,True,full,original,22,full original ParticleGAN 22,controls,full original Untrained 22,-0.030619345859429492,2000,-0.096854902077566613,0.037840312188684763,False
+osteo,all,families,2633,2633,112,2395,True,full,original,22,full original ParticleGAN 22,controls,full original Pair fit,-0.020702853166318813,2000,-0.05894941278900228,0.014302221999799886,False
+osteo,all,families,2633,2633,112,2395,True,full,original,22,full original ParticleGAN 22,controls,full aligned Pair fit,-0.014961725817675853,2000,-0.051820568961293383,0.024425579019073516,False
+osteo,all,families,2633,2633,112,2395,True,full,original,22,full original ParticleGAN 22,network,full original Without CellGemma 22,-0.0020876826722339148,2000,-0.054539870319163984,0.051175641524105572,False
+osteo,all,families,2633,2633,112,2395,True,full,original,22,full original ParticleGAN 22,network,full CellGemma only,0.029958246346555195,2000,-0.061436200506881269,0.11907054448839091,False
+osteo,all,families,2633,2633,112,2395,True,full,original,251,full original ParticleGAN 251,simple,full Mean,0.011134307585247027,2000,-0.040773742113709752,0.059790577873626655,False
+osteo,all,families,2633,2633,112,2395,True,full,original,251,full original ParticleGAN 251,simple,full Median,0.0060542797494780309,2000,-0.039654299296028615,0.055771202542024591,False
+osteo,all,families,2633,2633,112,2395,True,full,original,251,full original ParticleGAN 251,simple,full Direct ridge,-0.0075156576200418046,2000,-0.059241678885814039,0.046844046897531189,False
+osteo,all,families,2633,2633,112,2395,True,full,original,251,full original ParticleGAN 251,simple,full Reference ridge,-0.012491301322199,2000,-0.066222608554612553,0.041655881383792302,False
+osteo,all,families,2633,2633,112,2395,True,full,original,251,full original ParticleGAN 251,simple,full Full ridge,-0.012734864300626425,2000,-0.068792498735845781,0.046602347362233613,False
+osteo,all,families,2633,2633,112,2395,True,full,original,251,full original ParticleGAN 251,simple,chance,0.044293667362560907,2000,-0.0094617266268287262,0.0979474692149781,False
+osteo,all,families,2633,2633,112,2395,True,full,original,251,full original ParticleGAN 251,controls,full original Starting examples 251,0.0045929018789143683,2000,-0.014996488319297447,0.02508026374688942,False
+osteo,all,families,2633,2633,112,2395,True,full,original,251,full original ParticleGAN 251,controls,full original Example mean 251,-0.0061934585942936549,2000,-0.042545040197861303,0.027639406671573139,False
+osteo,all,families,2633,2633,112,2395,True,full,original,251,full original ParticleGAN 251,controls,full original Uniform 251,-0.021433542101600533,2000,-0.082482106641579789,0.040934324321236032,False
+osteo,all,families,2633,2633,112,2395,True,full,original,251,full original ParticleGAN 251,controls,full original Gaussian 251,0.00031315240083507057,2000,-0.028228530623332613,0.029953189645048138,False
+osteo,all,families,2633,2633,112,2395,True,full,original,251,full original ParticleGAN 251,controls,full original Untrained 251,-0.0027139874739040559,2000,-0.064499901574851901,0.059498988998500882,False
+osteo,all,families,2633,2633,112,2395,True,full,original,251,full original ParticleGAN 251,controls,full original Pair fit,-0.0022268615170494277,2000,-0.039018853965975639,0.032343694596020385,False
+osteo,all,families,2633,2633,112,2395,True,full,original,251,full original ParticleGAN 251,controls,full aligned Pair fit,0.0035142658315935327,2000,-0.035217655292601902,0.040352991732831418,False
+osteo,all,families,2633,2633,112,2395,True,full,original,251,full original ParticleGAN 251,network,full original Without CellGemma 251,-0.0016353514265832203,2000,-0.035873060508110448,0.031736595612169696,False
+osteo,all,families,2633,2633,112,2395,True,full,original,251,full original ParticleGAN 251,network,full CellGemma only,0.048434237995824581,2000,-0.02823435726858544,0.12419083988827744,False
+osteo,all,families,2633,2633,112,2395,True,full,aligned,22,full aligned ParticleGAN 22,simple,full Mean,0.023173277661795444,2000,-0.041086749864881839,0.089497428449352531,False
+osteo,all,families,2633,2633,112,2395,True,full,aligned,22,full aligned ParticleGAN 22,simple,full Median,0.018093249826026447,2000,-0.040799477561114905,0.077982049310207358,False
+osteo,all,families,2633,2633,112,2395,True,full,aligned,22,full aligned ParticleGAN 22,simple,full Direct ridge,0.0045233124565066118,2000,-0.053041674923345009,0.060474392477132301,False
+osteo,all,families,2633,2633,112,2395,True,full,aligned,22,full aligned ParticleGAN 22,simple,full Reference ridge,-0.00045233124565058347,2000,-0.057763593847819143,0.055202151851054815,False
+osteo,all,families,2633,2633,112,2395,True,full,aligned,22,full aligned ParticleGAN 22,simple,full Full ridge,-0.00069589422407800861,2000,-0.062579766289091718,0.058830183207805087,False
+osteo,all,families,2633,2633,112,2395,True,full,aligned,22,full aligned ParticleGAN 22,simple,chance,0.056332637439109323,2000,0.0030633952275653546,0.10769918558985821,True
+osteo,all,families,2633,2633,112,2395,True,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Starting examples 22,0.00062630480167014113,2000,-0.016096226752503405,0.017874220364042213,False
+osteo,all,families,2633,2633,112,2395,True,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Example mean 22,0.013048016701461496,2000,-0.029039606067150392,0.055940439433515038,False
+osteo,all,families,2633,2633,112,2395,True,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Uniform 22,0.044954766875434982,2000,-0.02404562510895808,0.11210025823890164,False
+osteo,all,families,2633,2633,112,2395,True,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Gaussian 22,0.010229645093945861,2000,-0.020242183731696832,0.040220497783071595,False
+osteo,all,families,2633,2633,112,2395,True,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Untrained 22,-0.00010438413361169019,2000,-0.052136201983574909,0.053569238724145443,False
+osteo,all,families,2633,2633,112,2395,True,full,aligned,22,full aligned ParticleGAN 22,controls,full original Pair fit,0.0098121085594989887,2000,-0.03446411767520513,0.054390152689008937,False
+osteo,all,families,2633,2633,112,2395,True,full,aligned,22,full aligned ParticleGAN 22,controls,full aligned Pair fit,0.015553235908141949,2000,-0.027127079727734708,0.059580235961019849,False
+osteo,all,families,2633,2633,112,2395,True,full,aligned,22,full aligned ParticleGAN 22,network,full aligned Without CellGemma 22,-0.0088030619345860206,2000,-0.057133714323286802,0.039269729817091766,False
+osteo,all,families,2633,2633,112,2395,True,full,aligned,22,full aligned ParticleGAN 22,network,full CellGemma only,0.060473208072372997,2000,-0.013821196612641272,0.13841599233617538,False
+osteo,all,families,2633,2633,112,2395,True,full,aligned,22,full aligned ParticleGAN 22,fit,full original ParticleGAN 22,0.030514961725817802,2000,-0.023876629628008943,0.083436065182504571,False
+osteo,all,families,2633,2633,112,2395,True,full,aligned,251,full aligned ParticleGAN 251,simple,full Mean,0.016109951287404334,2000,-0.023771656833747653,0.058607320837983833,False
+osteo,all,families,2633,2633,112,2395,True,full,aligned,251,full aligned ParticleGAN 251,simple,full Median,0.011029923451635337,2000,-0.036742561001366997,0.060363853020011439,False
+osteo,all,families,2633,2633,112,2395,True,full,aligned,251,full aligned ParticleGAN 251,simple,full Direct ridge,-0.0025400139178844983,2000,-0.045138146474117388,0.042047461010694925,False
+osteo,all,families,2633,2633,112,2395,True,full,aligned,251,full aligned ParticleGAN 251,simple,full Reference ridge,-0.0075156576200416936,2000,-0.051159675507579834,0.039342308802381994,False
+osteo,all,families,2633,2633,112,2395,True,full,aligned,251,full aligned ParticleGAN 251,simple,full Full ridge,-0.0077592205984691187,2000,-0.050759827209405833,0.03646945135521474,False
+osteo,all,families,2633,2633,112,2395,True,full,aligned,251,full aligned ParticleGAN 251,simple,chance,0.049269311064718213,2000,-0.0062479493453419565,0.1092475590044507,False
+osteo,all,families,2633,2633,112,2395,True,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Starting examples 251,0.0067501739735560395,2000,-0.049971202453752035,0.0645024126340214,False
+osteo,all,families,2633,2633,112,2395,True,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Example mean 251,0.00055671537926238468,2000,-0.047792995271728894,0.051528013189215453,False
+osteo,all,families,2633,2633,112,2395,True,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Uniform 251,-0.016457898399443227,2000,-0.071085763570416155,0.038408011266703068,False
+osteo,all,families,2633,2633,112,2395,True,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Gaussian 251,-0.00076548364648565403,2000,-0.061652176194808103,0.061982601325624574,False
+osteo,all,families,2633,2633,112,2395,True,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Untrained 251,0.0022616562282532504,2000,-0.062333080455815225,0.068980646587659636,False
+osteo,all,families,2633,2633,112,2395,True,full,aligned,251,full aligned ParticleGAN 251,controls,full original Pair fit,0.0027487821851078786,2000,-0.047507667392449826,0.053726959836158793,False
+osteo,all,families,2633,2633,112,2395,True,full,aligned,251,full aligned ParticleGAN 251,controls,full aligned Pair fit,0.008489909533750839,2000,-0.040488584715280856,0.057768702360943218,False
+osteo,all,families,2633,2633,112,2395,True,full,aligned,251,full aligned ParticleGAN 251,network,full aligned Without CellGemma 251,0.0096381350034794311,2000,-0.025563963979397329,0.044802545232511565,False
+osteo,all,families,2633,2633,112,2395,True,full,aligned,251,full aligned ParticleGAN 251,network,full CellGemma only,0.053409881697981887,2000,-0.028058488554821855,0.13544133742631342,False
+osteo,all,families,2633,2633,112,2395,True,full,aligned,251,full aligned ParticleGAN 251,fit,full original ParticleGAN 251,0.0049756437021573063,2000,-0.048184353613282799,0.059112309588614076,False
+osteo,all,families,2633,2633,112,2395,True,excluded,original,22,excluded original ParticleGAN 22,simple,excluded Mean,0.0099512874043146127,2000,-0.041808785187042723,0.062950552652202729,False
+osteo,all,families,2633,2633,112,2395,True,excluded,original,22,excluded original ParticleGAN 22,simple,excluded Median,0.0048712595685456161,2000,-0.046150018281553053,0.055701835837087939,False
+osteo,all,families,2633,2633,112,2395,True,excluded,original,22,excluded original ParticleGAN 22,simple,excluded Direct ridge,0.00052192066805845094,2000,-0.047746131062576601,0.047645734123827561,False
+osteo,all,families,2633,2633,112,2395,True,excluded,original,22,excluded original ParticleGAN 22,simple,excluded Reference ridge,0.0010090466249130792,2000,-0.049544815762491055,0.048925806727073667,False
+osteo,all,families,2633,2633,112,2395,True,excluded,original,22,excluded original ParticleGAN 22,simple,excluded Full ridge,-0.0026096033402922547,2000,-0.054596477321445881,0.046214197853047687,False
+osteo,all,families,2633,2633,112,2395,True,excluded,original,22,excluded original ParticleGAN 22,simple,chance,0.043110647181628492,2000,-0.0072842020920189697,0.094776843861850896,False
+osteo,all,families,2633,2633,112,2395,True,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Starting examples 22,0.013013221990257562,2000,-0.030010224140413874,0.054953238751388966,False
+osteo,all,families,2633,2633,112,2395,True,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Example mean 22,0.025852470424495566,2000,-0.019922305572411377,0.075301863279046324,False
+osteo,all,families,2633,2633,112,2395,True,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Uniform 22,0.027244258872651361,2000,-0.035724017127286872,0.088655549516752516,False
+osteo,all,families,2633,2633,112,2395,True,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Gaussian 22,0.020041753653444738,2000,-0.015237811762061451,0.056898770283975539,False
+osteo,all,families,2633,2633,112,2395,True,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Untrained 22,0.010368823938761262,2000,-0.046858875835691954,0.065437789728415227,False
+osteo,all,families,2633,2633,112,2395,True,excluded,original,22,excluded original ParticleGAN 22,controls,excluded original Pair fit,0.033054975643702189,2000,-0.014657305591753666,0.081185457325386456,False
+osteo,all,families,2633,2633,112,2395,True,excluded,original,22,excluded original ParticleGAN 22,controls,excluded aligned Pair fit,0.030897703549060629,2000,-0.012271787247013994,0.076923353465631353,False
+osteo,all,families,2633,2633,112,2395,True,excluded,original,22,excluded original ParticleGAN 22,network,excluded original Without CellGemma 22,-0.00073068893528183132,2000,-0.041774882088341674,0.039120610582313621,False
+osteo,all,families,2633,2633,112,2395,True,excluded,original,22,excluded original ParticleGAN 22,network,excluded CellGemma only,0.040257480862908812,2000,-0.043913323518587295,0.12208134203547055,False
+osteo,all,families,2633,2633,112,2395,True,excluded,original,22,excluded original ParticleGAN 22,batch,full original ParticleGAN 22,0.017292971468336971,2000,-0.030271697218399281,0.066430784936262796,False
+osteo,all,families,2633,2633,112,2395,True,excluded,original,251,excluded original ParticleGAN 251,simple,excluded Mean,-0.013221990257480831,2000,-0.068235638947265531,0.042773180116472263,False
+osteo,all,families,2633,2633,112,2395,True,excluded,original,251,excluded original ParticleGAN 251,simple,excluded Median,-0.018302018093249828,2000,-0.074235126175468694,0.037950104018462667,False
+osteo,all,families,2633,2633,112,2395,True,excluded,original,251,excluded original ParticleGAN 251,simple,excluded Direct ridge,-0.022651356993736993,2000,-0.076968720519392658,0.031889642675900429,False
+osteo,all,families,2633,2633,112,2395,True,excluded,original,251,excluded original ParticleGAN 251,simple,excluded Reference ridge,-0.022164231036882365,2000,-0.078061698238617333,0.031563564489675795,False
+osteo,all,families,2633,2633,112,2395,True,excluded,original,251,excluded original ParticleGAN 251,simple,excluded Full ridge,-0.025782881002087699,2000,-0.084867455338417191,0.029858507468336199,False
+osteo,all,families,2633,2633,112,2395,True,excluded,original,251,excluded original ParticleGAN 251,simple,chance,0.019937369519833048,2000,-0.030486465747555418,0.07331266124012796,False
+osteo,all,families,2633,2633,112,2395,True,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Starting examples 251,0.012491301322199,2000,-0.028136037156100285,0.051001251149465868,False
+osteo,all,families,2633,2633,112,2395,True,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Example mean 251,0.010020876826722369,2000,-0.029116652863970867,0.049570547922235891,False
+osteo,all,families,2633,2633,112,2395,True,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Uniform 251,-0.024182324286708523,2000,-0.084954795937752459,0.036976222346806163,False
+osteo,all,families,2633,2633,112,2395,True,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Gaussian 251,0.0037230340988170241,2000,-0.044302947615624498,0.052417342503682463,False
+osteo,all,families,2633,2633,112,2395,True,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Untrained 251,0.0035490605427974664,2000,-0.071003711703659628,0.079260967030985646,False
+osteo,all,families,2633,2633,112,2395,True,excluded,original,251,excluded original ParticleGAN 251,controls,excluded original Pair fit,0.0098816979819067452,2000,-0.028198944538650673,0.046252665572549027,False
+osteo,all,families,2633,2633,112,2395,True,excluded,original,251,excluded original ParticleGAN 251,controls,excluded aligned Pair fit,0.007724425887265185,2000,-0.025766581691297228,0.04180880093659619,False
+osteo,all,families,2633,2633,112,2395,True,excluded,original,251,excluded original ParticleGAN 251,network,excluded original Without CellGemma 251,-0.012526096033402934,2000,-0.055503916519126409,0.031185574467448966,False
+osteo,all,families,2633,2633,112,2395,True,excluded,original,251,excluded original ParticleGAN 251,network,excluded CellGemma only,0.017084203201113368,2000,-0.066068658275236933,0.1015437366286579,False
+osteo,all,families,2633,2633,112,2395,True,excluded,original,251,excluded original ParticleGAN 251,batch,full original ParticleGAN 251,-0.024356297842727859,2000,-0.066415422128947868,0.017754347639572603,False
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,excluded Mean,0.032707028531663185,2000,-0.018342599132221863,0.086252375436603176,False
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,excluded Median,0.027627000695894188,2000,-0.018579263783355997,0.074936665642530917,False
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,excluded Direct ridge,0.023277661795407023,2000,-0.022636051337797117,0.06883562625247297,False
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,excluded Reference ridge,0.023764787752261651,2000,-0.023305719945887114,0.069735378413591551,False
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,excluded Full ridge,0.020146137787056317,2000,-0.02664126126013882,0.064931433980966846,False
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,simple,chance,0.065866388308977064,2000,0.01505826279603392,0.11785982238863722,True
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Starting examples 22,0.022860125260960262,2000,-0.018036790675285158,0.064142093799357786,False
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Example mean 22,0.050626304801670186,2000,0.0010574720942607251,0.10042206308143121,True
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Uniform 22,0.049999999999999933,2000,-0.0074257567538500956,0.11033992966651873,False
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Gaussian 22,0.023068893528183754,2000,-0.01527950456995816,0.063779995513585264,False
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Untrained 22,0.033124565066109835,2000,-0.022188079589366878,0.090013282878327355,False
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded original Pair fit,0.055810716771050761,2000,0.0038704078688284794,0.10523973290045305,True
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,controls,excluded aligned Pair fit,0.053653444676409201,2000,0.0067830237193879763,0.10158890415549966,True
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,network,excluded aligned Without CellGemma 22,0.0062630480167014113,2000,-0.029948589200123887,0.0418762269613214,False
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,network,excluded CellGemma only,0.063013221990257384,2000,-0.017973397382646659,0.14426714772448657,False
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,fit,excluded original ParticleGAN 22,0.022755741127348572,2000,-0.0079426406926406644,0.055640053663312289,False
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,22,excluded aligned ParticleGAN 22,batch,full aligned ParticleGAN 22,0.0095337508698677409,2000,-0.039819425094591333,0.061978103787369718,False
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,excluded Mean,-0.022894919972164196,2000,-0.078819203235986443,0.035666491345932937,False
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,excluded Median,-0.027974947807933193,2000,-0.083039868810539055,0.029057732691761307,False
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,excluded Direct ridge,-0.032324286708420358,2000,-0.08762115626270478,0.024876420431308041,False
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,excluded Reference ridge,-0.03183716075156573,2000,-0.087798727853665132,0.024340401352605571,False
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,excluded Full ridge,-0.035455810716771063,2000,-0.097033755554680579,0.024519659204963878,False
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,simple,chance,0.010264439805149683,2000,-0.03809672958021447,0.062690542109069228,False
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Starting examples 251,0.0024356297842726971,2000,-0.044563194314857023,0.04394192005105603,False
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Example mean 251,-0.0061238691718857874,2000,-0.047485944531317589,0.033578578376528834,False
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Uniform 251,-0.033855254001391888,2000,-0.093861807996152888,0.028074709418837707,False
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Gaussian 251,0.0017049408489909768,2000,-0.035258583562113109,0.041410606941500193,False
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Untrained 251,-0.0061238691718858984,2000,-0.075654055624236383,0.069627453166815387,False
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded original Pair fit,0.00020876826722338038,2000,-0.04320330126211408,0.041280886650285273,False
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,controls,excluded aligned Pair fit,-0.0019485038274181798,2000,-0.036334856108546691,0.031716605214670394,False
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,network,excluded aligned Without CellGemma 251,-0.00848990953375095,2000,-0.054488196048062779,0.035695970299884576,False
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,network,excluded CellGemma only,0.0074112734864300034,2000,-0.07868379627817175,0.093560639674616503,False
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,fit,excluded original ParticleGAN 251,-0.0096729297146833648,2000,-0.048519545018131278,0.030131484034277435,False
+osteo,all,families,2633,2633,112,2395,True,excluded,aligned,251,excluded aligned ParticleGAN 251,batch,full aligned ParticleGAN 251,-0.03900487125956853,2000,-0.10130336313731317,0.018987866821232564,False

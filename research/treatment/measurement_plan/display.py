@@ -1042,6 +1042,135 @@ def head_records(data):
     ).replace("<", "\\u003c")
 
 
+def more_checks():
+    batches = load(HERE / "batches/results.csv")
+    covered = load(HERE / "batches/counts.csv").set_index("disease").loc[DISEASES]
+    removals = load(HERE / "thinning/results.csv")
+    outside = load(HERE / "outside/results.csv")
+    counts = load(HERE / "outside/counts.csv").set_index("disease").loc[DISEASES]
+    direct = load(HERE / "outside/tests.csv")
+    sample = (
+        direct[
+            direct.view.eq("direct") & direct.test.eq("split") & direct.panel.eq("all")
+        ]
+        .set_index("disease")
+        .loc[DISEASES]
+    )
+    support = load(HERE / "expanded/support.csv")
+    old = support.old_fixed_three.ge(30)
+    new = support.fixed_three.ge(30)
+    if (
+        (len(support), old.sum(), new.sum(), (new & support.direct_open).sum())
+        != (162, 21, 35, 20)
+        or covered.questions.tolist() != [2503, 2633, 20]
+        or covered.complete.tolist() != [2503, 2633, 9]
+        or counts.families.tolist() != [231, 181, 45]
+        or counts.drugs.tolist() != [250, 183, 46]
+        or counts.comparisons.tolist() != [81066, 49957, 2068]
+        or sample.amount_pairs.sum() != 4781
+        or bool(direct.positive_pairs.sum())
+        or len(load(HERE / "outside/signals.csv"))
+    ):
+        raise ValueError("Revisit repeat-response and coverage statements")
+    for source in ["batches", "outside", "expanded/training", "expanded/transfer"]:
+        decision = load(HERE / source / "decisions.csv")
+        if not len(decision) or decision.prefer.any() or decision.credit.any():
+            raise ValueError("Ranking conclusion changed")
+    if load(HERE / "thinning/decisions.csv").larger_than_random.any():
+        raise ValueError("Review batch attribution")
+    subset = batches[
+        batches.panel.eq("all")
+        & batches.weight.eq("drugs")
+        & batches.disease.eq("copd")
+    ].set_index("method")
+    draws = removals[
+        removals.weight.eq("drugs") & removals.disease.eq("copd")
+    ].set_index(["view", "method"])
+    if not subset.index.is_unique or not draws.index.is_unique:
+        raise ValueError("Repeated score")
+    series = []
+    for label, view in [
+        ("All training data", "full"),
+        ("Separate lab batches", "excluded"),
+        ("Remove as many at random", "amount-average"),
+        ("Keep amounts together", "together-average"),
+    ]:
+        parts = []
+        for seed in [22, 251]:
+            method = f"original ParticleGAN {seed}"
+            r = draws.loc[(view, method)]
+            if (
+                view in ("full", "excluded")
+                and abs(subset.loc[f"{view} {method}", "accuracy"] - r.accuracy) > 1e-10
+            ):
+                raise ValueError("Batch replay mismatch")
+            if (
+                r.comparisons != 2503
+                or r.draws != 2000
+                or not (0.35 < r.lo <= r.accuracy <= r.hi < 0.65)
+            ):
+                raise ValueError("Review interval scale or coverage")
+            parts.append(r)
+        series.append((label, parts))
+    if [[round(r.accuracy * 100, 1) for r in g] for _, g in series] != [
+        [54.1, 55.5],
+        [49.6, 50.3],
+        [50.2, 49.5],
+        [52.4, 52.3],
+    ]:
+        raise ValueError("Check the lung comparison")
+    plot = []
+    for label, parts in series:
+        plot.append(f'<div class="rep-group"><strong>{label}</strong>')
+        for i, row in enumerate(parts, 1):
+            low, mid, high = [
+                (v - 0.35) / 0.30 * 100 for v in (row.lo, row.accuracy, row.hi)
+            ]
+            plot.append(
+                f'<div class="rep-row r{i}"><span>Run {i}</span><div class="rep-axis" aria-hidden="true"><i style="left:{low:.3f}%;width:{high - low:.3f}%"></i><b style="left:{mid:.3f}%"></b></div>'
+                f'<span class="sr">95% interval {row.lo:.1%} to {row.hi:.1%}. </span><strong>{row.accuracy:.1%}</strong></div>'
+            )
+        plot.append("</div>")
+    other = outside[outside.weight.eq("design")].set_index(["disease", "method"])
+    rows = []
+    for d in DISEASES:
+        records = [
+            other.loc[(d, name)]
+            for name in (
+                "extended aligned ParticleGAN 22",
+                "extended aligned ParticleGAN 251",
+                "extended Mean",
+                "extended Reference ridge",
+            )
+        ]
+        if any(
+            r.families != counts.loc[d, "families"]
+            or r.comparisons != counts.loc[d, "comparisons"]
+            or r.only_hits
+            or not r.complete
+            for r in records
+        ):
+            raise ValueError("Mismatched independent families")
+        rows.append(
+            f'<div><h3>{LABELS[d]}</h3><span class="small">{counts.loc[d, "drugs"]} compounds · {counts.loc[d, "families"]} families</span>'
+            f"<dl><dt>ParticleGAN</dt><dd>{records[0].accuracy:.1%} / {records[1].accuracy:.1%}</dd>"
+            f"<dt>Average</dt><dd>{records[2].accuracy:.1%}</dd>"
+            f"<dt>Regression</dt><dd>{records[3].accuracy:.1%}</dd>"
+            f"<dt>Lab order repeated</dt><dd>{counts.loc[d, 'agreement_design']:.1%}</dd></dl></div>"
+        )
+    return (
+        "".join(plot),
+        "".join(rows),
+        {
+            "other-compounds": outside,
+            "other-families": counts.reset_index(),
+            "batch-comparison": batches,
+            "amount-controls": removals,
+            "training-support": support,
+        },
+    )
+
+
 def matching_panel():
     base = HERE / "matching"
     q = load(base / "primary.csv")
@@ -1654,6 +1783,7 @@ def display(check):
     g, support_files = support_panel(g)
     g, train_graph, train_files = training_panel(g, tests)
     g, family_files = family_panel(g)
+    more_plot, more_rows, more_files = more_checks()
     matched_plot, matched_rows, matched_files = matching_panel()
     new_bars, new_rows, proposal_files = proposal_panel()
     graph, comparisons, head_files = head_panel()
@@ -1813,6 +1943,8 @@ def display(check):
     for key, part in {
         "BUDGET": table,
         "PAIRGRAPH": graph,
+        "BATCHPLOT": more_plot,
+        "OUTSIDEROWS": more_rows,
         "MATCHPLOT": matched_plot,
         "MATCHROWS": matched_rows,
         "PROPOSALROWS": new_rows,
@@ -1927,6 +2059,7 @@ def display(check):
         **family_files,
         **head_files,
         **matched_files,
+        **more_files,
         **proposal_files,
         **family_scores(),
         **matched_panel(),

@@ -108,6 +108,25 @@ footer p{max-width:76ch}
 @media(max-width:620px){.wrap{width:90%}header .wrap{gap:.72rem}header .brand{width:6.6rem}header img{width:244px;margin:-.42rem 0 -.42rem -1.1rem}header nav,nav.links{gap:.42rem .95rem}header nav a{font-size:.88rem}#results,form{grid-template-columns:1fr}article{padding:1rem}.reason{grid-template-columns:1fr;gap:.25rem}.reason small{display:inline;padding-left:.5rem}table{font-size:.9rem}thead{font-size:.815rem}th,td{padding:.57rem .23rem}.actions{font-size:.93rem;gap:.6rem 1.1rem}.top{gap:1.4rem}.top h1{font-size:2.24rem;letter-spacing:-.04em}.tag{font-size:.75rem}.statline span{font-size:.9rem}.statline b{font-size:1.16rem}}
 @media(max-width:369px){.statline{font-size:.85rem}.statline b{font-size:1.05rem}.statline span{font-size:.82rem}th,td{font-size:.81rem;overflow-wrap:anywhere}.wrap{width:90%}.reason small{display:block;padding:0}.top h1{font-size:2.03rem}}
 @media print{header,form,button,nav{display:none}section,article{break-inside:avoid}body{font-size:10pt}.top,.cols{display:block}.track{print-color-adjust:exact}a{color:inherit}}
+.rep-group{font-size:.94rem;margin:1.15rem 0 .4rem}
+.rep-row{display:grid;grid-template-columns:3.1rem 1fr 3rem;align-items:center;gap:.45rem;line-height:1.74;font-size:.9rem}
+.rep-row strong{text-align:right}
+.rep-axis{position:relative;align-self:stretch;color:var(--accent);background:linear-gradient(90deg,transparent 0 24.7%,var(--line) 24.7% 25.3%,transparent 25.3% 74.7%,var(--line) 74.7% 75.3%,transparent 75.3%)}
+.r2 .rep-axis{color:var(--link)}
+.rep-axis::after{content:"";top:0;bottom:0;position:absolute;left:50%;border-left:1.5px dashed var(--sub)}
+.rep-axis i,.rep-axis b{position:absolute;top:50%;z-index:1}
+.rep-axis i{border-top:2px solid;opacity:.8}
+.rep-axis b{height:.66rem;width:.66rem;transform:translate(-50%,-42%);border-radius:50%;background:currentColor}
+.r2 .rep-axis b{border-radius:.08rem}
+.rep-label{margin:.6rem 3.45rem 0 3.55rem;display:flex;justify-content:space-between;font-size:.78rem;color:var(--sub)}
+.rep-row .sr{width:1px;height:1px;position:absolute;overflow:hidden;clip-path:inset(50%)}
+.rep-tests{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.rep-tests>div{padding:1.15rem;background:var(--tint);border-radius:.5rem}
+.rep-tests h3,#batches figure h3{margin:0}
+.rep-tests dl{display:grid;grid-template-columns:auto auto;gap:.55rem .2rem;font-size:.94rem;line-height:1.45;margin-bottom:0}
+.rep-tests dd{margin:0;text-align:right;font-weight:700}
+@media(max-width:965px){.rep-tests{grid-template-columns:1fr}.rep-tests dl{font-size:.9rem}}
+@media(max-width:369px){.rep-tests>div{padding:.85rem}.rep-tests dl{font-size:.82rem}.rep-row{font-size:.84rem}.rep-label{margin-inline:3rem}}
 </style>
 </head>
 <body>
@@ -120,8 +139,8 @@ footer p{max-width:76ch}
 <p class="tag">Drug search · 19 December 2026</p>
 <h1 id="main">Did more comparisons uncover a treatment?</h1>
 <p class="big"><strong>No new drug passed both lab checks.</strong> We checked 160 medicines across three studies. Only pralatrexate in the osteoporosis study repeated the gene response. Every time it did, the growth test raised a warning.</p>
-<p>We found more ways to compare the same medicines by going back to the amounts the lab had already tested.</p>
-<div class="actions"><a class="go" href="#matching">Did more data help?</a><a href="#compare">Compare two medicines</a><a href="#plan">What to measure next</a></div>
+<p>We checked 325 more compounds to see whether the model could find stronger responses. None passed the first test.</p>
+<div class="actions"><a class="go" href="#batches">Can we trust the ranking?</a><a href="#compare">Compare two medicines</a><a href="#plan">What to measure next</a></div>
 </div>
 <figure>
 <h2>How many pairs could we compare?</h2>
@@ -130,9 +149,43 @@ footer p{max-width:76ch}
 <figcaption><strong>3,886 more comparisons</strong> from existing measurements. The same drugs appear in many pairs. We count a pair once per study.</figcaption>
 </figure>
 </section>
-<nav class="links" aria-label="On this page"><a href="#matching">Better training data</a><a href="#proposals">Model update</a><a href="#head">Earlier results</a><a href="#compare">Compare a pair</a><a href="#added">More medicines</a><a href="#fewer">Less data</a><a href="#gemma">CellGemma</a><a href="#training">More training data</a><a href="#families">Same lab conditions</a><a href="#models">Earlier model test</a><a href="#plan">Which gaps matter?</a><a href="#why">19 shared tests</a><a href="#missing">710 gaps</a><a href="#support">Other cells</a><a href="#reuse">What can we skip?</a><a href="#find?show=all">Find a medicine</a><a href="#sources">Sources</a></nav>
+<nav class="links" aria-label="On this page"><a href="#batches">New tests</a><a href="#matching">Better training data</a><a href="#proposals">Model update</a><a href="#head">Earlier results</a><a href="#compare">Compare a pair</a><a href="#added">More medicines</a><a href="#fewer">Less data</a><a href="#gemma">CellGemma</a><a href="#training">More training data</a><a href="#families">Same lab conditions</a><a href="#models">Earlier model test</a><a href="#plan">Which gaps matter?</a><a href="#why">19 shared tests</a><a href="#missing">710 gaps</a><a href="#support">Other cells</a><a href="#reuse">What can we skip?</a><a href="#find?show=all">Find a medicine</a><a href="#sources">Sources</a></nav>
+<section id="batches">
+<p class="tag">New check · ParticleGAN 0.19.0</p>
+<h2>Can we trust the ranking on another lab batch?</h2>
+<div class="cols">
+<div>
+<p class="big"><strong>In COPD the model fell back to guessing.</strong> It picked the stronger gene response about 55% of the time. When we kept lab batches separate, it got about 50% right.</p>
+<p>We had kept related chemicals out of training. But the test medicines often shared a lab tray with a training compound. That could make the job easier. We ran the comparison again without those shared batches.</p>
+<p>That also took away most of the useful examples for 2,096 of the 2,503 lung comparisons. Removing as much data at random often hurt too. <strong>We can’t tell which problem caused the drop.</strong></p>
+<details><summary>Did changing the model help?</summary>
+<p>We found a mistake in the examples we gave ParticleGAN. A drug had to score well at two amounts. Our examples mixed readings from those amounts. We changed them to score each amount separately and keep the weaker total.</p>
+<p>On a test with a known answer, both runs improved from about 92–93% to 96%. On real lung data with batches separated, they got 49.1% and 50.2%. The two bone results were 57.5% and 51.5%. We had enough training data for just 9 of 20 neural pairs.</p>
+<p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/BATCH.md">How we checked</a> · <a href="batch-comparison.csv">All batch scores</a> · <a href="amount-controls.csv">Random removals</a></p>
+</details>
+</div>
+<figure>
+<h3>Which drug had the stronger response?</h3>
+<p class="small">Correct picks on the same 2,503 lung pairs. The dashed line shows guessing.</p>
+@@BATCHPLOT@@
+<div class="rep-label" aria-hidden="true"><span>35%</span><b>50%</b><span>65%</span></div>
+<figcaption>Two runs of the original search with more training data. The last two rows average three random removals each. The lines show 95% intervals from resampling whole chemical families.</figcaption>
+</figure>
+</div>
+<h2>What about different compounds?</h2>
+<p class="big"><strong>Zero passed.</strong> We tested the model on 305 additional chemical families across the three studies. No compound repeated the required change in gene activity at both amounts. These include research compounds whose use as medicines is unknown.</p>
+<p>We now have <strong>45 families for the neural test</strong>, up from six in the medicine comparison. Here’s how often each method picked the stronger response, even when both drugs fell short. The last row shows how often the lab measurements agreed on the order.</p>
+<div class="rep-tests">@@OUTSIDEROWS@@</div>
+<p class="small">The two ParticleGAN runs use the corrected examples. The average and regression use measured responses in other cells. These tests hold out chemical families but can share lab batches. A family may appear in more than one study.</p>
+<p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/OUTSIDE.md">Which compounds counted?</a> · <a href="other-compounds.csv">Scores and uncertainty</a> · <a href="other-families.csv">Sample counts</a></p>
+<details><summary>Can we fill more gaps without new tests?</summary>
+<p>We recovered another 2,382 records. We now have 30 or more matching families for 35 of the 162 questions, up from 21. Keeping earlier misses leaves 20. Only two of those also fit the recorded blood estimate and had no growth warning.</p>
+<p>Papaverine in lung cells now has 138 matching families and regorafenib in bone cells has 32 when we require the same three cell lines. If we require every line in each question, only 7 and 18 remain. Both drugs still need direct measurements.</p>
+<p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/EXPANDED.md">What was missing?</a> · <a href="training-support.csv">All 162 questions</a></p>
+</details>
+</section>
 <section id="matching">
-<p class="tag">ParticleGAN 0.19.0 · Better training data</p>
+<p class="tag">Earlier check · Better training data</p>
 <h2>We found more matches. Did they help?</h2>
 <div class="cols">
 <div>
