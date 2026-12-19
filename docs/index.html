@@ -137,7 +137,7 @@
 <p>Using measured cell profiles in place of the generated ones left the repeat counts unchanged. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/shared_tests/methods.csv">See the runs</a></p>
 <p><strong>What could we settle with one complete result?</strong> Calcipotriene is the last unknown in four comparisons. We’d need new gene and growth measurements. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/what_changes/README.md">Which comparisons?</a></p>
 <p><strong>Can we predict what’s missing?</strong> We hid 2,063 lower readings for 303 medicines. In ten picks, ParticleGAN found two positive readings. A simpler method found three. A second lung cell study let us check four more medicines separately. None gave a reliable lead. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/levels/README.md">See the comparison</a></p>
-<p><strong>Can we catch a bad growth reading?</strong> Across the three searches, ParticleGAN and a simpler model each caught six warnings in ten checks. Picking by one reading caught two. In another lab only two medicines raised warnings and both models caught them. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/growth_transfer/README.md">How we checked the models</a></p>
+<p><strong>Does another lab see a warning?</strong> The full growth curve caught seven in ten picks. Both ParticleGAN runs caught six. Of 68 planned COPD experiments, four have results near both amounts in these labs. We still lack a second check at the higher amount for papaverine. <a href="https://difflabai.github.io/copd-perturb-gan/growth-check/#find?disease=copd&amp;drug=CHEMBL19224">Look up papaverine</a></p>
 <p><strong>Can other cells fill the gap?</strong> We tried using other cells to estimate the missing gene readings. They missed the only two-level gene result among 148 medicines we could check. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/paired_cells/README.md">Check the evidence</a></p>
 <p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/repurpose/README.md#what-particlegan-did">How we combined the models</a></p>
 <section id="could-one-reading-save-a-second-test" class="level3">
@@ -7752,6 +7752,4196 @@
 <td>Alveolar · reconstruction</td>
 <td style="text-align: right;">1 / 5</td>
 <td style="text-align: right;">1</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="can-we-spot-a-growth-warning-in-another-test-sanger-with-untreated-controls" class="level3">
+<h3>Can we spot a growth warning in another test? Sanger with untreated controls</h3>
+<p>A hit means growth below 80% of control on a second test. It flags an issue for review. Retrospective check on 43 compounds. Each list selects ten distinct compounds at a specific level. A growth result cannot establish patient benefit. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/growth_transfer/COMPARABLE_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-19-recheck-gdsc1/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>More lab data · Curve</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Stack</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Stack without generated</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Best component</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · CellGemma measured</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Curve</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Stack</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Stack without generated</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Trees</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · v17 ParticleGAN repeat</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · v17 Reordered diagnostic</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Best component</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · CellGemma measured</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Curve</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Stack</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Stack without generated</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Trees</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Best component</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · CellGemma generated</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · CellGemma measured</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Trees</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Best component</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · CellGemma measured</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Distribution</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Trees</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Uniform</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · CellGemma generated</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · CellGemma generated</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · CellGemma generated</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Distribution</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Uniform</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Distribution</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Uniform</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Stack</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Stack without generated</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Curve</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Distribution</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Lowest PRISM median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Uniform</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Lowest PRISM median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Lowest PRISM median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Lowest PRISM median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="can-we-spot-a-growth-warning-in-another-test-sanger-with-untreated-controls--held-cell-group-a" class="level3">
+<h3>Can we spot a growth warning in another test? Sanger with untreated controls · held cell group A</h3>
+<p>A hit means growth below 80% of control on a second test. It flags an issue for review. Retrospective check on 43 compounds. Each list selects ten distinct compounds at a specific level. A growth result cannot establish patient benefit. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/growth_transfer/CELL_SPLIT_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-19-recheck-gdsc1-cells-a/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Held cell group A · Curve</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Curve</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · v17 ParticleGAN repeat</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · v17 Reordered diagnostic</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Curve</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Best component</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Stack</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Stack without generated</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Trees</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Uniform</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Best component</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · CellGemma measured</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Stack</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Stack without generated</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Trees</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Best component</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · CellGemma measured</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Stack</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Stack without generated</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Trees</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · CellGemma measured</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Distribution</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · CellGemma generated</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Distribution</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Uniform</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · CellGemma generated</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Distribution</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Uniform</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · CellGemma generated</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Highest level</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Highest level</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Highest level</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Lowest PRISM median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Lowest PRISM median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Lowest PRISM median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="can-we-spot-a-growth-warning-in-another-test-sanger-with-untreated-controls--held-cell-group-b" class="level3">
+<h3>Can we spot a growth warning in another test? Sanger with untreated controls · held cell group B</h3>
+<p>A hit means growth below 80% of control on a second test. It flags an issue for review. Retrospective check on 43 compounds. Each list selects ten distinct compounds at a specific level. A growth result cannot establish patient benefit. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/growth_transfer/CELL_SPLIT_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-19-recheck-gdsc1-cells-b/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Held cell group B · Curve</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Stack</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Stack without generated</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · CellGemma measured</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Curve</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Stack</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Stack without generated</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · v17 ParticleGAN repeat</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · v17 Reordered diagnostic</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · CellGemma measured</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Curve</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Stack</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Stack without generated</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Best component</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · CellGemma measured</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Distribution</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Trees</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Uniform</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Best component</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · CellGemma generated</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Trees</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Best component</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · CellGemma generated</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Trees</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · CellGemma generated</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Distribution</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Uniform</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Distribution</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Uniform</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Highest level</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Highest level</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Highest level</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Lowest PRISM median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Lowest PRISM median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Lowest PRISM median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="can-we-spot-a-growth-warning-in-another-test-sanger-with-solvent-controls" class="level3">
+<h3>Can we spot a growth warning in another test? Sanger with solvent controls</h3>
+<p>A hit means growth below 80% of control on a second test. It flags an issue for review. Retrospective check on 34 compounds. Each list selects ten distinct compounds at a specific level. A growth result cannot establish patient benefit. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/growth_transfer/COMPARABLE_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-19-recheck-gdsc2/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Exclude shared scans · Distribution</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Uniform</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · CellGemma measured</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Distribution</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Uniform</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Uniform</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · v17 ParticleGAN repeat</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Uniform</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · CellGemma generated</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · CellGemma measured</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Curve</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · CellGemma generated</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Curve</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · CellGemma generated</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · CellGemma measured</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Curve</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Distribution</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · v17 Reordered diagnostic</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · CellGemma generated</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · CellGemma measured</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Curve</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Distribution</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Stack without generated</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Stack</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Stack</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Best component</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Stack</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Trees</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Stack without generated</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Stack without generated</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Stack</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Stack without generated</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Best component</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Lowest PRISM median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Trees</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Lowest PRISM median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Best component</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Lowest PRISM median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Trees</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Best component</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Lowest PRISM median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Trees</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="can-we-spot-a-growth-warning-in-another-test-sanger-with-solvent-controls--held-cell-group-a" class="level3">
+<h3>Can we spot a growth warning in another test? Sanger with solvent controls · held cell group A</h3>
+<p>A hit means growth below 80% of control on a second test. It flags an issue for review. Retrospective check on 34 compounds. Each list selects ten distinct compounds at a specific level. A growth result cannot establish patient benefit. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/growth_transfer/CELL_SPLIT_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-19-recheck-gdsc2-cells-a/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Held cell group A · Uniform</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Uniform</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · v17 ParticleGAN repeat</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Uniform</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · CellGemma generated</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · CellGemma measured</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Curve</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Distribution</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · CellGemma generated</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · CellGemma measured</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Curve</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Distribution</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · v17 Reordered diagnostic</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · CellGemma generated</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · CellGemma measured</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Curve</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Distribution</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Best component</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Stack</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Stack without generated</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Trees</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Stack</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Stack without generated</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Stack</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Stack without generated</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Lowest PRISM median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Best component</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Lowest PRISM median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Trees</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Best component</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Lowest PRISM median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Trees</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="can-we-spot-a-growth-warning-in-another-test-sanger-with-solvent-controls--held-cell-group-b" class="level3">
+<h3>Can we spot a growth warning in another test? Sanger with solvent controls · held cell group B</h3>
+<p>A hit means growth below 80% of control on a second test. It flags an issue for review. Retrospective check on 34 compounds. Each list selects ten distinct compounds at a specific level. A growth result cannot establish patient benefit. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/growth_transfer/CELL_SPLIT_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-19-recheck-gdsc2-cells-b/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Held cell group B · CellGemma measured</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Uniform</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Uniform</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · v17 ParticleGAN repeat</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Uniform</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · CellGemma generated</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Curve</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Distribution</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · CellGemma generated</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · CellGemma measured</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Curve</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Distribution</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · v17 Reordered diagnostic</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · CellGemma generated</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · CellGemma measured</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Curve</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Distribution</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Best component</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Stack</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Stack without generated</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Trees</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Stack</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Stack without generated</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Stack</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Stack without generated</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Lowest PRISM median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Best component</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Lowest PRISM median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Trees</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Best component</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Lowest PRISM median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Trees</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="can-we-spot-a-growth-warning-in-another-test-nci-and-ctrp" class="level3">
+<h3>Can we spot a growth warning in another test? NCI and CTRP</h3>
+<p>A hit means growth below 80% of control on a second test. It flags an issue for review. Retrospective check on 104 compounds. Each list selects ten distinct compounds at a specific level. A growth result cannot establish patient benefit. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/growth_transfer/COMPARABLE_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-19-recheck-other-labs/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Exclude shared scans · CellGemma generated</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · CellGemma measured</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Stack</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Uniform</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Curve</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Uniform</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · CellGemma generated</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · CellGemma measured</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Stack without generated</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Uniform</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · v17 ParticleGAN repeat</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · v17 Reordered diagnostic</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · CellGemma generated</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Stack</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Stack without generated</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Uniform</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Curve</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Distribution</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Stack without generated</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · CellGemma generated</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · CellGemma measured</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Distribution</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Stack</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Stack without generated</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Best component</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Curve</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Distribution</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Stack</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Trees</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Best component</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · CellGemma measured</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Curve</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Distribution</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Trees</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Best component</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Trees</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Best component</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Trees</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Lowest PRISM median</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Median</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Lowest PRISM median</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Median</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Lowest PRISM median</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Median</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Lowest PRISM median</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Median</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="corrected-lab-indicators--sanger-with-untreated-controls" class="level3">
+<h3>Corrected lab indicators · Sanger with untreated controls</h3>
+<p>A hit means growth below 80% of control on a second test. It flags an issue for review. Retrospective check on 43 compounds. Each list selects ten distinct compounds at a specific level. A growth result cannot establish patient benefit. Replayed after seeing the earlier results. Same medicines and outcomes. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/growth_transfer/SOURCE_FIX.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-19-source-gdsc1/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>More lab data · Curve</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Stack</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Stack without generated</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Best component</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · CellGemma measured</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Curve</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Stack</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Stack without generated</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Trees</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · v17 ParticleGAN repeat</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · v17 Reordered diagnostic</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Best component</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · CellGemma measured</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Curve</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Stack</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Stack without generated</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Trees</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Best component</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · CellGemma generated</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · CellGemma measured</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Trees</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Best component</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · CellGemma measured</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Distribution</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Trees</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Uniform</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · CellGemma generated</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · CellGemma generated</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · CellGemma generated</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Distribution</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Uniform</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Distribution</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Uniform</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Stack</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Stack without generated</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Curve</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Distribution</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Lowest PRISM median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Uniform</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Lowest PRISM median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Lowest PRISM median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Lowest PRISM median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="corrected-lab-indicators--sanger-with-untreated-controls--held-cell-group-a" class="level3">
+<h3>Corrected lab indicators · Sanger with untreated controls · held cell group A</h3>
+<p>A hit means growth below 80% of control on a second test. It flags an issue for review. Retrospective check on 43 compounds. Each list selects ten distinct compounds at a specific level. A growth result cannot establish patient benefit. Replayed after seeing the earlier results. Same medicines and outcomes. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/growth_transfer/SOURCE_FIX.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-19-source-gdsc1-cells-a/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Held cell group A · Curve</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Curve</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · v17 ParticleGAN repeat</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · v17 Reordered diagnostic</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Curve</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Best component</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Stack</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Stack without generated</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Trees</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Uniform</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Best component</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · CellGemma measured</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Stack</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Stack without generated</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Trees</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Best component</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · CellGemma measured</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Stack</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Stack without generated</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Trees</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · CellGemma measured</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Distribution</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · CellGemma generated</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Distribution</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Uniform</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · CellGemma generated</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Distribution</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Uniform</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · CellGemma generated</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Highest level</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Highest level</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Highest level</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Lowest PRISM median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Lowest PRISM median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Lowest PRISM median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="corrected-lab-indicators--sanger-with-untreated-controls--held-cell-group-b" class="level3">
+<h3>Corrected lab indicators · Sanger with untreated controls · held cell group B</h3>
+<p>A hit means growth below 80% of control on a second test. It flags an issue for review. Retrospective check on 43 compounds. Each list selects ten distinct compounds at a specific level. A growth result cannot establish patient benefit. Replayed after seeing the earlier results. Same medicines and outcomes. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/growth_transfer/SOURCE_FIX.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-19-source-gdsc1-cells-b/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Held cell group B · Curve</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Stack</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Stack without generated</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · CellGemma measured</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Curve</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Stack</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Stack without generated</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · v17 ParticleGAN repeat</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · v17 Reordered diagnostic</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · CellGemma measured</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Curve</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Stack</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Stack without generated</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Best component</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · CellGemma measured</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Distribution</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Trees</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Uniform</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Best component</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · CellGemma generated</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Trees</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Best component</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · CellGemma generated</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Trees</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · CellGemma generated</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Distribution</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Uniform</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Distribution</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Uniform</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Highest level</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Highest level</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Highest level</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Lowest PRISM median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Lowest PRISM median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Lowest PRISM median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Median</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="corrected-lab-indicators--sanger-with-solvent-controls" class="level3">
+<h3>Corrected lab indicators · Sanger with solvent controls</h3>
+<p>A hit means growth below 80% of control on a second test. It flags an issue for review. Retrospective check on 34 compounds. Each list selects ten distinct compounds at a specific level. A growth result cannot establish patient benefit. Replayed after seeing the earlier results. Same medicines and outcomes. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/growth_transfer/SOURCE_FIX.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-19-source-gdsc2/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Exclude shared scans · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Distribution</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Uniform</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · CellGemma measured</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Distribution</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Uniform</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Uniform</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · v17 ParticleGAN repeat</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Uniform</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · CellGemma generated</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · CellGemma measured</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Curve</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · CellGemma generated</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Curve</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · CellGemma generated</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · CellGemma measured</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Curve</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Distribution</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · v17 Reordered diagnostic</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · CellGemma generated</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · CellGemma measured</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Curve</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Distribution</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Stack without generated</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Stack</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Stack</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Best component</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Stack</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Trees</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Stack without generated</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Stack without generated</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Stack</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Stack without generated</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Best component</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Lowest PRISM median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Trees</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Lowest PRISM median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Best component</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Lowest PRISM median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Trees</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Best component</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Lowest PRISM median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Trees</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="corrected-lab-indicators--sanger-with-solvent-controls--held-cell-group-a" class="level3">
+<h3>Corrected lab indicators · Sanger with solvent controls · held cell group A</h3>
+<p>A hit means growth below 80% of control on a second test. It flags an issue for review. Retrospective check on 34 compounds. Each list selects ten distinct compounds at a specific level. A growth result cannot establish patient benefit. Replayed after seeing the earlier results. Same medicines and outcomes. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/growth_transfer/SOURCE_FIX.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-19-source-gdsc2-cells-a/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Held cell group A · Uniform</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Uniform</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · v17 ParticleGAN repeat</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Uniform</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · CellGemma generated</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · CellGemma measured</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Curve</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Distribution</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · CellGemma generated</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · CellGemma measured</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Curve</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Distribution</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · v17 Reordered diagnostic</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · CellGemma generated</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · CellGemma measured</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Curve</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Distribution</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Best component</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Stack</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Stack without generated</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Trees</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Stack</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Stack without generated</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Stack</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Stack without generated</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Lowest PRISM median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group A · Median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Best component</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Lowest PRISM median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Trees</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Best component</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Lowest PRISM median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Trees</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="corrected-lab-indicators--sanger-with-solvent-controls--held-cell-group-b" class="level3">
+<h3>Corrected lab indicators · Sanger with solvent controls · held cell group B</h3>
+<p>A hit means growth below 80% of control on a second test. It flags an issue for review. Retrospective check on 34 compounds. Each list selects ten distinct compounds at a specific level. A growth result cannot establish patient benefit. Replayed after seeing the earlier results. Same medicines and outcomes. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/growth_transfer/SOURCE_FIX.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-19-source-gdsc2-cells-b/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Held cell group B · CellGemma measured</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Uniform</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Uniform</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · v17 ParticleGAN repeat</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Uniform</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · CellGemma generated</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Curve</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Distribution</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · CellGemma generated</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · CellGemma measured</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Curve</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Distribution</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · v17 Reordered diagnostic</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · CellGemma generated</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · CellGemma measured</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Curve</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Distribution</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Best component</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Stack</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Stack without generated</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Trees</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Stack</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Stack without generated</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Stack</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Stack without generated</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Lowest PRISM median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Held cell group B · Median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Best component</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Lowest PRISM median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Trees</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Best component</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Lowest PRISM median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Median</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Trees</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="corrected-lab-indicators--nci-and-ctrp" class="level3">
+<h3>Corrected lab indicators · NCI and CTRP</h3>
+<p>A hit means growth below 80% of control on a second test. It flags an issue for review. Retrospective check on 104 compounds. Each list selects ten distinct compounds at a specific level. A growth result cannot establish patient benefit. Replayed after seeing the earlier results. Same medicines and outcomes. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/growth_transfer/SOURCE_FIX.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-19-source-other-labs/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Exclude shared scans · CellGemma generated</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · CellGemma measured</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Stack</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Uniform</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Curve</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Uniform</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · CellGemma generated</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · CellGemma measured</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Stack without generated</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Uniform</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · v17 ParticleGAN repeat</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · v17 Reordered diagnostic</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · CellGemma generated</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Stack</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Stack without generated</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Uniform</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · original ParticleGAN 1200 22</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · original ParticleGAN 1200 251</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Curve</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Distribution</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Stack without generated</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · CellGemma generated</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · CellGemma measured</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Distribution</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Stack</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Stack without generated</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · fitted ParticleGAN 1200 251</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Best component</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Curve</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Distribution</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Stack</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Trees</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · fitted ParticleGAN 1200 22</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Best component</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · CellGemma measured</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Curve</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Distribution</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Trees</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Best component</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Trees</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Best component</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Trees</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Lowest PRISM median</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Exclude shared scans · Median</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Lowest PRISM median</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>More lab data · Median</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Lowest PRISM median</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Original training · Median</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Highest level</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Lowest PRISM median</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate lab coding · Median</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
 </tr>
 </tbody>
 </table>
