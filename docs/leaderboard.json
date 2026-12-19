@@ -56024,6 +56024,1706 @@
         "research/treatment/wider_tests/PLAN.md": "227c0d6e16ee4e233ecfbdff0cf81c1e7e2d2e5e33af28e484fb143a9b5dc719",
         "research/rounds/2026-12-17-wider-tests/outcomes.csv": "1878f19155447c4c7e5c958edbdea46d77cfbcc449d61417ff6419b01006a29b"
       }
+    },
+    {
+      "id": "2026-12-19-lung-molecules",
+      "status": "Scored",
+      "design": "Retrospective check on the same 14 known trials. No additional patients or independent treatment test. The lists break ties by drug ID.",
+      "endpoint": "A prespecified trial outcome favored the medicine over placebo at nominal P below 0.05 or with a 95% interval excluding no effect.",
+      "source": "research/treatment/current_v17/LUNG_PLAN.md",
+      "title": "COPD · whole lung and drug predictions from CellGemma",
+      "results": [
+        {
+          "method": "Morgan similarity",
+          "hits": 4,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1900528",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Same target and action",
+          "hits": 4,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Shared mechanism target",
+          "hits": 4,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            1.0,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Enrollment",
+          "hits": 3,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1194325",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL193240",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Other indications",
+          "hits": 3,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.75,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Target popularity",
+          "hits": 3,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.75,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "CellGemma · separate state",
+          "hits": 3,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.75,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN with CellGemma, ChemBERTa and tau network",
+          "hits": 3,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Measured state with the same networks",
+          "hits": 3,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Joint state with the same networks",
+          "hits": 3,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Reference state with the same networks",
+          "hits": 3,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "ChemBERTa and tau network",
+          "hits": 3,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Separate state with ChemBERTa only",
+          "hits": 3,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Separate state with tau network only",
+          "hits": 3,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1096896",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ChemBERTa",
+          "hits": 3,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Tau and viability network",
+          "hits": 3,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.75,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1187833",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1096896",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Whole lung · ParticleGAN 21, shared + CellGemma",
+          "hits": 2,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Whole lung · ParticleGAN 17, shared + CellGemma",
+          "hits": 2,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Whole lung · ParticleGAN 21, separate + CellGemma",
+          "hits": 2,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Whole lung · ParticleGAN 17, separate + CellGemma",
+          "hits": 2,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Whole lung · measured + CellGemma",
+          "hits": 2,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Whole lung · measured in eight dimensions + CellGemma",
+          "hits": 2,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Airway · measured",
+          "hits": 2,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Airway · joint",
+          "hits": 2,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL193240",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL332750",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Airway · separate",
+          "hits": 2,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Airway · reconstruction",
+          "hits": 2,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Reference abundance",
+          "hits": 2,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma · measured state",
+          "hits": 2,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1096896",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Before cell profile with the same networks",
+          "hits": 2,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma features · separate",
+          "hits": 2,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma features · joint",
+          "hits": 2,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1096896",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma features · measured",
+          "hits": 2,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma features · reference",
+          "hits": 2,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.5,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1096896",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma features · before profile",
+          "hits": 2,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL3617964",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL193240",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Alveolar · measured",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.25,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL193240",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL332750",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Alveolar · joint",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.25,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL193240",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL332750",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Alveolar · separate",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.25,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL193240",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL332750",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Alveolar · reconstruction",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.25,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL193240",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL332750",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "CellGemma · joint state",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.25,
+            0.25
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1187833",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL332750",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL193240",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1096896",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-19-lung-molecules/round.json": "e62dd993b836e46e2e1a6122c2aa23906ad74fbe3a3ff7cad4e3a895304f9a57",
+        "research/rounds/2026-12-19-lung-molecules/picks.json": "0e293d95d0cfeaad91198cfd92b67c65eebe1253d40c8872325a608a7c179f49",
+        "research/treatment/current_v17/LUNG_PLAN.md": "5a1a17066c4bf33987e4f22a992e8780d33044cc84adc2c59b8f7a850336c481",
+        "research/rounds/2026-12-19-lung-molecules/outcomes.csv": "303b464eef3c1aa63cb77568f9b396b330f0554ccbf1ce7a4ca5262a26d4e403"
+      }
+    },
+    {
+      "id": "2026-12-19-lung-programs",
+      "status": "Scored",
+      "design": "Retrospective check on the same 21 known trials. No additional patients or independent treatment test. The lists break ties by drug ID.",
+      "endpoint": "A prespecified trial outcome favored the medicine over placebo at nominal P below 0.05 or with a 95% interval excluding no effect.",
+      "source": "research/treatment/current_v17/LUNG_PLAN.md",
+      "title": "COPD · whole lung and mapped targets",
+      "results": [
+        {
+          "method": "Other indications",
+          "hits": 4,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.8,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Target popularity",
+          "hits": 4,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.8,
+            1.0
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Whole lung · measured",
+          "hits": 3,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.6,
+            0.6
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL2109607",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Enrollment",
+          "hits": 3,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.6,
+            0.6
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1194325",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL193240",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL2108675",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL2108429",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Reference abundance",
+          "hits": 3,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.6,
+            0.8
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL2108675",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL4594594",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Airway · measured",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL2109607",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Airway · separate",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL2109607",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Airway · reconstruction",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1198857",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL2109607",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1914489",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Whole lung · ParticleGAN 21, shared",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL2109607",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594385",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL193240",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL332750",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Whole lung · ParticleGAN 17, shared",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL2109607",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594385",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL193240",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL332750",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Whole lung · ParticleGAN 21, separate",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL2109607",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594385",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL193240",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL332750",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Whole lung · ParticleGAN 17, separate",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL2109607",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594385",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL193240",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL332750",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Whole lung · measured in eight dimensions",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL2109607",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594385",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL193240",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL332750",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Airway · joint",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL3707229",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594385",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2109607",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL193240",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Alveolar · measured",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL193240",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL332750",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL2109607",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594385",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Alveolar · joint",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL193240",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL332750",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL2109607",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594385",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Alveolar · separate",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.2,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL193240",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL332750",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL2109607",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Alveolar · reconstruction",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.2,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL193240",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL332750",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1370",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL2109607",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-19-lung-programs/round.json": "825c518683a4a71a190414748b2e3bb41f55a11b66e14857e10a6d6bac77208a",
+        "research/rounds/2026-12-19-lung-programs/picks.json": "329d926cefd4f86baad8b912953def41e8dc0f16ecea596a06d031b75f89d90f",
+        "research/treatment/current_v17/LUNG_PLAN.md": "5a1a17066c4bf33987e4f22a992e8780d33044cc84adc2c59b8f7a850336c481",
+        "research/rounds/2026-12-19-lung-programs/outcomes.csv": "5cb0d714cd704e5ce9efb3a3e4fa739f452e57be029ed7308f75b0ee40306090"
+      }
     }
   ]
 }
