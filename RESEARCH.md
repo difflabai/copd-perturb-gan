@@ -14,7 +14,7 @@ In the original screen, **170 of 529 medicines** fell short and **359** lacked d
 
 **ParticleGAN picked up a response to two inhalers.** Matching airways and smoking history helped it beat a simple average once. The average did a little better the other time. Neither picked up a clear change in sputum from 24 people in an azithromycin trial. We still can’t use the score to choose a medicine. [Compare the three studies](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/AIRWAY.md)
 
-**Fixing our training helped ParticleGAN recognize maturing airway cells in 12 of 12 people, up from 4.** With CellGemma, it picked the concentration with more ciliated cells in 3 of 4 comparisons. Simply choosing the lower amount got all 4. We still need to know if the cells cleared mucus. [See the four choices](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/CILIA.md)
+**We recognized one of two medicines from the changes it caused in people with COPD.** Budesonide matched the lab prediction in airway samples. Azithromycin missed in sputum. Averaging the cell measurements worked as well as ParticleGAN. [See the same 16,619 genes tested in both studies](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/MATCHED.md)
 
 **ParticleGAN missed all 35 warnings for low airway growth.** Its first 20 choices included none. Cell images gave us an extra check on 17 more compounds. We’d keep measuring growth directly. [Compare the 20 checks](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/WARNINGS.md)
 
@@ -58,6 +58,10 @@ We gave 33 methods the same 428 medicines. For each of their ten picks, we compa
 **How reliable were the earlier rankings?** We put two medicines side by side at the same level and asked which moved gene activity further in the desired direction. The first row shows how often the lab repeated the order. The others show how often each model matched the lab.
 
 ![At the high level the first and later plates agreed 64% of the time. At lower levels they agreed 57%. Both ParticleGAN retries matched 57% of the high-level comparisons.](docs/order.svg)
+
+![The correct drug scored higher for budesonide. The azithromycin comparison was uncertain. A simple average did at least as well.](docs/airway-matching.svg)
+
+**Fixing our training helped ParticleGAN recognize maturing airway cells in 12 of 12 people, up from 4.** With CellGemma, it picked the concentration with more ciliated cells in 3 of 4 comparisons. Simply choosing the lower amount got all 4. We still need to know if the cells cleared mucus. [See the four choices](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/CILIA.md)
 
 **Does the fix help pick a drug level?** Each donor gave cells at two stages. We kept both samples out when testing that donor. In a separate test of four drugs, the higher amount damaged the tissue every time. No pair gave us a clean test of recovery.
 
