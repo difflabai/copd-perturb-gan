@@ -1,0 +1,30 @@
+{
+  "failures": [
+    {
+      "distinct": 19,
+      "draws": "0-50-fit.json.gz",
+      "example_hash": "4242d6dd11901ef6ccd50d15bc42fbd52e09b1bd8acc6e4e9cfcacdc8daad713",
+      "rank": 15,
+      "slot": "30251-ParticleGAN",
+      "source": "1fd2c68ef2e0b939a631bac2a9c1a6145b519a0fadd7e1433c54abc8ff071cef",
+      "step": 669,
+      "torch.float32": {
+        "entries": 1024,
+        "failed_rows": [
+          56
+        ],
+        "lost": 417,
+        "max_diagonal": 4430399.5,
+        "min_addition": 0.0
+      },
+      "torch.float64": {
+        "entries": 1024,
+        "failed_rows": [],
+        "lost": 0,
+        "max_diagonal": 4430399.853878154,
+        "min_addition": 0.0009999999310821295
+      }
+    }
+  ],
+  "prior": "eaaa2e690272de690603a57d73e03d9041ccefdaa71f9a7ed38ad9b3d6654a83"
+}
