@@ -1,0 +1,13 @@
+# Diagnose the drop outside the training study
+
+20 December 2026. These are follow-ups to the [first outside results](blood/outside.csv). We have seen the results, source designs, controls present and sample ordering. We are still running the drug forecasts. We have not examined the expanded treatment scores. Do not use this exercise to revise the chosen direction, select drugs, change the [plan](BLOOD_PLAN.md) or claim confirmation. No new people enter the primary comparison.
+
+The treatment decision is whether using a blood model should change which experiments we prioritize. Separate agreement with the training **label**, a different clinical outcome and any measured effect of a drug.
+
+## Does the blood score reflect the disease, walking, or both?
+
+For the prednisolone and mometasone question, test the independently measured condition before asking about activity. Use GSE42057, the same former smokers, 67 with COPD and 28 controls. Retain the full blood, overlapping-batch and matched-pair scores, direct and compressed results and the earlier lung direction. Compare AUC and participant-stratified limits across scores, grade ≥2 to match the training range, and grade 1 separately. Among 67 cases, estimate the association with lower FEV1 and shorter walking distance, both as observed and controlling age, sex, pack-years and BMI. Add FEV1 for walking, as originally planned. Inspect the effects of the three zeros separately. Estimate the score's association with measured blood-cell proportions and laboratory batch within the training study, using held-out scores within each fold. Do not infer cause or response to a steroid.
+
+In addition, test whether the frozen score improves a prediction of log(1 + walking distance) or actual distance. Use the recorded units, retaining the zeros for the main analysis. Baselines are the other participants' mean and a linear model with the five clinical predictors. Predict each participant once using only other people to fit each regression. Report mean absolute error and root mean squared error, also excluding zeros. Prefer adding an expression score only if both errors decrease relative to both baselines both with and without zeros. Check uncertainty by omitting each participant in turn and repeating the original fits. Do not use the result to change the medication rule.
+
+Use 5,000 whole-person or whole-sample bootstrap draws (seed 20261221), preserving group totals for discrimination. Always reuse identical draws for paired differences. Keep unrounded outputs and limitations visible. Where participants cannot be linked across studies the sampling unit is the array, and limits may be too narrow.

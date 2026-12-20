@@ -1,0 +1,94 @@
+{
+  "attempts": {
+    "GSE324136-0-overlap-22.npz": {
+      "sha256": "836c54cd20b5f6db13ab3c4151a1d7ba7ab053df497bcefe7cb288c9e11a4701",
+      "status": "completed",
+      "training_sha256": "6e82a0b755809e2c02577fdde47093f46b592b0f0fdfe9eec620e46f7b2aa4b4"
+    },
+    "GSE324136-0-overlap-251.npz": {
+      "sha256": "b9a4529346cc893bd53f751a6871d36e22e182c37213682fd90e6b5290b6bdde",
+      "status": "completed",
+      "training_sha256": "6e82a0b755809e2c02577fdde47093f46b592b0f0fdfe9eec620e46f7b2aa4b4"
+    },
+    "GSE324136-0-paired-22.npz": {
+      "sha256": "b8dd3242b287988f310eb72526a484b541d953115b3f7d542e9391cd9461f430",
+      "status": "completed",
+      "training_sha256": "38449a3560cd2fa5b3361e7661bb769f784274f4b2821531bec3b6c76d8903c6"
+    },
+    "GSE324136-0-paired-251.npz": {
+      "sha256": "3de638ec52494c374747e2faa28e68f62098e346ea638fda8c9cbd21b6d3968c",
+      "status": "completed",
+      "training_sha256": "38449a3560cd2fa5b3361e7661bb769f784274f4b2821531bec3b6c76d8903c6"
+    },
+    "GSE324136-1-overlap-22.npz": {
+      "sha256": "78cf31a203a45b56c63a0cc938067648d297e547e2292686b2b07e147a057739",
+      "status": "completed",
+      "training_sha256": "a739ef1535e1c215401ad44454cb38ead491c4f764a45d82ca126a06f0a83f84"
+    },
+    "GSE324136-1-overlap-251.npz": {
+      "sha256": "75ad970e32e056d871346cbd445f05e464f8c8f0c4a13a8ff705f3c9dd1fde18",
+      "status": "completed",
+      "training_sha256": "a739ef1535e1c215401ad44454cb38ead491c4f764a45d82ca126a06f0a83f84"
+    },
+    "GSE324136-1-paired-22.npz": {
+      "sha256": "df51d44e14c20ffd973ed7bc9deff9074cbe234d2cf2bde5bba5b99c05ccdb12",
+      "status": "completed",
+      "training_sha256": "7fec9df402cf7f61f64c073b4ff57d5402796aaffa025ce4e5df37008a6f183b"
+    },
+    "GSE324136-1-paired-251.npz": {
+      "sha256": "ed87e560400d7e2390fd6b86f62592443f76c7a77a1cf0c28d1ce668ccf34aea",
+      "status": "completed",
+      "training_sha256": "7fec9df402cf7f61f64c073b4ff57d5402796aaffa025ce4e5df37008a6f183b"
+    },
+    "GSE324136-2-overlap-22.npz": {
+      "sha256": "12166d306cb1c43f0ea65740fce2f16729db2b8b6633483b63b8a1e965f66df7",
+      "status": "completed",
+      "training_sha256": "4626735c1d8589a17980242737552f07fae916552703c7885d85a6844d8ce406"
+    },
+    "GSE324136-2-overlap-251.npz": {
+      "sha256": "e367b26a18f0781f42128936edb9c2a85478610f30e7c4909d4afebd46914a28",
+      "status": "completed",
+      "training_sha256": "4626735c1d8589a17980242737552f07fae916552703c7885d85a6844d8ce406"
+    },
+    "GSE324136-2-paired-22.npz": {
+      "sha256": "836c601964f769f06c2f6bfbc7f33d61fe0c0bb0208e9ad2f6a8d6120b449038",
+      "status": "completed",
+      "training_sha256": "31f25b99370b07d42457af384ada3351f0c89e97df6f12f90f506c1107bf8024"
+    },
+    "GSE324136-2-paired-251.npz": {
+      "sha256": "9ccb3fb232a6193fb3b5dc5a3fcbb23b4e072111ccf6c88fe33fa2151737a46e",
+      "status": "completed",
+      "training_sha256": "31f25b99370b07d42457af384ada3351f0c89e97df6f12f90f506c1107bf8024"
+    }
+  },
+  "plan": "796fc6f3c40444ae3c3c892d20ece4e4a4e36a96",
+  "samples": {
+    "324136_overlap": {
+      "groups": [
+        28,
+        223
+      ]
+    },
+    "324136_paired": {
+      "age_max_gap": 14.0,
+      "age_mean_absolute_gap": 3.5714285714285716,
+      "groups": [
+        28,
+        28
+      ],
+      "pack_years_max_gap": 11.0,
+      "pack_years_mean_absolute_gap": 2.4285714285714284,
+      "pairs": 28
+    }
+  },
+  "sha256": {
+    "BLOOD_SUBSETS.md": "68dc00d7fa75d4e7087ef925354263917bcbf2185f89e10a39ee3654de01f74c",
+    "blood/data.json": "97fabcf1d6c8d56d1f7c45d5c0af6f2c195b6711c93ca827dab32c3c48e28e58",
+    "blood/genes.csv.gz": "10276613f6802cb8c1dd5293a2a627fc0109172e4ef4fa43620a5a8dc2136335",
+    "blood/subsets/axes.csv.gz": "3b5fbd26c0a2a1f00745934f6cc274681f6aa6b847466b390a86e3320c2ae725",
+    "blood/subsets/tracking.csv": "915ded42bd9709f417163430d92c731745a13f8f3f2fc91d3ac79c7dcbe54547",
+    "blood_axes.py": "1e45593aa7f0354ad8851feee5ebd1c1a82694b7ac83bd1be8c0bef26f7c5bc0",
+    "blood_fit.py": "4cf9d46677365678f4edb02a5d8fc8b60cdc4885b5ddf80706b333002c09fdde",
+    "blood_subsets.py": "c4b05c1ae3e4dcfd067b791d637c26fa6ef0abc031d9f44a2ee5a735ac481018"
+  }
+}
