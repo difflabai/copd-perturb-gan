@@ -56026,6 +56026,854 @@
       }
     },
     {
+      "id": "2026-12-19-cell-context",
+      "status": "Scored",
+      "design": "A replay on the original compounds, holding out related drugs. This compares laboratory rankings only.",
+      "endpoint": "Higher growth in both airway donors at 5 µM.",
+      "source": "research/treatment/current_v17/CONTEXT_PLAN.md",
+      "title": "COPD · changing what CellGemma sees",
+      "results": [
+        {
+          "method": "Reversal + New CellGemma · ParticleGAN",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "pyridoxine (LXNHXLLTXMVWPM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "doxazosin (RUZYUOTYCVRMRZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "metolazone (AQCHWTWZEMGIFD-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "triclosan (XEFQLINVKFYRCS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cefixime (OKBVVJOGVLARMR-QSWIMTSFSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma generated",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "benoxinate (CMHHMUWAYWTMGS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "proparacaine (KCLANYCVBBTKTO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "propoxycaine (CAJIGINSTLKQMM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "benzthiazide (NDTSRXAMMQDVSW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cladribine (PTOAARAWEBMLNO-KVQBGUIXSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma measured",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "benoxinate (CMHHMUWAYWTMGS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "proparacaine (KCLANYCVBBTKTO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "propoxycaine (CAJIGINSTLKQMM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pramoxine (DQKXQSGTHWVTAD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "benzthiazide (NDTSRXAMMQDVSW-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma prefix",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "benoxinate (CMHHMUWAYWTMGS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "benzthiazide (NDTSRXAMMQDVSW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pramoxine (DQKXQSGTHWVTAD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "zileuton (MWLSOWXNZPKENC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "orphenadrine (QVYRGXJJSLMXQH-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemistry",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "benzthiazide (NDTSRXAMMQDVSW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "raloxifene (GZUITABIAKMVPG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "zalcitabine (WREGKURFCTUGRC-POYBYMJQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "quinethazone (AGMMTXLNIQSRCG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "procyclidine (WYDUSKDSKCASEF-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemistry + RNA",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "cytarabine (UHDGCWIWMRVCDJ-CCXZUQQUSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dichlorphenamide (GJQPMPFPNINLKP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tolbutamide (JLRGJRBPOGGCBT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "etoposide (VJJPUSNTGOMMGY-MRVIYFEKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "gemcitabine (SDUQYLNIPVEERB-QPPQHZFASA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Combined with ParticleGAN",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "procyclidine (WYDUSKDSKCASEF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "oxybenzone (DXGLGDHPHMLXJC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "lamotrigine (PYZRQGJRPPTADH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sertraline (VGKDLMBJGBXTGI-SJCJKPOMSA-N)",
+              "hit": false
+            },
+            {
+              "id": "aripiprazole (CEUORZQYGODEFX-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Combined with measured cells",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "procyclidine (WYDUSKDSKCASEF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trimethobenzamide (FEZBIKUBAYAZIU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "oxybenzone (DXGLGDHPHMLXJC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "lamotrigine (PYZRQGJRPPTADH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sertraline (VGKDLMBJGBXTGI-SJCJKPOMSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Coverage",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "erlotinib (AAKJLRGGTJKAMG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "gefitinib (XGALLCVXEZPNRQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "imatinib (KTUFNOKKBVMGRW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "mitoxantrone (KKZJGLLVHKMTCM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "temozolomide (BPEGJWRSRHCHSN-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Disease reversal",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "nitazoxanide (YQNQNVDNTFHQSW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "monobenzone (VYQNWZOUAUKGHI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "desloratadine (JAUOIFJMECXRGI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chlorotrianisene (BFPSDSIWYFKGBC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "atorvastatin (XUKUURHRXDUEBC-KAYWLYCHSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "New CellGemma · ParticleGAN",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "benzthiazide (NDTSRXAMMQDVSW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dichlorphenamide (GJQPMPFPNINLKP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chlorthalidone (JIVPVXMEBJLZRO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "piretanide (UJEWTUDSLQGTOA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "benoxinate (CMHHMUWAYWTMGS-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "New CellGemma · measured",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "benoxinate (CMHHMUWAYWTMGS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "benzthiazide (NDTSRXAMMQDVSW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dichlorphenamide (GJQPMPFPNINLKP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "proparacaine (KCLANYCVBBTKTO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chlorthalidone (JIVPVXMEBJLZRO-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "New CellGemma · projected average",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "benoxinate (CMHHMUWAYWTMGS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "benzthiazide (NDTSRXAMMQDVSW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dichlorphenamide (GJQPMPFPNINLKP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chlorthalidone (JIVPVXMEBJLZRO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "piretanide (UJEWTUDSLQGTOA-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "New tissue · ParticleGAN",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "felbamate (WKGXYQFOCVYPAC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "amiloride (XSDQTOBWRPYKKA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diphenylpyraline (OWQUZNMMYNAXSL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "niacin (PVNIIMVLHYAWGP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "molindone (KLPWJLBORRMFGK-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "New tissue · measured",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "felbamate (WKGXYQFOCVYPAC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diphenylpyraline (OWQUZNMMYNAXSL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "amiloride (XSDQTOBWRPYKKA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "niacin (PVNIIMVLHYAWGP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "doxazosin (RUZYUOTYCVRMRZ-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "New tissue · projected average",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "felbamate (WKGXYQFOCVYPAC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "amiloride (XSDQTOBWRPYKKA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diphenylpyraline (OWQUZNMMYNAXSL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "niacin (PVNIIMVLHYAWGP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "molindone (KLPWJLBORRMFGK-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN reversal",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "nitazoxanide (YQNQNVDNTFHQSW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "desloratadine (JAUOIFJMECXRGI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "monobenzone (VYQNWZOUAUKGHI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chlorotrianisene (BFPSDSIWYFKGBC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "atorvastatin (XUKUURHRXDUEBC-KAYWLYCHSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "RNA",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "tolbutamide (JLRGJRBPOGGCBT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "etoposide (VJJPUSNTGOMMGY-MRVIYFEKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "amifostine (JKOQGQFVAUAYPM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tolterodine (OOGJQPCLVADCPB-HXUWFJFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ioversol (AMDBBAQNWSUWGN-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Reversal + New CellGemma · measured",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "proparacaine (KCLANYCVBBTKTO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cytarabine (UHDGCWIWMRVCDJ-CCXZUQQUSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ciprofibrate (KPSRODZRAIWAKH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "lamivudine (JTEGQNOMFQHVDC-NKWVEPMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cefixime (OKBVVJOGVLARMR-QSWIMTSFSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Reversal + New CellGemma · projected average",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "cefixime (OKBVVJOGVLARMR-QSWIMTSFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pyridoxine (LXNHXLLTXMVWPM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "doxazosin (RUZYUOTYCVRMRZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "piracetam (GMZVRMREEHBGGF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "droperidol (RMEDXOLNCUSCGS-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Smoking groups",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "chlorpromazine (ZPEIMTDSQAKGNT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "histamine (NTYJJOPFIAHURM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cinoxacin (VDUWPHTZYNWKRN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "gefitinib (XGALLCVXEZPNRQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sertraline (VGKDLMBJGBXTGI-SJCJKPOMSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Three neighbors",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "flavoxate (SPIUTQOUKAMGCX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diphenidol (OGAKLTJNUQRZJU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "biperiden (YSXKPIUOCJLQIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "repaglinide (FAEKWTJYAYMJKF-QHCPKHFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "hexetidine (DTOUUUZOYKYHEP-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Tissue + New CellGemma · ParticleGAN",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "pyridoxine (LXNHXLLTXMVWPM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "procyclidine (WYDUSKDSKCASEF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ethopropazine (CDOZDBSBBXSXLB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "iodipamide (FFINMCNLQNTKLU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "oxybenzone (DXGLGDHPHMLXJC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Tissue + New CellGemma · measured",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "ethopropazine (CDOZDBSBBXSXLB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "procyclidine (WYDUSKDSKCASEF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "famciclovir (GGXKWVWZWMLJEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "lamotrigine (PYZRQGJRPPTADH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "oxybenzone (DXGLGDHPHMLXJC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Tissue + New CellGemma · projected average",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "procyclidine (WYDUSKDSKCASEF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pyridoxine (LXNHXLLTXMVWPM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ethopropazine (CDOZDBSBBXSXLB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "iodipamide (FFINMCNLQNTKLU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "oxybenzone (DXGLGDHPHMLXJC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Training mean",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "sulfapyridine (GECHUMIMRBOMGK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sulfamethoxazole (JLKIGFTWXXRPMT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sulfasalazine (NCEXYHBECQHGNR-QZQOTICOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sulfisoxazole (NHUHCSRWZMLRLA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sulfadoxine (PJSFRIWCGOHTNF-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-19-cell-context/round.json": "5ea7286cda3769b4d4ebe25ae8fdd415db3b0bafd8fdc6f0a1dd3a1ba2544d47",
+        "research/rounds/2026-12-19-cell-context/picks.json": "171e2ee6e9ad64abe59e2efee3e9585722e2a435f584e01e8f37a9091eb306fb",
+        "research/treatment/current_v17/CONTEXT_PLAN.md": "2931f002b5f49316b68267d573bcd0cdab54e7923376b361895c5a223918fb69",
+        "research/rounds/2026-12-19-cell-context/outcomes.csv": "1878f19155447c4c7e5c958edbdea46d77cfbcc449d61417ff6419b01006a29b"
+      }
+    },
+    {
       "id": "2026-12-19-lung-molecules",
       "status": "Scored",
       "design": "Retrospective check on the same 14 known trials. No additional patients or independent treatment test. The lists break ties by drug ID.",

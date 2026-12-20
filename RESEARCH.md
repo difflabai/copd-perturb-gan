@@ -16,7 +16,7 @@ In the original screen, **170 of 529 medicines** fell short and **359** lacked d
 
 **Our gene score tracked lung function in a second study.** It didn’t help choose a drug. With CellGemma, ParticleGAN and a simple average picked the same four. Two had a favorable trial result, one missed and one was unclear. [See which four](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/LUNG.md)
 
-**We checked 250 more compounds. None repeated the gene change at both amounts.** On the original 2,503 medicine pairs, ParticleGAN picked the stronger response about 55% of the time. Keeping lab batches separate cut that to 50%. We lost most of the useful training examples for many pairs in the process. [Compare the tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#batches) · [Which compounds counted?](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/OUTSIDE.md)
+**The new model missed all seven growth signals in its first ten choices.** ParticleGAN and a simple average gave CellGemma different inputs. They led to the same first five drugs. The first signal, metolazone, ranked 36th of 588 and failed a fresh test. [See where the signals ranked](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/CONTEXT.md)
 
 1. **Gene activity.** Did the drug move gene activity away from the pattern we saw in damaged airways? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
@@ -58,6 +58,8 @@ We gave 33 methods the same 428 medicines. For each of their ten picks, we compa
 **How reliable were the earlier rankings?** We put two medicines side by side at the same level and asked which moved gene activity further in the desired direction. The first row shows how often the lab repeated the order. The others show how often each model matched the lab.
 
 ![At the high level the first and later plates agreed 64% of the time. At lower levels they agreed 57%. Both ParticleGAN retries matched 57% of the high-level comparisons.](docs/order.svg)
+
+**We checked 250 more compounds. None repeated the gene change at both amounts.** On the original 2,503 medicine pairs, ParticleGAN picked the stronger response about 55% of the time. Keeping lab batches separate cut that to 50%. We lost most of the useful training examples for many pairs in the process. [Compare the tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#batches) · [Which compounds counted?](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/OUTSIDE.md)
 
 **All three top growth signals failed on retest.** Among 817 compounds we could compare, the first reading picked five signals in five tries in the other donor. The model picked zero. Only two of the five held up with a fresh supply. None has shown better breathing here. [What repeated in the lab](#second-donor)
 
@@ -1665,6 +1667,39 @@ Growth Z above 1.96 in each of two donors. Retrospective. Five slots per method 
 | RNA | 0 / 5 | 0 |
 | Smoking groups | 0 / 5 | 0 |
 | Three neighbors | 0 / 5 | 0 |
+| Training mean | 0 / 5 | 0 |
+
+### COPD · changing what CellGemma sees
+
+Higher growth in both airway donors at 5 µM. A replay on the original compounds, holding out related drugs. This compares laboratory rankings only. [Source](research/treatment/current_v17/CONTEXT_PLAN.md) · [Registered lists](research/rounds/2026-12-19-cell-context/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Reversal + New CellGemma · ParticleGAN | 1 / 5 | 0 |
+| CellGemma generated | 0 / 5 | 0 |
+| CellGemma measured | 0 / 5 | 0 |
+| CellGemma prefix | 0 / 5 | 0 |
+| Chemistry | 0 / 5 | 0 |
+| Chemistry + RNA | 0 / 5 | 0 |
+| Combined with ParticleGAN | 0 / 5 | 0 |
+| Combined with measured cells | 0 / 5 | 0 |
+| Coverage | 0 / 5 | 0 |
+| Disease reversal | 0 / 5 | 0 |
+| New CellGemma · ParticleGAN | 0 / 5 | 0 |
+| New CellGemma · measured | 0 / 5 | 0 |
+| New CellGemma · projected average | 0 / 5 | 0 |
+| New tissue · ParticleGAN | 0 / 5 | 0 |
+| New tissue · measured | 0 / 5 | 0 |
+| New tissue · projected average | 0 / 5 | 0 |
+| ParticleGAN reversal | 0 / 5 | 0 |
+| RNA | 0 / 5 | 0 |
+| Reversal + New CellGemma · measured | 0 / 5 | 0 |
+| Reversal + New CellGemma · projected average | 0 / 5 | 0 |
+| Smoking groups | 0 / 5 | 0 |
+| Three neighbors | 0 / 5 | 0 |
+| Tissue + New CellGemma · ParticleGAN | 0 / 5 | 0 |
+| Tissue + New CellGemma · measured | 0 / 5 | 0 |
+| Tissue + New CellGemma · projected average | 0 / 5 | 0 |
 | Training mean | 0 / 5 | 0 |
 
 ### COPD · whole lung and drug predictions from CellGemma
