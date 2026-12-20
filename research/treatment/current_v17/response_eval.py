@@ -58,7 +58,7 @@ def association(x, y):
     return unit(x).T @ unit(y)
 
 
-def score(q, labels, n=prev.DRAW):
+def score(q, labels, n=prev.DRAW, primary=MAIN):
     rules = f.rules(q)
     a = q[rules].to_numpy()
     g = q.fold.to_numpy()
@@ -68,7 +68,7 @@ def score(q, labels, n=prev.DRAW):
     h = prev.credit(a[i] - a[j])
     # A family is drawn once per resample and carries the same multiplicity into both series.
     samples = prev.boot(q.family.to_numpy(), i, j, h, n)
-    own = rules.index(MAIN)
+    own = rules.index(primary)
     diff = samples[:, own, None] - samples
     val = h.mean(0)
     result = pd.DataFrame(
