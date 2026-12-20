@@ -2,6 +2,10 @@
 
 **No. We found enough repeat measurements for 161 drugs, up from 124.** Only gemcitabine showed the gene change on every plate at two plausible concentrations. Growth fell sharply in other tests at nearby levels. We’d set it aside. [See every comparison](PLATES.md)
 
+## Can we recognize a drug in a second lab?
+
+**The COPD model performed close to chance in a second blood study.** In a test on 128 drugs, ParticleGAN’s search matched the right drug over a rival 51.6% of the time. A simpler rule got 54.3%. Real blood data from another lab helped on a smaller set. No drug passed the blood screen. [Compare the labs](SPIN.md)
+
 ## Did the picks make breathing less of a burden?
 
 **The models found no new drug for easier breathing.** We compared 25 drugs using a questionnaire about daily life. With and without ParticleGAN, revefenacin was the only one of four picks to stand out. Its first result didn’t survive a check for testing several outcomes. A second trial was inconclusive. [Compare the picks and missing results](EVERYDAY.md)
