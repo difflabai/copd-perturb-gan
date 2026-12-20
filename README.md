@@ -45,6 +45,10 @@
 
 ![Without related training drugs ParticleGAN found zero in five and the chemistry model found three. With relatives both found two in five.](docs/library-growth.svg)
 
+**The model learned the effect of smoke. That alone can’t tell us which drug helps COPD.** It recognized the direction of change in all three donors. A simple average did slightly better. The result for one inhaler depended on which genes we measured. [Compare smoke and COPD in the same samples](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/SMOKE.md)
+
+![Both sets of genes gave similar smoke predictions in three donors. The COPD model changed direction from minus 0.056 to plus 0.050.](docs/smoke.svg)
+
 **The paired model missed all eight drugs that raised growth in both airway donors.** It also missed all 35 low-growth warnings on a separate list. Each list had 20 places. [Compare 20 picks](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PAIRED.md)
 
 ![The paired model ordered 57% of higher-growth pairs correctly but found none in its 20 picks. The starting model found one.](docs/paired-models.svg)
