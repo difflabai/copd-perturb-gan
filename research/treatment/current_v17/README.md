@@ -1,4 +1,8 @@
-# Can Unified v17 recover the lung contrast?
+# What did the training fix change?
+
+**[The fixed model recognized maturing cells in 12 of 12 people, up from 4.](CILIA.md)** With the same CellGemma forecasts, it chose the higher percentage of ciliated cells 3 times out of 4. A simple average tied it. The lower concentration had the higher percentage every time. The [airway study](AIRWAY.md) and [second lung study](LABELS.md) test the disease signal separately.
+
+## Earlier v17 comparison in lung cells
 
 [Run the current model](RELEASE.md#run-the-current-training-comparison) · [What fixed the shared model?](LABELS.md) · [ParticleGAN 0.19.0 refit](RELEASE.md) · [Did the new recipe help?](UPGRADE.md) · [Full RNA reconstruction](FULL_RNA.md) · [Held-donor errors outside the fitted genes](recon_summary.csv)
 

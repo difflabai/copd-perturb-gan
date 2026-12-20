@@ -1,5 +1,9 @@
 # Can a cell-state score distinguish two exposures of the same drug?
 
+**[The fixed model recognized maturing cells in 12 of 12 people, up from 4.](../../current_v17/CILIA.md)** With the same CellGemma forecasts, it chose the higher percentage of ciliated cells 3 times out of 4. A simple average tied it. The lower concentration had the higher percentage every time.
+
+## Earlier concentration choices
+
 **No reliable concentration choice.** The primary model chose the higher reported multiciliated-cell fraction once in four pairs. Using measured differentiation with the same CellGemma responses chose it three times. The simple rule of choosing each lower exposure chose it four times. Each high exposure carried a structural warning. The [registered round](../../../rounds/2026-12-12-cilia/round.json) excludes damaged pairs, so all eight registered outcomes remain [unknown](../../../rounds/2026-12-12-cilia/outcomes.csv).
 
 [Choices before reading the figure](https://github.com/difflabai/copd-perturb-gan/commit/f344f73) · [Paired readings](paired.csv) · [Every method](numerical.csv) · [Original design](../PROTOCOL.md) · [Tie and damage rules](ALLOCATION.md)
