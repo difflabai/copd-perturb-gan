@@ -10,9 +10,9 @@
 
 **Losartan is worth studying for serious flare-ups.** Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. [Compare the two trials](trial_events/README.md)
 
-**We could tell drugs apart in airway cells.** Using all the genes, we matched the drug to the right reading 85% of the time. Using one ParticleGAN score got 57%. Only belinostat passed our checks at one plausible amount. It lacks a second result and carries serious risks. [See where the signal gets lost](current_v17/BRONCHIAL.md)
+**We’d test luteolin in damaged airways in the lab.** We recovered a drug match that our first screen missed. Of six compounds, only luteolin had reported increases in both colony formation and cluster size, at different levels. We don’t know whether it helps people breathe. [See the six compounds and the exposure check](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/AREA.md)
 
-**We recognized budesonide in airway samples. Azithromycin still gave an unclear result.** A second lab let us check azithromycin in immune cells. ParticleGAN recognized it for all six donors. A simple average tied it. [See the result in 24 people with COPD](current_v17/IMMUNE.md)
+**We could tell drugs apart in airway cells.** Using all the genes, we matched the drug to the right reading 85% of the time. Using one ParticleGAN score got 57%. Only belinostat passed our checks at one plausible amount. It lacks a second result and carries serious risks. [See where the signal gets lost](current_v17/BRONCHIAL.md)
 
 **Four of four COPD picks beat placebo on airflow.** We combined ParticleGAN with Google’s CellGemma. Simple compression with CellGemma also got four. Three of our picks act on the same target. We haven’t found a new use for a medicine. [See the picks and the harder test](current_v17/TRIALS.md)
 
@@ -40,6 +40,12 @@
 **Give the model the first donor’s result and it finds all eight higher readings in donor two.** The first donor alone chose the same 20 compounds. Of the top three with fresh material, only leflunomide repeated. The form tested is rarely detected in blood. [See why the fresh supply mattered](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/FIRST.md)
 
 ![The first donor and ParticleGAN each picked eight high readings. Without the first reading, ParticleGAN got zero.](../../docs/first-reading.svg)
+
+**We recognized budesonide in airway samples. Azithromycin still gave an unclear result.** A second lab let us check azithromycin in immune cells. ParticleGAN recognized it for all six donors. A simple average tied it. [See the result in 24 people with COPD](current_v17/IMMUNE.md)
+
+**What did we learn from the growth tests?** We could read approximate sizes for six compounds. Luteolin’s cell clusters measured about 1.09 times control at one level and returned to about control at twice that level. [See the six compounds and the exposure check](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/AREA.md)
+
+![Three of six compounds gave larger airway cell clusters. Luteolin also gave more colonies. Three of the six had no colony result.](../../docs/airway-clusters.svg)
 
 **A second airway measurement told us which drug was which in 91% of pairs.** CellGemma got 49% with a ParticleGAN lung profile and 49% with untreated airway cells. We wouldn’t use these predictions to replace a lab reading. [Check the 241 pairs](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/CONTROLS.md)
 

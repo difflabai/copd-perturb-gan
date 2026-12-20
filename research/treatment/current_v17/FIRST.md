@@ -8,13 +8,15 @@
 
 ## Where the apparent win breaks
 
+[We recovered the missing luteolin comparison and checked how much drug may have reached the cells.](AREA.md)
+
 Of nine compounds checked again with a fresh supply, four gave higher growth and two also increased cluster size. The original first-donor ranking and ParticleGAN both chose dyclonine, chlorothiazide and leflunomide among those nine. **One of three repeated** against 1.33 expected by chance. The other two have no reported cluster test. This was a concentration series using some of the original donors. The nine had already attracted attention in the first experiment.
 
 | Compound | Fresh supply | What matters for COPD |
 | --- | --- | --- |
 | Leflunomide | Higher growth and larger clusters | The [tested parent is rarely detectable in plasma](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e85c4eed-794c-409b-aed5-3c857b14b1fb). Levels of the active metabolite answer a different question. The label also warns about serious lung disease. |
 | Abacavir sulfate | Both, but missed our first three | The [salt and exposure calculation](../second_donor/EXPOSURE.md) depends on how the concentration was expressed. [Detection in human lung samples](https://pmc.ncbi.nlm.nih.gov/articles/PMC2861507/) does not establish a sustained match. The [label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e3961e38-20d5-4014-a9d5-1ab13611abb9) warns about potentially fatal hypersensitivity. |
-| Nabumetone and rabeprazole | Higher growth only | Cluster size did not increase. |
+| Nabumetone and rabeprazole | Higher growth only | We found no clear increase in cluster size. |
 
 Growth is a signal from a reporter. A larger cluster alone cannot establish repair. A result that could change our decision would show improved mucus transport and an intact barrier in independently sampled, smoking-injured airways at a plausible exposure. The study did not measure easier breathing or slower loss of lung function.
 
