@@ -71,6 +71,10 @@ We gave 33 methods the same 428 medicines. For each of their ten picks, we compa
 
 ![The paired model ordered 57% of higher-growth pairs correctly but found none in its 20 picks. The starting model found one.](docs/paired-models.svg)
 
+**Give the model the first donor’s result and it finds all eight higher readings in donor two.** The first donor alone chose the same 20 compounds. Of the top three with fresh material, only leflunomide repeated. The form tested is rarely detected in blood. [See why the fresh supply mattered](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/FIRST.md)
+
+![The first donor and ParticleGAN each picked eight high readings. Without the first reading, ParticleGAN got zero.](docs/first-reading.svg)
+
 **A second airway measurement told us which drug was which in 91% of pairs.** CellGemma got 49% with a ParticleGAN lung profile and 49% with untreated airway cells. We wouldn’t use these predictions to replace a lab reading. [Check the 241 pairs](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/CONTROLS.md)
 
 ![A lab repeat identified the drug in 90.6% of pairs. CellGemma scored 49.3% with ParticleGAN, 48.5% with airway controls and 46.7% with both.](docs/airway-controls.svg)
@@ -2890,6 +2894,72 @@ A hit identifies low airway growth in either donor. It is a laboratory warning. 
 | Warning / Random search | 0 / 20 | 0 |
 | Warning / Random search 22 | 0 / 20 | 0 |
 | Warning / Random search 251 | 0 / 20 | 0 |
+
+### COPD · growth in a second donor
+
+COPD · growth in a second donor in a historical screen. Laboratory measurements only. Earlier measurement given to the method. Keep related drugs in the same held group. Five choices per group. [Source](research/treatment/current_v17/FIRST_PLAN.md) · [Registered lists](research/rounds/2026-12-20-first/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| First detail B | 8 / 20 | 0 |
+| First only / Example mean | 8 / 20 | 0 |
+| First only / Forced ParticleGAN | 8 / 20 | 0 |
+| First only / Fresh | 8 / 20 | 0 |
+| First only / Local | 8 / 20 | 0 |
+| First only / ParticleGAN | 8 / 20 | 0 |
+| First only / ParticleGAN 22 | 8 / 20 | 0 |
+| First only / ParticleGAN 251 | 8 / 20 | 0 |
+| First only / Starting winner | 8 / 20 | 0 |
+| First regression | 8 / 20 | 0 |
+| First score | 8 / 20 | 0 |
+| Forced ParticleGAN | 8 / 20 | 0 |
+| Fresh | 8 / 20 | 0 |
+| Full regression | 8 / 20 | 0 |
+| Local | 8 / 20 | 0 |
+| ParticleGAN | 8 / 20 | 0 |
+| ParticleGAN 22 | 8 / 20 | 0 |
+| ParticleGAN 251 | 8 / 20 | 0 |
+| Ridge | 8 / 20 | 0 |
+| Similar first values | 8 / 20 | 0 |
+| Starting winner | 8 / 20 | 0 |
+| Without CellGemma / Example mean | 8 / 20 | 0 |
+| Without CellGemma / Forced ParticleGAN | 8 / 20 | 0 |
+| Without CellGemma / Fresh | 8 / 20 | 0 |
+| Without CellGemma / Local | 8 / 20 | 0 |
+| Without CellGemma / ParticleGAN | 8 / 20 | 0 |
+| Without CellGemma / ParticleGAN 22 | 8 / 20 | 0 |
+| Without CellGemma / ParticleGAN 251 | 8 / 20 | 0 |
+| Without CellGemma / Starting winner | 8 / 20 | 0 |
+| Without generated / Forced ParticleGAN | 8 / 20 | 0 |
+| Without generated / Fresh | 8 / 20 | 0 |
+| Without generated / Local | 8 / 20 | 0 |
+| Without generated / ParticleGAN | 8 / 20 | 0 |
+| Without generated / ParticleGAN 22 | 8 / 20 | 0 |
+| Without generated / ParticleGAN 251 | 8 / 20 | 0 |
+| Without generated / Starting winner | 8 / 20 | 0 |
+| Example mean | 6 / 20 | 0 |
+| Similar first hits | 6 / 20 | 0 |
+| Without generated / Example mean | 6 / 20 | 0 |
+| Chemistry ridge | 3 / 20 | 0 |
+| Equal vote | 2 / 20 | 0 |
+| First detail A | 2 / 20 | 0 |
+| CellGemma projected ridge | 1 / 20 | 0 |
+| Chemistry neighbors | 1 / 20 | 0 |
+| CellGemma generated ridge | 0 / 20 | 0 |
+| CellGemma measured ridge | 0 / 20 | 0 |
+| CellGemma reference ridge | 0 / 20 | 0 |
+| Count at 10 | 0 / 20 | 0 |
+| Count at 3.33 | 0 / 20 | 0 |
+| Image ridge | 0 / 20 | 0 |
+| RNA ridge | 0 / 20 | 0 |
+| Without first / Example mean | 0 / 20 | 0 |
+| Without first / Forced ParticleGAN | 0 / 20 | 0 |
+| Without first / Fresh | 0 / 20 | 0 |
+| Without first / Local | 0 / 20 | 0 |
+| Without first / ParticleGAN | 0 / 20 | 0 |
+| Without first / ParticleGAN 22 | 0 / 20 | 0 |
+| Without first / ParticleGAN 251 | 0 / 20 | 0 |
+| Without first / Starting winner | 0 / 20 | 0 |
 
 ### Additional placebo comparisons · CellGemma and molecule
 
