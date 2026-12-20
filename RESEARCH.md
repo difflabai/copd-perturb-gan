@@ -67,6 +67,10 @@ We gave 33 methods the same 428 medicines. For each of their ten picks, we compa
 
 ![The paired model ordered 57% of higher-growth pairs correctly but found none in its 20 picks. The starting model found one.](docs/paired-models.svg)
 
+**A second airway measurement told us which drug was which in 91% of pairs.** CellGemma got 49% with a ParticleGAN lung profile and 49% with untreated airway cells. We wouldn’t use these predictions to replace a lab reading. [Check the 241 pairs](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/CONTROLS.md)
+
+![A lab repeat identified the drug in 90.6% of pairs. CellGemma scored 49.3% with ParticleGAN, 48.5% with airway controls and 46.7% with both.](docs/airway-controls.svg)
+
 **Earlier medicine list. We checked 123 medicines at two amounts, up from 45.** None passed the repeat gene test. [Another 50 fell short at one amount](https://difflabai.github.io/copd-perturb-gan/comparisons/#gemma). For 65 of the 68 incomplete pairs, [we now have training examples at both amounts](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=bothtrained&disease=copd). We still need results in the lung cells.
 
 **Which picks held up in airway cells?** Letting ParticleGAN choose a new rule every time found eight repeated gene responses in ten picks. Keeping the best starting rule found five. Using all the RNA alone also got eight. No medicine passed the stricter check at two plausible amounts. [See the test](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/BRONCHIAL.md)
@@ -2798,6 +2802,33 @@ A pass here means we correctly flagged low airway growth in either donor. It is 
 | Random order | 0 / 20 | 0 |
 | Random search | 0 / 20 | 0 |
 | Simulated and chemistry | 0 / 20 | 0 |
+
+### COPD · what to tell CellGemma about untreated cells
+
+A favorable RNA direction on two bronchial repeats at one amount. No patient outcomes. Ten picks from 72 combinations of drug, level and series. Same 6,934 genes and drug list in all methods. Full computation is primary. [Source](research/treatment/current_v17/CONTROL_PLAN.md) · [Registered lists](research/rounds/2026-12-20-control-cells/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Bronchial controls | 5 / 10 | 0 |
+| Bronchial controls (cached) | 5 / 10 | 0 |
+| Bronchial plus ParticleGAN (cached) | 5 / 10 | 0 |
+| Direct lung | 5 / 10 | 0 |
+| Direct lung (cached) | 5 / 10 | 0 |
+| Reference lung | 5 / 10 | 0 |
+| Reference lung (cached) | 5 / 10 | 0 |
+| A549 controls | 4 / 10 | 0 |
+| A549 controls (cached) | 4 / 10 | 0 |
+| Bronchial plus ParticleGAN | 4 / 10 | 0 |
+| Bronchial plus compression | 4 / 10 | 0 |
+| Bronchial plus compression (cached) | 4 / 10 | 0 |
+| Bronchial plus direct | 4 / 10 | 0 |
+| Bronchial plus direct (cached) | 4 / 10 | 0 |
+| Compressed lung | 4 / 10 | 0 |
+| Compressed lung (cached) | 4 / 10 | 0 |
+| ParticleGAN lung | 4 / 10 | 0 |
+| ParticleGAN lung (cached) | 4 / 10 | 0 |
+| Other bronchial series | 3 / 10 | 0 |
+| Other bronchial series (cached) | 3 / 10 | 0 |
 
 ### COPD · should we keep the first rule?
 
