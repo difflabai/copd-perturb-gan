@@ -75,6 +75,8 @@ We [set the decision rule](https://github.com/difflabai/copd-perturb-gan/blob/35
 
 [Training fit](labels/agreement.csv) · [Every score](labels/scores.csv) · [Earlier checkpoints](labels/learning.csv) · [All decisions](labels/tests.csv) · [Treatment report](../README.md)
 
+[What changed with the release defaults?](DEFAULTS.md)
+
 ## Reproduce the check
 
 Use Python 3.11 and the [pinned environment](../requirements.txt) in this directory. The first two commands need only the published files. For refitting use the [release instructions](RELEASE.md) to set `CACHE` and `PROCESSED` and prepare the same private donor splits. Choose a fresh folder outside the repository for `CONTROL`.
