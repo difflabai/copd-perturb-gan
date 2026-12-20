@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>COPD · No drug passed both lab checks. · DiffLab</title>
-<meta name="description" content="In the original screen, 170 of 529 medicines fell short and 359 lacked data.">
+<title>COPD · We found no new treatment for COPD. · DiffLab</title>
+<meta name="description" content="We compared 25 drugs. Our two rankings both picked revefenacin, an existing COPD treatment. Its apparent benefit on a daily life questionnaire didn’t hold up after accounting for the other tests. Two of our four picks lacked a usable result.">
 <link rel="icon" href="brand/favicon-32.png">
 <link rel="stylesheet" href="brand/tokens.css">
 <link rel="stylesheet" href="brand/fonts.css">
-<link rel="stylesheet" href="research.css">
+<link rel="stylesheet" href="research.css?v=patient-20">
 </head>
 <body>
 <a class="skip" href="#report-start">Skip to findings</a>
@@ -21,7 +21,8 @@
 <main id="report-start">
   <div class="section-bar"><nav class="wrap contents" aria-label="Report sections">
     <a href="#drug-search">Result</a>
-    <a href="#next-experiment">What’s next</a>
+    <a href="#trial-question">Next test</a>
+    <a href="#lab-result">Lab</a>
     <a href="#model-test">Models</a>
     <a href="#medicines">Find a drug</a>
     <a href="#archive">Archive</a>
@@ -30,11 +31,46 @@
 <section class="lead" id="drug-search">
   <div class="wrap comparison">
     <div class="finding">
-      <p class="eyebrow">Did we find a drug worth trying for COPD?</p>
-      <h1>No drug passed both lab checks.</h1>
-      <p>In the original screen, <strong>170 of 529 medicines</strong> fell short and <strong>359</strong> lacked data. <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=all&amp;disease=copd">Find missing tests</a> · <a href="https://difflabai.github.io/copd-perturb-gan/searches/">Compare all three diseases</a> · <a href="https://difflabai.github.io/copd-perturb-gan/searches/#find?show=fits&amp;disease=copd">See the 11 COPD plans for missing tests</a></p>
+      <p class="eyebrow">Did we find a new way to make breathing easier in COPD?</p>
+      <h1>We found no new treatment for COPD.</h1>
+      <p>We compared <strong>25 drugs</strong>. Our two rankings both picked <strong>revefenacin</strong>, an existing COPD treatment. Its apparent benefit on a daily life questionnaire didn’t hold up after accounting for the other tests. Two of our four picks lacked a usable result.</p>
 
     </div>
+
+    <figure>
+      <a class="enlarge" href="everyday.svg" aria-label="Open full-size chart. One possible benefit in four picks with either method. The two lists share revefenacin and the same two missing tests.">
+        <img src="everyday.svg" width="540" height="618" alt="One possible benefit in four picks with either method. The two lists share revefenacin and the same two missing tests.">
+      </a>
+      <figcaption>
+        <details><summary>View as a table</summary><table><caption>Breathing and daily life · 4 picks each. Model uses ParticleGAN. Out means outside the list.</caption><thead><tr><th scope="col">Drug</th><th scope="col">Model</th><th scope="col">Measured</th><th scope="col">Trial result</th></tr></thead><tbody><tr><th scope="row">Revefenacin</th><td>2</td><td>3</td><td>Signal</td></tr><tr><th scope="row">Tadalafil</th><td>1</td><td>1</td><td>Missing test</td></tr><tr><th scope="row">Umeclidinium</th><td>3</td><td>Out</td><td>Unclear</td></tr><tr><th scope="row">Indacaterol</th><td>4</td><td>2</td><td>Missing test</td></tr><tr><th scope="row">Ensifentrine</th><td>Out</td><td>4</td><td>Unclear</td></tr></tbody></table></details>
+        <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/everyday/comparison.csv">Source data</a>
+      </figcaption>
+    </figure>
+    <div class="context">
+      <p>We used Google’s <strong>CellGemma</strong> to rank drugs twice. One list used tissue patterns learned by <strong>ParticleGAN 0.19.0</strong>. The other used direct measurements. Each list picked four drugs. <strong>Adding ParticleGAN found no extra leads.</strong> <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/EVERYDAY.md">Check the doses, missing results and harms</a></p>
+
+    </div>
+  </div>
+</section>
+<section class="wrap priority" id="trial-question">
+  <div>
+    <p class="eyebrow">What we’d check next</p>
+    <h2>Could acetylcysteine prevent repeat flare-ups?</h2>
+  </div>
+  <div>
+    <p>We counted moderate or severe attacks in a two-year trial. Of the <strong>15 fewer attacks per 100 people</strong> on acetylcysteine, about 11 were repeat attacks. One person can have several attacks.</p>
+
+    <p>The trial found no clear benefit on total attacks or lung function, its two main measures. We’d check repeat attacks in people with a recent flare-up who have quit smoking and use maintenance inhalers. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/acetylcysteine/README.md">How we counted</a></p>
+
+  </div>
+</section>
+<section class="wrap comparison lab" id="lab-result">
+  <div class="finding">
+    <p class="eyebrow">Separate lab screen</p>
+    <h2>No drug passed both lab checks.</h2>
+    <p>Of <strong>529 medicines</strong>, 170 fell short and 359 lacked enough data.</p>
+
+  </div>
 
     <figure>
       <a class="enlarge" href="decision.svg" aria-label="Open full-size chart. COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.">
@@ -45,23 +81,21 @@
         <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/available_peaks/current.csv">Source data</a>
       </figcaption>
     </figure>
-    <div class="context">
-      <p><strong>The models found no new drug for easier breathing.</strong> We compared 25 drugs using a questionnaire about daily life. With and without ParticleGAN, revefenacin was the only one of four picks to stand out. Its first result didn’t survive a check for testing several outcomes. A second trial was inconclusive. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/EVERYDAY.md">Compare the picks and missing results</a></p>
-<p><img src="everyday.svg" alt="One possible benefit in four picks with either method. The two lists share revefenacin and the same two missing tests." /></p>
-<p><strong>We recovered 37 more drug comparisons. None passed both checks.</strong> Across 161 drugs, only gemcitabine repeated the gene change at two levels. Other tests showed much less cell growth. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md">See which drugs came close</a></p>
-<p><strong>Losartan is worth studying for serious flare-ups.</strong> Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. <a href="#trial-events">Compare the two trials</a></p>
+  <div class="context">
+    <p>We also found enough repeat tests for 161 drugs, up from 124. Only gemcitabine changed gene activity consistently at both levels. Other tests showed poor cell growth. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md">Which airway tests repeated?</a> <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/trial_events/README.md">Trials of losartan</a></p>
 
-      <details id="checks">
-        <summary>What were the two checks?</summary>
-        <ol type="1">
+    <details id="checks">
+      <summary>What were the two lab checks?</summary>
+      <ol type="1">
 <li><strong>Gene activity.</strong> Did the drug move gene activity away from the pattern we saw in damaged airways? We required a clear change at two drug levels within the estimated range in blood.</li>
 <li><strong>Cell growth.</strong> At similar levels, did cells grow at least 80% as much as cells without the drug?</li>
 </ol>
 
-        <p>We checked medicines listed in the US or Canada. We needed two reliable lab readings within the estimated blood range. The lower level had to be at most half the higher one. These lab tests can’t tell us whether a drug would make breathing easier. Drug levels in blood can differ from those in the lungs. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/exposure_gaps/PLAN.md">How we compared medicines</a></p>
+      <p>We checked medicines listed in the US or Canada. We needed two reliable lab readings within the estimated blood range. The lower level had to be at most half the higher one. These lab tests can’t tell us whether a drug would make breathing easier. Drug levels in blood can differ from those in the lungs. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/exposure_gaps/PLAN.md">How we compared medicines</a></p>
 
-      </details>
-    </div>
+    </details>
+    <div class="sources"><p><a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=all&amp;disease=copd">Find missing tests</a> · <a href="https://difflabai.github.io/copd-perturb-gan/searches/">Compare all three diseases</a> · <a href="https://difflabai.github.io/copd-perturb-gan/searches/#find?show=fits&amp;disease=copd">See the 11 COPD plans for missing tests</a></p>
+</div>
   </div>
 </section>
   <div class="wrap follow-up">
@@ -92,14 +126,14 @@
   </details>
 </section>
 <section id="model-test">
-  <h2>Did ParticleGAN improve the search?</h2>
-  <p><strong>We found no consistent advantage for ParticleGAN.</strong> Its first ten picks had no repeat gene changes. Its second ten had one, crizotinib. Cell growth was also low.</p>
+  <h2>Did training with ParticleGAN help?</h2>
+  <p>After we fixed training, the model learned how lung cells differed in the first study. The average difference went the other way in a second study, even in the measured cells. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/LABELS.md">What we fixed in ParticleGAN</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/RELEASE.md#run-the-current-training-comparison">Repeat the training</a></p>
 
-  <div class="question"><p>Only four of 428 medicines showed a repeat gene change in this test. All four had growth warnings. At two levels within the blood estimates, none of 85 medicines repeated the change at both.</p>
+  <div class="question"><p><strong>Switching to the model found no extra positive trial.</strong> Both lists used CellGemma. We changed the tissue pattern it started with.</p>
 </div>
   <details class="evidence">
     <summary>Compare model results</summary>
-    <p>We gave 33 methods the same 428 medicines. For each of their ten picks, we compared the first lab plate with the remaining plates together. Crizotinib also missed the check that accounts for smoking history. In a separate check, we compared the same samples with all three patterns. Crizotinib matched another pattern more closely on one reading.</p>
+    <p><strong>We found no consistent advantage for ParticleGAN.</strong> Its first ten picks had no repeat gene changes. Its second ten had one, crizotinib. Cell growth was also low. Only four of 428 medicines showed a repeat gene change in this test. All four had growth warnings. At two levels within the blood estimates, none of 85 medicines repeated the change at both. We gave 33 methods the same 428 medicines. For each of their ten picks, we compared the first lab plate with the remaining plates together. Crizotinib also missed the check that accounts for smoking history. In a separate check, we compared the same samples with all three patterns. Crizotinib matched another pattern more closely on one reading.</p>
 
 
     <figure>
@@ -122,7 +156,9 @@
         <details><summary>View as a table</summary><table><caption>Which drug changed gene activity more?</caption><thead><tr><th scope="col">Comparison</th><th scope="col">High level</th><th scope="col">Lower levels</th></tr></thead><tbody><tr><th scope="row">Lab repeats</th><td>63.7%</td><td>57.1%</td></tr><tr><th scope="row">Other cells</th><td>56.9%</td><td>53.4%</td></tr><tr><th scope="row">Regression</th><td>57.5%</td><td>54.0%</td></tr><tr><th scope="row">ParticleGAN 1</th><td>56.5%</td><td>53.8%</td></tr><tr><th scope="row">ParticleGAN 2</th><td>56.9%</td><td>54.4%</td></tr></tbody></table></details>
         <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/plate_order/orders.csv">Source data</a>
       </figcaption>
-    </figure><p><strong>We could compare 161 drugs at two amounts.</strong> Checking every possible pair, 14 passed on average. Only gemcitabine held up on every plate. In two other screens, cells at a similar low concentration had about two thirds of the usual growth or activity. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md">Check each drug</a></p>
+    </figure><p><strong>We recovered 37 more drug comparisons. None passed both checks.</strong> Across 161 drugs, only gemcitabine repeated the gene change at two levels. Other tests showed much less cell growth. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md">See which drugs came close</a></p>
+<p><strong>Losartan is worth studying for serious flare-ups.</strong> Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. <a href="#trial-events">Compare the two trials</a></p>
+<p><strong>We could compare 161 drugs at two amounts.</strong> Checking every possible pair, 14 passed on average. Only gemcitabine held up on every plate. In two other screens, cells at a similar low concentration had about two thirds of the usual growth or activity. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md">Check each drug</a></p>
 <p><strong>Luteolin is worth testing for mucus clearance in damaged airways.</strong> It made our list even without its first growth reading. The starting rule picked it too. We don’t know whether it helps people breathe. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/AIRWAY_RETEST.md">See how it ranked</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/AREA.md">Check the exposure</a></p>
 <p><strong>We could tell drugs apart in airway cells.</strong> Using all the genes, we matched the drug to the right reading 85% of the time. Using one ParticleGAN score got 57%. Only belinostat passed our checks at one plausible amount. It lacks a second result and carries serious risks. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/BRONCHIAL.md">See where the signal gets lost</a></p>
 <p><strong>Four of four COPD picks beat placebo on airflow.</strong> We combined ParticleGAN with Google’s CellGemma. Simple compression with CellGemma also got four. Three of our picks act on the same target. We haven’t found a new use for a medicine. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/TRIALS.md">See the picks and the harder test</a></p>
@@ -18070,7 +18106,7 @@
   </section>
 </main>
 <footer><div class="wrap">
-  <span>Report updated · 17 December 2026</span>
+  <span>Report updated · 20 December 2026</span>
   <a href="https://github.com/difflabai/copd-perturb-gan">Project repository ↗</a>
   <a href="#report-start">Back to top ↑</a>
 </div></footer>

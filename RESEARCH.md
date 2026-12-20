@@ -1,25 +1,36 @@
-# Did we find a drug worth trying for COPD?
+# Did we find a new way to make breathing easier in COPD?
 
 ## Drug search
 
-### No drug passed both lab checks.
+### We found no new treatment for COPD.
 
-In the original screen, **170 of 529 medicines** fell short and **359** lacked data. [Find missing tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=all&disease=copd) · [Compare all three diseases](https://difflabai.github.io/copd-perturb-gan/searches/) · [See the 11 COPD plans for missing tests](https://difflabai.github.io/copd-perturb-gan/searches/#find?show=fits&disease=copd)
+We compared **25 drugs**. Our two rankings both picked **revefenacin**, an existing COPD treatment. Its apparent benefit on a daily life questionnaire didn’t hold up after accounting for the other tests. Two of our four picks lacked a usable result.
 
-![COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.](docs/decision.svg)
-
-**The models found no new drug for easier breathing.** We compared 25 drugs using a questionnaire about daily life. With and without ParticleGAN, revefenacin was the only one of four picks to stand out. Its first result didn’t survive a check for testing several outcomes. A second trial was inconclusive. [Compare the picks and missing results](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/EVERYDAY.md)
+We used Google’s **CellGemma** to rank drugs twice. One list used tissue patterns learned by **ParticleGAN 0.19.0**. The other used direct measurements. Each list picked four drugs. **Adding ParticleGAN found no extra leads.** [Check the doses, missing results and harms](research/treatment/current_v17/EVERYDAY.md)
 
 ![One possible benefit in four picks with either method. The two lists share revefenacin and the same two missing tests.](docs/everyday.svg)
 
-**We recovered 37 more drug comparisons. None passed both checks.** Across 161 drugs, only gemcitabine repeated the gene change at two levels. Other tests showed much less cell growth. [See which drugs came close](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md)
+### Could acetylcysteine prevent repeat flare-ups?
 
-**Losartan is worth studying for serious flare-ups.** Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. [Compare the two trials](#trial-events)
+We counted moderate or severe attacks in a two-year trial. Of the **15 fewer attacks per 100 people** on acetylcysteine, about 11 were repeat attacks. One person can have several attacks.
+
+The trial found no clear benefit on total attacks or lung function, its two main measures. We’d check repeat attacks in people with a recent flare-up who have quit smoking and use maintenance inhalers. [How we counted](research/treatment/acetylcysteine/README.md)
+
+### No drug passed both lab checks.
+
+Of **529 medicines**, 170 fell short and 359 lacked enough data.
+
+![COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.](docs/decision.svg)
+
+We also found enough repeat tests for 161 drugs, up from 124. Only gemcitabine changed gene activity consistently at both levels. Other tests showed poor cell growth. [Which airway tests repeated?](research/treatment/current_v17/PLATES.md) [Trials of losartan](research/treatment/trial_events/README.md)
 
 1. **Gene activity.** Did the drug move gene activity away from the pattern we saw in damaged airways? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
 
 We checked medicines listed in the US or Canada. We needed two reliable lab readings within the estimated blood range. The lower level had to be at most half the higher one. These lab tests can’t tell us whether a drug would make breathing easier. Drug levels in blood can differ from those in the lungs. [How we compared medicines](research/treatment/exposure_gaps/PLAN.md)
+
+
+[Find missing tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=all&disease=copd) · [Compare all three diseases](https://difflabai.github.io/copd-perturb-gan/searches/) · [See the 11 COPD plans for missing tests](https://difflabai.github.io/copd-perturb-gan/searches/#find?show=fits&disease=copd)
 
 ## Next experiment
 
@@ -37,13 +48,13 @@ Of 241 medicines tested at the same two levels, four changed gene activity enoug
 
 ## Model test
 
-### Did ParticleGAN improve the search?
+### Did training with ParticleGAN help?
 
-**We found no consistent advantage for ParticleGAN.** Its first ten picks had no repeat gene changes. Its second ten had one, crizotinib. Cell growth was also low.
+After we fixed training, the model learned how lung cells differed in the first study. The average difference went the other way in a second study, even in the measured cells. [What we fixed in ParticleGAN](research/treatment/current_v17/LABELS.md) · [Repeat the training](research/treatment/current_v17/RELEASE.md#run-the-current-training-comparison)
 
-Only four of 428 medicines showed a repeat gene change in this test. All four had growth warnings. At two levels within the blood estimates, none of 85 medicines repeated the change at both.
+**Switching to the model found no extra positive trial.** Both lists used CellGemma. We changed the tissue pattern it started with.
 
-We gave 33 methods the same 428 medicines. For each of their ten picks, we compared the first lab plate with the remaining plates together. Crizotinib also missed the check that accounts for smoking history. In a separate check, we compared the same samples with all three patterns. Crizotinib matched another pattern more closely on one reading.
+**We found no consistent advantage for ParticleGAN.** Its first ten picks had no repeat gene changes. Its second ten had one, crizotinib. Cell growth was also low. Only four of 428 medicines showed a repeat gene change in this test. All four had growth warnings. At two levels within the blood estimates, none of 85 medicines repeated the change at both. We gave 33 methods the same 428 medicines. For each of their ten picks, we compared the first lab plate with the remaining plates together. Crizotinib also missed the check that accounts for smoking history. In a separate check, we compared the same samples with all three patterns. Crizotinib matched another pattern more closely on one reading.
 
 ![Among ten picks each, ParticleGAN found zero repeat signals and then one. A model using two other cell types found one. Both found crizotinib, which had a growth warning.](docs/methods.svg)
 
@@ -56,6 +67,10 @@ We gave 33 methods the same 428 medicines. For each of their ten picks, we compa
 **How reliable were the earlier rankings?** We put two medicines side by side at the same level and asked which moved gene activity further in the desired direction. The first row shows how often the lab repeated the order. The others show how often each model matched the lab.
 
 ![At the high level the first and later plates agreed 64% of the time. At lower levels they agreed 57%. Both ParticleGAN retries matched 57% of the high-level comparisons.](docs/order.svg)
+
+**We recovered 37 more drug comparisons. None passed both checks.** Across 161 drugs, only gemcitabine repeated the gene change at two levels. Other tests showed much less cell growth. [See which drugs came close](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md)
+
+**Losartan is worth studying for serious flare-ups.** Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. [Compare the two trials](#trial-events)
 
 **We could compare 161 drugs at two amounts.** Checking every possible pair, 14 passed on average. Only gemcitabine held up on every plate. In two other screens, cells at a similar low concentration had about two thirds of the usual growth or activity. [Check each drug](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md)
 
