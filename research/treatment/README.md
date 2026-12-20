@@ -29,6 +29,10 @@
 
 ![Of 161 drugs, 14 passed on average, one held up on every plate at two levels, and none passed growth too.](../../docs/repeat-levels.svg)
 
+**ParticleGAN found 11 repeat gene signals in 20 picks. Random mixtures found 12.** Acyclovir passed twice at one concentration. The other six levels missed. We found no new treatment lead. [Check acyclovir and all 3,310 compounds](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/RETEST.md)
+
+![COPD repeat RNA hits in 20 choices. ParticleGAN 11, first reading 9 and fresh mixtures 12.](../../docs/retest-picks.svg)
+
 **The paired model missed all eight drugs that raised growth in both airway donors.** It also missed all 35 low-growth warnings on a separate list. Each list had 20 places. [Compare 20 picks](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PAIRED.md)
 
 ![The paired model ordered 57% of higher-growth pairs correctly but found none in its 20 picks. The starting model found one.](../../docs/paired-models.svg)

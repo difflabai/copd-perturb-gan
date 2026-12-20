@@ -125,6 +125,8 @@
       </figcaption>
     </figure><p><strong>We could compare 161 drugs at two amounts.</strong> Checking every possible pair, 14 passed on average. Only gemcitabine held up on every plate. In two other screens, cells at a similar low concentration had about two thirds of the usual growth or activity. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md">Check each drug</a></p>
 <p><img src="repeat-levels.svg" alt="Of 161 drugs, 14 passed on average, one held up on every plate at two levels, and none passed growth too." /></p>
+<p><strong>ParticleGAN found 11 repeat gene signals in 20 picks. Random mixtures found 12.</strong> Acyclovir passed twice at one concentration. The other six levels missed. We found no new treatment lead. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/RETEST.md">Check acyclovir and all 3,310 compounds</a></p>
+<p><img src="retest-picks.svg" alt="COPD repeat RNA hits in 20 choices. ParticleGAN 11, first reading 9 and fresh mixtures 12." /></p>
 <p><strong>The paired model missed all eight drugs that raised growth in both airway donors.</strong> It also missed all 35 low-growth warnings on a separate list. Each list had 20 places. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PAIRED.md">Compare 20 picks</a></p>
 <p><img src="paired-models.svg" alt="The paired model ordered 57% of higher-growth pairs correctly but found none in its 20 picks. The starting model found one." /></p>
 <p><strong>A second airway measurement told us which drug was which in 91% of pairs.</strong> CellGemma got 49% with a ParticleGAN lung profile and 49% with untreated airway cells. We wouldn’t use these predictions to replace a lab reading. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/CONTROLS.md">Check the 241 pairs</a></p>
@@ -14115,6 +14117,311 @@
 <tr>
 <td>All / Replace starter</td>
 <td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="copd--which-first-readings-justify-a-retest" class="level3">
+<h3>COPD · which first readings justify a retest?</h3>
+<p>Above the fixed gene activity threshold on another plate. This does not establish a treatment effect. Retrospective development study. Hold out entire series and chemical families. Five choices per group, 20 in total. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/RETEST_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-20-retest/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Average precision / Example mean</td>
+<td style="text-align: right;">12 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Average precision / Local</td>
+<td style="text-align: right;">12 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Average precision / ParticleGAN 22</td>
+<td style="text-align: right;">12 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Average precision / Starting winner</td>
+<td style="text-align: right;">12 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Fresh</td>
+<td style="text-align: right;">12 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Average precision / Forced ParticleGAN</td>
+<td style="text-align: right;">11 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Average precision / Fresh</td>
+<td style="text-align: right;">11 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Average precision / ParticleGAN</td>
+<td style="text-align: right;">11 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Average precision / ParticleGAN 251</td>
+<td style="text-align: right;">11 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Example mean</td>
+<td style="text-align: right;">11 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forced ParticleGAN</td>
+<td style="text-align: right;">11 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ordering / ParticleGAN</td>
+<td style="text-align: right;">11 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN</td>
+<td style="text-align: right;">11 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN 22</td>
+<td style="text-align: right;">11 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed</td>
+<td style="text-align: right;">10 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Generated</td>
+<td style="text-align: right;">10 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ordering / Forced ParticleGAN</td>
+<td style="text-align: right;">10 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ordering / Fresh</td>
+<td style="text-align: right;">10 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ordering / Local</td>
+<td style="text-align: right;">10 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Solvent</td>
+<td style="text-align: right;">10 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Starting winner</td>
+<td style="text-align: right;">10 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Without generated / Example mean</td>
+<td style="text-align: right;">10 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Without generated / Local</td>
+<td style="text-align: right;">10 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Without profiles / Example mean</td>
+<td style="text-align: right;">10 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Without profiles / Forced ParticleGAN</td>
+<td style="text-align: right;">10 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Direct</td>
+<td style="text-align: right;">9 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>First and level</td>
+<td style="text-align: right;">9 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Local</td>
+<td style="text-align: right;">9 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ordering / Example mean</td>
+<td style="text-align: right;">9 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ordering / ParticleGAN 22</td>
+<td style="text-align: right;">9 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ordering / ParticleGAN 251</td>
+<td style="text-align: right;">9 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ordering / Starting winner</td>
+<td style="text-align: right;">9 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN 251</td>
+<td style="text-align: right;">9 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Without generated / Fresh</td>
+<td style="text-align: right;">9 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Equal vote</td>
+<td style="text-align: right;">8 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>RNA signs</td>
+<td style="text-align: right;">8 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Without generated / Forced ParticleGAN</td>
+<td style="text-align: right;">8 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Without generated / Starting winner</td>
+<td style="text-align: right;">8 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Without profiles / Fresh</td>
+<td style="text-align: right;">8 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Without profiles / Local</td>
+<td style="text-align: right;">8 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Without profiles / ParticleGAN</td>
+<td style="text-align: right;">8 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Without profiles / ParticleGAN 22</td>
+<td style="text-align: right;">8 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Without profiles / ParticleGAN 251</td>
+<td style="text-align: right;">8 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Without profiles / Starting winner</td>
+<td style="text-align: right;">8 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>RNA cubic</td>
+<td style="text-align: right;">7 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Without generated / ParticleGAN</td>
+<td style="text-align: right;">7 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Without generated / ParticleGAN 22</td>
+<td style="text-align: right;">7 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Fitted mixture</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>RNA 10</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>RNA event</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Without generated / ParticleGAN 251</td>
+<td style="text-align: right;">6 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>RNA 1</td>
+<td style="text-align: right;">5 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>RNA ranks</td>
+<td style="text-align: right;">5 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>RNA 0.1</td>
+<td style="text-align: right;">4 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>RNA quadratic</td>
+<td style="text-align: right;">4 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>RNA neighbors</td>
+<td style="text-align: right;">3 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemical ridge</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>RNA size</td>
+<td style="text-align: right;">1 / 20</td>
 <td style="text-align: right;">0</td>
 </tr>
 </tbody>
