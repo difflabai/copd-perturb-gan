@@ -122546,6 +122546,4630 @@
       }
     },
     {
+      "id": "2026-12-20-library",
+      "status": "Scored",
+      "design": "Five ENZO compounds each. One shared donor. Compare allowing and excluding relatives.",
+      "endpoint": "Published ENZO growth Z above 1.96 at 5 µM",
+      "source": "research/treatment/current_v17/LIBRARY_PLAN.md",
+      "title": "COPD · higher growth in another compound library",
+      "results": [
+        {
+          "method": "strict / Morgan ridge",
+          "hits": 3,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.6,
+            0.6
+          ],
+          "picks": [
+            {
+              "id": "5-Nitroisatin (UNMYHYODJHKLOC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Resveratrol (LUKBXSAWLPMMSZ-OWOJBTEDSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Chemical logistic",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Nafamostat (MQQNFDZXWVTQEH-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Earlier ridge",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Resveratrol (LUKBXSAWLPMMSZ-OWOJBTEDSA-N)",
+              "hit": true
+            },
+            {
+              "id": "ZM 336372 (PYEFPDQFAZNXLI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Hypericin (YDOIFHVUBCIUHF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM 449829 (FOTCGZPFSUWZBN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN AG 1295 (FQNCLVJEQCJWSU-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "all / Example mean",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Piceatannol (CDRPUGZCRXZLFL-OWOJBTEDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "all / Forced ParticleGAN",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Epigallocatechin gallate (WMBWREPUVVBILR-WIYYLYMNSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Fresh",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Local",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / MACCS binary ridge",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Epigallocatechin gallate (WMBWREPUVVBILR-WIYYLYMNSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / MACCS nearest hit",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Epigallocatechin gallate (WMBWREPUVVBILR-WIYYLYMNSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "all / MACCS ridge",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / MACCS three neighbors",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "AGK2 (SVENPFFEMUOOGK-SDNWHVSQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Morgan binary ridge",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Piceatannol (CDRPUGZCRXZLFL-OWOJBTEDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AG-494 (HKHOVJYOELRGMV-XYOKQWHBSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Morgan nearest hit",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Piceatannol (CDRPUGZCRXZLFL-OWOJBTEDSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Morgan ridge",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Hypericin (YDOIFHVUBCIUHF-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Morgan three neighbors",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Hypericin (YDOIFHVUBCIUHF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "all / Pairs / Example mean",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Piceatannol (CDRPUGZCRXZLFL-OWOJBTEDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "all / Pairs / Forced ParticleGAN",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Piceatannol (CDRPUGZCRXZLFL-OWOJBTEDSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Pairs / ParticleGAN",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Piceatannol (CDRPUGZCRXZLFL-OWOJBTEDSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Pairs / ParticleGAN 22",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Piceatannol (CDRPUGZCRXZLFL-OWOJBTEDSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Pairs / ParticleGAN 251",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Piceatannol (CDRPUGZCRXZLFL-OWOJBTEDSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / ParticleGAN",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / ParticleGAN 22",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / ParticleGAN 251",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Starting winner",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Three earlier hits",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "5-Aza-2'-deoxycytidine (XAUDJQYHKZQPEU-KVQBGUIXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Training winner",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Without generated / Example mean",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Piceatannol (CDRPUGZCRXZLFL-OWOJBTEDSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Without generated / Forced ParticleGAN",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Piceatannol (CDRPUGZCRXZLFL-OWOJBTEDSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Without generated / Fresh",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Without generated / Local",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Without generated / ParticleGAN",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Without generated / ParticleGAN 22",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Without generated / ParticleGAN 251",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Without generated / Starting winner",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Without neural / Example mean",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Piceatannol (CDRPUGZCRXZLFL-OWOJBTEDSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Without neural / Forced ParticleGAN",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Piceatannol (CDRPUGZCRXZLFL-OWOJBTEDSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Without neural / Fresh",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Without neural / Local",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Without neural / ParticleGAN",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Without neural / ParticleGAN 22",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Without neural / ParticleGAN 251",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Without neural / Starting winner",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Earlier ridge",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Resveratrol (LUKBXSAWLPMMSZ-OWOJBTEDSA-N)",
+              "hit": true
+            },
+            {
+              "id": "ZM 336372 (PYEFPDQFAZNXLI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Hypericin (YDOIFHVUBCIUHF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM 449829 (FOTCGZPFSUWZBN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN AG 1295 (FQNCLVJEQCJWSU-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "strict / MACCS ridge",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Acivicin (QAWIHIJWNYOLBE-OKKQSCSOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "SC-514 (BMUACLADCKCNKZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PD-98059 (QFWCYNPOPKQOKV-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "strict / Three earlier hits",
+          "hits": 2,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Genistein (TZBJGXHYKVUXJN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "5-Aza-2'-deoxycytidine (XAUDJQYHKZQPEU-KVQBGUIXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Chemical ridge",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Nafamostat (MQQNFDZXWVTQEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM 449829 (FOTCGZPFSUWZBN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Generated ridge",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN AG 1288 (KUXOYSZHUFZKHN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Triciribine (HOGVTUZUJGHKPL-HTVVRFAVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Triacetylresveratrol (PDAYUJSOJIMKIS-SNAWJCMRSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Zebularine (RPQZTTQVRYEKCR-WCTZXXKLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Suberoyl bis-hydroxamic acid (IDQPVOFTURLJPT-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Linear ridge",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "PD-98059 (QFWCYNPOPKQOKV-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Indirubin (JNLNPCNGMHKCKO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "GF 109203X (QMGUOJYZJKLOLH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Piceatannol (CDRPUGZCRXZLFL-OWOJBTEDSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Logistic",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "PD-98059 (QFWCYNPOPKQOKV-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Indirubin (JNLNPCNGMHKCKO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Piceatannol (CDRPUGZCRXZLFL-OWOJBTEDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AG-490 (TUCIOBMMDDOEMM-RIYZIHGNSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Measured ridge",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Triacetylresveratrol (PDAYUJSOJIMKIS-SNAWJCMRSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BML-278 (JOHFECBOWRGWJZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Elastatinal (IJWCGVPEDDQUDE-YGJAXBLXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Hypericin (YDOIFHVUBCIUHF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HA-1004 (MZNDNBFMSVMUCX-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Shuffled / Fresh",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Zebularine (RPQZTTQVRYEKCR-WCTZXXKLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "NSC-3852 (RZWRYPGAUIOOMK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "NapSul-Ile-Trp-CHO (FFPHAWVFZQFOJA-PSHWQTJJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AG-1296 (QNOXYUNHIGOWNY-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "GW 5074 (LMXYVLFTZRPNRV-KMKOMSMNSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Shuffled / Local",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Zebularine (RPQZTTQVRYEKCR-WCTZXXKLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "NSC-3852 (RZWRYPGAUIOOMK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "NapSul-Ile-Trp-CHO (FFPHAWVFZQFOJA-PSHWQTJJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AG-1296 (QNOXYUNHIGOWNY-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "GW 5074 (LMXYVLFTZRPNRV-KMKOMSMNSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Shuffled / ParticleGAN",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Zebularine (RPQZTTQVRYEKCR-WCTZXXKLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "NSC-3852 (RZWRYPGAUIOOMK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "NapSul-Ile-Trp-CHO (FFPHAWVFZQFOJA-PSHWQTJJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AG-1296 (QNOXYUNHIGOWNY-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "GW 5074 (LMXYVLFTZRPNRV-KMKOMSMNSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Shuffled / ParticleGAN 22",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Zebularine (RPQZTTQVRYEKCR-WCTZXXKLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "NSC-3852 (RZWRYPGAUIOOMK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "NapSul-Ile-Trp-CHO (FFPHAWVFZQFOJA-PSHWQTJJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AG-1296 (QNOXYUNHIGOWNY-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "GW 5074 (LMXYVLFTZRPNRV-KMKOMSMNSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Shuffled / ParticleGAN 251",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Zebularine (RPQZTTQVRYEKCR-WCTZXXKLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "NSC-3852 (RZWRYPGAUIOOMK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "NapSul-Ile-Trp-CHO (FFPHAWVFZQFOJA-PSHWQTJJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AG-1296 (QNOXYUNHIGOWNY-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "GW 5074 (LMXYVLFTZRPNRV-KMKOMSMNSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Shuffled / Starting winner",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Zebularine (RPQZTTQVRYEKCR-WCTZXXKLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "NSC-3852 (RZWRYPGAUIOOMK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "NapSul-Ile-Trp-CHO (FFPHAWVFZQFOJA-PSHWQTJJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AG-1296 (QNOXYUNHIGOWNY-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "GW 5074 (LMXYVLFTZRPNRV-KMKOMSMNSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Generated ridge",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Triciribine (HOGVTUZUJGHKPL-HTVVRFAVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Triacetylresveratrol (PDAYUJSOJIMKIS-SNAWJCMRSA-N)",
+              "hit": true
+            },
+            {
+              "id": "TYRPHOSTIN AG 1288 (KUXOYSZHUFZKHN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ML-7 (GEHJIACZUFWBTK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HA-1077 (NGOGFTYYXHNFQH-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / MACCS three neighbors",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "AGK2 (SVENPFFEMUOOGK-SDNWHVSQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Wortmannin (QDLHCMPXEPAAMD-QAIWCSMKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CL-82198 (KUJQEQAVMNFFAO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BML-266 (UUJHFIBEJJLZBF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PD-98059 (QFWCYNPOPKQOKV-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "strict / Measured ridge",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Triacetylresveratrol (PDAYUJSOJIMKIS-SNAWJCMRSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Elastatinal (IJWCGVPEDDQUDE-YGJAXBLXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Kenpaullone (QQUXFYAWXPMDOE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BML-278 (JOHFECBOWRGWJZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "U-0126 (DVEXZJFMOKTQEZ-JYFOCSDGSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Shuffled / Forced ParticleGAN",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "N9-isopropyl-olomoucine (WHDJEAZLMYPLGL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Apigenin (KZNIFHPLKGYRTM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BML-266 (UUJHFIBEJJLZBF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Splitomicin (ISFPDBUKMJDAJH-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Shuffled / Fresh",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BML-266 (UUJHFIBEJJLZBF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PP1 (ZVPDNRVYHLRXLX-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Splitomicin (ISFPDBUKMJDAJH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Shuffled / Local",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BML-266 (UUJHFIBEJJLZBF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PP1 (ZVPDNRVYHLRXLX-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Splitomicin (ISFPDBUKMJDAJH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Shuffled / ParticleGAN",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BML-266 (UUJHFIBEJJLZBF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PP1 (ZVPDNRVYHLRXLX-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Splitomicin (ISFPDBUKMJDAJH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Shuffled / ParticleGAN 22",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BML-266 (UUJHFIBEJJLZBF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PP1 (ZVPDNRVYHLRXLX-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Splitomicin (ISFPDBUKMJDAJH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Shuffled / ParticleGAN 251",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BML-266 (UUJHFIBEJJLZBF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PP1 (ZVPDNRVYHLRXLX-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Splitomicin (ISFPDBUKMJDAJH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Shuffled / Starting winner",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BML-266 (UUJHFIBEJJLZBF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PP1 (ZVPDNRVYHLRXLX-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "Splitomicin (ISFPDBUKMJDAJH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Without chemistry / Example mean",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Triciribine (HOGVTUZUJGHKPL-HTVVRFAVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "5-Nitroisatin (UNMYHYODJHKLOC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Triacetylresveratrol (PDAYUJSOJIMKIS-SNAWJCMRSA-N)",
+              "hit": true
+            },
+            {
+              "id": "HA-1077 (NGOGFTYYXHNFQH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PMSF (YBYRMVIVWMBXKQ-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Without neural / Example mean",
+          "hits": 1,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "Suramin (FIAFUQMPZJWCLV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AGK2 (SVENPFFEMUOOGK-SDNWHVSQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Acivicin (QAWIHIJWNYOLBE-OKKQSCSOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Indirubin-3'-monooxime (FQCPPVRJPILDIK-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "all / Equal vote",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN 25 (YZOFLYUAQDJWKV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AGK2 (SVENPFFEMUOOGK-SDNWHVSQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LFM-A13 (UVSVTDVJQAJIFG-VURMDHGXSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Generated binary ridge",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN 23 (VTJXFTPMFYAJJU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 25 (YZOFLYUAQDJWKV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN AG 1288 (KUXOYSZHUFZKHN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AGK2 (SVENPFFEMUOOGK-SDNWHVSQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AG-494 (HKHOVJYOELRGMV-XYOKQWHBSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Measured binary ridge",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "PMSF (YBYRMVIVWMBXKQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 25 (YZOFLYUAQDJWKV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LFM-A13 (UVSVTDVJQAJIFG-VURMDHGXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 51 (JKNOYWVMHPMBEL-UNXLUWIOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 47 (ZGHQGWOETPXKLY-XVNBXDOJSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Pairs / Fresh",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "LFM-A13 (UVSVTDVJQAJIFG-VURMDHGXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 25 (YZOFLYUAQDJWKV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AGK2 (SVENPFFEMUOOGK-SDNWHVSQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 46 (USOXQZNJFMKTKJ-XVNBXDOJSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Pairs / Local",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "LFM-A13 (UVSVTDVJQAJIFG-VURMDHGXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 25 (YZOFLYUAQDJWKV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 46 (USOXQZNJFMKTKJ-XVNBXDOJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "2-Aminopurine (MWBWWFOAEOYUST-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AGK2 (SVENPFFEMUOOGK-SDNWHVSQSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Pairs / Starting winner",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "LFM-A13 (UVSVTDVJQAJIFG-VURMDHGXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 25 (YZOFLYUAQDJWKV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AGK2 (SVENPFFEMUOOGK-SDNWHVSQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 46 (USOXQZNJFMKTKJ-XVNBXDOJSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Projected binary ridge",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN 25 (YZOFLYUAQDJWKV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 23 (VTJXFTPMFYAJJU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 47 (ZGHQGWOETPXKLY-XVNBXDOJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 46 (USOXQZNJFMKTKJ-XVNBXDOJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 51 (JKNOYWVMHPMBEL-UNXLUWIOSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Projected ridge",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Zebularine (RPQZTTQVRYEKCR-WCTZXXKLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BML-266 (UUJHFIBEJJLZBF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Kenpaullone (QQUXFYAWXPMDOE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 25 (YZOFLYUAQDJWKV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Suberoyl bis-hydroxamic acid (IDQPVOFTURLJPT-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Reference binary ridge",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN 1 (UOHFCPXBKJPCAD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "SU1498 (JANPYFTYAGTSIN-FYJGNVAPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "U-0126 (DVEXZJFMOKTQEZ-JYFOCSDGSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AGK2 (SVENPFFEMUOOGK-SDNWHVSQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PMSF (YBYRMVIVWMBXKQ-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Reference ridge",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Dec-RVKR-CMK (NHBJTTGFHCHQHS-VZTVMPNDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Iso-olomoucine (WOQKMUDQRKXVLO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 47 (ZGHQGWOETPXKLY-XVNBXDOJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 46 (USOXQZNJFMKTKJ-XVNBXDOJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Triciribine (HOGVTUZUJGHKPL-HTVVRFAVSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Shuffled / Example mean",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "5-Aza-2'-deoxycytidine (XAUDJQYHKZQPEU-KVQBGUIXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "SB-202190 (QHKYPYXTTXKZST-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TPCK (MQUQNUAYKLCRME-INIZCTEOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PPACK (KWPACVJPAFGBEQ-IKGGRYGDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Zebularine (RPQZTTQVRYEKCR-WCTZXXKLSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Shuffled / Forced ParticleGAN",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "5-Aza-2'-deoxycytidine (XAUDJQYHKZQPEU-KVQBGUIXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Zebularine (RPQZTTQVRYEKCR-WCTZXXKLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Apstatin (YVUUZAPYLPWFHE-HXFGRODQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "NapSul-Ile-Trp-CHO (FFPHAWVFZQFOJA-PSHWQTJJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PPACK (KWPACVJPAFGBEQ-IKGGRYGDSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Without chemistry / Example mean",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN 25 (YZOFLYUAQDJWKV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LFM-A13 (UVSVTDVJQAJIFG-VURMDHGXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AGK2 (SVENPFFEMUOOGK-SDNWHVSQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 46 (USOXQZNJFMKTKJ-XVNBXDOJSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Without chemistry / Forced ParticleGAN",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "LFM-A13 (UVSVTDVJQAJIFG-VURMDHGXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 25 (YZOFLYUAQDJWKV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 46 (USOXQZNJFMKTKJ-XVNBXDOJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 47 (ZGHQGWOETPXKLY-XVNBXDOJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PMSF (YBYRMVIVWMBXKQ-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Without chemistry / Fresh",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Dec-RVKR-CMK (NHBJTTGFHCHQHS-VZTVMPNDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Iso-olomoucine (WOQKMUDQRKXVLO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 47 (ZGHQGWOETPXKLY-XVNBXDOJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 46 (USOXQZNJFMKTKJ-XVNBXDOJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Triciribine (HOGVTUZUJGHKPL-HTVVRFAVSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Without chemistry / Local",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Dec-RVKR-CMK (NHBJTTGFHCHQHS-VZTVMPNDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Iso-olomoucine (WOQKMUDQRKXVLO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 47 (ZGHQGWOETPXKLY-XVNBXDOJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 46 (USOXQZNJFMKTKJ-XVNBXDOJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Triciribine (HOGVTUZUJGHKPL-HTVVRFAVSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Without chemistry / ParticleGAN",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Dec-RVKR-CMK (NHBJTTGFHCHQHS-VZTVMPNDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Iso-olomoucine (WOQKMUDQRKXVLO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 47 (ZGHQGWOETPXKLY-XVNBXDOJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 46 (USOXQZNJFMKTKJ-XVNBXDOJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Triciribine (HOGVTUZUJGHKPL-HTVVRFAVSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Without chemistry / ParticleGAN 22",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Dec-RVKR-CMK (NHBJTTGFHCHQHS-VZTVMPNDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Iso-olomoucine (WOQKMUDQRKXVLO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 47 (ZGHQGWOETPXKLY-XVNBXDOJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 46 (USOXQZNJFMKTKJ-XVNBXDOJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Triciribine (HOGVTUZUJGHKPL-HTVVRFAVSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Without chemistry / ParticleGAN 251",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Dec-RVKR-CMK (NHBJTTGFHCHQHS-VZTVMPNDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Iso-olomoucine (WOQKMUDQRKXVLO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 47 (ZGHQGWOETPXKLY-XVNBXDOJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 46 (USOXQZNJFMKTKJ-XVNBXDOJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Triciribine (HOGVTUZUJGHKPL-HTVVRFAVSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "all / Without chemistry / Starting winner",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Dec-RVKR-CMK (NHBJTTGFHCHQHS-VZTVMPNDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Iso-olomoucine (WOQKMUDQRKXVLO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 47 (ZGHQGWOETPXKLY-XVNBXDOJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 46 (USOXQZNJFMKTKJ-XVNBXDOJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Triciribine (HOGVTUZUJGHKPL-HTVVRFAVSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Chemical logistic",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "N9-isopropyl-olomoucine (WHDJEAZLMYPLGL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 25 (YZOFLYUAQDJWKV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 51 (JKNOYWVMHPMBEL-UNXLUWIOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Zebularine (RPQZTTQVRYEKCR-WCTZXXKLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AG-879 (XRZYELWZLNAXGE-KPKJPENVSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Chemical ridge",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Zebularine (RPQZTTQVRYEKCR-WCTZXXKLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AG-879 (XRZYELWZLNAXGE-KPKJPENVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Fumagillin (NGGMYCMLYOUNGM-CSDLUJIJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "N9-isopropyl-olomoucine (WHDJEAZLMYPLGL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "5-Aza-2'-deoxycytidine (XAUDJQYHKZQPEU-KVQBGUIXSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Equal vote",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "5-Nitroisatin (UNMYHYODJHKLOC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AGK2 (SVENPFFEMUOOGK-SDNWHVSQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "SP 600125 (ACPOUJIDANTYHO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "SU 4312 (UAKWLVYMKBWHMX-PTNGSMBKSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Example mean",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "AGK2 (SVENPFFEMUOOGK-SDNWHVSQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "5-Nitroisatin (UNMYHYODJHKLOC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Triciribine (HOGVTUZUJGHKPL-HTVVRFAVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "SP 600125 (ACPOUJIDANTYHO-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Forced ParticleGAN",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ML-7 (GEHJIACZUFWBTK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HA-1077 (NGOGFTYYXHNFQH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AGK2 (SVENPFFEMUOOGK-SDNWHVSQSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Fresh",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CTPB (OYBMVMAXKOGYDC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372 (PYEFPDQFAZNXLI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Generated binary ridge",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN 23 (VTJXFTPMFYAJJU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AG-494 (HKHOVJYOELRGMV-XYOKQWHBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 25 (YZOFLYUAQDJWKV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BML-266 (UUJHFIBEJJLZBF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AG-126 (DUQADSPERJRQBW-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Linear ridge",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Zebularine (RPQZTTQVRYEKCR-WCTZXXKLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TPCK (MQUQNUAYKLCRME-INIZCTEOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Fumagillin (NGGMYCMLYOUNGM-CSDLUJIJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "MDL-28170 (NGBKFLTYGSREKK-PMACEKPBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Splitomicin (ISFPDBUKMJDAJH-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Local",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CTPB (OYBMVMAXKOGYDC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372 (PYEFPDQFAZNXLI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Logistic",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "TPCK (MQUQNUAYKLCRME-INIZCTEOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Zebularine (RPQZTTQVRYEKCR-WCTZXXKLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "MDL-28170 (NGBKFLTYGSREKK-PMACEKPBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Splitomicin (ISFPDBUKMJDAJH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Fumagillin (NGGMYCMLYOUNGM-CSDLUJIJSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / MACCS binary ridge",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "AGK2 (SVENPFFEMUOOGK-SDNWHVSQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Acivicin (QAWIHIJWNYOLBE-OKKQSCSOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LFM-A13 (UVSVTDVJQAJIFG-VURMDHGXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "MC-1293 (JUNHQBJCWZVSAT-BQYQJAHWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Salermide (HQSSEGBEYORUBY-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / MACCS nearest hit",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Suramin (FIAFUQMPZJWCLV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AGK2 (SVENPFFEMUOOGK-SDNWHVSQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Triciribine (HOGVTUZUJGHKPL-HTVVRFAVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HA-1004 (MZNDNBFMSVMUCX-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Measured binary ridge",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "TYRPHOSTIN 51 (JKNOYWVMHPMBEL-UNXLUWIOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 25 (YZOFLYUAQDJWKV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PMSF (YBYRMVIVWMBXKQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Triciribine (HOGVTUZUJGHKPL-HTVVRFAVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AG-879 (XRZYELWZLNAXGE-KPKJPENVSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Morgan binary ridge",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CTPB (OYBMVMAXKOGYDC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372 (PYEFPDQFAZNXLI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Nafamostat (MQQNFDZXWVTQEH-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Morgan nearest hit",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372 (PYEFPDQFAZNXLI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CTPB (OYBMVMAXKOGYDC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Anacardic acid (ADFWQBGTDJIESE-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Morgan three neighbors",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CTPB (OYBMVMAXKOGYDC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372 (PYEFPDQFAZNXLI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Pairs / Example mean",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "AGK2 (SVENPFFEMUOOGK-SDNWHVSQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "5-Nitroisatin (UNMYHYODJHKLOC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Triciribine (HOGVTUZUJGHKPL-HTVVRFAVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "SP 600125 (ACPOUJIDANTYHO-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Pairs / Forced ParticleGAN",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CTPB (OYBMVMAXKOGYDC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372 (PYEFPDQFAZNXLI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Pairs / Fresh",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CTPB (OYBMVMAXKOGYDC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372 (PYEFPDQFAZNXLI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Pairs / Local",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CTPB (OYBMVMAXKOGYDC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372 (PYEFPDQFAZNXLI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Pairs / ParticleGAN",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CTPB (OYBMVMAXKOGYDC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372 (PYEFPDQFAZNXLI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Pairs / ParticleGAN 22",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CTPB (OYBMVMAXKOGYDC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372 (PYEFPDQFAZNXLI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Pairs / ParticleGAN 251",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CTPB (OYBMVMAXKOGYDC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372 (PYEFPDQFAZNXLI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Pairs / Starting winner",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CTPB (OYBMVMAXKOGYDC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372 (PYEFPDQFAZNXLI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / ParticleGAN",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CTPB (OYBMVMAXKOGYDC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372 (PYEFPDQFAZNXLI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / ParticleGAN 22",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CTPB (OYBMVMAXKOGYDC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372 (PYEFPDQFAZNXLI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / ParticleGAN 251",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CTPB (OYBMVMAXKOGYDC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372 (PYEFPDQFAZNXLI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Projected binary ridge",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "AG-126 (DUQADSPERJRQBW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 23 (VTJXFTPMFYAJJU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Anacardic acid (ADFWQBGTDJIESE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 47 (ZGHQGWOETPXKLY-XVNBXDOJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "TYRPHOSTIN 46 (USOXQZNJFMKTKJ-XVNBXDOJSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Projected ridge",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Triciribine (HOGVTUZUJGHKPL-HTVVRFAVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Zebularine (RPQZTTQVRYEKCR-WCTZXXKLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "5-Nitroisatin (UNMYHYODJHKLOC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Butyrolactone 3 (SRQUTZJZABSZRQ-NKWVEPMBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Kenpaullone (QQUXFYAWXPMDOE-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Reference binary ridge",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "SP 600125 (ACPOUJIDANTYHO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "SU1498 (JANPYFTYAGTSIN-FYJGNVAPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PMSF (YBYRMVIVWMBXKQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AG-879 (XRZYELWZLNAXGE-KPKJPENVSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Reference ridge",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "PMSF (YBYRMVIVWMBXKQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Dec-RVKR-CMK (NHBJTTGFHCHQHS-VZTVMPNDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Zebularine (RPQZTTQVRYEKCR-WCTZXXKLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Iso-olomoucine (WOQKMUDQRKXVLO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HA-1004 (MZNDNBFMSVMUCX-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Shuffled / Example mean",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "N9-isopropyl-olomoucine (WHDJEAZLMYPLGL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Olomoucine (GTVPOLSIJWJJNY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Iso-olomoucine (WOQKMUDQRKXVLO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Quercetin (REFJWTPEDVJJIY-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Starting winner",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CTPB (OYBMVMAXKOGYDC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372 (PYEFPDQFAZNXLI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Training winner",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CTPB (OYBMVMAXKOGYDC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372 (PYEFPDQFAZNXLI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Without chemistry / Forced ParticleGAN",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "PMSF (YBYRMVIVWMBXKQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "5-Nitroisatin (UNMYHYODJHKLOC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Lavendustin A (ULTTYPMRMMDONC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HA-1004 (MZNDNBFMSVMUCX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Triciribine (HOGVTUZUJGHKPL-HTVVRFAVSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Without chemistry / Fresh",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Dec-RVKR-CMK (NHBJTTGFHCHQHS-VZTVMPNDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PMSF (YBYRMVIVWMBXKQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Zebularine (RPQZTTQVRYEKCR-WCTZXXKLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Iso-olomoucine (WOQKMUDQRKXVLO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HA-1004 (MZNDNBFMSVMUCX-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Without chemistry / Local",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Dec-RVKR-CMK (NHBJTTGFHCHQHS-VZTVMPNDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PMSF (YBYRMVIVWMBXKQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Zebularine (RPQZTTQVRYEKCR-WCTZXXKLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Iso-olomoucine (WOQKMUDQRKXVLO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HA-1004 (MZNDNBFMSVMUCX-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Without chemistry / ParticleGAN",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Dec-RVKR-CMK (NHBJTTGFHCHQHS-VZTVMPNDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PMSF (YBYRMVIVWMBXKQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Zebularine (RPQZTTQVRYEKCR-WCTZXXKLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Iso-olomoucine (WOQKMUDQRKXVLO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HA-1004 (MZNDNBFMSVMUCX-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Without chemistry / ParticleGAN 22",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Dec-RVKR-CMK (NHBJTTGFHCHQHS-VZTVMPNDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PMSF (YBYRMVIVWMBXKQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Zebularine (RPQZTTQVRYEKCR-WCTZXXKLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Iso-olomoucine (WOQKMUDQRKXVLO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HA-1004 (MZNDNBFMSVMUCX-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Without chemistry / ParticleGAN 251",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Dec-RVKR-CMK (NHBJTTGFHCHQHS-VZTVMPNDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PMSF (YBYRMVIVWMBXKQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Zebularine (RPQZTTQVRYEKCR-WCTZXXKLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Iso-olomoucine (WOQKMUDQRKXVLO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HA-1004 (MZNDNBFMSVMUCX-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Without chemistry / Starting winner",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Dec-RVKR-CMK (NHBJTTGFHCHQHS-VZTVMPNDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PMSF (YBYRMVIVWMBXKQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Zebularine (RPQZTTQVRYEKCR-WCTZXXKLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Iso-olomoucine (WOQKMUDQRKXVLO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HA-1004 (MZNDNBFMSVMUCX-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Without generated / Example mean",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "AGK2 (SVENPFFEMUOOGK-SDNWHVSQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "5-Nitroisatin (UNMYHYODJHKLOC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "LY 294002 (CZQHHVNHHHRRDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "SP 600125 (ACPOUJIDANTYHO-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Without generated / Forced ParticleGAN",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "PMSF (YBYRMVIVWMBXKQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AGK2 (SVENPFFEMUOOGK-SDNWHVSQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Piceatannol (CDRPUGZCRXZLFL-OWOJBTEDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HA-1077 (NGOGFTYYXHNFQH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "HA-1004 (MZNDNBFMSVMUCX-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Without generated / Fresh",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CTPB (OYBMVMAXKOGYDC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372 (PYEFPDQFAZNXLI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Without generated / Local",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CTPB (OYBMVMAXKOGYDC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372 (PYEFPDQFAZNXLI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Without generated / ParticleGAN",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CTPB (OYBMVMAXKOGYDC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372 (PYEFPDQFAZNXLI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Without generated / ParticleGAN 22",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CTPB (OYBMVMAXKOGYDC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372 (PYEFPDQFAZNXLI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Without generated / ParticleGAN 251",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CTPB (OYBMVMAXKOGYDC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372 (PYEFPDQFAZNXLI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Without generated / Starting winner",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CTPB (OYBMVMAXKOGYDC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372 (PYEFPDQFAZNXLI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Without neural / Forced ParticleGAN",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CTPB (OYBMVMAXKOGYDC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372 (PYEFPDQFAZNXLI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Without neural / Fresh",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CTPB (OYBMVMAXKOGYDC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372 (PYEFPDQFAZNXLI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Without neural / Local",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CTPB (OYBMVMAXKOGYDC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372 (PYEFPDQFAZNXLI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Without neural / ParticleGAN",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CTPB (OYBMVMAXKOGYDC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372 (PYEFPDQFAZNXLI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Without neural / ParticleGAN 22",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CTPB (OYBMVMAXKOGYDC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372 (PYEFPDQFAZNXLI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Without neural / ParticleGAN 251",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CTPB (OYBMVMAXKOGYDC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372 (PYEFPDQFAZNXLI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "strict / Without neural / Starting winner",
+          "hits": 0,
+          "budget": 5,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "Apicidin (JWOGUUIOCYMBPV-GMFLJSBRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CTPB (OYBMVMAXKOGYDC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ZM 336372 (PYEFPDQFAZNXLI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CI-994 (VAZAPHZUAVEOMC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "Daidzein (ZQSIJRDFPHDXIC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-20-library/round.json": "07570864b5f73430366efe268582e3acef3667cba7d8d30a500c806869333793",
+        "research/rounds/2026-12-20-library/picks.json": "df3fe66081e0f6db017ddb2408bf064989164cb41cf0459ad26668d142bc9e34",
+        "research/treatment/current_v17/LIBRARY_PLAN.md": "2e30a1f1c45082ee1ca121b3677c7b8e081c7e13ba508c4b2506c1dc9d21421a",
+        "research/rounds/2026-12-20-library/outcomes.csv": "5566fe44f3eeafe2f9c587778a9917e5dd8d5c783e1c0653aedb0f9a5730f0a8"
+      }
+    },
+    {
       "id": "2026-12-20-more-molecule",
       "status": "Scored",
       "design": "Historical trial lookup. First matching dose, largest additional trial per parent. Distinct clinical outcomes. This does not establish safety or benefit for an individual.",
