@@ -104974,6 +104974,1062 @@
       }
     },
     {
+      "id": "2026-12-20-control-cells",
+      "status": "Scored",
+      "design": "Ten picks from 72 combinations of drug, level and series. Same 6,934 genes and drug list in all methods. Full computation is primary.",
+      "endpoint": "A favorable RNA direction on two bronchial repeats at one amount. No patient outcomes.",
+      "source": "research/treatment/current_v17/CONTROL_PLAN.md",
+      "title": "COPD · what to tell CellGemma about untreated cells",
+      "results": [
+        {
+          "method": "Bronchial controls",
+          "hits": 5,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 chaetocin (0.003 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 bortezomib (0.003 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 crizotinib (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 etomoxir (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 doxorubicin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 pomalidomide (3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 serdemetan (3 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Bronchial controls (cached)",
+          "hits": 5,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 chaetocin (0.003 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 bortezomib (0.003 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 crizotinib (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 etomoxir (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 doxorubicin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 serdemetan (3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 pomalidomide (3 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Bronchial plus ParticleGAN (cached)",
+          "hits": 5,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 etomoxir (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 doxorubicin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 crizotinib (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 bortezomib (0.003 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 geldanamycin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 selumetinib (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 apicidin (0.03 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Direct lung",
+          "hits": 5,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "ILD1 ym-155 (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 serdemetan (3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 bisindolylmaleimide ii (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 apicidin (0.03 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 bardoxolone (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 niclosamide (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 tozasertib (0.03 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 vx-11e (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 neratinib (0.1 uM)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Direct lung (cached)",
+          "hits": 5,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "ILD1 ym-155 (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 serdemetan (3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 bisindolylmaleimide ii (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 apicidin (0.03 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 niclosamide (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 bardoxolone (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 tozasertib (0.03 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 vx-11e (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 neratinib (0.1 uM)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Reference lung",
+          "hits": 5,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "ILD1 niclosamide (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 ym-155 (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 vx-11e (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 serdemetan (3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 bisindolylmaleimide ii (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 bardoxolone (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 camptothecin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 thapsigargin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 i-bet 762 (1 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Reference lung (cached)",
+          "hits": 5,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "ILD1 niclosamide (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 vx-11e (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 ym-155 (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 serdemetan (3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 bardoxolone (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 bisindolylmaleimide ii (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 camptothecin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 thapsigargin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 i-bet 762 (1 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "A549 controls",
+          "hits": 4,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "ILD1 thapsigargin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 purmorphamine (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 cgp-60474 (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 ki-8751 (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 selumetinib (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 ex-527 (3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 decitabine (1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 neratinib (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 dorsomorphin (1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 azd-3514 (1 uM)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "A549 controls (cached)",
+          "hits": 4,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "ILD1 thapsigargin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 purmorphamine (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 cgp-60474 (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 ki-8751 (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 selumetinib (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 dorsomorphin (1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 decitabine (1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 ex-527 (3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 neratinib (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 azd-3514 (1 uM)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Bronchial plus ParticleGAN",
+          "hits": 4,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 etomoxir (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 doxorubicin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 bortezomib (0.003 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 crizotinib (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 geldanamycin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 selumetinib (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 apicidin (0.03 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 chaetocin (0.003 uM)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Bronchial plus compression",
+          "hits": 4,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 doxorubicin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 geldanamycin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 etomoxir (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 crizotinib (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 thapsigargin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 selumetinib (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 apicidin (0.03 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Bronchial plus compression (cached)",
+          "hits": 4,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 doxorubicin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 etomoxir (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 geldanamycin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 crizotinib (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 thapsigargin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 selumetinib (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 apicidin (0.03 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Bronchial plus direct",
+          "hits": 4,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 crizotinib (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 doxorubicin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 geldanamycin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 etomoxir (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 selumetinib (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 bisindolylmaleimide ii (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 bortezomib (0.003 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Bronchial plus direct (cached)",
+          "hits": 4,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 crizotinib (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 doxorubicin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 etomoxir (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 geldanamycin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 selumetinib (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 bisindolylmaleimide ii (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 bortezomib (0.003 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Compressed lung",
+          "hits": 4,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "ILD1 ym-155 (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 vx-11e (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 chaetocin (0.003 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 neratinib (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 bisindolylmaleimide ii (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 apicidin (0.03 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 niclosamide (0.3 uM)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Compressed lung (cached)",
+          "hits": 4,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "ILD1 ym-155 (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 vx-11e (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 chaetocin (0.003 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 neratinib (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 apicidin (0.03 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 niclosamide (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 bisindolylmaleimide ii (0.1 uM)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN lung",
+          "hits": 4,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "ILD1 ym-155 (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 vx-11e (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 chaetocin (0.003 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 neratinib (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 niclosamide (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 bisindolylmaleimide ii (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 apicidin (0.03 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN lung (cached)",
+          "hits": 4,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "ILD1 ym-155 (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 vx-11e (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 chaetocin (0.003 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 neratinib (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 niclosamide (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 bisindolylmaleimide ii (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 apicidin (0.03 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Other bronchial series",
+          "hits": 3,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.3,
+            0.3
+          ],
+          "picks": [
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 crizotinib (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 doxorubicin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 chaetocin (0.003 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 pomalidomide (3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 vx-11e (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 dabrafenib (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 geldanamycin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 tg-101348 (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Other bronchial series (cached)",
+          "hits": 3,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.3,
+            0.3
+          ],
+          "picks": [
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 crizotinib (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 chaetocin (0.003 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 doxorubicin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 pomalidomide (3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 vx-11e (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 geldanamycin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 dabrafenib (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 tg-101348 (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 bortezomib (0.003 uM)",
+              "hit": true
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-20-control-cells/round.json": "caa4be091e2e88c5162af01991704d0968b1347100b04b68c5e2f2fc8e591f27",
+        "research/rounds/2026-12-20-control-cells/picks.json": "db1eacb8c773c40348e7a53f1118de45384f7b45294ea510263a9c2b7e8fa59f",
+        "research/treatment/current_v17/CONTROL_PLAN.md": "5282746dd3e29427af7b521f1d446b61b5276552ca2d1400c4b553489ad4534d",
+        "research/rounds/2026-12-20-control-cells/outcomes.csv": "0f8a31fa4ee820da22c194a5ed29c0251c343b058fefdc5e3e0e851d94a0781b"
+      }
+    },
+    {
       "id": "2026-12-20-controllers",
       "status": "Scored",
       "design": "Retrospective check of training choices. Five places per held group of chemical families, 20 in total.",
@@ -124111,6 +125167,5358 @@
         "research/rounds/2026-12-20-responses/picks.json": "ba7090a80894239ebc961ffad2c7bbe33e2f643b860177dd9468bb918af30fba",
         "research/treatment/current_v17/BRONCHIAL_LEARNING.md": "c7a8cec0a327e4685e5fb3b7090dc6adc4604dd590f2886998286b5f40714bb9",
         "research/rounds/2026-12-20-responses/outcomes.csv": "0f8a31fa4ee820da22c194a5ed29c0251c343b058fefdc5e3e0e851d94a0781b"
+      }
+    },
+    {
+      "id": "2026-12-20-retest",
+      "status": "Scored",
+      "design": "Retrospective development study. Hold out entire series and chemical families. Five choices per group, 20 in total.",
+      "endpoint": "Above the fixed gene activity threshold on another plate. This does not establish a treatment effect.",
+      "source": "research/treatment/current_v17/RETEST_PLAN.md",
+      "title": "COPD · which first readings justify a retest?",
+      "results": [
+        {
+          "method": "Average precision / Example mean",
+          "hits": 12,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.6,
+            0.6
+          ],
+          "picks": [
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "celastrol (AQKDBFWJOPNOKZ-TWPXQOCQSA-N)",
+              "hit": true
+            },
+            {
+              "id": "helveticoside (QBILRDAMJUPXCX-RIBQKGKFSA-N)",
+              "hit": true
+            },
+            {
+              "id": "SC-19220 (KNURFLJTOUGOOQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "emetine (CHEMBL50588)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K31302860 (YBLKRDGTGIUFGT-ZASNTINBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cycloheximide (CHEMBL123292)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K86312065 (SGONDPMGILSHIM-KHCICDEESA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24861700 (ACSVFUACEODJDN-NCLPYWGKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K63368502 (RUOZLMFIBHXSJW-CJYOKPGZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "RDR-01440SC (IQLZFDMBGRRLGC-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K02920722 (ACSVFUACEODJDN-BRUQSJHLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ARG-A1-2 (MCYSTJLGTLBBTI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CD-437 (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24051260 (UKMDHFPFBAQTFG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K86217247 (QSIYOOLBRHGSSD-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Average precision / Local",
+          "hits": 12,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.6,
+            0.6
+          ],
+          "picks": [
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "celastrol (AQKDBFWJOPNOKZ-TWPXQOCQSA-N)",
+              "hit": true
+            },
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K69649444 (DIIJYNJFSHJSFY-JMQONQOQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "emetine (CHEMBL50588)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "cycloheximide (CHEMBL123292)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K92458042 (UOCWBNXQBNGWEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K31302860 (YBLKRDGTGIUFGT-ZASNTINBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24861700 (ACSVFUACEODJDN-NCLPYWGKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K63368502 (RUOZLMFIBHXSJW-CJYOKPGZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "RDR-01440SC (IQLZFDMBGRRLGC-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K62719675 (UHIMEEWAODCTDO-FRTDHOJOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "CD-437 (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K86217247 (QSIYOOLBRHGSSD-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "ARG-A1-2 (MCYSTJLGTLBBTI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-A11929187 (HXELDYRZCKHWSK-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Average precision / ParticleGAN 22",
+          "hits": 12,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.6,
+            0.6
+          ],
+          "picks": [
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "celastrol (AQKDBFWJOPNOKZ-TWPXQOCQSA-N)",
+              "hit": true
+            },
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K69649444 (DIIJYNJFSHJSFY-JMQONQOQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "emetine (CHEMBL50588)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "cycloheximide (CHEMBL123292)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K92458042 (UOCWBNXQBNGWEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K31302860 (YBLKRDGTGIUFGT-ZASNTINBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RDR-01440SC (IQLZFDMBGRRLGC-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K63368502 (RUOZLMFIBHXSJW-CJYOKPGZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K02920722 (ACSVFUACEODJDN-BRUQSJHLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K76418961 (NHCHRXXZNQAEEO-WDCWYOMISA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "KU-C104219 (PDBRKKNXTWJBKP-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-A43640821 (DABWMCYEHVDPBR-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K13580623 (UPNMPZFREBGMGY-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K55127335 (RYEJSNBHBPXFLF-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Average precision / Starting winner",
+          "hits": 12,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.6,
+            0.6
+          ],
+          "picks": [
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "celastrol (AQKDBFWJOPNOKZ-TWPXQOCQSA-N)",
+              "hit": true
+            },
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K69649444 (DIIJYNJFSHJSFY-JMQONQOQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "emetine (CHEMBL50588)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "cycloheximide (CHEMBL123292)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K92458042 (UOCWBNXQBNGWEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K31302860 (YBLKRDGTGIUFGT-ZASNTINBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RDR-01440SC (IQLZFDMBGRRLGC-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K63368502 (RUOZLMFIBHXSJW-CJYOKPGZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K02920722 (ACSVFUACEODJDN-BRUQSJHLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K76418961 (NHCHRXXZNQAEEO-WDCWYOMISA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "KU-C104219 (PDBRKKNXTWJBKP-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-A43640821 (DABWMCYEHVDPBR-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K13580623 (UPNMPZFREBGMGY-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K55127335 (RYEJSNBHBPXFLF-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Fresh",
+          "hits": 12,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.6,
+            0.6
+          ],
+          "picks": [
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K21001652 (DKFJGYQTLBOWCX-MKGJDZFWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tianeptine (CHEMBL1289110)",
+              "hit": false
+            },
+            {
+              "id": "emetine (CHEMBL50588)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "cycloheximide (CHEMBL123292)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K92458042 (UOCWBNXQBNGWEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K41571462 (ZKMZGYJTUFHVCC-GJYPPUQNSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24861700 (ACSVFUACEODJDN-NCLPYWGKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RDR-01440SC (IQLZFDMBGRRLGC-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K63368502 (RUOZLMFIBHXSJW-CJYOKPGZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K62719675 (UHIMEEWAODCTDO-FRTDHOJOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24051260 (UKMDHFPFBAQTFG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "CD-437 (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "acyclovir (CHEMBL184)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K37150847 (RBYOCUDWQCQSAM-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Average precision / Forced ParticleGAN",
+          "hits": 11,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.55,
+            0.55
+          ],
+          "picks": [
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "celastrol (AQKDBFWJOPNOKZ-TWPXQOCQSA-N)",
+              "hit": true
+            },
+            {
+              "id": "SA-1973509 (HJQSQTAMFLANGO-NEFBLYCDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "emetine (CHEMBL50588)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K86312065 (SGONDPMGILSHIM-KHCICDEESA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "cycloheximide (CHEMBL123292)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K31302860 (YBLKRDGTGIUFGT-ZASNTINBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24861700 (ACSVFUACEODJDN-NCLPYWGKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K63368502 (RUOZLMFIBHXSJW-CJYOKPGZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "RDR-01440SC (IQLZFDMBGRRLGC-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K69347381 (RUOZLMFIBHXSJW-UMQWNRPGSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "ARG-A1-2 (MCYSTJLGTLBBTI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K86217247 (QSIYOOLBRHGSSD-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "CD-437 (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K55127335 (RYEJSNBHBPXFLF-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Average precision / Fresh",
+          "hits": 11,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.55,
+            0.55
+          ],
+          "picks": [
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "celastrol (AQKDBFWJOPNOKZ-TWPXQOCQSA-N)",
+              "hit": true
+            },
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K69649444 (DIIJYNJFSHJSFY-JMQONQOQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "emetine (CHEMBL50588)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "cycloheximide (CHEMBL123292)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K92458042 (UOCWBNXQBNGWEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K31302860 (YBLKRDGTGIUFGT-ZASNTINBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K63368502 (RUOZLMFIBHXSJW-CJYOKPGZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24861700 (ACSVFUACEODJDN-NCLPYWGKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RDR-01440SC (IQLZFDMBGRRLGC-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K02920722 (ACSVFUACEODJDN-BRUQSJHLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "ARG-A1-2 (MCYSTJLGTLBBTI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K55127335 (RYEJSNBHBPXFLF-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "CD-437 (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K13580623 (UPNMPZFREBGMGY-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Average precision / ParticleGAN",
+          "hits": 11,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.55,
+            0.55
+          ],
+          "picks": [
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "celastrol (AQKDBFWJOPNOKZ-TWPXQOCQSA-N)",
+              "hit": true
+            },
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K69649444 (DIIJYNJFSHJSFY-JMQONQOQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "emetine (CHEMBL50588)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "cycloheximide (CHEMBL123292)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K92458042 (UOCWBNXQBNGWEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K31302860 (YBLKRDGTGIUFGT-ZASNTINBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24861700 (ACSVFUACEODJDN-NCLPYWGKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K63368502 (RUOZLMFIBHXSJW-CJYOKPGZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "RDR-01440SC (IQLZFDMBGRRLGC-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K02920722 (ACSVFUACEODJDN-BRUQSJHLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K13580623 (UPNMPZFREBGMGY-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "KU-C104219 (PDBRKKNXTWJBKP-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-A43640821 (DABWMCYEHVDPBR-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "ARG-A1-2 (MCYSTJLGTLBBTI-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Average precision / ParticleGAN 251",
+          "hits": 11,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.55,
+            0.55
+          ],
+          "picks": [
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "celastrol (AQKDBFWJOPNOKZ-TWPXQOCQSA-N)",
+              "hit": true
+            },
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K69649444 (DIIJYNJFSHJSFY-JMQONQOQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "emetine (CHEMBL50588)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "cycloheximide (CHEMBL123292)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K92458042 (UOCWBNXQBNGWEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K31302860 (YBLKRDGTGIUFGT-ZASNTINBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24861700 (ACSVFUACEODJDN-NCLPYWGKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K63368502 (RUOZLMFIBHXSJW-CJYOKPGZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "RDR-01440SC (IQLZFDMBGRRLGC-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K02920722 (ACSVFUACEODJDN-BRUQSJHLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K13580623 (UPNMPZFREBGMGY-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "ARG-A1-2 (MCYSTJLGTLBBTI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K86217247 (QSIYOOLBRHGSSD-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "KU-C104219 (PDBRKKNXTWJBKP-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Example mean",
+          "hits": 11,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.55,
+            0.55
+          ],
+          "picks": [
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "helveticoside (QBILRDAMJUPXCX-RIBQKGKFSA-N)",
+              "hit": true
+            },
+            {
+              "id": "celastrol (AQKDBFWJOPNOKZ-TWPXQOCQSA-N)",
+              "hit": true
+            },
+            {
+              "id": "SC-19220 (KNURFLJTOUGOOQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K31302860 (YBLKRDGTGIUFGT-ZASNTINBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "emetine (CHEMBL50588)",
+              "hit": true
+            },
+            {
+              "id": "cycloheximide (CHEMBL123292)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K86312065 (SGONDPMGILSHIM-KHCICDEESA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24861700 (ACSVFUACEODJDN-NCLPYWGKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K63368502 (RUOZLMFIBHXSJW-CJYOKPGZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "RDR-01440SC (IQLZFDMBGRRLGC-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K02920722 (ACSVFUACEODJDN-BRUQSJHLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CD-437 (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "ARG-A1-2 (MCYSTJLGTLBBTI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24051260 (UKMDHFPFBAQTFG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "nalbuphine (NETZHAKZCGBWSS-OCKIPSRKSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Forced ParticleGAN",
+          "hits": 11,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.55,
+            0.55
+          ],
+          "picks": [
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K12654187 (BZEIZDCGDFUHRQ-NRFANRHFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K08008963 (SIOVSAKWBBHVEW-MRXNPFEDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "SA-1973509 (HJQSQTAMFLANGO-NEFBLYCDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "emetine (CHEMBL50588)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K31302860 (YBLKRDGTGIUFGT-ZASNTINBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "cycloheximide (CHEMBL123292)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K86312065 (SGONDPMGILSHIM-KHCICDEESA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RDR-01440SC (IQLZFDMBGRRLGC-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24861700 (ACSVFUACEODJDN-NCLPYWGKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K51320264 (OHHJNGLKVUGETM-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K63368502 (RUOZLMFIBHXSJW-CJYOKPGZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24051260 (UKMDHFPFBAQTFG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "CD-437 (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K37150847 (RBYOCUDWQCQSAM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "acyclovir (CHEMBL184)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Ordering / ParticleGAN",
+          "hits": 11,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.55,
+            0.55
+          ],
+          "picks": [
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "SA-1973509 (HJQSQTAMFLANGO-NEFBLYCDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K81778946 (PZGTZQIYRXDXGV-DFIYOIEZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K25050358 (FLBHXJCYMARYBO-LZJOCLMNSA-N)",
+              "hit": true
+            },
+            {
+              "id": "emetine (CHEMBL50588)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K80171496 (USGDOGGJJOICMT-XJUOHMSHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cycloheximide (CHEMBL123292)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K86312065 (SGONDPMGILSHIM-KHCICDEESA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K63368502 (RUOZLMFIBHXSJW-CJYOKPGZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K76418961 (NHCHRXXZNQAEEO-WDCWYOMISA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K46707636 (WVRHSCPXBJSNMQ-HGHGUNKESA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K87340398 (ZUSAVEKAEPAMKG-MFYQUPDPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K13580623 (UPNMPZFREBGMGY-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K55127335 (RYEJSNBHBPXFLF-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-A43640821 (DABWMCYEHVDPBR-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "KU-C104219 (PDBRKKNXTWJBKP-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN",
+          "hits": 11,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.55,
+            0.55
+          ],
+          "picks": [
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K21001652 (DKFJGYQTLBOWCX-MKGJDZFWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tianeptine (CHEMBL1289110)",
+              "hit": false
+            },
+            {
+              "id": "emetine (CHEMBL50588)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "cycloheximide (CHEMBL123292)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K86312065 (SGONDPMGILSHIM-KHCICDEESA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K41571462 (ZKMZGYJTUFHVCC-GJYPPUQNSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RDR-01440SC (IQLZFDMBGRRLGC-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24861700 (ACSVFUACEODJDN-NCLPYWGKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K51320264 (OHHJNGLKVUGETM-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K63368502 (RUOZLMFIBHXSJW-CJYOKPGZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24051260 (UKMDHFPFBAQTFG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "acyclovir (CHEMBL184)",
+              "hit": true
+            },
+            {
+              "id": "CD-437 (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "KU-C103884 (OKDOWSAOKIDKJI-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN 22",
+          "hits": 11,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.55,
+            0.55
+          ],
+          "picks": [
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K21001652 (DKFJGYQTLBOWCX-MKGJDZFWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tianeptine (CHEMBL1289110)",
+              "hit": false
+            },
+            {
+              "id": "emetine (CHEMBL50588)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K31302860 (YBLKRDGTGIUFGT-ZASNTINBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "cycloheximide (CHEMBL123292)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K60870698 (CAHUZYYLADXTHI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24861700 (ACSVFUACEODJDN-NCLPYWGKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RDR-01440SC (IQLZFDMBGRRLGC-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K63368502 (RUOZLMFIBHXSJW-CJYOKPGZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K02920722 (ACSVFUACEODJDN-BRUQSJHLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24051260 (UKMDHFPFBAQTFG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "acyclovir (CHEMBL184)",
+              "hit": true
+            },
+            {
+              "id": "KU-C103884 (OKDOWSAOKIDKJI-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K37150847 (RBYOCUDWQCQSAM-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Compressed",
+          "hits": 10,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "BRD-K12654187 (BZEIZDCGDFUHRQ-NRFANRHFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K08008963 (SIOVSAKWBBHVEW-MRXNPFEDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K16782389 (HNAQDDNENYJUKU-QIRSKFFZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K77629773 (DJGRJRLVSKCCNZ-FIAZIHOUSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "emetine (CHEMBL50588)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K60870698 (CAHUZYYLADXTHI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K46707636 (WVRHSCPXBJSNMQ-HGHGUNKESA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-A71339955 (SJECLOIEXPEKND-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K51320264 (OHHJNGLKVUGETM-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K37060179 (ZUHKGHKDCFDVCR-ZTQIFVIOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K54051742 (QCNBEPOSGGBTKG-ZFPLWWAGSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "KU-C104219 (PDBRKKNXTWJBKP-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-A43640821 (DABWMCYEHVDPBR-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K55127335 (RYEJSNBHBPXFLF-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K13580623 (UPNMPZFREBGMGY-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Generated",
+          "hits": 10,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "BRD-K12654187 (BZEIZDCGDFUHRQ-NRFANRHFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K08008963 (SIOVSAKWBBHVEW-MRXNPFEDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K16782389 (HNAQDDNENYJUKU-QIRSKFFZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K77629773 (DJGRJRLVSKCCNZ-FIAZIHOUSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "emetine (CHEMBL50588)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K60870698 (CAHUZYYLADXTHI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K46707636 (WVRHSCPXBJSNMQ-HGHGUNKESA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-A71339955 (SJECLOIEXPEKND-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K51320264 (OHHJNGLKVUGETM-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K37060179 (ZUHKGHKDCFDVCR-ZTQIFVIOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K54051742 (QCNBEPOSGGBTKG-ZFPLWWAGSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "KU-C104219 (PDBRKKNXTWJBKP-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-A43640821 (DABWMCYEHVDPBR-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K55127335 (RYEJSNBHBPXFLF-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K13580623 (UPNMPZFREBGMGY-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Ordering / Forced ParticleGAN",
+          "hits": 10,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "SA-1973509 (HJQSQTAMFLANGO-NEFBLYCDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K81778946 (PZGTZQIYRXDXGV-DFIYOIEZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K25050358 (FLBHXJCYMARYBO-LZJOCLMNSA-N)",
+              "hit": true
+            },
+            {
+              "id": "emetine (CHEMBL50588)",
+              "hit": true
+            },
+            {
+              "id": "cycloheximide (CHEMBL123292)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K31302860 (YBLKRDGTGIUFGT-ZASNTINBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K20332840 (QUFPSNAFNYGAMM-HFFYFMGZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K76418961 (NHCHRXXZNQAEEO-WDCWYOMISA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K46707636 (WVRHSCPXBJSNMQ-HGHGUNKESA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K16625384 (NFIXFXCEHGPRBV-UETOGOEVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K37060179 (ZUHKGHKDCFDVCR-ZTQIFVIOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K13580623 (UPNMPZFREBGMGY-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K55127335 (RYEJSNBHBPXFLF-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-A43640821 (DABWMCYEHVDPBR-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "KU-C104219 (PDBRKKNXTWJBKP-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Ordering / Fresh",
+          "hits": 10,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K81778946 (PZGTZQIYRXDXGV-DFIYOIEZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "SA-1973509 (HJQSQTAMFLANGO-NEFBLYCDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K21001652 (DKFJGYQTLBOWCX-MKGJDZFWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "emetine (CHEMBL50588)",
+              "hit": true
+            },
+            {
+              "id": "cycloheximide (CHEMBL123292)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K31302860 (YBLKRDGTGIUFGT-ZASNTINBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K60870698 (CAHUZYYLADXTHI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K20332840 (QUFPSNAFNYGAMM-HFFYFMGZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24861700 (ACSVFUACEODJDN-NCLPYWGKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K63368502 (RUOZLMFIBHXSJW-CJYOKPGZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "RDR-01440SC (IQLZFDMBGRRLGC-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K02920722 (ACSVFUACEODJDN-BRUQSJHLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "KU-C104219 (PDBRKKNXTWJBKP-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-A43640821 (DABWMCYEHVDPBR-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K13580623 (UPNMPZFREBGMGY-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K55127335 (RYEJSNBHBPXFLF-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Ordering / Local",
+          "hits": 10,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "SA-1973509 (HJQSQTAMFLANGO-NEFBLYCDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K43420611 (RNIDAHWWXILMTD-IKGGRYGDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "emetine (CHEMBL50588)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K92458042 (UOCWBNXQBNGWEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K41571462 (ZKMZGYJTUFHVCC-GJYPPUQNSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K86312065 (SGONDPMGILSHIM-KHCICDEESA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K63368502 (RUOZLMFIBHXSJW-CJYOKPGZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24861700 (ACSVFUACEODJDN-NCLPYWGKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RDR-01440SC (IQLZFDMBGRRLGC-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "PCI-34051 (AJRGHIGYPXNABY-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "ARG-A1-2 (MCYSTJLGTLBBTI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-A43640821 (DABWMCYEHVDPBR-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K55127335 (RYEJSNBHBPXFLF-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K86217247 (QSIYOOLBRHGSSD-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Solvent",
+          "hits": 10,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K81778946 (PZGTZQIYRXDXGV-DFIYOIEZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "SA-1973509 (HJQSQTAMFLANGO-NEFBLYCDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K21001652 (DKFJGYQTLBOWCX-MKGJDZFWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K16782389 (HNAQDDNENYJUKU-QIRSKFFZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K92458042 (UOCWBNXQBNGWEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PSH-023 (ALDXEYSYIRNXBH-LJQANCHMSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K77629773 (DJGRJRLVSKCCNZ-FIAZIHOUSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K51320264 (OHHJNGLKVUGETM-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K71599932 (LCGKYSOTAAWDQI-SQQWPVGBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-A71339955 (SJECLOIEXPEKND-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "RDR-01440SC (IQLZFDMBGRRLGC-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "KU-C104219 (PDBRKKNXTWJBKP-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-A43640821 (DABWMCYEHVDPBR-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K13580623 (UPNMPZFREBGMGY-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K55127335 (RYEJSNBHBPXFLF-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Starting winner",
+          "hits": 10,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K21001652 (DKFJGYQTLBOWCX-MKGJDZFWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tianeptine (CHEMBL1289110)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K16782389 (HNAQDDNENYJUKU-QIRSKFFZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K92458042 (UOCWBNXQBNGWEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PSH-023 (ALDXEYSYIRNXBH-LJQANCHMSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K77629773 (DJGRJRLVSKCCNZ-FIAZIHOUSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K51320264 (OHHJNGLKVUGETM-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K71599932 (LCGKYSOTAAWDQI-SQQWPVGBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-A71339955 (SJECLOIEXPEKND-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "RDR-01440SC (IQLZFDMBGRRLGC-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24051260 (UKMDHFPFBAQTFG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "CD-437 (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "acyclovir (CHEMBL184)",
+              "hit": true
+            },
+            {
+              "id": "KU-C103884 (OKDOWSAOKIDKJI-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Without generated / Example mean",
+          "hits": 10,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "celastrol (AQKDBFWJOPNOKZ-TWPXQOCQSA-N)",
+              "hit": true
+            },
+            {
+              "id": "helveticoside (QBILRDAMJUPXCX-RIBQKGKFSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K13559434 (KMOMJLPASCAXGN-QHCPKHFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "emetine (CHEMBL50588)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K31302860 (YBLKRDGTGIUFGT-ZASNTINBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cycloheximide (CHEMBL123292)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K20332840 (QUFPSNAFNYGAMM-HFFYFMGZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K86312065 (SGONDPMGILSHIM-KHCICDEESA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24861700 (ACSVFUACEODJDN-NCLPYWGKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RDR-01440SC (IQLZFDMBGRRLGC-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K63368502 (RUOZLMFIBHXSJW-CJYOKPGZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K02920722 (ACSVFUACEODJDN-BRUQSJHLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CD-437 (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24051260 (UKMDHFPFBAQTFG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "ARG-A1-2 (MCYSTJLGTLBBTI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nalbuphine (NETZHAKZCGBWSS-OCKIPSRKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K99547414 (XOXZVIQHUYDNGA-VSZNYVQBSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Without generated / Local",
+          "hits": 10,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K21001652 (DKFJGYQTLBOWCX-MKGJDZFWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K81778946 (PZGTZQIYRXDXGV-DFIYOIEZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tianeptine (CHEMBL1289110)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "emetine (CHEMBL50588)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K86312065 (SGONDPMGILSHIM-KHCICDEESA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K41571462 (ZKMZGYJTUFHVCC-GJYPPUQNSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K92458042 (UOCWBNXQBNGWEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24861700 (ACSVFUACEODJDN-NCLPYWGKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RDR-01440SC (IQLZFDMBGRRLGC-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "PCI-34051 (AJRGHIGYPXNABY-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K63368502 (RUOZLMFIBHXSJW-CJYOKPGZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24051260 (UKMDHFPFBAQTFG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "CD-437 (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K53327986 (MAHZWSVOOHLGKI-JTNFPWQOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "KU-C103656 (BFXLBNPIMRUZFI-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Without profiles / Example mean",
+          "hits": 10,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K21001652 (DKFJGYQTLBOWCX-MKGJDZFWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K43420611 (RNIDAHWWXILMTD-IKGGRYGDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K16782389 (HNAQDDNENYJUKU-QIRSKFFZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K86312065 (SGONDPMGILSHIM-KHCICDEESA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K92458042 (UOCWBNXQBNGWEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-A74134989 (GENAWVOEGWVITF-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K51320264 (OHHJNGLKVUGETM-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K71599932 (LCGKYSOTAAWDQI-SQQWPVGBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-A71339955 (SJECLOIEXPEKND-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RDR-01440SC (IQLZFDMBGRRLGC-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "KU-C104219 (PDBRKKNXTWJBKP-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K55127335 (RYEJSNBHBPXFLF-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "VU-0404997-2 (VVBFAZRDUJRAAU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-A43640821 (DABWMCYEHVDPBR-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Without profiles / Forced ParticleGAN",
+          "hits": 10,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K21001652 (DKFJGYQTLBOWCX-MKGJDZFWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K43420611 (RNIDAHWWXILMTD-IKGGRYGDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K16782389 (HNAQDDNENYJUKU-QIRSKFFZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K86312065 (SGONDPMGILSHIM-KHCICDEESA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K92458042 (UOCWBNXQBNGWEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K41571462 (ZKMZGYJTUFHVCC-GJYPPUQNSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K51320264 (OHHJNGLKVUGETM-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K71599932 (LCGKYSOTAAWDQI-SQQWPVGBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-A71339955 (SJECLOIEXPEKND-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RDR-01440SC (IQLZFDMBGRRLGC-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "KU-C104219 (PDBRKKNXTWJBKP-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-A43640821 (DABWMCYEHVDPBR-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K13580623 (UPNMPZFREBGMGY-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K55127335 (RYEJSNBHBPXFLF-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Direct",
+          "hits": 9,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.45,
+            0.45
+          ],
+          "picks": [
+            {
+              "id": "BRD-K12654187 (BZEIZDCGDFUHRQ-NRFANRHFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K81778946 (PZGTZQIYRXDXGV-DFIYOIEZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K08008963 (SIOVSAKWBBHVEW-MRXNPFEDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K16782389 (HNAQDDNENYJUKU-QIRSKFFZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K92458042 (UOCWBNXQBNGWEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PSH-023 (ALDXEYSYIRNXBH-LJQANCHMSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K77629773 (DJGRJRLVSKCCNZ-FIAZIHOUSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K46707636 (WVRHSCPXBJSNMQ-HGHGUNKESA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K51320264 (OHHJNGLKVUGETM-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K71599932 (LCGKYSOTAAWDQI-SQQWPVGBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-A71339955 (SJECLOIEXPEKND-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K76418961 (NHCHRXXZNQAEEO-WDCWYOMISA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "KU-C104219 (PDBRKKNXTWJBKP-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K13580623 (UPNMPZFREBGMGY-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-A43640821 (DABWMCYEHVDPBR-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K55127335 (RYEJSNBHBPXFLF-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "First and level",
+          "hits": 9,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.45,
+            0.45
+          ],
+          "picks": [
+            {
+              "id": "BRD-K12654187 (BZEIZDCGDFUHRQ-NRFANRHFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K81778946 (PZGTZQIYRXDXGV-DFIYOIEZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K08008963 (SIOVSAKWBBHVEW-MRXNPFEDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K16782389 (HNAQDDNENYJUKU-QIRSKFFZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K92458042 (UOCWBNXQBNGWEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PSH-023 (ALDXEYSYIRNXBH-LJQANCHMSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K77629773 (DJGRJRLVSKCCNZ-FIAZIHOUSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K46707636 (WVRHSCPXBJSNMQ-HGHGUNKESA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K51320264 (OHHJNGLKVUGETM-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K71599932 (LCGKYSOTAAWDQI-SQQWPVGBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-A71339955 (SJECLOIEXPEKND-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K76418961 (NHCHRXXZNQAEEO-WDCWYOMISA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "KU-C104219 (PDBRKKNXTWJBKP-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K13580623 (UPNMPZFREBGMGY-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-A43640821 (DABWMCYEHVDPBR-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K55127335 (RYEJSNBHBPXFLF-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Local",
+          "hits": 9,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.45,
+            0.45
+          ],
+          "picks": [
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K21001652 (DKFJGYQTLBOWCX-MKGJDZFWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tianeptine (CHEMBL1289110)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K86312065 (SGONDPMGILSHIM-KHCICDEESA-N)",
+              "hit": false
+            },
+            {
+              "id": "emetine (CHEMBL50588)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K77629773 (DJGRJRLVSKCCNZ-FIAZIHOUSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K80171496 (USGDOGGJJOICMT-XJUOHMSHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24861700 (ACSVFUACEODJDN-NCLPYWGKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K62719675 (UHIMEEWAODCTDO-FRTDHOJOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K63368502 (RUOZLMFIBHXSJW-CJYOKPGZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K02920722 (ACSVFUACEODJDN-BRUQSJHLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24051260 (UKMDHFPFBAQTFG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "KU-C103884 (OKDOWSAOKIDKJI-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K86217247 (QSIYOOLBRHGSSD-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K53327986 (MAHZWSVOOHLGKI-JTNFPWQOSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ordering / Example mean",
+          "hits": 9,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.45,
+            0.45
+          ],
+          "picks": [
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K69649444 (DIIJYNJFSHJSFY-JMQONQOQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "SC-19220 (KNURFLJTOUGOOQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K31302860 (YBLKRDGTGIUFGT-ZASNTINBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "emetine (CHEMBL50588)",
+              "hit": true
+            },
+            {
+              "id": "cycloheximide (CHEMBL123292)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K86312065 (SGONDPMGILSHIM-KHCICDEESA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K20332840 (QUFPSNAFNYGAMM-HFFYFMGZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K63368502 (RUOZLMFIBHXSJW-CJYOKPGZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24861700 (ACSVFUACEODJDN-NCLPYWGKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K62719675 (UHIMEEWAODCTDO-FRTDHOJOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "RDR-01440SC (IQLZFDMBGRRLGC-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "ARG-A1-2 (MCYSTJLGTLBBTI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K55127335 (RYEJSNBHBPXFLF-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "CD-437 (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "nalbuphine (NETZHAKZCGBWSS-OCKIPSRKSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ordering / ParticleGAN 22",
+          "hits": 9,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.45,
+            0.45
+          ],
+          "picks": [
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "SA-1973509 (HJQSQTAMFLANGO-NEFBLYCDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K25050358 (FLBHXJCYMARYBO-LZJOCLMNSA-N)",
+              "hit": true
+            },
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K16782389 (HNAQDDNENYJUKU-QIRSKFFZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K92458042 (UOCWBNXQBNGWEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PSH-023 (ALDXEYSYIRNXBH-LJQANCHMSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K77629773 (DJGRJRLVSKCCNZ-FIAZIHOUSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K76418961 (NHCHRXXZNQAEEO-WDCWYOMISA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K63368502 (RUOZLMFIBHXSJW-CJYOKPGZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K46707636 (WVRHSCPXBJSNMQ-HGHGUNKESA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K16625384 (NFIXFXCEHGPRBV-UETOGOEVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K13580623 (UPNMPZFREBGMGY-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "KU-C104219 (PDBRKKNXTWJBKP-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K55127335 (RYEJSNBHBPXFLF-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "ARG-A1-2 (MCYSTJLGTLBBTI-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ordering / ParticleGAN 251",
+          "hits": 9,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.45,
+            0.45
+          ],
+          "picks": [
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K81778946 (PZGTZQIYRXDXGV-DFIYOIEZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "SA-1973509 (HJQSQTAMFLANGO-NEFBLYCDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K21001652 (DKFJGYQTLBOWCX-MKGJDZFWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "emetine (CHEMBL50588)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K80171496 (USGDOGGJJOICMT-XJUOHMSHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cycloheximide (CHEMBL123292)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K20332840 (QUFPSNAFNYGAMM-HFFYFMGZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K63368502 (RUOZLMFIBHXSJW-CJYOKPGZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K46707636 (WVRHSCPXBJSNMQ-HGHGUNKESA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K76418961 (NHCHRXXZNQAEEO-WDCWYOMISA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K87340398 (ZUSAVEKAEPAMKG-MFYQUPDPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K13580623 (UPNMPZFREBGMGY-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K55127335 (RYEJSNBHBPXFLF-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-A43640821 (DABWMCYEHVDPBR-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "ARG-A1-2 (MCYSTJLGTLBBTI-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ordering / Starting winner",
+          "hits": 9,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.45,
+            0.45
+          ],
+          "picks": [
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K81778946 (PZGTZQIYRXDXGV-DFIYOIEZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "SA-1973509 (HJQSQTAMFLANGO-NEFBLYCDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K21001652 (DKFJGYQTLBOWCX-MKGJDZFWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K16782389 (HNAQDDNENYJUKU-QIRSKFFZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K92458042 (UOCWBNXQBNGWEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PSH-023 (ALDXEYSYIRNXBH-LJQANCHMSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K77629773 (DJGRJRLVSKCCNZ-FIAZIHOUSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K76418961 (NHCHRXXZNQAEEO-WDCWYOMISA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K63368502 (RUOZLMFIBHXSJW-CJYOKPGZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K46707636 (WVRHSCPXBJSNMQ-HGHGUNKESA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K16625384 (NFIXFXCEHGPRBV-UETOGOEVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "KU-C104219 (PDBRKKNXTWJBKP-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-A43640821 (DABWMCYEHVDPBR-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K13580623 (UPNMPZFREBGMGY-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K55127335 (RYEJSNBHBPXFLF-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN 251",
+          "hits": 9,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.45,
+            0.45
+          ],
+          "picks": [
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K21001652 (DKFJGYQTLBOWCX-MKGJDZFWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tianeptine (CHEMBL1289110)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K16782389 (HNAQDDNENYJUKU-QIRSKFFZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K92458042 (UOCWBNXQBNGWEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PSH-023 (ALDXEYSYIRNXBH-LJQANCHMSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K77629773 (DJGRJRLVSKCCNZ-FIAZIHOUSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K51320264 (OHHJNGLKVUGETM-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K71599932 (LCGKYSOTAAWDQI-SQQWPVGBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K46707636 (WVRHSCPXBJSNMQ-HGHGUNKESA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-A71339955 (SJECLOIEXPEKND-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24051260 (UKMDHFPFBAQTFG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "CD-437 (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "acyclovir (CHEMBL184)",
+              "hit": true
+            },
+            {
+              "id": "KU-C103884 (OKDOWSAOKIDKJI-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Without generated / Fresh",
+          "hits": 9,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.45,
+            0.45
+          ],
+          "picks": [
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K21001652 (DKFJGYQTLBOWCX-MKGJDZFWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K81778946 (PZGTZQIYRXDXGV-DFIYOIEZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tianeptine (CHEMBL1289110)",
+              "hit": false
+            },
+            {
+              "id": "emetine (CHEMBL50588)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K86312065 (SGONDPMGILSHIM-KHCICDEESA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K20332840 (QUFPSNAFNYGAMM-HFFYFMGZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "cycloheximide (CHEMBL123292)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24861700 (ACSVFUACEODJDN-NCLPYWGKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PCI-34051 (AJRGHIGYPXNABY-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K63368502 (RUOZLMFIBHXSJW-CJYOKPGZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K02920722 (ACSVFUACEODJDN-BRUQSJHLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24051260 (UKMDHFPFBAQTFG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "CD-437 (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K53327986 (MAHZWSVOOHLGKI-JTNFPWQOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "NSC-632839 (PKCYYPHSCUSQDK-UHWBUFEVSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Equal vote",
+          "hits": 8,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "helveticoside (QBILRDAMJUPXCX-RIBQKGKFSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K13559434 (KMOMJLPASCAXGN-QHCPKHFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K07951922 (HPUYAVSHZWULCP-UDJSKEQPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K31302860 (YBLKRDGTGIUFGT-ZASNTINBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "emetine (CHEMBL50588)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K20332840 (QUFPSNAFNYGAMM-HFFYFMGZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cycloheximide (CHEMBL123292)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K86312065 (SGONDPMGILSHIM-KHCICDEESA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K63368502 (RUOZLMFIBHXSJW-CJYOKPGZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K76418961 (NHCHRXXZNQAEEO-WDCWYOMISA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K69347381 (RUOZLMFIBHXSJW-UMQWNRPGSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K62719675 (UHIMEEWAODCTDO-FRTDHOJOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "ARG-A1-2 (MCYSTJLGTLBBTI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nalbuphine (NETZHAKZCGBWSS-OCKIPSRKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K05672354 (SIHQACFNVCTPOW-GURVGDRESA-N)",
+              "hit": false
+            },
+            {
+              "id": "CD-437 (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24051260 (UKMDHFPFBAQTFG-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "RNA signs",
+          "hits": 8,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "nalbuphine (CHEMBL895)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K29642604 (RYJJLUIBNDVHBM-MUUNZHRXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "methenamine (CHEMBL1201270)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K12654187 (BZEIZDCGDFUHRQ-NRFANRHFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "mifobate (VQHUQHAPWMNBLP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K00540336 (GNCMCFQFNIRUHR-XQFUHLNNSA-N)",
+              "hit": false
+            },
+            {
+              "id": "flutamide (CHEMBL806)",
+              "hit": true
+            },
+            {
+              "id": "TCDD-dioxin (HGUFODBRKLSHSI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K48724570 (ZOURSNKVQGBTHH-KZNAEPCWSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24925364 (XRYOQOUJMQVCBW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K15892609 (QFAVGRCFIOJHOR-KZNAEPCWSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K16625384 (NFIXFXCEHGPRBV-UETOGOEVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24861700 (ACSVFUACEODJDN-NCLPYWGKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K02598395 (OZYYCECXSZQYIA-MVYHEMRASA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K42841443 (IBWIAHQQJVGIDZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "acyclovir (CHEMBL184)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K60218670 (KOPCIFXZCOLPTQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K96704748 (PJEDMSHJQJWCMM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24051260 (UKMDHFPFBAQTFG-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Without generated / Forced ParticleGAN",
+          "hits": 8,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "celastrol (AQKDBFWJOPNOKZ-TWPXQOCQSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K69649444 (DIIJYNJFSHJSFY-JMQONQOQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "emetine (CHEMBL50588)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K31302860 (YBLKRDGTGIUFGT-ZASNTINBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "cycloheximide (CHEMBL123292)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K80171496 (USGDOGGJJOICMT-XJUOHMSHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K46707636 (WVRHSCPXBJSNMQ-HGHGUNKESA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K51320264 (OHHJNGLKVUGETM-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K71599932 (LCGKYSOTAAWDQI-SQQWPVGBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K76418961 (NHCHRXXZNQAEEO-WDCWYOMISA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "CD-437 (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24051260 (UKMDHFPFBAQTFG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "ARG-A1-2 (MCYSTJLGTLBBTI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nalbuphine (NETZHAKZCGBWSS-OCKIPSRKSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Without generated / Starting winner",
+          "hits": 8,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K21001652 (DKFJGYQTLBOWCX-MKGJDZFWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K81778946 (PZGTZQIYRXDXGV-DFIYOIEZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tianeptine (CHEMBL1289110)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K16782389 (HNAQDDNENYJUKU-QIRSKFFZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K92458042 (UOCWBNXQBNGWEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PSH-023 (ALDXEYSYIRNXBH-LJQANCHMSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K77629773 (DJGRJRLVSKCCNZ-FIAZIHOUSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24861700 (ACSVFUACEODJDN-NCLPYWGKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PCI-34051 (AJRGHIGYPXNABY-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K63368502 (RUOZLMFIBHXSJW-CJYOKPGZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K02920722 (ACSVFUACEODJDN-BRUQSJHLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24051260 (UKMDHFPFBAQTFG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "CD-437 (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K53327986 (MAHZWSVOOHLGKI-JTNFPWQOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "NSC-632839 (PKCYYPHSCUSQDK-UHWBUFEVSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Without profiles / Fresh",
+          "hits": 8,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K21001652 (DKFJGYQTLBOWCX-MKGJDZFWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K81778946 (PZGTZQIYRXDXGV-DFIYOIEZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K43420611 (RNIDAHWWXILMTD-IKGGRYGDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K16782389 (HNAQDDNENYJUKU-QIRSKFFZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K92458042 (UOCWBNXQBNGWEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PSH-023 (ALDXEYSYIRNXBH-LJQANCHMSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K77629773 (DJGRJRLVSKCCNZ-FIAZIHOUSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K51320264 (OHHJNGLKVUGETM-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K71599932 (LCGKYSOTAAWDQI-SQQWPVGBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-A71339955 (SJECLOIEXPEKND-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RDR-01440SC (IQLZFDMBGRRLGC-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K31453413 (NYYDIRAMLLWGJX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "KU-C104219 (PDBRKKNXTWJBKP-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "VU-0404997-2 (VVBFAZRDUJRAAU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K55127335 (RYEJSNBHBPXFLF-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K86217247 (QSIYOOLBRHGSSD-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Without profiles / Local",
+          "hits": 8,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K21001652 (DKFJGYQTLBOWCX-MKGJDZFWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tianeptine (CHEMBL1289110)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K16782389 (HNAQDDNENYJUKU-QIRSKFFZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K92458042 (UOCWBNXQBNGWEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PSH-023 (ALDXEYSYIRNXBH-LJQANCHMSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K77629773 (DJGRJRLVSKCCNZ-FIAZIHOUSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K51320264 (OHHJNGLKVUGETM-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K71599932 (LCGKYSOTAAWDQI-SQQWPVGBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-A71339955 (SJECLOIEXPEKND-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RDR-01440SC (IQLZFDMBGRRLGC-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K31453413 (NYYDIRAMLLWGJX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "KU-C104219 (PDBRKKNXTWJBKP-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "VU-0404997-2 (VVBFAZRDUJRAAU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K55127335 (RYEJSNBHBPXFLF-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K86217247 (QSIYOOLBRHGSSD-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Without profiles / ParticleGAN",
+          "hits": 8,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K21001652 (DKFJGYQTLBOWCX-MKGJDZFWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K43420611 (RNIDAHWWXILMTD-IKGGRYGDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K16782389 (HNAQDDNENYJUKU-QIRSKFFZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K92458042 (UOCWBNXQBNGWEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PSH-023 (ALDXEYSYIRNXBH-LJQANCHMSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K77629773 (DJGRJRLVSKCCNZ-FIAZIHOUSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K51320264 (OHHJNGLKVUGETM-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K71599932 (LCGKYSOTAAWDQI-SQQWPVGBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-A71339955 (SJECLOIEXPEKND-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RDR-01440SC (IQLZFDMBGRRLGC-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K31453413 (NYYDIRAMLLWGJX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "KU-C104219 (PDBRKKNXTWJBKP-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "VU-0404997-2 (VVBFAZRDUJRAAU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K55127335 (RYEJSNBHBPXFLF-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K86217247 (QSIYOOLBRHGSSD-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Without profiles / ParticleGAN 22",
+          "hits": 8,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K21001652 (DKFJGYQTLBOWCX-MKGJDZFWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K43420611 (RNIDAHWWXILMTD-IKGGRYGDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K16782389 (HNAQDDNENYJUKU-QIRSKFFZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K92458042 (UOCWBNXQBNGWEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PSH-023 (ALDXEYSYIRNXBH-LJQANCHMSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K77629773 (DJGRJRLVSKCCNZ-FIAZIHOUSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K51320264 (OHHJNGLKVUGETM-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K71599932 (LCGKYSOTAAWDQI-SQQWPVGBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-A71339955 (SJECLOIEXPEKND-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RDR-01440SC (IQLZFDMBGRRLGC-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K31453413 (NYYDIRAMLLWGJX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "KU-C104219 (PDBRKKNXTWJBKP-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "VU-0404997-2 (VVBFAZRDUJRAAU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K55127335 (RYEJSNBHBPXFLF-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K86217247 (QSIYOOLBRHGSSD-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Without profiles / ParticleGAN 251",
+          "hits": 8,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K21001652 (DKFJGYQTLBOWCX-MKGJDZFWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K43420611 (RNIDAHWWXILMTD-IKGGRYGDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K16782389 (HNAQDDNENYJUKU-QIRSKFFZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K92458042 (UOCWBNXQBNGWEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PSH-023 (ALDXEYSYIRNXBH-LJQANCHMSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K77629773 (DJGRJRLVSKCCNZ-FIAZIHOUSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K51320264 (OHHJNGLKVUGETM-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K71599932 (LCGKYSOTAAWDQI-SQQWPVGBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-A71339955 (SJECLOIEXPEKND-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RDR-01440SC (IQLZFDMBGRRLGC-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K31453413 (NYYDIRAMLLWGJX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "KU-C104219 (PDBRKKNXTWJBKP-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "VU-0404997-2 (VVBFAZRDUJRAAU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K55127335 (RYEJSNBHBPXFLF-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K86217247 (QSIYOOLBRHGSSD-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Without profiles / Starting winner",
+          "hits": 8,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K21001652 (DKFJGYQTLBOWCX-MKGJDZFWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K81778946 (PZGTZQIYRXDXGV-DFIYOIEZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K43420611 (RNIDAHWWXILMTD-IKGGRYGDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K16782389 (HNAQDDNENYJUKU-QIRSKFFZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K92458042 (UOCWBNXQBNGWEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PSH-023 (ALDXEYSYIRNXBH-LJQANCHMSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K77629773 (DJGRJRLVSKCCNZ-FIAZIHOUSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K51320264 (OHHJNGLKVUGETM-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K71599932 (LCGKYSOTAAWDQI-SQQWPVGBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-A71339955 (SJECLOIEXPEKND-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "RDR-01440SC (IQLZFDMBGRRLGC-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K31453413 (NYYDIRAMLLWGJX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "KU-C104219 (PDBRKKNXTWJBKP-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "VU-0404997-2 (VVBFAZRDUJRAAU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K55127335 (RYEJSNBHBPXFLF-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K86217247 (QSIYOOLBRHGSSD-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "RNA cubic",
+          "hits": 7,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.35,
+            0.35
+          ],
+          "picks": [
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "spiroxatrine (JVGBTTIJPBFLTE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "periplocymarin (XRWQBDJPMXRDOQ-IDULJFIXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K31415071 (AMMWEOQELITDAS-BXXSPATCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "MG-132 (TZYWCYJVHRLUCT-VABKMULXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "emetine (CHEMBL50588)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K60870698 (CAHUZYYLADXTHI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fenbufen (CHEMBL277522)",
+              "hit": false
+            },
+            {
+              "id": "cycloheximide (CHEMBL123292)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K80439608 (UCKSTMSAUWGXTL-MQBJWECPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "emetine (ASBJGPTTYPEMLP-REOHCLBHSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K87340398 (ZUSAVEKAEPAMKG-MFYQUPDPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "SA-1459008 (ZCDZHCWZNJFIKB-KJWYOANISA-N)",
+              "hit": false
+            },
+            {
+              "id": "SD-8-006 (QYHFPUZBYVVXLB-CDLOMYRSSA-N)",
+              "hit": false
+            },
+            {
+              "id": "NSC-632839 (PKCYYPHSCUSQDK-UHWBUFEVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "KU-C103671 (DSSXORGEYXPNQS-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "VU-0447127-2 (KPTCFZBEMVTSKM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "KU-C103656 (BFXLBNPIMRUZFI-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "MLN-9708 (YTXSYWAKVMZICI-PVCZSOGJSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Without generated / ParticleGAN",
+          "hits": 7,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.35,
+            0.35
+          ],
+          "picks": [
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K21001652 (DKFJGYQTLBOWCX-MKGJDZFWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K81778946 (PZGTZQIYRXDXGV-DFIYOIEZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tianeptine (CHEMBL1289110)",
+              "hit": false
+            },
+            {
+              "id": "emetine (CHEMBL50588)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K86312065 (SGONDPMGILSHIM-KHCICDEESA-N)",
+              "hit": false
+            },
+            {
+              "id": "cycloheximide (CHEMBL123292)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K92458042 (UOCWBNXQBNGWEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K46707636 (WVRHSCPXBJSNMQ-HGHGUNKESA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K51320264 (OHHJNGLKVUGETM-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K71599932 (LCGKYSOTAAWDQI-SQQWPVGBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K76418961 (NHCHRXXZNQAEEO-WDCWYOMISA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24051260 (UKMDHFPFBAQTFG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "CD-437 (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K53327986 (MAHZWSVOOHLGKI-JTNFPWQOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "NSC-632839 (PKCYYPHSCUSQDK-UHWBUFEVSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Without generated / ParticleGAN 22",
+          "hits": 7,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.35,
+            0.35
+          ],
+          "picks": [
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K21001652 (DKFJGYQTLBOWCX-MKGJDZFWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K81778946 (PZGTZQIYRXDXGV-DFIYOIEZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tianeptine (CHEMBL1289110)",
+              "hit": false
+            },
+            {
+              "id": "emetine (CHEMBL50588)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K31302860 (YBLKRDGTGIUFGT-ZASNTINBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cycloheximide (CHEMBL123292)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K20332840 (QUFPSNAFNYGAMM-HFFYFMGZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K46707636 (WVRHSCPXBJSNMQ-HGHGUNKESA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K51320264 (OHHJNGLKVUGETM-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K76418961 (NHCHRXXZNQAEEO-WDCWYOMISA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K54051742 (QCNBEPOSGGBTKG-ZFPLWWAGSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K71599932 (LCGKYSOTAAWDQI-SQQWPVGBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24051260 (UKMDHFPFBAQTFG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "CD-437 (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K53327986 (MAHZWSVOOHLGKI-JTNFPWQOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "NSC-632839 (PKCYYPHSCUSQDK-UHWBUFEVSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Fitted mixture",
+          "hits": 6,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.3,
+            0.3
+          ],
+          "picks": [
+            {
+              "id": "BRD-K81778946 (PZGTZQIYRXDXGV-DFIYOIEZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K97981711 (VMOCTUISBGPURH-POTDNYQPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "oxotremorine (RSDOPYMFZBJHRL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K28484895 (CBAAPWVHONFTKW-QARNLMGBSA-N)",
+              "hit": true
+            },
+            {
+              "id": "imatinib (CHEMBL941)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K53011428 (AMDJEUDVWWVCPN-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K92458042 (UOCWBNXQBNGWEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K41571462 (ZKMZGYJTUFHVCC-GJYPPUQNSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K37813153 (VHCZRFPKNWPULV-XJGOYTCSSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cycloheximide (CHEMBL123292)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K57836103 (GDBIZWCIODRNMX-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K05684908 (DSHPDBIZJLDJKA-AXHZCLLHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K28800414 (ACSVFUACEODJDN-CAHKVJEUSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-A71339955 (SJECLOIEXPEKND-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "ST-014147 (KMBPMDRMEHVHTJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K14396276 (SYMAGNSCDPNOSH-SEPYTNNBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-A83706824 (VNCQRULLEOVGAR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ARG-A1-22 (LPQZIJMSKXXKMU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "flurbiprofen (CHEMBL563)",
+              "hit": false
+            },
+            {
+              "id": "KU-C104219 (PDBRKKNXTWJBKP-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "RNA 10",
+          "hits": 6,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.3,
+            0.3
+          ],
+          "picks": [
+            {
+              "id": "BRD-K12654187 (BZEIZDCGDFUHRQ-NRFANRHFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K13559434 (KMOMJLPASCAXGN-QHCPKHFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K08008963 (SIOVSAKWBBHVEW-MRXNPFEDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K31302860 (YBLKRDGTGIUFGT-ZASNTINBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K98645985 (DZGZFXRKNSZUSK-MKGJDZFWSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K60571253 (LYFUGTMFJXJBCO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "emetine (CHEMBL50588)",
+              "hit": true
+            },
+            {
+              "id": "BRD-A09719808 (OKEYLXGAJZVHLC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K76418961 (NHCHRXXZNQAEEO-WDCWYOMISA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K87340398 (ZUSAVEKAEPAMKG-MFYQUPDPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K54051742 (QCNBEPOSGGBTKG-ZFPLWWAGSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K80439608 (UCKSTMSAUWGXTL-MQBJWECPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "carbidopa (TZFNLOMSOLWIDK-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "acyclovir (CHEMBL184)",
+              "hit": true
+            },
+            {
+              "id": "apixaban (CHEMBL231779)",
+              "hit": false
+            },
+            {
+              "id": "nalbuphine (NETZHAKZCGBWSS-OCKIPSRKSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "RNA event",
+          "hits": 6,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.3,
+            0.3
+          ],
+          "picks": [
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "N-methylquipazine (HOMWNUXPSJQSSU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K07951922 (HPUYAVSHZWULCP-UDJSKEQPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K28513938 (YDHXSWOLXDIZHC-MYCSGDSKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K37413063 (WPDDCDPPSHTJDH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K79857601 (VOQMETKMNGYFQC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K43556160 (ONXKQUJAHGZTDG-KERYWQKISA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K23412959 (LKLZFZUCOQKQKM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "vicriviroc (CHEMBL82301)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K16625384 (NFIXFXCEHGPRBV-UETOGOEVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K07452532 (DSHPDBIZJLDJKA-JXQFQVJHSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K14340219 (GQBJBCNAEKUCKM-SWYRRKHMSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24861700 (ACSVFUACEODJDN-NCLPYWGKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K83548510 (ZQLCRBSTGDSWQO-CMSZEEODSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "PATI-1-2-3 (QXCLYNLZMVJDAD-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-A32214171 (HLJDMPCGMWBFHQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "VU-0447127-2 (KPTCFZBEMVTSKM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tofacitinib (CHEMBL221959)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Without generated / ParticleGAN 251",
+          "hits": 6,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.3,
+            0.3
+          ],
+          "picks": [
+            {
+              "id": "L-161982 (MMDNKTXNUZFVKD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K21001652 (DKFJGYQTLBOWCX-MKGJDZFWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K81778946 (PZGTZQIYRXDXGV-DFIYOIEZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tianeptine (CHEMBL1289110)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K16782389 (HNAQDDNENYJUKU-QIRSKFFZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K40185230 (KULYSGMCKHFPFK-QMTMVMCOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K92458042 (UOCWBNXQBNGWEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "PSH-023 (ALDXEYSYIRNXBH-LJQANCHMSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K77629773 (DJGRJRLVSKCCNZ-FIAZIHOUSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K51320264 (OHHJNGLKVUGETM-VMPITWQZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K46707636 (WVRHSCPXBJSNMQ-HGHGUNKESA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K71599932 (LCGKYSOTAAWDQI-SQQWPVGBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K76418961 (NHCHRXXZNQAEEO-WDCWYOMISA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24051260 (UKMDHFPFBAQTFG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "CD-437 (LDGIHZJOIQSHPB-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K53327986 (MAHZWSVOOHLGKI-JTNFPWQOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "NSC-632839 (PKCYYPHSCUSQDK-UHWBUFEVSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "RNA 1",
+          "hits": 5,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.25,
+            0.25
+          ],
+          "picks": [
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "alpha-estradiol (VOXZDWNPVJITMN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K68873215 (XWBJKKIHTRCECR-IRLDBZIGSA-N)",
+              "hit": false
+            },
+            {
+              "id": "N-methylquipazine (HOMWNUXPSJQSSU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K07951922 (HPUYAVSHZWULCP-UDJSKEQPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K98645985 (DZGZFXRKNSZUSK-MKGJDZFWSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K60571253 (LYFUGTMFJXJBCO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-A84098870 (GUHZRKQRQAMTPC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K70052774 (BGBFZLZJWJZOCZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24632213 (GZMLOYHLICCMMS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K16625384 (NFIXFXCEHGPRBV-UETOGOEVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K76418961 (NHCHRXXZNQAEEO-WDCWYOMISA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K54051742 (QCNBEPOSGGBTKG-ZFPLWWAGSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K87340398 (ZUSAVEKAEPAMKG-MFYQUPDPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K31449336 (NZSCNZRATUWXGR-RMCGNSPKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-A32214171 (HLJDMPCGMWBFHQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K10609180 (AXGDQZYYEHOPOR-WWMYMODYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K44575778 (PPOYYNSGAQCUFH-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "RNA ranks",
+          "hits": 5,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.25,
+            0.25
+          ],
+          "picks": [
+            {
+              "id": "alpha-estradiol (VOXZDWNPVJITMN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "SA-1472702 (YIAMBQQGWRAZTQ-SNMYBPINSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K68873215 (XWBJKKIHTRCECR-IRLDBZIGSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "periplocymarin (XRWQBDJPMXRDOQ-IDULJFIXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K98645985 (DZGZFXRKNSZUSK-MKGJDZFWSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-A84098870 (GUHZRKQRQAMTPC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K70052774 (BGBFZLZJWJZOCZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K60571253 (LYFUGTMFJXJBCO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K86312065 (SGONDPMGILSHIM-KHCICDEESA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K16625384 (NFIXFXCEHGPRBV-UETOGOEVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K37060179 (ZUHKGHKDCFDVCR-ZTQIFVIOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K87340398 (ZUSAVEKAEPAMKG-MFYQUPDPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K76418961 (NHCHRXXZNQAEEO-WDCWYOMISA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K31449336 (NZSCNZRATUWXGR-RMCGNSPKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "apixaban (CHEMBL231779)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K10609180 (AXGDQZYYEHOPOR-WWMYMODYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "nalbuphine (NETZHAKZCGBWSS-OCKIPSRKSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "RNA 0.1",
+          "hits": 4,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "BRD-K68873215 (XWBJKKIHTRCECR-IRLDBZIGSA-N)",
+              "hit": false
+            },
+            {
+              "id": "alpha-estradiol (VOXZDWNPVJITMN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K88069074 (CBAAPWVHONFTKW-VGBBWOKTSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cimaterol (BUXRLJCGHZZYNE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ALX-5407 (FDORQEIHOKEJNX-HSZRJFAPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K98645985 (DZGZFXRKNSZUSK-MKGJDZFWSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24632213 (GZMLOYHLICCMMS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K95789946 (VLZYXSQGILGQAI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K94740841 (FCVPSBUWBQZYJZ-SANMLTNESA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K72787121 (GGMMNBODULCFQO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K16625384 (NFIXFXCEHGPRBV-UETOGOEVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K76418961 (NHCHRXXZNQAEEO-WDCWYOMISA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K39092862 (FQHHBQGTLDJKSJ-PCCBWWKXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K54051742 (QCNBEPOSGGBTKG-ZFPLWWAGSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K83548510 (ZQLCRBSTGDSWQO-CMSZEEODSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K31449336 (NZSCNZRATUWXGR-RMCGNSPKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24686773 (XZHPZPGALCXJHG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K10609180 (AXGDQZYYEHOPOR-WWMYMODYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "gabexate (CHEMBL87563)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K41931739 (JQKHDUWQEWCERO-BUUPBASBSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "RNA quadratic",
+          "hits": 4,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.2,
+            0.2
+          ],
+          "picks": [
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "periplocymarin (XRWQBDJPMXRDOQ-IDULJFIXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K78105568 (YLGFRUMMMRQJOB-AREMUKBSSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K87640646 (FXGRRILVHJOMQO-XMMPIXPASA-N)",
+              "hit": false
+            },
+            {
+              "id": "emetine (CHEMBL50588)",
+              "hit": true
+            },
+            {
+              "id": "MG-132 (TZYWCYJVHRLUCT-VABKMULXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K60870698 (CAHUZYYLADXTHI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cycloheximide (CHEMBL123292)",
+              "hit": true
+            },
+            {
+              "id": "cuneatin (MSPWKPQQHHCXLR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "SD-8-006 (QYHFPUZBYVVXLB-CDLOMYRSSA-N)",
+              "hit": false
+            },
+            {
+              "id": "emetine (ASBJGPTTYPEMLP-REOHCLBHSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K46707636 (WVRHSCPXBJSNMQ-HGHGUNKESA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K87340398 (ZUSAVEKAEPAMKG-MFYQUPDPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "NSC-632839 (PKCYYPHSCUSQDK-UHWBUFEVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ouabain (LPMXVESGRSUGHW-VGFRVVOQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "azacitidine (NMUSYJAQQFHJEW-ARQDHWQXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "VU-0447127-2 (KPTCFZBEMVTSKM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "NPK76-II-72-1 (KZLQLABUFJNPSZ-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "RNA neighbors",
+          "hits": 3,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.15,
+            0.15
+          ],
+          "picks": [
+            {
+              "id": "QL-X-138 (JMVDIGHUQAXWIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "QL-XII-47 (RTRNJQOBEOISFQ-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "helveticoside (QBILRDAMJUPXCX-RIBQKGKFSA-N)",
+              "hit": true
+            },
+            {
+              "id": "famciclovir (CHEMBL880)",
+              "hit": false
+            },
+            {
+              "id": "periplocymarin (XRWQBDJPMXRDOQ-IDULJFIXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-A41630653 (MKXZASYAUGDDCJ-VJFUWPCTSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K35790918 (QAGFDTOVQKCZRK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K31302860 (YBLKRDGTGIUFGT-ZASNTINBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cromolyn (CHEMBL428880)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K72676786 (LMHBXUYUYMUSTH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K16625384 (NFIXFXCEHGPRBV-UETOGOEVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K17773477 (RUOZLMFIBHXSJW-GTNJKRJXSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K76418961 (NHCHRXXZNQAEEO-WDCWYOMISA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K54051742 (QCNBEPOSGGBTKG-ZFPLWWAGSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ouabain (LPMXVESGRSUGHW-VGFRVVOQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "azacitidine (NMUSYJAQQFHJEW-ARQDHWQXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K59556282 (RAPZLGMIGZUQOI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K78596368 (MCLYKCAHKFGNAQ-FXRKCPOXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "teneligliptin (CHEMBL2147777)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemical ridge",
+          "hits": 2,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.1,
+            0.1
+          ],
+          "picks": [
+            {
+              "id": "tenovins (WOWJIWFCOPZFGV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "roflumilast (CHEMBL193240)",
+              "hit": false
+            },
+            {
+              "id": "hexylresorcinol (CHEMBL443605)",
+              "hit": false
+            },
+            {
+              "id": "momelotinib (CHEMBL1078178)",
+              "hit": false
+            },
+            {
+              "id": "phenacetin (CHEMBL16073)",
+              "hit": false
+            },
+            {
+              "id": "BRD-A54194844 (DQTIFNBWFWGMEC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nsi-189 (CHEMBL4302505)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K45466167 (JHNJYMNWNCZPKL-IVOMFYJKSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-A43126523 (MWBPUFDYIDUJIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K65395273 (SKMIIEGWSYGYOW-HMXCVIKNSA-N)",
+              "hit": false
+            },
+            {
+              "id": "AM-404 (IJBZOOZRAXHERC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "flecainide (CHEMBL652)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K50748030 (VBHFXKMGVUKTSE-JHMXWDHMSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K06024458 (JKUDIEXTAYKJNX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fanapanel (CHEMBL19892)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K46769156 (VLYSFBPSHIXFSY-IQLGONJTSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K59488055 (YQEYOYLPOAGOMK-NUHOQHIVSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K76381171 (SPNWIHHPPMUGLU-HIRWGAFWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K24014699 (DVQUFFYKIBJZKN-WHGPLQJCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K65160467 (FCJPELNAJUOLHS-ULPIOCOXSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "RNA size",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "AICA-ribonucleotide (NOTGFIUVDGNKRI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cimaterol (BUXRLJCGHZZYNE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "CA-074-Me (XGWSRLSPWIEMLQ-RQLZCWDZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K50495309 (DMWVGXGXHPOEPT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K28934562 (IWQQPQHTVOLVIH-AREMUKBSSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diazoxide (CHEMBL181)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K72787121 (GGMMNBODULCFQO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "linsidomine (CHEMBL1189150)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K36287933 (LZDAJNLKAUTBLD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K60202068 (JAXDTZJYSYKJAZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K57786095 (PEHWLDDZWQGNOT-SEXOINJZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "MW-STK33-1C (VFLCEEKFNGVMNQ-YBEGLDIGSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K80439608 (UCKSTMSAUWGXTL-MQBJWECPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K39092862 (FQHHBQGTLDJKSJ-PCCBWWKXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K09424864 (FTPUTVYFFNSJIR-IEOSBIPESA-N)",
+              "hit": false
+            },
+            {
+              "id": "flubendazole (CHEMBL1454946)",
+              "hit": false
+            },
+            {
+              "id": "zalcitabine (CHEMBL853)",
+              "hit": false
+            },
+            {
+              "id": "SA-419083 (KKGFASYBCNAVFA-KHCICDEESA-N)",
+              "hit": false
+            },
+            {
+              "id": "BRD-K10609180 (AXGDQZYYEHOPOR-WWMYMODYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "BRD-K24199200 (JTIOTWTUDVMQPE-ZCNNSNEGSA-N)",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-20-retest/round.json": "42984a2ff73b64879f0455fa91941d2f1142b88fbff249b905d6d6ad1b3a06d6",
+        "research/rounds/2026-12-20-retest/picks.json": "0fe1c5c47d3a0e7b619749de3c128dc2c11136d584ccee638bf5c79d3d019d79",
+        "research/treatment/current_v17/RETEST_PLAN.md": "6513e0e33882d43b2541dcf63502277f58f32054de86f614159d7b0eeade1d9c",
+        "research/rounds/2026-12-20-retest/outcomes.csv": "d5c8e391f6058d3f024396cfa1fe92cdefea2a9ddedbc3490230b59dc8ed8df5"
       }
     }
   ]
