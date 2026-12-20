@@ -110330,6 +110330,4070 @@
       }
     },
     {
+      "id": "2026-12-20-paired",
+      "status": "Scored",
+      "design": "Predict two lab measurements. Hold out chemical families and select five per group.",
+      "endpoint": "Low cell activity in the earlier screen. No patient outcomes.",
+      "source": "research/treatment/current_v17/PAIRED_PLAN.md",
+      "title": "Low cell activity · paired ParticleGAN",
+      "results": [
+        {
+          "method": "Input Chemistry neighbors",
+          "hits": 3,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.15,
+            0.15
+          ],
+          "picks": [
+            {
+              "id": "entacapone (JRURYQJSLYLRLN-BJMVGYQFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chlorpropamide (RKWGIWYCVPQPMF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "clonidine (GJSURZIOUXUGAL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "mexiletine (VLPIATFUUWWMKC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tizanidine (XFYDIVBRZNQMJC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "acamprosate (AFCGFAGUEYAMAO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "latanoprost (GGXICVAJURFBLW-CEYXHVGTSA-N)",
+              "hit": false
+            },
+            {
+              "id": "mirabegron (PBAPPPCECJKMCM-IBGZPJMESA-N)",
+              "hit": false
+            },
+            {
+              "id": "fluoxetine (RTHCYVBBDHJXIQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "lofexidine (KSMAGQUYOIHWFS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sparfloxacin (DZZWHBIBMUVIIW-DTORHVGOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "gatifloxacin (XUBOMFCQGDBHNK-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "moxonidine (WPNJAUFVNXKLIM-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "rimantadine (UBCHPRBFMUDMNC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "streptomycin (UCSJYZPVAKXKNQ-HZYVHMACSA-N)",
+              "hit": false
+            },
+            {
+              "id": "simvastatin (RYMZZMVNJRMUDD-HGQWONQESA-N)",
+              "hit": true
+            },
+            {
+              "id": "ranitidine (VMXUWOKSQNHOCA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "lovastatin (PCZOHLXUXFIOCF-BXMDZJJMSA-N)",
+              "hit": false
+            },
+            {
+              "id": "paroxetine (AHOUBRCZNHFOSL-YOEHRIQHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pantoprazole (IQPSEEYGBUAQFF-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Full lab average",
+          "hits": 2,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.1,
+            0.1
+          ],
+          "picks": [
+            {
+              "id": "mefloquine (XEEQGYMUWCZPDN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "vorinostat (WAEXFXRVDQXREF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "erlotinib (AAKJLRGGTJKAMG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "triclosan (XEFQLINVKFYRCS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dopamine (VYFYYTLLBUKUHU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "niclosamide (RJMUSRYZPJIFPJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "irbesartan (YOSHYTLCDANDAN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "telmisartan (RMMXLENWKUUMAY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "disulfiram (AUZONCFQVSMFAP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "isoconazole (MPIPASJGOJYODL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chloroxine (WDFKMLRRRCGAKS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "hydroxychloroquine (XXSMGPRMXLTPCZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trimipramine (ZSCDBOWYZJWBIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trifluoperazine (ZEWQUBUPAILYHI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dipyridamole (IZEKFCXSFNUWAM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "mebendazole (OPXLLQIJSORQAM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "hexachlorophene (ACGUYXCXAPNIKK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "albendazole (HXHWSAZORRCQMX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "verapamil (SGTNSNPWRIOYBX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "oxaprozin (OFPXSFXSNFPTHF-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Input Image change",
+          "hits": 2,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.1,
+            0.1
+          ],
+          "picks": [
+            {
+              "id": "vorinostat (WAEXFXRVDQXREF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "halofantrine (FOHHNHSLJDZUGQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "mefloquine (XEEQGYMUWCZPDN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "isoetharine (HUYWAWARQUIQLE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "terbutaline (XWTYSIMOBUGWOL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "niclosamide (RJMUSRYZPJIFPJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "monobenzone (VYQNWZOUAUKGHI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pimozide (YVUQSNJEYSNKRX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sertaconazole (JLGKQTAYUIMGRK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "betazole (JXDFEQONERDKSS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "adapalene (LZCDAPDGXCYOEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "perphenazine (RGCVKNLCSQQDEP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dipyridamole (IZEKFCXSFNUWAM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "hydroxychloroquine (XXSMGPRMXLTPCZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "piperacetazine (BTFMCMVEUCGQDX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "mebendazole (OPXLLQIJSORQAM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "mizolastine (PVLJETXTTWAYEW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "itraconazole (VHVPQPYKVGDNFY-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "verapamil (SGTNSNPWRIOYBX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "deferoxamine (UBQYURCVBFRUQT-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Lab average",
+          "hits": 2,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.1,
+            0.1
+          ],
+          "picks": [
+            {
+              "id": "mefloquine (XEEQGYMUWCZPDN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "vorinostat (WAEXFXRVDQXREF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "triclosan (XEFQLINVKFYRCS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dopamine (VYFYYTLLBUKUHU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "erlotinib (AAKJLRGGTJKAMG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "niclosamide (RJMUSRYZPJIFPJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "irbesartan (YOSHYTLCDANDAN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "telmisartan (RMMXLENWKUUMAY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "disulfiram (AUZONCFQVSMFAP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fluoxetine (RTHCYVBBDHJXIQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chloroxine (WDFKMLRRRCGAKS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trifluoperazine (ZEWQUBUPAILYHI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "adapalene (LZCDAPDGXCYOEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dipyridamole (IZEKFCXSFNUWAM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "acipimox (DJQOOSBJCLSSEY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "mebendazole (OPXLLQIJSORQAM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "hexachlorophene (ACGUYXCXAPNIKK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "albendazole (HXHWSAZORRCQMX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "verapamil (SGTNSNPWRIOYBX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "oxaprozin (OFPXSFXSNFPTHF-UHFFFAOYSA-N)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Full single ridge",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "vigabatrin (PJDFLNIOAUIZSL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "erlotinib (AAKJLRGGTJKAMG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "lodoxamide (RVGLGHVJXCETIO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ketanserin (FPCCSQOGAWCVBH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chlorhexidine (GHXZTYHSJHQHIJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ondansetron (FELGMEQIXOGIFQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "norethindrone (VIKNJXKGJWUCNN-XGXHKTLJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "betazole (JXDFEQONERDKSS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diflorasone diacetate (BOBLHFUVNSFZPJ-JOYXJVLSSA-N)",
+              "hit": false
+            },
+            {
+              "id": "norethynodrel (ICTXHFFSOAJUMG-SLHNCBLASA-N)",
+              "hit": false
+            },
+            {
+              "id": "adapalene (LZCDAPDGXCYOEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "piperacetazine (BTFMCMVEUCGQDX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dibucaine (PUFQVTATUTYEAL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trimipramine (ZSCDBOWYZJWBIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nalidixic acid (MHWLWQUZZRMNGJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "hydroflumethiazide (DMDGGSIALPNSEE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "folic acid (OVBPIULPVIDEAO-LBPRGKRZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sildenafil (BNRNXUUZRGQAQC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "vardenafil (SECKRCOLJRRGGV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dimenhydrinate (NFLLKCVHYJRNRH-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Input CellGemma generated ridge",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "ranolazine (XKLMZUWKNUAPSZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "liothyronine (AUYYCJSJGJYCDS-LBPRGKRZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "aminohippuric acid (HSMNQINEKMPTIC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chlorhexidine (GHXZTYHSJHQHIJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "propofol (OLBCVFGFOZPWHH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "isotretinoin (SHGAZHPCJJPHSC-XFYACQKRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "megestrol acetate (RQZAXGRLVPAYTJ-GQFGMJRRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "triamcinolone (GFNANZIMVAIWHM-OBYCQNJPSA-N)",
+              "hit": true
+            },
+            {
+              "id": "tinidazole (HJLSLZFTEKNLFI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nomegestrol acetate (IIVBFTNIGYRNQY-YQLZSBIMSA-N)",
+              "hit": false
+            },
+            {
+              "id": "memantine (BUGYDGFZZOZRHP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nifedipine (HYIMSNHJOBLJNT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sparfloxacin (DZZWHBIBMUVIIW-DTORHVGOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nisoldipine (VKQFCGNPDRICFG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pentetic acid (QPCDCPDFJACHGM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "palonosetron (CPZBLNMUGSZIPR-NVXWUHKLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "griseofulvin (DDUHZTYCFQRHIY-RBHXEPJQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nizatidine (SGXXNSQHWDMGGP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "lansoprazole (MJIHNNLFOKEZEW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tramadol (TVYLLZQTGLZFBW-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Input CellGemma measured ridge",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "aminohippuric acid (HSMNQINEKMPTIC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "acitretin (IHUNBGSDBOWDMA-AQFIFDHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ranolazine (XKLMZUWKNUAPSZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "liothyronine (AUYYCJSJGJYCDS-LBPRGKRZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "propofol (OLBCVFGFOZPWHH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "prednisolone (OIGNJSKKLXVSLS-VWUMJDOOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "triamcinolone (GFNANZIMVAIWHM-OBYCQNJPSA-N)",
+              "hit": true
+            },
+            {
+              "id": "tibolone (WZDGZWOAQTVYBX-XOINTXKNSA-N)",
+              "hit": false
+            },
+            {
+              "id": "megestrol acetate (RQZAXGRLVPAYTJ-GQFGMJRRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trifluridine (VSQQQLOSPVPRAZ-RRKCRQDMSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sparfloxacin (DZZWHBIBMUVIIW-DTORHVGOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "isradipine (HMJIYCCIJYRONP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pentetic acid (QPCDCPDFJACHGM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "hexetidine (DTOUUUZOYKYHEP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "bupivacaine (LEBVLXFERQHONN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "palonosetron (CPZBLNMUGSZIPR-NVXWUHKLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cefuroxime axetil (KEJCWVGMRLCZQQ-YJBYXUATSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tramadol (TVYLLZQTGLZFBW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ioxaglic acid (TYYBFXNZMFNZJT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "caffeine (RYYVLZVUVIJVGH-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Input CellGemma projected ridge",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "ranolazine (XKLMZUWKNUAPSZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "propofol (OLBCVFGFOZPWHH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "liothyronine (AUYYCJSJGJYCDS-LBPRGKRZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chlorhexidine (GHXZTYHSJHQHIJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "aminohippuric acid (HSMNQINEKMPTIC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "megestrol acetate (RQZAXGRLVPAYTJ-GQFGMJRRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nomegestrol acetate (IIVBFTNIGYRNQY-YQLZSBIMSA-N)",
+              "hit": false
+            },
+            {
+              "id": "isotretinoin (SHGAZHPCJJPHSC-XFYACQKRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "triamcinolone (GFNANZIMVAIWHM-OBYCQNJPSA-N)",
+              "hit": true
+            },
+            {
+              "id": "tinidazole (HJLSLZFTEKNLFI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "memantine (BUGYDGFZZOZRHP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sparfloxacin (DZZWHBIBMUVIIW-DTORHVGOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nifedipine (HYIMSNHJOBLJNT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "azatadine (SEBMTIQKRHYNIT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nisoldipine (VKQFCGNPDRICFG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "palonosetron (CPZBLNMUGSZIPR-NVXWUHKLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "griseofulvin (DDUHZTYCFQRHIY-RBHXEPJQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pentoxifylline (BYPFEZZEUUWMEJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dantrolene (OZOMQRBLCMDCEG-VIZOYTHASA-N)",
+              "hit": false
+            },
+            {
+              "id": "pentobarbital (WEXRUCMBJFQVBZ-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Input CellGemma reference length",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "tocainide (BUJAGSGYPOAWEI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trimethoprim (IEDVJHCEMCRBQM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "salmeterol (GIIZNNXWQWCKIB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "delavirdine (WHBIGIKBNXZKFE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "flavoxate (SPIUTQOUKAMGCX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "procyclidine (WYDUSKDSKCASEF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "acenocoumarol (VABCILAOYCMVPS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "imiquimod (DOUYETYNHWVLEO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "emedastine (KBUZBQVCBVDWKX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "niclosamide (RJMUSRYZPJIFPJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "naftopidil (HRRBJVNMSRJFHQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ethopropazine (CDOZDBSBBXSXLB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sulfasalazine (NCEXYHBECQHGNR-QZQOTICOSA-N)",
+              "hit": true
+            },
+            {
+              "id": "doxazosin (RUZYUOTYCVRMRZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "celecoxib (RZEKVGVHFLEQIL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fluconazole (RFHAOTPXVQNOHP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ranitidine (VMXUWOKSQNHOCA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tramadol (TVYLLZQTGLZFBW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "disopyramide (UVTNFZQICZKOEM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nizatidine (SGXXNSQHWDMGGP-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Input Chemistry ridge",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "ioversol (AMDBBAQNWSUWGN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "aminohippuric acid (HSMNQINEKMPTIC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "meglumine (MBBZMMPHUWSWHV-BDVNFPICSA-N)",
+              "hit": false
+            },
+            {
+              "id": "iodixanol (NBQNWMBBSKPBAY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "iohexol (NTHXOOBQLCIOLC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ethambutol (AEUTYOVWOVBAKS-UWVGGRQHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "bosentan (GJPICJJJRGTNOD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "acamprosate (AFCGFAGUEYAMAO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fluoxetine (RTHCYVBBDHJXIQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "balsalazide (IPOKCKJONYRRHP-FMQUCBEESA-N)",
+              "hit": false
+            },
+            {
+              "id": "hydroxychloroquine (XXSMGPRMXLTPCZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "mecamylamine (IMYZQPCYWPFTAG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "desipramine (HCYAFALTSJYZDH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fluvastatin (FJLGEFLZQAZZCD-VAWYXSNFSA-N)",
+              "hit": true
+            },
+            {
+              "id": "carprofen (PUXBGTOOZJQSKH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pentobarbital (WEXRUCMBJFQVBZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "betahistine (UUQMNUMQCIQDMZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pantoprazole (IQPSEEYGBUAQFF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "rabeprazole (YREYEVIYCVEVJK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "carisoprodol (OFZCIYFFPZCNJE-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Input Count at 10",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "mitoxantrone (KKZJGLLVHKMTCM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "triclosan (XEFQLINVKFYRCS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "erlotinib (AAKJLRGGTJKAMG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "idebenone (JGPMMRGNQUBGND-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "mefloquine (XEEQGYMUWCZPDN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ziprasidone (MVWVFYHBGMAFLY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "niclosamide (RJMUSRYZPJIFPJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "stavudine (XNKLLVCARDGLGL-JGVFFNPUSA-N)",
+              "hit": false
+            },
+            {
+              "id": "disulfiram (AUZONCFQVSMFAP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "miconazole (BYBLEWFAAKGYCD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "adapalene (LZCDAPDGXCYOEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cladribine (PTOAARAWEBMLNO-KVQBGUIXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "gemcitabine (SDUQYLNIPVEERB-QPPQHZFASA-N)",
+              "hit": false
+            },
+            {
+              "id": "chloroxine (WDFKMLRRRCGAKS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "riluzole (FTALBRSUTCGOEG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "albendazole (HXHWSAZORRCQMX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "mebendazole (OPXLLQIJSORQAM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "colchicine (IAKHMKGGTNLKSZ-INIZCTEOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "hexachlorophene (ACGUYXCXAPNIKK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "vardenafil (SECKRCOLJRRGGV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Input Count at 3.33",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "mitoxantrone (KKZJGLLVHKMTCM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "erlotinib (AAKJLRGGTJKAMG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "mefloquine (XEEQGYMUWCZPDN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "idebenone (JGPMMRGNQUBGND-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "flutamide (MKXKFYHWDHIYRV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "disulfiram (AUZONCFQVSMFAP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "stavudine (XNKLLVCARDGLGL-JGVFFNPUSA-N)",
+              "hit": false
+            },
+            {
+              "id": "niclosamide (RJMUSRYZPJIFPJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "warfarin (PJVWKTKQMONHTI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nefazodone (VRBKIVRKKCLPHA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "gemcitabine (SDUQYLNIPVEERB-QPPQHZFASA-N)",
+              "hit": false
+            },
+            {
+              "id": "cladribine (PTOAARAWEBMLNO-KVQBGUIXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chloroxine (WDFKMLRRRCGAKS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pyrimethamine (WKSAUQYGYAYLPV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "adapalene (LZCDAPDGXCYOEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "colchicine (IAKHMKGGTNLKSZ-INIZCTEOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "albendazole (HXHWSAZORRCQMX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "mebendazole (OPXLLQIJSORQAM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "hexachlorophene (ACGUYXCXAPNIKK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "hydroflumethiazide (DMDGGSIALPNSEE-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Input Image agreement",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "isoetharine (HUYWAWARQUIQLE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dopamine (VYFYYTLLBUKUHU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "halofantrine (FOHHNHSLJDZUGQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "risperidone (RAPZEAPATHNIPO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "terbutaline (XWTYSIMOBUGWOL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "imiquimod (DOUYETYNHWVLEO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "betazole (JXDFEQONERDKSS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "niclosamide (RJMUSRYZPJIFPJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "secnidazole (KPQZUUQMTUIKBP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "benzydamine (CNBGNNVCVSKAQZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nalidixic acid (MHWLWQUZZRMNGJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trifluoperazine (ZEWQUBUPAILYHI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fluphenazine (PLDUPXSUYLZYBN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "piperacetazine (BTFMCMVEUCGQDX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "mecamylamine (IMYZQPCYWPFTAG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "mebendazole (OPXLLQIJSORQAM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "vardenafil (SECKRCOLJRRGGV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "itraconazole (VHVPQPYKVGDNFY-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "methenamine (VKYKSIONXSXAKP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "mizolastine (PVLJETXTTWAYEW-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Mean",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "erlotinib (AAKJLRGGTJKAMG-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "butenafine (ABJKWBDEJIDSJZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ioversol (AMDBBAQNWSUWGN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "esmolol (AQNDDEOPVVGCPG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "liothyronine (AUYYCJSJGJYCDS-LBPRGKRZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "valsartan (ACWBQPMHZXGDFX-QFIPXVFZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "donepezil (ADEBPBSSDYVVLD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ethambutol (AEUTYOVWOVBAKS-UWVGGRQHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "acamprosate (AFCGFAGUEYAMAO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sulconazole (AFNXATANNDIXLG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "guanethidine (ACGDKVXYNVEAGU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "quinethazone (AGMMTXLNIQSRCG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "lymecycline (AHEVKYYGXVEWNO-UEPZRUIBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "amphotericin b (APKFDSVGJQXUKY-INPOYWNPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "aprepitant (ATALOFNDEOCMKK-OITMNORJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "hexachlorophene (ACGUYXCXAPNIKK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ethionamide (AEOCXXJPGCBFJA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "clarithromycin (AGOYDEPGAOXOCK-KCBOHYOISA-N)",
+              "hit": false
+            },
+            {
+              "id": "paroxetine (AHOUBRCZNHFOSL-YOEHRIQHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nifurtimox (ARFHIAQFJWUCFH-IZZDOVSWSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "No CellGemma 22",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "gemfibrozil (HEMJJKBWTPKOJG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "benzthiazide (NDTSRXAMMQDVSW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "flavoxate (SPIUTQOUKAMGCX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "methimazole (PMRYVIKBURPHAH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cilostazol (RRGUKTPIGVIEKM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ondansetron (FELGMEQIXOGIFQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "indomethacin (CGIGDMFJXJATDK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diclofenac (DCOPUUMXTXDBNB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trazodone (PHLBKPHSAVXXEF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "venlafaxine (PNVNVHUZROJLTJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "flucytosine (XRECTZIEBJDKEO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pemirolast (HIANJWSAHKJQTH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cinoxacin (VDUWPHTZYNWKRN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "piperacetazine (BTFMCMVEUCGQDX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "desipramine (HCYAFALTSJYZDH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "praziquantel (FSVJFNAIGNNGKK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ciprofibrate (KPSRODZRAIWAKH-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "hexachlorophene (ACGUYXCXAPNIKK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diazoxide (GDLBFKVLRPITMI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "indapamide (NDDAHWYSQHTHNT-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "No generated state",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "gemfibrozil (HEMJJKBWTPKOJG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pargyline (DPWPWRLQFGFJFI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chlorpropamide (RKWGIWYCVPQPMF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "procainamide (REQCZEXYDRLIBE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "vigabatrin (PJDFLNIOAUIZSL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ondansetron (FELGMEQIXOGIFQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trazodone (PHLBKPHSAVXXEF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "indomethacin (CGIGDMFJXJATDK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diphenidol (OGAKLTJNUQRZJU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "bosentan (GJPICJJJRGTNOD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pemirolast (HIANJWSAHKJQTH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "adapalene (LZCDAPDGXCYOEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trimipramine (ZSCDBOWYZJWBIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "flucytosine (XRECTZIEBJDKEO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "piperacetazine (BTFMCMVEUCGQDX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "simvastatin (RYMZZMVNJRMUDD-HGQWONQESA-N)",
+              "hit": true
+            },
+            {
+              "id": "pioglitazone (HYAFETHFCAUJAY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tolterodine (OOGJQPCLVADCPB-HXUWFJFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "hydroflumethiazide (DMDGGSIALPNSEE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "hydrochlorothiazide (JZUFKLXOESDKRF-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "No generated state 22",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "gemfibrozil (HEMJJKBWTPKOJG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pargyline (DPWPWRLQFGFJFI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chlorpropamide (RKWGIWYCVPQPMF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "procainamide (REQCZEXYDRLIBE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "vigabatrin (PJDFLNIOAUIZSL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trazodone (PHLBKPHSAVXXEF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ondansetron (FELGMEQIXOGIFQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diflunisal (HUPFGZXOMWLGNK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "acamprosate (AFCGFAGUEYAMAO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sulfinpyrazone (MBGGBVCUIVRRBF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "adapalene (LZCDAPDGXCYOEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pemirolast (HIANJWSAHKJQTH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "piperacetazine (BTFMCMVEUCGQDX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trimipramine (ZSCDBOWYZJWBIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "desipramine (HCYAFALTSJYZDH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "simvastatin (RYMZZMVNJRMUDD-HGQWONQESA-N)",
+              "hit": true
+            },
+            {
+              "id": "oxacillin (UWYHMGVUTGAWSP-JKIFEVAISA-N)",
+              "hit": false
+            },
+            {
+              "id": "hydrochlorothiazide (JZUFKLXOESDKRF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "modafinil (YFGHCGITMMYXAQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "moclobemide (YHXISWVBGDMDLQ-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN E22 22",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "pargyline (DPWPWRLQFGFJFI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "gemfibrozil (HEMJJKBWTPKOJG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trimethadione (IRYJRGCIQBGHIV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "flavoxate (SPIUTQOUKAMGCX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fluvoxamine (CJOFXWAVKWHTFT-XSFVSMFZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "ondansetron (FELGMEQIXOGIFQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trazodone (PHLBKPHSAVXXEF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diflunisal (HUPFGZXOMWLGNK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "perindopril (IPVQLZZIHOAWMC-QXKUPLGCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ramipril (HDACQVRGBOVJII-JBDAPHQKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pemirolast (HIANJWSAHKJQTH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "adapalene (LZCDAPDGXCYOEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "isocarboxazid (XKFPYPQQHFEXRZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "piperacetazine (BTFMCMVEUCGQDX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trimipramine (ZSCDBOWYZJWBIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "oxacillin (UWYHMGVUTGAWSP-JKIFEVAISA-N)",
+              "hit": false
+            },
+            {
+              "id": "hydrochlorothiazide (JZUFKLXOESDKRF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "amiloride (XSDQTOBWRPYKKA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "aminocaproic acid (SLXKOJJOQWFEFD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cefpodoxime proxetil (LTINZAODLRIQIX-FBXRGJNPSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN E22 251",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "zonisamide (UBQNRHZMVUUOMG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "bupropion (SNPPWIUOZRMYNY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "vigabatrin (PJDFLNIOAUIZSL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fluvoxamine (CJOFXWAVKWHTFT-XSFVSMFZSA-N)",
+              "hit": true
+            },
+            {
+              "id": "probenecid (DBABZHXKTCFAPX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ondansetron (FELGMEQIXOGIFQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diphenidol (OGAKLTJNUQRZJU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trazodone (PHLBKPHSAVXXEF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dyclonine (BZEWSEKUUPWQDQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tolazoline (JIVZKJJQOZQXQB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "flucytosine (XRECTZIEBJDKEO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pemirolast (HIANJWSAHKJQTH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "adapalene (LZCDAPDGXCYOEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trimipramine (ZSCDBOWYZJWBIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pyrimethamine (WKSAUQYGYAYLPV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tolterodine (OOGJQPCLVADCPB-HXUWFJFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "phensuximide (WLWFNJKHKGIJNW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "vardenafil (SECKRCOLJRRGGV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pioglitazone (HYAFETHFCAUJAY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chlorotrianisene (BFPSDSIWYFKGBC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "glipizide (ZJJXGWJIGJFDTL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "bumetanide (MAEIEVLCKWDQJH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tizanidine (XFYDIVBRZNQMJC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "vigabatrin (PJDFLNIOAUIZSL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "procainamide (REQCZEXYDRLIBE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ondansetron (FELGMEQIXOGIFQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "norethindrone (VIKNJXKGJWUCNN-XGXHKTLJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "indomethacin (CGIGDMFJXJATDK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diflorasone diacetate (BOBLHFUVNSFZPJ-JOYXJVLSSA-N)",
+              "hit": false
+            },
+            {
+              "id": "zaleplon (HUNXMJYCHXQEGX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "flucytosine (XRECTZIEBJDKEO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pemirolast (HIANJWSAHKJQTH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "adapalene (LZCDAPDGXCYOEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dibucaine (PUFQVTATUTYEAL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "gatifloxacin (XUBOMFCQGDBHNK-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "hydroflumethiazide (DMDGGSIALPNSEE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "folic acid (OVBPIULPVIDEAO-LBPRGKRZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "praziquantel (FSVJFNAIGNNGKK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chlorotrianisene (BFPSDSIWYFKGBC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dimenhydrinate (NFLLKCVHYJRNRH-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Standalone E22",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "gemfibrozil (HEMJJKBWTPKOJG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pargyline (DPWPWRLQFGFJFI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "bupropion (SNPPWIUOZRMYNY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "benoxinate (CMHHMUWAYWTMGS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "vigabatrin (PJDFLNIOAUIZSL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ondansetron (FELGMEQIXOGIFQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diflorasone diacetate (BOBLHFUVNSFZPJ-JOYXJVLSSA-N)",
+              "hit": false
+            },
+            {
+              "id": "emedastine (KBUZBQVCBVDWKX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "triamcinolone (GFNANZIMVAIWHM-OBYCQNJPSA-N)",
+              "hit": true
+            },
+            {
+              "id": "prednisolone (OIGNJSKKLXVSLS-VWUMJDOOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "adapalene (LZCDAPDGXCYOEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trimipramine (ZSCDBOWYZJWBIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "piperacetazine (BTFMCMVEUCGQDX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pemirolast (HIANJWSAHKJQTH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pyrimethamine (WKSAUQYGYAYLPV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tolterodine (OOGJQPCLVADCPB-HXUWFJFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pioglitazone (HYAFETHFCAUJAY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "vardenafil (SECKRCOLJRRGGV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "phensuximide (WLWFNJKHKGIJNW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "lovastatin (PCZOHLXUXFIOCF-BXMDZJJMSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Standalone E22 251",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "gemfibrozil (HEMJJKBWTPKOJG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pargyline (DPWPWRLQFGFJFI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "bupropion (SNPPWIUOZRMYNY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "benoxinate (CMHHMUWAYWTMGS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "vigabatrin (PJDFLNIOAUIZSL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ondansetron (FELGMEQIXOGIFQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "emedastine (KBUZBQVCBVDWKX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diflorasone diacetate (BOBLHFUVNSFZPJ-JOYXJVLSSA-N)",
+              "hit": false
+            },
+            {
+              "id": "triamcinolone (GFNANZIMVAIWHM-OBYCQNJPSA-N)",
+              "hit": true
+            },
+            {
+              "id": "prednisolone (OIGNJSKKLXVSLS-VWUMJDOOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "adapalene (LZCDAPDGXCYOEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trimipramine (ZSCDBOWYZJWBIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "flucytosine (XRECTZIEBJDKEO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pyrimethamine (WKSAUQYGYAYLPV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "piperacetazine (BTFMCMVEUCGQDX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tolterodine (OOGJQPCLVADCPB-HXUWFJFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chlorotrianisene (BFPSDSIWYFKGBC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pioglitazone (HYAFETHFCAUJAY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "praziquantel (FSVJFNAIGNNGKK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "phensuximide (WLWFNJKHKGIJNW-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Input CellGemma generated length",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "delavirdine (WHBIGIKBNXZKFE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trimethoprim (IEDVJHCEMCRBQM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "iodixanol (NBQNWMBBSKPBAY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "propofol (OLBCVFGFOZPWHH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "acitretin (IHUNBGSDBOWDMA-AQFIFDHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "megestrol acetate (RQZAXGRLVPAYTJ-GQFGMJRRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "clobetasol propionate (CBGUOGMQLZIXBE-XGQKBEPLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "topotecan (UCFGDBYHRUNTLO-QHCPKHFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "isotretinoin (SHGAZHPCJJPHSC-XFYACQKRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "halcinonide (MUQNGPZZQDCDFT-JNQJZLCISA-N)",
+              "hit": false
+            },
+            {
+              "id": "daunorubicin (STQGQHZAVUOBTE-VGBVRHCVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "celecoxib (RZEKVGVHFLEQIL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "isradipine (HMJIYCCIJYRONP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "naftopidil (HRRBJVNMSRJFHQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "adapalene (LZCDAPDGXCYOEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "terconazole (BLSQLHNBWJLIBQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "palonosetron (CPZBLNMUGSZIPR-NVXWUHKLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "griseofulvin (DDUHZTYCFQRHIY-RBHXEPJQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fluconazole (RFHAOTPXVQNOHP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tramadol (TVYLLZQTGLZFBW-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Input CellGemma measured length",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "trimethoprim (IEDVJHCEMCRBQM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "acitretin (IHUNBGSDBOWDMA-AQFIFDHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "delavirdine (WHBIGIKBNXZKFE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "iodixanol (NBQNWMBBSKPBAY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ranolazine (XKLMZUWKNUAPSZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "clobetasol propionate (CBGUOGMQLZIXBE-XGQKBEPLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "megestrol acetate (RQZAXGRLVPAYTJ-GQFGMJRRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "halcinonide (MUQNGPZZQDCDFT-JNQJZLCISA-N)",
+              "hit": false
+            },
+            {
+              "id": "isotretinoin (SHGAZHPCJJPHSC-XFYACQKRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "flunisolide (XSFJVAJPIHIPKU-XWCQMRHXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tazobactam (LPQZKKCYTLCDGQ-WEDXCCLWSA-N)",
+              "hit": false
+            },
+            {
+              "id": "celecoxib (RZEKVGVHFLEQIL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "doxazosin (RUZYUOTYCVRMRZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "naftopidil (HRRBJVNMSRJFHQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "isradipine (HMJIYCCIJYRONP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "palonosetron (CPZBLNMUGSZIPR-NVXWUHKLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "terconazole (BLSQLHNBWJLIBQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tramadol (TVYLLZQTGLZFBW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "disopyramide (UVTNFZQICZKOEM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nizatidine (SGXXNSQHWDMGGP-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Input CellGemma projected length",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "delavirdine (WHBIGIKBNXZKFE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "iodixanol (NBQNWMBBSKPBAY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trimethoprim (IEDVJHCEMCRBQM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "flavoxate (SPIUTQOUKAMGCX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "acitretin (IHUNBGSDBOWDMA-AQFIFDHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "clobetasol propionate (CBGUOGMQLZIXBE-XGQKBEPLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "megestrol acetate (RQZAXGRLVPAYTJ-GQFGMJRRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "topotecan (UCFGDBYHRUNTLO-QHCPKHFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "loteprednol etabonate (DMKSVUSAATWOCU-HROMYWEYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "isotretinoin (SHGAZHPCJJPHSC-XFYACQKRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "celecoxib (RZEKVGVHFLEQIL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "daunorubicin (STQGQHZAVUOBTE-VGBVRHCVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "isradipine (HMJIYCCIJYRONP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "aprepitant (ATALOFNDEOCMKK-OITMNORJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "adapalene (LZCDAPDGXCYOEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "terconazole (BLSQLHNBWJLIBQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "palonosetron (CPZBLNMUGSZIPR-NVXWUHKLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "griseofulvin (DDUHZTYCFQRHIY-RBHXEPJQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fluconazole (RFHAOTPXVQNOHP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chlorotrianisene (BFPSDSIWYFKGBC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Input CellGemma reference ridge",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "cefoperazone (GCFBRXLSHGKWDP-XCGNWRKASA-N)",
+              "hit": false
+            },
+            {
+              "id": "propofol (OLBCVFGFOZPWHH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "bromperidol (RKLNONIVDFXQRX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "avobenzone (XNEFYCZVKIDDMS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cefpiramide (PWAUCHMQEXVFJR-PMAPCBKXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "betamethasone (UREBDLICKHMUKA-DVTGEIKXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "budesonide (VOVIALXJUBGFJZ-KWVAZRHASA-N)",
+              "hit": false
+            },
+            {
+              "id": "tinidazole (HJLSLZFTEKNLFI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "topotecan (UCFGDBYHRUNTLO-QHCPKHFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "felbinac (QRZAKQDHEVVFRX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "hexetidine (DTOUUUZOYKYHEP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sparfloxacin (DZZWHBIBMUVIIW-DTORHVGOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nifedipine (HYIMSNHJOBLJNT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "torsemide (NGBFQHCMQULJNZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "bupivacaine (LEBVLXFERQHONN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "thalidomide (UEJJHQNACJXSKW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nicergoline (YSEXMKHXIOCEJA-FVFQAYNVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cefotaxime (GPRBEKHLDVQUJE-QSWIMTSFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "disopyramide (UVTNFZQICZKOEM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pentobarbital (WEXRUCMBJFQVBZ-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Input Image ridge",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "tolbutamide (JLRGJRBPOGGCBT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tocainide (BUJAGSGYPOAWEI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "amlexanox (SGRYPYWGNKJSDL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dobutamine (JRWZLRBJNMZMFE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "articaine (QTGIAADRBBLJGA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ganciclovir (IRSCQMHQWWYFCW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "mesoridazine (SLVMESMUVMCQIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "naphazoline (CNIIGCLFLJGOGP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cetirizine (ZKLPARSLTMPFCP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "xylometazoline (HUCJFAOMUPXHDK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sulpiride (BGRJTUBHPOOWDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chloroxine (WDFKMLRRRCGAKS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "torsemide (NGBFQHCMQULJNZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dipyridamole (IZEKFCXSFNUWAM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "promethazine (PWWVAXIEGOYWEE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diazoxide (GDLBFKVLRPITMI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "meptazinol (JLICHNCFTLFZJN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trichlormethiazide (LMJSLTNSBFUCMU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "indapamide (NDDAHWYSQHTHNT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "moclobemide (YHXISWVBGDMDLQ-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Input RNA ridge",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "pindolol (JZQKKSLKJUAGIC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "spectinomycin (UNFWWIHTNXNPBV-WXKVUWSESA-N)",
+              "hit": false
+            },
+            {
+              "id": "flavoxate (SPIUTQOUKAMGCX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "bisacodyl (KHOITXIGCFIULA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tiaprofenic acid (GUHPRPJDBZHYCJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "mefenamic acid (HYYBABOKPJLUIN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dextromethorphan (MKXZASYAUGDDCJ-NJAFHUGGSA-N)",
+              "hit": false
+            },
+            {
+              "id": "megestrol acetate (RQZAXGRLVPAYTJ-GQFGMJRRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ethosuximide (HAPOVYFOVVWLRS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "testosterone propionate (PDMMFKSKQVNJMI-BLQWBTBKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sulpiride (BGRJTUBHPOOWDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sulfadiazine (SEEPANYCNGTZFQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sulfapyridine (GECHUMIMRBOMGK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "memantine (BUGYDGFZZOZRHP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "terazosin (VCKUSRYTPJJLNI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "thalidomide (UEJJHQNACJXSKW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "etodolac (NNYBQONXHNTVIJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pantoprazole (IQPSEEYGBUAQFF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ritonavir (NCDNCNXCDXHOMX-XGKFQTDJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fulvestrant (VWUXBMIQPBEWFH-WCCTWKNTSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "No CellGemma",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "gemfibrozil (HEMJJKBWTPKOJG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "benzthiazide (NDTSRXAMMQDVSW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "flavoxate (SPIUTQOUKAMGCX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ranolazine (XKLMZUWKNUAPSZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cilostazol (RRGUKTPIGVIEKM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "indomethacin (CGIGDMFJXJATDK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ondansetron (FELGMEQIXOGIFQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diclofenac (DCOPUUMXTXDBNB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ganciclovir (IRSCQMHQWWYFCW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diflunisal (HUPFGZXOMWLGNK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "flucytosine (XRECTZIEBJDKEO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pemirolast (HIANJWSAHKJQTH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cinoxacin (VDUWPHTZYNWKRN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "carprofen (PUXBGTOOZJQSKH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "adapalene (LZCDAPDGXCYOEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diazoxide (GDLBFKVLRPITMI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "acefylline (HCYFGRCYSCXKNQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pheniramine (IJHNSHDBIRRJRN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cefotiam (QYQDKDWGWDOFFU-IUODEOHRSA-N)",
+              "hit": false
+            },
+            {
+              "id": "hexachlorophene (ACGUYXCXAPNIKK-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "No CellGemma 251",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "gemfibrozil (HEMJJKBWTPKOJG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "benzthiazide (NDTSRXAMMQDVSW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ranolazine (XKLMZUWKNUAPSZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "flavoxate (SPIUTQOUKAMGCX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cilostazol (RRGUKTPIGVIEKM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "indomethacin (CGIGDMFJXJATDK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ganciclovir (IRSCQMHQWWYFCW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ondansetron (FELGMEQIXOGIFQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diclofenac (DCOPUUMXTXDBNB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diflunisal (HUPFGZXOMWLGNK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "flucytosine (XRECTZIEBJDKEO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "carprofen (PUXBGTOOZJQSKH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "adapalene (LZCDAPDGXCYOEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cinoxacin (VDUWPHTZYNWKRN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pemirolast (HIANJWSAHKJQTH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "acefylline (HCYFGRCYSCXKNQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "raloxifene (GZUITABIAKMVPG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "isosorbide dinitrate (MOYKHGMNXAOIAT-JGWLITMVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "vardenafil (SECKRCOLJRRGGV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "mizolastine (PVLJETXTTWAYEW-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "No CellGemma at 100",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "nevirapine (NQDJXKOVJZTUJA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "benzthiazide (NDTSRXAMMQDVSW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "bisacodyl (KHOITXIGCFIULA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "flavoxate (SPIUTQOUKAMGCX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tizanidine (XFYDIVBRZNQMJC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trazodone (PHLBKPHSAVXXEF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "indomethacin (CGIGDMFJXJATDK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ondansetron (FELGMEQIXOGIFQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diphenidol (OGAKLTJNUQRZJU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ganciclovir (IRSCQMHQWWYFCW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "flucytosine (XRECTZIEBJDKEO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "piperacetazine (BTFMCMVEUCGQDX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "desloratadine (JAUOIFJMECXRGI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cinoxacin (VDUWPHTZYNWKRN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pyrimethamine (WKSAUQYGYAYLPV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "mizolastine (PVLJETXTTWAYEW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diazoxide (GDLBFKVLRPITMI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "praziquantel (FSVJFNAIGNNGKK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chlorotrianisene (BFPSDSIWYFKGBC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "mebendazole (OPXLLQIJSORQAM-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "No generated state 251",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "gemfibrozil (HEMJJKBWTPKOJG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "vigabatrin (PJDFLNIOAUIZSL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chlorpropamide (RKWGIWYCVPQPMF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "probenecid (DBABZHXKTCFAPX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pargyline (DPWPWRLQFGFJFI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "indomethacin (CGIGDMFJXJATDK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diphenidol (OGAKLTJNUQRZJU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ondansetron (FELGMEQIXOGIFQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dyclonine (BZEWSEKUUPWQDQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cetirizine (ZKLPARSLTMPFCP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "flucytosine (XRECTZIEBJDKEO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trimipramine (ZSCDBOWYZJWBIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pemirolast (HIANJWSAHKJQTH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "adapalene (LZCDAPDGXCYOEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pyrimethamine (WKSAUQYGYAYLPV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tolterodine (OOGJQPCLVADCPB-HXUWFJFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pioglitazone (HYAFETHFCAUJAY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "praziquantel (FSVJFNAIGNNGKK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "phensuximide (WLWFNJKHKGIJNW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chlorotrianisene (BFPSDSIWYFKGBC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "No generated state at 100",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "methocarbamol (GNXFOGHNGIVQEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "bumetanide (MAEIEVLCKWDQJH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chlorpropamide (RKWGIWYCVPQPMF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "gemfibrozil (HEMJJKBWTPKOJG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "spectinomycin (UNFWWIHTNXNPBV-WXKVUWSESA-N)",
+              "hit": false
+            },
+            {
+              "id": "imiquimod (DOUYETYNHWVLEO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "indomethacin (CGIGDMFJXJATDK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ondansetron (FELGMEQIXOGIFQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "alosetron (JSWZEAMFRNKZNL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "naphazoline (CNIIGCLFLJGOGP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pemirolast (HIANJWSAHKJQTH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "flucytosine (XRECTZIEBJDKEO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "carprofen (PUXBGTOOZJQSKH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cinoxacin (VDUWPHTZYNWKRN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "isocarboxazid (XKFPYPQQHFEXRZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "mizolastine (PVLJETXTTWAYEW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chlorotrianisene (BFPSDSIWYFKGBC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "terconazole (BLSQLHNBWJLIBQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dantrolene (OZOMQRBLCMDCEG-VIZOYTHASA-N)",
+              "hit": false
+            },
+            {
+              "id": "pioglitazone (HYAFETHFCAUJAY-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN E22",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "bupropion (SNPPWIUOZRMYNY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "gemfibrozil (HEMJJKBWTPKOJG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trimethadione (IRYJRGCIQBGHIV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chlorpropamide (RKWGIWYCVPQPMF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "vigabatrin (PJDFLNIOAUIZSL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ondansetron (FELGMEQIXOGIFQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trazodone (PHLBKPHSAVXXEF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diflunisal (HUPFGZXOMWLGNK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diphenidol (OGAKLTJNUQRZJU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tolazoline (JIVZKJJQOZQXQB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pemirolast (HIANJWSAHKJQTH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "adapalene (LZCDAPDGXCYOEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "flucytosine (XRECTZIEBJDKEO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trimipramine (ZSCDBOWYZJWBIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "isocarboxazid (XKFPYPQQHFEXRZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "oxacillin (UWYHMGVUTGAWSP-JKIFEVAISA-N)",
+              "hit": false
+            },
+            {
+              "id": "hydrochlorothiazide (JZUFKLXOESDKRF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "amiloride (XSDQTOBWRPYKKA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tolterodine (OOGJQPCLVADCPB-HXUWFJFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pioglitazone (HYAFETHFCAUJAY-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN E22 at 100",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "methocarbamol (GNXFOGHNGIVQEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "bumetanide (MAEIEVLCKWDQJH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "gemfibrozil (HEMJJKBWTPKOJG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "bisacodyl (KHOITXIGCFIULA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "spectinomycin (UNFWWIHTNXNPBV-WXKVUWSESA-N)",
+              "hit": false
+            },
+            {
+              "id": "ondansetron (FELGMEQIXOGIFQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "imiquimod (DOUYETYNHWVLEO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "indomethacin (CGIGDMFJXJATDK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "topotecan (UCFGDBYHRUNTLO-QHCPKHFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diflorasone diacetate (BOBLHFUVNSFZPJ-JOYXJVLSSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pemirolast (HIANJWSAHKJQTH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cinoxacin (VDUWPHTZYNWKRN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "flucytosine (XRECTZIEBJDKEO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "isocarboxazid (XKFPYPQQHFEXRZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "carprofen (PUXBGTOOZJQSKH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chlorotrianisene (BFPSDSIWYFKGBC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "mizolastine (PVLJETXTTWAYEW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dantrolene (OZOMQRBLCMDCEG-VIZOYTHASA-N)",
+              "hit": false
+            },
+            {
+              "id": "terconazole (BLSQLHNBWJLIBQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "mebeverine (VYVKHNNGDFVQGA-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN v21 search",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "lidocaine (NNJVILVZKWQKPM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "lodoxamide (RVGLGHVJXCETIO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "gabapentin (UGJMXCAKCUNAIE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "procarbazine (CPTBDICYNRMXFX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "acebutolol (GOEMGAFJFRBGGG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "imatinib (KTUFNOKKBVMGRW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "benperidol (FEBOTPHFXYHVPL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "betamethasone (UREBDLICKHMUKA-DVTGEIKXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "desonide (WBGKWQHBNHJJPZ-LECWWXJVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "felbinac (QRZAKQDHEVVFRX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "acipimox (DJQOOSBJCLSSEY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "adapalene (LZCDAPDGXCYOEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diphenylpyraline (OWQUZNMMYNAXSL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trimipramine (ZSCDBOWYZJWBIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cladribine (PTOAARAWEBMLNO-KVQBGUIXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "folic acid (OVBPIULPVIDEAO-LBPRGKRZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ribavirin (IWUCXVSUMQZMFG-AFCXAGJDSA-N)",
+              "hit": false
+            },
+            {
+              "id": "hexachlorophene (ACGUYXCXAPNIKK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "asenapine (VSWBSWWIRNCQIJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dicloxacillin (YFAGHNZHGGCZAX-JKIFEVAISA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge with guard",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "lodoxamide (RVGLGHVJXCETIO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "vigabatrin (PJDFLNIOAUIZSL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "probenecid (DBABZHXKTCFAPX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chlorpropamide (RKWGIWYCVPQPMF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "bupropion (SNPPWIUOZRMYNY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ondansetron (FELGMEQIXOGIFQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "norethindrone (VIKNJXKGJWUCNN-XGXHKTLJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diflorasone diacetate (BOBLHFUVNSFZPJ-JOYXJVLSSA-N)",
+              "hit": false
+            },
+            {
+              "id": "norethynodrel (ICTXHFFSOAJUMG-SLHNCBLASA-N)",
+              "hit": false
+            },
+            {
+              "id": "naphazoline (CNIIGCLFLJGOGP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "flucytosine (XRECTZIEBJDKEO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "adapalene (LZCDAPDGXCYOEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "piperacetazine (BTFMCMVEUCGQDX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pemirolast (HIANJWSAHKJQTH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dibucaine (PUFQVTATUTYEAL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "hydroflumethiazide (DMDGGSIALPNSEE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "folic acid (OVBPIULPVIDEAO-LBPRGKRZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "phensuximide (WLWFNJKHKGIJNW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "oxacillin (UWYHMGVUTGAWSP-JKIFEVAISA-N)",
+              "hit": false
+            },
+            {
+              "id": "chlorotrianisene (BFPSDSIWYFKGBC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Single ridge",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "vigabatrin (PJDFLNIOAUIZSL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "bumetanide (MAEIEVLCKWDQJH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "bupropion (SNPPWIUOZRMYNY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tizanidine (XFYDIVBRZNQMJC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "amlexanox (SGRYPYWGNKJSDL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ondansetron (FELGMEQIXOGIFQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "norethindrone (VIKNJXKGJWUCNN-XGXHKTLJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "norethynodrel (ICTXHFFSOAJUMG-SLHNCBLASA-N)",
+              "hit": false
+            },
+            {
+              "id": "zaleplon (HUNXMJYCHXQEGX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "naphazoline (CNIIGCLFLJGOGP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pemirolast (HIANJWSAHKJQTH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "adapalene (LZCDAPDGXCYOEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "piperacetazine (BTFMCMVEUCGQDX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "carprofen (PUXBGTOOZJQSKH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trimipramine (ZSCDBOWYZJWBIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "hydroflumethiazide (DMDGGSIALPNSEE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dimenhydrinate (NFLLKCVHYJRNRH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "folic acid (OVBPIULPVIDEAO-LBPRGKRZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sildenafil (BNRNXUUZRGQAQC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "vardenafil (SECKRCOLJRRGGV-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Squared error",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "gemfibrozil (HEMJJKBWTPKOJG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "vigabatrin (PJDFLNIOAUIZSL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "bupropion (SNPPWIUOZRMYNY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "procainamide (REQCZEXYDRLIBE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "bumetanide (MAEIEVLCKWDQJH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ondansetron (FELGMEQIXOGIFQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trazodone (PHLBKPHSAVXXEF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "perindopril (IPVQLZZIHOAWMC-QXKUPLGCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diflunisal (HUPFGZXOMWLGNK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "naphazoline (CNIIGCLFLJGOGP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pemirolast (HIANJWSAHKJQTH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "adapalene (LZCDAPDGXCYOEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trimipramine (ZSCDBOWYZJWBIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "piperacetazine (BTFMCMVEUCGQDX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "flucytosine (XRECTZIEBJDKEO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diazoxide (GDLBFKVLRPITMI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "modafinil (YFGHCGITMMYXAQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fusidic acid (IECPWNUMDGFDKC-MZJAQBGESA-N)",
+              "hit": false
+            },
+            {
+              "id": "oxacillin (UWYHMGVUTGAWSP-JKIFEVAISA-N)",
+              "hit": false
+            },
+            {
+              "id": "folic acid (OVBPIULPVIDEAO-LBPRGKRZSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Squared error 22",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "vigabatrin (PJDFLNIOAUIZSL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "gemfibrozil (HEMJJKBWTPKOJG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "bupropion (SNPPWIUOZRMYNY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "entacapone (JRURYQJSLYLRLN-BJMVGYQFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trimethadione (IRYJRGCIQBGHIV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ondansetron (FELGMEQIXOGIFQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trazodone (PHLBKPHSAVXXEF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "progesterone (RJKFOVLPORLFTN-LEKSSAKUSA-N)",
+              "hit": false
+            },
+            {
+              "id": "perindopril (IPVQLZZIHOAWMC-QXKUPLGCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ramipril (HDACQVRGBOVJII-JBDAPHQKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pemirolast (HIANJWSAHKJQTH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "adapalene (LZCDAPDGXCYOEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "carprofen (PUXBGTOOZJQSKH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "minoxidil (ZFMITUMMTDLWHR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trimipramine (ZSCDBOWYZJWBIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "modafinil (YFGHCGITMMYXAQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fusidic acid (IECPWNUMDGFDKC-MZJAQBGESA-N)",
+              "hit": false
+            },
+            {
+              "id": "asenapine (VSWBSWWIRNCQIJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "oxacillin (UWYHMGVUTGAWSP-JKIFEVAISA-N)",
+              "hit": false
+            },
+            {
+              "id": "cyclopentolate (SKYSRIRYMSLOIN-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Squared error 251",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "gemfibrozil (HEMJJKBWTPKOJG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "vigabatrin (PJDFLNIOAUIZSL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "procainamide (REQCZEXYDRLIBE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "bupropion (SNPPWIUOZRMYNY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "bumetanide (MAEIEVLCKWDQJH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ondansetron (FELGMEQIXOGIFQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ornidazole (IPWKIXLWTCNBKN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "clindamycin (KDLRVYVGXIQJDK-AWPVFWJPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "naphazoline (CNIIGCLFLJGOGP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "perindopril (IPVQLZZIHOAWMC-QXKUPLGCSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trimipramine (ZSCDBOWYZJWBIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "adapalene (LZCDAPDGXCYOEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pemirolast (HIANJWSAHKJQTH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "piperacetazine (BTFMCMVEUCGQDX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "flucytosine (XRECTZIEBJDKEO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diazoxide (GDLBFKVLRPITMI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dimenhydrinate (NFLLKCVHYJRNRH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "hydroflumethiazide (DMDGGSIALPNSEE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tolterodine (OOGJQPCLVADCPB-HXUWFJFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "phensuximide (WLWFNJKHKGIJNW-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Squared error at 100",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "bumetanide (MAEIEVLCKWDQJH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "glipizide (ZJJXGWJIGJFDTL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "vigabatrin (PJDFLNIOAUIZSL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "spectinomycin (UNFWWIHTNXNPBV-WXKVUWSESA-N)",
+              "hit": false
+            },
+            {
+              "id": "entacapone (JRURYQJSLYLRLN-BJMVGYQFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ondansetron (FELGMEQIXOGIFQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "norethindrone (VIKNJXKGJWUCNN-XGXHKTLJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "indomethacin (CGIGDMFJXJATDK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diflorasone diacetate (BOBLHFUVNSFZPJ-JOYXJVLSSA-N)",
+              "hit": false
+            },
+            {
+              "id": "emedastine (KBUZBQVCBVDWKX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "flucytosine (XRECTZIEBJDKEO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pemirolast (HIANJWSAHKJQTH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "piperacetazine (BTFMCMVEUCGQDX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "adapalene (LZCDAPDGXCYOEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dibucaine (PUFQVTATUTYEAL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "hydroflumethiazide (DMDGGSIALPNSEE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chlorotrianisene (BFPSDSIWYFKGBC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "folic acid (OVBPIULPVIDEAO-LBPRGKRZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "praziquantel (FSVJFNAIGNNGKK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dimenhydrinate (NFLLKCVHYJRNRH-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Standalone E22 22",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "gemfibrozil (HEMJJKBWTPKOJG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "flavoxate (SPIUTQOUKAMGCX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "methocarbamol (GNXFOGHNGIVQEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "spectinomycin (UNFWWIHTNXNPBV-WXKVUWSESA-N)",
+              "hit": false
+            },
+            {
+              "id": "trimethadione (IRYJRGCIQBGHIV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ondansetron (FELGMEQIXOGIFQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "acetazolamide (BZKPWHYZMXOIDC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "norethindrone (VIKNJXKGJWUCNN-XGXHKTLJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "imiquimod (DOUYETYNHWVLEO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "zaleplon (HUNXMJYCHXQEGX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pemirolast (HIANJWSAHKJQTH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "adapalene (LZCDAPDGXCYOEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "piperacetazine (BTFMCMVEUCGQDX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "desipramine (HCYAFALTSJYZDH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "isocarboxazid (XKFPYPQQHFEXRZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "amiloride (XSDQTOBWRPYKKA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "vardenafil (SECKRCOLJRRGGV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tolterodine (OOGJQPCLVADCPB-HXUWFJFHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "lovastatin (PCZOHLXUXFIOCF-BXMDZJJMSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pioglitazone (HYAFETHFCAUJAY-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Standalone E22 at 100",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "methocarbamol (GNXFOGHNGIVQEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "bumetanide (MAEIEVLCKWDQJH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "spectinomycin (UNFWWIHTNXNPBV-WXKVUWSESA-N)",
+              "hit": false
+            },
+            {
+              "id": "entacapone (JRURYQJSLYLRLN-BJMVGYQFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "gemfibrozil (HEMJJKBWTPKOJG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ondansetron (FELGMEQIXOGIFQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "imiquimod (DOUYETYNHWVLEO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "indomethacin (CGIGDMFJXJATDK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diphenidol (OGAKLTJNUQRZJU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "procyclidine (WYDUSKDSKCASEF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pemirolast (HIANJWSAHKJQTH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "carprofen (PUXBGTOOZJQSKH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cinoxacin (VDUWPHTZYNWKRN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "adapalene (LZCDAPDGXCYOEH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "piperacetazine (BTFMCMVEUCGQDX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "mizolastine (PVLJETXTTWAYEW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chlorotrianisene (BFPSDSIWYFKGBC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pregabalin (AYXYPKUFHZROOJ-ZETCQYMHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pioglitazone (HYAFETHFCAUJAY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "palonosetron (CPZBLNMUGSZIPR-NVXWUHKLSA-N)",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-20-paired/round.json": "cca7cf374c7437828586fc39c6310841aca76e5f16a7240f56d391ece8ad974f",
+        "research/rounds/2026-12-20-paired/picks.json": "f25c7faadb6940f3cad63a59959f56f8fef7b1ca9dd71132754bdb4cc78c949b",
+        "research/treatment/current_v17/PAIRED_PLAN.md": "85700e5f3eb436007a4a37beb8e70e389f1fcac6ec1b0b6c6ec54bef136ddf80",
+        "research/rounds/2026-12-20-paired/outcomes.csv": "7efcf976cb0938732ff8becc197edb3da2e5442906d6e8324bd3ea8144d12d9b"
+      }
+    },
+    {
       "id": "2026-12-20-paired-responses",
       "status": "Scored",
       "design": "Repeat on the same 72 conditions. Exclude both training families before comparing their scores.",
@@ -114243,6 +118307,2414 @@
         "research/rounds/2026-12-20-paired-responses/picks.json": "93041d95e8d32c435fce7b1c48b2d2ef329de98aa9109d3cc059edf23125e09c",
         "research/treatment/current_v17/VOTE_PLAN.md": "98d0f3d91ecaef4cdbb0d153f958eec9fade80b9aab8b7da5aece1faf561fc24",
         "research/rounds/2026-12-20-paired-responses/outcomes.csv": "0f8a31fa4ee820da22c194a5ed29c0251c343b058fefdc5e3e0e851d94a0781b"
+      }
+    },
+    {
+      "id": "2026-12-20-paired-signals",
+      "status": "Scored",
+      "design": "Predict two lab measurements. Hold out chemical families and select five per group.",
+      "endpoint": "Higher airway growth in two donors in the earlier screen. No patient outcomes.",
+      "source": "research/treatment/current_v17/PAIRED_PLAN.md",
+      "title": "Higher airway growth in two donors · paired ParticleGAN",
+      "results": [
+        {
+          "method": "No CellGemma at 100",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "fenofibrate (YMTINGFKWWXKFG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "methoxamine (WJAJPNHVVFWKKL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "acitretin (IHUNBGSDBOWDMA-AQFIFDHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "amiodarone (IYIKLHRQXLHMJQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "acetaminophen (RZVAJINKPMORJF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "carbimazole (CFOYWRHIYXMDOT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fluoxetine (RTHCYVBBDHJXIQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ziprasidone (MVWVFYHBGMAFLY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "miconazole (BYBLEWFAAKGYCD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "warfarin (PJVWKTKQMONHTI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ethoxzolamide (OUZWUKMCLIBBOG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sulfameter (GPTONYMQFTZPKC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cyproheptadine (JJCFRYNCJDLXIK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "norfloxacin (OGJPXUAPXNRGGI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ibudilast (ZJVFLBOZORBYFE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "rabeprazole (YREYEVIYCVEVJK-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "tetrahydrozoline (BYJAVTDNIXVSPW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "histamine (NTYJJOPFIAHURM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "molindone (KLPWJLBORRMFGK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "bendroflumethiazide (HDWIHXWEUNVBIY-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "No generated state 22",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "saquinavir (QWAXKHKRTORLEM-UGJKXSETSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tranexamic acid (GYDJEQRTZSCIOI-LJGSYFOKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "phenelzine (RMUCZJUITONUFY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "azathioprine (LMEKQMALGUDUQG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "granisetron (MFWNKCLOYSRHCJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "triclabendazole (NQPDXQQQCQDHHW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "metolazone (AQCHWTWZEMGIFD-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "carbimazole (CFOYWRHIYXMDOT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fluoxetine (RTHCYVBBDHJXIQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tegafur (WFWLQNSHRPWKFK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tolmetin (UPSPUYADGBWSHF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "alfuzosin (WNMJYKCGWZFFKR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "propylthiouracil (KNAHARQHSZJURB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sulbactam (FKENQMMABCRJMK-RITPCOANSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diethylstilbestrol (RGLYKWWBQGJZGM-ISLYRVAYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "zileuton (MWLSOWXNZPKENC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pranlukast (NBQKINXMPLXUET-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cefoxitin (WZOZEZRFJCJXNZ-ZBFHGGJFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "indapamide (NDDAHWYSQHTHNT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "caffeine (RYYVLZVUVIJVGH-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "No generated state at 100",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "saquinavir (QWAXKHKRTORLEM-UGJKXSETSA-N)",
+              "hit": false
+            },
+            {
+              "id": "amiodarone (IYIKLHRQXLHMJQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "iobenguane (PDWUPXJEEYOOTR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tranexamic acid (GYDJEQRTZSCIOI-LJGSYFOKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "methoxamine (WJAJPNHVVFWKKL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "triclabendazole (NQPDXQQQCQDHHW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fluoxetine (RTHCYVBBDHJXIQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "oxiconazole (QRJJEGAJXVEBNE-HKOYGPOVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "metolazone (AQCHWTWZEMGIFD-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "tegafur (WFWLQNSHRPWKFK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tolmetin (UPSPUYADGBWSHF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "levetiracetam (HPHUVLMMVZITSG-LURJTMIESA-N)",
+              "hit": false
+            },
+            {
+              "id": "famotidine (XUFQPHANEAPEMJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pramoxine (DQKXQSGTHWVTAD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "clopidogrel (GKTWGGQPFAXNFI-HNNXBMFYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "betahistine (UUQMNUMQCIQDMZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "risedronic acid (IIDJRNMFWXDHID-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pranlukast (NBQKINXMPLXUET-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "zileuton (MWLSOWXNZPKENC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "indapamide (NDDAHWYSQHTHNT-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN E22 22",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "saquinavir (QWAXKHKRTORLEM-UGJKXSETSA-N)",
+              "hit": false
+            },
+            {
+              "id": "methoxamine (WJAJPNHVVFWKKL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "guaifenesin (HSRJKNPTNIJEKV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "amiodarone (IYIKLHRQXLHMJQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "propoxycaine (CAJIGINSTLKQMM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fluoxetine (RTHCYVBBDHJXIQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "metolazone (AQCHWTWZEMGIFD-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "triclabendazole (NQPDXQQQCQDHHW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "carbimazole (CFOYWRHIYXMDOT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tegafur (WFWLQNSHRPWKFK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "alfuzosin (WNMJYKCGWZFFKR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tolmetin (UPSPUYADGBWSHF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sulfameter (GPTONYMQFTZPKC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "levetiracetam (HPHUVLMMVZITSG-LURJTMIESA-N)",
+              "hit": false
+            },
+            {
+              "id": "clopidogrel (GKTWGGQPFAXNFI-HNNXBMFYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "zileuton (MWLSOWXNZPKENC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pyrazinamide (IPEHBUMCGVEMRF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cefoxitin (WZOZEZRFJCJXNZ-ZBFHGGJFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "indapamide (NDDAHWYSQHTHNT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pranlukast (NBQKINXMPLXUET-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN E22 at 100",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "saquinavir (QWAXKHKRTORLEM-UGJKXSETSA-N)",
+              "hit": false
+            },
+            {
+              "id": "methoxamine (WJAJPNHVVFWKKL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "amiodarone (IYIKLHRQXLHMJQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tranexamic acid (GYDJEQRTZSCIOI-LJGSYFOKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "iobenguane (PDWUPXJEEYOOTR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "triclabendazole (NQPDXQQQCQDHHW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fluoxetine (RTHCYVBBDHJXIQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tegafur (WFWLQNSHRPWKFK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "oxiconazole (QRJJEGAJXVEBNE-HKOYGPOVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "metolazone (AQCHWTWZEMGIFD-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "tolmetin (UPSPUYADGBWSHF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "famotidine (XUFQPHANEAPEMJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "levetiracetam (HPHUVLMMVZITSG-LURJTMIESA-N)",
+              "hit": false
+            },
+            {
+              "id": "sulbactam (FKENQMMABCRJMK-RITPCOANSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sulfameter (GPTONYMQFTZPKC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "zileuton (MWLSOWXNZPKENC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pranlukast (NBQKINXMPLXUET-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "betahistine (UUQMNUMQCIQDMZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "bicalutamide (LKJPYSCBVHEWIU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cyanocobalamin (RMRCNWBMXRMIRW-WZHZPDAFSA-L)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN v21 search",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "flavoxate (SPIUTQOUKAMGCX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trimethoprim (IEDVJHCEMCRBQM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "benoxinate (CMHHMUWAYWTMGS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "clozapine (QZUDBNBUXVUHMW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ketoprofen (DKYWVDODHFEZIM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "lamotrigine (PYZRQGJRPPTADH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chlorthalidone (JIVPVXMEBJLZRO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chlorzoxazone (TZFWDZFKRBELIQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "miconazole (BYBLEWFAAKGYCD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "metolazone (AQCHWTWZEMGIFD-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "ibudilast (ZJVFLBOZORBYFE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "rimantadine (UBCHPRBFMUDMNC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "doxazosin (RUZYUOTYCVRMRZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chlorpromazine (ZPEIMTDSQAKGNT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fenoldopam (TVURRHSHRRELCG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "betahistine (UUQMNUMQCIQDMZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pantoprazole (IQPSEEYGBUAQFF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fluconazole (RFHAOTPXVQNOHP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "disopyramide (UVTNFZQICZKOEM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "palonosetron (CPZBLNMUGSZIPR-NVXWUHKLSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "amiodarone (IYIKLHRQXLHMJQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "olanzapine (KVWDHTXUZHCGIO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "saquinavir (QWAXKHKRTORLEM-UGJKXSETSA-N)",
+              "hit": false
+            },
+            {
+              "id": "methoxamine (WJAJPNHVVFWKKL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "guaifenesin (HSRJKNPTNIJEKV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fluoxetine (RTHCYVBBDHJXIQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "oxiconazole (QRJJEGAJXVEBNE-HKOYGPOVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "triclabendazole (NQPDXQQQCQDHHW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tegafur (WFWLQNSHRPWKFK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "metolazone (AQCHWTWZEMGIFD-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "alfuzosin (WNMJYKCGWZFFKR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "phentolamine (MRBDMNSDAVCSSF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "reboxetine (CBQGYUDMJHNJBX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pramoxine (DQKXQSGTHWVTAD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tolmetin (UPSPUYADGBWSHF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "zileuton (MWLSOWXNZPKENC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pyrazinamide (IPEHBUMCGVEMRF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "betahistine (UUQMNUMQCIQDMZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cyanocobalamin (RMRCNWBMXRMIRW-WZHZPDAFSA-L)",
+              "hit": false
+            },
+            {
+              "id": "lansoprazole (MJIHNNLFOKEZEW-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge with guard",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "olanzapine (KVWDHTXUZHCGIO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "amiodarone (IYIKLHRQXLHMJQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "saquinavir (QWAXKHKRTORLEM-UGJKXSETSA-N)",
+              "hit": false
+            },
+            {
+              "id": "granisetron (MFWNKCLOYSRHCJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "guaifenesin (HSRJKNPTNIJEKV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "oxiconazole (QRJJEGAJXVEBNE-HKOYGPOVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fluoxetine (RTHCYVBBDHJXIQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tegafur (WFWLQNSHRPWKFK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "carbimazole (CFOYWRHIYXMDOT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "metolazone (AQCHWTWZEMGIFD-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "ibudilast (ZJVFLBOZORBYFE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "phentolamine (MRBDMNSDAVCSSF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "reboxetine (CBQGYUDMJHNJBX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "valproic acid (NIJJYAXOARWZEE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nefopam (RGPDEAGGEXEMMM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "betahistine (UUQMNUMQCIQDMZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "zileuton (MWLSOWXNZPKENC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pyrazinamide (IPEHBUMCGVEMRF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cyanocobalamin (RMRCNWBMXRMIRW-WZHZPDAFSA-L)",
+              "hit": false
+            },
+            {
+              "id": "aripiprazole (CEUORZQYGODEFX-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Squared error",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "saquinavir (QWAXKHKRTORLEM-UGJKXSETSA-N)",
+              "hit": false
+            },
+            {
+              "id": "amiodarone (IYIKLHRQXLHMJQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "methoxamine (WJAJPNHVVFWKKL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "phenelzine (RMUCZJUITONUFY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fomepizole (RIKMMFOAQPJVMX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "metolazone (AQCHWTWZEMGIFD-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "busulfan (COVZYZSDYWQREU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tegafur (WFWLQNSHRPWKFK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fluoxetine (RTHCYVBBDHJXIQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ziprasidone (MVWVFYHBGMAFLY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sulpiride (BGRJTUBHPOOWDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "famotidine (XUFQPHANEAPEMJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sulfameter (GPTONYMQFTZPKC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sulbactam (FKENQMMABCRJMK-RITPCOANSA-N)",
+              "hit": false
+            },
+            {
+              "id": "amoxapine (QWGDMFLQWFTERH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pyrazinamide (IPEHBUMCGVEMRF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pranlukast (NBQKINXMPLXUET-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "deferoxamine (UBQYURCVBFRUQT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "zileuton (MWLSOWXNZPKENC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "oxcarbazepine (CTRLABGOLIVAIY-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Squared error 22",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "saquinavir (QWAXKHKRTORLEM-UGJKXSETSA-N)",
+              "hit": false
+            },
+            {
+              "id": "amiodarone (IYIKLHRQXLHMJQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "moricizine (FUBVWMNBEHXPSU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "azathioprine (LMEKQMALGUDUQG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "olanzapine (KVWDHTXUZHCGIO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "metolazone (AQCHWTWZEMGIFD-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "oxiconazole (QRJJEGAJXVEBNE-HKOYGPOVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "busulfan (COVZYZSDYWQREU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tegafur (WFWLQNSHRPWKFK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fluoxetine (RTHCYVBBDHJXIQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "alfuzosin (WNMJYKCGWZFFKR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "famotidine (XUFQPHANEAPEMJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sulbactam (FKENQMMABCRJMK-RITPCOANSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nitazoxanide (YQNQNVDNTFHQSW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sulfameter (GPTONYMQFTZPKC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pyrazinamide (IPEHBUMCGVEMRF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "zileuton (MWLSOWXNZPKENC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pranlukast (NBQKINXMPLXUET-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "triprolidine (CBEQULMOCCWAQT-WOJGMQOQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "terbinafine (DOMXUEMWDBAQBQ-WEVVVXLNSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Squared error 251",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "saquinavir (QWAXKHKRTORLEM-UGJKXSETSA-N)",
+              "hit": false
+            },
+            {
+              "id": "amiodarone (IYIKLHRQXLHMJQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "methoxamine (WJAJPNHVVFWKKL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "guaifenesin (HSRJKNPTNIJEKV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "phenelzine (RMUCZJUITONUFY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "metolazone (AQCHWTWZEMGIFD-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "disulfiram (AUZONCFQVSMFAP-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "busulfan (COVZYZSDYWQREU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fluoxetine (RTHCYVBBDHJXIQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ziprasidone (MVWVFYHBGMAFLY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sulpiride (BGRJTUBHPOOWDU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "azelastine (MBUVEWMHONZEQD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "amoxapine (QWGDMFLQWFTERH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tolmetin (UPSPUYADGBWSHF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "butoconazole (SWLMUYACZKCSHZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pyrazinamide (IPEHBUMCGVEMRF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "deferoxamine (UBQYURCVBFRUQT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pranlukast (NBQKINXMPLXUET-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "oxcarbazepine (CTRLABGOLIVAIY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nicergoline (YSEXMKHXIOCEJA-FVFQAYNVSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Squared error at 100",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "amiodarone (IYIKLHRQXLHMJQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "olanzapine (KVWDHTXUZHCGIO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "saquinavir (QWAXKHKRTORLEM-UGJKXSETSA-N)",
+              "hit": false
+            },
+            {
+              "id": "methoxamine (WJAJPNHVVFWKKL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "iobenguane (PDWUPXJEEYOOTR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fluoxetine (RTHCYVBBDHJXIQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "oxiconazole (QRJJEGAJXVEBNE-HKOYGPOVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tegafur (WFWLQNSHRPWKFK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "metolazone (AQCHWTWZEMGIFD-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "triclabendazole (NQPDXQQQCQDHHW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "alfuzosin (WNMJYKCGWZFFKR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "reboxetine (CBQGYUDMJHNJBX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "phentolamine (MRBDMNSDAVCSSF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cyproheptadine (JJCFRYNCJDLXIK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tolmetin (UPSPUYADGBWSHF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pyrazinamide (IPEHBUMCGVEMRF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "zileuton (MWLSOWXNZPKENC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "lansoprazole (MJIHNNLFOKEZEW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "bicalutamide (LKJPYSCBVHEWIU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cyanocobalamin (RMRCNWBMXRMIRW-WZHZPDAFSA-L)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Standalone E22 22",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "saquinavir (QWAXKHKRTORLEM-UGJKXSETSA-N)",
+              "hit": false
+            },
+            {
+              "id": "methoxamine (WJAJPNHVVFWKKL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "guaifenesin (HSRJKNPTNIJEKV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "azathioprine (LMEKQMALGUDUQG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "olanzapine (KVWDHTXUZHCGIO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "triclabendazole (NQPDXQQQCQDHHW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "carbimazole (CFOYWRHIYXMDOT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "metolazone (AQCHWTWZEMGIFD-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "busulfan (COVZYZSDYWQREU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tegafur (WFWLQNSHRPWKFK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sulfameter (GPTONYMQFTZPKC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "levetiracetam (HPHUVLMMVZITSG-LURJTMIESA-N)",
+              "hit": false
+            },
+            {
+              "id": "tolmetin (UPSPUYADGBWSHF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nitazoxanide (YQNQNVDNTFHQSW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "famotidine (XUFQPHANEAPEMJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pranlukast (NBQKINXMPLXUET-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cyanocobalamin (RMRCNWBMXRMIRW-WZHZPDAFSA-L)",
+              "hit": false
+            },
+            {
+              "id": "pyrilamine (YECBIJXISLIIDS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "caffeine (RYYVLZVUVIJVGH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "carisoprodol (OFZCIYFFPZCNJE-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Standalone E22 at 100",
+          "hits": 1,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.05,
+            0.05
+          ],
+          "picks": [
+            {
+              "id": "saquinavir (QWAXKHKRTORLEM-UGJKXSETSA-N)",
+              "hit": false
+            },
+            {
+              "id": "methoxamine (WJAJPNHVVFWKKL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tranexamic acid (GYDJEQRTZSCIOI-LJGSYFOKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "iobenguane (PDWUPXJEEYOOTR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "guaifenesin (HSRJKNPTNIJEKV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tegafur (WFWLQNSHRPWKFK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "metolazone (AQCHWTWZEMGIFD-UHFFFAOYSA-N)",
+              "hit": true
+            },
+            {
+              "id": "triclabendazole (NQPDXQQQCQDHHW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chlorthalidone (JIVPVXMEBJLZRO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "oxiconazole (QRJJEGAJXVEBNE-HKOYGPOVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "levetiracetam (HPHUVLMMVZITSG-LURJTMIESA-N)",
+              "hit": false
+            },
+            {
+              "id": "tolmetin (UPSPUYADGBWSHF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "famotidine (XUFQPHANEAPEMJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "clopidogrel (GKTWGGQPFAXNFI-HNNXBMFYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "reboxetine (CBQGYUDMJHNJBX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pranlukast (NBQKINXMPLXUET-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "betahistine (UUQMNUMQCIQDMZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "risedronic acid (IIDJRNMFWXDHID-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "chlorpheniramine (SOYKEARSMXGVTM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "zileuton (MWLSOWXNZPKENC-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Lab average",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "ethacrynic acid (AVOLMBLBETYQHX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "azathioprine (LMEKQMALGUDUQG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "iopanoic acid (OIRFJRBSRORBCM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "proparacaine (KCLANYCVBBTKTO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "lidocaine (NNJVILVZKWQKPM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "venlafaxine (PNVNVHUZROJLTJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ondansetron (FELGMEQIXOGIFQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "trazodone (PHLBKPHSAVXXEF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "indomethacin (CGIGDMFJXJATDK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "diflunisal (HUPFGZXOMWLGNK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cinoxacin (VDUWPHTZYNWKRN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "valproic acid (NIJJYAXOARWZEE-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pemirolast (HIANJWSAHKJQTH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "naftopidil (HRRBJVNMSRJFHQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "flucytosine (XRECTZIEBJDKEO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "allopurinol (OFCNXPDARWKPPY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pranlukast (NBQKINXMPLXUET-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "amiloride (XSDQTOBWRPYKKA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pheniramine (IJHNSHDBIRRJRN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "betahistine (UUQMNUMQCIQDMZ-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Mean",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "erlotinib (AAKJLRGGTJKAMG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "butenafine (ABJKWBDEJIDSJZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ioversol (AMDBBAQNWSUWGN-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "esmolol (AQNDDEOPVVGCPG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "liothyronine (AUYYCJSJGJYCDS-LBPRGKRZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "valsartan (ACWBQPMHZXGDFX-QFIPXVFZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "donepezil (ADEBPBSSDYVVLD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ethambutol (AEUTYOVWOVBAKS-UWVGGRQHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "acamprosate (AFCGFAGUEYAMAO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sulconazole (AFNXATANNDIXLG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "guanethidine (ACGDKVXYNVEAGU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "quinethazone (AGMMTXLNIQSRCG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "lymecycline (AHEVKYYGXVEWNO-UEPZRUIBSA-N)",
+              "hit": false
+            },
+            {
+              "id": "amphotericin b (APKFDSVGJQXUKY-INPOYWNPSA-N)",
+              "hit": false
+            },
+            {
+              "id": "aprepitant (ATALOFNDEOCMKK-OITMNORJSA-N)",
+              "hit": false
+            },
+            {
+              "id": "hexachlorophene (ACGUYXCXAPNIKK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ethionamide (AEOCXXJPGCBFJA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "clarithromycin (AGOYDEPGAOXOCK-KCBOHYOISA-N)",
+              "hit": false
+            },
+            {
+              "id": "paroxetine (AHOUBRCZNHFOSL-YOEHRIQHSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nifurtimox (ARFHIAQFJWUCFH-IZZDOVSWSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "No CellGemma",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "olanzapine (KVWDHTXUZHCGIO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "proparacaine (KCLANYCVBBTKTO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "iopanoic acid (OIRFJRBSRORBCM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "acetaminophen (RZVAJINKPMORJF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "methoxamine (WJAJPNHVVFWKKL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "warfarin (PJVWKTKQMONHTI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "oxiconazole (QRJJEGAJXVEBNE-HKOYGPOVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tinidazole (HJLSLZFTEKNLFI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "carbimazole (CFOYWRHIYXMDOT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nefazodone (VRBKIVRKKCLPHA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ethoxzolamide (OUZWUKMCLIBBOG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sulfameter (GPTONYMQFTZPKC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "norfloxacin (OGJPXUAPXNRGGI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "alfuzosin (WNMJYKCGWZFFKR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nadolol (VWPOSFSPZNDTMJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nicergoline (YSEXMKHXIOCEJA-FVFQAYNVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "viomycin (GXFAIFRPOKBQRV-GHXCTMGLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "mupirocin (MINDHVHHQZYEEK-HBBNESRFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nafcillin (GPXLMGHLHQJAGZ-JTDSTZFVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "gefitinib (XGALLCVXEZPNRQ-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "No CellGemma 22",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "acetaminophen (RZVAJINKPMORJF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "olanzapine (KVWDHTXUZHCGIO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "liothyronine (AUYYCJSJGJYCDS-LBPRGKRZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "methoxamine (WJAJPNHVVFWKKL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "acitretin (IHUNBGSDBOWDMA-AQFIFDHZSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fluoxetine (RTHCYVBBDHJXIQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "droperidol (RMEDXOLNCUSCGS-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "warfarin (PJVWKTKQMONHTI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "oxiconazole (QRJJEGAJXVEBNE-HKOYGPOVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "triclabendazole (NQPDXQQQCQDHHW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "norfloxacin (OGJPXUAPXNRGGI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ethoxzolamide (OUZWUKMCLIBBOG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sulfameter (GPTONYMQFTZPKC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "alfuzosin (WNMJYKCGWZFFKR-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nadolol (VWPOSFSPZNDTMJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "gefitinib (XGALLCVXEZPNRQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nicergoline (YSEXMKHXIOCEJA-FVFQAYNVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "lansoprazole (MJIHNNLFOKEZEW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "viomycin (GXFAIFRPOKBQRV-GHXCTMGLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nafcillin (GPXLMGHLHQJAGZ-JTDSTZFVSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "No CellGemma 251",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "iopanoic acid (OIRFJRBSRORBCM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "proparacaine (KCLANYCVBBTKTO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "olanzapine (KVWDHTXUZHCGIO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "propafenone (JWHAUXFOSRPERK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "felbamate (WKGXYQFOCVYPAC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "warfarin (PJVWKTKQMONHTI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tinidazole (HJLSLZFTEKNLFI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "oxiconazole (QRJJEGAJXVEBNE-HKOYGPOVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "carbimazole (CFOYWRHIYXMDOT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nefazodone (VRBKIVRKKCLPHA-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "ethoxzolamide (OUZWUKMCLIBBOG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sulfameter (GPTONYMQFTZPKC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nefopam (RGPDEAGGEXEMMM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "reboxetine (CBQGYUDMJHNJBX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cyproheptadine (JJCFRYNCJDLXIK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nicergoline (YSEXMKHXIOCEJA-FVFQAYNVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "naproxen (CMWTZPSULFXXJA-VIFPVBQESA-N)",
+              "hit": false
+            },
+            {
+              "id": "betahistine (UUQMNUMQCIQDMZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "viomycin (GXFAIFRPOKBQRV-GHXCTMGLSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nafcillin (GPXLMGHLHQJAGZ-JTDSTZFVSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "No generated state",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "saquinavir (QWAXKHKRTORLEM-UGJKXSETSA-N)",
+              "hit": false
+            },
+            {
+              "id": "azathioprine (LMEKQMALGUDUQG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "phenelzine (RMUCZJUITONUFY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tranexamic acid (GYDJEQRTZSCIOI-LJGSYFOKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "guaifenesin (HSRJKNPTNIJEKV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "carbimazole (CFOYWRHIYXMDOT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "triclabendazole (NQPDXQQQCQDHHW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fluoxetine (RTHCYVBBDHJXIQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "oxiconazole (QRJJEGAJXVEBNE-HKOYGPOVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "acyclovir (MKUXAQIIEYXACX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tolmetin (UPSPUYADGBWSHF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pramoxine (DQKXQSGTHWVTAD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "famotidine (XUFQPHANEAPEMJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "terazosin (VCKUSRYTPJJLNI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "sulbactam (FKENQMMABCRJMK-RITPCOANSA-N)",
+              "hit": false
+            },
+            {
+              "id": "zileuton (MWLSOWXNZPKENC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cefoxitin (WZOZEZRFJCJXNZ-ZBFHGGJFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pranlukast (NBQKINXMPLXUET-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "indapamide (NDDAHWYSQHTHNT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "molindone (KLPWJLBORRMFGK-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "No generated state 251",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "saquinavir (QWAXKHKRTORLEM-UGJKXSETSA-N)",
+              "hit": false
+            },
+            {
+              "id": "azathioprine (LMEKQMALGUDUQG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "phenelzine (RMUCZJUITONUFY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "molsidomine (XLFWDASMENKTKL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tranexamic acid (GYDJEQRTZSCIOI-LJGSYFOKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "busulfan (COVZYZSDYWQREU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "oxiconazole (QRJJEGAJXVEBNE-HKOYGPOVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "carbimazole (CFOYWRHIYXMDOT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fluoxetine (RTHCYVBBDHJXIQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "triclabendazole (NQPDXQQQCQDHHW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "azelastine (MBUVEWMHONZEQD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "famotidine (XUFQPHANEAPEMJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pramoxine (DQKXQSGTHWVTAD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dipyridamole (IZEKFCXSFNUWAM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tolmetin (UPSPUYADGBWSHF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cefoxitin (WZOZEZRFJCJXNZ-ZBFHGGJFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pranlukast (NBQKINXMPLXUET-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "zileuton (MWLSOWXNZPKENC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "indapamide (NDDAHWYSQHTHNT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "molindone (KLPWJLBORRMFGK-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN E22",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "saquinavir (QWAXKHKRTORLEM-UGJKXSETSA-N)",
+              "hit": false
+            },
+            {
+              "id": "guaifenesin (HSRJKNPTNIJEKV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "methoxamine (WJAJPNHVVFWKKL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "phenelzine (RMUCZJUITONUFY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tranexamic acid (GYDJEQRTZSCIOI-LJGSYFOKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "carbimazole (CFOYWRHIYXMDOT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fluoxetine (RTHCYVBBDHJXIQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "oxiconazole (QRJJEGAJXVEBNE-HKOYGPOVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "triclabendazole (NQPDXQQQCQDHHW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tegafur (WFWLQNSHRPWKFK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "levetiracetam (HPHUVLMMVZITSG-LURJTMIESA-N)",
+              "hit": false
+            },
+            {
+              "id": "terazosin (VCKUSRYTPJJLNI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tolmetin (UPSPUYADGBWSHF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pramoxine (DQKXQSGTHWVTAD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "azelastine (MBUVEWMHONZEQD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "zileuton (MWLSOWXNZPKENC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pranlukast (NBQKINXMPLXUET-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cefoxitin (WZOZEZRFJCJXNZ-ZBFHGGJFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pyrazinamide (IPEHBUMCGVEMRF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "indapamide (NDDAHWYSQHTHNT-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN E22 251",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "saquinavir (QWAXKHKRTORLEM-UGJKXSETSA-N)",
+              "hit": false
+            },
+            {
+              "id": "guaifenesin (HSRJKNPTNIJEKV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "methoxamine (WJAJPNHVVFWKKL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "phenelzine (RMUCZJUITONUFY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tranexamic acid (GYDJEQRTZSCIOI-LJGSYFOKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "oxiconazole (QRJJEGAJXVEBNE-HKOYGPOVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "carbimazole (CFOYWRHIYXMDOT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fluoxetine (RTHCYVBBDHJXIQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "busulfan (COVZYZSDYWQREU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "triclabendazole (NQPDXQQQCQDHHW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "famotidine (XUFQPHANEAPEMJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "levetiracetam (HPHUVLMMVZITSG-LURJTMIESA-N)",
+              "hit": false
+            },
+            {
+              "id": "terazosin (VCKUSRYTPJJLNI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "azelastine (MBUVEWMHONZEQD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pramoxine (DQKXQSGTHWVTAD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "zileuton (MWLSOWXNZPKENC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cefoxitin (WZOZEZRFJCJXNZ-ZBFHGGJFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pranlukast (NBQKINXMPLXUET-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pyrazinamide (IPEHBUMCGVEMRF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "molindone (KLPWJLBORRMFGK-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Single ridge",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "olanzapine (KVWDHTXUZHCGIO-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "amiodarone (IYIKLHRQXLHMJQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "saquinavir (QWAXKHKRTORLEM-UGJKXSETSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cefpiramide (PWAUCHMQEXVFJR-PMAPCBKXSA-N)",
+              "hit": false
+            },
+            {
+              "id": "phenelzine (RMUCZJUITONUFY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fluoxetine (RTHCYVBBDHJXIQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tegafur (WFWLQNSHRPWKFK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "oxiconazole (QRJJEGAJXVEBNE-HKOYGPOVSA-N)",
+              "hit": false
+            },
+            {
+              "id": "anastrozole (YBBLVLTVTVSKRW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "calcipotriene (LWQQLNNNIPYSNX-UROSTWAQSA-N)",
+              "hit": false
+            },
+            {
+              "id": "phentolamine (MRBDMNSDAVCSSF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "nitazoxanide (YQNQNVDNTFHQSW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "reboxetine (CBQGYUDMJHNJBX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "norfloxacin (OGJPXUAPXNRGGI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cyproheptadine (JJCFRYNCJDLXIK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "zileuton (MWLSOWXNZPKENC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "betahistine (UUQMNUMQCIQDMZ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pyrazinamide (IPEHBUMCGVEMRF-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "histamine (NTYJJOPFIAHURM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "indapamide (NDDAHWYSQHTHNT-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Standalone E22",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "saquinavir (QWAXKHKRTORLEM-UGJKXSETSA-N)",
+              "hit": false
+            },
+            {
+              "id": "methoxamine (WJAJPNHVVFWKKL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "guaifenesin (HSRJKNPTNIJEKV-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "phenelzine (RMUCZJUITONUFY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "azathioprine (LMEKQMALGUDUQG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "carbimazole (CFOYWRHIYXMDOT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "busulfan (COVZYZSDYWQREU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fluoxetine (RTHCYVBBDHJXIQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "triclabendazole (NQPDXQQQCQDHHW-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "acyclovir (MKUXAQIIEYXACX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "levetiracetam (HPHUVLMMVZITSG-LURJTMIESA-N)",
+              "hit": false
+            },
+            {
+              "id": "famotidine (XUFQPHANEAPEMJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pramoxine (DQKXQSGTHWVTAD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dipyridamole (IZEKFCXSFNUWAM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "terazosin (VCKUSRYTPJJLNI-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pranlukast (NBQKINXMPLXUET-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "caffeine (RYYVLZVUVIJVGH-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cyanocobalamin (RMRCNWBMXRMIRW-WZHZPDAFSA-L)",
+              "hit": false
+            },
+            {
+              "id": "ceforanide (SLAYUXIURFNXPG-CRAIPNDOSA-N)",
+              "hit": false
+            },
+            {
+              "id": "azithromycin (MQTOSJVFKKJCRP-BICOPXKESA-N)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Standalone E22 251",
+          "hits": 0,
+          "budget": 20,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.0,
+            0.0
+          ],
+          "picks": [
+            {
+              "id": "saquinavir (QWAXKHKRTORLEM-UGJKXSETSA-N)",
+              "hit": false
+            },
+            {
+              "id": "methoxamine (WJAJPNHVVFWKKL-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "phenelzine (RMUCZJUITONUFY-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "tranexamic acid (GYDJEQRTZSCIOI-LJGSYFOKSA-N)",
+              "hit": false
+            },
+            {
+              "id": "azathioprine (LMEKQMALGUDUQG-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "carbimazole (CFOYWRHIYXMDOT-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "busulfan (COVZYZSDYWQREU-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "fluoxetine (RTHCYVBBDHJXIQ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "acyclovir (MKUXAQIIEYXACX-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "clotrimazole (VNFPBHJOKIVQEB-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "dipyridamole (IZEKFCXSFNUWAM-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "famotidine (XUFQPHANEAPEMJ-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "levetiracetam (HPHUVLMMVZITSG-LURJTMIESA-N)",
+              "hit": false
+            },
+            {
+              "id": "nelarabine (IXOXBSCIXZEQEQ-UHTZMRCNSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pramoxine (DQKXQSGTHWVTAD-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "zileuton (MWLSOWXNZPKENC-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pranlukast (NBQKINXMPLXUET-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "cefoxitin (WZOZEZRFJCJXNZ-ZBFHGGJFSA-N)",
+              "hit": false
+            },
+            {
+              "id": "molindone (KLPWJLBORRMFGK-UHFFFAOYSA-N)",
+              "hit": false
+            },
+            {
+              "id": "pyrazinamide (IPEHBUMCGVEMRF-UHFFFAOYSA-N)",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-20-paired-signals/round.json": "431b1865e535c34d6aaccd5e9fd904a3a59159599a3307288181d7ced919a130",
+        "research/rounds/2026-12-20-paired-signals/picks.json": "b018cd36e95ca236b48f1c789a70624732d7c11a25b4662be8ac1483e004be88",
+        "research/treatment/current_v17/PAIRED_PLAN.md": "85700e5f3eb436007a4a37beb8e70e389f1fcac6ec1b0b6c6ec54bef136ddf80",
+        "research/rounds/2026-12-20-paired-signals/outcomes.csv": "bcbcd61d640f066eda2f12db25e42443918c8cd77b9c48ced6d98da7aa29d708"
       }
     },
     {

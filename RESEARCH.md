@@ -63,6 +63,10 @@ We gave 33 methods the same 428 medicines. For each of their ten picks, we compa
 
 ![Of 161 drugs, 14 passed on average, one held up on every plate at two levels, and none passed growth too.](docs/repeat-levels.svg)
 
+**The paired model missed all eight drugs that raised growth in both airway donors.** It also missed all 35 low-growth warnings on a separate list. Each list had 20 places. [Compare 20 picks](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PAIRED.md)
+
+![The paired model ordered 57% of higher-growth pairs correctly but found none in its 20 picks. The starting model found one.](docs/paired-models.svg)
+
 **Earlier medicine list. We checked 123 medicines at two amounts, up from 45.** None passed the repeat gene test. [Another 50 fell short at one amount](https://difflabai.github.io/copd-perturb-gan/comparisons/#gemma). For 65 of the 68 incomplete pairs, [we now have training examples at both amounts](https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=bothtrained&disease=copd). We still need results in the lung cells.
 
 **Which picks held up in airway cells?** Letting ParticleGAN choose a new rule every time found eight repeated gene responses in ten picks. Keeping the best starting rule found five. Using all the RNA alone also got eight. No medicine passed the stricter check at two plausible amounts. [See the test](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/BRONCHIAL.md)
@@ -2890,6 +2894,57 @@ Favorable estimate on one specified primary measure with a two-sided P below 0.0
 | Compressed change | 1 / 5 | 2 |
 | ParticleGAN v21 | 1 / 5 | 2 |
 
+### Low cell activity · paired ParticleGAN
+
+Low cell activity in the earlier screen. No patient outcomes. Predict two lab measurements. Hold out chemical families and select five per group. [Source](research/treatment/current_v17/PAIRED_PLAN.md) · [Registered lists](research/rounds/2026-12-20-paired/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Input Chemistry neighbors | 3 / 20 | 0 |
+| Full lab average | 2 / 20 | 0 |
+| Input Image change | 2 / 20 | 0 |
+| Lab average | 2 / 20 | 0 |
+| Full single ridge | 1 / 20 | 0 |
+| Input CellGemma generated ridge | 1 / 20 | 0 |
+| Input CellGemma measured ridge | 1 / 20 | 0 |
+| Input CellGemma projected ridge | 1 / 20 | 0 |
+| Input CellGemma reference length | 1 / 20 | 0 |
+| Input Chemistry ridge | 1 / 20 | 0 |
+| Input Count at 10 | 1 / 20 | 0 |
+| Input Count at 3.33 | 1 / 20 | 0 |
+| Input Image agreement | 1 / 20 | 0 |
+| Mean | 1 / 20 | 0 |
+| No CellGemma 22 | 1 / 20 | 0 |
+| No generated state | 1 / 20 | 0 |
+| No generated state 22 | 1 / 20 | 0 |
+| ParticleGAN E22 22 | 1 / 20 | 0 |
+| ParticleGAN E22 251 | 1 / 20 | 0 |
+| Ridge | 1 / 20 | 0 |
+| Standalone E22 | 1 / 20 | 0 |
+| Standalone E22 251 | 1 / 20 | 0 |
+| Input CellGemma generated length | 0 / 20 | 0 |
+| Input CellGemma measured length | 0 / 20 | 0 |
+| Input CellGemma projected length | 0 / 20 | 0 |
+| Input CellGemma reference ridge | 0 / 20 | 0 |
+| Input Image ridge | 0 / 20 | 0 |
+| Input RNA ridge | 0 / 20 | 0 |
+| No CellGemma | 0 / 20 | 0 |
+| No CellGemma 251 | 0 / 20 | 0 |
+| No CellGemma at 100 | 0 / 20 | 0 |
+| No generated state 251 | 0 / 20 | 0 |
+| No generated state at 100 | 0 / 20 | 0 |
+| ParticleGAN E22 | 0 / 20 | 0 |
+| ParticleGAN E22 at 100 | 0 / 20 | 0 |
+| ParticleGAN v21 search | 0 / 20 | 0 |
+| Ridge with guard | 0 / 20 | 0 |
+| Single ridge | 0 / 20 | 0 |
+| Squared error | 0 / 20 | 0 |
+| Squared error 22 | 0 / 20 | 0 |
+| Squared error 251 | 0 / 20 | 0 |
+| Squared error at 100 | 0 / 20 | 0 |
+| Standalone E22 22 | 0 / 20 | 0 |
+| Standalone E22 at 100 | 0 / 20 | 0 |
+
 ### Do fair training comparisons keep useful airway measurements?
 
 Positive direct bronchial RNA direction twice. No measurement of function or health. Repeat on the same 72 conditions. Exclude both training families before comparing their scores. [Source](research/treatment/current_v17/VOTE_PLAN.md) · [Registered lists](research/rounds/2026-12-20-paired-responses/picks.json)
@@ -2971,6 +3026,39 @@ Positive direct bronchial RNA direction twice. No measurement of function or hea
 | Paired signed / Random search | 3 / 10 | 0 |
 | Vote A549 RNA | 3 / 10 | 0 |
 | Single signed / Random search | 2 / 10 | 0 |
+
+### Higher airway growth in two donors · paired ParticleGAN
+
+Higher airway growth in two donors in the earlier screen. No patient outcomes. Predict two lab measurements. Hold out chemical families and select five per group. [Source](research/treatment/current_v17/PAIRED_PLAN.md) · [Registered lists](research/rounds/2026-12-20-paired-signals/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| No CellGemma at 100 | 1 / 20 | 0 |
+| No generated state 22 | 1 / 20 | 0 |
+| No generated state at 100 | 1 / 20 | 0 |
+| ParticleGAN E22 22 | 1 / 20 | 0 |
+| ParticleGAN E22 at 100 | 1 / 20 | 0 |
+| ParticleGAN v21 search | 1 / 20 | 0 |
+| Ridge | 1 / 20 | 0 |
+| Ridge with guard | 1 / 20 | 0 |
+| Squared error | 1 / 20 | 0 |
+| Squared error 22 | 1 / 20 | 0 |
+| Squared error 251 | 1 / 20 | 0 |
+| Squared error at 100 | 1 / 20 | 0 |
+| Standalone E22 22 | 1 / 20 | 0 |
+| Standalone E22 at 100 | 1 / 20 | 0 |
+| Lab average | 0 / 20 | 0 |
+| Mean | 0 / 20 | 0 |
+| No CellGemma | 0 / 20 | 0 |
+| No CellGemma 22 | 0 / 20 | 0 |
+| No CellGemma 251 | 0 / 20 | 0 |
+| No generated state | 0 / 20 | 0 |
+| No generated state 251 | 0 / 20 | 0 |
+| ParticleGAN E22 | 0 / 20 | 0 |
+| ParticleGAN E22 251 | 0 / 20 | 0 |
+| Single ridge | 0 / 20 | 0 |
+| Standalone E22 | 0 / 20 | 0 |
+| Standalone E22 251 | 0 / 20 | 0 |
 
 ### COPD · does the full response help us choose?
 
