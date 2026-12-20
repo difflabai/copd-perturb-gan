@@ -63,6 +63,10 @@ We gave 33 methods the same 428 medicines. For each of their ten picks, we compa
 
 ![Of 161 drugs, 14 passed on average, one held up on every plate at two levels, and none passed growth too.](docs/repeat-levels.svg)
 
+**ParticleGAN found 11 repeat gene signals in 20 picks. Random mixtures found 12.** Acyclovir passed twice at one concentration. The other six levels missed. We found no new treatment lead. [Check acyclovir and all 3,310 compounds](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/RETEST.md)
+
+![COPD repeat RNA hits in 20 choices. ParticleGAN 11, first reading 9 and fresh mixtures 12.](docs/retest-picks.svg)
+
 **The paired model missed all eight drugs that raised growth in both airway donors.** It also missed all 35 low-growth warnings on a separate list. Each list had 20 places. [Compare 20 picks](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PAIRED.md)
 
 ![The paired model ordered 57% of higher-growth pairs correctly but found none in its 20 picks. The starting model found one.](docs/paired-models.svg)
@@ -3162,6 +3166,71 @@ Positive measured RNA direction in two bronchial readings at one amount. No func
 | No generator contexts / Random search 22 | 3 / 10 | 0 |
 | No generator contexts / Random search 251 | 3 / 10 | 0 |
 | All / Replace starter | 2 / 10 | 0 |
+
+### COPD · which first readings justify a retest?
+
+Above the fixed gene activity threshold on another plate. This does not establish a treatment effect. Retrospective development study. Hold out entire series and chemical families. Five choices per group, 20 in total. [Source](research/treatment/current_v17/RETEST_PLAN.md) · [Registered lists](research/rounds/2026-12-20-retest/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Average precision / Example mean | 12 / 20 | 0 |
+| Average precision / Local | 12 / 20 | 0 |
+| Average precision / ParticleGAN 22 | 12 / 20 | 0 |
+| Average precision / Starting winner | 12 / 20 | 0 |
+| Fresh | 12 / 20 | 0 |
+| Average precision / Forced ParticleGAN | 11 / 20 | 0 |
+| Average precision / Fresh | 11 / 20 | 0 |
+| Average precision / ParticleGAN | 11 / 20 | 0 |
+| Average precision / ParticleGAN 251 | 11 / 20 | 0 |
+| Example mean | 11 / 20 | 0 |
+| Forced ParticleGAN | 11 / 20 | 0 |
+| Ordering / ParticleGAN | 11 / 20 | 0 |
+| ParticleGAN | 11 / 20 | 0 |
+| ParticleGAN 22 | 11 / 20 | 0 |
+| Compressed | 10 / 20 | 0 |
+| Generated | 10 / 20 | 0 |
+| Ordering / Forced ParticleGAN | 10 / 20 | 0 |
+| Ordering / Fresh | 10 / 20 | 0 |
+| Ordering / Local | 10 / 20 | 0 |
+| Solvent | 10 / 20 | 0 |
+| Starting winner | 10 / 20 | 0 |
+| Without generated / Example mean | 10 / 20 | 0 |
+| Without generated / Local | 10 / 20 | 0 |
+| Without profiles / Example mean | 10 / 20 | 0 |
+| Without profiles / Forced ParticleGAN | 10 / 20 | 0 |
+| Direct | 9 / 20 | 0 |
+| First and level | 9 / 20 | 0 |
+| Local | 9 / 20 | 0 |
+| Ordering / Example mean | 9 / 20 | 0 |
+| Ordering / ParticleGAN 22 | 9 / 20 | 0 |
+| Ordering / ParticleGAN 251 | 9 / 20 | 0 |
+| Ordering / Starting winner | 9 / 20 | 0 |
+| ParticleGAN 251 | 9 / 20 | 0 |
+| Without generated / Fresh | 9 / 20 | 0 |
+| Equal vote | 8 / 20 | 0 |
+| RNA signs | 8 / 20 | 0 |
+| Without generated / Forced ParticleGAN | 8 / 20 | 0 |
+| Without generated / Starting winner | 8 / 20 | 0 |
+| Without profiles / Fresh | 8 / 20 | 0 |
+| Without profiles / Local | 8 / 20 | 0 |
+| Without profiles / ParticleGAN | 8 / 20 | 0 |
+| Without profiles / ParticleGAN 22 | 8 / 20 | 0 |
+| Without profiles / ParticleGAN 251 | 8 / 20 | 0 |
+| Without profiles / Starting winner | 8 / 20 | 0 |
+| RNA cubic | 7 / 20 | 0 |
+| Without generated / ParticleGAN | 7 / 20 | 0 |
+| Without generated / ParticleGAN 22 | 7 / 20 | 0 |
+| Fitted mixture | 6 / 20 | 0 |
+| RNA 10 | 6 / 20 | 0 |
+| RNA event | 6 / 20 | 0 |
+| Without generated / ParticleGAN 251 | 6 / 20 | 0 |
+| RNA 1 | 5 / 20 | 0 |
+| RNA ranks | 5 / 20 | 0 |
+| RNA 0.1 | 4 / 20 | 0 |
+| RNA quadratic | 4 / 20 | 0 |
+| RNA neighbors | 3 / 20 | 0 |
+| Chemical ridge | 2 / 20 | 0 |
+| RNA size | 1 / 20 | 0 |
 
 <!-- end follow-ups -->
 
