@@ -2,6 +2,8 @@
 
 **No new use emerged.** On our earlier [airflow test](TRIALS.md) four of four picks beat placebo. We asked a different question this time. Did treatment make breathing less of a burden in daily life? We ran new rankings for that question. They have different drugs and trials. We can’t carry the four earlier successes across.
 
+**None of our picks passed twice.** Only one of 18 drugs with a second trial passed both tests. That result depended on which analysis we used. [Compare the 18 pairs](RECOVERY.md)
+
 ![One possible benefit in four picks with either method. The two lists share revefenacin and the same two missing tests.](../../../docs/everyday.svg)
 
 ### A result that changes when we ask how sure we are
