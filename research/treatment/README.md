@@ -41,6 +41,10 @@
 
 ![In 20 picks the previous model got 14 passes, the starting rule 13, the new model 12 and the weakest test rule 15.](../../docs/test-components.svg)
 
+**The blood score tracked reduced airflow. It didn’t help predict walking distance.** We tested it in 67 former smokers with COPD from another study. Using their clinical measurements alone gave slightly smaller errors. We wouldn’t choose a steroid on this evidence. [Check what the blood model learned](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/BLOOD.md)
+
+![With clinical information alone the average walk prediction missed by 310 distance units. With ParticleGAN it missed by 312. Lower is better.](../../docs/blood-test.svg)
+
 **Other tissues missed most airway warnings.** Of 30 compounds that slowed airway growth, 24 raised no warning in bone cells or neurons. ParticleGAN caught 0 in 20 picks. We still need growth and function measured in the airways. [Compare the same 774 compounds](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/THREE.md)
 
 ![ParticleGAN found no low-growth warnings in 20 picks. A rule trained on just the other two tissues caught one.](../../docs/three-checks.svg)
