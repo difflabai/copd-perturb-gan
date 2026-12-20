@@ -1,0 +1,37 @@
+{
+  "environment": {
+    "attention": "sdpa",
+    "hardware": "NVIDIA RTX A6000",
+    "model": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "bfloat16",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.25.1"
+  },
+  "new": 852,
+  "rows": 852,
+  "sign_tokens": [
+    236862,
+    236772,
+    900,
+    753
+  ],
+  "source": {
+    "../generate.py": "bb265757ac76d13836e3a928fe10890a7dde5a7733209c6554be58bd5eafb8a5",
+    "blood/directions.json": "ff976ee81c8bb9cf94348b6e4bb2345f4a8c273e710a959334c8b19306a38878",
+    "blood/inputs.csv.gz": "293be59cfe20f631cf560c8d8bc884173ee9cd298a81d6a44ea74b44362ec33d",
+    "blood_first.py": "0621f77dffab62b41796712756422fe1116eb312076d94ef368d68c4312b387d"
+  },
+  "stats": "fd259c902d8cc9b3a1d5279b62c51279374874e500075f99cf4aa1557b180e94",
+  "stop": [
+    1,
+    106
+  ],
+  "vectors": {
+    "324136_complete": "c11ae7f45f0c9798e4a12f4e8db8a4982e6ca1e8701e8e99414e7f169138766c",
+    "324136_direct": "bc859f20f8763ee7d9cf261228d2e38ec6204a60a1d50b04b07538ba4f97d1ce",
+    "324136_generated": "4592ead01e50da6a844ba354acef1a35563ec0b53da35276f488fef0ed643216",
+    "324136_projected": "27e1732bc6667cd786b475bff3fdfa4c3af3f2a7e8cf6e5795dcfa2729e1d1e1",
+    "tissue": "4763b2eb7e4ae059cb0bfe084247640520d8fc71f3a1fc68021fcc234723e2dc",
+    "vehicle": "271d34aaf7e353289d79d369327e323a838999118e5c38f11b7a9503293f76dc"
+  }
+}
