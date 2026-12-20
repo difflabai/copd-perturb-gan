@@ -79,6 +79,10 @@ We gave 33 methods the same 428 medicines. For each of their ten picks, we compa
 
 ![With clinical information alone the average walk prediction missed by 310 distance units. With ParticleGAN it missed by 312. Lower is better.](docs/blood-test.svg)
 
+**No drug cleared the blood test in all three people.** Only nine of 121 cleared the RNA bar even once. In a separate check, another lab’s data helped us tell drugs apart. [Compare the 121 drugs](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/BLOOD_DRUGS.md)
+
+![Matching drugs in pairs on 107 shared drugs. Chance 50%, ParticleGAN and CellGemma 50.7%, another lab 63.9%, the other two donors 72.5%.](docs/blood-drugs.svg)
+
 **Other tissues missed most airway warnings.** Of 30 compounds that slowed airway growth, 24 raised no warning in bone cells or neurons. ParticleGAN caught 0 in 20 picks. We still need growth and function measured in the airways. [Compare the same 774 compounds](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/THREE.md)
 
 ![ParticleGAN found no low-growth warnings in 20 picks. A rule trained on just the other two tissues caught one.](docs/three-checks.svg)
@@ -2845,6 +2849,104 @@ Higher four-day airway growth reporter in donor 2a. No claim of repair. Five per
 | Pairs without first / ParticleGAN 251 | 0 / 20 | 0 |
 | Pairs without first / Starting winner | 0 / 20 | 0 |
 | RNA ridge | 0 / 20 | 0 |
+
+### COPD · all blood tests
+
+A pass means an opposing gene change in all three people with a check on cell proportions at 1 µM. This cannot show treatment benefit. Ten choices from 121 drugs. Retrospective test. [Source](research/treatment/current_v17/BLOOD_PLAN.md) · [Registered lists](research/rounds/2026-12-20-blood-all/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| All genes with CellGemma | 0 / 10 | 0 |
+| Alphabetical | 0 / 10 | 0 |
+| Compressed with CellGemma | 0 / 10 | 0 |
+| Control cells with CellGemma | 0 / 10 | 0 |
+| Control cells without blank correction | 0 / 10 | 0 |
+| Earlier tissue with CellGemma | 0 / 10 | 0 |
+| ParticleGAN with CellGemma | 0 / 10 | 0 |
+| ParticleGAN without blank correction | 0 / 10 | 0 |
+| Selected genes with CellGemma | 0 / 10 | 0 |
+
+### COPD · two screens at similar amounts
+
+A pass means an opposing gene change in all three people with a check on cell proportions at 1 µM. This cannot show treatment benefit. Ten choices from 107 drugs. Retrospective test. [Source](research/treatment/current_v17/BLOOD_SECOND_PLAN.md) · [Registered lists](research/rounds/2026-12-20-blood-compare/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| All genes with CellGemma | 0 / 10 | 0 |
+| Alphabetical | 0 / 10 | 0 |
+| Average of starting finalists | 0 / 10 | 0 |
+| Best single score in training | 0 / 10 | 0 |
+| Best starting weights | 0 / 10 | 0 |
+| Compressed with CellGemma | 0 / 10 | 0 |
+| Control cells with CellGemma | 0 / 10 | 0 |
+| Control cells without blank correction | 0 / 10 | 0 |
+| Earlier tissue with CellGemma | 0 / 10 | 0 |
+| Equal weights | 0 / 10 | 0 |
+| LINCS with inferred genes, ParticleGAN | 0 / 10 | 0 |
+| LINCS with inferred genes, all | 0 / 10 | 0 |
+| LINCS with inferred genes, compressed | 0 / 10 | 0 |
+| LINCS with inferred genes, selected | 0 / 10 | 0 |
+| LINCS, ParticleGAN | 0 / 10 | 0 |
+| LINCS, all | 0 / 10 | 0 |
+| LINCS, compressed | 0 / 10 | 0 |
+| LINCS, selected | 0 / 10 | 0 |
+| Measured and CellGemma plus LINCS | 0 / 10 | 0 |
+| Measured pair with inferred genes | 0 / 10 | 0 |
+| ParticleGAN and CellGemma plus LINCS | 0 / 10 | 0 |
+| ParticleGAN pair with inferred genes | 0 / 10 | 0 |
+| ParticleGAN search, run 1 | 0 / 10 | 0 |
+| ParticleGAN search, run 2 | 0 / 10 | 0 |
+| ParticleGAN weight search | 0 / 10 | 0 |
+| ParticleGAN with CellGemma | 0 / 10 | 0 |
+| ParticleGAN without blank correction | 0 / 10 | 0 |
+| Proposals only, run 1 | 0 / 10 | 0 |
+| Proposals only, run 2 | 0 / 10 | 0 |
+| Proposed weights only | 0 / 10 | 0 |
+| Random search | 0 / 10 | 0 |
+| Selected genes with CellGemma | 0 / 10 | 0 |
+| Six inputs without generation | 0 / 10 | 0 |
+| Small changes to finalists | 0 / 10 | 0 |
+
+### COPD · two screens at the same amount
+
+A pass means an opposing gene change in all three people with a check on cell proportions at 1 µM. This cannot show treatment benefit. Ten choices from 32 drugs. Retrospective test. [Source](research/treatment/current_v17/BLOOD_SECOND_PLAN.md) · [Registered lists](research/rounds/2026-12-20-blood-exact/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| All genes with CellGemma | 0 / 10 | 0 |
+| Alphabetical | 0 / 10 | 0 |
+| Average of starting finalists | 0 / 10 | 0 |
+| Best single score in training | 0 / 10 | 0 |
+| Best starting weights | 0 / 10 | 0 |
+| Compressed with CellGemma | 0 / 10 | 0 |
+| Control cells with CellGemma | 0 / 10 | 0 |
+| Control cells without blank correction | 0 / 10 | 0 |
+| Earlier tissue with CellGemma | 0 / 10 | 0 |
+| Equal weights | 0 / 10 | 0 |
+| LINCS with inferred genes, ParticleGAN | 0 / 10 | 0 |
+| LINCS with inferred genes, all | 0 / 10 | 0 |
+| LINCS with inferred genes, compressed | 0 / 10 | 0 |
+| LINCS with inferred genes, selected | 0 / 10 | 0 |
+| LINCS, ParticleGAN | 0 / 10 | 0 |
+| LINCS, all | 0 / 10 | 0 |
+| LINCS, compressed | 0 / 10 | 0 |
+| LINCS, selected | 0 / 10 | 0 |
+| Measured and CellGemma plus LINCS | 0 / 10 | 0 |
+| Measured pair with inferred genes | 0 / 10 | 0 |
+| ParticleGAN and CellGemma plus LINCS | 0 / 10 | 0 |
+| ParticleGAN pair with inferred genes | 0 / 10 | 0 |
+| ParticleGAN search, run 1 | 0 / 10 | 0 |
+| ParticleGAN search, run 2 | 0 / 10 | 0 |
+| ParticleGAN weight search | 0 / 10 | 0 |
+| ParticleGAN with CellGemma | 0 / 10 | 0 |
+| ParticleGAN without blank correction | 0 / 10 | 0 |
+| Proposals only, run 1 | 0 / 10 | 0 |
+| Proposals only, run 2 | 0 / 10 | 0 |
+| Proposed weights only | 0 / 10 | 0 |
+| Random search | 0 / 10 | 0 |
+| Selected genes with CellGemma | 0 / 10 | 0 |
+| Six inputs without generation | 0 / 10 | 0 |
+| Small changes to finalists | 0 / 10 | 0 |
 
 ### COPD · can other cells pick a bronchial response?
 

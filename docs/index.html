@@ -133,6 +133,8 @@
 <p><img src="test-components.svg" alt="In 20 picks the previous model got 14 passes, the starting rule 13, the new model 12 and the weakest test rule 15." /></p>
 <p><strong>The blood score tracked reduced airflow. It didn’t help predict walking distance.</strong> We tested it in 67 former smokers with COPD from another study. Using their clinical measurements alone gave slightly smaller errors. We wouldn’t choose a steroid on this evidence. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/BLOOD.md">Check what the blood model learned</a></p>
 <p><img src="blood-test.svg" alt="With clinical information alone the average walk prediction missed by 310 distance units. With ParticleGAN it missed by 312. Lower is better." /></p>
+<p><strong>No drug cleared the blood test in all three people.</strong> Only nine of 121 cleared the RNA bar even once. In a separate check, another lab’s data helped us tell drugs apart. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/BLOOD_DRUGS.md">Compare the 121 drugs</a></p>
+<p><img src="blood-drugs.svg" alt="Matching drugs in pairs on 107 shared drugs. Chance 50%, ParticleGAN and CellGemma 50.7%, another lab 63.9%, the other two donors 72.5%." /></p>
 <p><strong>Other tissues missed most airway warnings.</strong> Of 30 compounds that slowed airway growth, 24 raised no warning in bone cells or neurons. ParticleGAN caught 0 in 20 picks. We still need growth and function measured in the airways. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/THREE.md">Compare the same 774 compounds</a></p>
 <p><img src="three-checks.svg" alt="ParticleGAN found no low-growth warnings in 20 picks. A rule trained on just the other two tissues caught one." /></p>
 <p><strong>A second library gave us three growth signals worth explaining.</strong> Apigenin, genistein and resveratrol repeated with fresh material. None cleared the cutoff at one tenth the concentration. A simple chemistry model picked all three. ParticleGAN found two only when it had examples from related drugs. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/LIBRARY.md">Check the doses and the candidate list</a></p>
@@ -12503,6 +12505,436 @@
 <tr>
 <td>RNA ridge</td>
 <td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="copd--all-blood-tests" class="level3">
+<h3>COPD · all blood tests</h3>
+<p>A pass means an opposing gene change in all three people with a check on cell proportions at 1 µM. This cannot show treatment benefit. Ten choices from 121 drugs. Retrospective test. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/BLOOD_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-20-blood-all/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>All genes with CellGemma</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Alphabetical</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed with CellGemma</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Control cells with CellGemma</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Control cells without blank correction</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Earlier tissue with CellGemma</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN with CellGemma</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN without blank correction</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Selected genes with CellGemma</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="copd--two-screens-at-similar-amounts" class="level3">
+<h3>COPD · two screens at similar amounts</h3>
+<p>A pass means an opposing gene change in all three people with a check on cell proportions at 1 µM. This cannot show treatment benefit. Ten choices from 107 drugs. Retrospective test. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/BLOOD_SECOND_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-20-blood-compare/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>All genes with CellGemma</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Alphabetical</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Average of starting finalists</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Best single score in training</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Best starting weights</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed with CellGemma</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Control cells with CellGemma</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Control cells without blank correction</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Earlier tissue with CellGemma</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Equal weights</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>LINCS with inferred genes, ParticleGAN</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>LINCS with inferred genes, all</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>LINCS with inferred genes, compressed</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>LINCS with inferred genes, selected</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>LINCS, ParticleGAN</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>LINCS, all</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>LINCS, compressed</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>LINCS, selected</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured and CellGemma plus LINCS</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured pair with inferred genes</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN and CellGemma plus LINCS</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN pair with inferred genes</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN search, run 1</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN search, run 2</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN weight search</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN with CellGemma</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN without blank correction</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Proposals only, run 1</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Proposals only, run 2</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Proposed weights only</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Random search</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Selected genes with CellGemma</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Six inputs without generation</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Small changes to finalists</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="copd--two-screens-at-the-same-amount" class="level3">
+<h3>COPD · two screens at the same amount</h3>
+<p>A pass means an opposing gene change in all three people with a check on cell proportions at 1 µM. This cannot show treatment benefit. Ten choices from 32 drugs. Retrospective test. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/BLOOD_SECOND_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-20-blood-exact/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>All genes with CellGemma</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Alphabetical</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Average of starting finalists</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Best single score in training</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Best starting weights</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed with CellGemma</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Control cells with CellGemma</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Control cells without blank correction</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Earlier tissue with CellGemma</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Equal weights</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>LINCS with inferred genes, ParticleGAN</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>LINCS with inferred genes, all</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>LINCS with inferred genes, compressed</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>LINCS with inferred genes, selected</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>LINCS, ParticleGAN</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>LINCS, all</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>LINCS, compressed</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>LINCS, selected</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured and CellGemma plus LINCS</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured pair with inferred genes</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN and CellGemma plus LINCS</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN pair with inferred genes</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN search, run 1</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN search, run 2</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN weight search</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN with CellGemma</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN without blank correction</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Proposals only, run 1</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Proposals only, run 2</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Proposed weights only</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Random search</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Selected genes with CellGemma</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Six inputs without generation</td>
+<td style="text-align: right;">0 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Small changes to finalists</td>
+<td style="text-align: right;">0 / 10</td>
 <td style="text-align: right;">0</td>
 </tr>
 </tbody>
