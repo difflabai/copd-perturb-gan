@@ -94,6 +94,10 @@ After we fixed training, the model learned how lung cells differed in the first 
 
 ![In 20 picks the previous model got 14 passes, the starting rule 13, the new model 12 and the weakest test rule 15.](docs/test-components.svg)
 
+**Extra training rounds added no airway passes.** ParticleGAN kept 18 of its first 20 choices. Thirteen passed both tests each time. A random forest got 16. No medicine on our lists made the final 20. [See which two choices changed](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/ITERATION.md)
+
+![Both airway tests passed for 13 of 20 after one or four rounds. Reusing the original examples gave 14, a random forest 16.](docs/iteration.svg)
+
 **The blood score tracked reduced airflow. It didn’t help predict walking distance.** We tested it in 67 former smokers with COPD from another study. Using their clinical measurements alone gave slightly smaller errors. We wouldn’t choose a steroid on this evidence. [Check what the blood model learned](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/BLOOD.md)
 
 ![With clinical information alone the average walk prediction missed by 310 distance units. With ParticleGAN it missed by 312. Lower is better.](docs/blood-test.svg)
@@ -3343,6 +3347,71 @@ COPD · growth in a second donor in a historical screen. Laboratory measurements
 | Without first / ParticleGAN 251 | 0 / 20 | 0 |
 | Without first / Starting winner | 0 / 20 | 0 |
 
+### Learning from the strongest proposals
+
+Active in both CFTR variant follow-ups. A missing result does not count as a pass. Known results. Five picks in each of four groups of held chemical families. [Source](research/treatment/current_v17/ITERATION_PLAN.md) · [Registered lists](research/rounds/2026-12-20-iteration/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Forest | 16 / 20 | 0 |
+| Joint Full forest | 16 / 20 | 0 |
+| Minimum Full forest | 15 / 20 | 0 |
+| Minimum Full logistic | 15 / 20 | 0 |
+| Product Full forest | 15 / 20 | 0 |
+| Product Full logistic | 15 / 20 | 0 |
+| Stack forest | 15 / 20 | 0 |
+| Average First logistic | 14 / 20 | 0 |
+| Average Full forest | 14 / 20 | 0 |
+| Average Full logistic | 14 / 20 | 0 |
+| Earlier ParticleGAN | 14 / 20 | 0 |
+| Fixed examples | 14 / 20 | 0 |
+| Full logistic | 14 / 20 | 0 |
+| Joint Full logistic | 14 / 20 | 0 |
+| Local round 2 | 14 / 20 | 0 |
+| Local round 3 | 14 / 20 | 0 |
+| Product First logistic | 14 / 20 | 0 |
+| Covariance | 13 / 20 | 0 |
+| Covariance round 1 | 13 / 20 | 0 |
+| Covariance round 2 | 13 / 20 | 0 |
+| Covariance round 3 | 13 / 20 | 0 |
+| First logistic | 13 / 20 | 0 |
+| Fixed examples round 1 | 13 / 20 | 0 |
+| Fixed examples round 3 | 13 / 20 | 0 |
+| Fresh | 13 / 20 | 0 |
+| Fresh round 1 | 13 / 20 | 0 |
+| Fresh round 2 | 13 / 20 | 0 |
+| Fresh round 3 | 13 / 20 | 0 |
+| Full ridge | 13 / 20 | 0 |
+| Joint First logistic | 13 / 20 | 0 |
+| Local | 13 / 20 | 0 |
+| Local round 1 | 13 / 20 | 0 |
+| ParticleGAN | 13 / 20 | 0 |
+| ParticleGAN 22 | 13 / 20 | 0 |
+| Product consensus | 13 / 20 | 0 |
+| Round 1 | 13 / 20 | 0 |
+| Round 3 | 13 / 20 | 0 |
+| Starting winner | 13 / 20 | 0 |
+| Equal vote | 12 / 20 | 0 |
+| Example mean | 12 / 20 | 0 |
+| Fixed examples round 2 | 12 / 20 | 0 |
+| Minimum First logistic | 12 / 20 | 0 |
+| ParticleGAN 251 | 12 / 20 | 0 |
+| Previous component search | 12 / 20 | 0 |
+| Round 2 | 12 / 20 | 0 |
+| Stack logistic | 12 / 20 | 0 |
+| Stack ridge | 12 / 20 | 0 |
+| Joint First boosting | 11 / 20 | 0 |
+| Joint First forest | 11 / 20 | 0 |
+| Minimum First forest | 11 / 20 | 0 |
+| Readable | 11 / 20 | 0 |
+| Average First boosting | 10 / 20 | 0 |
+| Minimum First boosting | 10 / 20 | 0 |
+| Deposited score | 9 / 20 | 0 |
+| Product First boosting | 9 / 20 | 0 |
+| Product First forest | 9 / 20 | 0 |
+| Average First forest | 6 / 20 | 0 |
+| Shuffled | 5 / 20 | 0 |
+
 ### COPD · higher growth in another compound library
 
 Published ENZO growth Z above 1.96 at 5 µM Five ENZO compounds each. One shared donor. Compare allowing and excluding relatives. [Source](research/treatment/current_v17/LIBRARY_PLAN.md) · [Registered lists](research/rounds/2026-12-20-library/picks.json)
@@ -3697,6 +3766,79 @@ Higher airway growth in two donors in the earlier screen. No patient outcomes. P
 | Single ridge | 0 / 20 | 0 |
 | Standalone E22 | 0 / 20 | 0 |
 | Standalone E22 251 | 0 / 20 | 0 |
+
+### Checking a local numerical repair
+
+Active in both CFTR variant follow-ups. The incomplete primary fits remain in the first comparison. The previous reference rows are repeated for comparison. This diagnostic adds no measurements. [Source](research/treatment/current_v17/PRECISION_PLAN.md) · [Registered lists](research/rounds/2026-12-20-precision/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Forest | 16 / 20 | 0 |
+| Joint Full forest | 16 / 20 | 0 |
+| Minimum Full forest | 15 / 20 | 0 |
+| Minimum Full logistic | 15 / 20 | 0 |
+| Product Full forest | 15 / 20 | 0 |
+| Product Full logistic | 15 / 20 | 0 |
+| Stack forest | 15 / 20 | 0 |
+| Average First logistic | 14 / 20 | 0 |
+| Average Full forest | 14 / 20 | 0 |
+| Average Full logistic | 14 / 20 | 0 |
+| Earlier ParticleGAN | 14 / 20 | 0 |
+| Fixed examples | 14 / 20 | 0 |
+| Full logistic | 14 / 20 | 0 |
+| Joint Full logistic | 14 / 20 | 0 |
+| Local round 2 | 14 / 20 | 0 |
+| Local round 3 | 14 / 20 | 0 |
+| Precision fixed examples | 14 / 20 | 0 |
+| Product First logistic | 14 / 20 | 0 |
+| Covariance | 13 / 20 | 0 |
+| Covariance round 1 | 13 / 20 | 0 |
+| Covariance round 2 | 13 / 20 | 0 |
+| Covariance round 3 | 13 / 20 | 0 |
+| First logistic | 13 / 20 | 0 |
+| Fixed examples round 1 | 13 / 20 | 0 |
+| Fixed examples round 3 | 13 / 20 | 0 |
+| Fresh | 13 / 20 | 0 |
+| Fresh round 1 | 13 / 20 | 0 |
+| Fresh round 2 | 13 / 20 | 0 |
+| Fresh round 3 | 13 / 20 | 0 |
+| Full ridge | 13 / 20 | 0 |
+| Joint First logistic | 13 / 20 | 0 |
+| Local | 13 / 20 | 0 |
+| Local round 1 | 13 / 20 | 0 |
+| ParticleGAN | 13 / 20 | 0 |
+| ParticleGAN 22 | 13 / 20 | 0 |
+| Precision repair | 13 / 20 | 0 |
+| Precision repair 22 | 13 / 20 | 0 |
+| Precision round 1 | 13 / 20 | 0 |
+| Precision round 3 | 13 / 20 | 0 |
+| Product consensus | 13 / 20 | 0 |
+| Round 1 | 13 / 20 | 0 |
+| Round 3 | 13 / 20 | 0 |
+| Starting winner | 13 / 20 | 0 |
+| Equal vote | 12 / 20 | 0 |
+| Example mean | 12 / 20 | 0 |
+| Fixed examples round 2 | 12 / 20 | 0 |
+| Minimum First logistic | 12 / 20 | 0 |
+| ParticleGAN 251 | 12 / 20 | 0 |
+| Precision repair 251 | 12 / 20 | 0 |
+| Precision round 2 | 12 / 20 | 0 |
+| Previous component search | 12 / 20 | 0 |
+| Round 2 | 12 / 20 | 0 |
+| Stack logistic | 12 / 20 | 0 |
+| Stack ridge | 12 / 20 | 0 |
+| Joint First boosting | 11 / 20 | 0 |
+| Joint First forest | 11 / 20 | 0 |
+| Minimum First forest | 11 / 20 | 0 |
+| Readable | 11 / 20 | 0 |
+| Average First boosting | 10 / 20 | 0 |
+| Minimum First boosting | 10 / 20 | 0 |
+| Deposited score | 9 / 20 | 0 |
+| Product First boosting | 9 / 20 | 0 |
+| Product First forest | 9 / 20 | 0 |
+| Average First forest | 6 / 20 | 0 |
+| Precision shuffled | 5 / 20 | 0 |
+| Shuffled | 5 / 20 | 0 |
 
 ### Matched laboratory retests · Active in both CFTR variant follow-ups
 

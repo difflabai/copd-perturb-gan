@@ -39,7 +39,7 @@ We checked medicines listed in the US or Canada. We needed two reliable lab read
 
 After we fixed training, the model learned how lung cells differed in the first study. The average difference went the other way in a second study, even in the measured cells. [What we fixed in ParticleGAN](current_v17/LABELS.md) · [Repeat the training](current_v17/RELEASE.md#run-the-current-training-comparison)
 
-[What happened in a second lab?](current_v17/SPIN.md) · [More model tests](current_v17/README.md) · [Earlier results](../../HISTORY.md)
+[Did feedback help?](current_v17/ITERATION.md) · [What happened in a second lab?](current_v17/SPIN.md) · [More model tests](current_v17/README.md) · [Earlier results](../../HISTORY.md)
 
 <details>
 <summary>See the earlier lab and ranking charts</summary>
