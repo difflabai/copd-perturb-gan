@@ -2,6 +2,10 @@
 
 **No. We found enough repeat measurements for 161 drugs, up from 124.** Only gemcitabine showed the gene change on every plate at two plausible concentrations. Growth fell sharply in other tests at nearby levels. We’d set it aside. [See every comparison](PLATES.md)
 
+## Can RNA help predict loss of lung function?
+
+**An airway score may help predict decline.** For 33 former smokers, adding ParticleGAN to clinical information cut average prediction error from 36.7 to 29.5 mL per year. Simple RNA reached 30.2. The gain shrank after we accounted for when people quit. We can’t choose a drug from this. [Check the prediction errors and 199 label shuffles](FORMER.md)
+
 ## Did a drug pass the blood test in all three people?
 
 **No drug cleared the blood test in all three people.** Only nine of 121 cleared the RNA bar even once. In a separate check, another lab’s data helped us tell drugs apart. [Compare the 121 drugs](BLOOD_DRUGS.md)

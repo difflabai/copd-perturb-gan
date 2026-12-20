@@ -49,6 +49,10 @@
 
 ![Matching drugs in pairs on 107 shared drugs. Chance 50%, ParticleGAN and CellGemma 50.7%, another lab 63.9%, the other two donors 72.5%.](../../docs/blood-drugs.svg)
 
+**An airway score may help predict decline.** For 33 former smokers, adding ParticleGAN to clinical information cut average prediction error from 36.7 to 29.5 mL per year. Simple RNA reached 30.2. The gain shrank after we accounted for when people quit. We can’t choose a drug from this. [Check the prediction errors and 199 label shuffles](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/FORMER.md)
+
+![Average error in predicting annual loss was 36.7 mL for clinical information, 30.2 with simple RNA, 29.5 with ParticleGAN and 33.0 after accounting for time since quitting.](../../docs/former.svg)
+
 **Other tissues missed most airway warnings.** Of 30 compounds that slowed airway growth, 24 raised no warning in bone cells or neurons. ParticleGAN caught 0 in 20 picks. We still need growth and function measured in the airways. [Compare the same 774 compounds](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/THREE.md)
 
 ![ParticleGAN found no low-growth warnings in 20 picks. A rule trained on just the other two tissues caught one.](../../docs/three-checks.svg)
