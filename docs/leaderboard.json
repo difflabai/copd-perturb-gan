@@ -129266,6 +129266,850 @@
       }
     },
     {
+      "id": "2026-12-20-everyday-structure",
+      "status": "Scored",
+      "design": "Retrospective. One selected placebo comparison per parent. Includes previously reviewed trials and secondary measures.",
+      "endpoint": "Nominal superiority in copd breathing questionnaire. A test of ranking only. Larger effects, harms and replication are separate.",
+      "source": "research/treatment/current_v17/EVERYDAY_PLAN.md",
+      "title": "COPD breathing questionnaire · molecule ranking",
+      "results": [
+        {
+          "method": "CellGemma blood 324136 · ParticleGAN",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.25,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL4594287",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL779",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL605846",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma blood 324136 · complete",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.25,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL4594287",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL605846",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4650318",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "CellGemma blood 324136 · compressed",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.25,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL605846",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL485629",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "CellGemma blood 324136 · measured",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.25,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL4594287",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL605846",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4650318",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "CellGemma tissue and blood · ParticleGAN",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.25,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL779",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma tissue and blood · compressed",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.25,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL779",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL485629",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "CellGemma tissue and blood · measured",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.25,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL779",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL605846",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "CellGemma tissue difference · ParticleGAN",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.25,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1187833",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3039531",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "CellGemma tissue difference · compressed",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.25,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL3039531",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "CellGemma tissue difference · measured",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.25,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL190",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL191",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL485629",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "CellGemma tissue · ParticleGAN",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.25,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL779",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1095777",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "CellGemma tissue · compressed",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.25,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL779",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1095777",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "CellGemma tissue · measured",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.25,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL779",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1095777",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Alphabetical",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            0.25
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1194325",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1363",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL9960",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Compressed target",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL2216859",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Measured target",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL3617964",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Number of drugs",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1256786",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1363",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL605846",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Other indications",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 3,
+          "yield_bounds": [
+            0.0,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1161",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1095777",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1256786",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1363",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN target",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL2216859",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Reference target activity",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1256786",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1363",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL605846",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Study size",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 3,
+          "yield_bounds": [
+            0.0,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1194325",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1900528",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1256786",
+              "hit": null
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-20-everyday-structure/round.json": "4ff9dd578c501404bdd620484270b5c8824a44cc527aed5d799b738e8ae0f883",
+        "research/rounds/2026-12-20-everyday-structure/picks.json": "628ca54dbe652aa8a96f4b89cb3500a0bacaa0b7e62f58e08c87db78c6976761",
+        "research/treatment/current_v17/EVERYDAY_PLAN.md": "1bcfec0dc278d2c013241be3364a44ff97f5b2cd3a8eadbcee19a74d8e7a92bc",
+        "research/rounds/2026-12-20-everyday-structure/outcomes.csv": "d1e55d6d7e21c75094b12ae573be90186faed0ddf11e18350accd7c84dfa5c52"
+      }
+    },
+    {
+      "id": "2026-12-20-everyday-target",
+      "status": "Scored",
+      "design": "Retrospective. One selected placebo comparison per parent. Includes previously reviewed trials and secondary measures.",
+      "endpoint": "Nominal superiority in copd breathing questionnaire. A test of ranking only. Larger effects, harms and replication are separate.",
+      "source": "research/treatment/current_v17/EVERYDAY_PLAN.md",
+      "title": "COPD breathing questionnaire · target ranking",
+      "results": [
+        {
+          "method": "Alphabetical",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            0.25
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1194325",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1363",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL9960",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Compressed target",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 3,
+          "yield_bounds": [
+            0.0,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL2109607",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594594",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL2216859",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Measured target",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.0,
+            0.25
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL2109607",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Number of drugs",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1256786",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1363",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL605846",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Other indications",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 3,
+          "yield_bounds": [
+            0.0,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1161",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1095777",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1256786",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1363",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN target",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 3,
+          "yield_bounds": [
+            0.0,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL2109607",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL4594594",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL2216859",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Reference target activity",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1095777",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1256786",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1363",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL605846",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Study size",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 3,
+          "yield_bounds": [
+            0.0,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1194325",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1742991",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1900528",
+              "hit": null
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-20-everyday-target/round.json": "b5b4b98936a4367329e9704e518a9a5e7bc7373d58afae21d6034157e4383e80",
+        "research/rounds/2026-12-20-everyday-target/picks.json": "38b8eaab5456bae75c37937bf15985fd606e1694c853a14bcf2fc6be6338be34",
+        "research/treatment/current_v17/EVERYDAY_PLAN.md": "1bcfec0dc278d2c013241be3364a44ff97f5b2cd3a8eadbcee19a74d8e7a92bc",
+        "research/rounds/2026-12-20-everyday-target/outcomes.csv": "c3d9588bb53fd6cbefd5554096ccdd683b447b2b01d475eb25da3b64aab362b1"
+      }
+    },
+    {
       "id": "2026-12-20-first",
       "status": "Scored",
       "design": "Earlier measurement given to the method. Keep related drugs in the same held group. Five choices per group.",

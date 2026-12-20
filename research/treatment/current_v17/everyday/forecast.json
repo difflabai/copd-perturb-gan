@@ -1,0 +1,36 @@
+{
+  "environment": {
+    "attention": "sdpa",
+    "hardware": "NVIDIA RTX A6000",
+    "model": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "bfloat16",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.25.1"
+  },
+  "source": {
+    "../generate.py": "bb265757ac76d13836e3a928fe10890a7dde5a7733209c6554be58bd5eafb8a5",
+    "blood/forecast.json": "6b0f8415b50f7fa35fd0fa64a3dce0dfa27664247c4533eb7ef9aae32ccbd40f",
+    "blood/inputs.csv.gz": "293be59cfe20f631cf560c8d8bc884173ee9cd298a81d6a44ea74b44362ec33d",
+    "blood_axes.py": "1e45593aa7f0354ad8851feee5ebd1c1a82694b7ac83bd1be8c0bef26f7c5bc0",
+    "blood_data.py": "d1dc74daf2f2cec02a5f2d6e93c5bd2813f52a0c9107530ba49eb827584f52b2",
+    "blood_first.py": "0621f77dffab62b41796712756422fe1116eb312076d94ef368d68c4312b387d",
+    "context/prompts.csv.gz": "dc49381e161c812fb3775d92374e1f16cab7ca9730eb250d0d0a9b3ea9669206",
+    "context_forward.py": "385eeb95bf4f6d2b87c847e1987ae3e728b04b886386cc5ce1ceaeea850bb458",
+    "everyday/source.json": "fc794f4a9d1158cc95018c775739aa03d374dad0f55730769a16c3f905069cb0",
+    "everyday_infer.py": "cb18f82c380033179fdfed8e4ff8fdf0d620732b05455dd9c3ea77de6d04f6d4",
+    "multi/vocabulary.csv.gz": "34d6ebbfeb3391f0274ddcb61490bd257cf279271127038e945d7362c570ba93",
+    "multi_inputs.py": "402aa7ab843fd41fa885f4beadd4cc51cea9021d1cf04d6473d0b82e522d3b76"
+  },
+  "stats": "d9db077bc6cd9ce1322269ea39432d960397da870729b7fd88c4127703d3e54a",
+  "vectors": {
+    "324136_complete": "81cf3f20fdc412c7a87bae4f33fee48043d3a44faa5cdb4b1c840597c41ef9af",
+    "324136_direct": "18709d7178edb4c0cb68d2af77dffd6d99992e9bd218878d3d5b85396ae8c620",
+    "324136_generated": "d78e9b2bbb71a1c9e430dccbd481fe4e58be3854bec461d8eb7cbec731c3e509",
+    "324136_projected": "a4f4c7c60e2be2c6605684c39fb484fcf368c82eca68f3682c75bd30c50c87fd",
+    "direct": "00bc737d420164db1333aa792a12c3faeb85ac6632814594662b3ed3cf6c5869",
+    "generated": "4905566ba03507c6c185f973c15e4a79c30020cd6d6fa6fdb8118bb5062c18e7",
+    "projected": "cf75bf0e887940dfe56e00315ce92807b73188021e5f8484f7033682c0c0166e",
+    "reference": "a18cd72586ec4ca8aaf4a6b36ae2eaa1c6245cfa4deae14ab1e400694109c37d",
+    "vehicle": "dd469753c54cd7b61dbb76c1c80f85408d2877c691eb69b541b69898b7c99a88"
+  }
+}

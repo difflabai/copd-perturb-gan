@@ -2,6 +2,14 @@
 
 **No. We found enough repeat measurements for 161 drugs, up from 124.** Only gemcitabine showed the gene change on every plate at two plausible concentrations. Growth fell sharply in other tests at nearby levels. We’d set it aside. [See every comparison](PLATES.md)
 
+## Did the picks make breathing less of a burden?
+
+**The models found no new drug for easier breathing.** We compared 25 drugs using a questionnaire about daily life. With and without ParticleGAN, revefenacin was the only one of four picks to stand out. Its first result didn’t survive a check for testing several outcomes. A second trial was inconclusive. [Compare the picks and missing results](EVERYDAY.md)
+
+## Can RNA help predict loss of lung function?
+
+**An airway score may help predict decline.** For 33 former smokers, adding ParticleGAN to clinical information cut average prediction error from 36.7 to 29.5 mL per year. Simple RNA reached 30.2. The gain shrank after we accounted for when people quit. We can’t choose a drug from this. [Check the prediction errors and 199 label shuffles](FORMER.md)
+
 ## Did a drug pass the blood test in all three people?
 
 **No drug cleared the blood test in all three people.** Only nine of 121 cleared the RNA bar even once. In a separate check, another lab’s data helped us tell drugs apart. [Compare the 121 drugs](BLOOD_DRUGS.md)

@@ -6,6 +6,10 @@
 
 ![COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.](../../docs/decision.svg)
 
+**The models found no new drug for easier breathing.** We compared 25 drugs using a questionnaire about daily life. With and without ParticleGAN, revefenacin was the only one of four picks to stand out. Its first result didn’t survive a check for testing several outcomes. A second trial was inconclusive. [Compare the picks and missing results](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/EVERYDAY.md)
+
+![One possible benefit in four picks with either method. The two lists share revefenacin and the same two missing tests.](../../docs/everyday.svg)
+
 **We recovered 37 more drug comparisons. None passed both checks.** Across 161 drugs, only gemcitabine repeated the gene change at two levels. Other tests showed much less cell growth. [See which drugs came close](current_v17/PLATES.md)
 
 **Losartan is worth studying for serious flare-ups.** Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. [Compare the two trials](trial_events/README.md)
@@ -48,6 +52,10 @@
 **No drug cleared the blood test in all three people.** Only nine of 121 cleared the RNA bar even once. In a separate check, another lab’s data helped us tell drugs apart. [Compare the 121 drugs](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/BLOOD_DRUGS.md)
 
 ![Matching drugs in pairs on 107 shared drugs. Chance 50%, ParticleGAN and CellGemma 50.7%, another lab 63.9%, the other two donors 72.5%.](../../docs/blood-drugs.svg)
+
+**An airway score may help predict decline.** For 33 former smokers, adding ParticleGAN to clinical information cut average prediction error from 36.7 to 29.5 mL per year. Simple RNA reached 30.2. The gain shrank after we accounted for when people quit. We can’t choose a drug from this. [Check the prediction errors and 199 label shuffles](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/FORMER.md)
+
+![Average error in predicting annual loss was 36.7 mL for clinical information, 30.2 with simple RNA, 29.5 with ParticleGAN and 33.0 after accounting for time since quitting.](../../docs/former.svg)
 
 **Other tissues missed most airway warnings.** Of 30 compounds that slowed airway growth, 24 raised no warning in bone cells or neurons. ParticleGAN caught 0 in 20 picks. We still need growth and function measured in the airways. [Compare the same 774 compounds](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/THREE.md)
 

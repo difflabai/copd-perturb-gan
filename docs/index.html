@@ -46,11 +46,10 @@
       </figcaption>
     </figure>
     <div class="context">
-      <p><strong>We recovered 37 more drug comparisons. None passed both checks.</strong> Across 161 drugs, only gemcitabine repeated the gene change at two levels. Other tests showed much less cell growth. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md">See which drugs came close</a></p>
+      <p><strong>The models found no new drug for easier breathing.</strong> We compared 25 drugs using a questionnaire about daily life. With and without ParticleGAN, revefenacin was the only one of four picks to stand out. Its first result didn’t survive a check for testing several outcomes. A second trial was inconclusive. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/EVERYDAY.md">Compare the picks and missing results</a></p>
+<p><img src="everyday.svg" alt="One possible benefit in four picks with either method. The two lists share revefenacin and the same two missing tests." /></p>
+<p><strong>We recovered 37 more drug comparisons. None passed both checks.</strong> Across 161 drugs, only gemcitabine repeated the gene change at two levels. Other tests showed much less cell growth. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md">See which drugs came close</a></p>
 <p><strong>Losartan is worth studying for serious flare-ups.</strong> Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. <a href="#trial-events">Compare the two trials</a></p>
-<p><strong>Luteolin is worth testing for mucus clearance in damaged airways.</strong> It made our list even without its first growth reading. The starting rule picked it too. We don’t know whether it helps people breathe. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/AIRWAY_RETEST.md">See how it ranked</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/AREA.md">Check the exposure</a></p>
-<p><strong>We could tell drugs apart in airway cells.</strong> Using all the genes, we matched the drug to the right reading 85% of the time. Using one ParticleGAN score got 57%. Only belinostat passed our checks at one plausible amount. It lacks a second result and carries serious risks. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/BRONCHIAL.md">See where the signal gets lost</a></p>
-<p><strong>Four of four COPD picks beat placebo on airflow.</strong> We combined ParticleGAN with Google’s CellGemma. Simple compression with CellGemma also got four. Three of our picks act on the same target. We haven’t found a new use for a medicine. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/TRIALS.md">See the picks and the harder test</a></p>
 
       <details id="checks">
         <summary>What were the two checks?</summary>
@@ -124,6 +123,9 @@
         <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/plate_order/orders.csv">Source data</a>
       </figcaption>
     </figure><p><strong>We could compare 161 drugs at two amounts.</strong> Checking every possible pair, 14 passed on average. Only gemcitabine held up on every plate. In two other screens, cells at a similar low concentration had about two thirds of the usual growth or activity. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md">Check each drug</a></p>
+<p><strong>Luteolin is worth testing for mucus clearance in damaged airways.</strong> It made our list even without its first growth reading. The starting rule picked it too. We don’t know whether it helps people breathe. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/AIRWAY_RETEST.md">See how it ranked</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/AREA.md">Check the exposure</a></p>
+<p><strong>We could tell drugs apart in airway cells.</strong> Using all the genes, we matched the drug to the right reading 85% of the time. Using one ParticleGAN score got 57%. Only belinostat passed our checks at one plausible amount. It lacks a second result and carries serious risks. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/BRONCHIAL.md">See where the signal gets lost</a></p>
+<p><strong>Four of four COPD picks beat placebo on airflow.</strong> We combined ParticleGAN with Google’s CellGemma. Simple compression with CellGemma also got four. Three of our picks act on the same target. We haven’t found a new use for a medicine. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/TRIALS.md">See the picks and the harder test</a></p>
 <p><img src="repeat-levels.svg" alt="Of 161 drugs, 14 passed on average, one held up on every plate at two levels, and none passed growth too." /></p>
 <p><strong>ParticleGAN found 11 repeat gene signals in 20 picks. Random mixtures found 12.</strong> Acyclovir passed twice at one concentration. The other six levels missed. We found no new treatment lead. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/RETEST.md">Check acyclovir and all 3,310 compounds</a></p>
 <p><img src="retest-picks.svg" alt="COPD repeat RNA hits in 20 choices. ParticleGAN 11, first reading 9 and fresh mixtures 12." /></p>
@@ -135,6 +137,8 @@
 <p><img src="blood-test.svg" alt="With clinical information alone the average walk prediction missed by 310 distance units. With ParticleGAN it missed by 312. Lower is better." /></p>
 <p><strong>No drug cleared the blood test in all three people.</strong> Only nine of 121 cleared the RNA bar even once. In a separate check, another lab’s data helped us tell drugs apart. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/BLOOD_DRUGS.md">Compare the 121 drugs</a></p>
 <p><img src="blood-drugs.svg" alt="Matching drugs in pairs on 107 shared drugs. Chance 50%, ParticleGAN and CellGemma 50.7%, another lab 63.9%, the other two donors 72.5%." /></p>
+<p><strong>An airway score may help predict decline.</strong> For 33 former smokers, adding ParticleGAN to clinical information cut average prediction error from 36.7 to 29.5 mL per year. Simple RNA reached 30.2. The gain shrank after we accounted for when people quit. We can’t choose a drug from this. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/FORMER.md">Check the prediction errors and 199 label shuffles</a></p>
+<p><img src="former.svg" alt="Average error in predicting annual loss was 36.7 mL for clinical information, 30.2 with simple RNA, 29.5 with ParticleGAN and 33.0 after accounting for time since quitting." /></p>
 <p><strong>Other tissues missed most airway warnings.</strong> Of 30 compounds that slowed airway growth, 24 raised no warning in bone cells or neurons. ParticleGAN caught 0 in 20 picks. We still need growth and function measured in the airways. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/THREE.md">Compare the same 774 compounds</a></p>
 <p><img src="three-checks.svg" alt="ParticleGAN found no low-growth warnings in 20 picks. A rule trained on just the other two tissues caught one." /></p>
 <p><strong>A second library gave us three growth signals worth explaining.</strong> Apigenin, genistein and resveratrol repeated with fresh material. None cleared the cutoff at one tenth the concentration. A simple chemistry model picked all three. ParticleGAN found two only when it had examples from related drugs. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/LIBRARY.md">Check the doses and the candidate list</a></p>
@@ -14131,6 +14135,181 @@
 <td>Warning / Random search 251</td>
 <td style="text-align: right;">0 / 20</td>
 <td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="copd-breathing-questionnaire--molecule-ranking" class="level3">
+<h3>COPD breathing questionnaire · molecule ranking</h3>
+<p>Nominal superiority in copd breathing questionnaire. A test of ranking only. Larger effects, harms and replication are separate. Retrospective. One selected placebo comparison per parent. Includes previously reviewed trials and secondary measures. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/EVERYDAY_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-20-everyday-structure/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CellGemma blood 324136 · ParticleGAN</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma blood 324136 · complete</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma blood 324136 · compressed</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma blood 324136 · measured</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma tissue and blood · ParticleGAN</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma tissue and blood · compressed</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>CellGemma tissue and blood · measured</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma tissue difference · ParticleGAN</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>CellGemma tissue difference · compressed</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>CellGemma tissue difference · measured</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>CellGemma tissue · ParticleGAN</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>CellGemma tissue · compressed</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>CellGemma tissue · measured</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Alphabetical</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Compressed target</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Measured target</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Number of drugs</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Other indications</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>ParticleGAN target</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Reference target activity</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Study size</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="copd-breathing-questionnaire--target-ranking" class="level3">
+<h3>COPD breathing questionnaire · target ranking</h3>
+<p>Nominal superiority in copd breathing questionnaire. A test of ranking only. Larger effects, harms and replication are separate. Retrospective. One selected placebo comparison per parent. Includes previously reviewed trials and secondary measures. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/EVERYDAY_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-20-everyday-target/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Alphabetical</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Compressed target</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Measured target</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Number of drugs</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Other indications</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>ParticleGAN target</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Reference target activity</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Study size</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
 </tr>
 </tbody>
 </table>
