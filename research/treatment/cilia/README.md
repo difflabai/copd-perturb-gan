@@ -1,4 +1,8 @@
-# Can airway differentiation guide treatment choices?
+# Can a model recognize maturing airways?
+
+**[The fixed model recognized maturing cells in 12 of 12 people, up from 4.](../current_v17/CILIA.md)** With the same CellGemma forecasts, it chose the higher percentage of ciliated cells 3 times out of 4. A simple average tied it. The lower concentration had the higher percentage every time.
+
+## Earlier paired study
 
 **Use the measured paired change as a cell-state reference.** It predicted differentiation about as well as two separately trained ParticleGAN models. The shared conditional model produced almost no change. None of the clinical comparisons supports using these scores to choose a treatment for COPD.
 

@@ -12,7 +12,7 @@
 
 **ParticleGAN picked up a response to two inhalers.** Matching airways and smoking history helped it beat a simple average once. The average did a little better the other time. Neither picked up a clear change in sputum from 24 people in an azithromycin trial. We still can’t use the score to choose a medicine. [Compare the three studies](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/AIRWAY.md)
 
-**Our gene score tracked lung function in a second study.** It didn’t help choose a drug. With CellGemma, ParticleGAN and a simple average picked the same four. Two had a favorable trial result, one missed and one was unclear. [See which four](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/LUNG.md)
+**Fixing our training helped ParticleGAN recognize maturing airway cells in 12 of 12 people, up from 4.** With CellGemma, it picked the concentration with more ciliated cells in 3 of 4 comparisons. Simply choosing the lower amount got all 4. We still need to know if the cells cleared mucus. [See the four choices](current_v17/CILIA.md)
 
 **ParticleGAN missed all 35 warnings for low airway growth.** Its first 20 choices included none. Cell images gave us an extra check on 17 more compounds. We’d keep measuring growth directly. [Compare the 20 checks](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/WARNINGS.md)
 
@@ -24,6 +24,10 @@
 
 <details>
 <summary>Lab results, clinical studies and earlier model comparisons</summary>
+
+![Fixing the training recovered the change in all 12 people. A simple rule still did better at choosing a concentration.](../../docs/airway-training.svg)
+
+**Our gene score tracked lung function in a second study.** It didn’t help choose a drug. With CellGemma, ParticleGAN and a simple average picked the same four. Two had a favorable trial result, one missed and one was unclear. [See which four](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/LUNG.md)
 
 **The new model missed all seven growth signals in its first ten choices.** ParticleGAN and a simple average gave CellGemma different inputs. They led to the same first five drugs. The first signal, metolazone, ranked 36th of 588 and failed a fresh test. [See where the signals ranked](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/CONTEXT.md)
 
