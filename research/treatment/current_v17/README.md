@@ -2,6 +2,14 @@
 
 **No. We found enough repeat measurements for 161 drugs, up from 124.** Only gemcitabine showed the gene change on every plate at two plausible concentrations. Growth fell sharply in other tests at nearby levels. We’d set it aside. [See every comparison](PLATES.md)
 
+## Can another tissue warn us about slow airway growth?
+
+**Other tissues missed most airway warnings.** Of 30 compounds that slowed airway growth, 24 raised no warning in bone cells or neurons. ParticleGAN caught 0 in 20 picks. We still need growth and function measured in the airways. [Compare the same 774 compounds](THREE.md)
+
+## Can we predict which airway readings will repeat?
+
+**ParticleGAN found 14 passes in 20 airway retests. A random forest found 16.** No medicine we recognized made ParticleGAN’s list. Vorinostat came closest. These tests used an inherited channel defect, so they can’t show better breathing after smoking damage. [Check what repeated](RECHECK.md)
+
 ## Which of 774 drugs held up with a fresh supply?
 
 **Ten high readings became four with fresh material.** ParticleGAN and the first donor’s result chose the same 20 of 774 compounds. Without that first reading, the model found one of the ten, luteolin. The starting rule found it too. [See what helped and which drugs repeated](AIRWAY_RETEST.md)
