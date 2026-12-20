@@ -1,4 +1,8 @@
-# Did learning from the whole growth reading help?
+# Which COPD results held up in more trials?
+
+ParticleGAN and CellGemma picked four drugs that beat placebo on airflow. A simpler method tied. On seven drugs outside the earlier panel, the models found just one confirmed hit in four. We’d test whether a new pick improves how people feel or function. [Read the trial comparison](TRIALS.md)
+
+## Did learning from the whole growth reading help?
 
 **We’re still missing low airway growth.** We used the size of every change and kept a better starting rule when ParticleGAN offered a weaker one. The new list missed all 35 warnings in 20 checks. Cell images caught two. [Compare all the rules](CONTROLLERS.md)
 
