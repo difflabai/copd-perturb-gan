@@ -4,6 +4,8 @@
 
 ![Both airway tests passed for 13 of 20 after one or four rounds. Reusing the original examples gave 14, a random forest 16.](../../../docs/iteration.svg)
 
+**Why did so little change?** With only positive weights, 46 of the 96 passes could never enter a top five. Other compounds beat them on every input. [What limited the search?](CHOICE.md)
+
 ## What passed?
 
 **Sixteen of the 20** changed the [human bronchial cell signal](https://pubchem.ncbi.nlm.nih.gov/bioassay/743267). Thirteen of those also passed the [second test in rat thyroid cells](https://pubchem.ncbi.nlm.nih.gov/bioassay/743402). Eleven passed the first screen as well. These tests track a CFTR variant. They cannot show that someone with damage from smoking breathes or functions better.

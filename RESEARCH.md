@@ -94,7 +94,7 @@ After we fixed training, the model learned how lung cells differed in the first 
 
 ![In 20 picks the previous model got 14 passes, the starting rule 13, the new model 12 and the weakest test rule 15.](docs/test-components.svg)
 
-**Extra training rounds added no airway passes.** ParticleGAN kept 18 of its first 20 choices. Thirteen passed both tests each time. A random forest got 16. No medicine on our lists made the final 20. [See which two choices changed](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/ITERATION.md)
+**Extra training rounds added no airway passes.** ParticleGAN kept 18 of its first 20 choices. Thirteen passed both tests each time. A random forest got 16. No medicine on our lists made the final 20. [See which two choices changed](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/ITERATION.md) [What limited the search?](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/CHOICE.md)
 
 ![Both airway tests passed for 13 of 20 after one or four rounds. Reusing the original examples gave 14, a random forest 16.](docs/iteration.svg)
 
