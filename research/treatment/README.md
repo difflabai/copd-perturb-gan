@@ -37,6 +37,10 @@
 
 ![Of 20 picks, the lab score got nine passes, ParticleGAN got 14 and a random forest got 16. ParticleGAN without the first reading got two.](../../docs/matched-retests.svg)
 
+**Predicting each test separately cost us two complete passes.** The new ParticleGAN ranking found 12 in 20, versus 14 before. A random forest found 16. None of the 12 was on our medicine lists. [See what we changed and what it cost](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/COMPONENT.md)
+
+![In 20 picks the previous model got 14 passes, the starting rule 13, the new model 12 and the weakest test rule 15.](../../docs/test-components.svg)
+
 **Other tissues missed most airway warnings.** Of 30 compounds that slowed airway growth, 24 raised no warning in bone cells or neurons. ParticleGAN caught 0 in 20 picks. We still need growth and function measured in the airways. [Compare the same 774 compounds](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/THREE.md)
 
 ![ParticleGAN found no low-growth warnings in 20 picks. A rule trained on just the other two tissues caught one.](../../docs/three-checks.svg)
