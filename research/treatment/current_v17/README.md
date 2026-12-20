@@ -1,4 +1,8 @@
-# Which COPD results held up in more trials?
+# Can we recognize a drug in airway cells?
+
+Full RNA identified the right drug in 85% of matched pairs. A single ParticleGAN score got 57%. No medicine passed our full check at two plausible amounts. [Compare the results](BRONCHIAL.md)
+
+## Which COPD results held up in more trials?
 
 ParticleGAN and CellGemma picked four drugs that beat placebo on airflow. A simpler method tied. On seven drugs outside the earlier panel, the models found just one confirmed hit in four. We’d test whether a new pick improves how people feel or function. [Read the trial comparison](TRIALS.md)
 

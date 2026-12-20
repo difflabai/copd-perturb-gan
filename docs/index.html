@@ -48,7 +48,7 @@
     <div class="context">
       <p><strong>We checked 123 medicines at two amounts, up from 45.</strong> None passed the repeat gene test. <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#gemma">Another 50 fell short at one amount</a>. For 65 of the 68 incomplete pairs, <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#find?show=bothtrained&amp;disease=copd">we now have training examples at both amounts</a>. We still need results in the lung cells.</p>
 <p><strong>Losartan is worth studying for serious flare-ups.</strong> Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. <a href="#trial-events">Compare the two trials</a></p>
-<p><strong>ParticleGAN picked up a response to two inhalers.</strong> Matching airways and smoking history helped it beat a simple average once. The average did a little better the other time. Neither picked up a clear change in sputum from 24 people in an azithromycin trial. We still can’t use the score to choose a medicine. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/AIRWAY.md">Compare the three studies</a></p>
+<p><strong>We could tell drugs apart in airway cells.</strong> Using all the genes, we matched the drug to the right reading 85% of the time. Using one ParticleGAN score got 57%. Only belinostat passed our checks at one plausible amount. It lacks a second result and carries serious risks. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/BRONCHIAL.md">See where the signal gets lost</a></p>
 <p><strong>We recognized budesonide in airway samples. Azithromycin still gave an unclear result.</strong> A second lab let us check azithromycin in immune cells. ParticleGAN recognized it for all six donors. A simple average tied it. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/IMMUNE.md">See the result in 24 people with COPD</a></p>
 <p><strong>Four of four COPD picks beat placebo on airflow.</strong> We combined ParticleGAN with Google’s CellGemma. Simple compression with CellGemma also got four. Three of our picks act on the same target. We haven’t found a new use for a medicine. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/TRIALS.md">See the picks and the harder test</a></p>
 
@@ -123,7 +123,10 @@
         <details><summary>View as a table</summary><table><caption>Which drug changed gene activity more?</caption><thead><tr><th scope="col">Comparison</th><th scope="col">High level</th><th scope="col">Lower levels</th></tr></thead><tbody><tr><th scope="row">Lab repeats</th><td>63.7%</td><td>57.1%</td></tr><tr><th scope="row">Other cells</th><td>56.9%</td><td>53.4%</td></tr><tr><th scope="row">Regression</th><td>57.5%</td><td>54.0%</td></tr><tr><th scope="row">ParticleGAN 1</th><td>56.5%</td><td>53.8%</td></tr><tr><th scope="row">ParticleGAN 2</th><td>56.9%</td><td>54.4%</td></tr></tbody></table></details>
         <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/plate_order/orders.csv">Source data</a>
       </figcaption>
-    </figure><p><strong>How surprising was four out of four?</strong> Ten of the 17 drugs already had a positive trial result. Restricting the search to seven drugs outside our earlier panel left one confirmed hit in four picks and one unresolved result. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/TRIALS.md">See all tests</a></p>
+    </figure><p><strong>Which picks held up in airway cells?</strong> Letting ParticleGAN choose a new rule every time found eight repeated gene responses in ten picks. Keeping the best starting rule found five. Using all the RNA alone also got eight. No medicine passed the stricter check at two plausible amounts. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/BRONCHIAL.md">See the test</a></p>
+<p><img src="bronchial.svg" alt="Ten picks each. Full RNA found eight repeated responses, chemistry seven, the corrected search four, keeping the best starting rule five, always using a proposal eight." /></p>
+<p><strong>ParticleGAN picked up a response to two inhalers.</strong> Matching airways and smoking history helped it beat a simple average once. The average did a little better the other time. Neither picked up a clear change in sputum from 24 people in an azithromycin trial. We still can’t use the score to choose a medicine. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/AIRWAY.md">Compare the three studies</a></p>
+<p><strong>How surprising was four out of four?</strong> Ten of the 17 drugs already had a positive trial result. Restricting the search to seven drugs outside our earlier panel left one confirmed hit in four picks and one unresolved result. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/TRIALS.md">See all tests</a></p>
 <p><img src="more-trials.svg" alt="With CellGemma, generated and compressed lung profiles each found 4 in 4 and measured profiles found 3. Using the target alone, ParticleGAN found 1 in 5, with 2 unresolved." /></p>
 <p><strong>ParticleGAN still missed all 35 low-growth warnings.</strong> Using the full reading and keeping better starting rules changed 16 of the 20 choices. Cell images alone caught two. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/CONTROLLERS.md">See what we learned</a></p>
 <p><strong>How well can the search learn a known answer?</strong> We made a score from its 16 inputs using alternating positive and negative weights. The generated rules got 83.3% of the artificial pairs right. The starting rule got 85.0%. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/CONTROLLERS.md">See the model checks</a></p>
@@ -12110,6 +12113,186 @@
 </tbody>
 </table>
 </section>
+<section id="copd--can-other-cells-pick-a-bronchial-response" class="level3">
+<h3>COPD · can other cells pick a bronchial response?</h3>
+<p>Two positive RNA scores in bronchial cells at one amount. No function or safety test. Historical test. Ten of 80 drug, amount and series combinations, each measured twice. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/BRONCHIAL_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-20-bronchial/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A549 compressed_half</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>A549 direct_half</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>A549 ParticleGAN</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>A549 ParticleGAN_half</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>A549 compressed</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>A549 seed_22</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>A549 seed_251</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>A549 step_1500</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>A549 step_750</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Other ParticleGAN</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Other ParticleGAN_half</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Other compressed</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Other compressed_half</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Other direct</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Other direct_half</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Other seed_22</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Other seed_251</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Other step_1500</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Other step_750</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Panel ParticleGAN</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Panel ParticleGAN_half</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Panel compressed</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Panel direct</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Panel direct_half</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Panel seed_22</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Panel seed_251</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Panel step_1500</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Panel step_750</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>A549 direct</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Panel compressed_half</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Other Low counts</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Panel Low counts</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>A549 Low counts</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
 <section id="copd--which-tests-need-a-closer-look" class="level3">
 <h3>COPD · which tests need a closer look?</h3>
 <p>A pass here means we correctly flagged low airway growth in either donor. It is a laboratory warning. Historical check. Five choices per held group of drug families. Finding a warning does not count as a treatment success. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/WARNING_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-20-cell-warnings/picks.json">Registered lists</a></p>
@@ -12701,6 +12884,736 @@
 <td>ParticleGAN v21</td>
 <td style="text-align: right;">1 / 5</td>
 <td style="text-align: right;">2</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="do-fair-training-comparisons-keep-useful-airway-measurements" class="level3">
+<h3>Do fair training comparisons keep useful airway measurements?</h3>
+<p>Positive direct bronchial RNA direction twice. No measurement of function or health. Repeat on the same 72 conditions. Exclude both training families before comparing their scores. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/VOTE_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-20-paired-responses/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Equal votes</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Paired / Forced ParticleGAN</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Panel RNA</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Vote Panel RNA</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemical structure</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Other direct</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Panel direct</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Single / Example mean</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Vote Chemical structure</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Vote Other direct</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Vote Panel direct</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Without CellGemma / Forced ParticleGAN</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Without generated / Forced ParticleGAN</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>A549 direct</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Other RNA</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Paired / Example mean</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Paired signed / Original best</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Paired signed / ParticleGAN 251</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Panel ParticleGAN</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Panel compressed</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Single signed / Original best</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Single signed / ParticleGAN 22</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Single signed / ParticleGAN 251</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Vote A549 direct</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Vote CellGemma projected</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Vote Panel ParticleGAN</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Vote Panel compressed</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Vote Six direct</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Without CellGemma / Example mean</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Without generated / Example mean</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Eight kernels</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Paired / Fresh</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Paired / Local</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Paired / ParticleGAN</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Paired / ParticleGAN 22</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Paired / ParticleGAN 251</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Paired / Starting winner</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Paired signed / ParticleGAN</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Single / Forced ParticleGAN</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Single / Fresh</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Single / Local</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Single / ParticleGAN</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Single / ParticleGAN 22</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Single / ParticleGAN 251</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Single / Starting winner</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Single signed / Example mean</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Single signed / Local search</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Single signed / ParticleGAN</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Three RNA panels</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Vote CellGemma direct</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Vote CellGemma generated</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Vote CellGemma reference</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Vote Other RNA</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Without CellGemma / Fresh</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Without CellGemma / Local</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Without CellGemma / ParticleGAN</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Without CellGemma / ParticleGAN 22</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Without CellGemma / ParticleGAN 251</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Without CellGemma / Starting winner</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Without generated / Fresh</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Without generated / Local</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Without generated / ParticleGAN</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Without generated / ParticleGAN 22</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Without generated / ParticleGAN 251</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Without generated / Starting winner</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>All / ParticleGAN</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Paired signed / Example mean</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Paired signed / Local search</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Paired signed / ParticleGAN 22</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Vote Six ParticleGAN</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Vote Six compressed</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>A549 RNA</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Paired signed / Random search</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Vote A549 RNA</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Single signed / Random search</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="copd--does-the-full-response-help-us-choose" class="level3">
+<h3>COPD · does the full response help us choose?</h3>
+<p>Positive measured RNA direction in two bronchial readings at one amount. No function or safety test. Historical transfer of rankings between two screening series with all shared families excluded from training. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/BRONCHIAL_LEARNING.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-20-responses/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No CellGemma / Replace starter</td>
+<td style="text-align: right;">9 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Panel RNA</td>
+<td style="text-align: right;">8 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>A549 ParticleGAN</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>A549 compressed</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>All / Average</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemical structure</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No CellGemma / Average</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No CellGemma / ParticleGAN</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No CellGemma / ParticleGAN 22</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No generator contexts / Average</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Other direct</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Panel direct</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>A549 direct</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>All / Local search 22</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma projected</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No CellGemma / Linear regression</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No CellGemma / Local search 251</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No CellGemma / Original best</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No CellGemma / Random search</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No CellGemma / Random search 22</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No CellGemma / Random search 251</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No generator contexts / Replace starter</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Other ParticleGAN</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Other RNA</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Other compressed</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Panel ParticleGAN</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Panel compressed</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Six direct</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>All / Example mean</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>All / ParticleGAN 22</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>All / Random search</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma direct</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma generated</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma reference</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Eight kernels</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No CellGemma / Example mean</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No CellGemma / Local search</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No CellGemma / Local search 22</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Three RNA panels</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>All / Linear regression</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>All / Local search</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>All / Local search 251</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>All / Original best</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>All / ParticleGAN</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>All / Random search 22</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>All / Random search 251</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Drug text</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No CellGemma / ParticleGAN 251</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No generator contexts / Example mean</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No generator contexts / Linear regression</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Six ParticleGAN</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Six compressed</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>A549 RNA</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>All / ParticleGAN 251</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No generator contexts / Local search</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No generator contexts / Local search 22</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No generator contexts / Local search 251</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No generator contexts / Original best</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No generator contexts / ParticleGAN</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No generator contexts / ParticleGAN 22</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No generator contexts / ParticleGAN 251</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No generator contexts / Random search</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No generator contexts / Random search 22</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No generator contexts / Random search 251</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>All / Replace starter</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
 </tr>
 </tbody>
 </table>
