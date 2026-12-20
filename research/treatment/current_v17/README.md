@@ -4,7 +4,7 @@
 
 ## Did repeating the search help?
 
-**Extra training rounds added no airway passes.** ParticleGAN kept 18 of its first 20 choices. Thirteen passed both tests each time. A random forest got 16. No medicine on our lists made the final 20. [See which two choices changed](ITERATION.md)
+**Extra training rounds added no airway passes.** ParticleGAN kept 18 of its first 20 choices. Thirteen passed both tests each time. A random forest got 16. No medicine on our lists made the final 20. [See which two choices changed](ITERATION.md) [What limited the search?](CHOICE.md)
 
 ## Can we recognize a drug in a second lab?
 
@@ -13,6 +13,10 @@
 ## Did the picks make breathing less of a burden?
 
 **The models found no new drug for easier breathing.** We compared 25 drugs using a questionnaire about daily life. With and without ParticleGAN, revefenacin was the only one of four picks to stand out. Its first result didn’t survive a check for testing several outcomes. A second trial was inconclusive. [Compare the picks and missing results](EVERYDAY.md)
+
+## Did any pick help people breathe easier in two trials?
+
+**None of our picks passed twice.** Only one of 18 drugs with a second trial passed both tests. That result depended on which analysis we used. [Compare the 18 pairs](RECOVERY.md)
 
 ## Can RNA help predict loss of lung function?
 

@@ -1,0 +1,22 @@
+status,interval,reading,range_vs_threshold,trials,largest
+fail,,unknown,unknown,2,0
+fail,Arm CI,spans zero,overlaps,1,1
+fail,Arm SE,spans zero,below,5,5
+fail,Arm SE,spans zero,overlaps,8,5
+fail,Newcombe,spans zero,overlaps,1,0
+fail,Welch,spans zero,below,1,1
+fail,Welch,spans zero,overlaps,1,0
+pass,,unknown,unknown,2,0
+pass,Arm SE,favorable,overlaps,7,1
+pass,Arm SE,spans zero,overlaps,12,0
+pass,Newcombe,favorable,overlaps,1,1
+pass,Welch,favorable,overlaps,1,0
+unknown,,unknown,unknown,15,10
+unknown,Arm CI,favorable,overlaps,1,1
+unknown,Arm CI,spans zero,below,3,2
+unknown,Arm CI,spans zero,overlaps,1,0
+unknown,Arm SE,favorable,overlaps,2,0
+unknown,Arm SE,spans zero,below,3,1
+unknown,Arm SE,spans zero,overlaps,7,4
+unknown,Welch,favorable,overlaps,1,0
+unknown,Welch,spans zero,overlaps,6,2
