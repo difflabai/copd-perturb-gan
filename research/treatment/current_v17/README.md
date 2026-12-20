@@ -4,7 +4,7 @@
 
 ## Did repeating the search help?
 
-**Extra training rounds added no airway passes.** ParticleGAN kept 18 of its first 20 choices. Thirteen passed both tests each time. A random forest got 16. No medicine on our lists made the final 20. [See which two choices changed](ITERATION.md)
+**Extra training rounds added no airway passes.** ParticleGAN kept 18 of its first 20 choices. Thirteen passed both tests each time. A random forest got 16. No medicine on our lists made the final 20. [See which two choices changed](ITERATION.md) [What limited the search?](CHOICE.md)
 
 ## Can we recognize a drug in a second lab?
 
