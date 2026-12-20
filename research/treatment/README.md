@@ -14,7 +14,7 @@
 
 **We recognized budesonide in airway samples. Azithromycin still gave an unclear result.** A second lab let us check azithromycin in immune cells. ParticleGAN recognized it for all six donors. A simple average tied it. [See the result in 24 people with COPD](current_v17/IMMUNE.md)
 
-**ParticleGAN missed all 35 warnings for low airway growth.** Its first 20 choices included none. Cell images gave us an extra check on 17 more compounds. We’d keep measuring growth directly. [Compare the 20 checks](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/WARNINGS.md)
+**ParticleGAN still missed all 35 low-growth warnings.** Using the full reading and keeping better starting rules changed 16 of the 20 choices. Cell images alone caught two. [See what we learned](current_v17/CONTROLLERS.md)
 
 **What would change the answer?** Measure whether drugs that score well help airways clear mucus while keeping their protective barrier intact.
 
@@ -24,6 +24,12 @@
 
 <details>
 <summary>Lab results, clinical studies and earlier model comparisons</summary>
+
+**How well can the search learn a known answer?** We made a score from its 16 inputs using alternating positive and negative weights. The generated rules got 83.3% of the artificial pairs right. The starting rule got 85.0%. [See the model checks](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/CONTROLLERS.md)
+
+![In 20 checks, the first ParticleGAN search caught 0 warnings, the full reading with retention 0, the best starting rule 0 and cell images 2.](../../docs/controller-check.svg)
+
+**In the first version, ParticleGAN missed all 35 warnings for low airway growth.** Its first 20 choices included none. Cell images gave us an extra check on 17 more compounds. We’d keep measuring growth directly. [Compare the 20 checks](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/WARNINGS.md)
 
 **Does it matter which cells we use?** Switching from airway lining cells to immune cells improved the average match to sputum. The uncertainty was large enough that we could not tell the drugs apart.
 

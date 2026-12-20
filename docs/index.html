@@ -50,7 +50,7 @@
 <p><strong>Losartan is worth studying for serious flare-ups.</strong> Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. <a href="#trial-events">Compare the two trials</a></p>
 <p><strong>ParticleGAN picked up a response to two inhalers.</strong> Matching airways and smoking history helped it beat a simple average once. The average did a little better the other time. Neither picked up a clear change in sputum from 24 people in an azithromycin trial. We still can’t use the score to choose a medicine. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/AIRWAY.md">Compare the three studies</a></p>
 <p><strong>We recognized budesonide in airway samples. Azithromycin still gave an unclear result.</strong> A second lab let us check azithromycin in immune cells. ParticleGAN recognized it for all six donors. A simple average tied it. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/IMMUNE.md">See the result in 24 people with COPD</a></p>
-<p><strong>ParticleGAN missed all 35 warnings for low airway growth.</strong> Its first 20 choices included none. Cell images gave us an extra check on 17 more compounds. We’d keep measuring growth directly. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/WARNINGS.md">Compare the 20 checks</a></p>
+<p><strong>ParticleGAN still missed all 35 low-growth warnings.</strong> Using the full reading and keeping better starting rules changed 16 of the 20 choices. Cell images alone caught two. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/CONTROLLERS.md">See what we learned</a></p>
 
       <details id="checks">
         <summary>What were the two checks?</summary>
@@ -123,7 +123,10 @@
         <details><summary>View as a table</summary><table><caption>Which drug changed gene activity more?</caption><thead><tr><th scope="col">Comparison</th><th scope="col">High level</th><th scope="col">Lower levels</th></tr></thead><tbody><tr><th scope="row">Lab repeats</th><td>63.7%</td><td>57.1%</td></tr><tr><th scope="row">Other cells</th><td>56.9%</td><td>53.4%</td></tr><tr><th scope="row">Regression</th><td>57.5%</td><td>54.0%</td></tr><tr><th scope="row">ParticleGAN 1</th><td>56.5%</td><td>53.8%</td></tr><tr><th scope="row">ParticleGAN 2</th><td>56.9%</td><td>54.4%</td></tr></tbody></table></details>
         <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/plate_order/orders.csv">Source data</a>
       </figcaption>
-    </figure><p><strong>Does it matter which cells we use?</strong> Switching from airway lining cells to immune cells improved the average match to sputum. The uncertainty was large enough that we could not tell the drugs apart.</p>
+    </figure><p><strong>How well can the search learn a known answer?</strong> We made a score from its 16 inputs using alternating positive and negative weights. The generated rules got 83.3% of the artificial pairs right. The starting rule got 85.0%. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/CONTROLLERS.md">See the model checks</a></p>
+<p><img src="controller-check.svg" alt="In 20 checks, the first ParticleGAN search caught 0 warnings, the full reading with retention 0, the best starting rule 0 and cell images 2." /></p>
+<p><strong>In the first version, ParticleGAN missed all 35 warnings for low airway growth.</strong> Its first 20 choices included none. Cell images gave us an extra check on 17 more compounds. We’d keep measuring growth directly. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/WARNINGS.md">Compare the 20 checks</a></p>
+<p><strong>Does it matter which cells we use?</strong> Switching from airway lining cells to immune cells improved the average match to sputum. The uncertainty was large enough that we could not tell the drugs apart.</p>
 <p><img src="immune-match.svg" alt="The match to the immune cells was uncertain and changed sign after a check on measurement chips." /></p>
 <p><strong>We recognized one of two medicines from the changes it caused in people with COPD.</strong> Budesonide matched the lab prediction in airway samples. Azithromycin missed in sputum. Averaging the cell measurements worked as well as ParticleGAN. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/MATCHED.md">See the same 16,619 genes tested in both studies</a></p>
 <p><img src="airway-matching.svg" alt="The correct drug scored higher for budesonide. The azithromycin comparison was uncertain. A simple average did at least as well." /></p>
@@ -12278,6 +12281,271 @@
 </tr>
 <tr>
 <td>Simulated and chemistry</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="copd--should-we-keep-the-first-rule" class="level3">
+<h3>COPD · should we keep the first rule?</h3>
+<p>A hit identifies low airway growth in either donor. It is a laboratory warning. Retrospective check of training choices. Five places per held group of chemical families, 20 in total. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/CONTROLLER_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-20-controllers/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reading / Local search</td>
+<td style="text-align: right;">4 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Local search 22</td>
+<td style="text-align: right;">3 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Image change</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Local search 251</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Random search 251</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Random search with retention 251</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Example mean</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Image change</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Local search with retention</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Proposal mean</td>
+<td style="text-align: right;">2 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Example mean</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Input mean</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Local search with retention 22</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / ParticleGAN</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / ParticleGAN 22</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Proposal mean</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Random search 22</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Ridge</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Input mean</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Local search with retention 22</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Local search with retention 251</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Negative mean</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Original best</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / ParticleGAN with retention</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / ParticleGAN with retention 22</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / ParticleGAN with retention 251</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Random search with retention</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Random search with retention 22</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Random search with retention 251</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Ridge</td>
+<td style="text-align: right;">1 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Local search with retention</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Local search with retention 251</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Negative mean</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Original best</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / ParticleGAN 251</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / ParticleGAN with retention</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / ParticleGAN with retention 22</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / ParticleGAN with retention 251</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Random search</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Random search with retention</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reading / Random search with retention 22</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Local search</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Local search 22</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Local search 251</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / ParticleGAN</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / ParticleGAN 22</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / ParticleGAN 251</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Random search</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Random search 22</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Warning / Random search 251</td>
 <td style="text-align: right;">0 / 20</td>
 <td style="text-align: right;">0</td>
 </tr>

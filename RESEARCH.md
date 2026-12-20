@@ -16,7 +16,7 @@ In the original screen, **170 of 529 medicines** fell short and **359** lacked d
 
 **We recognized budesonide in airway samples. Azithromycin still gave an unclear result.** A second lab let us check azithromycin in immune cells. ParticleGAN recognized it for all six donors. A simple average tied it. [See the result in 24 people with COPD](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/IMMUNE.md)
 
-**ParticleGAN missed all 35 warnings for low airway growth.** Its first 20 choices included none. Cell images gave us an extra check on 17 more compounds. We’d keep measuring growth directly. [Compare the 20 checks](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/WARNINGS.md)
+**ParticleGAN still missed all 35 low-growth warnings.** Using the full reading and keeping better starting rules changed 16 of the 20 choices. Cell images alone caught two. [See what we learned](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/CONTROLLERS.md)
 
 1. **Gene activity.** Did the drug move gene activity away from the pattern we saw in damaged airways? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
@@ -58,6 +58,12 @@ We gave 33 methods the same 428 medicines. For each of their ten picks, we compa
 **How reliable were the earlier rankings?** We put two medicines side by side at the same level and asked which moved gene activity further in the desired direction. The first row shows how often the lab repeated the order. The others show how often each model matched the lab.
 
 ![At the high level the first and later plates agreed 64% of the time. At lower levels they agreed 57%. Both ParticleGAN retries matched 57% of the high-level comparisons.](docs/order.svg)
+
+**How well can the search learn a known answer?** We made a score from its 16 inputs using alternating positive and negative weights. The generated rules got 83.3% of the artificial pairs right. The starting rule got 85.0%. [See the model checks](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/CONTROLLERS.md)
+
+![In 20 checks, the first ParticleGAN search caught 0 warnings, the full reading with retention 0, the best starting rule 0 and cell images 2.](docs/controller-check.svg)
+
+**In the first version, ParticleGAN missed all 35 warnings for low airway growth.** Its first 20 choices included none. Cell images gave us an extra check on 17 more compounds. We’d keep measuring growth directly. [Compare the 20 checks](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/WARNINGS.md)
 
 **Does it matter which cells we use?** Switching from airway lining cells to immune cells improved the average match to sputum. The uncertainty was large enough that we could not tell the drugs apart.
 
@@ -2730,6 +2736,63 @@ A pass here means we correctly flagged low airway growth in either donor. It is 
 | Random order | 0 / 20 | 0 |
 | Random search | 0 / 20 | 0 |
 | Simulated and chemistry | 0 / 20 | 0 |
+
+### COPD · should we keep the first rule?
+
+A hit identifies low airway growth in either donor. It is a laboratory warning. Retrospective check of training choices. Five places per held group of chemical families, 20 in total. [Source](research/treatment/current_v17/CONTROLLER_PLAN.md) · [Registered lists](research/rounds/2026-12-20-controllers/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Reading / Local search | 4 / 20 | 0 |
+| Reading / Local search 22 | 3 / 20 | 0 |
+| Reading / Image change | 2 / 20 | 0 |
+| Reading / Local search 251 | 2 / 20 | 0 |
+| Reading / Random search 251 | 2 / 20 | 0 |
+| Reading / Random search with retention 251 | 2 / 20 | 0 |
+| Warning / Example mean | 2 / 20 | 0 |
+| Warning / Image change | 2 / 20 | 0 |
+| Warning / Local search with retention | 2 / 20 | 0 |
+| Warning / Proposal mean | 2 / 20 | 0 |
+| Reading / Example mean | 1 / 20 | 0 |
+| Reading / Input mean | 1 / 20 | 0 |
+| Reading / Local search with retention 22 | 1 / 20 | 0 |
+| Reading / ParticleGAN | 1 / 20 | 0 |
+| Reading / ParticleGAN 22 | 1 / 20 | 0 |
+| Reading / Proposal mean | 1 / 20 | 0 |
+| Reading / Random search 22 | 1 / 20 | 0 |
+| Reading / Ridge | 1 / 20 | 0 |
+| Warning / Input mean | 1 / 20 | 0 |
+| Warning / Local search with retention 22 | 1 / 20 | 0 |
+| Warning / Local search with retention 251 | 1 / 20 | 0 |
+| Warning / Negative mean | 1 / 20 | 0 |
+| Warning / Original best | 1 / 20 | 0 |
+| Warning / ParticleGAN with retention | 1 / 20 | 0 |
+| Warning / ParticleGAN with retention 22 | 1 / 20 | 0 |
+| Warning / ParticleGAN with retention 251 | 1 / 20 | 0 |
+| Warning / Random search with retention | 1 / 20 | 0 |
+| Warning / Random search with retention 22 | 1 / 20 | 0 |
+| Warning / Random search with retention 251 | 1 / 20 | 0 |
+| Warning / Ridge | 1 / 20 | 0 |
+| Reading / Local search with retention | 0 / 20 | 0 |
+| Reading / Local search with retention 251 | 0 / 20 | 0 |
+| Reading / Negative mean | 0 / 20 | 0 |
+| Reading / Original best | 0 / 20 | 0 |
+| Reading / ParticleGAN 251 | 0 / 20 | 0 |
+| Reading / ParticleGAN with retention | 0 / 20 | 0 |
+| Reading / ParticleGAN with retention 22 | 0 / 20 | 0 |
+| Reading / ParticleGAN with retention 251 | 0 / 20 | 0 |
+| Reading / Random search | 0 / 20 | 0 |
+| Reading / Random search with retention | 0 / 20 | 0 |
+| Reading / Random search with retention 22 | 0 / 20 | 0 |
+| Warning / Local search | 0 / 20 | 0 |
+| Warning / Local search 22 | 0 / 20 | 0 |
+| Warning / Local search 251 | 0 / 20 | 0 |
+| Warning / ParticleGAN | 0 / 20 | 0 |
+| Warning / ParticleGAN 22 | 0 / 20 | 0 |
+| Warning / ParticleGAN 251 | 0 / 20 | 0 |
+| Warning / Random search | 0 / 20 | 0 |
+| Warning / Random search 22 | 0 / 20 | 0 |
+| Warning / Random search 251 | 0 / 20 | 0 |
 
 <!-- end follow-ups -->
 
