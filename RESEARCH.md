@@ -12,7 +12,7 @@ In the original screen, **170 of 529 medicines** fell short and **359** lacked d
 
 **Losartan is worth studying for serious flare-ups.** Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. [Compare the two trials](#trial-events)
 
-**We checked the same 36 people using 10,757 more genes.** Our earlier airway score matched people by smoking history and picked up a response to budesonide. Adding genes to the whole-lung ParticleGAN score didn’t make the response clearer. [Compare the same 36 people](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/TREATED.md) · [What changed in 36 people](#tissue-check)
+**ParticleGAN picked up a response to two inhalers.** Matching airways and smoking history helped it beat a simple average once. The average did a little better the other time. Neither picked up a clear change in sputum from 24 people in an azithromycin trial. We still can’t use the score to choose a medicine. [Compare the three studies](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/AIRWAY.md)
 
 **Our gene score tracked lung function in a second study.** It didn’t help choose a drug. With CellGemma, ParticleGAN and a simple average picked the same four. Two had a favorable trial result, one missed and one was unclear. [See which four](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/LUNG.md)
 
@@ -58,6 +58,12 @@ We gave 33 methods the same 428 medicines. For each of their ten picks, we compa
 **How reliable were the earlier rankings?** We put two medicines side by side at the same level and asked which moved gene activity further in the desired direction. The first row shows how often the lab repeated the order. The others show how often each model matched the lab.
 
 ![At the high level the first and later plates agreed 64% of the time. At lower levels they agreed 57%. Both ParticleGAN retries matched 57% of the high-level comparisons.](docs/order.svg)
+
+**The new model trained on airways from 354 people.** In the chart, a dot to the right of zero means the treated group moved closer to the gene pattern in people without COPD. The lines show how uncertain that estimate is. The studies used different tissues and medicines, so the dots can’t tell us which drug works best.
+
+![Both models picked up a gene response to budesonide and fluticasone. For azithromycin both uncertainty intervals cross zero.](docs/airway-trials.svg)
+
+**We checked the same 36 people using 10,757 more genes.** Our earlier airway score matched people by smoking history and picked up a response to budesonide. Adding genes to the whole-lung ParticleGAN score didn’t make the response clearer. [Compare the same 36 people](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/TREATED.md) · [What changed in 36 people](#tissue-check)
 
 **The new model missed all seven growth signals in its first ten choices.** ParticleGAN and a simple average gave CellGemma different inputs. They led to the same first five drugs. The first signal, metolazone, ranked 36th of 588 and failed a fresh test. [See where the signals ranked](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/CONTEXT.md)
 

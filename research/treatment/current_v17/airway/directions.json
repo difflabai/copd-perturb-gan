@@ -1,0 +1,80 @@
+{
+  "direction": "without COPD minus COPD",
+  "files": {
+    "direction0.npz": "c968ec0339c4c72a53badc8d21189e0320c6b45f7ba78ad574e1398916252f34",
+    "direction1.npz": "c25ae76acff0dd157a35266702048113ebab59695a28d73afdc418e575142d38",
+    "direction2.npz": "98995df33b1210f24170d6836724b79f777aca1f91ec0ff5ba9d92031382fd86",
+    "direction3.npz": "4e79cc908e43f9c86a0f9c4f6be7d92ac61928ba2666d7c0d7380523bd3b5615",
+    "direction4.npz": "3083865c9cadfe6bda6adb4c74ed4a612fd70a1ab0ec3754bb92f600fafa277a",
+    "direction5.npz": "4171d39f33a5eff5749e4a23f716ed4f248f6213c1599f8a104b882f563a2a5c",
+    "fold_auc.csv": "29948bfaaa96014c38e62bbf3dec883f7eecee89ed34c8c77626e203e39198ce",
+    "transfer_auc.csv": "08e7e2a833345e7514fee0bd67966f80b97856577190cc16db7ea7a0d3c0ba7b"
+  },
+  "methods": [
+    [
+      "complete",
+      "all"
+    ],
+    [
+      "direct",
+      "half"
+    ],
+    [
+      "compressed",
+      "half"
+    ],
+    [
+      "ParticleGAN",
+      "half"
+    ],
+    [
+      "step_750",
+      "half"
+    ],
+    [
+      "step_1500",
+      "half"
+    ],
+    [
+      "seed_22",
+      "half"
+    ],
+    [
+      "seed_251",
+      "half"
+    ],
+    [
+      "direct",
+      "all"
+    ],
+    [
+      "compressed",
+      "all"
+    ],
+    [
+      "ParticleGAN",
+      "all"
+    ],
+    [
+      "step_750",
+      "all"
+    ],
+    [
+      "step_1500",
+      "all"
+    ],
+    [
+      "seed_22",
+      "all"
+    ],
+    [
+      "seed_251",
+      "all"
+    ]
+  ],
+  "models": "74025762bccf49aa7fdf1f02874e7ac45482b66191caeab6ed1aa5498ba26db1",
+  "scripts": {
+    "airway_direction.py": "7ae562375046951f16fa2ca1c469209e0422ed065a0f2e1fad07ab8754d2ed56",
+    "reconstruct.py": "1340fc75ef817dcdfa9621904e2e5d7321a397d6a3a4de6abb4dd08c315c3526"
+  }
+}

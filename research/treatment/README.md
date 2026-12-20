@@ -10,7 +10,7 @@
 
 **Losartan is worth studying for serious flare-ups.** Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. [Compare the two trials](trial_events/README.md)
 
-**We checked the same 36 people using 10,757 more genes.** Our earlier airway score matched people by smoking history and picked up a response to budesonide. Adding genes to the whole-lung ParticleGAN score didn’t make the response clearer. [Compare the same 36 people](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/TREATED.md)
+**ParticleGAN picked up a response to two inhalers.** Matching airways and smoking history helped it beat a simple average once. The average did a little better the other time. Neither picked up a clear change in sputum from 24 people in an azithromycin trial. We still can’t use the score to choose a medicine. [Compare the three studies](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/AIRWAY.md)
 
 **Our gene score tracked lung function in a second study.** It didn’t help choose a drug. With CellGemma, ParticleGAN and a simple average picked the same four. Two had a favorable trial result, one missed and one was unclear. [See which four](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/LUNG.md)
 
