@@ -2,6 +2,8 @@
 
 **No matched exposure and airway function result yet.** The [growth study](https://doi.org/10.1242/jcs.263487) reports a screen at 5 µM and a separate experiment with compound added to the organoid medium on days 3, 10 and 17. [Figure S2](https://pmc-oa-opendata.s3.amazonaws.com/PMC12045047.1/joces-138-263487-s1.pdf#page=2) shows larger clusters at a nominal 5 µM for abacavir sulfate, leflunomide and luteolin. The authors compared the five donor averages. The twelve replicate wells per condition do not give us sixty people. The four-day retest used three donors including the original two.
 
+**Update on the amount in the well.** [We reconstructed the addition schedule and measured the box centers](../current_v17/AREA.md). The 5 µM label describes the added medium. Dilution lowers the concentration and the time spent at that level matters. Our earlier comparison with peak blood levels below uses the nominal value only.
+
 ## Luteolin
 
 The [colony test](https://pmc.ncbi.nlm.nih.gov/articles/PMC12045047/) also showed an increase at 1 µM in primary cells. A [different cell line](https://doi.org/10.3390/ijms252211999) had higher electrical barrier resistance at higher levels, and scratch closure slowed. The studies used different cells and exposures. We cannot infer simultaneous improvement at one level.
