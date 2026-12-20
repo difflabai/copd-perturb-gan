@@ -14,6 +14,10 @@
 
 **The models found no new drug for easier breathing.** We compared 25 drugs using a questionnaire about daily life. With and without ParticleGAN, revefenacin was the only one of four picks to stand out. Its first result didn’t survive a check for testing several outcomes. A second trial was inconclusive. [Compare the picks and missing results](EVERYDAY.md)
 
+## Did any pick help people breathe easier in two trials?
+
+**None of our picks passed twice.** Only one of 18 drugs with a second trial passed both tests. That result depended on which analysis we used. [Compare the 18 pairs](RECOVERY.md)
+
 ## Can RNA help predict loss of lung function?
 
 **An airway score may help predict decline.** For 33 former smokers, adding ParticleGAN to clinical information cut average prediction error from 36.7 to 29.5 mL per year. Simple RNA reached 30.2. The gain shrank after we accounted for when people quit. We can’t choose a drug from this. [Check the prediction errors and 199 label shuffles](FORMER.md)
