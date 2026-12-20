@@ -1,0 +1,36 @@
+{
+  "inputs": {
+    "REPEAT_PLAN.md": "57ec75e7c8e624e023d12b35c568def5091585a1c466af4369bc9ee34f4dbcb3",
+    "context/profiles.json": "ad8387aea43edbed56d6bef457f07a957a99b7ed0717f980f27cd3e1e04b6bd3",
+    "context_forward.py": "385eeb95bf4f6d2b87c847e1987ae3e728b04b886386cc5ce1ceaeea850bb458",
+    "multi/tokens.csv.gz": "3a8c4a18b279ac8f20cd0e8a5e966324c2816866bf5b5660564fb763edbfe2aa",
+    "multi_first.py": "9f202cb917fd6f0bf35fb5e138f9dbcac1650ebb2c845d8f80c92d1cc9085421",
+    "repeat_cell.py": "e6110438f54305cc27ee1982683fbb4cb04f0b1822ea758f265ca3b7709ef184",
+    "repeated/allocation.csv.gz": "f8288088865e3c0b6d02bebaadf9bbdbc8ec525973a20d206507785593b9b23c",
+    "repeated/pairs.csv": "0ce73b2b5def6c4d799e5a8d7f3d40edd796d689c29a443bc90ea04cade93748"
+  },
+  "outputs": {
+    "calls.csv.gz": "f48f6d575ea79665253dc7080f89488c53b76d595cf36a38c69cc695f0f5ff91",
+    "prompts.csv.gz": "3665aefe0a867c8045cc9306375dc3edcf3655bbf148fbf0d3f0dd3612a2a7b2",
+    "signed.npz": "8a7446425a0fae55059311a659918b462d509fe9b9794b11d8a7565c68297975"
+  },
+  "plan": "d079bdb1d91e7180f0b984cfb8df3aed874308fd",
+  "signs": [
+    236862,
+    236772,
+    900,
+    753
+  ],
+  "stop": [
+    1,
+    106
+  ],
+  "system": {
+    "attention": "sdpa",
+    "hardware": "NVIDIA RTX A6000",
+    "model": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "bfloat16",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.25.1"
+  }
+}
