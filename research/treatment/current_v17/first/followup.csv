@@ -1,0 +1,60 @@
+rule,n,positive,expected,capacity,hits,both,later_and_both,within,within_pass,larger,unavailable,formation_unavailable
+First score,9,4,1.3333333333333333,3,1,3,1,0,0,1,2,3
+First detail A,9,4,1.3333333333333333,3,0,2,0,0,0,0,3,3
+First detail B,9,4,1.3333333333333333,3,1,3,1,0,0,0,2,2
+First regression,9,4,1.3333333333333333,3,1,3,1,0,0,1,2,3
+Similar first hits,9,4,1.3333333333333333,3,2,3,2,0,0,1,1,2
+Similar first values,9,4,1.3333333333333333,3,1,3,1,0,0,0,2,2
+Chemistry neighbors,9,4,1.3333333333333333,3,0,3,0,0,0,0,3,3
+Chemistry ridge,9,4,1.3333333333333333,3,0,3,0,0,0,0,3,3
+Image ridge,9,4,1.3333333333333333,3,3,3,3,0,0,2,0,2
+RNA ridge,9,4,1.3333333333333333,3,2,3,2,0,0,1,1,3
+Count at 3.33,9,4,1.3333333333333333,3,2,3,2,0,0,1,1,3
+Count at 10,9,4,1.3333333333333333,3,1,2,1,0,0,0,2,3
+CellGemma reference ridge,9,4,1.3333333333333333,3,1,2,1,0,0,1,2,3
+CellGemma measured ridge,9,4,1.3333333333333333,3,2,3,2,0,0,1,1,2
+CellGemma projected ridge,9,4,1.3333333333333333,3,3,3,3,0,0,1,0,2
+CellGemma generated ridge,9,4,1.3333333333333333,3,2,3,2,0,0,1,1,2
+Equal vote,9,4,1.3333333333333333,3,2,3,2,0,0,1,1,3
+Ridge,9,4,1.3333333333333333,3,1,3,1,0,0,1,2,3
+Full regression,9,4,1.3333333333333333,3,2,2,2,0,0,0,1,2
+Starting winner,9,4,1.3333333333333333,3,1,3,1,0,0,1,2,3
+Example mean,9,4,1.3333333333333333,3,3,3,3,0,0,1,0,2
+ParticleGAN,9,4,1.3333333333333333,3,1,3,1,0,0,1,2,3
+ParticleGAN 22,9,4,1.3333333333333333,3,1,3,1,0,0,1,2,3
+ParticleGAN 251,9,4,1.3333333333333333,3,1,3,1,0,0,1,2,3
+Forced ParticleGAN,9,4,1.3333333333333333,3,1,3,1,0,0,1,2,3
+Fresh,9,4,1.3333333333333333,3,1,3,1,0,0,1,2,3
+Local,9,4,1.3333333333333333,3,1,3,1,0,0,1,2,3
+Without first / Starting winner,9,4,1.3333333333333333,3,2,3,2,0,0,0,1,2
+Without first / Example mean,9,4,1.3333333333333333,3,2,3,2,0,0,1,1,2
+Without first / ParticleGAN,9,4,1.3333333333333333,3,2,3,2,0,0,0,1,2
+Without first / ParticleGAN 22,9,4,1.3333333333333333,3,2,3,2,0,0,0,1,2
+Without first / ParticleGAN 251,9,4,1.3333333333333333,3,2,3,2,0,0,0,1,2
+Without first / Forced ParticleGAN,9,4,1.3333333333333333,3,2,3,2,0,0,0,1,2
+Without first / Fresh,9,4,1.3333333333333333,3,2,3,2,0,0,0,1,2
+Without first / Local,9,4,1.3333333333333333,3,2,3,2,0,0,0,1,2
+Without generated / Starting winner,9,4,1.3333333333333333,3,1,3,1,0,0,1,2,3
+Without generated / Example mean,9,4,1.3333333333333333,3,2,3,2,0,0,0,1,2
+Without generated / ParticleGAN,9,4,1.3333333333333333,3,1,3,1,0,0,1,2,3
+Without generated / ParticleGAN 22,9,4,1.3333333333333333,3,1,3,1,0,0,1,2,3
+Without generated / ParticleGAN 251,9,4,1.3333333333333333,3,1,3,1,0,0,1,2,3
+Without generated / Forced ParticleGAN,9,4,1.3333333333333333,3,2,3,2,0,0,1,1,3
+Without generated / Fresh,9,4,1.3333333333333333,3,1,3,1,0,0,1,2,3
+Without generated / Local,9,4,1.3333333333333333,3,1,3,1,0,0,1,2,3
+Without CellGemma / Starting winner,9,4,1.3333333333333333,3,1,3,1,0,0,1,2,3
+Without CellGemma / Example mean,9,4,1.3333333333333333,3,1,3,1,0,0,0,2,3
+Without CellGemma / ParticleGAN,9,4,1.3333333333333333,3,1,3,1,0,0,1,2,3
+Without CellGemma / ParticleGAN 22,9,4,1.3333333333333333,3,1,3,1,0,0,1,2,3
+Without CellGemma / ParticleGAN 251,9,4,1.3333333333333333,3,1,3,1,0,0,1,2,3
+Without CellGemma / Forced ParticleGAN,9,4,1.3333333333333333,3,0,3,0,0,0,0,3,3
+Without CellGemma / Fresh,9,4,1.3333333333333333,3,1,3,1,0,0,1,2,3
+Without CellGemma / Local,9,4,1.3333333333333333,3,1,3,1,0,0,1,2,3
+First only / Starting winner,9,4,1.3333333333333333,3,1,3,1,0,0,1,2,3
+First only / Example mean,9,4,1.3333333333333333,3,2,2,2,0,0,0,1,2
+First only / ParticleGAN,9,4,1.3333333333333333,3,1,3,1,0,0,1,2,3
+First only / ParticleGAN 22,9,4,1.3333333333333333,3,1,3,1,0,0,1,2,3
+First only / ParticleGAN 251,9,4,1.3333333333333333,3,1,3,1,0,0,1,2,3
+First only / Forced ParticleGAN,9,4,1.3333333333333333,3,1,2,1,0,0,0,2,2
+First only / Fresh,9,4,1.3333333333333333,3,1,3,1,0,0,1,2,3
+First only / Local,9,4,1.3333333333333333,3,1,3,1,0,0,1,2,3
