@@ -1,0 +1,25 @@
+{
+  "hashes": {
+    "324136_direct": "94532834bd40f0bb7537fa1c158a3375d47be2125c70110c3ce78498a954ca0a",
+    "324136_generated": "f8ef8a490d19f196c19269442f5eb55659ba4c2b6e666c5cd772ebccff499d64",
+    "324136_projected": "2c912eb21bbe2ad09ab79fe2fab3c67e161d91158c3a76d09a04b6000acd3f06",
+    "vehicle": "63d9d525ec2b2b23746eead4fbabfb2be49bccdd0943c24d14857924392cc115"
+  },
+  "model": {
+    "attention": "sdpa",
+    "hardware": "NVIDIA RTX A6000",
+    "model": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "bfloat16",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.25.1"
+  },
+  "sources": {
+    "../generate.py": "bb265757ac76d13836e3a928fe10890a7dde5a7733209c6554be58bd5eafb8a5",
+    "blood/forecast.json": "6b0f8415b50f7fa35fd0fa64a3dce0dfa27664247c4533eb7ef9aae32ccbd40f",
+    "blood/profiles.csv.gz": "13dfecf8f48c9b94330ae9b46227ec8ba209be70ec61fc7d78b4a6d7e86c44a7",
+    "blood_first.py": "0621f77dffab62b41796712756422fe1116eb312076d94ef368d68c4312b387d",
+    "spin/source.json": "d487f9f0ded04082478f4bd6dc024df0ed960ff86f4495faf4aeaba28fdbd2d9",
+    "spin_infer.py": "7575fc106aeb3c021f7902626f1a76e2c2d356c337dcd6b13eb4c5282636117e"
+  },
+  "stats": "b3aa28cf320d48b54d67a55b36d858274cb8042e1c469fa48db53d9620b301f2"
+}
