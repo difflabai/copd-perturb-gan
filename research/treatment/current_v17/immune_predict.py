@@ -61,7 +61,7 @@ def margins(pairs, models):
                         **values,
                         other=wrong,
                         margin=diff,
-                        identified=diff > 0 if np.isfinite(diff) else np.nan,
+                        identified=int(diff > 0) if np.isfinite(diff) else np.nan,
                     )
 
 
