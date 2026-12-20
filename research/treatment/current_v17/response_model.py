@@ -25,7 +25,12 @@ COMBO = "Eight kernels"
 TEXT = "Drug text"
 LAB = "Three RNA panels"
 FEATURES = [*DIRECT, *RNA, *SIX, CHEM, *GEM]
-DROP = {FULL: [], NO_CELL: list(range(12, 16)), NO_GEN: [2, 10, 15]}
+OMIT = {
+    FULL: [],
+    NO_CELL: GEM,
+    NO_GEN: ["Panel ParticleGAN", "Six ParticleGAN", "CellGemma generated"],
+}
+DROP = {arm: [FEATURES.index(k) for k in names] for arm, names in OMIT.items()}
 MEAN = "Average"
 REG = "Linear regression"
 FIXED = "Original best"

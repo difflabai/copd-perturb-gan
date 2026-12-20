@@ -28,9 +28,11 @@ def readouts(fwstate):
     z = cr.unpack(bits[a.index]).astype(float)
     d[cr.cd.BASE] = z[1:, 1] - z[0, 1]
     prefix = z[1:, 0] - z[0, 0]
-    return {
-        k: m.cosine(d[name]) for k, name in zip(m.GEM, cr.cd.CONTEXTS, strict=True)
-    } | {m.TEXT: m.cosine(prefix)}
+    if set(m.GEM) != {f"CellGemma {k}" for k in cr.cd.CONTEXTS}:
+        raise ValueError("CellGemma contexts")
+    return {f"CellGemma {name}": m.cosine(d[name]) for name in cr.cd.CONTEXTS} | {
+        m.TEXT: m.cosine(prefix)
+    }
 
 
 def sources(path, v):
@@ -66,10 +68,10 @@ def prepare(state, t, measurements, cell):
     col = STATES.index(state) - 1
     static = {k: (v.min(1) if state == "mean" else v[:, col]) for k, v in raw.items()}
     x = {k: (v.mean(1) if state == "mean" else v[:, col]) for k, v in pairs.items()}
-    lab = {key: m.cosine(x[k]) for key, k in zip(m.RNA, m.SOURCES, strict=True)}
-    six = {
-        key: m.cosine(x[b.ALL] @ pr[k]) for key, k in zip(m.SIX, b.CORE, strict=True)
-    }
+    lab = {f"{k} RNA": m.cosine(x[k]) for k in m.SOURCES}
+    six = {f"Six {k}": m.cosine(x[b.ALL] @ pr[k]) for k in b.CORE}
+    if set(lab) != set(m.RNA) or set(six) != set(m.SIX):
+        raise ValueError("Airway features")
     kernels = {**lab, **six, m.CHEM: data.structure(t)[0], **cell}
     kernels[m.LAB] = np.mean([kernels[k] for k in m.RNA], axis=0)
     kernels[m.COMBO] = np.mean([kernels[k] for k in (*m.RNA, m.CHEM, *m.GEM)], axis=0)
