@@ -67,6 +67,18 @@ We gave 33 methods the same 428 medicines. For each of their ten picks, we compa
 
 ![COPD repeat RNA hits in 20 choices. ParticleGAN 11, first reading 9 and fresh mixtures 12.](docs/retest-picks.svg)
 
+**ParticleGAN found 14 passes in 20 airway retests. A random forest found 16.** No medicine we recognized made ParticleGAN’s list. Vorinostat came closest. These tests used an inherited channel defect, so they can’t show better breathing after smoking damage. [Check what repeated](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/RECHECK.md)
+
+![Of 20 picks, the lab score got nine passes, ParticleGAN got 14 and a random forest got 16. ParticleGAN without the first reading got two.](docs/matched-retests.svg)
+
+**Other tissues missed most airway warnings.** Of 30 compounds that slowed airway growth, 24 raised no warning in bone cells or neurons. ParticleGAN caught 0 in 20 picks. We still need growth and function measured in the airways. [Compare the same 774 compounds](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/THREE.md)
+
+![ParticleGAN found no low-growth warnings in 20 picks. A rule trained on just the other two tissues caught one.](docs/three-checks.svg)
+
+**A second library gave us three growth signals worth explaining.** Apigenin, genistein and resveratrol repeated with fresh material. None cleared the cutoff at one tenth the concentration. A simple chemistry model picked all three. ParticleGAN found two only when it had examples from related drugs. [Check the doses and the candidate list](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/LIBRARY.md)
+
+![Without related training drugs ParticleGAN found zero in five and the chemistry model found three. With relatives both found two in five.](docs/library-growth.svg)
+
 **The paired model missed all eight drugs that raised growth in both airway donors.** It also missed all 35 low-growth warnings on a separate list. Each list had 20 places. [Compare 20 picks](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PAIRED.md)
 
 ![The paired model ordered 57% of higher-growth pairs correctly but found none in its 20 picks. The starting model found one.](docs/paired-models.svg)
@@ -3048,6 +3060,157 @@ COPD · growth in a second donor in a historical screen. Laboratory measurements
 | Without first / ParticleGAN 251 | 0 / 20 | 0 |
 | Without first / Starting winner | 0 / 20 | 0 |
 
+### COPD · higher growth in another compound library
+
+Published ENZO growth Z above 1.96 at 5 µM Five ENZO compounds each. One shared donor. Compare allowing and excluding relatives. [Source](research/treatment/current_v17/LIBRARY_PLAN.md) · [Registered lists](research/rounds/2026-12-20-library/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| strict / Morgan ridge | 3 / 5 | 0 |
+| all / Chemical logistic | 2 / 5 | 0 |
+| all / Earlier ridge | 2 / 5 | 0 |
+| all / Example mean | 2 / 5 | 0 |
+| all / Forced ParticleGAN | 2 / 5 | 0 |
+| all / Fresh | 2 / 5 | 0 |
+| all / Local | 2 / 5 | 0 |
+| all / MACCS binary ridge | 2 / 5 | 0 |
+| all / MACCS nearest hit | 2 / 5 | 0 |
+| all / MACCS ridge | 2 / 5 | 0 |
+| all / MACCS three neighbors | 2 / 5 | 0 |
+| all / Morgan binary ridge | 2 / 5 | 0 |
+| all / Morgan nearest hit | 2 / 5 | 0 |
+| all / Morgan ridge | 2 / 5 | 0 |
+| all / Morgan three neighbors | 2 / 5 | 0 |
+| all / Pairs / Example mean | 2 / 5 | 0 |
+| all / Pairs / Forced ParticleGAN | 2 / 5 | 0 |
+| all / Pairs / ParticleGAN | 2 / 5 | 0 |
+| all / Pairs / ParticleGAN 22 | 2 / 5 | 0 |
+| all / Pairs / ParticleGAN 251 | 2 / 5 | 0 |
+| all / ParticleGAN | 2 / 5 | 0 |
+| all / ParticleGAN 22 | 2 / 5 | 0 |
+| all / ParticleGAN 251 | 2 / 5 | 0 |
+| all / Starting winner | 2 / 5 | 0 |
+| all / Three earlier hits | 2 / 5 | 0 |
+| all / Training winner | 2 / 5 | 0 |
+| all / Without generated / Example mean | 2 / 5 | 0 |
+| all / Without generated / Forced ParticleGAN | 2 / 5 | 0 |
+| all / Without generated / Fresh | 2 / 5 | 0 |
+| all / Without generated / Local | 2 / 5 | 0 |
+| all / Without generated / ParticleGAN | 2 / 5 | 0 |
+| all / Without generated / ParticleGAN 22 | 2 / 5 | 0 |
+| all / Without generated / ParticleGAN 251 | 2 / 5 | 0 |
+| all / Without generated / Starting winner | 2 / 5 | 0 |
+| all / Without neural / Example mean | 2 / 5 | 0 |
+| all / Without neural / Forced ParticleGAN | 2 / 5 | 0 |
+| all / Without neural / Fresh | 2 / 5 | 0 |
+| all / Without neural / Local | 2 / 5 | 0 |
+| all / Without neural / ParticleGAN | 2 / 5 | 0 |
+| all / Without neural / ParticleGAN 22 | 2 / 5 | 0 |
+| all / Without neural / ParticleGAN 251 | 2 / 5 | 0 |
+| all / Without neural / Starting winner | 2 / 5 | 0 |
+| strict / Earlier ridge | 2 / 5 | 0 |
+| strict / MACCS ridge | 2 / 5 | 0 |
+| strict / Three earlier hits | 2 / 5 | 0 |
+| all / Chemical ridge | 1 / 5 | 0 |
+| all / Generated ridge | 1 / 5 | 0 |
+| all / Linear ridge | 1 / 5 | 0 |
+| all / Logistic | 1 / 5 | 0 |
+| all / Measured ridge | 1 / 5 | 0 |
+| all / Shuffled / Fresh | 1 / 5 | 0 |
+| all / Shuffled / Local | 1 / 5 | 0 |
+| all / Shuffled / ParticleGAN | 1 / 5 | 0 |
+| all / Shuffled / ParticleGAN 22 | 1 / 5 | 0 |
+| all / Shuffled / ParticleGAN 251 | 1 / 5 | 0 |
+| all / Shuffled / Starting winner | 1 / 5 | 0 |
+| strict / Generated ridge | 1 / 5 | 0 |
+| strict / MACCS three neighbors | 1 / 5 | 0 |
+| strict / Measured ridge | 1 / 5 | 0 |
+| strict / Shuffled / Forced ParticleGAN | 1 / 5 | 0 |
+| strict / Shuffled / Fresh | 1 / 5 | 0 |
+| strict / Shuffled / Local | 1 / 5 | 0 |
+| strict / Shuffled / ParticleGAN | 1 / 5 | 0 |
+| strict / Shuffled / ParticleGAN 22 | 1 / 5 | 0 |
+| strict / Shuffled / ParticleGAN 251 | 1 / 5 | 0 |
+| strict / Shuffled / Starting winner | 1 / 5 | 0 |
+| strict / Without chemistry / Example mean | 1 / 5 | 0 |
+| strict / Without neural / Example mean | 1 / 5 | 0 |
+| all / Equal vote | 0 / 5 | 0 |
+| all / Generated binary ridge | 0 / 5 | 0 |
+| all / Measured binary ridge | 0 / 5 | 0 |
+| all / Pairs / Fresh | 0 / 5 | 0 |
+| all / Pairs / Local | 0 / 5 | 0 |
+| all / Pairs / Starting winner | 0 / 5 | 0 |
+| all / Projected binary ridge | 0 / 5 | 0 |
+| all / Projected ridge | 0 / 5 | 0 |
+| all / Reference binary ridge | 0 / 5 | 0 |
+| all / Reference ridge | 0 / 5 | 0 |
+| all / Shuffled / Example mean | 0 / 5 | 0 |
+| all / Shuffled / Forced ParticleGAN | 0 / 5 | 0 |
+| all / Without chemistry / Example mean | 0 / 5 | 0 |
+| all / Without chemistry / Forced ParticleGAN | 0 / 5 | 0 |
+| all / Without chemistry / Fresh | 0 / 5 | 0 |
+| all / Without chemistry / Local | 0 / 5 | 0 |
+| all / Without chemistry / ParticleGAN | 0 / 5 | 0 |
+| all / Without chemistry / ParticleGAN 22 | 0 / 5 | 0 |
+| all / Without chemistry / ParticleGAN 251 | 0 / 5 | 0 |
+| all / Without chemistry / Starting winner | 0 / 5 | 0 |
+| strict / Chemical logistic | 0 / 5 | 0 |
+| strict / Chemical ridge | 0 / 5 | 0 |
+| strict / Equal vote | 0 / 5 | 0 |
+| strict / Example mean | 0 / 5 | 0 |
+| strict / Forced ParticleGAN | 0 / 5 | 0 |
+| strict / Fresh | 0 / 5 | 0 |
+| strict / Generated binary ridge | 0 / 5 | 0 |
+| strict / Linear ridge | 0 / 5 | 0 |
+| strict / Local | 0 / 5 | 0 |
+| strict / Logistic | 0 / 5 | 0 |
+| strict / MACCS binary ridge | 0 / 5 | 0 |
+| strict / MACCS nearest hit | 0 / 5 | 0 |
+| strict / Measured binary ridge | 0 / 5 | 0 |
+| strict / Morgan binary ridge | 0 / 5 | 0 |
+| strict / Morgan nearest hit | 0 / 5 | 0 |
+| strict / Morgan three neighbors | 0 / 5 | 0 |
+| strict / Pairs / Example mean | 0 / 5 | 0 |
+| strict / Pairs / Forced ParticleGAN | 0 / 5 | 0 |
+| strict / Pairs / Fresh | 0 / 5 | 0 |
+| strict / Pairs / Local | 0 / 5 | 0 |
+| strict / Pairs / ParticleGAN | 0 / 5 | 0 |
+| strict / Pairs / ParticleGAN 22 | 0 / 5 | 0 |
+| strict / Pairs / ParticleGAN 251 | 0 / 5 | 0 |
+| strict / Pairs / Starting winner | 0 / 5 | 0 |
+| strict / ParticleGAN | 0 / 5 | 0 |
+| strict / ParticleGAN 22 | 0 / 5 | 0 |
+| strict / ParticleGAN 251 | 0 / 5 | 0 |
+| strict / Projected binary ridge | 0 / 5 | 0 |
+| strict / Projected ridge | 0 / 5 | 0 |
+| strict / Reference binary ridge | 0 / 5 | 0 |
+| strict / Reference ridge | 0 / 5 | 0 |
+| strict / Shuffled / Example mean | 0 / 5 | 0 |
+| strict / Starting winner | 0 / 5 | 0 |
+| strict / Training winner | 0 / 5 | 0 |
+| strict / Without chemistry / Forced ParticleGAN | 0 / 5 | 0 |
+| strict / Without chemistry / Fresh | 0 / 5 | 0 |
+| strict / Without chemistry / Local | 0 / 5 | 0 |
+| strict / Without chemistry / ParticleGAN | 0 / 5 | 0 |
+| strict / Without chemistry / ParticleGAN 22 | 0 / 5 | 0 |
+| strict / Without chemistry / ParticleGAN 251 | 0 / 5 | 0 |
+| strict / Without chemistry / Starting winner | 0 / 5 | 0 |
+| strict / Without generated / Example mean | 0 / 5 | 0 |
+| strict / Without generated / Forced ParticleGAN | 0 / 5 | 0 |
+| strict / Without generated / Fresh | 0 / 5 | 0 |
+| strict / Without generated / Local | 0 / 5 | 0 |
+| strict / Without generated / ParticleGAN | 0 / 5 | 0 |
+| strict / Without generated / ParticleGAN 22 | 0 / 5 | 0 |
+| strict / Without generated / ParticleGAN 251 | 0 / 5 | 0 |
+| strict / Without generated / Starting winner | 0 / 5 | 0 |
+| strict / Without neural / Forced ParticleGAN | 0 / 5 | 0 |
+| strict / Without neural / Fresh | 0 / 5 | 0 |
+| strict / Without neural / Local | 0 / 5 | 0 |
+| strict / Without neural / ParticleGAN | 0 / 5 | 0 |
+| strict / Without neural / ParticleGAN 22 | 0 / 5 | 0 |
+| strict / Without neural / ParticleGAN 251 | 0 / 5 | 0 |
+| strict / Without neural / Starting winner | 0 / 5 | 0 |
+
 ### Additional placebo comparisons · CellGemma and molecule
 
 Favorable estimate on one specified primary measure with a two-sided P below 0.05 or a 95% interval excluding no effect. Historical trial lookup. First matching dose, largest additional trial per parent. Distinct clinical outcomes. This does not establish safety or benefit for an individual. [Source](research/treatment/current_v17/MULTI_PLAN.md) · [Registered lists](research/rounds/2026-12-20-more-molecule/picks.json)
@@ -3252,6 +3415,128 @@ Higher airway growth in two donors in the earlier screen. No patient outcomes. P
 | Standalone E22 | 0 / 20 | 0 |
 | Standalone E22 251 | 0 / 20 | 0 |
 
+### Matched laboratory retests · Active in both CFTR variant follow-ups
+
+Active in both CFTR variant follow-ups. Inconclusive stays unknown. Five per held group. Families are held out together. [Source](research/treatment/current_v17/RECHECK_FIT_PLAN.md) · [Registered lists](research/rounds/2026-12-20-recheck/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Forest | 16 / 20 | 0 |
+| Pairs / ParticleGAN 22 | 15 / 20 | 0 |
+| ParticleGAN 251 | 15 / 20 | 0 |
+| Full logistic | 14 / 20 | 0 |
+| Local | 14 / 20 | 0 |
+| Pairs / Example mean | 14 / 20 | 0 |
+| Pairs / ParticleGAN | 14 / 20 | 0 |
+| Pairs / ParticleGAN 251 | 14 / 20 | 0 |
+| ParticleGAN | 14 / 20 | 0 |
+| ParticleGAN 22 | 14 / 20 | 0 |
+| Published tokenizer / Forced ParticleGAN | 14 / 20 | 0 |
+| Published tokenizer / Fresh | 14 / 20 | 0 |
+| Published tokenizer / Local | 14 / 20 | 0 |
+| Published tokenizer / ParticleGAN | 14 / 20 | 0 |
+| Published tokenizer / ParticleGAN 251 | 14 / 20 | 0 |
+| Published tokenizer / Starting winner | 14 / 20 | 0 |
+| Without networks / Example mean | 14 / 20 | 0 |
+| Without networks / Forced ParticleGAN | 14 / 20 | 0 |
+| Without networks / ParticleGAN 22 | 14 / 20 | 0 |
+| Without other screens / Forced ParticleGAN | 14 / 20 | 0 |
+| Without other screens / Fresh | 14 / 20 | 0 |
+| Equal vote | 13 / 20 | 0 |
+| Example mean | 13 / 20 | 0 |
+| First logistic | 13 / 20 | 0 |
+| Forced ParticleGAN | 13 / 20 | 0 |
+| Fresh | 13 / 20 | 0 |
+| Full ridge | 13 / 20 | 0 |
+| Pairs / Forced ParticleGAN | 13 / 20 | 0 |
+| Pairs / Fresh | 13 / 20 | 0 |
+| Published tokenizer / ParticleGAN 22 | 13 / 20 | 0 |
+| Starting winner | 13 / 20 | 0 |
+| Without networks / Fresh | 13 / 20 | 0 |
+| Without networks / Local | 13 / 20 | 0 |
+| Without networks / Starting winner | 13 / 20 | 0 |
+| Without other screens / Example mean | 13 / 20 | 0 |
+| Without other screens / ParticleGAN | 13 / 20 | 0 |
+| Without other screens / ParticleGAN 22 | 13 / 20 | 0 |
+| Without other screens / ParticleGAN 251 | 13 / 20 | 0 |
+| Without other screens / Starting winner | 13 / 20 | 0 |
+| First ridge | 12 / 20 | 0 |
+| Pairs / Local | 12 / 20 | 0 |
+| Pairs / Starting winner | 12 / 20 | 0 |
+| Published tokenizer / Example mean | 12 / 20 | 0 |
+| Without networks / ParticleGAN | 12 / 20 | 0 |
+| Without networks / ParticleGAN 251 | 12 / 20 | 0 |
+| Without other screens / Local | 12 / 20 | 0 |
+| Without structures / ParticleGAN 251 | 11 / 20 | 0 |
+| Morgan ridge | 10 / 20 | 0 |
+| Published ChemBERTa | 10 / 20 | 0 |
+| Scaled ChemBERTa | 10 / 20 | 0 |
+| Scaled Mean | 10 / 20 | 0 |
+| ChemBERTa | 9 / 20 | 0 |
+| Deposited score | 9 / 20 | 0 |
+| First only / Example mean | 9 / 20 | 0 |
+| First only / Forced ParticleGAN | 9 / 20 | 0 |
+| First only / Fresh | 9 / 20 | 0 |
+| First only / Local | 9 / 20 | 0 |
+| First only / ParticleGAN | 9 / 20 | 0 |
+| First only / ParticleGAN 22 | 9 / 20 | 0 |
+| First only / ParticleGAN 251 | 9 / 20 | 0 |
+| First only / Starting winner | 9 / 20 | 0 |
+| Mean | 9 / 20 | 0 |
+| Minimum | 9 / 20 | 0 |
+| Scaled Deposited score | 9 / 20 | 0 |
+| Scaled Minimum | 9 / 20 | 0 |
+| Scaled Morgan ridge | 9 / 20 | 0 |
+| Without structures / Fresh | 9 / 20 | 0 |
+| Without structures / ParticleGAN | 9 / 20 | 0 |
+| MACCS ridge | 8 / 20 | 0 |
+| Without structures / Example mean | 8 / 20 | 0 |
+| Without structures / ParticleGAN 22 | 8 / 20 | 0 |
+| Without structures / Starting winner | 8 / 20 | 0 |
+| Morgan neighbors | 7 / 20 | 0 |
+| Scaled MACCS ridge | 7 / 20 | 0 |
+| Scaled Morgan neighbors | 7 / 20 | 0 |
+| Without structures / Forced ParticleGAN | 7 / 20 | 0 |
+| AID 1006 | 6 / 20 | 0 |
+| Scaled AID 1006 | 6 / 20 | 0 |
+| Scaled AID 1468 | 6 / 20 | 0 |
+| Training winner | 6 / 20 | 0 |
+| Without first / Example mean | 6 / 20 | 0 |
+| Without structures / Local | 6 / 20 | 0 |
+| AID 1468 | 5 / 20 | 0 |
+| Without first / Fresh | 5 / 20 | 0 |
+| Without first / Local | 5 / 20 | 0 |
+| ALZ networks | 4 / 20 | 0 |
+| Scaled ALZ networks | 4 / 20 | 0 |
+| Shuffled / Example mean | 4 / 20 | 0 |
+| Without first / Forced ParticleGAN | 4 / 20 | 0 |
+| AID 1276 | 3 / 20 | 0 |
+| Active fraction | 3 / 20 | 0 |
+| Agreement count | 3 / 20 | 0 |
+| Original call | 3 / 20 | 0 |
+| Scaled AID 1276 | 3 / 20 | 0 |
+| Scaled Active fraction | 3 / 20 | 0 |
+| AID 1285 | 2 / 20 | 0 |
+| AID 588674 | 2 / 20 | 0 |
+| Availability | 2 / 20 | 0 |
+| Negative range | 2 / 20 | 0 |
+| Scaled AID 1285 | 2 / 20 | 0 |
+| Scaled AID 588342 | 2 / 20 | 0 |
+| Scaled Negative range | 2 / 20 | 0 |
+| Shuffled / Forced ParticleGAN | 2 / 20 | 0 |
+| Shuffled / Fresh | 2 / 20 | 0 |
+| Without first / ParticleGAN | 2 / 20 | 0 |
+| Without first / ParticleGAN 22 | 2 / 20 | 0 |
+| Without first / ParticleGAN 251 | 2 / 20 | 0 |
+| Without first / Starting winner | 2 / 20 | 0 |
+| AID 588342 | 1 / 20 | 0 |
+| Scaled AID 588674 | 1 / 20 | 0 |
+| Shuffled / Local | 1 / 20 | 0 |
+| Shuffled / ParticleGAN | 1 / 20 | 0 |
+| Shuffled / ParticleGAN 22 | 1 / 20 | 0 |
+| Shuffled / ParticleGAN 251 | 1 / 20 | 0 |
+| Shuffled / Starting winner | 1 / 20 | 0 |
+
 ### COPD · does the full response help us choose?
 
 Positive measured RNA direction in two bronchial readings at one amount. No function or safety test. Historical transfer of rankings between two screening series with all shared families excluded from training. [Source](research/treatment/current_v17/BRONCHIAL_LEARNING.md) · [Registered lists](research/rounds/2026-12-20-responses/picks.json)
@@ -3388,6 +3673,119 @@ Above the fixed gene activity threshold on another plate. This does not establis
 | RNA neighbors | 3 / 20 | 0 |
 | Chemical ridge | 2 / 20 | 0 |
 | RNA size | 1 / 20 | 0 |
+
+### COPD · low growth in airway cells · three cell screens
+
+COPD · low growth in airway cells. One hit means a laboratory warning that needs a tissue check. Four chemical family groups. Five picks per group. Other tissues supplied where stated. [Source](research/treatment/current_v17/THREE_FIT_PLAN.md) · [Registered lists](research/rounds/2026-12-20-three/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| CellGemma bone generated | 2 / 20 | 0 |
+| Full ridge | 2 / 20 | 0 |
+| Max percentile | 2 / 20 | 0 |
+| Other bone indicator | 2 / 20 | 0 |
+| Other neuron | 2 / 20 | 0 |
+| RNA ridge | 2 / 20 | 0 |
+| Regression without other assays | 2 / 20 | 0 |
+| Shuffled / Example mean | 2 / 20 | 0 |
+| Shuffled / Fresh | 2 / 20 | 0 |
+| Shuffled / ParticleGAN | 2 / 20 | 0 |
+| Shuffled / ParticleGAN 22 | 2 / 20 | 0 |
+| Availability only | 1 / 20 | 0 |
+| CellGemma bone5 | 1 / 20 | 0 |
+| CellGemma generated | 1 / 20 | 0 |
+| CellGemma neuron generated | 1 / 20 | 0 |
+| CellGemma only / ParticleGAN | 1 / 20 | 0 |
+| CellGemma only / ParticleGAN 251 | 1 / 20 | 0 |
+| CellGemma only / Starting winner | 1 / 20 | 0 |
+| CellGemma projected | 1 / 20 | 0 |
+| CellGemma reference | 1 / 20 | 0 |
+| Chemistry ridge | 1 / 20 | 0 |
+| Count at 3.33 | 1 / 20 | 0 |
+| Full regression | 1 / 20 | 0 |
+| Image ridge | 1 / 20 | 0 |
+| Local states only / Forced ParticleGAN | 1 / 20 | 0 |
+| Local states only / ParticleGAN | 1 / 20 | 0 |
+| Local states only / ParticleGAN 22 | 1 / 20 | 0 |
+| Other bone | 1 / 20 | 0 |
+| Other neuron indicator | 1 / 20 | 0 |
+| Shuffled / Forced ParticleGAN | 1 / 20 | 0 |
+| Shuffled / Local | 1 / 20 | 0 |
+| Shuffled / ParticleGAN 251 | 1 / 20 | 0 |
+| Shuffled / Starting winner | 1 / 20 | 0 |
+| Two assay regression | 1 / 20 | 0 |
+| Without CellGemma / Example mean | 1 / 20 | 0 |
+| Without CellGemma / Forced ParticleGAN | 1 / 20 | 0 |
+| Without CellGemma / Local | 1 / 20 | 0 |
+| Without other assays / Forced ParticleGAN | 1 / 20 | 0 |
+| Without other assays / Fresh | 1 / 20 | 0 |
+| Without other assays / Local | 1 / 20 | 0 |
+| Without other assays / ParticleGAN | 1 / 20 | 0 |
+| Without other assays / ParticleGAN 22 | 1 / 20 | 0 |
+| Without other assays / ParticleGAN 251 | 1 / 20 | 0 |
+| Without other assays / Starting winner | 1 / 20 | 0 |
+| CellGemma direct | 0 / 20 | 0 |
+| CellGemma only / Example mean | 0 / 20 | 0 |
+| CellGemma only / Forced ParticleGAN | 0 / 20 | 0 |
+| CellGemma only / Fresh | 0 / 20 | 0 |
+| CellGemma only / Local | 0 / 20 | 0 |
+| CellGemma only / ParticleGAN 22 | 0 / 20 | 0 |
+| Chemistry neighbors | 0 / 20 | 0 |
+| Count at 10 | 0 / 20 | 0 |
+| Example mean | 0 / 20 | 0 |
+| Forced ParticleGAN | 0 / 20 | 0 |
+| Fresh | 0 / 20 | 0 |
+| Local | 0 / 20 | 0 |
+| Local states only / Example mean | 0 / 20 | 0 |
+| Local states only / Fresh | 0 / 20 | 0 |
+| Local states only / Local | 0 / 20 | 0 |
+| Local states only / ParticleGAN 251 | 0 / 20 | 0 |
+| Local states only / Starting winner | 0 / 20 | 0 |
+| Mean percentile | 0 / 20 | 0 |
+| Mean vote | 0 / 20 | 0 |
+| Other assays only / Example mean | 0 / 20 | 0 |
+| Other assays only / Forced ParticleGAN | 0 / 20 | 0 |
+| Other assays only / Fresh | 0 / 20 | 0 |
+| Other assays only / Local | 0 / 20 | 0 |
+| Other assays only / ParticleGAN | 0 / 20 | 0 |
+| Other assays only / ParticleGAN 22 | 0 / 20 | 0 |
+| Other assays only / ParticleGAN 251 | 0 / 20 | 0 |
+| Other assays only / Starting winner | 0 / 20 | 0 |
+| Pairs / Example mean | 0 / 20 | 0 |
+| Pairs / Forced ParticleGAN | 0 / 20 | 0 |
+| Pairs / Fresh | 0 / 20 | 0 |
+| Pairs / Local | 0 / 20 | 0 |
+| Pairs / ParticleGAN | 0 / 20 | 0 |
+| Pairs / ParticleGAN 22 | 0 / 20 | 0 |
+| Pairs / ParticleGAN 251 | 0 / 20 | 0 |
+| Pairs / Starting winner | 0 / 20 | 0 |
+| ParticleGAN | 0 / 20 | 0 |
+| ParticleGAN 22 | 0 / 20 | 0 |
+| ParticleGAN 251 | 0 / 20 | 0 |
+| Starting winner | 0 / 20 | 0 |
+| Strongest individual | 0 / 20 | 0 |
+| Without CellGemma / Fresh | 0 / 20 | 0 |
+| Without CellGemma / ParticleGAN | 0 / 20 | 0 |
+| Without CellGemma / ParticleGAN 22 | 0 / 20 | 0 |
+| Without CellGemma / ParticleGAN 251 | 0 / 20 | 0 |
+| Without CellGemma / Starting winner | 0 / 20 | 0 |
+| Without generated / Example mean | 0 / 20 | 0 |
+| Without generated / Forced ParticleGAN | 0 / 20 | 0 |
+| Without generated / Fresh | 0 / 20 | 0 |
+| Without generated / Local | 0 / 20 | 0 |
+| Without generated / ParticleGAN | 0 / 20 | 0 |
+| Without generated / ParticleGAN 22 | 0 / 20 | 0 |
+| Without generated / ParticleGAN 251 | 0 / 20 | 0 |
+| Without generated / Starting winner | 0 / 20 | 0 |
+| Without labs / Example mean | 0 / 20 | 0 |
+| Without labs / Forced ParticleGAN | 0 / 20 | 0 |
+| Without labs / Fresh | 0 / 20 | 0 |
+| Without labs / Local | 0 / 20 | 0 |
+| Without labs / ParticleGAN | 0 / 20 | 0 |
+| Without labs / ParticleGAN 22 | 0 / 20 | 0 |
+| Without labs / ParticleGAN 251 | 0 / 20 | 0 |
+| Without labs / Starting winner | 0 / 20 | 0 |
+| Without other assays / Example mean | 0 / 20 | 0 |
 
 <!-- end follow-ups -->
 
