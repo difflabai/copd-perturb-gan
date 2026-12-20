@@ -10,7 +10,7 @@
 
 **Losartan is worth studying for serious flare-ups.** Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. [Compare the two trials](research/treatment/trial_events/README.md)
 
-**We’d test luteolin in damaged airways in the lab.** We recovered a drug match that our first screen missed. Of six compounds, only luteolin had reported increases in both colony formation and cluster size, at different levels. We don’t know whether it helps people breathe. [See the six compounds and the exposure check](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/AREA.md)
+**Luteolin is worth testing for mucus clearance in damaged airways.** It made our list even without its first growth reading. The starting rule picked it too. We don’t know whether it helps people breathe. [See how it ranked](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/AIRWAY_RETEST.md) · [Check the exposure](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/AREA.md)
 
 **We could tell drugs apart in airway cells.** Using all the genes, we matched the drug to the right reading 85% of the time. Using one ParticleGAN score got 57%. Only belinostat passed our checks at one plausible amount. It lacks a second result and carries serious risks. [See where the signal gets lost](research/treatment/current_v17/BRONCHIAL.md)
 
@@ -37,7 +37,11 @@
 
 ![The paired model ordered 57% of higher-growth pairs correctly but found none in its 20 picks. The starting model found one.](docs/paired-models.svg)
 
-**Give the model the first donor’s result and it finds all eight higher readings in donor two.** The first donor alone chose the same 20 compounds. Of the top three with fresh material, only leflunomide repeated. The form tested is rarely detected in blood. [See why the fresh supply mattered](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/FIRST.md)
+**Ten high readings became four with fresh material.** ParticleGAN and the first donor’s result chose the same 20 of 774 compounds. Without that first reading, the model found one of the ten, luteolin. The starting rule found it too. [See what helped and which drugs repeated](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/AIRWAY_RETEST.md)
+
+![Of 20 picks, ten were high in the second donor. Four repeated with fresh material. Luteolin and leflunomide gave larger clusters.](docs/airway-retest.svg)
+
+**Earlier comparison of 691 compounds.** With the first reading, both methods found all eight high readings in the second donor. This list left out luteolin. [See the first study](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/FIRST.md)
 
 ![The first donor and ParticleGAN each picked eight high readings. Without the first reading, ParticleGAN got zero.](docs/first-reading.svg)
 

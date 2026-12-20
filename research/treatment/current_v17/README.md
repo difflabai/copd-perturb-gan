@@ -2,13 +2,17 @@
 
 **No. We found enough repeat measurements for 161 drugs, up from 124.** Only gemcitabine showed the gene change on every plate at two plausible concentrations. Growth fell sharply in other tests at nearby levels. We’d set it aside. [See every comparison](PLATES.md)
 
+## Which of 774 drugs held up with a fresh supply?
+
+**Ten high readings became four with fresh material.** ParticleGAN and the first donor’s result chose the same 20 of 774 compounds. Without that first reading, the model found one of the ten, luteolin. The starting rule found it too. [See what helped and which drugs repeated](AIRWAY_RETEST.md)
+
 ## Which airway signals merit a function test?
 
 **What did we learn from the growth tests?** We could read approximate sizes for six compounds. Luteolin’s cell clusters measured about 1.09 times control at one level and returned to about control at twice that level. [See the six compounds and the exposure check](AREA.md)
 
 ## Do airway signals survive buying fresh material?
 
-**Give the model the first donor’s result and it finds all eight higher readings in donor two.** The first donor alone chose the same 20 compounds. Of the top three with fresh material, only leflunomide repeated. The form tested is rarely detected in blood. [See why the fresh supply mattered](FIRST.md)
+**Earlier comparison of 691 compounds.** With the first reading, both methods found all eight high readings in the second donor. This list left out luteolin. [See the first study](FIRST.md)
 
 ## Would we spend twenty retests differently for COPD?
 

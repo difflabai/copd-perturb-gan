@@ -12,7 +12,7 @@ In the original screen, **170 of 529 medicines** fell short and **359** lacked d
 
 **Losartan is worth studying for serious flare-ups.** Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. [Compare the two trials](#trial-events)
 
-**We’d test luteolin in damaged airways in the lab.** We recovered a drug match that our first screen missed. Of six compounds, only luteolin had reported increases in both colony formation and cluster size, at different levels. We don’t know whether it helps people breathe. [See the six compounds and the exposure check](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/AREA.md)
+**Luteolin is worth testing for mucus clearance in damaged airways.** It made our list even without its first growth reading. The starting rule picked it too. We don’t know whether it helps people breathe. [See how it ranked](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/AIRWAY_RETEST.md) · [Check the exposure](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/AREA.md)
 
 **We could tell drugs apart in airway cells.** Using all the genes, we matched the drug to the right reading 85% of the time. Using one ParticleGAN score got 57%. Only belinostat passed our checks at one plausible amount. It lacks a second result and carries serious risks. [See where the signal gets lost](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/BRONCHIAL.md)
 
@@ -71,7 +71,11 @@ We gave 33 methods the same 428 medicines. For each of their ten picks, we compa
 
 ![The paired model ordered 57% of higher-growth pairs correctly but found none in its 20 picks. The starting model found one.](docs/paired-models.svg)
 
-**Give the model the first donor’s result and it finds all eight higher readings in donor two.** The first donor alone chose the same 20 compounds. Of the top three with fresh material, only leflunomide repeated. The form tested is rarely detected in blood. [See why the fresh supply mattered](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/FIRST.md)
+**Ten high readings became four with fresh material.** ParticleGAN and the first donor’s result chose the same 20 of 774 compounds. Without that first reading, the model found one of the ten, luteolin. The starting rule found it too. [See what helped and which drugs repeated](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/AIRWAY_RETEST.md)
+
+![Of 20 picks, ten were high in the second donor. Four repeated with fresh material. Luteolin and leflunomide gave larger clusters.](docs/airway-retest.svg)
+
+**Earlier comparison of 691 compounds.** With the first reading, both methods found all eight high readings in the second donor. This list left out luteolin. [See the first study](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/FIRST.md)
 
 ![The first donor and ParticleGAN each picked eight high readings. Without the first reading, ParticleGAN got zero.](docs/first-reading.svg)
 
@@ -2736,6 +2740,83 @@ A hit means growth below 80% of control on a second test. It flags an issue for 
 | Separate lab coding · Highest level | 4 / 10 | 0 |
 | Separate lab coding · Lowest PRISM median | 4 / 10 | 0 |
 | Separate lab coding · Median | 4 / 10 | 0 |
+
+### COPD · second airway donor on the shared list
+
+Higher four-day airway growth reporter in donor 2a. No claim of repair. Five per held group. One donor available where stated. 774 shared compounds. [Source](research/treatment/current_v17/THREE_GROWTH_PLAN.md) · [Registered lists](research/rounds/2026-12-20-airway-growth/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Break ties with donor 1 | 10 / 20 | 0 |
+| First regression | 10 / 20 | 0 |
+| First score | 10 / 20 | 0 |
+| Forced ParticleGAN | 10 / 20 | 0 |
+| Fresh | 10 / 20 | 0 |
+| Local | 10 / 20 | 0 |
+| Pairs / Forced ParticleGAN | 10 / 20 | 0 |
+| Pairs / Fresh | 10 / 20 | 0 |
+| Pairs / Local | 10 / 20 | 0 |
+| Pairs / ParticleGAN | 10 / 20 | 0 |
+| Pairs / ParticleGAN 22 | 10 / 20 | 0 |
+| Pairs / ParticleGAN 251 | 10 / 20 | 0 |
+| Pairs / Starting winner | 10 / 20 | 0 |
+| ParticleGAN | 10 / 20 | 0 |
+| ParticleGAN 22 | 10 / 20 | 0 |
+| ParticleGAN 251 | 10 / 20 | 0 |
+| Ridge | 10 / 20 | 0 |
+| Scaled first | 10 / 20 | 0 |
+| Similar first values | 10 / 20 | 0 |
+| Starting winner | 10 / 20 | 0 |
+| Without CellGemma / Forced ParticleGAN | 10 / 20 | 0 |
+| Without CellGemma / Fresh | 10 / 20 | 0 |
+| Without CellGemma / Local | 10 / 20 | 0 |
+| Without CellGemma / ParticleGAN | 10 / 20 | 0 |
+| Without CellGemma / ParticleGAN 22 | 10 / 20 | 0 |
+| Without CellGemma / ParticleGAN 251 | 10 / 20 | 0 |
+| Without CellGemma / Starting winner | 10 / 20 | 0 |
+| Without generated / Fresh | 10 / 20 | 0 |
+| Without generated / Local | 10 / 20 | 0 |
+| Without generated / ParticleGAN | 10 / 20 | 0 |
+| Without generated / ParticleGAN 22 | 10 / 20 | 0 |
+| Without generated / ParticleGAN 251 | 10 / 20 | 0 |
+| Without generated / Starting winner | 10 / 20 | 0 |
+| Example mean | 9 / 20 | 0 |
+| First detail B | 9 / 20 | 0 |
+| Full regression | 9 / 20 | 0 |
+| Pairs / Example mean | 9 / 20 | 0 |
+| Without CellGemma / Example mean | 9 / 20 | 0 |
+| Without generated / Example mean | 9 / 20 | 0 |
+| Without generated / Forced ParticleGAN | 9 / 20 | 0 |
+| Similar first hits | 8 / 20 | 0 |
+| First detail A | 4 / 20 | 0 |
+| Equal vote | 2 / 20 | 0 |
+| Pairs without first / Example mean | 1 / 20 | 0 |
+| Without first / Example mean | 1 / 20 | 0 |
+| Without first / Forced ParticleGAN | 1 / 20 | 0 |
+| Without first / Fresh | 1 / 20 | 0 |
+| Without first / Local | 1 / 20 | 0 |
+| Without first / ParticleGAN | 1 / 20 | 0 |
+| Without first / ParticleGAN 22 | 1 / 20 | 0 |
+| Without first / ParticleGAN 251 | 1 / 20 | 0 |
+| Without first / Starting winner | 1 / 20 | 0 |
+| CellGemma generated ridge | 0 / 20 | 0 |
+| CellGemma measured ridge | 0 / 20 | 0 |
+| CellGemma projected ridge | 0 / 20 | 0 |
+| CellGemma reference ridge | 0 / 20 | 0 |
+| Chemistry neighbors | 0 / 20 | 0 |
+| Chemistry ridge | 0 / 20 | 0 |
+| Count at 10 | 0 / 20 | 0 |
+| Count at 3.33 | 0 / 20 | 0 |
+| Drug regression | 0 / 20 | 0 |
+| Image ridge | 0 / 20 | 0 |
+| Pairs without first / Forced ParticleGAN | 0 / 20 | 0 |
+| Pairs without first / Fresh | 0 / 20 | 0 |
+| Pairs without first / Local | 0 / 20 | 0 |
+| Pairs without first / ParticleGAN | 0 / 20 | 0 |
+| Pairs without first / ParticleGAN 22 | 0 / 20 | 0 |
+| Pairs without first / ParticleGAN 251 | 0 / 20 | 0 |
+| Pairs without first / Starting winner | 0 / 20 | 0 |
+| RNA ridge | 0 / 20 | 0 |
 
 ### COPD · can other cells pick a bronchial response?
 
