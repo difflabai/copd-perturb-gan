@@ -1,4 +1,12 @@
-# Can we recognize a drug in airway cells?
+# Did more measurements give us a COPD lead?
+
+**No. We found enough repeat measurements for 161 drugs, up from 124.** Only gemcitabine showed the gene change on every plate at two plausible concentrations. Growth fell sharply in other tests at nearby levels. We’d set it aside. [See every comparison](PLATES.md)
+
+## Would a model that predicts both donors have picked a better drug?
+
+**The paired model missed all eight drugs that raised growth in both airway donors.** It also missed all 35 low-growth warnings on a separate list. Each list had 20 places. [Compare the model with simpler options](PAIRED.md)
+
+## Can we recognize a drug in airway cells?
 
 Full RNA identified the right drug in 85% of matched pairs. A single ParticleGAN score got 57%. No medicine passed our full check at two plausible amounts. [Compare the results](BRONCHIAL.md)
 
