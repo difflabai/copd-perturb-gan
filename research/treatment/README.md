@@ -14,7 +14,7 @@
 
 **We recognized budesonide in airway samples. Azithromycin still gave an unclear result.** A second lab let us check azithromycin in immune cells. ParticleGAN recognized it for all six donors. A simple average tied it. [See the result in 24 people with COPD](current_v17/IMMUNE.md)
 
-**ParticleGAN still missed all 35 low-growth warnings.** Using the full reading and keeping better starting rules changed 16 of the 20 choices. Cell images alone caught two. [See what we learned](current_v17/CONTROLLERS.md)
+**Four of four COPD picks beat placebo on airflow.** We combined ParticleGAN with Google’s CellGemma. Simple compression with CellGemma also got four. Three of our picks act on the same target. We haven’t found a new use for a medicine. [See the picks and the harder test](current_v17/TRIALS.md)
 
 **What would change the answer?** Measure whether drugs that score well help airways clear mucus while keeping their protective barrier intact.
 
@@ -24,6 +24,12 @@
 
 <details>
 <summary>Lab results, clinical studies and earlier model comparisons</summary>
+
+**How surprising was four out of four?** Ten of the 17 drugs already had a positive trial result. Restricting the search to seven drugs outside our earlier panel left one confirmed hit in four picks and one unresolved result. [See all tests](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/TRIALS.md)
+
+![With CellGemma, generated and compressed lung profiles each found 4 in 4 and measured profiles found 3. Using the target alone, ParticleGAN found 1 in 5, with 2 unresolved.](../../docs/more-trials.svg)
+
+**ParticleGAN still missed all 35 low-growth warnings.** Using the full reading and keeping better starting rules changed 16 of the 20 choices. Cell images alone caught two. [See what we learned](current_v17/CONTROLLERS.md)
 
 **How well can the search learn a known answer?** We made a score from its 16 inputs using alternating positive and negative weights. The generated rules got 83.3% of the artificial pairs right. The starting rule got 85.0%. [See the model checks](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/CONTROLLERS.md)
 

@@ -16,7 +16,7 @@ In the original screen, **170 of 529 medicines** fell short and **359** lacked d
 
 **We recognized budesonide in airway samples. Azithromycin still gave an unclear result.** A second lab let us check azithromycin in immune cells. ParticleGAN recognized it for all six donors. A simple average tied it. [See the result in 24 people with COPD](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/IMMUNE.md)
 
-**ParticleGAN still missed all 35 low-growth warnings.** Using the full reading and keeping better starting rules changed 16 of the 20 choices. Cell images alone caught two. [See what we learned](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/CONTROLLERS.md)
+**Four of four COPD picks beat placebo on airflow.** We combined ParticleGAN with Google’s CellGemma. Simple compression with CellGemma also got four. Three of our picks act on the same target. We haven’t found a new use for a medicine. [See the picks and the harder test](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/TRIALS.md)
 
 1. **Gene activity.** Did the drug move gene activity away from the pattern we saw in damaged airways? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
@@ -58,6 +58,12 @@ We gave 33 methods the same 428 medicines. For each of their ten picks, we compa
 **How reliable were the earlier rankings?** We put two medicines side by side at the same level and asked which moved gene activity further in the desired direction. The first row shows how often the lab repeated the order. The others show how often each model matched the lab.
 
 ![At the high level the first and later plates agreed 64% of the time. At lower levels they agreed 57%. Both ParticleGAN retries matched 57% of the high-level comparisons.](docs/order.svg)
+
+**How surprising was four out of four?** Ten of the 17 drugs already had a positive trial result. Restricting the search to seven drugs outside our earlier panel left one confirmed hit in four picks and one unresolved result. [See all tests](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/TRIALS.md)
+
+![With CellGemma, generated and compressed lung profiles each found 4 in 4 and measured profiles found 3. Using the target alone, ParticleGAN found 1 in 5, with 2 unresolved.](docs/more-trials.svg)
+
+**ParticleGAN still missed all 35 low-growth warnings.** Using the full reading and keeping better starting rules changed 16 of the 20 choices. Cell images alone caught two. [See what we learned](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/CONTROLLERS.md)
 
 **How well can the search learn a known answer?** We made a score from its 16 inputs using alternating positive and negative weights. The generated rules got 83.3% of the artificial pairs right. The starting rule got 85.0%. [See the model checks](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/CONTROLLERS.md)
 
@@ -2793,6 +2799,44 @@ A hit identifies low airway growth in either donor. It is a laboratory warning. 
 | Warning / Random search | 0 / 20 | 0 |
 | Warning / Random search 22 | 0 / 20 | 0 |
 | Warning / Random search 251 | 0 / 20 | 0 |
+
+### Additional placebo comparisons · CellGemma and molecule
+
+Favorable estimate on one specified primary measure with a two-sided P below 0.05 or a 95% interval excluding no effect. Historical trial lookup. First matching dose, largest additional trial per parent. Distinct clinical outcomes. This does not establish safety or benefit for an individual. [Source](research/treatment/current_v17/MULTI_PLAN.md) · [Registered lists](research/rounds/2026-12-20-more-molecule/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| CellGemma reversal with Compressed change | 4 / 4 | 0 |
+| CellGemma reversal with ParticleGAN v21 | 4 / 4 | 0 |
+| Number of drugs | 4 / 4 | 0 |
+| Other indications | 4 / 4 | 0 |
+| CellGemma change with Compressed change | 3 / 4 | 0 |
+| CellGemma change with ParticleGAN v21 | 3 / 4 | 0 |
+| CellGemma reversal with Measured change | 3 / 4 | 0 |
+| Measured change | 3 / 4 | 0 |
+| Reference abundance | 3 / 4 | 0 |
+| Separate v17 | 3 / 4 | 0 |
+| CellGemma change with Measured change | 2 / 4 | 1 |
+| Joint v17 | 2 / 4 | 0 |
+| Compressed change | 1 / 4 | 2 |
+| Enrollment | 1 / 4 | 0 |
+| ParticleGAN v21 | 1 / 4 | 2 |
+
+### Additional placebo comparisons · mapped targets
+
+Favorable estimate on one specified primary measure with a two-sided P below 0.05 or a 95% interval excluding no effect. Historical trial lookup. First matching dose, largest additional trial per parent. Distinct clinical outcomes. This does not establish safety or benefit for an individual. [Source](research/treatment/current_v17/MULTI_PLAN.md) · [Registered lists](research/rounds/2026-12-20-more-target/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Number of drugs | 5 / 5 | 0 |
+| Other indications | 5 / 5 | 0 |
+| Reference abundance | 5 / 5 | 0 |
+| Measured change | 4 / 5 | 0 |
+| Separate v17 | 3 / 5 | 0 |
+| Enrollment | 2 / 5 | 1 |
+| Joint v17 | 2 / 5 | 0 |
+| Compressed change | 1 / 5 | 2 |
+| ParticleGAN v21 | 1 / 5 | 2 |
 
 <!-- end follow-ups -->
 
