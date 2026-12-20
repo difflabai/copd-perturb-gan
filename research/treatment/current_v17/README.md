@@ -1,6 +1,6 @@
 # Can Unified v17 recover the lung contrast?
 
-[What fixed the shared model?](LABELS.md) · [ParticleGAN 0.19.0 refit](RELEASE.md) · [Did the new recipe help?](UPGRADE.md) · [Full RNA reconstruction](FULL_RNA.md) · [Held-donor errors outside the fitted genes](recon_summary.csv)
+[Run the current model](RELEASE.md#run-the-current-training-comparison) · [What fixed the shared model?](LABELS.md) · [ParticleGAN 0.19.0 refit](RELEASE.md) · [Did the new recipe help?](UPGRADE.md) · [Full RNA reconstruction](FULL_RNA.md) · [Held-donor errors outside the fitted genes](recon_summary.csv)
 
 **No reliable recovery.** Correcting the label passed to the penalty did not make the conditional generator a useful stand-alone disease reference. Retain its prespecified [airway test](../airway/PROTOCOL.md) as a separate comparison against measured growth. Do not prioritize an exposure because it points against this generator.
 
