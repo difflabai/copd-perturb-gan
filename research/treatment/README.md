@@ -53,6 +53,10 @@
 
 ![Both sets of genes gave similar smoke predictions in three donors. The COPD model changed direction from minus 0.056 to plus 0.050.](../../docs/smoke.svg)
 
+**The air-sac score tracked worse breathing in ten groups of former smokers.** A simple average tied ParticleGAN. The airway score picked up both inhalers. We still need evidence that the score can help us choose a medicine. [See how breathing and inhaler results compare](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/BREATHING.md)
+
+![The air-sac model scored 0.75 on breathing, tied with the measured average. The airway score detected a shift with both inhalers.](../../docs/breathing.svg)
+
 **The paired model missed all eight drugs that raised growth in both airway donors.** It also missed all 35 low-growth warnings on a separate list. Each list had 20 places. [Compare 20 picks](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PAIRED.md)
 
 ![The paired model ordered 57% of higher-growth pairs correctly but found none in its 20 picks. The starting model found one.](../../docs/paired-models.svg)

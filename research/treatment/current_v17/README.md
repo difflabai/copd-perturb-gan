@@ -2,6 +2,10 @@
 
 **No. We found enough repeat measurements for 161 drugs, up from 124.** Only gemcitabine showed the gene change on every plate at two plausible concentrations. Growth fell sharply in other tests at nearby levels. We’d set it aside. [See every comparison](PLATES.md)
 
+## Can we connect lung cells with breathing?
+
+**The air-sac score tracked worse breathing in ten groups of former smokers.** A simple average tied ParticleGAN. The airway score picked up both inhalers. We still need evidence that the score can help us choose a medicine. [See how breathing and inhaler results compare](BREATHING.md)
+
 ## Did predicting the two checks separately help?
 
 **Predicting each test separately cost us two complete passes.** The new ParticleGAN ranking found 12 in 20, versus 14 before. A random forest found 16. None of the 12 was on our medicine lists. [See what we changed and what it cost](COMPONENT.md)
