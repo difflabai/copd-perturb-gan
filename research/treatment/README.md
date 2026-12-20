@@ -41,6 +41,10 @@
 
 ![ParticleGAN found no low-growth warnings in 20 picks. A rule trained on just the other two tissues caught one.](../../docs/three-checks.svg)
 
+**A second library gave us three growth signals worth explaining.** Apigenin, genistein and resveratrol repeated with fresh material. None cleared the cutoff at one tenth the concentration. A simple chemistry model picked all three. ParticleGAN found two only when it had examples from related drugs. [Check the doses and the candidate list](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/LIBRARY.md)
+
+![Without related training drugs ParticleGAN found zero in five and the chemistry model found three. With relatives both found two in five.](../../docs/library-growth.svg)
+
 **The paired model missed all eight drugs that raised growth in both airway donors.** It also missed all 35 low-growth warnings on a separate list. Each list had 20 places. [Compare 20 picks](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PAIRED.md)
 
 ![The paired model ordered 57% of higher-growth pairs correctly but found none in its 20 picks. The starting model found one.](../../docs/paired-models.svg)

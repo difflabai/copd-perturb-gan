@@ -1,0 +1,57 @@
+{
+  "checks": {
+    "archived": 3388,
+    "prefix": {
+      "5": {
+        "aligned": 1027,
+        "min": 0.9999999999999998
+      }
+    },
+    "sha": "f8697b41eb12d14650297d1b06dc3fa470548f43a00b65891eb87cbdf010f257",
+    "unique": 4108
+  },
+  "setup": {
+    "amounts": [
+      5.0
+    ],
+    "files": {
+      "context_forward.py": "385eeb95bf4f6d2b87c847e1987ae3e728b04b886386cc5ce1ceaeea850bb458",
+      "encode.py": "adb287ac56a950d46ffbe50feca494d676f0bfaf69c89af85fe4de7e380a96af",
+      "generate.py": "bb265757ac76d13836e3a928fe10890a7dde5a7733209c6554be58bd5eafb8a5",
+      "inference.json": "b377e3937b2f8b144936cd5c0ee43c307f0d9de38a3b8d7e242f5a6fdd5b1b32",
+      "inputs.json": "fe4c49e481c0b77f5eefa867341d7341ee14d9822a3aa4947856f4a80ce0b82f",
+      "library_net.py": "532610f60e1cfb99d53cf905ebbffd4b92aa6af70575c91955ac5b0e42350043",
+      "profiles.json": "ad8387aea43edbed56d6bef457f07a957a99b7ed0717f980f27cd3e1e04b6bd3",
+      "prompts.csv.gz": "4e8c827f13e036bdae227de687c94d58652ed4167367faed51f5bb482dafae50",
+      "receipt.json": "cc888f06c0138d37cb283480f18d862653209ec54948310faa6c48826575b02b",
+      "states.npz": "382c6f40617f0b53147c87434218d8ffe7c9ba229ce55ca0d2b61ab64047f1a6",
+      "study.py": "1b8eaf5d02cf50eb47e931ff8a46e492ed8cd4fe34bfe67f28122cfcc3a0d86c",
+      "three_net.py": "1b5597f68b090fedbedf09f8184d61175d968ba5a9fea9144c9f39329b8aa272"
+    },
+    "model": {
+      "attention": "sdpa",
+      "batch": 1,
+      "hardware": "NVIDIA RTX A6000",
+      "positions": [
+        "pre_source",
+        "last"
+      ],
+      "precision": "bfloat16",
+      "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+      "torch": "2.14.1+cu130",
+      "transformers": "5.25.1"
+    },
+    "study": "copd",
+    "width": 2560
+  },
+  "verified": [
+    "2008af94856cdcee1a2bb41a6c7f0afb27ed65afe63dfd4a2aee1a508e8e2725",
+    "5145a101f8adb49792d7148afba9e21528061d115db6390e09ae13f6b312da23",
+    "800ff73b72ba44406aa44341ea5fafca56c46d96e291819f9a6457689701de1b",
+    "a32592279794d9628c2b0f2fce6caa47b06c8c156ef5e15188c8a850ed18c216",
+    "c6c109f9406f0049a5b4d8f0f344ae265640d4107b6e09d1afab7e57ae848d59",
+    "d517e7eee58833d26d2014590edd388ecd3ad9ce7925a155b971d1e1ec044ac9",
+    "e42d7d6cae9c672fa69e7b4c156507996c9a35fd61601d90a28108f66db59283",
+    "ea66689b5293bd7aeb0660a9561e397466420a75c6f4db1e9ce02a4ff0d3a8d9"
+  ]
+}
