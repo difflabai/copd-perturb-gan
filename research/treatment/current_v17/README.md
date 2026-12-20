@@ -2,6 +2,10 @@
 
 **No. We found enough repeat measurements for 161 drugs, up from 124.** Only gemcitabine showed the gene change on every plate at two plausible concentrations. Growth fell sharply in other tests at nearby levels. We’d set it aside. [See every comparison](PLATES.md)
 
+## Did predicting the two checks separately help?
+
+**Predicting each test separately cost us two complete passes.** The new ParticleGAN ranking found 12 in 20, versus 14 before. A random forest found 16. None of the 12 was on our medicine lists. [See what we changed and what it cost](COMPONENT.md)
+
 ## Can a smoke response tell us which drug to test?
 
 **The model learned the effect of smoke. That alone can’t tell us which drug helps COPD.** It recognized the direction of change in all three donors. A simple average did slightly better. The result for one inhaler depended on which genes we measured. [Compare smoke and COPD in the same samples](SMOKE.md)

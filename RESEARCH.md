@@ -71,6 +71,10 @@ We gave 33 methods the same 428 medicines. For each of their ten picks, we compa
 
 ![Of 20 picks, the lab score got nine passes, ParticleGAN got 14 and a random forest got 16. ParticleGAN without the first reading got two.](docs/matched-retests.svg)
 
+**Predicting each test separately cost us two complete passes.** The new ParticleGAN ranking found 12 in 20, versus 14 before. A random forest found 16. None of the 12 was on our medicine lists. [See what we changed and what it cost](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/COMPONENT.md)
+
+![In 20 picks the previous model got 14 passes, the starting rule 13, the new model 12 and the weakest test rule 15.](docs/test-components.svg)
+
 **Other tissues missed most airway warnings.** Of 30 compounds that slowed airway growth, 24 raised no warning in bone cells or neurons. ParticleGAN caught 0 in 20 picks. We still need growth and function measured in the airways. [Compare the same 774 compounds](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/THREE.md)
 
 ![ParticleGAN found no low-growth warnings in 20 picks. A rule trained on just the other two tissues caught one.](docs/three-checks.svg)
@@ -2913,6 +2917,101 @@ A pass here means we correctly flagged low airway growth in either donor. It is 
 | Random order | 0 / 20 | 0 |
 | Random search | 0 / 20 | 0 |
 | Simulated and chemistry | 0 / 20 | 0 |
+
+### Predicting separate control results
+
+Active in both CFTR variant follow-ups. An unresolved result is never counted as a pass. Known outcomes, four held groups of families. Five choices each. [Source](research/treatment/current_v17/COMPONENT_PLAN.md) · [Registered lists](research/rounds/2026-12-20-components/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Combined only / Fresh | 16 / 20 | 0 |
+| Combined only / Local | 16 / 20 | 0 |
+| Combined only / ParticleGAN | 16 / 20 | 0 |
+| Combined only / ParticleGAN 22 | 16 / 20 | 0 |
+| Combined only / ParticleGAN 251 | 16 / 20 | 0 |
+| Combined only / Starting winner | 16 / 20 | 0 |
+| Forest | 16 / 20 | 0 |
+| Full models only / Example mean | 16 / 20 | 0 |
+| Full models only / Forced ParticleGAN | 16 / 20 | 0 |
+| Full models only / Fresh | 16 / 20 | 0 |
+| Full models only / Local | 16 / 20 | 0 |
+| Full models only / ParticleGAN | 16 / 20 | 0 |
+| Full models only / ParticleGAN 22 | 16 / 20 | 0 |
+| Full models only / ParticleGAN 251 | 16 / 20 | 0 |
+| Full models only / Starting winner | 16 / 20 | 0 |
+| Joint Full forest | 16 / 20 | 0 |
+| Minimum Full forest | 15 / 20 | 0 |
+| Minimum Full logistic | 15 / 20 | 0 |
+| Product Full forest | 15 / 20 | 0 |
+| Product Full logistic | 15 / 20 | 0 |
+| Stack forest | 15 / 20 | 0 |
+| Average First logistic | 14 / 20 | 0 |
+| Average Full forest | 14 / 20 | 0 |
+| Average Full logistic | 14 / 20 | 0 |
+| Centered / Forced ParticleGAN | 14 / 20 | 0 |
+| Combined only / Example mean | 14 / 20 | 0 |
+| Earlier ParticleGAN | 14 / 20 | 0 |
+| Full logistic | 14 / 20 | 0 |
+| Joint Full logistic | 14 / 20 | 0 |
+| Original inputs / Forced ParticleGAN | 14 / 20 | 0 |
+| Original inputs / ParticleGAN | 14 / 20 | 0 |
+| Original inputs / ParticleGAN 22 | 14 / 20 | 0 |
+| Original inputs / ParticleGAN 251 | 14 / 20 | 0 |
+| Product First logistic | 14 / 20 | 0 |
+| Separate only / ParticleGAN | 14 / 20 | 0 |
+| Separate only / ParticleGAN 22 | 14 / 20 | 0 |
+| Separate only / ParticleGAN 251 | 14 / 20 | 0 |
+| Centered / Fresh | 13 / 20 | 0 |
+| Centered / Local | 13 / 20 | 0 |
+| Centered / ParticleGAN | 13 / 20 | 0 |
+| Centered / ParticleGAN 22 | 13 / 20 | 0 |
+| Centered / Starting winner | 13 / 20 | 0 |
+| Combined only / Forced ParticleGAN | 13 / 20 | 0 |
+| First logistic | 13 / 20 | 0 |
+| Fresh | 13 / 20 | 0 |
+| Full ridge | 13 / 20 | 0 |
+| Joint First logistic | 13 / 20 | 0 |
+| Local | 13 / 20 | 0 |
+| Original inputs / Example mean | 13 / 20 | 0 |
+| Original inputs / Fresh | 13 / 20 | 0 |
+| Original inputs / Local | 13 / 20 | 0 |
+| Original inputs / Starting winner | 13 / 20 | 0 |
+| ParticleGAN 251 | 13 / 20 | 0 |
+| Product consensus | 13 / 20 | 0 |
+| Separate only / Fresh | 13 / 20 | 0 |
+| Separate only / Starting winner | 13 / 20 | 0 |
+| Starting winner | 13 / 20 | 0 |
+| Centered / Example mean | 12 / 20 | 0 |
+| Centered / ParticleGAN 251 | 12 / 20 | 0 |
+| Equal vote | 12 / 20 | 0 |
+| Example mean | 12 / 20 | 0 |
+| Minimum First logistic | 12 / 20 | 0 |
+| ParticleGAN | 12 / 20 | 0 |
+| ParticleGAN 22 | 12 / 20 | 0 |
+| Separate only / Example mean | 12 / 20 | 0 |
+| Separate only / Forced ParticleGAN | 12 / 20 | 0 |
+| Separate only / Local | 12 / 20 | 0 |
+| Stack logistic | 12 / 20 | 0 |
+| Stack ridge | 12 / 20 | 0 |
+| Forced ParticleGAN | 11 / 20 | 0 |
+| Joint First boosting | 11 / 20 | 0 |
+| Joint First forest | 11 / 20 | 0 |
+| Minimum First forest | 11 / 20 | 0 |
+| Readable | 11 / 20 | 0 |
+| Average First boosting | 10 / 20 | 0 |
+| Minimum First boosting | 10 / 20 | 0 |
+| Deposited score | 9 / 20 | 0 |
+| Product First boosting | 9 / 20 | 0 |
+| Product First forest | 9 / 20 | 0 |
+| Average First forest | 6 / 20 | 0 |
+| Shuffled / Example mean | 5 / 20 | 0 |
+| Shuffled / Forced ParticleGAN | 5 / 20 | 0 |
+| Shuffled / Fresh | 5 / 20 | 0 |
+| Shuffled / Local | 5 / 20 | 0 |
+| Shuffled / ParticleGAN | 5 / 20 | 0 |
+| Shuffled / ParticleGAN 22 | 5 / 20 | 0 |
+| Shuffled / ParticleGAN 251 | 5 / 20 | 0 |
+| Shuffled / Starting winner | 5 / 20 | 0 |
 
 ### COPD · what to tell CellGemma about untreated cells
 
