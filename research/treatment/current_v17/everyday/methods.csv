@@ -1,0 +1,30 @@
+panel,method,name,k,primary,baseline
+target,generated,ParticleGAN target,4,True,False
+target,direct,Measured target,4,False,True
+target,projected,Compressed target,4,False,True
+target,abundance,Reference target activity,4,False,True
+target,other,Other indications,4,False,True
+target,popularity,Number of drugs,4,False,True
+target,enrolled,Study size,4,False,True
+target,alphabetical,Alphabetical,4,False,True
+structure,generated,ParticleGAN target,4,False,True
+structure,direct,Measured target,4,False,True
+structure,projected,Compressed target,4,False,True
+structure,abundance,Reference target activity,4,False,True
+structure,other,Other indications,4,False,True
+structure,popularity,Number of drugs,4,False,True
+structure,enrolled,Study size,4,False,True
+structure,alphabetical,Alphabetical,4,False,True
+structure,gene_generated,CellGemma tissue · ParticleGAN,4,True,False
+structure,delta_generated,CellGemma tissue difference · ParticleGAN,4,False,False
+structure,blood_324136_generated,CellGemma blood 324136 · ParticleGAN,4,False,False
+structure,cross_generated,CellGemma tissue and blood · ParticleGAN,4,False,False
+structure,gene_direct,CellGemma tissue · measured,4,False,True
+structure,delta_direct,CellGemma tissue difference · measured,4,False,True
+structure,blood_324136_direct,CellGemma blood 324136 · measured,4,False,True
+structure,cross_direct,CellGemma tissue and blood · measured,4,False,True
+structure,gene_projected,CellGemma tissue · compressed,4,False,True
+structure,delta_projected,CellGemma tissue difference · compressed,4,False,True
+structure,blood_324136_projected,CellGemma blood 324136 · compressed,4,False,True
+structure,cross_projected,CellGemma tissue and blood · compressed,4,False,True
+structure,blood_324136_complete,CellGemma blood 324136 · complete,4,False,True

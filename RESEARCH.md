@@ -8,15 +8,13 @@ In the original screen, **170 of 529 medicines** fell short and **359** lacked d
 
 ![COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.](docs/decision.svg)
 
+**The models found no new drug for easier breathing.** We compared 25 drugs using a questionnaire about daily life. With and without ParticleGAN, revefenacin was the only one of four picks to stand out. Its first result didn’t survive a check for testing several outcomes. A second trial was inconclusive. [Compare the picks and missing results](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/EVERYDAY.md)
+
+![One possible benefit in four picks with either method. The two lists share revefenacin and the same two missing tests.](docs/everyday.svg)
+
 **We recovered 37 more drug comparisons. None passed both checks.** Across 161 drugs, only gemcitabine repeated the gene change at two levels. Other tests showed much less cell growth. [See which drugs came close](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md)
 
 **Losartan is worth studying for serious flare-ups.** Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. [Compare the two trials](#trial-events)
-
-**Luteolin is worth testing for mucus clearance in damaged airways.** It made our list even without its first growth reading. The starting rule picked it too. We don’t know whether it helps people breathe. [See how it ranked](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/AIRWAY_RETEST.md) · [Check the exposure](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/AREA.md)
-
-**We could tell drugs apart in airway cells.** Using all the genes, we matched the drug to the right reading 85% of the time. Using one ParticleGAN score got 57%. Only belinostat passed our checks at one plausible amount. It lacks a second result and carries serious risks. [See where the signal gets lost](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/BRONCHIAL.md)
-
-**Four of four COPD picks beat placebo on airflow.** We combined ParticleGAN with Google’s CellGemma. Simple compression with CellGemma also got four. Three of our picks act on the same target. We haven’t found a new use for a medicine. [See the picks and the harder test](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/TRIALS.md)
 
 1. **Gene activity.** Did the drug move gene activity away from the pattern we saw in damaged airways? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
@@ -60,6 +58,12 @@ We gave 33 methods the same 428 medicines. For each of their ten picks, we compa
 ![At the high level the first and later plates agreed 64% of the time. At lower levels they agreed 57%. Both ParticleGAN retries matched 57% of the high-level comparisons.](docs/order.svg)
 
 **We could compare 161 drugs at two amounts.** Checking every possible pair, 14 passed on average. Only gemcitabine held up on every plate. In two other screens, cells at a similar low concentration had about two thirds of the usual growth or activity. [Check each drug](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md)
+
+**Luteolin is worth testing for mucus clearance in damaged airways.** It made our list even without its first growth reading. The starting rule picked it too. We don’t know whether it helps people breathe. [See how it ranked](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/AIRWAY_RETEST.md) · [Check the exposure](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/AREA.md)
+
+**We could tell drugs apart in airway cells.** Using all the genes, we matched the drug to the right reading 85% of the time. Using one ParticleGAN score got 57%. Only belinostat passed our checks at one plausible amount. It lacks a second result and carries serious risks. [See where the signal gets lost](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/BRONCHIAL.md)
+
+**Four of four COPD picks beat placebo on airflow.** We combined ParticleGAN with Google’s CellGemma. Simple compression with CellGemma also got four. Three of our picks act on the same target. We haven’t found a new use for a medicine. [See the picks and the harder test](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/TRIALS.md)
 
 ![Of 161 drugs, 14 passed on average, one held up on every plate at two levels, and none passed growth too.](docs/repeat-levels.svg)
 
@@ -3210,6 +3214,49 @@ A hit identifies low airway growth in either donor. It is a laboratory warning. 
 | Warning / Random search | 0 / 20 | 0 |
 | Warning / Random search 22 | 0 / 20 | 0 |
 | Warning / Random search 251 | 0 / 20 | 0 |
+
+### COPD breathing questionnaire · molecule ranking
+
+Nominal superiority in copd breathing questionnaire. A test of ranking only. Larger effects, harms and replication are separate. Retrospective. One selected placebo comparison per parent. Includes previously reviewed trials and secondary measures. [Source](research/treatment/current_v17/EVERYDAY_PLAN.md) · [Registered lists](research/rounds/2026-12-20-everyday-structure/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| CellGemma blood 324136 · ParticleGAN | 1 / 4 | 1 |
+| CellGemma blood 324136 · complete | 1 / 4 | 1 |
+| CellGemma blood 324136 · compressed | 1 / 4 | 1 |
+| CellGemma blood 324136 · measured | 1 / 4 | 1 |
+| CellGemma tissue and blood · ParticleGAN | 1 / 4 | 1 |
+| CellGemma tissue and blood · compressed | 1 / 4 | 2 |
+| CellGemma tissue and blood · measured | 1 / 4 | 1 |
+| CellGemma tissue difference · ParticleGAN | 1 / 4 | 2 |
+| CellGemma tissue difference · compressed | 1 / 4 | 2 |
+| CellGemma tissue difference · measured | 1 / 4 | 2 |
+| CellGemma tissue · ParticleGAN | 1 / 4 | 2 |
+| CellGemma tissue · compressed | 1 / 4 | 2 |
+| CellGemma tissue · measured | 1 / 4 | 2 |
+| Alphabetical | 0 / 4 | 1 |
+| Compressed target | 0 / 4 | 2 |
+| Measured target | 0 / 4 | 2 |
+| Number of drugs | 0 / 4 | 2 |
+| Other indications | 0 / 4 | 3 |
+| ParticleGAN target | 0 / 4 | 2 |
+| Reference target activity | 0 / 4 | 2 |
+| Study size | 0 / 4 | 3 |
+
+### COPD breathing questionnaire · target ranking
+
+Nominal superiority in copd breathing questionnaire. A test of ranking only. Larger effects, harms and replication are separate. Retrospective. One selected placebo comparison per parent. Includes previously reviewed trials and secondary measures. [Source](research/treatment/current_v17/EVERYDAY_PLAN.md) · [Registered lists](research/rounds/2026-12-20-everyday-target/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Alphabetical | 0 / 4 | 1 |
+| Compressed target | 0 / 4 | 3 |
+| Measured target | 0 / 4 | 1 |
+| Number of drugs | 0 / 4 | 2 |
+| Other indications | 0 / 4 | 3 |
+| ParticleGAN target | 0 / 4 | 3 |
+| Reference target activity | 0 / 4 | 2 |
+| Study size | 0 / 4 | 3 |
 
 ### COPD · growth in a second donor
 
