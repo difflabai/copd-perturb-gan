@@ -2,6 +2,10 @@
 
 **No. We found enough repeat measurements for 161 drugs, up from 124.** Only gemcitabine showed the gene change on every plate at two plausible concentrations. Growth fell sharply in other tests at nearby levels. We’d set it aside. [See every comparison](PLATES.md)
 
+## Can a smoke response tell us which drug to test?
+
+**The model learned the effect of smoke. That alone can’t tell us which drug helps COPD.** It recognized the direction of change in all three donors. A simple average did slightly better. The result for one inhaler depended on which genes we measured. [Compare smoke and COPD in the same samples](SMOKE.md)
+
 ## What did we find in a different drug library?
 
 **A second library gave us three growth signals worth explaining.** Apigenin, genistein and resveratrol repeated with fresh material. None cleared the cutoff at one tenth the concentration. A simple chemistry model picked all three. ParticleGAN found two only when it had examples from related drugs. [Check the doses and the candidate list](LIBRARY.md)
