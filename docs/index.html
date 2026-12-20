@@ -50,7 +50,7 @@
 <p><strong>Losartan is worth studying for serious flare-ups.</strong> Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. <a href="#trial-events">Compare the two trials</a></p>
 <p><strong>Matching smoking history helped us spot a drug response.</strong> In a separate trial, our revised gene score picked up a change after adding budesonide. The original score pointed the other way. <a href="#tissue-check">What changed in 36 people</a></p>
 <p><strong>Our gene score tracked lung function in a second study.</strong> It didn’t help choose a drug. With CellGemma, ParticleGAN and a simple average picked the same four. Two had a favorable trial result, one missed and one was unclear. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/LUNG.md">See which four</a></p>
-<p><strong>We checked 250 more compounds. None repeated the gene change at both amounts.</strong> On the original 2,503 medicine pairs, ParticleGAN picked the stronger response about 55% of the time. Keeping lab batches separate cut that to 50%. We lost most of the useful training examples for many pairs in the process. <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#batches">Compare the tests</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/OUTSIDE.md">Which compounds counted?</a></p>
+<p><strong>The new model missed all seven growth signals in its first ten choices.</strong> ParticleGAN and a simple average gave CellGemma different inputs. They led to the same first five drugs. The first signal, metolazone, ranked 36th of 588 and failed a fresh test. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/CONTEXT.md">See where the signals ranked</a></p>
 
       <details id="checks">
         <summary>What were the two checks?</summary>
@@ -123,7 +123,8 @@
         <details><summary>View as a table</summary><table><caption>Which drug changed gene activity more?</caption><thead><tr><th scope="col">Comparison</th><th scope="col">High level</th><th scope="col">Lower levels</th></tr></thead><tbody><tr><th scope="row">Lab repeats</th><td>63.7%</td><td>57.1%</td></tr><tr><th scope="row">Other cells</th><td>56.9%</td><td>53.4%</td></tr><tr><th scope="row">Regression</th><td>57.5%</td><td>54.0%</td></tr><tr><th scope="row">ParticleGAN 1</th><td>56.5%</td><td>53.8%</td></tr><tr><th scope="row">ParticleGAN 2</th><td>56.9%</td><td>54.4%</td></tr></tbody></table></details>
         <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/plate_order/orders.csv">Source data</a>
       </figcaption>
-    </figure><p><strong>All three top growth signals failed on retest.</strong> Among 817 compounds we could compare, the first reading picked five signals in five tries in the other donor. The model picked zero. Only two of the five held up with a fresh supply. None has shown better breathing here. <a href="#second-donor">What repeated in the lab</a></p>
+    </figure><p><strong>We checked 250 more compounds. None repeated the gene change at both amounts.</strong> On the original 2,503 medicine pairs, ParticleGAN picked the stronger response about 55% of the time. Keeping lab batches separate cut that to 50%. We lost most of the useful training examples for many pairs in the process. <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#batches">Compare the tests</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/OUTSIDE.md">Which compounds counted?</a></p>
+<p><strong>All three top growth signals failed on retest.</strong> Among 817 compounds we could compare, the first reading picked five signals in five tries in the other donor. The model picked zero. Only two of the five held up with a fresh supply. None has shown better breathing here. <a href="#second-donor">What repeated in the lab</a></p>
 <p><strong>In the earlier test, we found better matches for 2,503 pairs of medicines.</strong> Restoring missing tests gave a typical pair 101 comparable drug families, up from four. ParticleGAN picked the stronger gene response 55% and 56% of the time. A simple rule got 56%. The drugs shared lab batches with training examples. <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#matching">Compare the models</a> · <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#compare?study=copd">Compare any pair</a> · <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/plan.html#copd">Which missing results matter?</a></p>
 <p><strong>The earlier training set had too few positive examples.</strong> Only three compounds passed the repeat gene test in the first stage of training. All three had a growth warning. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/MATCHING.md">What we could learn</a> · <a href="https://difflabai.github.io/copd-perturb-gan/comparisons/#proposals">Earlier search</a></p>
 <p><strong>We fixed how the model learns from two groups of alveolar cells.</strong> It now picks up the difference between training samples from smokers with and without COPD. In a second study of just four people, both the model and the measured average pointed the wrong way. We can’t use that signal to choose a drug. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/LABELS.md">Check ParticleGAN 0.19.0</a></p>
@@ -7430,6 +7431,151 @@
 </tr>
 <tr>
 <td>Three neighbors</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Training mean</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="copd--changing-what-cellgemma-sees" class="level3">
+<h3>COPD · changing what CellGemma sees</h3>
+<p>Higher growth in both airway donors at 5 µM. A replay on the original compounds, holding out related drugs. This compares laboratory rankings only. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/CONTEXT_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-19-cell-context/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reversal + New CellGemma · ParticleGAN</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma generated</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma measured</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma prefix</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemistry</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemistry + RNA</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Combined with ParticleGAN</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Combined with measured cells</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Coverage</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Disease reversal</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>New CellGemma · ParticleGAN</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>New CellGemma · measured</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>New CellGemma · projected average</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>New tissue · ParticleGAN</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>New tissue · measured</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>New tissue · projected average</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN reversal</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>RNA</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reversal + New CellGemma · measured</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reversal + New CellGemma · projected average</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Smoking groups</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Three neighbors</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Tissue + New CellGemma · ParticleGAN</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Tissue + New CellGemma · measured</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Tissue + New CellGemma · projected average</td>
 <td style="text-align: right;">0 / 5</td>
 <td style="text-align: right;">0</td>
 </tr>

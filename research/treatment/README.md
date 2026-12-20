@@ -14,7 +14,7 @@
 
 **Our gene score tracked lung function in a second study.** It didn’t help choose a drug. With CellGemma, ParticleGAN and a simple average picked the same four. Two had a favorable trial result, one missed and one was unclear. [See which four](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/LUNG.md)
 
-**We checked 250 more compounds. None repeated the gene change at both amounts.** On the original 2,503 medicine pairs, ParticleGAN picked the stronger response about 55% of the time. Keeping lab batches separate cut that to 50%. We lost most of the useful training examples for many pairs in the process. [Compare the tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#batches) · [Which compounds counted?](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/OUTSIDE.md)
+**The new model missed all seven growth signals in its first ten choices.** ParticleGAN and a simple average gave CellGemma different inputs. They led to the same first five drugs. The first signal, metolazone, ranked 36th of 588 and failed a fresh test. [See where the signals ranked](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/CONTEXT.md)
 
 **What would change the answer?** Measure whether drugs that score well help airways clear mucus while keeping their protective barrier intact.
 
@@ -24,6 +24,10 @@
 
 <details>
 <summary>Lab results, clinical studies and earlier model comparisons</summary>
+
+**We checked 250 more compounds. None repeated the gene change at both amounts.** On the original 2,503 medicine pairs, ParticleGAN picked the stronger response about 55% of the time. Keeping lab batches separate cut that to 50%. We lost most of the useful training examples for many pairs in the process. [Compare the tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#batches) · [Which compounds counted?](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/OUTSIDE.md)
+
+**Does another lab see a warning?** The full growth curve caught seven in ten picks. Both ParticleGAN runs caught six. Of 68 planned COPD experiments, four have results near both amounts in these labs. We still lack a second check at the higher amount for papaverine. [Look up papaverine](https://difflabai.github.io/copd-perturb-gan/growth-check/#find?disease=copd&drug=CHEMBL19224)
 
 **All three top growth signals failed on retest.** We checked all 1,277 entries. Only three of the six compounds tested for cluster size made larger clusters. None has shown better breathing here. [What repeated in the lab](second_donor/README.md)
 
