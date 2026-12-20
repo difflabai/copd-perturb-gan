@@ -2,7 +2,7 @@
 
 **We found no new treatment for COPD.** We compared **25 drugs**. Our two rankings both picked **revefenacin**, an existing COPD treatment. Its apparent benefit on a daily life questionnaire didn’t hold up after accounting for the other tests. Two of our four picks lacked a usable result.
 
-We used Google’s **CellGemma** to rank drugs twice. One list used tissue patterns learned by **ParticleGAN 0.19.0**. The other used direct measurements. Each list picked four drugs. **Adding ParticleGAN found no extra leads.** [Check the doses, missing results and harms](research/treatment/current_v17/EVERYDAY.md)
+We used Google’s **CellGemma** to rank drugs twice. One list used tissue patterns learned by **ParticleGAN 0.19.0**. The other used direct measurements. Each list picked four drugs. **Adding ParticleGAN found no extra leads.** [Check the doses, missing results and harms](research/treatment/current_v17/EVERYDAY.md) · [Compare the 18 pairs](research/treatment/current_v17/RECOVERY.md)
 
 ![One possible benefit in four picks with either method. The two lists share revefenacin and the same two missing tests.](docs/everyday.svg)
 
