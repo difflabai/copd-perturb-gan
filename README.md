@@ -55,6 +55,10 @@
 
 ![Matching drugs in pairs on 107 shared drugs. Chance 50%, ParticleGAN and CellGemma 50.7%, another lab 63.9%, the other two donors 72.5%.](docs/blood-drugs.svg)
 
+**The COPD model performed close to chance in a second blood study.** In a test on 128 drugs, ParticleGAN’s search matched the right drug over a rival 51.6% of the time. A simpler rule got 54.3%. Real blood data from another lab helped on a smaller set. No drug passed the blood screen. [Compare the labs](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/SPIN.md)
+
+![On 128 drugs the search scored 51.6% and the best simpler rule 54.3%. On 14 drugs, using blood measurements from another study scored 70.9%. A guess scores 50%.](docs/spin.svg)
+
 **An airway score may help predict decline.** For 33 former smokers, adding ParticleGAN to clinical information cut average prediction error from 36.7 to 29.5 mL per year. Simple RNA reached 30.2. The gain shrank after we accounted for when people quit. We can’t choose a drug from this. [Check the prediction errors and 199 label shuffles](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/FORMER.md)
 
 ![Average error in predicting annual loss was 36.7 mL for clinical information, 30.2 with simple RNA, 29.5 with ParticleGAN and 33.0 after accounting for time since quitting.](docs/former.svg)
