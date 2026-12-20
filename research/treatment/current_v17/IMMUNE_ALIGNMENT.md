@@ -1,0 +1,9 @@
+# Missing probes on the same platform
+
+20 December 2026, before generating any immune vs trial score. We [locked the cell predictions](https://github.com/difflabai/copd-perturb-gan/commit/816fdf8210d1288bc70e30b6e5f89aa5a6b0091f) and [fixed the count display](https://github.com/difflabai/copd-perturb-gan/commit/93acfe8f06b395f41715ede057008877f1297869) without changing any prediction. The first attempt to match the primary panel stopped at the gene lookup. The four absent genes are COX7A2, DSCR4, IFI16 and TELO2. We do not know the immune-cell comparisons.
+
+Both studies used GPL10558. The macrophage matrix has 47,287 probes, the trial 47,231. There are 47,195 identical probe IDs. We also checked both original non-normalized probe lists. Each matches its own processed list exactly. Changing normalization cannot bring back a missing measurement.
+
+The [original decision](IMMUNE_PLAN.md) requires all 16,619 genes. **That test is unavailable.** No filling or proxy genes. For a matched exploratory comparison take the 16,615-gene intersection and recompute the earlier scores on exactly these genes. Report how much this changes the old match. Repeat after excluding every gene with a difference in contributing probe IDs, leaving 16,608. Keep the planned full-array intersection (20,532 genes) and direct probes (47,195, with no gene mapping). Keep the other training, control and uncertainty rules unchanged. Label the narrower comparisons separately even if they do well. The full original sputum study is [unchanged](MATCHED.md).
+
+The accompanying input audit uses [GSE100521](https://ftp.ncbi.nlm.nih.gov/geo/series/GSE100nnn/GSE100521/suppl/GSE100521_non-normalized.txt.gz) and [GSE119314](https://ftp.ncbi.nlm.nih.gov/geo/series/GSE119nnn/GSE119314/suppl/GSE119314_non-normalized.txt.gz). Download these two files to the same input directory as the immune series matrix.

@@ -1,0 +1,179 @@
+{
+  "arm": "v21-mixed",
+  "files": {
+    "IMMUNE_PLAN.md": "e22ca39931cd8c94a0c4e63b114acf6c26a003409c221ed205667800665132d4",
+    "airway_data.py": "b061969b7504da08edc83484d134f73d48d1a1bd35331d592853299dbaa0aa43",
+    "balance.py": "4086807cadc6a1b68d7dad5b41253315e75e5f7f5f0d742b262ada8ada7a5423",
+    "context_data.py": "198ff8f73e12f35a6ae4b693afe5d8240e90e4306c6af311028c815ac9fe3258",
+    "formulation.json": "f2e1824e94606c0b5513b7237195122d3c7f5ef6a2b79433ff33d31cf2f1b5c7",
+    "immune_fit.py": "b8796a9c5e21a4ad0bac82b716a0d5698c5ce4c23dd8eeb33003e98aba9f5d01",
+    "label_fit.py": "23c59d7e4bdde7550e47cc3d30edfb8ccdafa31e79af01a57173b67eb7a407e1",
+    "lung_fit.py": "928fb0ec514ef34a1b995c527dfbcc8b3733b4b76d57151173af7ce7ddd1406c",
+    "matched_data.py": "9f83378213743a43fe3bcb277f23ce8b73e558a175091bf88abc8ecb6d96c70a",
+    "matched_fit.py": "abad963be1214e9eca6736ce1b202523bebad256139e90dc5b0da0def7c230c9",
+    "matched_sources.py": "969ab2e60ab3f821293d0a87b1275368e69a0a35bdc86145e4eb2ca72d439366",
+    "v17.py": "c130786641cfc059fc6c84eb9dd3f19ed2bb4c9b18d09320eb1684e91a17194b"
+  },
+  "folds": [
+    {
+      "name": "other-mac-omit1",
+      "signature": "0fbd014e50522c8fe5bc0235c26756b80b565c4e857abd42a73d991a2ff39a5b",
+      "test": 1,
+      "training": 5
+    },
+    {
+      "name": "other-mac-omit2",
+      "signature": "d0fde71648039ee9c5ddba1cfe176711552d9b37b05a6722c6e2e608d9da83f7",
+      "test": 2,
+      "training": 5
+    },
+    {
+      "name": "other-mac-omit3",
+      "signature": "cae42a56ca02dedf96a23374f61db85d8798462f9fcae095816c6041e964c2b0",
+      "test": 3,
+      "training": 5
+    },
+    {
+      "name": "other-mac-omit4",
+      "signature": "51fadd83e0ba0b6b5572de846a830ba3a82d450eda53fa22e576d2c5b725c829",
+      "test": 4,
+      "training": 5
+    },
+    {
+      "name": "other-mac-omit5",
+      "signature": "77813bed898ab07d375fc4b3ad1de685dd36f5a87c9e7182d627a1756ebef444",
+      "test": 5,
+      "training": 5
+    },
+    {
+      "name": "other-mac-omit6",
+      "signature": "b5ed69034d54b8b8ddd09bbb5c211dc6e84bd8397786b74059275a5b4d2b8a73",
+      "test": 6,
+      "training": 5
+    },
+    {
+      "name": "other-steroid-omit1",
+      "signature": "a29b6e5fef4e6618aafdb8cd7380c929c8cf2a0a080591cac0af0003917384f1",
+      "test": 1,
+      "training": 5
+    },
+    {
+      "name": "other-steroid-omit2",
+      "signature": "7c3a664d73b522171415e936e9f5acaa170fa3380574558ee989edb696232905",
+      "test": 2,
+      "training": 5
+    },
+    {
+      "name": "other-steroid-omit3",
+      "signature": "2fa12fc3d4444cb174537656925d24fd1eb3e950ad4e27b1792ffad439fdea06",
+      "test": 3,
+      "training": 5
+    },
+    {
+      "name": "other-steroid-omit4",
+      "signature": "8b1f6aa8658a52e1544dcbe441d5f817479cfd31bf293890ac6f045f04c23dfc",
+      "test": 4,
+      "training": 5
+    },
+    {
+      "name": "other-steroid-omit5",
+      "signature": "24593fbf1d16674c246e8165c26503bfc37eb761ca6f8a60b66ed711c8131ff3",
+      "test": 5,
+      "training": 5
+    },
+    {
+      "name": "other-steroid-omit6",
+      "signature": "e25a436084840be617f4d0f105c9776eda02be174e0874f1849606c149f068f5",
+      "test": 6,
+      "training": 5
+    },
+    {
+      "name": "cf-mac-omit1",
+      "signature": "ab1460e49a5dd7c7d1022590b23955bf9078aaee8bfd54e3edc5444683f8c4b8",
+      "test": 1,
+      "training": 5
+    },
+    {
+      "name": "cf-mac-omit2",
+      "signature": "74c5387815c207fa70486b946e8f67b9cde2305a76507e88cd37636ab94cb186",
+      "test": 2,
+      "training": 5
+    },
+    {
+      "name": "cf-mac-omit3",
+      "signature": "c24c3a7152276503582f5beef152847baea9c11911d8c9c126f71b11782a11ca",
+      "test": 3,
+      "training": 5
+    },
+    {
+      "name": "cf-mac-omit4",
+      "signature": "b7f7c62825cbab686a03d88963a14a59daabb59c4f657d758111ca977b8844f8",
+      "test": 4,
+      "training": 5
+    },
+    {
+      "name": "cf-mac-omit5",
+      "signature": "8758e765daf2a52b2dfadb9e4e043720c6fe39482e547c3ea90923153622aad3",
+      "test": 5,
+      "training": 5
+    },
+    {
+      "name": "cf-mac-omit6",
+      "signature": "a71c70868b7dfc48b62849574c886b323395c294239b044f03ef5c33818a4296",
+      "test": 6,
+      "training": 5
+    },
+    {
+      "name": "cf-steroid-omit1",
+      "signature": "b65e500b984ff7c35c9f8f135db3bffb56fa976bb69d76932af1c5c86809489d",
+      "test": 1,
+      "training": 5
+    },
+    {
+      "name": "cf-steroid-omit2",
+      "signature": "dd0a97f2e318910e4b50177fed4040a214903bf6ad0a916aa9728e0f41c694e3",
+      "test": 2,
+      "training": 5
+    },
+    {
+      "name": "cf-steroid-omit3",
+      "signature": "4ea59bd9f1f9683580b2eedd312f66a1028cd3ddf2c756da3663b8ea151e3bb6",
+      "test": 3,
+      "training": 5
+    },
+    {
+      "name": "cf-steroid-omit4",
+      "signature": "fecd608ee229494c55c390e8ee0c34bb7133f19d643874ee05b52c2bd1e393d6",
+      "test": 4,
+      "training": 5
+    },
+    {
+      "name": "cf-steroid-omit5",
+      "signature": "8711e9cc704934abab737dbe1ae389150563e660013fcd8a4c59f7cb25b5f381",
+      "test": 5,
+      "training": 5
+    },
+    {
+      "name": "cf-steroid-omit6",
+      "signature": "c86277351248496af2e847387133e86e14f91d0a935a53859b76ca04176ed8a6",
+      "test": 6,
+      "training": 5
+    }
+  ],
+  "release": "0.19.0",
+  "study": {
+    "genes": 20532,
+    "hash": "d021e6bbd288e0b0b6ca4e378630544decfd03c2cd8e0d6ac52e289d10159268",
+    "mapped": 30994,
+    "pins": {
+      "GPL10558.annot.gz": "c914fdbe1130906ce3b9c97f5a75280591c89c617c168fb687c641f683e76b45",
+      "GSE100521_series_matrix.txt.gz": "04b4fc534d71d069b956a861adebfae6d5897a3d6ac0ae45fe4debc5db44ed18",
+      "hgnc_complete_set.txt": "806c55f9a3527fe220c9d99846677181534529f1231c76e97c015eaa51b96eed"
+    },
+    "shape": [
+      47287,
+      36
+    ]
+  },
+  "wheel": "c2e5b72b48c23f96ed63e1dff03a1dbc17fe6a707843c09b1b2050c4cb0727a4"
+}

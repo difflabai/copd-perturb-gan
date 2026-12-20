@@ -12,7 +12,7 @@
 
 **ParticleGAN picked up a response to two inhalers.** Matching airways and smoking history helped it beat a simple average once. The average did a little better the other time. Neither picked up a clear change in sputum from 24 people in an azithromycin trial. We still can’t use the score to choose a medicine. [Compare the three studies](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/AIRWAY.md)
 
-**We recognized one of two medicines from the changes it caused in people with COPD.** Budesonide matched the lab prediction in airway samples. Azithromycin missed in sputum. Averaging the cell measurements worked as well as ParticleGAN. [See the same 16,619 genes tested in both studies](research/treatment/current_v17/MATCHED.md)
+**We recognized budesonide in airway samples. Azithromycin still gave an unclear result.** A second lab let us check azithromycin in immune cells. ParticleGAN recognized it for all six donors. A simple average tied it. [See the result in 24 people with COPD](research/treatment/current_v17/IMMUNE.md)
 
 **ParticleGAN missed all 35 warnings for low airway growth.** Its first 20 choices included none. Cell images gave us an extra check on 17 more compounds. We’d keep measuring growth directly. [Compare the 20 checks](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/WARNINGS.md)
 
@@ -24,6 +24,12 @@
 
 <details>
 <summary>Lab results, clinical studies and earlier model comparisons</summary>
+
+**Does it matter which cells we use?** Switching from airway lining cells to immune cells improved the average match to sputum. The uncertainty was large enough that we could not tell the drugs apart.
+
+![The match to the immune cells was uncertain and changed sign after a check on measurement chips.](docs/immune-match.svg)
+
+**We recognized one of two medicines from the changes it caused in people with COPD.** Budesonide matched the lab prediction in airway samples. Azithromycin missed in sputum. Averaging the cell measurements worked as well as ParticleGAN. [See the same 16,619 genes tested in both studies](research/treatment/current_v17/MATCHED.md)
 
 ![The correct drug scored higher for budesonide. The azithromycin comparison was uncertain. A simple average did at least as well.](docs/airway-matching.svg)
 
