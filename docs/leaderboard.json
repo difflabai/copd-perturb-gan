@@ -104974,6 +104974,1062 @@
       }
     },
     {
+      "id": "2026-12-20-control-cells",
+      "status": "Scored",
+      "design": "Ten picks from 72 combinations of drug, level and series. Same 6,934 genes and drug list in all methods. Full computation is primary.",
+      "endpoint": "A favorable RNA direction on two bronchial repeats at one amount. No patient outcomes.",
+      "source": "research/treatment/current_v17/CONTROL_PLAN.md",
+      "title": "COPD · what to tell CellGemma about untreated cells",
+      "results": [
+        {
+          "method": "Bronchial controls",
+          "hits": 5,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 chaetocin (0.003 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 bortezomib (0.003 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 crizotinib (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 etomoxir (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 doxorubicin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 pomalidomide (3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 serdemetan (3 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Bronchial controls (cached)",
+          "hits": 5,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 chaetocin (0.003 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 bortezomib (0.003 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 crizotinib (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 etomoxir (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 doxorubicin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 serdemetan (3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 pomalidomide (3 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Bronchial plus ParticleGAN (cached)",
+          "hits": 5,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 etomoxir (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 doxorubicin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 crizotinib (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 bortezomib (0.003 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 geldanamycin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 selumetinib (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 apicidin (0.03 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Direct lung",
+          "hits": 5,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "ILD1 ym-155 (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 serdemetan (3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 bisindolylmaleimide ii (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 apicidin (0.03 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 bardoxolone (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 niclosamide (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 tozasertib (0.03 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 vx-11e (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 neratinib (0.1 uM)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Direct lung (cached)",
+          "hits": 5,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "ILD1 ym-155 (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 serdemetan (3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 bisindolylmaleimide ii (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 apicidin (0.03 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 niclosamide (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 bardoxolone (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 tozasertib (0.03 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 vx-11e (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 neratinib (0.1 uM)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Reference lung",
+          "hits": 5,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "ILD1 niclosamide (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 ym-155 (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 vx-11e (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 serdemetan (3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 bisindolylmaleimide ii (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 bardoxolone (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 camptothecin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 thapsigargin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 i-bet 762 (1 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Reference lung (cached)",
+          "hits": 5,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "ILD1 niclosamide (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 vx-11e (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 ym-155 (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 serdemetan (3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 bardoxolone (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 bisindolylmaleimide ii (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 camptothecin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 thapsigargin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 i-bet 762 (1 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "A549 controls",
+          "hits": 4,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "ILD1 thapsigargin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 purmorphamine (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 cgp-60474 (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 ki-8751 (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 selumetinib (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 ex-527 (3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 decitabine (1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 neratinib (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 dorsomorphin (1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 azd-3514 (1 uM)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "A549 controls (cached)",
+          "hits": 4,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "ILD1 thapsigargin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 purmorphamine (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 cgp-60474 (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 ki-8751 (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 selumetinib (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 dorsomorphin (1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 decitabine (1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 ex-527 (3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 neratinib (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 azd-3514 (1 uM)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Bronchial plus ParticleGAN",
+          "hits": 4,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 etomoxir (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 doxorubicin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 bortezomib (0.003 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 crizotinib (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 geldanamycin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 selumetinib (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 apicidin (0.03 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 chaetocin (0.003 uM)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Bronchial plus compression",
+          "hits": 4,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 doxorubicin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 geldanamycin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 etomoxir (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 crizotinib (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 thapsigargin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 selumetinib (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 apicidin (0.03 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Bronchial plus compression (cached)",
+          "hits": 4,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 doxorubicin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 etomoxir (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 geldanamycin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 crizotinib (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 thapsigargin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 selumetinib (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 apicidin (0.03 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Bronchial plus direct",
+          "hits": 4,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 crizotinib (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 doxorubicin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 geldanamycin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 etomoxir (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 selumetinib (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 bisindolylmaleimide ii (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 bortezomib (0.003 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Bronchial plus direct (cached)",
+          "hits": 4,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 crizotinib (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 doxorubicin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 etomoxir (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 geldanamycin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 selumetinib (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 bisindolylmaleimide ii (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 bortezomib (0.003 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Compressed lung",
+          "hits": 4,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "ILD1 ym-155 (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 vx-11e (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 chaetocin (0.003 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 neratinib (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 bisindolylmaleimide ii (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 apicidin (0.03 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 niclosamide (0.3 uM)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Compressed lung (cached)",
+          "hits": 4,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "ILD1 ym-155 (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 vx-11e (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 chaetocin (0.003 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 neratinib (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 apicidin (0.03 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 niclosamide (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 bisindolylmaleimide ii (0.1 uM)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN lung",
+          "hits": 4,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "ILD1 ym-155 (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 vx-11e (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 chaetocin (0.003 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 neratinib (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 niclosamide (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 bisindolylmaleimide ii (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 apicidin (0.03 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN lung (cached)",
+          "hits": 4,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "ILD1 ym-155 (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 vx-11e (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 chaetocin (0.003 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 neratinib (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 niclosamide (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 bisindolylmaleimide ii (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 apicidin (0.03 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Other bronchial series",
+          "hits": 3,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.3,
+            0.3
+          ],
+          "picks": [
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 crizotinib (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 doxorubicin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 chaetocin (0.003 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 pomalidomide (3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 vx-11e (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 dabrafenib (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 geldanamycin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 tg-101348 (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Other bronchial series (cached)",
+          "hits": 3,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.3,
+            0.3
+          ],
+          "picks": [
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 crizotinib (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 chaetocin (0.003 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 doxorubicin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 pomalidomide (3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 vx-11e (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 geldanamycin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 dabrafenib (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 tg-101348 (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 bortezomib (0.003 uM)",
+              "hit": true
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-20-control-cells/round.json": "caa4be091e2e88c5162af01991704d0968b1347100b04b68c5e2f2fc8e591f27",
+        "research/rounds/2026-12-20-control-cells/picks.json": "db1eacb8c773c40348e7a53f1118de45384f7b45294ea510263a9c2b7e8fa59f",
+        "research/treatment/current_v17/CONTROL_PLAN.md": "5282746dd3e29427af7b521f1d446b61b5276552ca2d1400c4b553489ad4534d",
+        "research/rounds/2026-12-20-control-cells/outcomes.csv": "0f8a31fa4ee820da22c194a5ed29c0251c343b058fefdc5e3e0e851d94a0781b"
+      }
+    },
+    {
       "id": "2026-12-20-controllers",
       "status": "Scored",
       "design": "Retrospective check of training choices. Five places per held group of chemical families, 20 in total.",
