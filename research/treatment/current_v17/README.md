@@ -1,4 +1,8 @@
-# What did the training fix change?
+# Did the same drug leave a similar signal in people?
+
+**[Yes for budesonide in airway brushes. We couldn’t tell for azithromycin in sputum.](MATCHED.md)** The model recognized both lab responses in cells from new donors. That alone was too weak a test to use for choosing medicines.
+
+## What did the training fix change?
 
 **[The fixed model recognized maturing cells in 12 of 12 people, up from 4.](CILIA.md)** With the same CellGemma forecasts, it chose the higher percentage of ciliated cells 3 times out of 4. A simple average tied it. The lower concentration had the higher percentage every time. The [airway study](AIRWAY.md) and [second lung study](LABELS.md) test the disease signal separately.
 
