@@ -10,7 +10,7 @@
 
 **Losartan is worth studying for serious flare-ups.** Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. [Compare the two trials](trial_events/README.md)
 
-**Matching smoking history helped us spot a drug response.** In a separate trial, our revised gene score picked up a change after adding budesonide. The original score pointed the other way. [What changed in 36 people](tissue_check/README.md)
+**We checked the same 36 people using 10,757 more genes.** Our earlier airway score matched people by smoking history and picked up a response to budesonide. Adding genes to the whole-lung ParticleGAN score didn’t make the response clearer. [Compare the same 36 people](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/TREATED.md)
 
 **Our gene score tracked lung function in a second study.** It didn’t help choose a drug. With CellGemma, ParticleGAN and a simple average picked the same four. Two had a favorable trial result, one missed and one was unclear. [See which four](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/LUNG.md)
 
@@ -24,6 +24,8 @@
 
 <details>
 <summary>Lab results, clinical studies and earlier model comparisons</summary>
+
+**Earlier comparison in airway cells.** In a separate trial, our revised gene score picked up a change after adding budesonide. The original score pointed the other way. [What changed in 36 people](tissue_check/README.md)
 
 **We checked 250 more compounds. None repeated the gene change at both amounts.** On the original 2,503 medicine pairs, ParticleGAN picked the stronger response about 55% of the time. Keeping lab batches separate cut that to 50%. We lost most of the useful training examples for many pairs in the process. [Compare the tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#batches) · [Which compounds counted?](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/OUTSIDE.md)
 
