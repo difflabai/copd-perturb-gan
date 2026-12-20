@@ -1,0 +1,122 @@
+{
+  "arms": [
+    "v21-mixed",
+    "v17-mixed"
+  ],
+  "folds": [
+    {
+      "fold": 0,
+      "limit": 6,
+      "n": 6,
+      "name": "pair0-n6",
+      "test": 3,
+      "training": "415785f606ad440ce02b24be4612f02a02d86aba60b2e35feb3d8b807843de3d"
+    },
+    {
+      "fold": 0,
+      "limit": 8,
+      "n": 8,
+      "name": "pair0-n8",
+      "test": 3,
+      "training": "180467abb896f6c20307fad04469b2196f079b7e0a551e1a135c66758e06db60"
+    },
+    {
+      "fold": 0,
+      "limit": 12,
+      "n": 9,
+      "name": "pair0-n9",
+      "test": 3,
+      "training": "25fe3616ffaeaf0251ce73550077fc80f9716e9e70a0f7c1e8fb0ca369f7254f"
+    },
+    {
+      "fold": 1,
+      "limit": 6,
+      "n": 6,
+      "name": "pair1-n6",
+      "test": 1,
+      "training": "17ad312edd5682489bb834f71a57bdb6701765c726f9de5eb7e067bd1e2001e6"
+    },
+    {
+      "fold": 1,
+      "limit": 8,
+      "n": 8,
+      "name": "pair1-n8",
+      "test": 1,
+      "training": "f13ba1d9df7555b6e34c0cd9158af57196e96f21b1b4d2d3ae6f91f170364e90"
+    },
+    {
+      "fold": 1,
+      "limit": 12,
+      "n": 11,
+      "name": "pair1-n11",
+      "test": 1,
+      "training": "0b9a0bf1eab6933a25899c9730f1caff0b23b8395ce73d8cf9994cacf45d0c4f"
+    },
+    {
+      "fold": 2,
+      "limit": 6,
+      "n": 6,
+      "name": "pair2-n6",
+      "test": 4,
+      "training": "62aca8b11b8b48aefdf68156355411d68c02a2d2896dce95d73a301fcd2a6eea"
+    },
+    {
+      "fold": 2,
+      "limit": 8,
+      "n": 8,
+      "name": "pair2-n8",
+      "test": 4,
+      "training": "1e695b24694e83f830ced8500272d335b9d8fc28b8abe17f753970aea07f5a87"
+    },
+    {
+      "fold": 2,
+      "limit": 12,
+      "n": 8,
+      "name": "pair2-n8",
+      "test": 4,
+      "training": "1e695b24694e83f830ced8500272d335b9d8fc28b8abe17f753970aea07f5a87"
+    },
+    {
+      "fold": 3,
+      "limit": 6,
+      "n": 6,
+      "name": "pair3-n6",
+      "test": 4,
+      "training": "6b0b2422f2cdc569f9295c439fef812378c648d442196d53e8d4bd072d274153"
+    },
+    {
+      "fold": 3,
+      "limit": 8,
+      "n": 8,
+      "name": "pair3-n8",
+      "test": 4,
+      "training": "ff57d55acecc8d74be7d7e7e6e41747561085c7c1e7f3b666f2fe7c7ae21296c"
+    },
+    {
+      "fold": 3,
+      "limit": 12,
+      "n": 8,
+      "name": "pair3-n8",
+      "test": 4,
+      "training": "ff57d55acecc8d74be7d7e7e6e41747561085c7c1e7f3b666f2fe7c7ae21296c"
+    }
+  ],
+  "inputs": {
+    "basal/cohort.py": "a2b3e3b2d674314422207dc77af9d104cca7f9bb5f3187b2371633ff92047334",
+    "cilia/axes.csv.gz": "5a21169cbd7c11a2751092b528bc747f598586ce3ded24a31aca007888208fff",
+    "cilia/folds.csv": "fadcaf1c0349e2a01a50b3555f2da8332e5a933f05fb484ebb44e743661c604d",
+    "cilia/paired_model.py": "c17ff2878e0e39d9f4112ab2cf0f7905b37ce17a02e84b1adac477f8c4f08fba",
+    "cilia/separate_axes.csv.gz": "f0b6278007202b4c3e3d90bf0cdc8e5cb575ecbdab411f1e40fde634b832b336",
+    "cilia/validate.py": "b09088db5d24679408b25e3a074b64c2c7142d6b3c2ae110fcec09be5c537b6d",
+    "current_v17/CILIA_PLAN.md": "8e8242f75a36bb03139c3647f4b6ea7cf1b1204fff60a5ba260792169ea368bc",
+    "current_v17/airway_data.py": "b061969b7504da08edc83484d134f73d48d1a1bd35331d592853299dbaa0aa43",
+    "current_v17/cilia_fit.py": "7c65b4f6ff7247f625ad62e5e79b0b435cf3b2165d1ab7e53aeb4d36b37d8263",
+    "current_v17/label_fit.py": "23c59d7e4bdde7550e47cc3d30edfb8ccdafa31e79af01a57173b67eb7a407e1",
+    "current_v17/label_lock.py": "ef014fe7a15dbc477112c61ebddb67a4210d4d619afe7889405213b4cd620228",
+    "current_v17/lung_fit.py": "928fb0ec514ef34a1b995c527dfbcc8b3733b4b76d57151173af7ce7ddd1406c",
+    "current_v17/v17.py": "c130786641cfc059fc6c84eb9dd3f19ed2bb4c9b18d09320eb1684e91a17194b"
+  },
+  "plan": "56c77e90db293ffbe5f1d4be7b5f9a3c75041154",
+  "release": "0.19.0",
+  "wheel": "c2e5b72b48c23f96ed63e1dff03a1dbc17fe6a707843c09b1b2050c4cb0727a4"
+}
