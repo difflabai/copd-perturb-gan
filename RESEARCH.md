@@ -12,7 +12,7 @@ In the original screen, **170 of 529 medicines** fell short and **359** lacked d
 
 **Losartan is worth studying for serious flare-ups.** Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. [Compare the two trials](#trial-events)
 
-**ParticleGAN picked up a response to two inhalers.** Matching airways and smoking history helped it beat a simple average once. The average did a little better the other time. Neither picked up a clear change in sputum from 24 people in an azithromycin trial. We still can’t use the score to choose a medicine. [Compare the three studies](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/AIRWAY.md)
+**We could tell drugs apart in airway cells.** Using all the genes, we matched the drug to the right reading 85% of the time. Using one ParticleGAN score got 57%. Only belinostat passed our checks at one plausible amount. It lacks a second result and carries serious risks. [See where the signal gets lost](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/BRONCHIAL.md)
 
 **We recognized budesonide in airway samples. Azithromycin still gave an unclear result.** A second lab let us check azithromycin in immune cells. ParticleGAN recognized it for all six donors. A simple average tied it. [See the result in 24 people with COPD](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/IMMUNE.md)
 
@@ -58,6 +58,12 @@ We gave 33 methods the same 428 medicines. For each of their ten picks, we compa
 **How reliable were the earlier rankings?** We put two medicines side by side at the same level and asked which moved gene activity further in the desired direction. The first row shows how often the lab repeated the order. The others show how often each model matched the lab.
 
 ![At the high level the first and later plates agreed 64% of the time. At lower levels they agreed 57%. Both ParticleGAN retries matched 57% of the high-level comparisons.](docs/order.svg)
+
+**Which picks held up in airway cells?** Letting ParticleGAN choose a new rule every time found eight repeated gene responses in ten picks. Keeping the best starting rule found five. Using all the RNA alone also got eight. No medicine passed the stricter check at two plausible amounts. [See the test](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/BRONCHIAL.md)
+
+![Ten picks each. Full RNA found eight repeated responses, chemistry seven, the corrected search four, keeping the best starting rule five, always using a proposal eight.](docs/bronchial.svg)
+
+**ParticleGAN picked up a response to two inhalers.** Matching airways and smoking history helped it beat a simple average once. The average did a little better the other time. Neither picked up a clear change in sputum from 24 people in an azithromycin trial. We still can’t use the score to choose a medicine. [Compare the three studies](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/AIRWAY.md)
 
 **How surprising was four out of four?** Ten of the 17 drugs already had a positive trial result. Restricting the search to seven drugs outside our earlier panel left one confirmed hit in four picks and one unresolved result. [See all tests](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/TRIALS.md)
 
@@ -2703,6 +2709,46 @@ A hit means growth below 80% of control on a second test. It flags an issue for 
 | Separate lab coding · Lowest PRISM median | 4 / 10 | 0 |
 | Separate lab coding · Median | 4 / 10 | 0 |
 
+### COPD · can other cells pick a bronchial response?
+
+Two positive RNA scores in bronchial cells at one amount. No function or safety test. Historical test. Ten of 80 drug, amount and series combinations, each measured twice. [Source](research/treatment/current_v17/BRONCHIAL_PLAN.md) · [Registered lists](research/rounds/2026-12-20-bronchial/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| A549 compressed_half | 8 / 10 | 0 |
+| A549 direct_half | 8 / 10 | 0 |
+| A549 ParticleGAN | 7 / 10 | 0 |
+| A549 ParticleGAN_half | 7 / 10 | 0 |
+| A549 compressed | 7 / 10 | 0 |
+| A549 seed_22 | 7 / 10 | 0 |
+| A549 seed_251 | 7 / 10 | 0 |
+| A549 step_1500 | 7 / 10 | 0 |
+| A549 step_750 | 7 / 10 | 0 |
+| Other ParticleGAN | 7 / 10 | 0 |
+| Other ParticleGAN_half | 7 / 10 | 0 |
+| Other compressed | 7 / 10 | 0 |
+| Other compressed_half | 7 / 10 | 0 |
+| Other direct | 7 / 10 | 0 |
+| Other direct_half | 7 / 10 | 0 |
+| Other seed_22 | 7 / 10 | 0 |
+| Other seed_251 | 7 / 10 | 0 |
+| Other step_1500 | 7 / 10 | 0 |
+| Other step_750 | 7 / 10 | 0 |
+| Panel ParticleGAN | 7 / 10 | 0 |
+| Panel ParticleGAN_half | 7 / 10 | 0 |
+| Panel compressed | 7 / 10 | 0 |
+| Panel direct | 7 / 10 | 0 |
+| Panel direct_half | 7 / 10 | 0 |
+| Panel seed_22 | 7 / 10 | 0 |
+| Panel seed_251 | 7 / 10 | 0 |
+| Panel step_1500 | 7 / 10 | 0 |
+| Panel step_750 | 7 / 10 | 0 |
+| A549 direct | 6 / 10 | 0 |
+| Panel compressed_half | 6 / 10 | 0 |
+| Other Low counts | 4 / 10 | 0 |
+| Panel Low counts | 4 / 10 | 0 |
+| A549 Low counts | 2 / 10 | 0 |
+
 ### COPD · which tests need a closer look?
 
 A pass here means we correctly flagged low airway growth in either donor. It is a laboratory warning. Historical check. Five choices per held group of drug families. Finding a warning does not count as a treatment success. [Source](research/treatment/current_v17/WARNING_PLAN.md) · [Registered lists](research/rounds/2026-12-20-cell-warnings/picks.json)
@@ -2837,6 +2883,160 @@ Favorable estimate on one specified primary measure with a two-sided P below 0.0
 | Joint v17 | 2 / 5 | 0 |
 | Compressed change | 1 / 5 | 2 |
 | ParticleGAN v21 | 1 / 5 | 2 |
+
+### Do fair training comparisons keep useful airway measurements?
+
+Positive direct bronchial RNA direction twice. No measurement of function or health. Repeat on the same 72 conditions. Exclude both training families before comparing their scores. [Source](research/treatment/current_v17/VOTE_PLAN.md) · [Registered lists](research/rounds/2026-12-20-paired-responses/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Equal votes | 8 / 10 | 0 |
+| Paired / Forced ParticleGAN | 8 / 10 | 0 |
+| Panel RNA | 8 / 10 | 0 |
+| Vote Panel RNA | 8 / 10 | 0 |
+| Chemical structure | 7 / 10 | 0 |
+| Other direct | 7 / 10 | 0 |
+| Panel direct | 7 / 10 | 0 |
+| Single / Example mean | 7 / 10 | 0 |
+| Vote Chemical structure | 7 / 10 | 0 |
+| Vote Other direct | 7 / 10 | 0 |
+| Vote Panel direct | 7 / 10 | 0 |
+| Without CellGemma / Forced ParticleGAN | 7 / 10 | 0 |
+| Without generated / Forced ParticleGAN | 7 / 10 | 0 |
+| A549 direct | 6 / 10 | 0 |
+| Other RNA | 6 / 10 | 0 |
+| Paired / Example mean | 6 / 10 | 0 |
+| Paired signed / Original best | 6 / 10 | 0 |
+| Paired signed / ParticleGAN 251 | 6 / 10 | 0 |
+| Panel ParticleGAN | 6 / 10 | 0 |
+| Panel compressed | 6 / 10 | 0 |
+| Single signed / Original best | 6 / 10 | 0 |
+| Single signed / ParticleGAN 22 | 6 / 10 | 0 |
+| Single signed / ParticleGAN 251 | 6 / 10 | 0 |
+| Vote A549 direct | 6 / 10 | 0 |
+| Vote CellGemma projected | 6 / 10 | 0 |
+| Vote Panel ParticleGAN | 6 / 10 | 0 |
+| Vote Panel compressed | 6 / 10 | 0 |
+| Vote Six direct | 6 / 10 | 0 |
+| Without CellGemma / Example mean | 6 / 10 | 0 |
+| Without generated / Example mean | 6 / 10 | 0 |
+| Eight kernels | 5 / 10 | 0 |
+| Paired / Fresh | 5 / 10 | 0 |
+| Paired / Local | 5 / 10 | 0 |
+| Paired / ParticleGAN | 5 / 10 | 0 |
+| Paired / ParticleGAN 22 | 5 / 10 | 0 |
+| Paired / ParticleGAN 251 | 5 / 10 | 0 |
+| Paired / Starting winner | 5 / 10 | 0 |
+| Paired signed / ParticleGAN | 5 / 10 | 0 |
+| Single / Forced ParticleGAN | 5 / 10 | 0 |
+| Single / Fresh | 5 / 10 | 0 |
+| Single / Local | 5 / 10 | 0 |
+| Single / ParticleGAN | 5 / 10 | 0 |
+| Single / ParticleGAN 22 | 5 / 10 | 0 |
+| Single / ParticleGAN 251 | 5 / 10 | 0 |
+| Single / Starting winner | 5 / 10 | 0 |
+| Single signed / Example mean | 5 / 10 | 0 |
+| Single signed / Local search | 5 / 10 | 0 |
+| Single signed / ParticleGAN | 5 / 10 | 0 |
+| Three RNA panels | 5 / 10 | 0 |
+| Vote CellGemma direct | 5 / 10 | 0 |
+| Vote CellGemma generated | 5 / 10 | 0 |
+| Vote CellGemma reference | 5 / 10 | 0 |
+| Vote Other RNA | 5 / 10 | 0 |
+| Without CellGemma / Fresh | 5 / 10 | 0 |
+| Without CellGemma / Local | 5 / 10 | 0 |
+| Without CellGemma / ParticleGAN | 5 / 10 | 0 |
+| Without CellGemma / ParticleGAN 22 | 5 / 10 | 0 |
+| Without CellGemma / ParticleGAN 251 | 5 / 10 | 0 |
+| Without CellGemma / Starting winner | 5 / 10 | 0 |
+| Without generated / Fresh | 5 / 10 | 0 |
+| Without generated / Local | 5 / 10 | 0 |
+| Without generated / ParticleGAN | 5 / 10 | 0 |
+| Without generated / ParticleGAN 22 | 5 / 10 | 0 |
+| Without generated / ParticleGAN 251 | 5 / 10 | 0 |
+| Without generated / Starting winner | 5 / 10 | 0 |
+| All / ParticleGAN | 4 / 10 | 0 |
+| Paired signed / Example mean | 4 / 10 | 0 |
+| Paired signed / Local search | 4 / 10 | 0 |
+| Paired signed / ParticleGAN 22 | 4 / 10 | 0 |
+| Vote Six ParticleGAN | 4 / 10 | 0 |
+| Vote Six compressed | 4 / 10 | 0 |
+| A549 RNA | 3 / 10 | 0 |
+| Paired signed / Random search | 3 / 10 | 0 |
+| Vote A549 RNA | 3 / 10 | 0 |
+| Single signed / Random search | 2 / 10 | 0 |
+
+### COPD · does the full response help us choose?
+
+Positive measured RNA direction in two bronchial readings at one amount. No function or safety test. Historical transfer of rankings between two screening series with all shared families excluded from training. [Source](research/treatment/current_v17/BRONCHIAL_LEARNING.md) · [Registered lists](research/rounds/2026-12-20-responses/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| No CellGemma / Replace starter | 9 / 10 | 0 |
+| Panel RNA | 8 / 10 | 0 |
+| A549 ParticleGAN | 7 / 10 | 0 |
+| A549 compressed | 7 / 10 | 0 |
+| All / Average | 7 / 10 | 0 |
+| Chemical structure | 7 / 10 | 0 |
+| No CellGemma / Average | 7 / 10 | 0 |
+| No CellGemma / ParticleGAN | 7 / 10 | 0 |
+| No CellGemma / ParticleGAN 22 | 7 / 10 | 0 |
+| No generator contexts / Average | 7 / 10 | 0 |
+| Other direct | 7 / 10 | 0 |
+| Panel direct | 7 / 10 | 0 |
+| A549 direct | 6 / 10 | 0 |
+| All / Local search 22 | 6 / 10 | 0 |
+| CellGemma projected | 6 / 10 | 0 |
+| No CellGemma / Linear regression | 6 / 10 | 0 |
+| No CellGemma / Local search 251 | 6 / 10 | 0 |
+| No CellGemma / Original best | 6 / 10 | 0 |
+| No CellGemma / Random search | 6 / 10 | 0 |
+| No CellGemma / Random search 22 | 6 / 10 | 0 |
+| No CellGemma / Random search 251 | 6 / 10 | 0 |
+| No generator contexts / Replace starter | 6 / 10 | 0 |
+| Other ParticleGAN | 6 / 10 | 0 |
+| Other RNA | 6 / 10 | 0 |
+| Other compressed | 6 / 10 | 0 |
+| Panel ParticleGAN | 6 / 10 | 0 |
+| Panel compressed | 6 / 10 | 0 |
+| Six direct | 6 / 10 | 0 |
+| All / Example mean | 5 / 10 | 0 |
+| All / ParticleGAN 22 | 5 / 10 | 0 |
+| All / Random search | 5 / 10 | 0 |
+| CellGemma direct | 5 / 10 | 0 |
+| CellGemma generated | 5 / 10 | 0 |
+| CellGemma reference | 5 / 10 | 0 |
+| Eight kernels | 5 / 10 | 0 |
+| No CellGemma / Example mean | 5 / 10 | 0 |
+| No CellGemma / Local search | 5 / 10 | 0 |
+| No CellGemma / Local search 22 | 5 / 10 | 0 |
+| Three RNA panels | 5 / 10 | 0 |
+| All / Linear regression | 4 / 10 | 0 |
+| All / Local search | 4 / 10 | 0 |
+| All / Local search 251 | 4 / 10 | 0 |
+| All / Original best | 4 / 10 | 0 |
+| All / ParticleGAN | 4 / 10 | 0 |
+| All / Random search 22 | 4 / 10 | 0 |
+| All / Random search 251 | 4 / 10 | 0 |
+| Drug text | 4 / 10 | 0 |
+| No CellGemma / ParticleGAN 251 | 4 / 10 | 0 |
+| No generator contexts / Example mean | 4 / 10 | 0 |
+| No generator contexts / Linear regression | 4 / 10 | 0 |
+| Six ParticleGAN | 4 / 10 | 0 |
+| Six compressed | 4 / 10 | 0 |
+| A549 RNA | 3 / 10 | 0 |
+| All / ParticleGAN 251 | 3 / 10 | 0 |
+| No generator contexts / Local search | 3 / 10 | 0 |
+| No generator contexts / Local search 22 | 3 / 10 | 0 |
+| No generator contexts / Local search 251 | 3 / 10 | 0 |
+| No generator contexts / Original best | 3 / 10 | 0 |
+| No generator contexts / ParticleGAN | 3 / 10 | 0 |
+| No generator contexts / ParticleGAN 22 | 3 / 10 | 0 |
+| No generator contexts / ParticleGAN 251 | 3 / 10 | 0 |
+| No generator contexts / Random search | 3 / 10 | 0 |
+| No generator contexts / Random search 22 | 3 / 10 | 0 |
+| No generator contexts / Random search 251 | 3 / 10 | 0 |
+| All / Replace starter | 2 / 10 | 0 |
 
 <!-- end follow-ups -->
 
