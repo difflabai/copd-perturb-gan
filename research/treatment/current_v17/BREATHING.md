@@ -1,5 +1,7 @@
 # Can a lung score help us choose a COPD medicine?
 
+**Update.** [We tested individual people](FORMER.md). The airway score showed promise for later decline in 33 former smokers. It didn’t clear the checks for choosing a drug.
+
 **We found a signal worth checking in other people. We would hold off on choosing a drug from it.** In ten groups of former smokers with COPD, the score from cells lining the air sacs tracked worse breathing. It also picked up a change with fluticasone. The result for added budesonide was unclear.
 
 **What to test next.** Use airway samples from former smokers. When we matched both the tissue and smoking history, the score tracked lung function and picked up both inhalers. This was an extra check. A simple average matched ParticleGAN on breathing. We need to see whether this result holds in individual people and whether it can predict a change in what they can do.

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="464" viewBox="0 0 460 464" role="img" aria-labelledby="t d">
+<title id="t">How far off were our predictions?</title>
+<desc id="d">Mean absolute errors in mL per year. Clinical information 36.7. Plus a simple RNA score 30.2. Plus the ParticleGAN score 29.5. Plus ParticleGAN adjusted for quit history 33.0. Less error is better. All rows use the same 33 people with COPD who had quit smoking.</desc>
+<rect width="460" height="464" rx="14" fill="#f1f7f6"/>
+<text x="20" y="32" font-family="Arial, sans-serif" font-weight="700" fill="#123942" font-size="23" text-anchor="start">How far off were our predictions?</text>
+<text x="20" y="58" font-family="Arial, sans-serif" font-weight="400" fill="#123942" font-size="16" text-anchor="start">Yearly loss of lung function in 33 former smokers</text>
+<text x="20" y="84" font-family="Arial, sans-serif" font-weight="400" fill="#48656e" font-size="16" text-anchor="start">Average error in mL per year  ·  Shorter is better</text>
+<text x="20" y="119" font-family="Arial, sans-serif" font-weight="600" fill="#123942" font-size="16" text-anchor="start">Clinical information</text>
+<rect x="20" y="129" width="360.00" height="16" rx="5" fill="#dfe9e9"/>
+<rect x="20" y="129" width="329.93" height="16" rx="5" fill="#48656e"/>
+<text x="437" y="143" font-family="Arial, sans-serif" font-weight="700" fill="#48656e" font-size="19" text-anchor="end">36.7</text>
+<text x="20" y="180" font-family="Arial, sans-serif" font-weight="600" fill="#123942" font-size="16" text-anchor="start">Plus a simple RNA score</text>
+<rect x="20" y="190" width="360.00" height="16" rx="5" fill="#dfe9e9"/>
+<rect x="20" y="190" width="272.01" height="16" rx="5" fill="#594f93"/>
+<text x="437" y="204" font-family="Arial, sans-serif" font-weight="700" fill="#594f93" font-size="19" text-anchor="end">30.2</text>
+<text x="20" y="241" font-family="Arial, sans-serif" font-weight="600" fill="#123942" font-size="16" text-anchor="start">Plus the ParticleGAN score</text>
+<rect x="20" y="251" width="360.00" height="16" rx="5" fill="#dfe9e9"/>
+<rect x="20" y="251" width="265.35" height="16" rx="5" fill="#087265"/>
+<text x="437" y="265" font-family="Arial, sans-serif" font-weight="700" fill="#087265" font-size="19" text-anchor="end">29.5</text>
+<text x="20" y="302" font-family="Arial, sans-serif" font-weight="600" fill="#123942" font-size="16" text-anchor="start">Plus ParticleGAN adjusted for quit history</text>
+<rect x="20" y="312" width="360.00" height="16" rx="5" fill="#dfe9e9"/>
+<rect x="20" y="312" width="297.20" height="16" rx="5" fill="#984918"/>
+<text x="437" y="326" font-family="Arial, sans-serif" font-weight="700" fill="#984918" font-size="19" text-anchor="end">33.0</text>
+<text x="20" y="361" font-family="Arial, sans-serif" font-weight="400" fill="#48656e" font-size="15" text-anchor="start">Each row starts with the same clinical information.</text>
+<rect x="12" y="376" width="436" height="76" rx="10" fill="#fff"/>
+<text x="20" y="398" font-family="Arial, sans-serif" font-weight="700" fill="#984918" font-size="17" text-anchor="start">We couldn’t separate COPD from quit history.</text>
+<text x="20" y="419" font-family="Arial, sans-serif" font-weight="400" fill="#123942" font-size="16" text-anchor="start">After adjustment, the gain disappeared when</text>
+<text x="20" y="440" font-family="Arial, sans-serif" font-weight="400" fill="#123942" font-size="16" text-anchor="start">we held out whole periods of sample processing.</text>
+</svg>
