@@ -37,16 +37,23 @@ class Registered(unittest.TestCase):
             self.assertTrue(rows[col].between(1, rows.arms).all())
         self.assertFalse((rows.active == rows.control).any())
         self.assertTrue(rows.protocol_sha256.str.fullmatch("[a-f0-9]{64}").all())
+        rows["identity"] = rows.parent.where(
+            rows.parent != "unresolved", "unknown_" + rows.drug
+        )
         winners = rows.sort_values(
             ["enrolled", "trial"], ascending=[False, True]
-        ).drop_duplicates("parent")
+        ).drop_duplicates("identity")
         self.assertCountEqual(winners.trial, rows.loc[rows.selected, "trial"])
         eligible = read(OUT / "targets.csv")
         self.assertEqual(
-            dict(zip(eligible.parent, eligible.trial)),
-            dict(zip(winners.parent, winners.trial)),
+            dict(zip(eligible.drug, eligible.trial)),
+            dict(zip(winners.drug, winners.trial)),
         )
-        self.assertTrue(eligible.parent.is_unique)
+        missing = eligible.parent.eq("unresolved")
+        self.assertTrue(eligible.loc[~missing, "parent"].is_unique)
+        self.assertFalse(
+            (eligible.loc[missing, "mapped"] | eligible.loc[missing, "molecule"]).any()
+        )
         self.assertTrue(
             (eligible[~eligible.mapped][["direct", "projected", "generated"]] == 0)
             .all()
