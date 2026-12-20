@@ -16,7 +16,7 @@ In the original screen, **170 of 529 medicines** fell short and **359** lacked d
 
 **Our gene score tracked lung function in a second study.** It didn’t help choose a drug. With CellGemma, ParticleGAN and a simple average picked the same four. Two had a favorable trial result, one missed and one was unclear. [See which four](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/LUNG.md)
 
-**The new model missed all seven growth signals in its first ten choices.** ParticleGAN and a simple average gave CellGemma different inputs. They led to the same first five drugs. The first signal, metolazone, ranked 36th of 588 and failed a fresh test. [See where the signals ranked](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/CONTEXT.md)
+**ParticleGAN missed all 35 warnings for low airway growth.** Its first 20 choices included none. Cell images gave us an extra check on 17 more compounds. We’d keep measuring growth directly. [Compare the 20 checks](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/WARNINGS.md)
 
 1. **Gene activity.** Did the drug move gene activity away from the pattern we saw in damaged airways? We required a clear change at two drug levels within the estimated range in blood.
 2. **Cell growth.** At similar levels, did cells grow at least 80% as much as cells without the drug?
@@ -58,6 +58,8 @@ We gave 33 methods the same 428 medicines. For each of their ten picks, we compa
 **How reliable were the earlier rankings?** We put two medicines side by side at the same level and asked which moved gene activity further in the desired direction. The first row shows how often the lab repeated the order. The others show how often each model matched the lab.
 
 ![At the high level the first and later plates agreed 64% of the time. At lower levels they agreed 57%. Both ParticleGAN retries matched 57% of the high-level comparisons.](docs/order.svg)
+
+**The new model missed all seven growth signals in its first ten choices.** ParticleGAN and a simple average gave CellGemma different inputs. They led to the same first five drugs. The first signal, metolazone, ranked 36th of 588 and failed a fresh test. [See where the signals ranked](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/CONTEXT.md)
 
 **We checked 250 more compounds. None repeated the gene change at both amounts.** On the original 2,503 medicine pairs, ParticleGAN picked the stronger response about 55% of the time. Keeping lab batches separate cut that to 50%. We lost most of the useful training examples for many pairs in the process. [Compare the tests](https://difflabai.github.io/copd-perturb-gan/comparisons/#batches) · [Which compounds counted?](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/measurement_plan/OUTSIDE.md)
 
@@ -2666,6 +2668,46 @@ A hit means growth below 80% of control on a second test. It flags an issue for 
 | Separate lab coding · Highest level | 4 / 10 | 0 |
 | Separate lab coding · Lowest PRISM median | 4 / 10 | 0 |
 | Separate lab coding · Median | 4 / 10 | 0 |
+
+### COPD · which tests need a closer look?
+
+A pass here means we correctly flagged low airway growth in either donor. It is a laboratory warning. Historical check. Five choices per held group of drug families. Finding a warning does not count as a treatment success. [Source](research/treatment/current_v17/WARNING_PLAN.md) · [Registered lists](research/rounds/2026-12-20-cell-warnings/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Average of 6 lab scores | 2 / 20 | 0 |
+| Chemistry neighbors | 2 / 20 | 0 |
+| Chemistry ridge | 2 / 20 | 0 |
+| Example mean | 2 / 20 | 0 |
+| Image change | 2 / 20 | 0 |
+| All inputs ridge | 1 / 20 | 0 |
+| Availability only | 1 / 20 | 0 |
+| Average of 16 | 1 / 20 | 0 |
+| CellGemma generated ridge | 1 / 20 | 0 |
+| CellGemma reference length | 1 / 20 | 0 |
+| CellGemma reference ridge | 1 / 20 | 0 |
+| Chemistry only | 1 / 20 | 0 |
+| Count at 10 | 1 / 20 | 0 |
+| Count at 3.33 | 1 / 20 | 0 |
+| Image agreement | 1 / 20 | 0 |
+| Image ridge | 1 / 20 | 0 |
+| Lab and chemistry | 1 / 20 | 0 |
+| No generated profile | 1 / 20 | 0 |
+| Original best | 1 / 20 | 0 |
+| RNA ridge | 1 / 20 | 0 |
+| Shuffled training | 1 / 20 | 0 |
+| CellGemma generated length | 0 / 20 | 0 |
+| CellGemma measured length | 0 / 20 | 0 |
+| CellGemma measured ridge | 0 / 20 | 0 |
+| CellGemma projected length | 0 / 20 | 0 |
+| CellGemma projected ridge | 0 / 20 | 0 |
+| Local search | 0 / 20 | 0 |
+| ParticleGAN | 0 / 20 | 0 |
+| ParticleGAN 22 | 0 / 20 | 0 |
+| ParticleGAN 251 | 0 / 20 | 0 |
+| Random order | 0 / 20 | 0 |
+| Random search | 0 / 20 | 0 |
+| Simulated and chemistry | 0 / 20 | 0 |
 
 <!-- end follow-ups -->
 
