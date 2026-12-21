@@ -1,0 +1,23 @@
+{
+  "files": {
+    "RESPONDERS_PLAN.md": "92d7ca666218abb1a2080a68e5476e80cb4183e37cb1947dd87d8da7d3c11fba",
+    "outside/search.json": "f1ba90b6aaef444dcbd0cbac7769e8543db5d8d7c2d2b8d5db1b77b1ef1eccfe",
+    "outside_search.py": "af384b7e7e0eb02fbbd5183b714bfcc7a6f4c5970e6386628138efc5c0f2b834",
+    "responder_screen.py": "1c242340632101d66699f6b41ebb61dedf5d9734596de16ec81bc5a5fd7ac009",
+    "responders/screen.csv": "52b07b15696ee68f6958bc24105a7faa72e94850701803f8ddd50dd9f21a83b0"
+  },
+  "headings_sha256": "def4f27400c1c0056a8c94bea19fc0ac0beaaf48c7bcd9664420914ab85ecbb2",
+  "params": {
+    "countTotal": "true",
+    "fields": "NCTId,BriefTitle,HasResults,OutcomeMeasureTitle,OutcomeMeasureTimeFrame,OutcomeMeasureType,OutcomeGroupTitle,OutcomeClassTitle,StudyType,DesignAllocation,InterventionType,InterventionName,Condition",
+    "filter.advanced": "AREA[HasResults]true AND AREA[StudyType]INTERVENTIONAL",
+    "pageSize": 250,
+    "query.cond": "COPD OR Chronic Obstructive Pulmonary Disease OR Emphysema"
+  },
+  "selected": 43,
+  "total": 1022,
+  "version": {
+    "apiVersion": "2.0.5",
+    "dataTimestamp": "2026-12-21T10:00:04"
+  }
+}
