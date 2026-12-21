@@ -13,7 +13,7 @@ import decision
 from treatment.acetylcysteine import conditional_display
 import explorer
 import figures
-from treatment.current_v17 import calibration_chart, inverse_chart, expanded_chart
+from treatment.current_v17 import calibration_chart, inverse_chart, attainable_chart, expanded_chart
 from treatment.plate_order import rank_figure
 from build import Anchors, clinical_chart, comparators_chart, everyday_chart, full_chart, inhaler_chart, second_gene_chart, study
 from charts import bars, read
@@ -22,6 +22,15 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class ReportTests(unittest.TestCase):
+    def test_attainable_chart(self):
+        self.assertIn("current_v17/ATTAINABLE.md", (ROOT / "docs/index.html").read_text())
+        image = attainable_chart.render()
+        self.assertEqual((ROOT / "docs/attainable.svg").read_text(), image)
+        self.assertEqual(ET.fromstring(image).get("role"), "img")
+        self.assertIn("COPD", image)
+        self.assertIn("40 could reach", image)
+        self.assertIn("ParticleGAN added none", image)
+
     def test_first_attack_error_bound(self):
         site = (ROOT / "docs/index.html").read_text()
         chart = (ROOT / "docs/first-attack-limit.svg").read_text()

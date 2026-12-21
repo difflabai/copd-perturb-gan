@@ -183,6 +183,8 @@
 <p><img src="first-attack-limit.svg" alt="Our model improved 0.09% over a single curve. Even with the answers, treatment group alone could only improve 0.46% on this test." /></p>
 <p><strong>Thirteen of 20 still passed both airway tests.</strong> ParticleGAN proposed 17 extra compounds. Five passed. None survived selection. Letting the proposals vote on one pick per group kept one of those five and cost another pass. A random forest found 16. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/SIGNED.md">See the new choices</a></p>
 <p><img src="signed.svg" alt="The earlier rule, the wider search and a vote all found 13 airway passes in 20. The random forest got 16." /></p>
+<p><strong>Only one of three familiar hits could reach our top five.</strong> We missed vorinostat even though it could reach fourth. No mix of the 16 scores could get quinestrol or semaxanib in. These tests don’t establish a benefit for breathing. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/ATTAINABLE.md">What our search could reach</a></p>
+<p><img src="attainable.svg" alt="Of 96 lab passes, 40 could reach the top five in their group. The starting rules reached 31. The extra ParticleGAN proposals added none." /></p>
 <p><strong>We recovered 37 more drug comparisons. None passed both checks.</strong> Across 161 drugs, only gemcitabine repeated the gene change at two levels. Other tests showed much less cell growth. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md">See which drugs came close</a></p>
 <p><strong>Losartan is worth studying for serious flare-ups.</strong> Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. <a href="#trial-events">Compare the two trials</a></p>
 <p><strong>We could compare 161 drugs at two amounts.</strong> Checking every possible pair, 14 passed on average. Only gemcitabine held up on every plate. In two other screens, cells at a similar low concentration had about two thirds of the usual growth or activity. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md">Check each drug</a></p>
@@ -21162,6 +21164,136 @@
 <td>ParticleGAN v21</td>
 <td style="text-align: right;">1 / 4</td>
 <td style="text-align: right;">2</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="can-four-inputs-help-particlegan-choose-what-to-measure" class="level3">
+<h3>Can four inputs help ParticleGAN choose what to measure?</h3>
+<p>Active in both CFTR variant follow-ups. We proposed combinations in four directions learned inside the training set. Each control had the same budget. Each method chose five compounds in each group of held-out families. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/DIRECTIONS_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-21-directions/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Forest</td>
+<td style="text-align: right;">16 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Joint Full forest</td>
+<td style="text-align: right;">16 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Minimum Full forest</td>
+<td style="text-align: right;">15 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Product Full forest</td>
+<td style="text-align: right;">15 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Earlier ParticleGAN</td>
+<td style="text-align: right;">14 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Fixed examples</td>
+<td style="text-align: right;">14 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Gaussian directions</td>
+<td style="text-align: right;">14 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Covariance</td>
+<td style="text-align: right;">13 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>First logistic</td>
+<td style="text-align: right;">13 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Fresh</td>
+<td style="text-align: right;">13 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Local</td>
+<td style="text-align: right;">13 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Local directions</td>
+<td style="text-align: right;">13 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN</td>
+<td style="text-align: right;">13 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN 0.19.1</td>
+<td style="text-align: right;">13 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Round 1</td>
+<td style="text-align: right;">13 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Starting winner</td>
+<td style="text-align: right;">13 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Untrained directions</td>
+<td style="text-align: right;">13 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>First four-direction round</td>
+<td style="text-align: right;">12 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Four directions</td>
+<td style="text-align: right;">12 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Previous component search</td>
+<td style="text-align: right;">12 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Stack logistic</td>
+<td style="text-align: right;">12 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Shuffled</td>
+<td style="text-align: right;">5 / 20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Shuffled directions</td>
+<td style="text-align: right;">5 / 20</td>
+<td style="text-align: right;">0</td>
 </tr>
 </tbody>
 </table>
