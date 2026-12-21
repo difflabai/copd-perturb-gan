@@ -79,6 +79,8 @@ We checked medicines listed in the US or Canada. We needed two reliable lab read
 
 **A better breathing test didn’t always mean better daily life.** We matched both results in 47 COPD trials. Aclidinium improved airflow in three studies, but in one, the placebo group reported just as much relief. We got ParticleGAN working better on repeated data. A simple comparison still predicted daily life more accurately. [See the three trials](current_v17/LINKED.md)
 
+**In ten more trials, we underestimated the relief from umeclidinium.** When it was added to two inhaled medicines, we predicted a 0.71-point gain in breathing-related health. People reported a 1.80-point gain on average. Removing one unreliable study from training made more difference than switching models. [See how we checked](current_v17/OTHER_TRIALS.md)
+
 [Did feedback help?](current_v17/ITERATION.md) · [What happened in a second lab?](current_v17/SPIN.md) · [More model tests](current_v17/README.md) · [Earlier results](../../HISTORY.md)
 
 <details>
