@@ -53,6 +53,8 @@ The [investigators](https://pmc-oa-opendata.s3.amazonaws.com/PMC11442465.1/PMC11
 
 There were 524 current, 244 former and 156 never smokers. Only 137 reported COPD medication at baseline. We would test the number of repeat treated attacks over a common observation period among people with a previous flare-up receiving maintenance inhalers. We would track smoking and cessation, adherence, deaths, missing follow-up, admissions, breathing and everyday activity. The [history analysis](README.md#which-population-deserves-a-closer-look) and [PANTHEON trial analysis](pantheon/README.md) support asking the question. Neither identifies who benefits. No model supplied missing outcomes.
 
+A [new model comparison](CONDITIONAL.md) found a limit on predicting the first treated attack from treatment assignment alone. It cannot fill in the missing repeat events.
+
 ## Reproduce the bounds
 
 The [plan](https://github.com/difflabai/copd-perturb-gan/commit/b10b26f069b25b616c09bc63a786e51fe318a6e8) documents what we had already seen. The [code](timing.py) uses two independent calculations, cumulative counts and an integer allocation across days. The [tests](test_timing.py) include exhaustive small cases. [Daily overlap limits](timing.csv) · [All ranges](episode_ranges.csv) · [Tipping points](tipping.csv) · [Questions for the investigators](CLARIFICATION.md).

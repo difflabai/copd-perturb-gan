@@ -10,6 +10,7 @@ from pathlib import Path
 from xml.etree import ElementTree as ET
 
 import decision
+from treatment.acetylcysteine import conditional_display
 import explorer
 import figures
 from treatment.current_v17 import calibration_chart, inverse_chart, expanded_chart
@@ -21,6 +22,16 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class ReportTests(unittest.TestCase):
+    def test_first_attack_error_bound(self):
+        site = (ROOT / "docs/index.html").read_text()
+        chart = (ROOT / "docs/first-attack-limit.svg").read_text()
+        self.assertIn("acetylcysteine/CONDITIONAL.md", site)
+        self.assertEqual(site.count('src="first-attack-limit.svg"'), 1)
+        self.assertEqual(chart, conditional_display.render())
+        self.assertEqual(ET.fromstring(chart).get("role"), "img")
+        self.assertIn("0.46%", chart)
+        self.assertIn("0.09%", chart)
+
     def test_expanded_chart(self):
         self.assertIn("current_v17/EXPANDED.md", (ROOT / "docs/index.html").read_text())
         image = expanded_chart.render()

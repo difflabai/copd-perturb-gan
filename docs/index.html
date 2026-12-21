@@ -71,6 +71,7 @@
     <h2>Could acetylcysteine prevent repeat flare-ups?</h2>
     <p><strong>Worth checking in another trial.</strong> We counted moderate attacks after a first treated flare-up. The acetylcysteine group had fewer of these in a two-year study. The trial found no clear benefit for total attacks or lung function.</p>
     <p>We’d focus on people with a previous attack who use daily inhalers. We still need direct evidence in that group. There was no clear drop in hospital admissions.</p>
+    <p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/acetylcysteine/CONDITIONAL.md">Our first-attack forecast</a> could use only the assigned treatment.</p>
     <p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/acetylcysteine/TIMING.md">Check our calculation</a> · <a href="episode-ranges.csv">All ranges (CSV)</a> · <a href="https://www.nature.com/articles/s41467-024-51079-1">Trial report</a></p>
   </div>
   <figure>
@@ -178,6 +179,8 @@
 <p><img src="decoder.svg" alt="None of the four long-answer choices showed a clear daily benefit. Revefenacin ranked 13th." /></p>
 <p><strong>Our only hit failed when the lab tried a fresh supply.</strong> We can now rank all 691 drugs, up from 438. Matching RNA through a third model moved metolazone from 54th to fourth. All five picks already had measurements. Filling gaps found no new lead. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/EXPANDED.md">Which comparisons did we recover?</a></p>
 <p><img src="expanded.svg" alt="Metolazone was fourth of 691 and the sole growth signal in five. It failed with fresh material." /></p>
+<p><strong>We cut the error in our first flare-up forecast by 17%.</strong> That fixed a problem in how we trained ParticleGAN. We were still within 0.1% of using one curve for everyone. Treatment group alone could never give the 5% gain we were looking for in these records. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/acetylcysteine/CONDITIONAL.md">See the limit</a></p>
+<p><img src="first-attack-limit.svg" alt="Our model improved 0.09% over a single curve. Even with the answers, treatment group alone could only improve 0.46% on this test." /></p>
 <p><strong>Thirteen of 20 still passed both airway tests.</strong> ParticleGAN proposed 17 extra compounds. Five passed. None survived selection. Letting the proposals vote on one pick per group kept one of those five and cost another pass. A random forest found 16. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/SIGNED.md">See the new choices</a></p>
 <p><img src="signed.svg" alt="The earlier rule, the wider search and a vote all found 13 airway passes in 20. The random forest got 16." /></p>
 <p><strong>We recovered 37 more drug comparisons. None passed both checks.</strong> Across 161 drugs, only gemcitabine repeated the gene change at two levels. Other tests showed much less cell growth. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md">See which drugs came close</a></p>
