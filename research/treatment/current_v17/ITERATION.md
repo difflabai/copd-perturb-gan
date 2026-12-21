@@ -8,6 +8,8 @@
 
 **Why did so little change?** With only positive weights, 46 of the 96 passes could never enter a top five. Other compounds beat them on every input. [What limited the search?](CHOICE.md)
 
+**The latest release fixed the crash and kept all 20 picks.** With every training family available, 13 passed the two airway lab tests. A simpler rule found 16. [Check the ParticleGAN 0.19.1 replay](RIDGE.md)
+
 ## What passed?
 
 **Sixteen of the 20** changed the [human bronchial cell signal](https://pubchem.ncbi.nlm.nih.gov/bioassay/743267). Thirteen of those also passed the [second test in rat thyroid cells](https://pubchem.ncbi.nlm.nih.gov/bioassay/743402). Eleven passed the first screen as well. These tests track a CFTR variant. They cannot show that someone with damage from smoking breathes or functions better.
