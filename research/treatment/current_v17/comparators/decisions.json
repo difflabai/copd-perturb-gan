@@ -1,0 +1,111 @@
+{
+  "choices": {
+    "added-molecule": {
+      "best": 2,
+      "higher_credit": false,
+      "higher_precision": false,
+      "hits": 2,
+      "k": 2,
+      "methods": 28,
+      "n": 5,
+      "negative": 1,
+      "positive": 4,
+      "proceed": false,
+      "smallest_boot": -3.0,
+      "smallest_gain": 0.0
+    },
+    "added-target": {
+      "best": 2,
+      "higher_credit": false,
+      "higher_precision": false,
+      "hits": 2,
+      "k": 2,
+      "methods": 7,
+      "n": 5,
+      "negative": 1,
+      "positive": 4,
+      "proceed": false,
+      "smallest_boot": -3.0,
+      "smallest_gain": 0.0
+    },
+    "both-molecule": {
+      "best": 3,
+      "higher_credit": false,
+      "higher_precision": false,
+      "hits": 3,
+      "k": 3,
+      "methods": 28,
+      "n": 6,
+      "negative": 1,
+      "positive": 4,
+      "proceed": false,
+      "smallest_boot": -3.0,
+      "smallest_gain": 0.0
+    },
+    "both-target": {
+      "best": 3,
+      "higher_credit": false,
+      "higher_precision": false,
+      "hits": 2,
+      "k": 4,
+      "methods": 7,
+      "n": 10,
+      "negative": 3,
+      "positive": 4,
+      "proceed": false,
+      "smallest_boot": -4.0,
+      "smallest_gain": -1.0
+    },
+    "new-molecule": {
+      "k": 0,
+      "n": 1,
+      "proceed": false,
+      "reason": "Fewer than two drugs"
+    },
+    "new-target": {
+      "best": 1,
+      "higher_credit": false,
+      "higher_precision": false,
+      "hits": 0,
+      "k": 1,
+      "methods": 7,
+      "n": 3,
+      "negative": 1,
+      "positive": 1,
+      "proceed": false,
+      "smallest_boot": -3.0,
+      "smallest_gain": -1.0
+    },
+    "placebo-molecule": {
+      "k": 0,
+      "n": 1,
+      "proceed": false,
+      "reason": "Fewer than two drugs"
+    },
+    "placebo-target": {
+      "best": 0,
+      "higher_credit": false,
+      "higher_precision": false,
+      "hits": 0,
+      "k": 2,
+      "methods": 7,
+      "n": 5,
+      "negative": 2,
+      "positive": 0,
+      "proceed": false,
+      "smallest_boot": 0.0,
+      "smallest_gain": -1.0
+    }
+  },
+  "files": {
+    "rounds/2026-12-21-comparators-molecule/outcomes.csv": "88606c0aa869f018f69a39a0b7cdb2c886c66ea65cc4582ba402ee50c2f00b59",
+    "rounds/2026-12-21-comparators-target/outcomes.csv": "f56a36e5ae1789d1086ff46b19fc04ea06d7ddfdeb61f1ae8847b5bfabf64cee",
+    "treatment/current_v17/comparators/direct.csv": "a761289d18a7c0961ee4080fa51c0e19f957f6c7dd8217ef3cec80980aa00350",
+    "treatment/current_v17/comparators/graded.csv.gz": "3c2201f23c08e37f7f1e7f6b878f784997e2416310bd979556901ffc5e535d1a",
+    "treatment/current_v17/comparators/pair_grades.csv": "8f26c649e604ae32611413c9b549a9ba309375a7909e08524bb4e21dd4ecab81",
+    "treatment/current_v17/comparators/paired.csv": "aeb4c2f17f6683adf441c8dd1bda61c896a92d8a0a8391e1f873ccd9383f5290",
+    "treatment/current_v17/comparators/review.json": "540ab37d150964217a7769cbb5e7ebb70801e98362f265516f4d7756b2a2075a",
+    "treatment/current_v17/comparators/summary.csv": "6bedce7c32ba0b6891f2f04b75ba9feeddc5ce1b7ac20199229ce0eb7d81bfa9",
+    "treatment/current_v17/comparators_eval.py": "6787f0bd2c9149e34d97d8de29715c0de39f43117a65bbad9880d2b1160b15de"
+  }
+}
