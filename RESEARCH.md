@@ -14,6 +14,12 @@
 
 ![In ETHOS, 5.8 to 9.2 more people per 100 improved without a pneumonia record if both analyses used the same groups. Allowing different groups widens the range to 0.7 to 15.1. Counting responses after people stopped treatment makes it −0.9 to 13.5.](docs/inhaler-benefit.svg)
 
+### Could we pick the best steroid for COPD flare-ups?
+
+**No.** ParticleGAN and CellGemma picked budesonide. All three options reduced flare-up rates in separate trials, and equivalent descriptions changed our pick. In two trials, people with more eosinophils, a type of white blood cell, saw a larger drop in flare-up rates. [Compare the patient groups, pneumonia and fractures](research/treatment/current_v17/INHALER_BONE.md)
+
+![Budesonide came first 170 times, fluticasone furoate 155 and fluticasone propionate 18. Rewriting the same three molecules changed the choice.](docs/inhaler-bone.svg)
+
 ### Could a diabetes drug prevent COPD flare-ups?
 
 **Worth a direct test.** Serious reports labeled COPD were less common on SGLT drugs in 16 of 24 follow-up trials that recorded any. Chance could explain the difference. We also saw more reports of a dangerous acid buildup in the blood. Our model’s top pick, **empagliflozin**, needs a trial measuring flare-ups. [Compare the evidence](research/treatment/current_v17/METABOLIC.md)
@@ -4904,6 +4910,34 @@ Both airway growth Z scores above 1.96 at 5 µM Retrospective. Hold out whole ch
 | Hidden | 0 / 5 | 0 |
 | Opposite | 0 / 5 | 0 |
 | Three neighbors | 0 / 5 | 0 |
+
+### Which inhaled steroid reduced COPD flare-ups on the same background therapy?
+
+A lower rate of moderate or severe flare-ups with a 95% upper rate ratio below one or two-sided P below .05 in the specified comparison. Retrospective. One choice from three inhaled steroids. Trials used different combinations. This cannot rank clinical efficacy between inhalers. [Source](research/treatment/current_v17/INHALER_BONE_PLAN.md) · [Registered lists](research/rounds/2026-12-21-inhaler-bone/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Compressed · Both signs | 1 / 1 | 0 |
+| Compressed · Even points | 1 / 1 | 0 |
+| Compressed · First gene replay | 1 / 1 | 0 |
+| Compressed · Negative only | 1 / 1 | 0 |
+| Compressed · Odd points | 1 / 1 | 0 |
+| Compressed · Positive only | 1 / 1 | 0 |
+| Compressed · Subtract reference | 1 / 1 | 0 |
+| Measured · Both signs | 1 / 1 | 0 |
+| Measured · Even points | 1 / 1 | 0 |
+| Measured · First gene replay | 1 / 1 | 0 |
+| Measured · Negative only | 1 / 1 | 0 |
+| Measured · Odd points | 1 / 1 | 0 |
+| Measured · Positive only | 1 / 1 | 0 |
+| Measured · Subtract reference | 1 / 1 | 0 |
+| ParticleGAN · Both signs | 1 / 1 | 0 |
+| ParticleGAN · Even points | 1 / 1 | 0 |
+| ParticleGAN · First gene replay | 1 / 1 | 0 |
+| ParticleGAN · Negative only | 1 / 1 | 0 |
+| ParticleGAN · Odd points | 1 / 1 | 0 |
+| ParticleGAN · Positive only | 1 / 1 | 0 |
+| ParticleGAN · Subtract reference | 1 / 1 | 0 |
 
 ### COPD · reverse drug search · daily
 

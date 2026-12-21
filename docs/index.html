@@ -65,6 +65,24 @@
     </a>
   </figure>
 </section>
+<section class="wrap priority" id="inhaler-bone">
+  <div>
+    <p class="eyebrow">Choosing an inhaler</p>
+    <h2>Could we pick the best steroid for COPD flare-ups?</h2>
+    <p><strong>No.</strong> ParticleGAN and CellGemma picked budesonide. All three options reduced flare-up rates in separate trials, and equivalent descriptions changed our pick. In two trials, people with more eosinophils, a type of white blood cell, saw a larger drop in flare-up rates. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/INHALER_BONE.md">Compare the patient groups, pneumonia and fractures</a></p>
+
+  </div>
+
+    <figure>
+      <a class="enlarge" href="inhaler-bone.svg" aria-label="Open full-size chart. Budesonide came first 170 times, fluticasone furoate 155 and fluticasone propionate 18. Rewriting the same three molecules changed the choice.">
+        <img src="inhaler-bone.svg" width="540" height="498" alt="Budesonide came first 170 times, fluticasone furoate 155 and fluticasone propionate 18. Rewriting the same three molecules changed the choice.">
+      </a>
+      <figcaption>
+        <details><summary>View as a table</summary><table><caption>Did the same inhaled steroid always come first?</caption><thead><tr><th scope="col">Steroid</th><th scope="col">Times picked</th><th scope="col">Share</th></tr></thead><tbody><tr><th scope="row">Budesonide</th><td data-label="Times picked">170 of 343</td><td data-label="Share">49.6%</td></tr><tr><th scope="row">Fluticasone furoate</th><td data-label="Times picked">155 of 343</td><td data-label="Share">45.2%</td></tr><tr><th scope="row">Fluticasone propionate</th><td data-label="Times picked">18 of 343</td><td data-label="Share">5.2%</td></tr></tbody></table></details>
+        <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/inhaler_text/frequency.csv">Source data</a>
+      </figcaption>
+    </figure>
+</section>
 <section class="wrap priority" id="diabetes-medicines">
   <div>
     <p class="eyebrow">Looking for a new use</p>
@@ -21715,6 +21733,126 @@
 <tr>
 <td>Three neighbors</td>
 <td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="which-inhaled-steroid-reduced-copd-flare-ups-on-the-same-background-therapy" class="level3">
+<h3>Which inhaled steroid reduced COPD flare-ups on the same background therapy?</h3>
+<p>A lower rate of moderate or severe flare-ups with a 95% upper rate ratio below one or two-sided P below .05 in the specified comparison. Retrospective. One choice from three inhaled steroids. Trials used different combinations. This cannot rank clinical efficacy between inhalers. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/INHALER_BONE_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-21-inhaler-bone/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Compressed · Both signs</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Even points</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · First gene replay</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Negative only</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Odd points</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Positive only</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Subtract reference</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured · Both signs</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured · Even points</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured · First gene replay</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured · Negative only</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured · Odd points</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured · Positive only</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured · Subtract reference</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN · Both signs</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN · Even points</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN · First gene replay</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN · Negative only</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN · Odd points</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN · Positive only</td>
+<td style="text-align: right;">1 / 1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN · Subtract reference</td>
+<td style="text-align: right;">1 / 1</td>
 <td style="text-align: right;">0</td>
 </tr>
 </tbody>
