@@ -8,6 +8,8 @@
 
 **We can’t predict who benefits from budesonide.** With ParticleGAN, Google’s CellGemma matched its own earlier answers for seven of seven repeated drugs. It missed the inhaler people took in all four 29-drug comparisons. In airway samples from 36 people with COPD, budesonide ranked 25th. [See the four comparisons](INHALER_DECODER.md) [Original nine-drug test](INHALER.md)
 
+**Worth a direct test.** Serious reports labeled COPD were less common on SGLT drugs in 16 of 24 follow-up trials that recorded any. Chance could explain the difference. We also saw more reports of a dangerous acid buildup in the blood. Our model’s top pick, **empagliflozin**, needs a trial measuring flare-ups. [Compare the evidence](METABOLIC.md)
+
 **ParticleGAN 0.19.1 reproduced all 18 current fits.** Measured cells still gave the more accurate prediction for new donors. [See the errors and run the comparison](RELEASE.md) The tissue profiles from ParticleGAN 0.19.0 matched exactly.
 
 **The latest release fixed the crash and kept all 20 picks.** With every training family available, 13 passed the two airway lab tests. A simpler rule found 16. [Check the ParticleGAN 0.19.1 replay](RIDGE.md)

@@ -8,6 +8,12 @@
 
 **How many improved without a pneumonia record?** At 24 weeks we found **0.7 to 15.1 more per 100** with budesonide across the possible ways to match the trial records. The reports count people differently. Chance could explain the difference, and it could disappear when we include responses after people stopped treatment. [See how we matched the reports](current_v17/INHALER_BENEFIT.md)
 
+## Could a diabetes drug prevent COPD flare-ups?
+
+**Worth a direct test.** Serious reports labeled COPD were less common on SGLT drugs in 16 of 24 follow-up trials that recorded any. Chance could explain the difference. We also saw more reports of a dangerous acid buildup in the blood. Our model’s top pick, **empagliflozin**, needs a trial measuring flare-ups. [Compare the evidence](current_v17/METABOLIC.md)
+
+![Serious COPD reports in new trials. The odds ratios were 0.92 for canagliflozin, 0.72 for SGLT drugs together and 0.68 for empagliflozin. Every 95% interval includes equal odds.](../../docs/metabolic.svg)
+
 ## Did our revefenacin pick hold up?
 
 **More people reported better breathing-related health on revefenacin.** At the strength sold in the US, about **11 more per 100 assessed** improved compared with placebo after 12 weeks. Missing results for 284 of 1,070 people could change that conclusion. Our first ParticleGAN ranking put this existing COPD drug second of 25. A later version put it 13th. [Compare three trials](current_v17/REVEFENACIN.md) · [Why the rank changed](current_v17/SECOND_GENE.md)
