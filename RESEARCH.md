@@ -14,7 +14,7 @@
 
 **We couldn’t tell.** We compared airway samples from 36 people with COPD. Google’s **CellGemma** with **ParticleGAN 0.19.0** matched budesonide best among nine drugs. Leave out one gene and it fell to eighth. Smoking history didn’t clearly separate the responses. We still need to measure who breathes easier. [See what changed the ranking](research/treatment/current_v17/INHALER.md)
 
-Our earlier list of 25 drugs missed a possible benefit with **revefenacin**. That result weakened after accounting for other tests. For a new lead, we’d check whether **acetylcysteine** prevents repeat flare-ups in former smokers. [Earlier ranking](research/treatment/current_v17/SECOND_GENE.md) · [Repeat flare-ups](research/treatment/acetylcysteine/README.md)
+Our earlier list of 25 drugs missed a possible benefit with **revefenacin**. That result weakened after accounting for other tests. [Earlier ranking](research/treatment/current_v17/SECOND_GENE.md)
 
 ### No drug passed both lab checks.
 
@@ -50,7 +50,7 @@ Of 241 medicines tested at the same two levels, four changed gene activity enoug
 
 ### Did training with ParticleGAN help?
 
-After we fixed training, the model learned how lung cells differed in the first study. The average difference went the other way in a second study, even in the measured cells. [What we fixed in ParticleGAN](research/treatment/current_v17/LABELS.md) · [Repeat the training](research/treatment/current_v17/RELEASE.md#run-the-current-training-comparison)
+**ParticleGAN 0.19.1 reproduced all 18 current fits.** For donors left out of training, the default model had 1.9% more error than a simple average when predicting the difference between lung cell groups. Even the measured difference reversed in a second study. [What we fixed](research/treatment/current_v17/LABELS.md) · [See the errors and repeat the training](research/treatment/current_v17/RELEASE.md#run-the-current-training-comparison)
 
 **We got three of three on the extra list, and zero of four on the earlier one.** The extra list was easier. Four of six drugs showed a possible benefit and a fifth lacked a usable comparison. Choosing by trial size tied the model. Of two direct comparisons with a clear winner, we picked one. [How we scored them](research/treatment/current_v17/COMPARATORS.md)
 
@@ -294,7 +294,7 @@ In PANTHEON, the acetylcysteine group had an estimated **23 fewer flare-ups per 
 
 We counted up to three attacks per person from published curves. A [second trial](research/treatment/acetylcysteine/README.md) found no clear benefit for total flare-ups or lung function.
 
-**For people using daily inhalers, can acetylcysteine prevent repeat attacks that need medical care?**
+We [compared the dates of first attacks and first admissions](research/treatment/acetylcysteine/TIMING.md) in that second trial. Fewer moderate attacks followed a first treated attack with acetylcysteine, assuming matching dates. We still need to check this in people with a recent flare-up who use daily inhalers.
 
 [How we counted](research/treatment/acetylcysteine/pantheon/README.md) · [Original trial](https://pubmed.ncbi.nlm.nih.gov/24621680/) · [21 placebo comparisons and harms](research/treatment/trial_effects/TRIALS.md)
 

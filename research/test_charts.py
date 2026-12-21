@@ -174,6 +174,20 @@ class ReportTests(unittest.TestCase):
         for name in names:
             self.assertEqual(treatments.count(f"](../../docs/{name})"), 1)
 
+    def test_episode_counts(self):
+        site = (ROOT / "docs/index.html").read_text()
+        self.assertLess(site.index('id="repeat-attacks"'), site.index('id="lab-result"'))
+        self.assertIn("two-year study", site)
+        self.assertIn("five days", site)
+        self.assertEqual(site.count('src="episode-ranges.svg"'), 1)
+        chart = (ROOT / "docs/episode-ranges.svg").read_text()
+        for text in ["3.9 to 16.6 fewer", "1.7 to 14.5 fewer", "Chance could also explain"]:
+            self.assertIn(text, chart)
+        self.assertEqual(
+            (ROOT / "docs/episode-ranges.csv").read_bytes(),
+            (ROOT / "research/treatment/acetylcysteine/episode_ranges.csv").read_bytes(),
+        )
+
     def test_external_growth_check(self):
         site = (ROOT / "docs/index.html").read_text()
         for name, source in [("growth", "coverage"), ("new-tests", "proposed")]:
@@ -494,6 +508,7 @@ class MedicineTests(unittest.TestCase):
             self.assertEqual(sum(row[j] <= k for row in chart.rows), k)
             self.assertTrue(all(1 <= row[j] <= n for row in chart.rows))
         self.assertIn('ParticleGAN 0.19.0', site)
+        self.assertIn('ParticleGAN 0.19.1 reproduced all 18 current fits.', site)
         self.assertIn('CellGemma', site)
         self.assertIn('revefenacin', site.lower())
         self.assertIn('No drug passed both lab checks.', site)
@@ -521,6 +536,7 @@ class MedicineTests(unittest.TestCase):
                 self.assertIn("comparators.svg", alt)
                 self.assertIn("No drug passed both lab checks.", doc)
                 self.assertIn("ParticleGAN 0.19.0", doc)
+                self.assertIn("ParticleGAN 0.19.1 reproduced all 18 current fits.", doc)
                 self.assertIn("CellGemma", doc)
                 alt = next(l for l in doc.splitlines() if l.startswith("![") and "decision.svg" in l)
                 for label, count in decision.results(

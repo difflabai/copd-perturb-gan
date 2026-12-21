@@ -1,6 +1,6 @@
 # Reproduce the smoking-related COPD pilot
 
-For the [current ParticleGAN 0.19.0 training comparison](research/treatment/current_v17/RELEASE.md#run-the-current-training-comparison), run `python scripts/train.py` after preparing the source matrices. It uses the Unified v21 recipe by default. Use `--recipe unified_v17` for the same mixed training with the ALZ recipe. Use `--verify-only` to check saved models without downloading data.
+For the [current ParticleGAN 0.19.1 training comparison](research/treatment/current_v17/RELEASE.md#run-the-current-training-comparison), run `python scripts/train.py` after preparing the source matrices. It uses the Unified v21 recipe by default. Use `--recipe unified_v17` for the same mixed training with the ALZ recipe. Use `--verify-only` to check saved models without downloading data.
 
 ## Earlier EMPF experiments
 

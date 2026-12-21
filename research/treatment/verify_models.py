@@ -11,11 +11,11 @@ import torch
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE / "current_v17"))
+from active_release import RELEASE, TRAINED, configuration
 from independent import replay as replay_separate
 from refit import replay_control
-from v17 import SEEDS, SPEC_HASH, VERSION, configuration, replay
+from v17 import SEEDS, SPEC_HASH, VERSION, replay
 
-RELEASE = "0.19.0"
 COUNTS = {
     "lung": {"current_v17": 3, "basal": 4, "cilia": 10},
     "bone": {"current_v17": 3},
@@ -70,11 +70,11 @@ def audit(folder, cohort, count):
 def verify(root, project):
     configuration(root)
     torch.set_num_threads(1)
-    assert VERSION == RELEASE
+    assert VERSION == TRAINED
     recipe = (root / "formulation.json").read_bytes()
     assert (HERE / "formulation.json").read_bytes() == recipe
     assert json.loads(recipe)["recipe"] == "unified_v17"
-    assert json.loads(recipe)["release"] == RELEASE
+    assert json.loads(recipe)["release"] == TRAINED
     assert ("particlegan==" + RELEASE) in (
         root / "requirements.txt"
     ).read_text().splitlines()
@@ -84,7 +84,10 @@ def verify(root, project):
         ).read_bytes()
     print(
         project,
+        "trained",
         VERSION,
+        "running",
+        RELEASE,
         "unified_v17",
         hashlib.sha256(recipe).hexdigest(),
         "source",
@@ -104,7 +107,7 @@ def verify(root, project):
         ):
             replay_control(f, int(seed), native["training_sha256"].item())
     if legacy:
-        print(len(legacy), "rebuilt no-label comparators on", VERSION)
+        print(len(legacy), "no-label comparators trained on", VERSION)
 
 
 if __name__ == "__main__":
