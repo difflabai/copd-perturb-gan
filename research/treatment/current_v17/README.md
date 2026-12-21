@@ -1,4 +1,8 @@
-# Did more measurements give us a COPD lead?
+# Did comparing inhalers help?
+
+**All three picks had a signal.** Among six drugs, ParticleGAN and a simple ranking by trial size both found umeclidinium, budesonide and indacaterol. Only budesonide met our larger benefit threshold. Pneumonia was more frequent. These are established treatments. [Compare the trials and harms](COMPARATORS.md)
+
+## Did more measurements give us a COPD lead?
 
 **No. We found enough repeat measurements for 161 drugs, up from 124.** Only gemcitabine showed the gene change on every plate at two plausible concentrations. Growth fell sharply in other tests at nearby levels. We’d set it aside. [See every comparison](PLATES.md)
 

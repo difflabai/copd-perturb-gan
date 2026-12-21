@@ -1,16 +1,16 @@
 # Did we find a new way to make breathing easier in COPD?
 
-**We found no new treatment for COPD.** We ranked **25 drugs**. None of ParticleGAN’s four picks had a clear win on a breathing questionnaire. Two fell short and two lacked a usable test. The list based on measured tissue picked up one possible benefit with **revefenacin**. It didn’t hold up after accounting for other tests.
+**Our search picked three established COPD drugs.** **We found no new treatment.** Of six drugs, our model picked three that improved a score for breathing and daily life. Choosing the three largest trials gave the same drugs in the same order.
 
-We asked Google’s **CellGemma** which drugs might shift gene activity toward a healthier pattern. We now read both increases and decreases. One list uses tissue patterns learned by **ParticleGAN 0.19.0**, the other uses measurements. **Revefenacin dropped from second to fifth.** [Compare all 25 drugs](research/treatment/current_v17/SECOND_GENE.md) · [First test](research/treatment/current_v17/EVERYDAY.md) · [Repeat trials](research/treatment/current_v17/RECOVERY.md)
+**Budesonide** stood out. At 24 weeks, **50 in 100** improved by at least four points when it was added to two inhaled drugs, compared with **43 in 100** on the two alone. Over a year, pneumonia was more common with budesonide (4.2% vs 2.3%). [Compare the trials](research/treatment/current_v17/COMPARATORS.md)
 
-![Revefenacin fell from second to fifth of 25 on the ParticleGAN list. Measured tissue ranked it third. No other drug in the chart passed the trial test.](docs/second-gene.svg)
+![Our top three were umeclidinium, budesonide and indacaterol. All had a possible benefit. Ranking by trial size found the same three. Measured tissue put budesonide fifth.](docs/comparators.svg)
 
-## Could acetylcysteine prevent repeat flare-ups?
+## Could we predict who benefits from budesonide?
 
-We counted moderate or severe attacks in a two-year trial. Of the **15 fewer attacks per 100 people** on acetylcysteine, about 11 were repeat attacks. One person can have several attacks.
+Google’s **CellGemma** ranked budesonide fifth with measured lung data and second with lung patterns learned by **ParticleGAN 0.19.0**. Compressing the measurements alone also put it second. To tell who benefits, we’d compare people who still smoke with those who quit, keeping the other two inhaled drugs the same.
 
-The trial found no clear benefit on total attacks or lung function, its two main measures. We’d check repeat attacks in people with a recent flare-up who have quit smoking and use maintenance inhalers. [How we counted](research/treatment/acetylcysteine/README.md)
+Our earlier list of 25 drugs missed a possible benefit with **revefenacin**. That result weakened after accounting for other tests. For a new lead, we’d check whether **acetylcysteine** prevents repeat flare-ups in former smokers. [Earlier ranking](research/treatment/current_v17/SECOND_GENE.md) · [Repeat flare-ups](research/treatment/acetylcysteine/README.md)
 
 [Open the report](https://difflabai.github.io/copd-perturb-gan/) · [Look up 529 medicines](https://difflabai.github.io/copd-perturb-gan/#medicines) · [Compare the three searches](https://difflabai.github.io/copd-perturb-gan/searches/)
 
@@ -36,6 +36,8 @@ We checked medicines listed in the US or Canada. We needed two reliable lab read
 </details>
 
 ## What did ParticleGAN add?
+
+**We got three of three on the extra list, and zero of four on the earlier one.** The extra list was easier. Four of six drugs showed a possible benefit and a fifth lacked a usable comparison. Choosing by trial size tied the model. Of two direct comparisons with a clear winner, we picked one. [How we scored them](research/treatment/current_v17/COMPARATORS.md)
 
 After we fixed training, the model learned how lung cells differed in the first study. The average difference went the other way in a second study, even in the measured cells. [What we fixed in ParticleGAN](research/treatment/current_v17/LABELS.md) · [Repeat the training](research/treatment/current_v17/RELEASE.md#run-the-current-training-comparison)
 
