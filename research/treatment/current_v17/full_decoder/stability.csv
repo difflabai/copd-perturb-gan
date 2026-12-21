@@ -1,0 +1,97 @@
+panel,state,representation,left,right,n,shared,k,spearman,ordered_rho,entered,left_list
+daily,generated,decoded,decoded_generated_61,decoded_generated_127,25,0,4,0.27846153846153843,0.27846153846153843,arformoterol|AZD7624|tiotropium|revefenacin,umeclidinium|glycopyrronium|theophylline|tetomilast
+daily,generated,decoded,decoded_generated_61,decoded_generated_293,25,1,4,0.12076923076923077,0.12076923076923077,tadalafil|MK0873|ivacaftor,glycopyrronium|theophylline|tetomilast
+daily,generated,decoded,decoded_generated_127,decoded_generated_293,25,0,4,0.3807692307692308,0.3807692307692308,MK0873|ivacaftor|tadalafil|umeclidinium,tiotropium|revefenacin|AZD7624|arformoterol
+daily,generated,decoded,decoded_generated,decoded_generated_mean,25,1,4,0.85076923076923072,0.85076923076923072,icenticaftor|navarixin|tiotropium,glycopyrronium|alvelestat|arformoterol
+daily,generated,decoded,decoded_generated,signs_generated,25,3,4,0.75000000000000011,0.75000000000000011,icenticaftor,arformoterol
+daily,generated,decoded,decoded_generated,short_generated,25,1,4,0.53307692307692311,0.53307692307692311,AZD7624|umeclidinium|theophylline,tadalafil|alvelestat|arformoterol
+daily,generated,decoded,decoded_generated,gene_generated,25,1,4,0.078461538461538458,0.078461538461538458,umeclidinium|revefenacin|indacaterol,glycopyrronium|alvelestat|arformoterol
+daily,generated,decoded,decoded_generated,balanced_generated,25,1,4,0.12846153846153846,0.12846153846153846,tiotropium|aclidinium|umeclidinium,glycopyrronium|alvelestat|arformoterol
+daily,generated,short,short_generated_61,short_generated_127,25,1,4,0.24769230769230768,0.24769230769230768,arformoterol|nemiralisib|revefenacin,umeclidinium|glycopyrronium|theophylline
+daily,generated,short,short_generated_61,short_generated_293,25,1,4,0.089230769230769225,0.089230769230769225,tetomilast|tadalafil|nemiralisib,umeclidinium|glycopyrronium|theophylline
+daily,generated,short,short_generated_127,short_generated_293,25,2,4,0.066923076923076918,0.066923076923076918,tadalafil|tetomilast,revefenacin|arformoterol
+daily,generated,short,short_generated,short_generated_mean,25,2,4,0.64384615384615385,0.64384615384615385,icenticaftor|nemiralisib,glycopyrronium|theophylline
+daily,generated,signs,signs_generated_61,signs_generated_127,25,1,4,0.47153846153846152,0.47153846153846152,arformoterol|revefenacin|AZD7624,tadalafil|tetomilast|icenticaftor
+daily,generated,signs,signs_generated_61,signs_generated_293,25,1,4,0.19615384615384615,0.19615384615384615,ivacaftor|losmapimod|MK0873,glycopyrronium|tetomilast|icenticaftor
+daily,generated,signs,signs_generated_127,signs_generated_293,25,0,4,0.36846153846153845,0.36846153846153845,MK0873|tadalafil|ivacaftor|losmapimod,arformoterol|revefenacin|AZD7624|glycopyrronium
+daily,generated,signs,signs_generated,signs_generated_mean,25,3,4,0.93230769230769228,0.93230769230769228,tiotropium,glycopyrronium
+daily,direct,decoded,decoded_direct_61,decoded_direct_127,25,1,4,0.35461538461538461,0.35461538461538461,tadalafil|icenticaftor|ivacaftor,aclidinium|losmapimod|glycopyrronium
+daily,direct,decoded,decoded_direct_61,decoded_direct_293,25,0,4,-0.21076923076923076,-0.21076923076923076,losartan|umeclidinium|tiotropium|mometasone_furoate,aclidinium|ensifentrine|losmapimod|glycopyrronium
+daily,direct,decoded,decoded_direct_127,decoded_direct_293,25,0,4,-0.19538461538461538,-0.19538461538461538,tiotropium|losartan|umeclidinium|mometasone_furoate,tadalafil|icenticaftor|ensifentrine|ivacaftor
+daily,direct,decoded,decoded_direct,decoded_direct_mean,25,2,4,0.79923076923076919,0.79923076923076919,nemiralisib|aclidinium,ensifentrine|ivacaftor
+daily,direct,decoded,decoded_direct,signs_direct,25,2,4,0.5607692307692308,0.5607692307692308,aclidinium|revefenacin,ensifentrine|ivacaftor
+daily,direct,decoded,decoded_direct,short_direct,25,3,4,0.69846153846153836,0.69846153846153836,indacaterol,ivacaftor
+daily,direct,decoded,decoded_direct,gene_direct,25,2,4,-0.0084615384615384613,-0.0084615384615384613,indacaterol|revefenacin,icenticaftor|ivacaftor
+daily,direct,decoded,decoded_direct,balanced_direct,25,2,4,0.022307692307692306,0.022307692307692306,tiotropium|revefenacin,icenticaftor|ivacaftor
+daily,direct,short,short_direct_61,short_direct_127,25,2,4,0.42538461538461536,0.42538461538461536,tadalafil|icenticaftor,aclidinium|glycopyrronium
+daily,direct,short,short_direct_61,short_direct_293,25,0,4,-0.14846153846153848,-0.14846153846153848,theophylline|tiotropium|indacaterol|umeclidinium,aclidinium|ensifentrine|losmapimod|glycopyrronium
+daily,direct,short,short_direct_127,short_direct_293,25,0,4,-0.073076923076923081,-0.073076923076923081,tiotropium|theophylline|indacaterol|umeclidinium,ensifentrine|tadalafil|icenticaftor|losmapimod
+daily,direct,short,short_direct,short_direct_mean,25,2,4,0.76692307692307693,0.76692307692307693,nemiralisib|tiotropium,ensifentrine|indacaterol
+daily,direct,signs,signs_direct_61,signs_direct_127,25,2,4,0.47846153846153844,0.47846153846153844,nemiralisib|tiotropium,ensifentrine|losmapimod
+daily,direct,signs,signs_direct_61,signs_direct_293,25,0,4,-0.11307692307692309,-0.11307692307692309,revefenacin|icenticaftor|formoterol|MK0873,tadalafil|aclidinium|ensifentrine|losmapimod
+daily,direct,signs,signs_direct_127,signs_direct_293,25,0,4,0.3807692307692308,0.3807692307692308,MK0873|formoterol|revefenacin|icenticaftor,tadalafil|nemiralisib|tiotropium|aclidinium
+daily,direct,signs,signs_direct,signs_direct_mean,25,3,4,0.89461538461538459,0.89461538461538459,indacaterol,icenticaftor
+daily,projected,decoded,decoded_projected_61,decoded_projected_127,25,3,4,0.26076923076923075,0.26076923076923075,losmapimod,revefenacin
+daily,projected,decoded,decoded_projected_61,decoded_projected_293,25,0,4,0.25153846153846154,0.25153846153846154,mometasone_furoate|losmapimod|nemiralisib|ensifentrine,umeclidinium|revefenacin|navarixin|tadalafil
+daily,projected,decoded,decoded_projected_127,decoded_projected_293,25,1,4,0.14384615384615382,0.14384615384615382,mometasone_furoate|ensifentrine|nemiralisib,tadalafil|navarixin|umeclidinium
+daily,projected,decoded,decoded_projected,decoded_projected_mean,25,3,4,0.87769230769230766,0.87769230769230766,losmapimod,aclidinium
+daily,projected,decoded,decoded_projected,signs_projected,25,2,4,0.036153846153846148,0.036153846153846148,danirixin|tiotropium,navarixin|mometasone_furoate
+daily,projected,decoded,decoded_projected,short_projected,25,2,4,0.5346153846153846,0.5346153846153846,revefenacin|umeclidinium,mometasone_furoate|aclidinium
+daily,projected,decoded,decoded_projected,gene_projected,25,1,4,0.16923076923076924,0.16923076923076924,revefenacin|umeclidinium|indacaterol,navarixin|mometasone_furoate|aclidinium
+daily,projected,decoded,decoded_projected,balanced_projected,25,2,4,0.071538461538461537,0.071538461538461537,umeclidinium|tiotropium,navarixin|mometasone_furoate
+daily,projected,short,short_projected_61,short_projected_127,25,3,4,0.32923076923076927,0.32923076923076927,mometasone_furoate,revefenacin
+daily,projected,short,short_projected_61,short_projected_293,25,0,4,0.5346153846153846,0.5346153846153846,aclidinium|indacaterol|mometasone_furoate|ensifentrine,umeclidinium|navarixin|revefenacin|tadalafil
+daily,projected,short,short_projected_127,short_projected_293,25,1,4,0.14769230769230771,0.14769230769230771,indacaterol|ensifentrine|aclidinium,tadalafil|navarixin|umeclidinium
+daily,projected,short,short_projected,short_projected_mean,25,3,4,0.80384615384615377,0.80384615384615377,indacaterol,revefenacin
+daily,projected,signs,signs_projected_61,signs_projected_127,25,2,4,0.27076923076923076,0.27076923076923076,glycopyrronium|ensifentrine,AZD7624|aclidinium
+daily,projected,signs,signs_projected_61,signs_projected_293,25,2,4,0.30307692307692308,0.30307692307692308,MK0873|revefenacin,tiotropium|AZD7624
+daily,projected,signs,signs_projected_127,signs_projected_293,25,1,4,0.14769230769230771,0.14769230769230771,aclidinium|revefenacin|MK0873,ensifentrine|glycopyrronium|tiotropium
+daily,projected,signs,signs_projected,signs_projected_mean,25,3,4,0.91538461538461535,0.91538461538461535,alvelestat,danirixin
+primary,generated,decoded,decoded_generated_61,decoded_generated_127,17,1,4,0.17401960784313728,0.17401960784313728,TIOTROPIUM|REVEFENACIN|ROFLUMILAST,UMECLIDINIUM BROMIDE|DAROTROPIUM BROMIDE|TETOMILAST
+primary,generated,decoded,decoded_generated_61,decoded_generated_293,17,1,4,0.11764705882352941,0.11764705882352941,ACLIDINIUM BROMIDE|INDACATEROL|MK-0873,GLYCOPYRRONIUM BROMIDE|DAROTROPIUM BROMIDE|TETOMILAST
+primary,generated,decoded,decoded_generated_127,decoded_generated_293,17,0,4,0.1593137254901961,0.1593137254901961,MK-0873|ACLIDINIUM BROMIDE|INDACATEROL|UMECLIDINIUM BROMIDE,ROFLUMILAST|TIOTROPIUM|REVEFENACIN|GLYCOPYRRONIUM BROMIDE
+primary,generated,decoded,decoded_generated,decoded_generated_mean,17,3,4,0.84558823529411775,0.84558823529411775,TIOTROPIUM,GLYCOPYRRONIUM BROMIDE
+primary,generated,decoded,decoded_generated,signs_generated,17,3,4,0.78431372549019618,0.78431372549019618,TIOTROPIUM,NAVARIXIN
+primary,generated,decoded,decoded_generated,short_generated,17,2,4,0.41421568627450983,0.41421568627450983,DAROTROPIUM BROMIDE|UMECLIDINIUM BROMIDE,ICENTICAFTOR|NAVARIXIN
+primary,generated,decoded,decoded_generated,gene_generated,17,0,4,-0.0073529411764705881,-0.0073529411764705881,DAROTROPIUM BROMIDE|UMECLIDINIUM BROMIDE|REVEFENACIN|INDACATEROL,GLYCOPYRRONIUM BROMIDE|ALVELESTAT|ICENTICAFTOR|NAVARIXIN
+primary,generated,decoded,decoded_generated,balanced_generated,17,0,4,0.036764705882352942,0.036764705882352942,TIOTROPIUM|ACLIDINIUM BROMIDE|UMECLIDINIUM BROMIDE|REVEFENACIN,GLYCOPYRRONIUM BROMIDE|ALVELESTAT|ICENTICAFTOR|NAVARIXIN
+primary,generated,short,short_generated_61,short_generated_127,17,1,4,0.03921568627450981,0.03921568627450981,ICENTICAFTOR|NEMIRALISIB|REVEFENACIN,UMECLIDINIUM BROMIDE|DAROTROPIUM BROMIDE|TETOMILAST
+primary,generated,short,short_generated_61,short_generated_293,17,1,4,-0.0073529411764705881,-0.0073529411764705881,NEMIRALISIB|OLODATEROL|MK-0873,UMECLIDINIUM BROMIDE|GLYCOPYRRONIUM BROMIDE|DAROTROPIUM BROMIDE
+primary,generated,short,short_generated_127,short_generated_293,17,1,4,-0.085784313725490211,-0.085784313725490211,MK-0873|TETOMILAST|OLODATEROL,REVEFENACIN|GLYCOPYRRONIUM BROMIDE|ICENTICAFTOR
+primary,generated,short,short_generated,short_generated_mean,17,2,4,0.62254901960784326,0.62254901960784326,ICENTICAFTOR|NEMIRALISIB,DAROTROPIUM BROMIDE|ALVELESTAT
+primary,generated,signs,signs_generated_61,signs_generated_127,17,2,4,0.31127450980392163,0.31127450980392163,REVEFENACIN|MK-0873,TETOMILAST|DAROTROPIUM BROMIDE
+primary,generated,signs,signs_generated_61,signs_generated_293,17,1,4,0.083333333333333343,0.083333333333333343,ACLIDINIUM BROMIDE|TIOTROPIUM|MK-0873,GLYCOPYRRONIUM BROMIDE|TETOMILAST|DAROTROPIUM BROMIDE
+primary,generated,signs,signs_generated_127,signs_generated_293,17,2,4,0.67892156862745101,0.67892156862745101,TIOTROPIUM|ACLIDINIUM BROMIDE,REVEFENACIN|GLYCOPYRRONIUM BROMIDE
+primary,generated,signs,signs_generated,signs_generated_mean,17,4,4,0.94117647058823528,0.94117647058823528,,
+primary,direct,decoded,decoded_direct_61,decoded_direct_127,17,1,4,0.38480392156862747,0.38480392156862747,ICENTICAFTOR|NEMIRALISIB|ROFLUMILAST,ACLIDINIUM BROMIDE|GLYCOPYRRONIUM BROMIDE|REVEFENACIN
+primary,direct,decoded,decoded_direct_61,decoded_direct_293,17,0,4,0.014705882352941176,0.014705882352941176,INDACATEROL|ROFLUMILAST|UMECLIDINIUM BROMIDE|TIOTROPIUM,ACLIDINIUM BROMIDE|ENSIFENTRINE|GLYCOPYRRONIUM BROMIDE|REVEFENACIN
+primary,direct,decoded,decoded_direct_127,decoded_direct_293,17,1,4,0.0024509803921568631,0.0024509803921568631,TIOTROPIUM|UMECLIDINIUM BROMIDE|INDACATEROL,ICENTICAFTOR|ENSIFENTRINE|NEMIRALISIB
+primary,direct,decoded,decoded_direct,decoded_direct_mean,17,3,4,0.84068627450980393,0.84068627450980393,ACLIDINIUM BROMIDE,ENSIFENTRINE
+primary,direct,decoded,decoded_direct,signs_direct,17,1,4,0.33088235294117652,0.33088235294117652,ACLIDINIUM BROMIDE|INDACATEROL|REVEFENACIN,ROFLUMILAST|ENSIFENTRINE|NEMIRALISIB
+primary,direct,decoded,decoded_direct,short_direct,17,3,4,0.83578431372549022,0.83578431372549022,INDACATEROL,NEMIRALISIB
+primary,direct,decoded,decoded_direct,gene_direct,17,2,4,0.12009803921568628,0.12009803921568628,INDACATEROL|REVEFENACIN,ICENTICAFTOR|NEMIRALISIB
+primary,direct,decoded,decoded_direct,balanced_direct,17,1,4,0.10539215686274511,0.10539215686274511,TIOTROPIUM|INDACATEROL|REVEFENACIN,ICENTICAFTOR|ROFLUMILAST|NEMIRALISIB
+primary,direct,short,short_direct_61,short_direct_127,17,1,4,0.58333333333333337,0.58333333333333337,ROFLUMILAST|ICENTICAFTOR|NEMIRALISIB,ACLIDINIUM BROMIDE|GLYCOPYRRONIUM BROMIDE|REVEFENACIN
+primary,direct,short,short_direct_61,short_direct_293,17,0,4,-0.20098039215686278,-0.20098039215686278,TIOTROPIUM|INDACATEROL|TETOMILAST|UMECLIDINIUM BROMIDE,ACLIDINIUM BROMIDE|ENSIFENTRINE|GLYCOPYRRONIUM BROMIDE|REVEFENACIN
+primary,direct,short,short_direct_127,short_direct_293,17,0,4,-0.22549019607843138,-0.22549019607843138,TIOTROPIUM|TETOMILAST|INDACATEROL|UMECLIDINIUM BROMIDE,ENSIFENTRINE|ROFLUMILAST|ICENTICAFTOR|NEMIRALISIB
+primary,direct,short,short_direct,short_direct_mean,17,2,4,0.72794117647058831,0.72794117647058831,NEMIRALISIB|TIOTROPIUM,ENSIFENTRINE|INDACATEROL
+primary,direct,signs,signs_direct_61,signs_direct_127,17,1,4,0.28431372549019612,0.28431372549019612,NEMIRALISIB|TIOTROPIUM|MK-0873,ENSIFENTRINE|GLYCOPYRRONIUM BROMIDE|REVEFENACIN
+primary,direct,signs,signs_direct_61,signs_direct_293,17,1,4,0.063725490196078441,0.063725490196078441,ICENTICAFTOR|FORMOTEROL|MK-0873,ACLIDINIUM BROMIDE|ENSIFENTRINE|GLYCOPYRRONIUM BROMIDE
+primary,direct,signs,signs_direct_127,signs_direct_293,17,1,4,0.54166666666666674,0.54166666666666674,FORMOTEROL|REVEFENACIN|ICENTICAFTOR,NEMIRALISIB|TIOTROPIUM|ACLIDINIUM BROMIDE
+primary,direct,signs,signs_direct,signs_direct_mean,17,3,4,0.88970588235294124,0.88970588235294124,NEMIRALISIB,ICENTICAFTOR
+primary,projected,decoded,decoded_projected_61,decoded_projected_127,17,2,4,-0.066176470588235309,-0.066176470588235309,INDACATEROL|ROFLUMILAST,REVEFENACIN|TIOTROPIUM
+primary,projected,decoded,decoded_projected_61,decoded_projected_293,17,1,4,-0.041666666666666671,-0.041666666666666671,NEMIRALISIB|GLYCOPYRRONIUM BROMIDE|ENSIFENTRINE,UMECLIDINIUM BROMIDE|REVEFENACIN|TIOTROPIUM
+primary,projected,decoded,decoded_projected_127,decoded_projected_293,17,1,4,-0.12990196078431374,-0.12990196078431374,ENSIFENTRINE|GLYCOPYRRONIUM BROMIDE|NEMIRALISIB,ROFLUMILAST|UMECLIDINIUM BROMIDE|INDACATEROL
+primary,projected,decoded,decoded_projected,decoded_projected_mean,17,2,4,0.80147058823529416,0.80147058823529416,GLYCOPYRRONIUM BROMIDE|ENSIFENTRINE,ACLIDINIUM BROMIDE|REVEFENACIN
+primary,projected,decoded,decoded_projected,signs_projected,17,1,4,-0.093137254901960786,-0.093137254901960786,DAROTROPIUM BROMIDE|ALVELESTAT|TIOTROPIUM,NAVARIXIN|REVEFENACIN|UMECLIDINIUM BROMIDE
+primary,projected,decoded,decoded_projected,short_projected,17,3,4,0.46323529411764713,0.46323529411764713,NEMIRALISIB,ACLIDINIUM BROMIDE
+primary,projected,decoded,decoded_projected,gene_projected,17,2,4,0.12990196078431374,0.12990196078431374,DAROTROPIUM BROMIDE|TIOTROPIUM,NAVARIXIN|ACLIDINIUM BROMIDE
+primary,projected,decoded,decoded_projected,balanced_projected,17,3,4,0.12009803921568628,0.12009803921568628,TIOTROPIUM,NAVARIXIN
+primary,projected,short,short_projected_61,short_projected_127,17,2,4,0.28676470588235298,0.28676470588235298,ALVELESTAT|ROFLUMILAST,REVEFENACIN|NEMIRALISIB
+primary,projected,short,short_projected_61,short_projected_293,17,1,4,0.42892156862745107,0.42892156862745107,ACLIDINIUM BROMIDE|INDACATEROL|ENSIFENTRINE,UMECLIDINIUM BROMIDE|NAVARIXIN|REVEFENACIN
+primary,projected,short,short_projected_127,short_projected_293,17,0,4,-0.12745098039215688,-0.12745098039215688,INDACATEROL|NEMIRALISIB|ENSIFENTRINE|ACLIDINIUM BROMIDE,NAVARIXIN|UMECLIDINIUM BROMIDE|ROFLUMILAST|ALVELESTAT
+primary,projected,short,short_projected,short_projected_mean,17,3,4,0.81617647058823539,0.81617647058823539,INDACATEROL,NEMIRALISIB
+primary,projected,signs,signs_projected_61,signs_projected_127,17,2,4,0.21568627450980393,0.21568627450980393,GLYCOPYRRONIUM BROMIDE|ENSIFENTRINE,ACLIDINIUM BROMIDE|OLODATEROL
+primary,projected,signs,signs_projected_61,signs_projected_293,17,2,4,0.22549019607843138,0.22549019607843138,MK-0873|REVEFENACIN,TIOTROPIUM|OLODATEROL
+primary,projected,signs,signs_projected_127,signs_projected_293,17,1,4,0.14950980392156862,0.14950980392156862,ACLIDINIUM BROMIDE|REVEFENACIN|MK-0873,ENSIFENTRINE|GLYCOPYRRONIUM BROMIDE|TIOTROPIUM
+primary,projected,signs,signs_projected,signs_projected_mean,17,4,4,0.92892156862745101,0.92892156862745101,,
