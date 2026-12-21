@@ -2,6 +2,8 @@
 
 **No. Our first choice was budesonide.** Changing how we wrote the same three molecules changed the winner in 173 of 343 comparisons. Each steroid already had evidence of fewer flare-ups. Even a random choice would have met that test.
 
+**Writing the same amount two ways changed our choice.** Our earlier switch between 1 µM and 1 nM cannot establish that the model learned a dose response. [See both entries side by side](INHALER_PLASMA.md)
+
 **What looks useful instead?** We compared published results in two trials. In both, the drop in treated flare-ups was larger in people with higher blood eosinophil counts. Eosinophils are a type of white blood cell. We would use this existing test and prior attacks as the starting point for evaluating any prediction of who benefits.
 
 ![Our top choice depended on spelling. Of 343 combinations, budesonide came first 170 times, fluticasone furoate 155 times and fluticasone propionate 18 times.](../../../docs/inhaler-bone.svg)
@@ -10,7 +12,7 @@
 
 **Can we predict relief better than a blood count and a history of flare-ups?** Eosinophils are one clue. In [IMPACT](https://pubmed.ncbi.nlm.nih.gov/31281061/), adding fluticasone furoate was associated with 80 fewer treated attacks per 100 patient-years in the highest count group and 11 fewer in the lowest. The latter estimate was uncertain. People can have repeat attacks. In [ETHOS](https://pmc.ncbi.nlm.nih.gov/articles/PMC9738173/), both budesonide strengths also showed a larger relative effect at higher counts. [How we compared the groups](INHALER_GROUPS.md).
 
-**Did the model recognize the inhaler?** The original predictions put both drugs first in the right airway studies, but one match was negative. After rewriting the same three chemical structures, just **29 of 343** combinations picked both drugs with positive matches. The reference lung profile passed our original test without a generated COPD profile. We lack linked measurements to show who actually felt better. [Check both trials and the simpler controls](INHALER_MATCH.md).
+**Did the model recognize the inhaler?** The original predictions put both drugs first in the right airway studies. One match pointed away from the measured response. With equivalent chemical descriptions we found two positive matches in **29 of 343** comparisons with ParticleGAN, 36 with measured lung, 66 with reference lung and 92 with compressed lung. [Why all four fell short](INHALER_REFERENCE.md)
 
 ## What about harms?
 
