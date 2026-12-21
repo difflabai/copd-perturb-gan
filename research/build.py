@@ -62,7 +62,7 @@ from treatment.image_counts import display as image_counts
 from treatment.specificity import display as three_patterns
 from treatment.matched_trials import display as matched_trials
 from treatment.reported_peaks import display as peaks
-from treatment.current_v17 import calibration_chart, inverse_chart, revefenacin_chart, inhaler_benefit_chart, inhaler_decoder_chart, prior_chart, attainable_chart, expanded_chart
+from treatment.current_v17 import calibration_chart, inverse_chart, metabolic_chart, revefenacin_chart, inhaler_benefit_chart, inhaler_decoder_chart, prior_chart, attainable_chart, expanded_chart
 from treatment.plate_order import rank_figure
 from score import read_outcomes, score
 
@@ -230,13 +230,17 @@ def clinical_chart():
 def feature(name, body, path, chart, title, models):
     blocks = body.split("\n\n")
     if name == "Drug search":
-        if len(blocks) != 18 or any(not blocks[i].startswith("### ") for i in (0, 6, 9, 11)):
+        if len(blocks) != 21 or any(not blocks[i].startswith("### ") for i in (0, 6, 9, 12, 14)):
             raise ValueError("Expected trials, follow-up and lab screen. See research/PROTOCOL.md")
         (
             verdict, finding, comparison, trial_figure, joint, link_figure,
+            metabolic_head, metabolic_text, metabolic_figure,
             rv_head, rv_text, rv_figure, follow, evidence,
             lab, counts, lab_figure, update, checks, scope, links,
         ) = blocks
+        if not metabolic_figure.startswith("![") or not metabolic_figure.endswith("](docs/metabolic.svg)"):
+            raise ValueError("Missing diabetes medicine comparison")
+        metabolic_alt = escape(metabolic_figure[2:metabolic_figure.rindex("](")])
         if not link_figure.startswith("![") or not link_figure.endswith("](docs/inhaler-benefit.svg)"):
             raise ValueError("Missing 24-week comparison")
         if not rv_figure.startswith("![") or not rv_figure.endswith("](docs/revefenacin.svg)"):
@@ -266,6 +270,18 @@ def feature(name, body, path, chart, title, models):
   <figure>
     <a class="enlarge" href="inhaler-benefit.svg" aria-label="Open full-size chart. {joint_alt}">
       <img src="inhaler-benefit.svg" width="540" height="475" alt="{joint_alt}">
+    </a>
+  </figure>
+</section>
+<section class="wrap priority" id="diabetes-medicines">
+  <div>
+    <p class="eyebrow">Looking for a new use</p>
+    <h2>{escape(metabolic_head[4:])}</h2>
+    {render(metabolic_text)}
+  </div>
+  <figure>
+    <a class="enlarge" href="metabolic.svg" aria-label="Open full-size chart. {metabolic_alt}">
+      <img src="metabolic.svg" width="540" height="550" alt="{metabolic_alt}">
     </a>
   </figure>
 </section>
@@ -471,6 +487,7 @@ def build():
         ),
         ROOT / "docs/order.svg": rank_figure.chart().svg(),
         ROOT / "docs/inverse.svg": inverse_chart.render(),
+        ROOT / "docs/metabolic.svg": metabolic_chart.render(),
         ROOT / "docs/revefenacin.svg": revefenacin_chart.render(),
         ROOT / "docs/inhaler-benefit.svg": inhaler_benefit_chart.render(),
         ROOT / "docs/inhaler-decoder.svg": inhaler_decoder_chart.render(),

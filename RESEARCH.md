@@ -14,6 +14,12 @@
 
 ![In ETHOS, 5.8 to 9.2 more people per 100 improved without a pneumonia record if both analyses used the same groups. Allowing different groups widens the range to 0.7 to 15.1. Counting responses after people stopped treatment makes it −0.9 to 13.5.](docs/inhaler-benefit.svg)
 
+### Could a diabetes drug prevent COPD flare-ups?
+
+**Worth a direct test.** Serious reports labeled COPD were less common on SGLT drugs in 16 of 24 follow-up trials that recorded any. Chance could explain the difference. We also saw more reports of a dangerous acid buildup in the blood. Our model’s top pick, **empagliflozin**, needs a trial measuring flare-ups. [Compare the evidence](research/treatment/current_v17/METABOLIC.md)
+
+![Serious COPD reports in new trials. The odds ratios were 0.92 for canagliflozin, 0.72 for SGLT drugs together and 0.68 for empagliflozin. Every 95% interval includes equal odds.](docs/metabolic.svg)
+
 ### Did our revefenacin pick hold up?
 
 **More people reported better breathing-related health on revefenacin.** At the strength sold in the US, about **11 more per 100 assessed** improved compared with placebo after 12 weeks. Missing results for 284 of 1,070 people could change that conclusion. Our first ParticleGAN ranking put this existing COPD drug second of 25. A later version put it 13th. [Compare three trials](research/treatment/current_v17/REVEFENACIN.md) · [Why the rank changed](research/treatment/current_v17/SECOND_GENE.md)
@@ -4420,6 +4426,42 @@ COPD · low growth in airway cells. One hit means a laboratory warning that need
 | Without labs / Starting winner | 0 / 20 | 0 |
 | Without other assays / Example mean | 0 / 20 | 0 |
 
+### Which medicine in each of 13 trials had fewer serious reports?
+
+An exact two-sided 95% interval below equal odds for the chosen medicine on “Chronic obstructive pulmonary disease”. Retain all missing or inconclusive outcomes. Development comparison. One decision per trial. Same medicines may recur. A tie uses a slot and stays unresolved. Do not treat slots as independent treatments. [Source](research/treatment/current_v17/ADDITIONAL_PLAN.md) · [Registered lists](research/rounds/2026-12-21-additional-pairs/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Alphabetical | 0 / 13 | 13 |
+| Compressed target | 0 / 13 | 13 |
+| Compressed · Both signs | 0 / 13 | 13 |
+| Compressed · Even points | 0 / 13 | 13 |
+| Compressed · First gene replay | 0 / 13 | 13 |
+| Compressed · Negative only | 0 / 13 | 13 |
+| Compressed · Odd points | 0 / 13 | 13 |
+| Compressed · Positive only | 0 / 13 | 13 |
+| Compressed · Subtract reference | 0 / 13 | 13 |
+| Measured target | 0 / 13 | 13 |
+| Measured · Both signs | 0 / 13 | 13 |
+| Measured · Even points | 0 / 13 | 13 |
+| Measured · First gene replay | 0 / 13 | 13 |
+| Measured · Negative only | 0 / 13 | 13 |
+| Measured · Odd points | 0 / 13 | 13 |
+| Measured · Positive only | 0 / 13 | 13 |
+| Measured · Subtract reference | 0 / 13 | 13 |
+| Number of drugs | 0 / 13 | 13 |
+| Other indications | 0 / 13 | 13 |
+| ParticleGAN target | 0 / 13 | 13 |
+| ParticleGAN · Both signs | 0 / 13 | 13 |
+| ParticleGAN · Even points | 0 / 13 | 13 |
+| ParticleGAN · First gene replay | 0 / 13 | 13 |
+| ParticleGAN · Negative only | 0 / 13 | 13 |
+| ParticleGAN · Odd points | 0 / 13 | 13 |
+| ParticleGAN · Positive only | 0 / 13 | 13 |
+| ParticleGAN · Subtract reference | 0 / 13 | 13 |
+| Reference target activity | 0 / 13 | 13 |
+| Study size | 0 / 13 | 13 |
+
 ### Testing a fifth choice by agreement
 
 Active in both CFTR variant follow-ups. A missing result earns no pass. Retrospective. Five choices per held group of chemical families. Earlier assay results were known. [Source](research/treatment/current_v17/AGREEMENT_PLAN.md) · [Registered lists](research/rounds/2026-12-21-agreement/picks.json)
@@ -4916,6 +4958,72 @@ A positive direct airway RNA score in both lab measurements. Retrospective. Same
 | Combined · measured | 2 / 10 | 0 |
 | Reverse · measured | 2 / 10 | 0 |
 | Opposite | 1 / 10 | 0 |
+
+### Does covering all four targets change which medicines we would test?
+
+Fewer serious reports coded “Chronic obstructive pulmonary disease” in at least two informative trials, with a pooled upper 95% odds ratio limit below one. Secondary airway check. The earlier target coverage was known. Drugs with the same target tie. Use the same serious reports as the whole-lung comparison. [Source](research/treatment/current_v17/METABOLIC_AIRWAY.md) · [Registered lists](research/rounds/2026-12-21-metabolic-airway/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Alphabetical | 1 / 3 | 2 |
+| Compressed target | 0 / 3 | 2 |
+| Measured target | 0 / 3 | 2 |
+| Number of drugs | 0 / 3 | 2 |
+| Other indications | 0 / 3 | 3 |
+| ParticleGAN target | 0 / 3 | 2 |
+| Reference target activity | 0 / 3 | 3 |
+| Study size | 0 / 3 | 3 |
+
+### Which three of nine small molecules merit a closer look at serious event reports?
+
+Fewer serious reports coded “Chronic obstructive pulmonary disease” in at least two informative trials, with a pooled upper 95% odds ratio limit below one. Retrospective. Trials for other conditions. Unknown includes absent or inconclusive reports. A flag only merits review. Target ties use alphabetical order. [Source](research/treatment/current_v17/METABOLIC_PLAN.md) · [Registered lists](research/rounds/2026-12-21-metabolic-molecule/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Alphabetical | 1 / 3 | 2 |
+| Compressed target | 1 / 3 | 2 |
+| Measured target | 1 / 3 | 2 |
+| ParticleGAN target | 1 / 3 | 2 |
+| Reference target activity | 1 / 3 | 2 |
+| Compressed · Both signs | 0 / 3 | 2 |
+| Compressed · Even points | 0 / 3 | 2 |
+| Compressed · First gene replay | 0 / 3 | 2 |
+| Compressed · Negative only | 0 / 3 | 3 |
+| Compressed · Odd points | 0 / 3 | 3 |
+| Compressed · Positive only | 0 / 3 | 2 |
+| Compressed · Subtract reference | 0 / 3 | 2 |
+| Measured · Both signs | 0 / 3 | 3 |
+| Measured · Even points | 0 / 3 | 3 |
+| Measured · First gene replay | 0 / 3 | 3 |
+| Measured · Negative only | 0 / 3 | 2 |
+| Measured · Odd points | 0 / 3 | 3 |
+| Measured · Positive only | 0 / 3 | 3 |
+| Measured · Subtract reference | 0 / 3 | 2 |
+| Number of drugs | 0 / 3 | 2 |
+| Other indications | 0 / 3 | 2 |
+| ParticleGAN · Both signs | 0 / 3 | 3 |
+| ParticleGAN · Even points | 0 / 3 | 3 |
+| ParticleGAN · First gene replay | 0 / 3 | 3 |
+| ParticleGAN · Negative only | 0 / 3 | 3 |
+| ParticleGAN · Odd points | 0 / 3 | 2 |
+| ParticleGAN · Positive only | 0 / 3 | 3 |
+| ParticleGAN · Subtract reference | 0 / 3 | 2 |
+| Study size | 0 / 3 | 2 |
+
+### Which three of all 15 medicines merit a closer look at serious event reports?
+
+Fewer serious reports coded “Chronic obstructive pulmonary disease” in at least two informative trials, with a pooled upper 95% odds ratio limit below one. Retrospective. Trials for other conditions. Unknown includes absent or inconclusive reports. A flag only merits review. Target ties use alphabetical order. [Source](research/treatment/current_v17/METABOLIC_PLAN.md) · [Registered lists](research/rounds/2026-12-21-metabolic-target/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Alphabetical | 1 / 3 | 2 |
+| Compressed target | 0 / 3 | 3 |
+| Measured target | 0 / 3 | 3 |
+| Number of drugs | 0 / 3 | 2 |
+| Other indications | 0 / 3 | 3 |
+| ParticleGAN target | 0 / 3 | 3 |
+| Reference target activity | 0 / 3 | 3 |
+| Study size | 0 / 3 | 3 |
 
 ### Which five compounds would we pick if medicines had their own slots?
 

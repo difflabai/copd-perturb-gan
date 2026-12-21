@@ -13,7 +13,7 @@ import decision
 from treatment.acetylcysteine import conditional_display
 import explorer
 import figures
-from treatment.current_v17 import calibration_chart, inverse_chart, revefenacin_chart, inhaler_benefit_chart, inhaler_decoder_chart, prior_chart, attainable_chart, expanded_chart
+from treatment.current_v17 import calibration_chart, inverse_chart, metabolic_chart, revefenacin_chart, inhaler_benefit_chart, inhaler_decoder_chart, prior_chart, attainable_chart, expanded_chart
 from treatment.plate_order import rank_figure
 from build import Anchors, clinical_chart, comparators_chart, everyday_chart, full_chart, inhaler_chart, second_gene_chart, study
 from charts import bars, read
@@ -22,6 +22,16 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class ReportTests(unittest.TestCase):
+    def test_metabolic_chart(self):
+        self.assertIn("current_v17/METABOLIC.md", (ROOT / "docs/index.html").read_text())
+        image = metabolic_chart.render()
+        self.assertEqual((ROOT / "docs/metabolic.svg").read_text(), image)
+        self.assertEqual(ET.fromstring(image).get("role"), "img")
+        self.assertIn("equal odds", image)
+        site = (ROOT / "docs/index.html").read_text()
+        self.assertEqual(site.count('src="metabolic.svg"'), 1)
+        self.assertLess(site.index('src="metabolic.svg"'), site.index('id="trial-question"'))
+
     def test_revefenacin_chart(self):
         self.assertIn("current_v17/REVEFENACIN.md", (ROOT / "docs/index.html").read_text())
         image = revefenacin_chart.render()
