@@ -2,6 +2,10 @@
 
 **No. We found enough repeat measurements for 161 drugs, up from 124.** Only gemcitabine showed the gene change on every plate at two plausible concentrations. Growth fell sharply in other tests at nearby levels. We’d set it aside. [See every comparison](PLATES.md)
 
+## Did a wider search find a COPD candidate?
+
+**Thirteen of 20 still passed both airway tests.** ParticleGAN proposed 17 extra compounds. Five passed. None survived selection. Letting the proposals vote on one pick per group kept one of those five and cost another pass. A random forest found 16. [See the new choices](SIGNED.md)
+
 ## Did repeating the search help?
 
 **Extra training rounds added no airway passes.** ParticleGAN kept 18 of its first 20 choices. Thirteen passed both tests each time. A random forest got 16. No medicine on our lists made the final 20. [See which two choices changed](ITERATION.md) [What limited the search?](CHOICE.md)

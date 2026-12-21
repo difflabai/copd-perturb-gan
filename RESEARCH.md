@@ -52,7 +52,7 @@ Of 241 medicines tested at the same two levels, four changed gene activity enoug
 
 After we fixed training, the model learned how lung cells differed in the first study. The average difference went the other way in a second study, even in the measured cells. [What we fixed in ParticleGAN](research/treatment/current_v17/LABELS.md) · [Repeat the training](research/treatment/current_v17/RELEASE.md#run-the-current-training-comparison)
 
-**Switching to the model found no extra positive trial.** Both lists used CellGemma. We changed the tissue pattern it started with.
+**The updated ParticleGAN list missed the one possible benefit.** We gave CellGemma the measured tissue pattern instead and it picked up that result.
 
 **We found no consistent advantage for ParticleGAN.** Its first ten picks had no repeat gene changes. Its second ten had one, crizotinib. Cell growth was also low. Only four of 428 medicines showed a repeat gene change in this test. All four had growth warnings. At two levels within the blood estimates, none of 85 medicines repeated the change at both. We gave 33 methods the same 428 medicines. For each of their ten picks, we compared the first lab plate with the remaining plates together. Crizotinib also missed the check that accounts for smoking history. In a separate check, we compared the same samples with all three patterns. Crizotinib matched another pattern more closely on one reading.
 
@@ -67,6 +67,10 @@ After we fixed training, the model learned how lung cells differed in the first 
 **How reliable were the earlier rankings?** We put two medicines side by side at the same level and asked which moved gene activity further in the desired direction. The first row shows how often the lab repeated the order. The others show how often each model matched the lab.
 
 ![At the high level the first and later plates agreed 64% of the time. At lower levels they agreed 57%. Both ParticleGAN retries matched 57% of the high-level comparisons.](docs/order.svg)
+
+**Thirteen of 20 still passed both airway tests.** ParticleGAN proposed 17 extra compounds. Five passed. None survived selection. Letting the proposals vote on one pick per group kept one of those five and cost another pass. A random forest found 16. [See the new choices](research/treatment/current_v17/SIGNED.md)
+
+![The earlier rule, the wider search and a vote all found 13 airway passes in 20. The random forest got 16.](docs/signed.svg)
 
 **We recovered 37 more drug comparisons. None passed both checks.** Across 161 drugs, only gemcitabine repeated the gene change at two levels. Other tests showed much less cell growth. [See which drugs came close](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md)
 
@@ -4191,6 +4195,78 @@ Favorable estimate on one specified primary measure with a two-sided P below 0.0
 | Enrollment | 1 / 4 | 0 |
 | ParticleGAN v21 | 1 / 4 | 2 |
 
+### Allowing negative weights in the search
+
+Active in both CFTR variant follow-ups. A missing result earns no pass. Retrospective. Five choices per held group of chemical families. Earlier assay results were known. [Source](research/treatment/current_v17/SIGNED_PLAN.md) · [Registered lists](research/rounds/2026-12-20-signed/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Forest | 16 / 20 | 0 |
+| Joint Full forest | 16 / 20 | 0 |
+| Local | 15 / 20 | 0 |
+| Local round 1 | 15 / 20 | 0 |
+| Local round 3 | 15 / 20 | 0 |
+| Minimum Full forest | 15 / 20 | 0 |
+| Minimum Full logistic | 15 / 20 | 0 |
+| Product Full forest | 15 / 20 | 0 |
+| Product Full logistic | 15 / 20 | 0 |
+| Stack forest | 15 / 20 | 0 |
+| Average First logistic | 14 / 20 | 0 |
+| Average Full forest | 14 / 20 | 0 |
+| Average Full logistic | 14 / 20 | 0 |
+| Covariance | 14 / 20 | 0 |
+| Covariance round 1 | 14 / 20 | 0 |
+| Earlier ParticleGAN | 14 / 20 | 0 |
+| Full logistic | 14 / 20 | 0 |
+| Joint Full logistic | 14 / 20 | 0 |
+| Local round 2 | 14 / 20 | 0 |
+| Positive Fixed examples | 14 / 20 | 0 |
+| Product First logistic | 14 / 20 | 0 |
+| Covariance round 2 | 13 / 20 | 0 |
+| Covariance round 3 | 13 / 20 | 0 |
+| First logistic | 13 / 20 | 0 |
+| Fixed examples | 13 / 20 | 0 |
+| Fixed examples round 1 | 13 / 20 | 0 |
+| Fixed examples round 2 | 13 / 20 | 0 |
+| Fixed examples round 3 | 13 / 20 | 0 |
+| Fresh round 1 | 13 / 20 | 0 |
+| Fresh round 2 | 13 / 20 | 0 |
+| Fresh round 3 | 13 / 20 | 0 |
+| Full ridge | 13 / 20 | 0 |
+| Joint First logistic | 13 / 20 | 0 |
+| ParticleGAN | 13 / 20 | 0 |
+| ParticleGAN 251 | 13 / 20 | 0 |
+| Positive Covariance | 13 / 20 | 0 |
+| Positive Fresh | 13 / 20 | 0 |
+| Positive Local | 13 / 20 | 0 |
+| Positive feedback | 13 / 20 | 0 |
+| Positive first round | 13 / 20 | 0 |
+| Product consensus | 13 / 20 | 0 |
+| Round 1 | 13 / 20 | 0 |
+| Round 3 | 13 / 20 | 0 |
+| Starting winner | 13 / 20 | 0 |
+| Equal vote | 12 / 20 | 0 |
+| Example mean | 12 / 20 | 0 |
+| Fresh | 12 / 20 | 0 |
+| Minimum First logistic | 12 / 20 | 0 |
+| ParticleGAN 22 | 12 / 20 | 0 |
+| Previous component search | 12 / 20 | 0 |
+| Round 2 | 12 / 20 | 0 |
+| Stack logistic | 12 / 20 | 0 |
+| Stack ridge | 12 / 20 | 0 |
+| Joint First boosting | 11 / 20 | 0 |
+| Joint First forest | 11 / 20 | 0 |
+| Minimum First forest | 11 / 20 | 0 |
+| Readable | 11 / 20 | 0 |
+| Average First boosting | 10 / 20 | 0 |
+| Minimum First boosting | 10 / 20 | 0 |
+| Deposited score | 9 / 20 | 0 |
+| Product First boosting | 9 / 20 | 0 |
+| Product First forest | 9 / 20 | 0 |
+| Average First forest | 6 / 20 | 0 |
+| Positive Shuffled | 5 / 20 | 0 |
+| Shuffled | 5 / 20 | 0 |
+
 ### COPD · low growth in airway cells · three cell screens
 
 COPD · low growth in airway cells. One hit means a laboratory warning that needs a tissue check. Four chemical family groups. Five picks per group. Other tissues supplied where stated. [Source](research/treatment/current_v17/THREE_FIT_PLAN.md) · [Registered lists](research/rounds/2026-12-20-three/picks.json)
@@ -4303,6 +4379,95 @@ COPD · low growth in airway cells. One hit means a laboratory warning that need
 | Without labs / ParticleGAN 251 | 0 / 20 | 0 |
 | Without labs / Starting winner | 0 / 20 | 0 |
 | Without other assays / Example mean | 0 / 20 | 0 |
+
+### Testing a fifth choice by agreement
+
+Active in both CFTR variant follow-ups. A missing result earns no pass. Retrospective. Five choices per held group of chemical families. Earlier assay results were known. [Source](research/treatment/current_v17/AGREEMENT_PLAN.md) · [Registered lists](research/rounds/2026-12-21-agreement/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Forest | 16 / 20 | 0 |
+| Joint Full forest | 16 / 20 | 0 |
+| Local | 15 / 20 | 0 |
+| Local change | 15 / 20 | 0 |
+| Local points | 15 / 20 | 0 |
+| Local round 1 | 15 / 20 | 0 |
+| Local round 3 | 15 / 20 | 0 |
+| Minimum Full forest | 15 / 20 | 0 |
+| Minimum Full logistic | 15 / 20 | 0 |
+| Product Full forest | 15 / 20 | 0 |
+| Product Full logistic | 15 / 20 | 0 |
+| Stack forest | 15 / 20 | 0 |
+| Average First logistic | 14 / 20 | 0 |
+| Average Full forest | 14 / 20 | 0 |
+| Average Full logistic | 14 / 20 | 0 |
+| Covariance | 14 / 20 | 0 |
+| Covariance round 1 | 14 / 20 | 0 |
+| Earlier ParticleGAN | 14 / 20 | 0 |
+| Fixed examples change | 14 / 20 | 0 |
+| Full logistic | 14 / 20 | 0 |
+| Initial agreement | 14 / 20 | 0 |
+| Joint Full logistic | 14 / 20 | 0 |
+| Local round 2 | 14 / 20 | 0 |
+| ParticleGAN points | 14 / 20 | 0 |
+| Positive Fixed examples | 14 / 20 | 0 |
+| Product First logistic | 14 / 20 | 0 |
+| Covariance points | 13 / 20 | 0 |
+| Covariance round 2 | 13 / 20 | 0 |
+| Covariance round 3 | 13 / 20 | 0 |
+| Covariance votes | 13 / 20 | 0 |
+| First logistic | 13 / 20 | 0 |
+| Fixed examples | 13 / 20 | 0 |
+| Fixed examples points | 13 / 20 | 0 |
+| Fixed examples round 1 | 13 / 20 | 0 |
+| Fixed examples round 2 | 13 / 20 | 0 |
+| Fixed examples round 3 | 13 / 20 | 0 |
+| Fixed examples votes | 13 / 20 | 0 |
+| Fresh round 1 | 13 / 20 | 0 |
+| Fresh round 2 | 13 / 20 | 0 |
+| Fresh round 3 | 13 / 20 | 0 |
+| Full ridge | 13 / 20 | 0 |
+| Joint First logistic | 13 / 20 | 0 |
+| Local votes | 13 / 20 | 0 |
+| ParticleGAN | 13 / 20 | 0 |
+| ParticleGAN 251 | 13 / 20 | 0 |
+| ParticleGAN votes | 13 / 20 | 0 |
+| Positive Covariance | 13 / 20 | 0 |
+| Positive Fresh | 13 / 20 | 0 |
+| Positive Local | 13 / 20 | 0 |
+| Positive feedback | 13 / 20 | 0 |
+| Positive first round | 13 / 20 | 0 |
+| Product consensus | 13 / 20 | 0 |
+| Round 1 | 13 / 20 | 0 |
+| Round 3 | 13 / 20 | 0 |
+| Signed winner | 13 / 20 | 0 |
+| Starting winner | 13 / 20 | 0 |
+| Covariance change | 12 / 20 | 0 |
+| Equal vote | 12 / 20 | 0 |
+| Example mean | 12 / 20 | 0 |
+| Fresh | 12 / 20 | 0 |
+| Minimum First logistic | 12 / 20 | 0 |
+| ParticleGAN 22 | 12 / 20 | 0 |
+| Previous component search | 12 / 20 | 0 |
+| Round 2 | 12 / 20 | 0 |
+| Stack logistic | 12 / 20 | 0 |
+| Stack ridge | 12 / 20 | 0 |
+| Fresh change | 11 / 20 | 0 |
+| Joint First boosting | 11 / 20 | 0 |
+| Joint First forest | 11 / 20 | 0 |
+| Minimum First forest | 11 / 20 | 0 |
+| Readable | 11 / 20 | 0 |
+| Average First boosting | 10 / 20 | 0 |
+| Minimum First boosting | 10 / 20 | 0 |
+| Deposited score | 9 / 20 | 0 |
+| Fresh votes | 9 / 20 | 0 |
+| Product First boosting | 9 / 20 | 0 |
+| Product First forest | 9 / 20 | 0 |
+| Fresh points | 7 / 20 | 0 |
+| Average First forest | 6 / 20 | 0 |
+| Positive Shuffled | 5 / 20 | 0 |
+| Shuffled | 5 / 20 | 0 |
+| Shuffled change | 4 / 20 | 0 |
 
 <!-- end follow-ups -->
 
