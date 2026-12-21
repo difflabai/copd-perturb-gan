@@ -14,13 +14,24 @@ import explorer
 import figures
 from treatment.current_v17 import calibration_chart, inverse_chart
 from treatment.plate_order import rank_figure
-from build import Anchors, clinical_chart, comparators_chart, everyday_chart, inhaler_chart, second_gene_chart, study
+from build import Anchors, clinical_chart, comparators_chart, everyday_chart, full_chart, inhaler_chart, second_gene_chart, study
 from charts import bars, read
 
 ROOT = Path(__file__).resolve().parents[1]
 
 
 class ReportTests(unittest.TestCase):
+    def test_long_decoder(self):
+        self.assertIn("current_v17/FULL_DECODER.md", (ROOT / "docs/index.html").read_text())
+        image = full_chart.render()
+        self.assertEqual((ROOT / "docs/decoder.svg").read_text(), image)
+        self.assertEqual(ET.fromstring(image).get("role"), "img")
+        n, k, rows = full_chart.rows()
+        self.assertEqual((n, k), (25, 4))
+        for col in range(5):
+            self.assertEqual(sorted(r[col] for _, r, _ in rows if r[col] <= k), list(range(1, k + 1)))
+        self.assertIn("8,192", image)
+
     def test_inverse_search(self):
         self.assertIn("current_v17/INVERSE.md", (ROOT / "docs/index.html").read_text())
         image = inverse_chart.render()
