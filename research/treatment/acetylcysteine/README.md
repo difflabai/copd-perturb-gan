@@ -1,5 +1,7 @@
 # Which COPD flare-ups account for the acetylcysteine result?
 
+**The narrowest lead is repeat flare-ups that require extra treatment without a hospital stay.** In one trial, we found 3.9 to 16.6 fewer of these per 100 people with acetylcysteine. This assumes the same attack has the same date in two records. A conflicting subtotal weakens that result. The trial found no clear benefit on total attacks or lung function. [How we counted](TIMING.md)
+
 **Test the burden of repeat treated attacks in people who already had a flare-up in the past year.** Two observations support that question. In a [two-year trial in China](https://www.nature.com/articles/s41467-024-51079-1), later episodes accounted for 72% of the observed difference in moderate or severe attacks. In a separate breakdown by prior history, most of the difference came from the smaller group with a previous flare-up. Whether these were the same people is unknown.
 
 ![Among 464 on NAC versus 460 on placebo, 23.9 versus 34.8 later attacks per 100. The estimated first-event curves overlap early.](episodes.png)
@@ -35,7 +37,7 @@ This comparison does not adjust for observation time. The [supplement](https://p
 
 The ratio of published rate ratios with vs without prior exacerbations was 0.73 (approximate 95% CI 0.51–1.04). For use vs no use of baseline COPD medication it was 0.78 (0.49–1.26). Ever vs never smoking gave 0.63 (0.40–0.99) but the smallest of six Holm-adjusted P values was 0.28. The source classified all three subgroup questions as exploratory. **No validated rule for choosing recipients emerged.** [All six approximate interactions](interactions.csv)
 
-Two of [36 count checks](splits.csv) fail. The NAC treated counts by baseline medication add to 257, ten above the overall 247, and all attacks by smoking add to 517, twenty above 497. The other five subgroup partitions reproduce each overall total. Substituting 257 only as a stress test still leaves 68% of the treated gap in later events. It changes what can be inferred specifically about later nonhospital episodes. [Bounds and sensitivity](bounds.csv) · [Questions for the investigators](CLARIFICATION.md)
+Two of [36 count checks](splits.csv) fail. The NAC treated counts by baseline medication add to 257, ten above the overall 247, and all attacks by smoking add to 517, twenty above 497. The other five subgroup partitions reproduce each overall total. Substituting 257 only as a stress test still leaves 68% of the treated gap in later events. Using the dates of first events narrows what can be inferred about repeat moderate attacks. [Check the assumptions](TIMING.md) [Bounds and sensitivity](bounds.csv) · [Questions for the investigators](CLARIFICATION.md)
 
 ## Is there an independent reason to test this?
 

@@ -60,9 +60,23 @@
   <div>
     <p><strong>We couldn’t tell.</strong> We compared airway samples from 36 people with COPD. Google’s <strong>CellGemma</strong> with <strong>ParticleGAN 0.19.0</strong> matched budesonide best among nine drugs. Leave out one gene and it fell to eighth. Smoking history didn’t clearly separate the responses. We still need to measure who breathes easier. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/INHALER.md">See what changed the ranking</a></p>
 
-    <p>Our earlier list of 25 drugs missed a possible benefit with <strong>revefenacin</strong>. That result weakened after accounting for other tests. For a new lead, we’d check whether <strong>acetylcysteine</strong> prevents repeat flare-ups in former smokers. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/SECOND_GENE.md">Earlier ranking</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/acetylcysteine/README.md">Repeat flare-ups</a></p>
+    <p>Our earlier list of 25 drugs missed a possible benefit with <strong>revefenacin</strong>. That result weakened after accounting for other tests. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/SECOND_GENE.md">Earlier ranking</a></p>
 
   </div>
+</section>
+
+<section class="wrap priority" id="repeat-attacks">
+  <div>
+    <p class="eyebrow">Our next trial question</p>
+    <h2>Could acetylcysteine prevent repeat flare-ups?</h2>
+    <p><strong>Worth checking in another trial.</strong> We counted moderate attacks after a first treated flare-up. The acetylcysteine group had fewer of these in a two-year study. The trial found no clear benefit for total attacks or lung function.</p>
+    <p>We’d focus on people with a previous attack who use daily inhalers. We still need direct evidence in that group. There was no clear drop in hospital admissions.</p>
+    <p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/acetylcysteine/TIMING.md">Check our calculation</a> · <a href="episode-ranges.csv">All ranges (CSV)</a> · <a href="https://www.nature.com/articles/s41467-024-51079-1">Trial report</a></p>
+  </div>
+  <figure>
+    <a href="episode-ranges.svg"><img src="episode-ranges.svg" width="448" height="334" alt="The main counts allow 3.9 to 16.6 fewer repeat moderate attacks per 100 people with acetylcysteine. The conflicting subtotal allows 1.7 to 14.5 fewer. Allowing a five-day difference between dates in the second calculation widens the range to include zero." style="width:100%;max-width:32rem;height:auto"></a>
+    <figcaption>Two counts in the study differ by 10 attacks. We checked both for the same 924 people. If dates for one attack can differ by five days, the second count also allows no difference. One person can have several attacks.</figcaption>
+  </figure>
 </section>
 <section class="wrap comparison lab" id="lab-result">
   <div class="finding">
@@ -1027,7 +1041,7 @@
 <p>In PANTHEON, the acetylcysteine group had an estimated <strong>23 fewer flare-ups per 100 people</strong> than the placebo group by day 360. Second and third attacks accounted for <strong>18 of those 23</strong>.</p>
 <p><img src="people.svg" alt="From the trial curves, an estimated 5.1 fewer first, 10.4 fewer second and 7.7 fewer third flare-ups per 100 people with acetylcysteine." /></p>
 <p>We counted up to three attacks per person from published curves. A <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/acetylcysteine/README.md">second trial</a> found no clear benefit for total flare-ups or lung function.</p>
-<p><strong>For people using daily inhalers, can acetylcysteine prevent repeat attacks that need medical care?</strong></p>
+<p>We <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/acetylcysteine/TIMING.md">compared the dates of first attacks and first admissions</a> in that second trial. Fewer moderate attacks followed a first treated attack with acetylcysteine, assuming matching dates. We still need to check this in people with a recent flare-up who use daily inhalers.</p>
 <p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/acetylcysteine/pantheon/README.md">How we counted</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/24621680/">Original trial</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/trial_effects/TRIALS.md">21 placebo comparisons and harms</a></p>
 </section>
 <section id="in-the-lab" class="level3">

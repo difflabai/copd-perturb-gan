@@ -10,7 +10,11 @@
 
 **We couldn’t tell.** We compared airway samples from 36 people with COPD. Google’s **CellGemma** with **ParticleGAN 0.19.0** matched budesonide best among nine drugs. Leave out one gene and it fell to eighth. Smoking history didn’t clearly separate the responses. We still need to measure who breathes easier. [See what changed the ranking](research/treatment/current_v17/INHALER.md)
 
-Our earlier list of 25 drugs missed a possible benefit with **revefenacin**. That result weakened after accounting for other tests. For a new lead, we’d check whether **acetylcysteine** prevents repeat flare-ups in former smokers. [Earlier ranking](research/treatment/current_v17/SECOND_GENE.md) · [Repeat flare-ups](research/treatment/acetylcysteine/README.md)
+Our earlier list of 25 drugs missed a possible benefit with **revefenacin**. That result weakened after accounting for other tests. [Earlier ranking](research/treatment/current_v17/SECOND_GENE.md)
+
+## Could acetylcysteine prevent repeat flare-ups?
+
+**Worth testing in another trial.** We counted moderate attacks after a first treated flare-up. With matching dates, the study records allow **3.9 to 16.6 fewer attacks per 100 people** on acetylcysteine. The trial found no clear benefit for total attacks or lung function. [Check the conflicting totals and the timing assumption](research/treatment/acetylcysteine/TIMING.md)
 
 [Open the report](https://difflabai.github.io/copd-perturb-gan/) · [Look up 529 medicines](https://difflabai.github.io/copd-perturb-gan/#medicines) · [Compare the three searches](https://difflabai.github.io/copd-perturb-gan/searches/)
 

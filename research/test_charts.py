@@ -174,6 +174,20 @@ class ReportTests(unittest.TestCase):
         for name in names:
             self.assertEqual(treatments.count(f"](../../docs/{name})"), 1)
 
+    def test_episode_counts(self):
+        site = (ROOT / "docs/index.html").read_text()
+        self.assertLess(site.index('id="repeat-attacks"'), site.index('id="lab-result"'))
+        self.assertIn("two-year study", site)
+        self.assertIn("five days", site)
+        self.assertEqual(site.count('src="episode-ranges.svg"'), 1)
+        chart = (ROOT / "docs/episode-ranges.svg").read_text()
+        for text in ["3.9 to 16.6 fewer", "1.7 to 14.5 fewer", "Chance could also explain"]:
+            self.assertIn(text, chart)
+        self.assertEqual(
+            (ROOT / "docs/episode-ranges.csv").read_bytes(),
+            (ROOT / "research/treatment/acetylcysteine/episode_ranges.csv").read_bytes(),
+        )
+
     def test_external_growth_check(self):
         site = (ROOT / "docs/index.html").read_text()
         for name, source in [("growth", "coverage"), ("new-tests", "proposed")]:
