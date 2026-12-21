@@ -59,6 +59,8 @@ We checked medicines listed in the US or Canada. We needed two reliable lab read
 
 **Thirteen of 20 still passed both airway tests.** ParticleGAN proposed 17 extra compounds. Five passed. None survived selection. Letting the proposals vote on one pick per group kept one of those five and cost another pass. A random forest found 16. [See the new choices](current_v17/SIGNED.md)
 
+**Only one of three familiar hits could reach our top five.** We missed vorinostat even though it could reach fourth. No mix of the 16 scores could get quinestrol or semaxanib in. These tests don’t establish a benefit for breathing. [What our search could reach](current_v17/ATTAINABLE.md)
+
 [Did feedback help?](current_v17/ITERATION.md) · [What happened in a second lab?](current_v17/SPIN.md) · [More model tests](current_v17/README.md) · [Earlier results](../../HISTORY.md)
 
 <details>
