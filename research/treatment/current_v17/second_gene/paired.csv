@@ -1,0 +1,77 @@
+panel,method,against,required,overlap,observed,minimum,maximum,boot_low,boot_high,share_diff,share_low,share_high,added,removed
+daily,balanced_generated,generated,True,2,0,-2,2,0,0,-0.40000000000000002,-2.7999999999999998,1.2000000000000002,tiotropium|tadalafil,nemiralisib|alvelestat
+daily,balanced_generated,direct,True,2,0,-2,2,0,0,-0.59999999999999998,-2.2000000000000002,0.79999999999999993,tiotropium|tadalafil,glycopyrronium|alvelestat
+daily,balanced_generated,projected,True,2,0,-2,2,0,0,-0.40000000000000002,-2.7999999999999998,1.2000000000000002,tiotropium|tadalafil,nemiralisib|alvelestat
+daily,balanced_generated,abundance,True,0,0,-2,2,0,0,0,-2,2,umeclidinium|aclidinium|tiotropium|tadalafil,indacaterol|formoterol|arformoterol|olodaterol
+daily,balanced_generated,other,True,0,0,-3,2,0,0,0,-2.5,2,umeclidinium|aclidinium|tiotropium|tadalafil,indacaterol|mometasone_furoate|formoterol|arformoterol
+daily,balanced_generated,popularity,True,0,0,-2,2,0,0,0,-2,2,umeclidinium|aclidinium|tiotropium|tadalafil,indacaterol|formoterol|arformoterol|olodaterol
+daily,balanced_generated,enrolled,True,2,0,-2,1,0,0,0,-2,1,umeclidinium|tadalafil,glycopyrronium|formoterol
+daily,balanced_generated,alphabetical,True,1,0,-1,2,0,0,0,-1,2,umeclidinium|tiotropium|tadalafil,arformoterol|alvelestat|AZD7624
+daily,balanced_generated,gene_generated,True,2,-1,-2,0,-3,0,-1,-2,0,aclidinium|tiotropium,indacaterol|revefenacin
+daily,balanced_generated,delta_generated,True,1,-1,-3,1,-3,0,-1,-3,1,aclidinium|tiotropium|tadalafil,danirixin|alvelestat|revefenacin
+daily,balanced_generated,blood_324136_generated,True,1,-1,-1,0,-3,0,-1,-1,0,umeclidinium|aclidinium|tiotropium,revefenacin|ensifentrine|olodaterol
+daily,balanced_generated,cross_generated,True,2,-1,-1,0,-3,0,-1,-1,0,aclidinium|tiotropium,revefenacin|ensifentrine
+daily,balanced_generated,gene_direct,True,1,-1,-2,0,-3,0,-1,-2,0,umeclidinium|aclidinium|tiotropium,indacaterol|revefenacin|ensifentrine
+daily,balanced_generated,delta_direct,True,0,-1,-3,1,-3,0,-1,-3,1,umeclidinium|aclidinium|tiotropium|tadalafil,theophylline|losartan|revefenacin|MK0873
+daily,balanced_generated,blood_324136_direct,True,0,-1,-2,1,-3,0,-1,-2,1,umeclidinium|aclidinium|tiotropium|tadalafil,revefenacin|ensifentrine|icenticaftor|olodaterol
+daily,balanced_generated,cross_direct,True,1,-1,-1,0,-3,0,-1,-1,0,umeclidinium|aclidinium|tiotropium,revefenacin|ensifentrine|olodaterol
+daily,balanced_generated,gene_projected,True,2,-1,-2,0,-3,0,-1,-2,0,aclidinium|tiotropium,indacaterol|revefenacin
+daily,balanced_generated,delta_projected,True,1,-1,-3,1,-3,0,-1,-3,1,aclidinium|tiotropium|tadalafil,danirixin|alvelestat|revefenacin
+daily,balanced_generated,blood_324136_projected,True,0,-1,-2,1,-3,0,-1,-2,1,umeclidinium|aclidinium|tiotropium|tadalafil,revefenacin|ensifentrine|MK0873|olodaterol
+daily,balanced_generated,cross_projected,True,1,-1,-2,0,-3,0,-1,-2,0,umeclidinium|aclidinium|tiotropium,revefenacin|ensifentrine|MK0873
+daily,balanced_generated,blood_324136_complete,True,0,-1,-2,1,-3,0,-1,-2,1,umeclidinium|aclidinium|tiotropium|tadalafil,revefenacin|ensifentrine|icenticaftor|olodaterol
+daily,balanced_generated,balanced_direct,True,2,-1,-1,-1,-3,0,-1,-1,-1,umeclidinium|aclidinium,revefenacin|ensifentrine
+daily,balanced_generated,balanced_projected,True,4,0,0,0,0,0,0,0,0,,
+daily,balanced_generated,positive_generated,False,2,-1,-2,0,-3,0,-1,-2,0,aclidinium|tiotropium,indacaterol|revefenacin
+daily,balanced_generated,positive_direct,False,1,-1,-2,0,-3,0,-1,-2,0,umeclidinium|aclidinium|tiotropium,indacaterol|revefenacin|ensifentrine
+daily,balanced_generated,positive_projected,False,2,-1,-2,0,-3,0,-1,-2,0,aclidinium|tiotropium,indacaterol|revefenacin
+daily,balanced_generated,negative_generated,False,3,0,0,1,0,0,0,0,1,tadalafil,olodaterol
+daily,balanced_generated,negative_direct,False,1,-1,-2,0,-3,0,-1,-2,0,umeclidinium|aclidinium|tadalafil,revefenacin|icenticaftor|olodaterol
+daily,balanced_generated,negative_projected,False,2,0,-2,1,0,0,0,-2,1,aclidinium|tadalafil,formoterol|icenticaftor
+daily,balanced_generated,odd_generated,False,3,-1,-1,-1,-3,0,-1,-1,-1,aclidinium,revefenacin
+daily,balanced_generated,odd_direct,False,2,-1,-1,-1,-3,0,-1,-1,-1,umeclidinium|aclidinium,revefenacin|ensifentrine
+daily,balanced_generated,odd_projected,False,3,-1,-1,-1,-3,0,-1,-1,-1,aclidinium,revefenacin
+daily,balanced_generated,even_generated,False,4,0,0,0,0,0,0,0,0,,
+daily,balanced_generated,even_direct,False,1,-1,-1,0,-3,0,-1,-1,0,umeclidinium|aclidinium|tiotropium,revefenacin|ensifentrine|olodaterol
+daily,balanced_generated,even_projected,False,4,0,0,0,0,0,0,0,0,,
+daily,balanced_generated,adjusted_generated,False,2,0,-2,1,0,0,0,-2,1,aclidinium|tadalafil,ivacaftor|danirixin
+daily,balanced_generated,adjusted_direct,False,0,-1,-3,1,-3,0,-1,-3,1,umeclidinium|aclidinium|tiotropium|tadalafil,theophylline|alvelestat|revefenacin|ensifentrine
+daily,balanced_generated,adjusted_projected,False,1,0,-2,2,0,0,0,-2,2,aclidinium|tiotropium|tadalafil,danirixin|ensifentrine|MK0873
+daily,balanced_generated,uncached_generated,False,2,-1,-2,0,-3,0,-1,-2,0,aclidinium|tiotropium,indacaterol|revefenacin
+daily,balanced_generated,uncached_direct,False,1,-1,-2,0,-3,0,-1,-2,0,umeclidinium|aclidinium|tiotropium,indacaterol|revefenacin|ensifentrine
+daily,balanced_generated,uncached_projected,False,2,-1,-2,0,-3,0,-1,-2,0,aclidinium|tiotropium,indacaterol|revefenacin
+primary,balanced_generated,generated,False,0,3,1,3,,,3,1,3,UMECLIDINIUM BROMIDE|ACLIDINIUM BROMIDE|TIOTROPIUM|REVEFENACIN,ROFLUMILAST|TETOMILAST|ENSIFENTRINE|MK-0873
+primary,balanced_generated,direct,False,2,1,1,1,,,1,1,1,TIOTROPIUM|REVEFENACIN,GLYCOPYRRONIUM BROMIDE|ALVELESTAT
+primary,balanced_generated,projected,False,0,3,1,3,,,3,1,3,UMECLIDINIUM BROMIDE|ACLIDINIUM BROMIDE|TIOTROPIUM|REVEFENACIN,ROFLUMILAST|TETOMILAST|ENSIFENTRINE|MK-0873
+primary,balanced_generated,abundance,False,0,1,1,1,,,1,1,1,UMECLIDINIUM BROMIDE|ACLIDINIUM BROMIDE|TIOTROPIUM|REVEFENACIN,INDACATEROL|FORMOTEROL|NEMIRALISIB|OLODATEROL
+primary,balanced_generated,separate,False,0,1,1,1,,,1,1,1,UMECLIDINIUM BROMIDE|ACLIDINIUM BROMIDE|TIOTROPIUM|REVEFENACIN,INDACATEROL|FORMOTEROL|NEMIRALISIB|OLODATEROL
+primary,balanced_generated,conditional,False,0,2,2,2,,,1.75,1.25,1.75,UMECLIDINIUM BROMIDE|ACLIDINIUM BROMIDE|TIOTROPIUM|REVEFENACIN,GLYCOPYRRONIUM BROMIDE|ROFLUMILAST|DAROTROPIUM BROMIDE|ICENTICAFTOR
+primary,balanced_generated,popularity,False,1,0,0,0,,,4.4408920985006262e-16,4.4408920985006262e-16,4.4408920985006262e-16,ACLIDINIUM BROMIDE|TIOTROPIUM|REVEFENACIN,INDACATEROL|FORMOTEROL|OLODATEROL
+primary,balanced_generated,other,False,1,0,0,0,,,4.4408920985006262e-16,4.4408920985006262e-16,4.4408920985006262e-16,ACLIDINIUM BROMIDE|TIOTROPIUM|REVEFENACIN,INDACATEROL|FORMOTEROL|OLODATEROL
+primary,balanced_generated,enrolled,False,1,3,3,3,,,3,3,3,UMECLIDINIUM BROMIDE|ACLIDINIUM BROMIDE|REVEFENACIN,ROFLUMILAST|NEMIRALISIB|ICENTICAFTOR
+primary,balanced_generated,gene_generated,False,2,0,0,0,,,0,0,0,ACLIDINIUM BROMIDE|TIOTROPIUM,INDACATEROL|DAROTROPIUM BROMIDE
+primary,balanced_generated,gene_direct,False,1,1,1,1,,,1,1,1,UMECLIDINIUM BROMIDE|ACLIDINIUM BROMIDE|TIOTROPIUM,INDACATEROL|ROFLUMILAST|ENSIFENTRINE
+primary,balanced_generated,gene_projected,False,3,0,0,0,,,0,0,0,ACLIDINIUM BROMIDE,DAROTROPIUM BROMIDE
+primary,balanced_generated,delta_generated,False,2,1,1,1,,,1,1,1,ACLIDINIUM BROMIDE|TIOTROPIUM,DAROTROPIUM BROMIDE|ALVELESTAT
+primary,balanced_generated,delta_direct,False,1,2,1,2,,,2,1,2,UMECLIDINIUM BROMIDE|ACLIDINIUM BROMIDE|TIOTROPIUM,GLYCOPYRRONIUM BROMIDE|ROFLUMILAST|MK-0873
+primary,balanced_generated,delta_projected,False,2,1,1,1,,,1,1,1,ACLIDINIUM BROMIDE|TIOTROPIUM,DAROTROPIUM BROMIDE|ALVELESTAT
+primary,balanced_generated,balanced_direct,False,2,0,0,0,,,0,0,0,UMECLIDINIUM BROMIDE|ACLIDINIUM BROMIDE,INDACATEROL|ENSIFENTRINE
+primary,balanced_generated,balanced_projected,False,4,0,0,0,,,0,0,0,,
+primary,balanced_generated,positive_generated,False,2,0,0,0,,,0,0,0,ACLIDINIUM BROMIDE|TIOTROPIUM,INDACATEROL|DAROTROPIUM BROMIDE
+primary,balanced_generated,positive_direct,False,1,1,1,1,,,1,1,1,UMECLIDINIUM BROMIDE|ACLIDINIUM BROMIDE|TIOTROPIUM,INDACATEROL|ROFLUMILAST|ENSIFENTRINE
+primary,balanced_generated,positive_projected,False,2,0,0,0,,,0,0,0,ACLIDINIUM BROMIDE|TIOTROPIUM,INDACATEROL|DAROTROPIUM BROMIDE
+primary,balanced_generated,negative_generated,False,3,0,0,0,,,0,0,0,REVEFENACIN,OLODATEROL
+primary,balanced_generated,negative_direct,False,2,1,1,1,,,1,1,1,UMECLIDINIUM BROMIDE|ACLIDINIUM BROMIDE,ICENTICAFTOR|OLODATEROL
+primary,balanced_generated,negative_projected,False,2,1,1,1,,,1,1,1,ACLIDINIUM BROMIDE|REVEFENACIN,FORMOTEROL|ICENTICAFTOR
+primary,balanced_generated,odd_generated,False,3,0,0,0,,,0,0,0,ACLIDINIUM BROMIDE,DAROTROPIUM BROMIDE
+primary,balanced_generated,odd_direct,False,2,0,0,0,,,0,0,0,UMECLIDINIUM BROMIDE|ACLIDINIUM BROMIDE,INDACATEROL|ENSIFENTRINE
+primary,balanced_generated,odd_projected,False,4,0,0,0,,,0,0,0,,
+primary,balanced_generated,even_generated,False,3,0,0,0,,,0,0,0,REVEFENACIN,ENSIFENTRINE
+primary,balanced_generated,even_direct,False,1,0,0,0,,,0,0,0,UMECLIDINIUM BROMIDE|ACLIDINIUM BROMIDE|TIOTROPIUM,INDACATEROL|ENSIFENTRINE|OLODATEROL
+primary,balanced_generated,even_projected,False,3,0,0,0,,,0,0,0,REVEFENACIN,ENSIFENTRINE
+primary,balanced_generated,adjusted_generated,False,2,1,0,1,,,1,0,1,ACLIDINIUM BROMIDE|REVEFENACIN,DAROTROPIUM BROMIDE|MK-0873
+primary,balanced_generated,adjusted_direct,False,1,2,2,2,,,2,2,2,UMECLIDINIUM BROMIDE|ACLIDINIUM BROMIDE|TIOTROPIUM,ROFLUMILAST|ALVELESTAT|ENSIFENTRINE
+primary,balanced_generated,adjusted_projected,False,1,1,0,1,,,1,0,1,ACLIDINIUM BROMIDE|TIOTROPIUM|REVEFENACIN,DAROTROPIUM BROMIDE|ENSIFENTRINE|MK-0873
+primary,balanced_generated,uncached_generated,False,2,0,0,0,,,0,0,0,ACLIDINIUM BROMIDE|TIOTROPIUM,INDACATEROL|DAROTROPIUM BROMIDE
+primary,balanced_generated,uncached_direct,False,1,1,1,1,,,1,1,1,UMECLIDINIUM BROMIDE|ACLIDINIUM BROMIDE|TIOTROPIUM,INDACATEROL|ROFLUMILAST|ENSIFENTRINE
+primary,balanced_generated,uncached_projected,False,2,0,0,0,,,0,0,0,ACLIDINIUM BROMIDE|TIOTROPIUM,INDACATEROL|DAROTROPIUM BROMIDE

@@ -1,10 +1,10 @@
 # Did we find a new way to make breathing easier in COPD?
 
-**We found no new treatment for COPD.** We compared **25 drugs**. Our two rankings both picked **revefenacin**, an existing COPD treatment. Its apparent benefit on a daily life questionnaire didn’t hold up after accounting for the other tests. Two of our four picks lacked a usable result.
+**We found no new treatment for COPD.** We ranked **25 drugs**. None of ParticleGAN’s four picks had a clear win on a breathing questionnaire. Two fell short and two lacked a usable test. The list based on measured tissue picked up one possible benefit with **revefenacin**. It didn’t hold up after accounting for other tests.
 
-We used Google’s **CellGemma** to rank drugs twice. One list used tissue patterns learned by **ParticleGAN 0.19.0**. The other used direct measurements. Each list picked four drugs. **Adding ParticleGAN found no extra leads.** [Check the doses, missing results and harms](current_v17/EVERYDAY.md) · [Compare the 18 pairs](current_v17/RECOVERY.md)
+We asked Google’s **CellGemma** which drugs might shift gene activity toward a healthier pattern. We now read both increases and decreases. One list uses tissue patterns learned by **ParticleGAN 0.19.0**, the other uses measurements. **Revefenacin dropped from second to fifth.** [Compare all 25 drugs](current_v17/SECOND_GENE.md) · [First test](current_v17/EVERYDAY.md) · [Repeat trials](current_v17/RECOVERY.md)
 
-![One possible benefit in four picks with either method. The two lists share revefenacin and the same two missing tests.](../../docs/everyday.svg)
+![Revefenacin fell from second to fifth of 25 on the ParticleGAN list. Measured tissue ranked it third. No other drug in the chart passed the trial test.](../../docs/second-gene.svg)
 
 ## Could acetylcysteine prevent repeat flare-ups?
 
