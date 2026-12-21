@@ -14,6 +14,12 @@
 
 ![In ETHOS, 5.8 to 9.2 more people per 100 improved without a pneumonia record if both analyses used the same groups. Allowing different groups widens the range to 0.7 to 15.1. Counting responses after people stopped treatment makes it −0.9 to 13.5.](docs/inhaler-benefit.svg)
 
+### Did better airflow mean easier daily life?
+
+**We got the direction right in 18 of 21 trials.** So did always picking the first treatment in our table. ParticleGAN missed all three gaps of four points or more on a 100-point lung health survey. [One inhaler comparison](research/treatment/current_v17/OUTSIDE.md) gave a more useful answer. In people with a recent flare-up, about **49 in 100** improved by at least four points on indacaterol with glycopyrronium versus **44 in 100** on salmeterol with fluticasone.
+
+![Indacaterol with glycopyrronium had a small average advantage. ParticleGAN predicted 0.83 and 0.73 points in two trials. People reported 0.80 and 1.20. An extra check gave 1.21 versus 1.23.](docs/outside.svg)
+
 ### Could we pick the best steroid for COPD flare-ups?
 
 **No.** ParticleGAN and CellGemma picked budesonide. [Rewriting the same number](research/treatment/current_v17/INHALER_PLASMA.md) could change our pick. In two trials, people with more eosinophils, a type of white blood cell, saw a larger drop in flare-ups. [Compare the groups, pneumonia and fractures](research/treatment/current_v17/INHALER_BONE.md)

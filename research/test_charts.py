@@ -13,7 +13,7 @@ import decision
 from treatment.acetylcysteine import conditional_display
 import explorer
 import figures
-from treatment.current_v17 import calibration_chart, inverse_chart, inhaler_bone_chart, other_trials_chart, linked_chart, notation_chart, metabolic_chart, revefenacin_chart, inhaler_benefit_chart, inhaler_decoder_chart, prior_chart, attainable_chart, expanded_chart
+from treatment.current_v17 import outside_chart, calibration_chart, inverse_chart, inhaler_bone_chart, other_trials_chart, linked_chart, notation_chart, metabolic_chart, revefenacin_chart, inhaler_benefit_chart, inhaler_decoder_chart, prior_chart, attainable_chart, expanded_chart
 from treatment.plate_order import rank_figure
 from build import Anchors, clinical_chart, comparators_chart, everyday_chart, full_chart, inhaler_chart, second_gene_chart, study
 from charts import bars, read
@@ -22,6 +22,15 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class ReportTests(unittest.TestCase):
+    def test_extra_trials_chart(self):
+        self.assertEqual((ROOT / "docs/outside.svg").read_text(), outside_chart.render())
+        site = (ROOT / "docs/index.html").read_text()
+        self.assertEqual(site.count('src="outside.svg"'), 1)
+        self.assertLess(site.index('id="drug-search"'), site.index('id="extra-trials"'))
+        self.assertLess(site.index('id="extra-trials"'), site.index('id="inhaler-benefit"'))
+        self.assertIn("/OUTSIDE.md", site)
+        self.assertTrue(all(len(r) == 3 for r in outside_chart.table()))
+
     def test_inhaler_bone_chart(self):
         self.assertIn("current_v17/INHALER_BONE.md", (ROOT / "docs/index.html").read_text())
         image = inhaler_bone_chart.render()
