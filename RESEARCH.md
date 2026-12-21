@@ -84,6 +84,10 @@ Of 241 medicines tested at the same two levels, four changed gene activity enoug
 
 ![Metolazone was fourth of 691 and the sole growth signal in five. It failed with fresh material.](docs/expanded.svg)
 
+**We cut the error in our first flare-up forecast by 17%.** That fixed a problem in how we trained ParticleGAN. We were still within 0.1% of using one curve for everyone. Treatment group alone could never give the 5% gain we were looking for in these records. [See the limit](research/treatment/acetylcysteine/CONDITIONAL.md)
+
+![Our model improved 0.09% over a single curve. Even with the answers, treatment group alone could only improve 0.46% on this test.](docs/first-attack-limit.svg)
+
 **Thirteen of 20 still passed both airway tests.** ParticleGAN proposed 17 extra compounds. Five passed. None survived selection. Letting the proposals vote on one pick per group kept one of those five and cost another pass. A random forest found 16. [See the new choices](research/treatment/current_v17/SIGNED.md)
 
 ![The earlier rule, the wider search and a vote all found 13 airway passes in 20. The random forest got 16.](docs/signed.svg)

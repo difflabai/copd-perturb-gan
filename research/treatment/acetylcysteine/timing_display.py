@@ -94,6 +94,7 @@ def section(url):
     <h2>Could acetylcysteine prevent repeat flare-ups?</h2>
     <p><strong>Worth checking in another trial.</strong> We counted moderate attacks after a first treated flare-up. The acetylcysteine group had fewer of these in a two-year study. The trial found no clear benefit for total attacks or lung function.</p>
     <p>We’d focus on people with a previous attack who use daily inhalers. We still need direct evidence in that group. There was no clear drop in hospital admissions.</p>
+    <p><a href="{url}/blob/main/research/treatment/acetylcysteine/CONDITIONAL.md">Our first-attack forecast</a> could use only the assigned treatment.</p>
     <p><a href="{url}/blob/main/research/treatment/acetylcysteine/TIMING.md">Check our calculation</a> · <a href="episode-ranges.csv">All ranges (CSV)</a> · <a href="https://www.nature.com/articles/s41467-024-51079-1">Trial report</a></p>
   </div>
   <figure>
