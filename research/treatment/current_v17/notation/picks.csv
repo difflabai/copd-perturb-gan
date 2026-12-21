@@ -1,0 +1,777 @@
+panel,method,parent,trial,drug,rank,score,picked,rule,version,share,outcome,larger,safety_review,missing_safety,deaths_per_100,serious_per_100,warning,group
+daily,balanced_generated_original,CHEMBL1900528,NCT00528996,tiotropium,1,0.0095039608732654223,True,balanced_generated,original,1,unknown,no,,,-0.69711709055971349,-1.8265887118346136,,3
+daily,balanced_generated_original,CHEMBL779,NCT01862536,tadalafil,2,0.0085414325035668322,True,balanced_generated,original,1,unknown,unknown,deaths,,14.046822742474916,-13.377926421404684,,11
+daily,balanced_generated_original,CHEMBL1187833,NCT02184611,umeclidinium,3,0.0082510686909062214,True,balanced_generated,original,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,balanced_generated_original,CHEMBL1194325,NCT01462942,aclidinium,4,0.004041531794730731,True,balanced_generated,original,1,fail,no,,deaths,,-2.0297228544651231,,3
+daily,positive_generated_original,CHEMBL779,NCT01862536,tadalafil,1,0.037279741559432547,True,positive_generated,original,1,unknown,unknown,deaths,,14.046822742474916,-13.377926421404684,,11
+daily,positive_generated_original,CHEMBL3833319,NCT02459080,revefenacin,2,0.020524927749587776,True,positive_generated,original,1,pass,yes,,,-0.4784688995215311,-1.9815834612259637,,3
+daily,positive_generated_original,CHEMBL1187833,NCT02184611,umeclidinium,3,0.016618343622748378,True,positive_generated,original,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,positive_generated_original,CHEMBL1095777,NCT01727141,indacaterol,4,0.011198601633523229,True,positive_generated,original,1,unknown,no,,deaths,,1.9230769230769229,,1
+daily,negative_generated_original,CHEMBL1900528,NCT00528996,tiotropium,1,0.0064027143805252453,True,negative_generated,original,1,unknown,no,,,-0.69711709055971349,-1.8265887118346136,,3
+daily,negative_generated_original,CHEMBL1187833,NCT02184611,umeclidinium,2,0.0016832287707223804,True,negative_generated,original,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,negative_generated_original,CHEMBL605846,NCT00796653,olodaterol,3,0.001528481815887185,True,negative_generated,original,1,fail,no,,deaths,,-5.7703595011005149,,1
+daily,negative_generated_original,CHEMBL1194325,NCT01462942,aclidinium,4,0.00074309046987835364,True,negative_generated,original,1,fail,no,,deaths,,-2.0297228544651231,,3
+daily,adjusted_generated_original,CHEMBL3039531,NCT03034967,danirixin,1,0.013748277000419969,True,adjusted_generated,original,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,adjusted_generated_original,CHEMBL1187833,NCT02184611,umeclidinium,2,0.010266671639698736,True,adjusted_generated,original,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,adjusted_generated_original,CHEMBL1900528,NCT00528996,tiotropium,3,0.0085747636310234548,True,adjusted_generated,original,1,unknown,no,,,-0.69711709055971349,-1.8265887118346136,,3
+daily,adjusted_generated_original,CHEMBL2010601,NCT03085485,ivacaftor,4,0.0082021848929870814,True,adjusted_generated,original,1,unknown,no,deaths|serious,,5.5172413793103487,10.689655172413794,,7
+daily,balanced_direct_original,CHEMBL4594287,NCT04542057,ensifentrine,1,0.014865008942977237,True,balanced_direct,original,1,fail,no,,,0.45957023972177369,-0.21943443878607205,,5
+daily,balanced_direct_original,CHEMBL779,NCT01862536,tadalafil,2,0.013151315344044382,True,balanced_direct,original,1,unknown,unknown,deaths,,14.046822742474916,-13.377926421404684,,11
+daily,balanced_direct_original,CHEMBL3833319,NCT02459080,revefenacin,3,0.013082314600131248,True,balanced_direct,original,1,pass,yes,,,-0.4784688995215311,-1.9815834612259637,,3
+daily,balanced_direct_original,CHEMBL1900528,NCT00528996,tiotropium,4,0.010507523098748684,True,balanced_direct,original,1,unknown,no,,,-0.69711709055971349,-1.8265887118346136,,3
+daily,positive_direct_original,CHEMBL779,NCT01862536,tadalafil,1,0.039542258718563442,True,positive_direct,original,1,unknown,unknown,deaths,,14.046822742474916,-13.377926421404684,,11
+daily,positive_direct_original,CHEMBL1095777,NCT01727141,indacaterol,2,0.029063942033182088,True,positive_direct,original,1,unknown,no,,deaths,,1.9230769230769229,,1
+daily,positive_direct_original,CHEMBL3833319,NCT02459080,revefenacin,3,0.027426944822002502,True,positive_direct,original,1,pass,yes,,,-0.4784688995215311,-1.9815834612259637,,3
+daily,positive_direct_original,CHEMBL4594287,NCT04542057,ensifentrine,4,0.023256286195440925,True,positive_direct,original,1,fail,no,,,0.45957023972177369,-0.21943443878607205,,5
+daily,negative_direct_original,CHEMBL1900528,NCT00528996,tiotropium,1,0.0054013394737675241,True,negative_direct,original,1,unknown,no,,,-0.69711709055971349,-1.8265887118346136,,3
+daily,negative_direct_original,CHEMBL605846,NCT00796653,olodaterol,2,0.0026607660690352781,True,negative_direct,original,1,fail,no,,deaths,,-5.7703595011005149,,1
+daily,negative_direct_original,CHEMBL4650318,NCT04072887,icenticaftor,3,0.0019876763428489444,True,negative_direct,original,1,unknown,no,serious,,0,4.1249144834802198,,7
+daily,negative_direct_original,CHEMBL3833319,NCT02459080,revefenacin,4,0.0014088697297191251,True,negative_direct,original,1,pass,yes,,,-0.4784688995215311,-1.9815834612259637,,3
+daily,adjusted_direct_original,CHEMBL190,NCT02261727,theophylline,1,0.015587103063308802,True,adjusted_direct,original,1,unknown,no,,,-0.18940356943102665,-1.307393095032289,,5
+daily,adjusted_direct_original,CHEMBL3833319,NCT02459080,revefenacin,2,0.012781077785480802,True,adjusted_direct,original,1,pass,yes,,,-0.4784688995215311,-1.9815834612259637,,3
+daily,adjusted_direct_original,CHEMBL3617964,NCT00949975,alvelestat,3,0.0086362367212242455,True,adjusted_direct,original,1,unknown,no,,deaths,,-0.82655357451964662,,10
+daily,adjusted_direct_original,CHEMBL4594287,NCT04542057,ensifentrine,4,0.0083856210205897966,True,adjusted_direct,original,1,fail,no,,,0.45957023972177369,-0.21943443878607205,,5
+daily,balanced_projected_original,CHEMBL1900528,NCT00528996,tiotropium,1,0.0094414203193380342,True,balanced_projected,original,1,unknown,no,,,-0.69711709055971349,-1.8265887118346136,,3
+daily,balanced_projected_original,CHEMBL779,NCT01862536,tadalafil,2,0.0088945166465877641,True,balanced_projected,original,1,unknown,unknown,deaths,,14.046822742474916,-13.377926421404684,,11
+daily,balanced_projected_original,CHEMBL1187833,NCT02184611,umeclidinium,3,0.0069760021725511056,True,balanced_projected,original,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,balanced_projected_original,CHEMBL1194325,NCT01462942,aclidinium,4,0.0041793156111822492,True,balanced_projected,original,1,fail,no,,deaths,,-2.0297228544651231,,3
+daily,positive_projected_original,CHEMBL779,NCT01862536,tadalafil,1,0.036515860559454362,True,positive_projected,original,1,unknown,unknown,deaths,,14.046822742474916,-13.377926421404684,,11
+daily,positive_projected_original,CHEMBL3833319,NCT02459080,revefenacin,2,0.022269813033808969,True,positive_projected,original,1,pass,yes,,,-0.4784688995215311,-1.9815834612259637,,3
+daily,positive_projected_original,CHEMBL1187833,NCT02184611,umeclidinium,3,0.018451467901858708,True,positive_projected,original,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,positive_projected_original,CHEMBL1095777,NCT01727141,indacaterol,4,0.011097492946014238,True,positive_projected,original,1,unknown,no,,deaths,,1.9230769230769229,,1
+daily,negative_projected_original,CHEMBL1900528,NCT00528996,tiotropium,1,0.0038248488517260105,True,negative_projected,original,1,unknown,no,,,-0.69711709055971349,-1.8265887118346136,,3
+daily,negative_projected_original,CHEMBL1256786,NCT02343458,formoterol,2,0.0022244495167598414,True,negative_projected,original,1,unknown,yes,,,-0.21719858156028368,0.24822695035460995,,1
+daily,negative_projected_original,CHEMBL1187833,NCT02184611,umeclidinium,3,0.0011978887525443576,True,negative_projected,original,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,negative_projected_original,CHEMBL4650318,NCT04072887,icenticaftor,4,0.00032522675259362476,True,negative_projected,original,1,unknown,no,serious,,0,4.1249144834802198,,7
+daily,adjusted_projected_original,CHEMBL3039531,NCT03034967,danirixin,1,0.01364424627709079,True,adjusted_projected,original,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,adjusted_projected_original,CHEMBL485629,NCT00132730,MK0873,2,0.009688395129458658,True,adjusted_projected,original,1,unknown,no,serious,deaths,,2.6143790849673203,,5
+daily,adjusted_projected_original,CHEMBL1187833,NCT02184611,umeclidinium,3,0.0088018775461372427,True,adjusted_projected,original,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,adjusted_projected_original,CHEMBL4594287,NCT04542057,ensifentrine,4,0.0079508262011176792,True,adjusted_projected,original,1,fail,no,,,0.45957023972177369,-0.21943443878607205,,5
+daily,balanced_generated_A,CHEMBL1088752,NCT01218126,losmapimod,1,0.0050383330297122993,True,balanced_generated,A,1,fail,no,,,-1.9607843137254901,-3.0574198359433247,,0
+daily,balanced_generated_A,CHEMBL1900528,NCT00528996,tiotropium,2,0.0043892878489487919,True,balanced_generated,A,1,unknown,no,,,-0.69711709055971349,-1.8265887118346136,,3
+daily,balanced_generated_A,CHEMBL1187833,NCT02184611,umeclidinium,3,0.0043553300028817774,True,balanced_generated,A,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,balanced_generated_A,CHEMBL332750,NCT00917150,tetomilast,4,0.0038788971294330381,True,balanced_generated,A,1,unknown,no,,,-0.53179824561403499,0.26864035087719529,,5
+daily,positive_generated_A,CHEMBL1187833,NCT02184611,umeclidinium,1,0.017962140533981444,True,positive_generated,A,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,positive_generated_A,CHEMBL1095777,NCT01727141,indacaterol,2,0.016700218567396601,True,positive_generated,A,1,unknown,no,,deaths,,1.9230769230769229,,1
+daily,positive_generated_A,CHEMBL1201335,NCT01202188,glycopyrronium,3,0.014187141398751726,True,positive_generated,A,1,unknown,unknown,,deaths,,0.52762994823941067,,3
+daily,positive_generated_A,CHEMBL1088752,NCT01218126,losmapimod,4,0.013960479314301675,True,positive_generated,A,1,fail,no,,,-1.9607843137254901,-3.0574198359433247,,0
+daily,negative_generated_A,CHEMBL4594287,NCT04542057,ensifentrine,1,0.0050098290104010493,True,negative_generated,A,1,fail,no,,,0.45957023972177369,-0.21943443878607205,,5
+daily,negative_generated_A,CHEMBL332750,NCT00917150,tetomilast,2,0.004176014799302412,True,negative_generated,A,1,unknown,no,,,-0.53179824561403499,0.26864035087719529,,5
+daily,negative_generated_A,CHEMBL2216859,NCT03345407,nemiralisib,3,0.0028711703351508803,True,negative_generated,A,1,unknown,no,deaths,,2.9343844561235866,1.5567765567765566,,9
+daily,negative_generated_A,CHEMBL1256786,NCT02343458,formoterol,4,0.0015867865396858433,True,negative_generated,A,1,unknown,yes,,,-0.21719858156028368,0.24822695035460995,,1
+daily,adjusted_generated_A,CHEMBL3039531,NCT03034967,danirixin,1,0.010877900781748488,True,adjusted_generated,A,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,adjusted_generated_A,CHEMBL1095777,NCT01727141,indacaterol,2,0.0088700205776943257,True,adjusted_generated,A,1,unknown,no,,deaths,,1.9230769230769229,,1
+daily,adjusted_generated_A,CHEMBL2010601,NCT03085485,ivacaftor,3,0.0082881197396935027,True,adjusted_generated,A,1,unknown,no,deaths|serious,,5.5172413793103487,10.689655172413794,,7
+daily,adjusted_generated_A,CHEMBL2216859,NCT03345407,nemiralisib,4,0.0078622930507013002,True,adjusted_generated,A,1,unknown,no,deaths,,2.9343844561235866,1.5567765567765566,,9
+daily,balanced_direct_A,CHEMBL9960,NCT02238483,AZD7624,1,0.027147595145949364,True,balanced_direct,A,1,fail,no,,deaths,,-0.29100529100529116,,0
+daily,balanced_direct_A,CHEMBL1201335,NCT01202188,glycopyrronium,2,0.022565860788265498,True,balanced_direct,A,1,unknown,unknown,,deaths,,0.52762994823941067,,3
+daily,balanced_direct_A,CHEMBL13,NCT02587351,metoprolol,3,0.020727748527963767,True,balanced_direct,A,1,unknown,no,deaths|serious|specific,,2.2105382180009046,9.741067390321124,More hospital admissions for exacerbations in the metoprolol group.,4
+daily,balanced_direct_A,CHEMBL2216859,NCT03345407,nemiralisib,4,0.011386933826127221,True,balanced_direct,A,1,unknown,no,deaths,,2.9343844561235866,1.5567765567765566,,9
+daily,positive_direct_A,CHEMBL9960,NCT02238483,AZD7624,1,0.044712037382941827,True,positive_direct,A,1,fail,no,,deaths,,-0.29100529100529116,,0
+daily,positive_direct_A,CHEMBL13,NCT02587351,metoprolol,2,0.040471547599873495,True,positive_direct,A,1,unknown,no,deaths|serious|specific,,2.2105382180009046,9.741067390321124,More hospital admissions for exacerbations in the metoprolol group.,4
+daily,positive_direct_A,CHEMBL1201335,NCT01202188,glycopyrronium,3,0.027517992188957802,True,positive_direct,A,1,unknown,unknown,,deaths,,0.52762994823941067,,3
+daily,positive_direct_A,CHEMBL3833319,NCT02459080,revefenacin,4,0.021472579897503459,True,positive_direct,A,1,pass,yes,,,-0.4784688995215311,-1.9815834612259637,,3
+daily,negative_direct_A,CHEMBL332750,NCT00917150,tetomilast,1,0.0044796019069397756,True,negative_direct,A,1,unknown,no,,,-0.53179824561403499,0.26864035087719529,,5
+daily,negative_direct_A,CHEMBL4594287,NCT04542057,ensifentrine,2,0.0035357098690728082,True,negative_direct,A,1,fail,no,,,0.45957023972177369,-0.21943443878607205,,5
+daily,negative_direct_A,CHEMBL3039531,NCT03034967,danirixin,3,0.0027899620156606941,True,negative_direct,A,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,negative_direct_A,CHEMBL1201335,NCT01202188,glycopyrronium,4,0.0027747215861977878,True,negative_direct,A,1,unknown,unknown,,deaths,,0.52762994823941067,,3
+daily,adjusted_direct_A,CHEMBL13,NCT02587351,metoprolol,1,0.027828998169239057,True,adjusted_direct,A,1,unknown,no,deaths|serious|specific,,2.2105382180009046,9.741067390321124,More hospital admissions for exacerbations in the metoprolol group.,4
+daily,adjusted_direct_A,CHEMBL9960,NCT02238483,AZD7624,2,0.026887369744658923,True,adjusted_direct,A,1,fail,no,,deaths,,-0.29100529100529116,,0
+daily,adjusted_direct_A,CHEMBL4650318,NCT04072887,icenticaftor,3,0.015422053618160575,True,adjusted_direct,A,1,unknown,no,serious,,0,4.1249144834802198,,7
+daily,adjusted_direct_A,CHEMBL2216859,NCT03345407,nemiralisib,4,0.014720933325325748,True,adjusted_direct,A,1,unknown,no,deaths,,2.9343844561235866,1.5567765567765566,,9
+daily,balanced_projected_A,CHEMBL1187833,NCT02184611,umeclidinium,1,0.0057833125695591452,True,balanced_projected,A,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,balanced_projected_A,CHEMBL1088752,NCT01218126,losmapimod,2,0.0047457262552422948,True,balanced_projected,A,1,fail,no,,,-1.9607843137254901,-3.0574198359433247,,0
+daily,balanced_projected_A,CHEMBL1201335,NCT01202188,glycopyrronium,3,0.0045060325066393469,True,balanced_projected,A,1,unknown,unknown,,deaths,,0.52762994823941067,,3
+daily,balanced_projected_A,CHEMBL9960,NCT02238483,AZD7624,4,0.0032177589619846068,True,balanced_projected,A,1,fail,no,,deaths,,-0.29100529100529116,,0
+daily,positive_projected_A,CHEMBL1187833,NCT02184611,umeclidinium,1,0.020621377507040461,True,positive_projected,A,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,positive_projected_A,CHEMBL1095777,NCT01727141,indacaterol,2,0.016946683344487821,True,positive_projected,A,1,unknown,no,,deaths,,1.9230769230769229,,1
+daily,positive_projected_A,CHEMBL1088752,NCT01218126,losmapimod,3,0.015316803466285216,True,positive_projected,A,1,fail,no,,,-1.9607843137254901,-3.0574198359433247,,0
+daily,positive_projected_A,CHEMBL1201335,NCT01202188,glycopyrronium,4,0.015009852948837148,True,positive_projected,A,1,unknown,unknown,,deaths,,0.52762994823941067,,3
+daily,negative_projected_A,CHEMBL1187833,NCT02184611,umeclidinium,1,0.00068999752730912879,True,negative_projected,A,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,negative_projected_A,CHEMBL332750,NCT00917150,tetomilast,2,0.00065759472138531678,True,negative_projected,A,1,unknown,no,,,-0.53179824561403499,0.26864035087719529,,5
+daily,negative_projected_A,CHEMBL3039531,NCT03034967,danirixin,3,0.00043898957187993586,True,negative_projected,A,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,negative_projected_A,CHEMBL1194325,NCT01462942,aclidinium,4,0.00019118636926308705,True,negative_projected,A,1,fail,no,,deaths,,-2.0297228544651231,,3
+daily,adjusted_projected_A,CHEMBL3039531,NCT03034967,danirixin,1,0.011740966621792789,True,adjusted_projected,A,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,adjusted_projected_A,CHEMBL190,NCT02261727,theophylline,2,0.010273983418866546,True,adjusted_projected,A,1,unknown,no,,,-0.18940356943102665,-1.307393095032289,,5
+daily,adjusted_projected_A,CHEMBL2216859,NCT03345407,nemiralisib,3,0.0086801797482676524,True,adjusted_projected,A,1,unknown,no,deaths,,2.9343844561235866,1.5567765567765566,,9
+daily,adjusted_projected_A,CHEMBL1095777,NCT01727141,indacaterol,4,0.0076229880185632497,True,adjusted_projected,A,1,unknown,no,,deaths,,1.9230769230769229,,1
+daily,balanced_generated_B,CHEMBL3039531,NCT03034967,danirixin,1,0.018478164794424243,True,balanced_generated,B,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,balanced_generated_B,CHEMBL1187833,NCT02184611,umeclidinium,2,0.0090858712841997528,True,balanced_generated,B,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,balanced_generated_B,CHEMBL3617964,NCT00949975,alvelestat,3,0.0052713585496491572,True,balanced_generated,B,1,unknown,no,,deaths,,-0.82655357451964662,,10
+daily,balanced_generated_B,CHEMBL13,NCT02587351,metoprolol,4,0.0042805460546820988,True,balanced_generated,B,1,unknown,no,deaths|serious|specific,,2.2105382180009046,9.741067390321124,More hospital admissions for exacerbations in the metoprolol group.,4
+daily,positive_generated_B,CHEMBL3039531,NCT03034967,danirixin,1,0.02497277357680051,True,positive_generated,B,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,positive_generated_B,CHEMBL3617964,NCT00949975,alvelestat,2,0.020626852842686214,True,positive_generated,B,1,unknown,no,,deaths,,-0.82655357451964662,,10
+daily,positive_generated_B,CHEMBL1187833,NCT02184611,umeclidinium,3,0.019918628498144526,True,positive_generated,B,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,positive_generated_B,CHEMBL9960,NCT02238483,AZD7624,4,0.013549907992523034,True,positive_generated,B,1,fail,no,,deaths,,-0.29100529100529116,,0
+daily,negative_generated_B,CHEMBL13,NCT02587351,metoprolol,1,0.0058560744553005752,True,negative_generated,B,1,unknown,no,deaths|serious|specific,,2.2105382180009046,9.741067390321124,More hospital admissions for exacerbations in the metoprolol group.,4
+daily,negative_generated_B,CHEMBL1187833,NCT02184611,umeclidinium,2,0.0035510137597769961,True,negative_generated,B,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,negative_generated_B,CHEMBL3039531,NCT03034967,danirixin,3,0.0028004977620917082,True,negative_generated,B,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,negative_generated_B,CHEMBL332750,NCT00917150,tetomilast,4,0.0017943564859646476,True,negative_generated,B,1,unknown,no,,,-0.53179824561403499,0.26864035087719529,,5
+daily,adjusted_generated_B,CHEMBL779,NCT01862536,tadalafil,1,0.012243615573021477,True,adjusted_generated,B,1,unknown,unknown,deaths,,14.046822742474916,-13.377926421404684,,11
+daily,adjusted_generated_B,CHEMBL190,NCT02261727,theophylline,2,0.010994286218961005,True,adjusted_generated,B,1,unknown,no,,,-0.18940356943102665,-1.307393095032289,,5
+daily,adjusted_generated_B,CHEMBL1187833,NCT02184611,umeclidinium,3,0.010697499134065746,True,adjusted_generated,B,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,adjusted_generated_B,CHEMBL13,NCT02587351,metoprolol,4,0.0091733005151593393,True,adjusted_generated,B,1,unknown,no,deaths|serious|specific,,2.2105382180009046,9.741067390321124,More hospital admissions for exacerbations in the metoprolol group.,4
+daily,balanced_direct_B,CHEMBL3039531,NCT03034967,danirixin,1,0.016106717852408081,True,balanced_direct,B,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,balanced_direct_B,CHEMBL4650318,NCT04072887,icenticaftor,2,0.014898442566088405,True,balanced_direct,B,1,unknown,no,serious,,0,4.1249144834802198,,7
+daily,balanced_direct_B,CHEMBL13,NCT02587351,metoprolol,3,0.011686579418073422,True,balanced_direct,B,1,unknown,no,deaths|serious|specific,,2.2105382180009046,9.741067390321124,More hospital admissions for exacerbations in the metoprolol group.,4
+daily,balanced_direct_B,CHEMBL2216859,NCT03345407,nemiralisib,4,0.011628867379169978,True,balanced_direct,B,1,unknown,no,deaths,,2.9343844561235866,1.5567765567765566,,9
+daily,positive_direct_B,CHEMBL3039531,NCT03034967,danirixin,1,0.026666359860067282,True,positive_direct,B,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,positive_direct_B,CHEMBL1256786,NCT02343458,formoterol,2,0.026478416194122445,True,positive_direct,B,1,unknown,yes,,,-0.21719858156028368,0.24822695035460995,,1
+daily,positive_direct_B,CHEMBL191,NCT02696564,losartan,3,0.024222386271197893,True,positive_direct,B,1,fail,no,,,-0.85978835978835988,-5.6547619047619051,,6
+daily,positive_direct_B,CHEMBL9960,NCT02238483,AZD7624,4,0.023861992390716298,True,positive_direct,B,1,fail,no,,deaths,,-0.29100529100529116,,0
+daily,negative_direct_B,CHEMBL4650318,NCT04072887,icenticaftor,1,0.0031501914646035645,True,negative_direct,B,1,unknown,no,serious,,0,4.1249144834802198,,7
+daily,negative_direct_B,CHEMBL332750,NCT00917150,tetomilast,2,0.0023334657668241184,True,negative_direct,B,1,unknown,no,,,-0.53179824561403499,0.26864035087719529,,5
+daily,negative_direct_B,CHEMBL3039531,NCT03034967,danirixin,3,0.0015369059554511269,True,negative_direct,B,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,negative_direct_B,CHEMBL1187833,NCT02184611,umeclidinium,4,0.0014103253925470294,True,negative_direct,B,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,adjusted_direct_B,CHEMBL4650318,NCT04072887,icenticaftor,1,0.022186096769313761,True,adjusted_direct,B,1,unknown,no,serious,,0,4.1249144834802198,,7
+daily,adjusted_direct_B,CHEMBL190,NCT02261727,theophylline,2,0.016998291862093059,True,adjusted_direct,B,1,unknown,no,,,-0.18940356943102665,-1.307393095032289,,5
+daily,adjusted_direct_B,CHEMBL779,NCT01862536,tadalafil,3,0.012627311538447494,True,adjusted_direct,B,1,unknown,unknown,deaths,,14.046822742474916,-13.377926421404684,,11
+daily,adjusted_direct_B,CHEMBL1187833,NCT02184611,umeclidinium,4,0.012473328181605108,True,adjusted_direct,B,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,balanced_projected_B,CHEMBL3039531,NCT03034967,danirixin,1,0.011298196886587304,True,balanced_projected,B,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,balanced_projected_B,CHEMBL1187833,NCT02184611,umeclidinium,2,0.010435013041201254,True,balanced_projected,B,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,balanced_projected_B,CHEMBL3617964,NCT00949975,alvelestat,3,0.005412208276726207,True,balanced_projected,B,1,unknown,no,,deaths,,-0.82655357451964662,,10
+daily,balanced_projected_B,CHEMBL1088752,NCT01218126,losmapimod,4,0.0040479594766991388,True,balanced_projected,B,1,fail,no,,,-1.9607843137254901,-3.0574198359433247,,0
+daily,positive_projected_B,CHEMBL1187833,NCT02184611,umeclidinium,1,0.022540721388725742,True,positive_projected,B,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,positive_projected_B,CHEMBL3617964,NCT00949975,alvelestat,2,0.021666916122086155,True,positive_projected,B,1,unknown,no,,deaths,,-0.82655357451964662,,10
+daily,positive_projected_B,CHEMBL3039531,NCT03034967,danirixin,3,0.021192377168563922,True,positive_projected,B,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,positive_projected_B,CHEMBL9960,NCT02238483,AZD7624,4,0.014018584589747857,True,positive_projected,B,1,fail,no,,deaths,,-0.29100529100529116,,0
+daily,negative_projected_B,CHEMBL1187833,NCT02184611,umeclidinium,1,0.0030264349996367147,True,negative_projected,B,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,negative_projected_B,CHEMBL3039531,NCT03034967,danirixin,2,0.00033287881290741016,True,negative_projected,B,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,negative_projected_B,CHEMBL2216859,NCT03345407,nemiralisib,3,-0.00046105422699639181,True,negative_projected,B,1,unknown,no,deaths,,2.9343844561235866,1.5567765567765566,,9
+daily,negative_projected_B,CHEMBL1201335,NCT01202188,glycopyrronium,4,-0.00067722150702348894,True,negative_projected,B,1,unknown,unknown,,deaths,,0.52762994823941067,,3
+daily,adjusted_projected_B,CHEMBL1187833,NCT02184611,umeclidinium,1,0.012362444063896144,True,adjusted_projected,B,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,adjusted_projected_B,CHEMBL779,NCT01862536,tadalafil,2,0.010545780664980868,True,adjusted_projected,B,1,unknown,unknown,deaths,,14.046822742474916,-13.377926421404684,,11
+daily,adjusted_projected_B,CHEMBL190,NCT02261727,theophylline,3,0.0083880793181789499,True,adjusted_projected,B,1,unknown,no,,,-0.18940356943102665,-1.307393095032289,,5
+daily,adjusted_projected_B,CHEMBL4594287,NCT04542057,ensifentrine,4,0.008249420660086406,True,adjusted_projected,B,1,fail,no,,,0.45957023972177369,-0.21943443878607205,,5
+daily,balanced_generated_all,CHEMBL779,NCT01862536,tadalafil,1,0.0076902284663170999,True,balanced_generated,all,1,unknown,unknown,deaths,,14.046822742474916,-13.377926421404684,,11
+daily,balanced_generated_all,CHEMBL1187833,NCT02184611,umeclidinium,2,0.0070567051617922427,True,balanced_generated,all,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,balanced_generated_all,CHEMBL3039531,NCT03034967,danirixin,3,0.0051778046773898459,True,balanced_generated,all,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,balanced_generated_all,CHEMBL1088752,NCT01218126,losmapimod,4,0.0039927924847020435,True,balanced_generated,all,1,fail,no,,,-1.9607843137254901,-3.0574198359433247,,0
+daily,positive_generated_all,CHEMBL779,NCT01862536,tadalafil,1,0.024885432508684462,True,positive_generated,all,1,unknown,unknown,deaths,,14.046822742474916,-13.377926421404684,,11
+daily,positive_generated_all,CHEMBL1187833,NCT02184611,umeclidinium,2,0.018674316146239031,True,positive_generated,all,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,positive_generated_all,CHEMBL9960,NCT02238483,AZD7624,3,0.013997859285888649,True,positive_generated,all,1,fail,no,,deaths,,-0.29100529100529116,,0
+daily,positive_generated_all,CHEMBL1088752,NCT01218126,losmapimod,4,0.011501654553317558,True,positive_generated,all,1,fail,no,,,-1.9607843137254901,-3.0574198359433247,,0
+daily,negative_generated_all,CHEMBL1187833,NCT02184611,umeclidinium,1,0.0018439941719719038,True,negative_generated,all,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,negative_generated_all,CHEMBL332750,NCT00917150,tetomilast,2,0.0013866068272045829,True,negative_generated,all,1,unknown,no,,,-0.53179824561403499,0.26864035087719529,,5
+daily,negative_generated_all,CHEMBL1900528,NCT00528996,tiotropium,3,0.00099957604714510993,True,negative_generated,all,1,unknown,no,,,-0.69711709055971349,-1.8265887118346136,,3
+daily,negative_generated_all,CHEMBL3039531,NCT03034967,danirixin,4,0.00086191896446659918,True,negative_generated,all,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,adjusted_generated_all,CHEMBL3039531,NCT03034967,danirixin,1,0.01417148115303353,True,adjusted_generated,all,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,adjusted_generated_all,CHEMBL190,NCT02261727,theophylline,2,0.011732966344666225,True,adjusted_generated,all,1,unknown,no,,,-0.18940356943102665,-1.307393095032289,,5
+daily,adjusted_generated_all,CHEMBL1187833,NCT02184611,umeclidinium,3,0.0085520356531640761,True,adjusted_generated,all,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,adjusted_generated_all,CHEMBL13,NCT02587351,metoprolol,4,0.0085143714146039759,True,adjusted_generated,all,1,unknown,no,deaths|serious|specific,,2.2105382180009046,9.741067390321124,More hospital admissions for exacerbations in the metoprolol group.,4
+daily,balanced_direct_all,CHEMBL13,NCT02587351,metoprolol,1,0.013048067141631885,True,balanced_direct,all,1,unknown,no,deaths|serious|specific,,2.2105382180009046,9.741067390321124,More hospital admissions for exacerbations in the metoprolol group.,4
+daily,balanced_direct_all,CHEMBL779,NCT01862536,tadalafil,2,0.012870741592941689,True,balanced_direct,all,1,unknown,unknown,deaths,,14.046822742474916,-13.377926421404684,,11
+daily,balanced_direct_all,CHEMBL1201335,NCT01202188,glycopyrronium,3,0.0099694284223154715,True,balanced_direct,all,1,unknown,unknown,,deaths,,0.52762994823941067,,3
+daily,balanced_direct_all,CHEMBL3039531,NCT03034967,danirixin,4,0.0098482199237793777,True,balanced_direct,all,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,positive_direct_all,CHEMBL779,NCT01862536,tadalafil,1,0.033437170790664772,True,positive_direct,all,1,unknown,unknown,deaths,,14.046822742474916,-13.377926421404684,,11
+daily,positive_direct_all,CHEMBL9960,NCT02238483,AZD7624,2,0.03325638287432562,True,positive_direct,all,1,fail,no,,deaths,,-0.29100529100529116,,0
+daily,positive_direct_all,CHEMBL13,NCT02587351,metoprolol,3,0.025417520973459274,True,positive_direct,all,1,unknown,no,deaths|serious|specific,,2.2105382180009046,9.741067390321124,More hospital admissions for exacerbations in the metoprolol group.,4
+daily,positive_direct_all,CHEMBL1095777,NCT01727141,indacaterol,4,0.022757103687110033,True,positive_direct,all,1,unknown,no,,deaths,,1.9230769230769229,,1
+daily,negative_direct_all,CHEMBL332750,NCT00917150,tetomilast,1,0.0026699303209700405,True,negative_direct,all,1,unknown,no,,,-0.53179824561403499,0.26864035087719529,,5
+daily,negative_direct_all,CHEMBL4650318,NCT04072887,icenticaftor,2,0.00071069054837726085,True,negative_direct,all,1,unknown,no,serious,,0,4.1249144834802198,,7
+daily,negative_direct_all,CHEMBL1187833,NCT02184611,umeclidinium,3,0.00038531535750292793,True,negative_direct,all,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,negative_direct_all,CHEMBL3039531,NCT03034967,danirixin,4,-5.1687079674199294e-05,True,negative_direct,all,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,adjusted_direct_all,CHEMBL13,NCT02587351,metoprolol,1,0.014683446143566399,True,adjusted_direct,all,1,unknown,no,deaths|serious|specific,,2.2105382180009046,9.741067390321124,More hospital admissions for exacerbations in the metoprolol group.,4
+daily,adjusted_direct_all,CHEMBL190,NCT02261727,theophylline,2,0.01441274956008582,True,adjusted_direct,all,1,unknown,no,,,-0.18940356943102665,-1.307393095032289,,5
+daily,adjusted_direct_all,CHEMBL4650318,NCT04072887,icenticaftor,3,0.013574687483273517,True,adjusted_direct,all,1,unknown,no,serious,,0,4.1249144834802198,,7
+daily,adjusted_direct_all,CHEMBL485629,NCT00132730,MK0873,4,0.010471470444266122,True,adjusted_direct,all,1,unknown,no,serious,deaths,,2.6143790849673203,,5
+daily,balanced_projected_all,CHEMBL1187833,NCT02184611,umeclidinium,1,0.0076771231562946726,True,balanced_projected,all,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,balanced_projected_all,CHEMBL779,NCT01862536,tadalafil,2,0.0068799565384114721,True,balanced_projected,all,1,unknown,unknown,deaths,,14.046822742474916,-13.377926421404684,,11
+daily,balanced_projected_all,CHEMBL1088752,NCT01218126,losmapimod,3,0.0041448380068574049,True,balanced_projected,all,1,fail,no,,,-1.9607843137254901,-3.0574198359433247,,0
+daily,balanced_projected_all,CHEMBL3039531,NCT03034967,danirixin,4,0.0037496523776773118,True,balanced_projected,all,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,positive_projected_all,CHEMBL779,NCT01862536,tadalafil,1,0.027549317917973139,True,positive_projected,all,1,unknown,unknown,deaths,,14.046822742474916,-13.377926421404684,,11
+daily,positive_projected_all,CHEMBL1187833,NCT02184611,umeclidinium,2,0.02099289964588788,True,positive_projected,all,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,positive_projected_all,CHEMBL9960,NCT02238483,AZD7624,3,0.014971661858588019,True,positive_projected,all,1,fail,no,,deaths,,-0.29100529100529116,,0
+daily,positive_projected_all,CHEMBL3617964,NCT00949975,alvelestat,4,0.014134901806891673,True,positive_projected,all,1,unknown,no,,deaths,,-0.82655357451964662,,10
+daily,negative_projected_all,CHEMBL1187833,NCT02184611,umeclidinium,1,0.0015677615979369475,True,negative_projected,all,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,negative_projected_all,CHEMBL3039531,NCT03034967,danirixin,2,-0.00055601741831986541,True,negative_projected,all,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,negative_projected_all,CHEMBL1256786,NCT02343458,formoterol,3,-0.00071884503156873674,True,negative_projected,all,1,unknown,yes,,,-0.21719858156028368,0.24822695035460995,,1
+daily,negative_projected_all,CHEMBL1900528,NCT00528996,tiotropium,4,-0.00074248015667231597,True,negative_projected,all,1,unknown,no,,,-0.69711709055971349,-1.8265887118346136,,3
+daily,adjusted_projected_all,CHEMBL190,NCT02261727,theophylline,1,0.011546959311597004,True,adjusted_projected,all,1,unknown,no,,,-0.18940356943102665,-1.307393095032289,,5
+daily,adjusted_projected_all,CHEMBL3039531,NCT03034967,danirixin,2,0.010915358607415685,True,adjusted_projected,all,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,adjusted_projected_all,CHEMBL1187833,NCT02184611,umeclidinium,3,0.0093282181212609762,True,adjusted_projected,all,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,adjusted_projected_all,CHEMBL3617964,NCT00949975,alvelestat,4,0.0080460865518135801,True,adjusted_projected,all,1,unknown,no,,deaths,,-0.82655357451964662,,10
+daily,balanced_generated_without_B,CHEMBL1900528,NCT00528996,tiotropium,1,0.007933282071990351,True,balanced_generated,without_B,1,unknown,no,,,-0.69711709055971349,-1.8265887118346136,,3
+daily,balanced_generated_without_B,CHEMBL779,NCT01862536,tadalafil,2,0.0076214144437050718,True,balanced_generated,without_B,1,unknown,unknown,deaths,,14.046822742474916,-13.377926421404684,,11
+daily,balanced_generated_without_B,CHEMBL1187833,NCT02184611,umeclidinium,3,0.005933193164468652,True,balanced_generated,without_B,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,balanced_generated_without_B,CHEMBL1088752,NCT01218126,losmapimod,4,0.0038402887574514803,True,balanced_generated,without_B,1,fail,no,,,-1.9607843137254901,-3.0574198359433247,,0
+daily,positive_generated_without_B,CHEMBL779,NCT01862536,tadalafil,1,0.03046043969314214,True,positive_generated,without_B,1,unknown,unknown,deaths,,14.046822742474916,-13.377926421404684,,11
+daily,positive_generated_without_B,CHEMBL1187833,NCT02184611,umeclidinium,2,0.017818197173852992,True,positive_generated,without_B,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,positive_generated_without_B,CHEMBL3833319,NCT02459080,revefenacin,3,0.01690314950721342,True,positive_generated,without_B,1,pass,yes,,,-0.4784688995215311,-1.9815834612259637,,3
+daily,positive_generated_without_B,CHEMBL1095777,NCT01727141,indacaterol,4,0.014492901986040658,True,positive_generated,without_B,1,unknown,no,,deaths,,1.9230769230769229,,1
+daily,negative_generated_without_B,CHEMBL1900528,NCT00528996,tiotropium,1,0.0039664099786754486,True,negative_generated,without_B,1,unknown,no,,,-0.69711709055971349,-1.8265887118346136,,3
+daily,negative_generated_without_B,CHEMBL4594287,NCT04542057,ensifentrine,2,0.0025606338879888809,True,negative_generated,without_B,1,fail,no,,,0.45957023972177369,-0.21943443878607205,,5
+daily,negative_generated_without_B,CHEMBL1256786,NCT02343458,formoterol,3,0.001314037921176232,True,negative_generated,without_B,1,unknown,yes,,,-0.21719858156028368,0.24822695035460995,,1
+daily,negative_generated_without_B,CHEMBL332750,NCT00917150,tetomilast,4,0.0010350217332676457,True,negative_generated,without_B,1,unknown,no,,,-0.53179824561403499,0.26864035087719529,,5
+daily,adjusted_generated_without_B,CHEMBL3039531,NCT03034967,danirixin,1,0.013649536925455215,True,adjusted_generated,without_B,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,adjusted_generated_without_B,CHEMBL190,NCT02261727,theophylline,2,0.010115770627102573,True,adjusted_generated,without_B,1,unknown,no,,,-0.18940356943102665,-1.307393095032289,,5
+daily,adjusted_generated_without_B,CHEMBL2010601,NCT03085485,ivacaftor,3,0.0085823610463177762,True,adjusted_generated,without_B,1,unknown,no,deaths|serious,,5.5172413793103487,10.689655172413794,,7
+daily,adjusted_generated_without_B,CHEMBL1187833,NCT02184611,umeclidinium,4,0.0072797136785662563,True,adjusted_generated,without_B,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,balanced_direct_without_B,CHEMBL9960,NCT02238483,AZD7624,1,0.015605072191293756,True,balanced_direct,without_B,1,fail,no,,deaths,,-0.29100529100529116,,0
+daily,balanced_direct_without_B,CHEMBL13,NCT02587351,metoprolol,2,0.013284989432759358,True,balanced_direct,without_B,1,unknown,no,deaths|serious|specific,,2.2105382180009046,9.741067390321124,More hospital admissions for exacerbations in the metoprolol group.,4
+daily,balanced_direct_without_B,CHEMBL779,NCT01862536,tadalafil,3,0.012741869808056003,True,balanced_direct,without_B,1,unknown,unknown,deaths,,14.046822742474916,-13.377926421404684,,11
+daily,balanced_direct_without_B,CHEMBL1201335,NCT01202188,glycopyrronium,4,0.012355085545027867,True,balanced_direct,without_B,1,unknown,unknown,,deaths,,0.52762994823941067,,3
+daily,positive_direct_without_B,CHEMBL779,NCT01862536,tadalafil,1,0.035677010664478342,True,positive_direct,without_B,1,unknown,unknown,deaths,,14.046822742474916,-13.377926421404684,,11
+daily,positive_direct_without_B,CHEMBL9960,NCT02238483,AZD7624,2,0.029088131032750448,True,positive_direct,without_B,1,fail,no,,deaths,,-0.29100529100529116,,0
+daily,positive_direct_without_B,CHEMBL13,NCT02587351,metoprolol,3,0.027289200081960448,True,positive_direct,without_B,1,unknown,no,deaths|serious|specific,,2.2105382180009046,9.741067390321124,More hospital admissions for exacerbations in the metoprolol group.,4
+daily,positive_direct_without_B,CHEMBL3833319,NCT02459080,revefenacin,4,0.025627304563208542,True,positive_direct,without_B,1,pass,yes,,,-0.4784688995215311,-1.9815834612259637,,3
+daily,negative_direct_without_B,CHEMBL332750,NCT00917150,tetomilast,1,0.0027621555388285869,True,negative_direct,without_B,1,unknown,no,,,-0.53179824561403499,0.26864035087719529,,5
+daily,negative_direct_without_B,CHEMBL1900528,NCT00528996,tiotropium,2,0.00078403073885409673,True,negative_direct,without_B,1,unknown,no,,,-0.69711709055971349,-1.8265887118346136,,3
+daily,negative_direct_without_B,CHEMBL4594287,NCT04542057,ensifentrine,3,0.00055936393064604222,True,negative_direct,without_B,1,fail,no,,,0.45957023972177369,-0.21943443878607205,,5
+daily,negative_direct_without_B,CHEMBL1187833,NCT02184611,umeclidinium,4,-0.00021995085109049618,True,negative_direct,without_B,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,adjusted_direct_without_B,CHEMBL9960,NCT02238483,AZD7624,1,0.017869882073428895,True,adjusted_direct,without_B,1,fail,no,,deaths,,-0.29100529100529116,,0
+daily,adjusted_direct_without_B,CHEMBL13,NCT02587351,metoprolol,2,0.014627196381226776,True,adjusted_direct,without_B,1,unknown,no,deaths|serious|specific,,2.2105382180009046,9.741067390321124,More hospital admissions for exacerbations in the metoprolol group.,4
+daily,adjusted_direct_without_B,CHEMBL3617964,NCT00949975,alvelestat,3,0.012344337512366537,True,adjusted_direct,without_B,1,unknown,no,,deaths,,-0.82655357451964662,,10
+daily,adjusted_direct_without_B,CHEMBL3833319,NCT02459080,revefenacin,4,0.0116647178950714,True,adjusted_direct,without_B,1,pass,yes,,,-0.4784688995215311,-1.9815834612259637,,3
+daily,balanced_projected_without_B,CHEMBL779,NCT01862536,tadalafil,1,0.0072810037008600977,True,balanced_projected,without_B,1,unknown,unknown,deaths,,14.046822742474916,-13.377926421404684,,11
+daily,balanced_projected_without_B,CHEMBL1900528,NCT00528996,tiotropium,2,0.0064934120617696081,True,balanced_projected,without_B,1,unknown,no,,,-0.69711709055971349,-1.8265887118346136,,3
+daily,balanced_projected_without_B,CHEMBL1187833,NCT02184611,umeclidinium,3,0.0064100476641553387,True,balanced_projected,without_B,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,balanced_projected_without_B,CHEMBL1088752,NCT01218126,losmapimod,4,0.0041383308212367843,True,balanced_projected,without_B,1,fail,no,,,-1.9607843137254901,-3.0574198359433247,,0
+daily,positive_projected_without_B,CHEMBL779,NCT01862536,tadalafil,1,0.032061358587745323,True,positive_projected,without_B,1,unknown,unknown,deaths,,14.046822742474916,-13.377926421404684,,11
+daily,positive_projected_without_B,CHEMBL1187833,NCT02184611,umeclidinium,2,0.019891718277602815,True,positive_projected,without_B,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,positive_projected_without_B,CHEMBL3833319,NCT02459080,revefenacin,3,0.019293820113734216,True,positive_projected,without_B,1,pass,yes,,,-0.4784688995215311,-1.9815834612259637,,3
+daily,positive_projected_without_B,CHEMBL1095777,NCT01727141,indacaterol,4,0.014510001183760236,True,positive_projected,without_B,1,unknown,no,,deaths,,1.9230769230769229,,1
+daily,negative_projected_without_B,CHEMBL1187833,NCT02184611,umeclidinium,1,0.00092510566502015034,True,negative_projected,without_B,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,negative_projected_without_B,CHEMBL1900528,NCT00528996,tiotropium,2,0.00049988917885650122,True,negative_projected,without_B,1,unknown,no,,,-0.69711709055971349,-1.8265887118346136,,3
+daily,negative_projected_without_B,CHEMBL1256786,NCT02343458,formoterol,3,0.00016151732641828527,True,negative_projected,without_B,1,unknown,yes,,,-0.21719858156028368,0.24822695035460995,,1
+daily,negative_projected_without_B,CHEMBL1194325,NCT01462942,aclidinium,4,8.5752338295900287e-05,True,negative_projected,without_B,1,fail,no,,deaths,,-2.0297228544651231,,3
+daily,adjusted_projected_without_B,CHEMBL3039531,NCT03034967,danirixin,1,0.013808485587775044,True,adjusted_projected,without_B,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,adjusted_projected_without_B,CHEMBL485629,NCT00132730,MK0873,2,0.0082391067362426861,True,adjusted_projected,without_B,1,unknown,no,serious,deaths,,2.6143790849673203,,5
+daily,adjusted_projected_without_B,CHEMBL190,NCT02261727,theophylline,3,0.0080800432485508902,True,adjusted_projected,without_B,1,unknown,no,,,-0.18940356943102665,-1.307393095032289,,5
+daily,adjusted_projected_without_B,CHEMBL1187833,NCT02184611,umeclidinium,4,0.0078237260055940457,True,adjusted_projected,without_B,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,balanced_generated_without_A,CHEMBL3039531,NCT03034967,danirixin,1,0.0088532591501464912,True,balanced_generated,without_A,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,balanced_generated_without_A,CHEMBL1187833,NCT02184611,umeclidinium,2,0.0088334142744530848,True,balanced_generated,without_A,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,balanced_generated_without_A,CHEMBL779,NCT01862536,tadalafil,3,0.0079645522610660279,True,balanced_generated,without_A,1,unknown,unknown,deaths,,14.046822742474916,-13.377926421404684,,11
+daily,balanced_generated_without_A,CHEMBL1088752,NCT01218126,losmapimod,4,0.0033918237385161401,True,balanced_generated,without_A,1,fail,no,,,-1.9607843137254901,-3.0574198359433247,,0
+daily,positive_generated_without_A,CHEMBL779,NCT01862536,tadalafil,1,0.028206450758930902,True,positive_generated,without_A,1,unknown,unknown,deaths,,14.046822742474916,-13.377926421404684,,11
+daily,positive_generated_without_A,CHEMBL1187833,NCT02184611,umeclidinium,2,0.018430315763592227,True,positive_generated,without_A,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,positive_generated_without_A,CHEMBL3617964,NCT00949975,alvelestat,3,0.015548248897854423,True,positive_generated,without_A,1,unknown,no,,deaths,,-0.82655357451964662,,10
+daily,positive_generated_without_A,CHEMBL3039531,NCT03034967,danirixin,4,0.014411696616853951,True,positive_generated,without_A,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,negative_generated_without_A,CHEMBL1187833,NCT02184611,umeclidinium,1,0.0028240664074668329,True,negative_generated,without_A,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,negative_generated_without_A,CHEMBL3039531,NCT03034967,danirixin,2,0.0012621245153991345,True,negative_generated,without_A,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,negative_generated_without_A,CHEMBL1900528,NCT00528996,tiotropium,3,0.00096873964962064095,True,negative_generated,without_A,1,unknown,no,,,-0.69711709055971349,-1.8265887118346136,,3
+daily,negative_generated_without_A,CHEMBL13,NCT02587351,metoprolol,4,0.0005437471766502666,True,negative_generated,without_A,1,unknown,no,deaths|serious|specific,,2.2105382180009046,9.741067390321124,More hospital admissions for exacerbations in the metoprolol group.,4
+daily,adjusted_generated_without_A,CHEMBL3039531,NCT03034967,danirixin,1,0.01315068043501284,True,adjusted_generated,without_A,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,adjusted_generated_without_A,CHEMBL190,NCT02261727,theophylline,2,0.011217318697569516,True,adjusted_generated,without_A,1,unknown,no,,,-0.18940356943102665,-1.307393095032289,,5
+daily,adjusted_generated_without_A,CHEMBL1187833,NCT02184611,umeclidinium,3,0.010670985852895927,True,adjusted_generated,without_A,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,adjusted_generated_without_A,CHEMBL4594287,NCT04542057,ensifentrine,4,0.0084678974348150089,True,adjusted_generated,without_A,1,fail,no,,,0.45957023972177369,-0.21943443878607205,,5
+daily,balanced_direct_without_A,CHEMBL779,NCT01862536,tadalafil,1,0.013959927781805177,True,balanced_direct,without_A,1,unknown,unknown,deaths,,14.046822742474916,-13.377926421404684,,11
+daily,balanced_direct_without_A,CHEMBL3039531,NCT03034967,danirixin,2,0.010692528335368236,True,balanced_direct,without_A,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,balanced_direct_without_A,CHEMBL1095777,NCT01727141,indacaterol,3,0.0090923894721401406,True,balanced_direct,without_A,1,unknown,no,,deaths,,1.9230769230769229,,1
+daily,balanced_direct_without_A,CHEMBL4650318,NCT04072887,icenticaftor,4,0.0087300019231274419,True,balanced_direct,without_A,1,unknown,no,serious,,0,4.1249144834802198,,7
+daily,positive_direct_without_A,CHEMBL779,NCT01862536,tadalafil,1,0.037965573776035717,True,positive_direct,without_A,1,unknown,unknown,deaths,,14.046822742474916,-13.377926421404684,,11
+daily,positive_direct_without_A,CHEMBL9960,NCT02238483,AZD7624,2,0.022971643349461581,True,positive_direct,without_A,1,fail,no,,deaths,,-0.29100529100529116,,0
+daily,positive_direct_without_A,CHEMBL1095777,NCT01727141,indacaterol,3,0.02296953765075058,True,positive_direct,without_A,1,unknown,no,,deaths,,1.9230769230769229,,1
+daily,positive_direct_without_A,CHEMBL3039531,NCT03034967,danirixin,4,0.019822581059916081,True,positive_direct,without_A,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,negative_direct_without_A,CHEMBL4650318,NCT04072887,icenticaftor,1,0.0025841045278934094,True,negative_direct,without_A,1,unknown,no,serious,,0,4.1249144834802198,,7
+daily,negative_direct_without_A,CHEMBL332750,NCT00917150,tetomilast,2,0.0017271351636490003,True,negative_direct,without_A,1,unknown,no,,,-0.53179824561403499,0.26864035087719529,,5
+daily,negative_direct_without_A,CHEMBL1187833,NCT02184611,umeclidinium,3,0.00097817428534084845,True,negative_direct,without_A,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,negative_direct_without_A,CHEMBL1088752,NCT01218126,losmapimod,4,-0.00078032462384654397,True,negative_direct,without_A,1,fail,no,,,-1.9607843137254901,-3.0574198359433247,,0
+daily,adjusted_direct_without_A,CHEMBL190,NCT02261727,theophylline,1,0.018443419639121907,True,adjusted_direct,without_A,1,unknown,no,,,-0.18940356943102665,-1.307393095032289,,5
+daily,adjusted_direct_without_A,CHEMBL4594287,NCT04542057,ensifentrine,2,0.011249127408127217,True,adjusted_direct,without_A,1,fail,no,,,0.45957023972177369,-0.21943443878607205,,5
+daily,adjusted_direct_without_A,CHEMBL1187833,NCT02184611,umeclidinium,3,0.010958348380796063,True,adjusted_direct,without_A,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,adjusted_direct_without_A,CHEMBL485629,NCT00132730,MK0873,4,0.010551708238301052,True,adjusted_direct,without_A,1,unknown,no,serious,deaths,,2.6143790849673203,,5
+daily,balanced_projected_without_A,CHEMBL1187833,NCT02184611,umeclidinium,1,0.0088010735728711494,True,balanced_projected,without_A,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,balanced_projected_without_A,CHEMBL779,NCT01862536,tadalafil,2,0.0071887523173631181,True,balanced_projected,without_A,1,unknown,unknown,deaths,,14.046822742474916,-13.377926421404684,,11
+daily,balanced_projected_without_A,CHEMBL3039531,NCT03034967,danirixin,3,0.0055015599723157414,True,balanced_projected,without_A,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,balanced_projected_without_A,CHEMBL1088752,NCT01218126,losmapimod,4,0.0037733004217139505,True,balanced_projected,without_A,1,fail,no,,,-1.9607843137254901,-3.0574198359433247,,0
+daily,positive_projected_without_A,CHEMBL779,NCT01862536,tadalafil,1,0.029899740804095531,True,positive_projected,without_A,1,unknown,unknown,deaths,,14.046822742474916,-13.377926421404684,,11
+daily,positive_projected_without_A,CHEMBL1187833,NCT02184611,umeclidinium,2,0.020803387769680621,True,positive_projected,without_A,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,positive_projected_without_A,CHEMBL3617964,NCT00949975,alvelestat,3,0.017400962845664433,True,positive_projected,without_A,1,unknown,no,,deaths,,-0.82655357451964662,,10
+daily,positive_projected_without_A,CHEMBL3039531,NCT03034967,danirixin,4,0.014239867400348025,True,positive_projected,without_A,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,negative_projected_without_A,CHEMBL1187833,NCT02184611,umeclidinium,1,0.0021302099237294225,True,negative_projected,without_A,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,negative_projected_without_A,CHEMBL1900528,NCT00528996,tiotropium,2,0.00038547836048120985,True,negative_projected,without_A,1,unknown,no,,,-0.69711709055971349,-1.8265887118346136,,3
+daily,negative_projected_without_A,CHEMBL1256786,NCT02343458,formoterol,3,-0.00067868944457058261,True,negative_projected,without_A,1,unknown,yes,,,-0.21719858156028368,0.24822695035460995,,1
+daily,negative_projected_without_A,CHEMBL4650318,NCT04072887,icenticaftor,4,-0.0010683160703098226,True,negative_projected,without_A,1,unknown,no,serious,,0,4.1249144834802198,,7
+daily,adjusted_projected_without_A,CHEMBL1187833,NCT02184611,umeclidinium,1,0.010767811290401537,True,adjusted_projected,without_A,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,adjusted_projected_without_A,CHEMBL4594287,NCT04542057,ensifentrine,2,0.010078510790444188,True,adjusted_projected,without_A,1,fail,no,,,0.45957023972177369,-0.21943443878607205,,5
+daily,adjusted_projected_without_A,CHEMBL190,NCT02261727,theophylline,3,0.0094578988858423866,True,adjusted_projected,without_A,1,unknown,no,,,-0.18940356943102665,-1.307393095032289,,5
+daily,adjusted_projected_without_A,CHEMBL485629,NCT00132730,MK0873,4,0.0088547415731265646,True,adjusted_projected,without_A,1,unknown,no,serious,deaths,,2.6143790849673203,,5
+daily,balanced_generated_without_original,CHEMBL3039531,NCT03034967,danirixin,1,0.0092065244026625689,True,balanced_generated,without_original,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,balanced_generated_without_original,CHEMBL1187833,NCT02184611,umeclidinium,2,0.0065634571122140514,True,balanced_generated,without_original,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,balanced_generated_without_original,CHEMBL1088752,NCT01218126,losmapimod,3,0.0047251147718325335,True,balanced_generated,without_original,1,fail,no,,,-1.9607843137254901,-3.0574198359433247,,0
+daily,balanced_generated_without_original,CHEMBL9960,NCT02238483,AZD7624,4,0.0039439374478225974,True,balanced_generated,without_original,1,fail,no,,deaths,,-0.29100529100529116,,0
+daily,positive_generated_without_original,CHEMBL1187833,NCT02184611,umeclidinium,1,0.019402398329876343,True,positive_generated,without_original,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,positive_generated_without_original,CHEMBL9960,NCT02238483,AZD7624,2,0.015026129840730845,True,positive_generated,without_original,1,fail,no,,deaths,,-0.29100529100529116,,0
+daily,positive_generated_without_original,CHEMBL3039531,NCT03034967,danirixin,3,0.013065940212394114,True,positive_generated,without_original,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,positive_generated_without_original,CHEMBL1088752,NCT01218126,losmapimod,4,0.012924527900826148,True,positive_generated,without_original,1,fail,no,,,-1.9607843137254901,-3.0574198359433247,,0
+daily,negative_generated_without_original,CHEMBL332750,NCT00917150,tetomilast,1,0.0031902371680044531,True,negative_generated,without_original,1,unknown,no,,,-0.53179824561403499,0.26864035087719529,,5
+daily,negative_generated_without_original,CHEMBL1187833,NCT02184611,umeclidinium,2,0.0018738712196741413,True,negative_generated,without_original,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,negative_generated_without_original,CHEMBL3039531,NCT03034967,danirixin,3,0.0016242320625978405,True,negative_generated,without_original,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,negative_generated_without_original,CHEMBL13,NCT02587351,metoprolol,4,0.0012800146117699326,True,negative_generated,without_original,1,unknown,no,deaths|serious|specific,,2.2105382180009046,9.741067390321124,More hospital admissions for exacerbations in the metoprolol group.,4
+daily,adjusted_generated_without_original,CHEMBL3039531,NCT03034967,danirixin,1,0.011490329001362909,True,adjusted_generated,without_original,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,adjusted_generated_without_original,CHEMBL190,NCT02261727,theophylline,2,0.010970524544026609,True,adjusted_generated,without_original,1,unknown,no,,,-0.18940356943102665,-1.307393095032289,,5
+daily,adjusted_generated_without_original,CHEMBL13,NCT02587351,metoprolol,3,0.0093902421520672477,True,adjusted_generated,without_original,1,unknown,no,deaths|serious|specific,,2.2105382180009046,9.741067390321124,More hospital admissions for exacerbations in the metoprolol group.,4
+daily,adjusted_generated_without_original,CHEMBL779,NCT01862536,tadalafil,4,0.0093673411572556022,True,adjusted_generated,without_original,1,unknown,unknown,deaths,,14.046822742474916,-13.377926421404684,,11
+daily,balanced_direct_without_original,CHEMBL13,NCT02587351,metoprolol,1,0.016950205697569103,True,balanced_direct,without_original,1,unknown,no,deaths|serious|specific,,2.2105382180009046,9.741067390321124,More hospital admissions for exacerbations in the metoprolol group.,4
+daily,balanced_direct_without_original,CHEMBL1201335,NCT01202188,glycopyrronium,2,0.013759396352422354,True,balanced_direct,without_original,1,unknown,unknown,,deaths,,0.52762994823941067,,3
+daily,balanced_direct_without_original,CHEMBL3039531,NCT03034967,danirixin,3,0.013402790461548108,True,balanced_direct,without_original,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,balanced_direct_without_original,CHEMBL4650318,NCT04072887,icenticaftor,4,0.012670513488500991,True,balanced_direct,without_original,1,unknown,no,serious,,0,4.1249144834802198,,7
+daily,positive_direct_without_original,CHEMBL9960,NCT02238483,AZD7624,1,0.036413606619885353,True,positive_direct,without_original,1,fail,no,,deaths,,-0.29100529100529116,,0
+daily,positive_direct_without_original,CHEMBL13,NCT02587351,metoprolol,2,0.031345299229060507,True,positive_direct,without_original,1,unknown,no,deaths|serious|specific,,2.2105382180009046,9.741067390321124,More hospital admissions for exacerbations in the metoprolol group.,4
+daily,positive_direct_without_original,CHEMBL1256786,NCT02343458,formoterol,3,0.023851080466825113,True,positive_direct,without_original,1,unknown,yes,,,-0.21719858156028368,0.24822695035460995,,1
+daily,positive_direct_without_original,CHEMBL4650318,NCT04072887,icenticaftor,4,0.020966455111275123,True,positive_direct,without_original,1,unknown,no,serious,,0,4.1249144834802198,,7
+daily,negative_direct_without_original,CHEMBL332750,NCT00917150,tetomilast,1,0.0034926574132864287,True,negative_direct,without_original,1,unknown,no,,,-0.53179824561403499,0.26864035087719529,,5
+daily,negative_direct_without_original,CHEMBL3039531,NCT03034967,danirixin,2,0.002602034849089151,True,negative_direct,without_original,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,negative_direct_without_original,CHEMBL1201335,NCT01202188,glycopyrronium,3,0.00065920575120077341,True,negative_direct,without_original,1,unknown,unknown,,deaths,,0.52762994823941067,,3
+daily,negative_direct_without_original,CHEMBL1187833,NCT02184611,umeclidinium,4,0.00038043298360459604,True,negative_direct,without_original,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,adjusted_direct_without_original,CHEMBL4650318,NCT04072887,icenticaftor,1,0.021455162346804748,True,adjusted_direct,without_original,1,unknown,no,serious,,0,4.1249144834802198,,7
+daily,adjusted_direct_without_original,CHEMBL13,NCT02587351,metoprolol,2,0.021137938190420175,True,adjusted_direct,without_original,1,unknown,no,deaths|serious|specific,,2.2105382180009046,9.741067390321124,More hospital admissions for exacerbations in the metoprolol group.,4
+daily,adjusted_direct_without_original,CHEMBL190,NCT02261727,theophylline,3,0.013249848864998717,True,adjusted_direct,without_original,1,unknown,no,,,-0.18940356943102665,-1.307393095032289,,5
+daily,adjusted_direct_without_original,CHEMBL2216859,NCT03345407,nemiralisib,4,0.012153722471612206,True,adjusted_direct,without_original,1,unknown,no,deaths,,2.9343844561235866,1.5567765567765566,,9
+daily,balanced_projected_without_original,CHEMBL1187833,NCT02184611,umeclidinium,1,0.007868833950018167,True,balanced_projected,without_original,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,balanced_projected_without_original,CHEMBL3039531,NCT03034967,danirixin,2,0.0061533168782423398,True,balanced_projected,without_original,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,balanced_projected_without_original,CHEMBL1088752,NCT01218126,losmapimod,3,0.0044974470139406558,True,balanced_projected,without_original,1,fail,no,,,-1.9607843137254901,-3.0574198359433247,,0
+daily,balanced_projected_without_original,CHEMBL3617964,NCT00949975,alvelestat,4,0.0044299614340118651,True,balanced_projected,without_original,1,unknown,no,,deaths,,-0.82655357451964662,,10
+daily,positive_projected_without_original,CHEMBL1187833,NCT02184611,umeclidinium,1,0.021934769807986101,True,positive_projected,without_original,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,positive_projected_without_original,CHEMBL9960,NCT02238483,AZD7624,2,0.015927205724618042,True,positive_projected,without_original,1,fail,no,,deaths,,-0.29100529100529116,,0
+daily,positive_projected_without_original,CHEMBL4650318,NCT04072887,icenticaftor,3,0.014841234452315416,True,positive_projected,without_original,1,unknown,no,serious,,0,4.1249144834802198,,7
+daily,positive_projected_without_original,CHEMBL1088752,NCT01218126,losmapimod,4,0.014695870352920659,True,positive_projected,without_original,1,fail,no,,,-1.9607843137254901,-3.0574198359433247,,0
+daily,negative_projected_without_original,CHEMBL1187833,NCT02184611,umeclidinium,1,0.0017061668763002425,True,negative_projected,without_original,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,negative_projected_without_original,CHEMBL3039531,NCT03034967,danirixin,2,0.00044246367341165986,True,negative_projected,without_original,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,negative_projected_without_original,CHEMBL2216859,NCT03345407,nemiralisib,3,-0.0002979906181065162,True,negative_projected,without_original,1,unknown,no,deaths,,2.9343844561235866,1.5567765567765566,,9
+daily,negative_projected_without_original,CHEMBL1161,NCT00383721,mometasone_furoate,4,-0.00083845406285825905,True,negative_projected,without_original,1,unknown,no,serious,deaths,,4.1451731761238015,,2
+daily,adjusted_projected_without_original,CHEMBL190,NCT02261727,theophylline,1,0.010637574770926002,True,adjusted_projected,without_original,1,unknown,no,,,-0.18940356943102665,-1.307393095032289,,5
+daily,adjusted_projected_without_original,CHEMBL779,NCT01862536,tadalafil,2,0.0095742296832590362,True,adjusted_projected,without_original,1,unknown,unknown,deaths,,14.046822742474916,-13.377926421404684,,11
+daily,adjusted_projected_without_original,CHEMBL1187833,NCT02184611,umeclidinium,3,0.0094049944680683634,True,adjusted_projected,without_original,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,adjusted_projected_without_original,CHEMBL3617964,NCT00949975,alvelestat,4,0.0092625012350456663,True,adjusted_projected,without_original,1,unknown,no,,deaths,,-0.82655357451964662,,10
+daily,balanced_generated_worst,CHEMBL1187833,NCT02184611,umeclidinium,1,-3,True,balanced_generated,worst,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,balanced_generated_worst,CHEMBL1088752,NCT01218126,losmapimod,2,-7,True,balanced_generated,worst,1,fail,no,,,-1.9607843137254901,-3.0574198359433247,,0
+daily,balanced_generated_worst,CHEMBL332750,NCT00917150,tetomilast,3,-8,True,balanced_generated,worst,1,unknown,no,,,-0.53179824561403499,0.26864035087719529,,5
+daily,balanced_generated_worst,CHEMBL779,NCT01862536,tadalafil,4,-9,True,balanced_generated,worst,1,unknown,unknown,deaths,,14.046822742474916,-13.377926421404684,,11
+daily,positive_generated_worst,CHEMBL1187833,NCT02184611,umeclidinium,1,-3,True,positive_generated,worst,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,positive_generated_worst,CHEMBL1088752,NCT01218126,losmapimod,2,-5,True,positive_generated,worst,1,fail,no,,,-1.9607843137254901,-3.0574198359433247,,0
+daily,positive_generated_worst,CHEMBL779,NCT01862536,tadalafil,3,-11,True,positive_generated,worst,1,unknown,unknown,deaths,,14.046822742474916,-13.377926421404684,,11
+daily,positive_generated_worst,CHEMBL216981,NCT01006616,navarixin,4,-12,True,positive_generated,worst,0.5,unknown,unknown,serious,deaths,,3.4688995215310996,,8
+daily,negative_generated_worst,CHEMBL1187833,NCT02184611,umeclidinium,1,-6,True,negative_generated,worst,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,negative_generated_worst,CHEMBL1194325,NCT01462942,aclidinium,2,-8,True,negative_generated,worst,1,fail,no,,deaths,,-2.0297228544651231,,3
+daily,negative_generated_worst,CHEMBL3039531,NCT03034967,danirixin,3,-8,True,negative_generated,worst,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,negative_generated_worst,CHEMBL1088752,NCT01218126,losmapimod,4,-11,True,negative_generated,worst,0.5,fail,no,,,-1.9607843137254901,-3.0574198359433247,,0
+daily,adjusted_generated_worst,CHEMBL190,NCT02261727,theophylline,1,-6,True,adjusted_generated,worst,1,unknown,no,,,-0.18940356943102665,-1.307393095032289,,5
+daily,adjusted_generated_worst,CHEMBL3039531,NCT03034967,danirixin,2,-8,True,adjusted_generated,worst,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,adjusted_generated_worst,CHEMBL2010601,NCT03085485,ivacaftor,3,-10,True,adjusted_generated,worst,1,unknown,no,deaths|serious,,5.5172413793103487,10.689655172413794,,7
+daily,adjusted_generated_worst,CHEMBL1187833,NCT02184611,umeclidinium,4,-11,True,adjusted_generated,worst,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,balanced_direct_worst,CHEMBL332750,NCT00917150,tetomilast,1,-9,True,balanced_direct,worst,1,unknown,no,,,-0.53179824561403499,0.26864035087719529,,5
+daily,balanced_direct_worst,CHEMBL1095777,NCT01727141,indacaterol,2,-10,True,balanced_direct,worst,1,unknown,no,,deaths,,1.9230769230769229,,1
+daily,balanced_direct_worst,CHEMBL3617964,NCT00949975,alvelestat,3,-10,True,balanced_direct,worst,1,unknown,no,,deaths,,-0.82655357451964662,,10
+daily,balanced_direct_worst,CHEMBL190,NCT02261727,theophylline,4,-12,True,balanced_direct,worst,1,unknown,no,,,-0.18940356943102665,-1.307393095032289,,5
+daily,positive_direct_worst,CHEMBL2216859,NCT03345407,nemiralisib,1,-9,True,positive_direct,worst,1,unknown,no,deaths,,2.9343844561235866,1.5567765567765566,,9
+daily,positive_direct_worst,CHEMBL190,NCT02261727,theophylline,2,-11,True,positive_direct,worst,1,unknown,no,,,-0.18940356943102665,-1.307393095032289,,5
+daily,positive_direct_worst,CHEMBL191,NCT02696564,losartan,3,-12,True,positive_direct,worst,1,fail,no,,,-0.85978835978835988,-5.6547619047619051,,6
+daily,positive_direct_worst,CHEMBL1095777,NCT01727141,indacaterol,4,-13,True,positive_direct,worst,0.5,unknown,no,,deaths,,1.9230769230769229,,1
+daily,negative_direct_worst,CHEMBL332750,NCT00917150,tetomilast,1,-5,True,negative_direct,worst,1,unknown,no,,,-0.53179824561403499,0.26864035087719529,,5
+daily,negative_direct_worst,CHEMBL1187833,NCT02184611,umeclidinium,2,-9,True,negative_direct,worst,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,negative_direct_worst,CHEMBL1201335,NCT01202188,glycopyrronium,3,-9,True,negative_direct,worst,1,unknown,unknown,,deaths,,0.52762994823941067,,3
+daily,negative_direct_worst,CHEMBL1363,NCT00909779,arformoterol,4,-13,True,negative_direct,worst,0.5,fail,no,,deaths,,-2.0891301888926606,,1
+daily,adjusted_direct_worst,CHEMBL1194325,NCT01462942,aclidinium,1,-9,True,adjusted_direct,worst,1,fail,no,,deaths,,-2.0297228544651231,,3
+daily,adjusted_direct_worst,CHEMBL190,NCT02261727,theophylline,2,-10,True,adjusted_direct,worst,1,unknown,no,,,-0.18940356943102665,-1.307393095032289,,5
+daily,adjusted_direct_worst,CHEMBL485629,NCT00132730,MK0873,3,-11,True,adjusted_direct,worst,1,unknown,no,serious,deaths,,2.6143790849673203,,5
+daily,adjusted_direct_worst,CHEMBL9960,NCT02238483,AZD7624,4,-11,True,adjusted_direct,worst,1,fail,no,,deaths,,-0.29100529100529116,,0
+daily,balanced_projected_worst,CHEMBL1187833,NCT02184611,umeclidinium,1,-3,True,balanced_projected,worst,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,balanced_projected_worst,CHEMBL1088752,NCT01218126,losmapimod,2,-6,True,balanced_projected,worst,1,fail,no,,,-1.9607843137254901,-3.0574198359433247,,0
+daily,balanced_projected_worst,CHEMBL779,NCT01862536,tadalafil,3,-8,True,balanced_projected,worst,1,unknown,unknown,deaths,,14.046822742474916,-13.377926421404684,,11
+daily,balanced_projected_worst,CHEMBL3833319,NCT02459080,revefenacin,4,-9,True,balanced_projected,worst,1,pass,yes,,,-0.4784688995215311,-1.9815834612259637,,3
+daily,positive_projected_worst,CHEMBL1187833,NCT02184611,umeclidinium,1,-3,True,positive_projected,worst,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,positive_projected_worst,CHEMBL1088752,NCT01218126,losmapimod,2,-6,True,positive_projected,worst,1,fail,no,,,-1.9607843137254901,-3.0574198359433247,,0
+daily,positive_projected_worst,CHEMBL779,NCT01862536,tadalafil,3,-9,True,positive_projected,worst,1,unknown,unknown,deaths,,14.046822742474916,-13.377926421404684,,11
+daily,positive_projected_worst,CHEMBL216981,NCT01006616,navarixin,4,-12,True,positive_projected,worst,1,unknown,unknown,serious,deaths,,3.4688995215310996,,8
+daily,negative_projected_worst,CHEMBL1187833,NCT02184611,umeclidinium,1,-3,True,negative_projected,worst,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,negative_projected_worst,CHEMBL1256786,NCT02343458,formoterol,2,-7,True,negative_projected,worst,1,unknown,yes,,,-0.21719858156028368,0.24822695035460995,,1
+daily,negative_projected_worst,CHEMBL1088752,NCT01218126,losmapimod,3,-10,True,negative_projected,worst,1,fail,no,,,-1.9607843137254901,-3.0574198359433247,,0
+daily,negative_projected_worst,CHEMBL3039531,NCT03034967,danirixin,4,-12,True,negative_projected,worst,1,unknown,no,,,0,-0.98039215686274517,,8
+daily,adjusted_projected_worst,CHEMBL1187833,NCT02184611,umeclidinium,1,-5,True,adjusted_projected,worst,1,fail,no,,,0.48780487804878048,-0.61820816227964315,,3
+daily,adjusted_projected_worst,CHEMBL3617964,NCT00949975,alvelestat,2,-11,True,adjusted_projected,worst,1,unknown,no,,deaths,,-0.82655357451964662,,10
+daily,adjusted_projected_worst,CHEMBL9960,NCT02238483,AZD7624,3,-12,True,adjusted_projected,worst,1,fail,no,,deaths,,-0.29100529100529116,,0
+daily,adjusted_projected_worst,CHEMBL190,NCT02261727,theophylline,4,-13,True,adjusted_projected,worst,0.33333333333333331,unknown,no,,,-0.18940356943102665,-1.307393095032289,,5
+daily,enrolled,CHEMBL1194325,NCT01462942,aclidinium,1,2443,True,enrolled,fixed,1,fail,no,,deaths,,-2.0297228544651231,,3
+daily,enrolled,CHEMBL1201335,NCT01202188,glycopyrronium,2,2144,True,enrolled,fixed,1,unknown,unknown,,deaths,,0.52762994823941067,,3
+daily,enrolled,CHEMBL1900528,NCT00528996,tiotropium,3,2080,True,enrolled,fixed,1,unknown,no,,,-0.69711709055971349,-1.8265887118346136,,3
+daily,enrolled,CHEMBL1256786,NCT02343458,formoterol,4,1756,True,enrolled,fixed,1,unknown,yes,,,-0.21719858156028368,0.24822695035460995,,1
+primary,balanced_generated_original,CHEMBL1900528,NCT00528996,TIOTROPIUM,1,0.0095039608732654223,True,balanced_generated,original,1,pass,,,,,,,1
+primary,balanced_generated_original,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,2,0.0082510686909062214,True,balanced_generated,original,1,pass,,,,,,,1
+primary,balanced_generated_original,CHEMBL1194325,NCT00363896,ACLIDINIUM BROMIDE,3,0.004041531794730731,True,balanced_generated,original,1,pass,,,,,,,1
+primary,balanced_generated_original,CHEMBL3833319,NCT02459080,REVEFENACIN,4,0.0033914983161335141,True,balanced_generated,original,1,pass,,,,,,,1
+primary,positive_generated_original,CHEMBL3833319,NCT02459080,REVEFENACIN,1,0.020524927749587776,True,positive_generated,original,1,pass,,,,,,,1
+primary,positive_generated_original,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,2,0.016618343622748378,True,positive_generated,original,1,pass,,,,,,,1
+primary,positive_generated_original,CHEMBL2365940,NCT00676052,DAROTROPIUM BROMIDE,3,0.015115184387958969,True,positive_generated,original,1,pass,,,,,,,1
+primary,positive_generated_original,CHEMBL1095777,NCT00792805,INDACATEROL,4,0.011198601633523229,True,positive_generated,original,1,pass,,,,,,,0
+primary,negative_generated_original,CHEMBL1900528,NCT00528996,TIOTROPIUM,1,0.0064027143805252453,True,negative_generated,original,1,pass,,,,,,,1
+primary,negative_generated_original,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,2,0.0016832287707223804,True,negative_generated,original,1,pass,,,,,,,1
+primary,negative_generated_original,CHEMBL605846,NCT00782509,OLODATEROL,3,0.001528481815887185,True,negative_generated,original,1,pass,,,,,,,0
+primary,negative_generated_original,CHEMBL1194325,NCT00363896,ACLIDINIUM BROMIDE,4,0.00074309046987835364,True,negative_generated,original,1,pass,,,,,,,1
+primary,adjusted_generated_original,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.010266671639698736,True,adjusted_generated,original,1,pass,,,,,,,1
+primary,adjusted_generated_original,CHEMBL2365940,NCT00676052,DAROTROPIUM BROMIDE,2,0.0085979728905828494,True,adjusted_generated,original,1,pass,,,,,,,1
+primary,adjusted_generated_original,CHEMBL1900528,NCT00528996,TIOTROPIUM,3,0.0085747636310234548,True,adjusted_generated,original,1,pass,,,,,,,1
+primary,adjusted_generated_original,CHEMBL485629,NCT00132730,MK-0873,4,0.0079965533149865334,True,adjusted_generated,original,1,unknown,,,,,,,2
+primary,balanced_direct_original,CHEMBL4594287,NCT04535986,ENSIFENTRINE,1,0.014865008942977237,True,balanced_direct,original,1,pass,,,,,,,2
+primary,balanced_direct_original,CHEMBL3833319,NCT02459080,REVEFENACIN,2,0.013082314600131248,True,balanced_direct,original,1,pass,,,,,,,1
+primary,balanced_direct_original,CHEMBL1900528,NCT00528996,TIOTROPIUM,3,0.010507523098748684,True,balanced_direct,original,1,pass,,,,,,,1
+primary,balanced_direct_original,CHEMBL1095777,NCT00792805,INDACATEROL,4,0.0095563011831197205,True,balanced_direct,original,1,pass,,,,,,,0
+primary,positive_direct_original,CHEMBL1095777,NCT00792805,INDACATEROL,1,0.029063942033182088,True,positive_direct,original,1,pass,,,,,,,0
+primary,positive_direct_original,CHEMBL3833319,NCT02459080,REVEFENACIN,2,0.027426944822002502,True,positive_direct,original,1,pass,,,,,,,1
+primary,positive_direct_original,CHEMBL4594287,NCT04535986,ENSIFENTRINE,3,0.023256286195440925,True,positive_direct,original,1,pass,,,,,,,2
+primary,positive_direct_original,CHEMBL193240,NCT01329029,ROFLUMILAST,4,0.018686974309329724,True,positive_direct,original,1,fail,,,,,,,2
+primary,negative_direct_original,CHEMBL1900528,NCT00528996,TIOTROPIUM,1,0.0054013394737675241,True,negative_direct,original,1,pass,,,,,,,1
+primary,negative_direct_original,CHEMBL605846,NCT00782509,OLODATEROL,2,0.0026607660690352781,True,negative_direct,original,1,pass,,,,,,,0
+primary,negative_direct_original,CHEMBL4650318,NCT04072887,ICENTICAFTOR,3,0.0019876763428489444,True,negative_direct,original,1,fail,,,,,,,6
+primary,negative_direct_original,CHEMBL3833319,NCT02459080,REVEFENACIN,4,0.0014088697297191251,True,negative_direct,original,1,pass,,,,,,,1
+primary,adjusted_direct_original,CHEMBL193240,NCT01329029,ROFLUMILAST,1,0.018626329816604711,True,adjusted_direct,original,1,fail,,,,,,,2
+primary,adjusted_direct_original,CHEMBL3833319,NCT02459080,REVEFENACIN,2,0.012781077785480802,True,adjusted_direct,original,1,pass,,,,,,,1
+primary,adjusted_direct_original,CHEMBL3617964,NCT00949975,ALVELESTAT,3,0.0086362367212242455,True,adjusted_direct,original,1,fail,,,,,,,5
+primary,adjusted_direct_original,CHEMBL4594287,NCT04535986,ENSIFENTRINE,4,0.0083856210205897966,True,adjusted_direct,original,1,pass,,,,,,,2
+primary,balanced_projected_original,CHEMBL1900528,NCT00528996,TIOTROPIUM,1,0.0094414203193380342,True,balanced_projected,original,1,pass,,,,,,,1
+primary,balanced_projected_original,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,2,0.0069760021725511056,True,balanced_projected,original,1,pass,,,,,,,1
+primary,balanced_projected_original,CHEMBL1194325,NCT00363896,ACLIDINIUM BROMIDE,3,0.0041793156111822492,True,balanced_projected,original,1,pass,,,,,,,1
+primary,balanced_projected_original,CHEMBL3833319,NCT02459080,REVEFENACIN,4,0.0035765000360058036,True,balanced_projected,original,1,pass,,,,,,,1
+primary,positive_projected_original,CHEMBL3833319,NCT02459080,REVEFENACIN,1,0.022269813033808969,True,positive_projected,original,1,pass,,,,,,,1
+primary,positive_projected_original,CHEMBL2365940,NCT00676052,DAROTROPIUM BROMIDE,2,0.018799898430331308,True,positive_projected,original,1,pass,,,,,,,1
+primary,positive_projected_original,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,3,0.018451467901858708,True,positive_projected,original,1,pass,,,,,,,1
+primary,positive_projected_original,CHEMBL1095777,NCT00792805,INDACATEROL,4,0.011097492946014238,True,positive_projected,original,1,pass,,,,,,,0
+primary,negative_projected_original,CHEMBL1900528,NCT00528996,TIOTROPIUM,1,0.0038248488517260105,True,negative_projected,original,1,pass,,,,,,,1
+primary,negative_projected_original,CHEMBL1256786,NCT00628862,FORMOTEROL,2,0.0022244495167598414,True,negative_projected,original,1,pass,,,,,,,0
+primary,negative_projected_original,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,3,0.0011978887525443576,True,negative_projected,original,1,pass,,,,,,,1
+primary,negative_projected_original,CHEMBL4650318,NCT04072887,ICENTICAFTOR,4,0.00032522675259362476,True,negative_projected,original,1,fail,,,,,,,6
+primary,adjusted_projected_original,CHEMBL2365940,NCT00676052,DAROTROPIUM BROMIDE,1,0.010175781543610972,True,adjusted_projected,original,1,pass,,,,,,,1
+primary,adjusted_projected_original,CHEMBL485629,NCT00132730,MK-0873,2,0.009688395129458658,True,adjusted_projected,original,1,unknown,,,,,,,2
+primary,adjusted_projected_original,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,3,0.0088018775461372427,True,adjusted_projected,original,1,pass,,,,,,,1
+primary,adjusted_projected_original,CHEMBL4594287,NCT04535986,ENSIFENTRINE,4,0.0079508262011176792,True,adjusted_projected,original,1,pass,,,,,,,2
+primary,balanced_generated_A,CHEMBL1900528,NCT00528996,TIOTROPIUM,1,0.0043892878489487919,True,balanced_generated,A,1,pass,,,,,,,1
+primary,balanced_generated_A,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,2,0.0043553300028817774,True,balanced_generated,A,1,pass,,,,,,,1
+primary,balanced_generated_A,CHEMBL332750,NCT00917150,TETOMILAST,3,0.0038788971294330381,True,balanced_generated,A,1,unknown,,,,,,,2
+primary,balanced_generated_A,CHEMBL1201335,NCT02347761,GLYCOPYRRONIUM BROMIDE,4,0.0034058763932138438,True,balanced_generated,A,1,pass,,,,,,,1
+primary,positive_generated_A,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.017962140533981444,True,positive_generated,A,1,pass,,,,,,,1
+primary,positive_generated_A,CHEMBL1095777,NCT00792805,INDACATEROL,2,0.016700218567396601,True,positive_generated,A,1,pass,,,,,,,0
+primary,positive_generated_A,CHEMBL1201335,NCT02347761,GLYCOPYRRONIUM BROMIDE,3,0.014187141398751726,True,positive_generated,A,1,pass,,,,,,,1
+primary,positive_generated_A,CHEMBL4650318,NCT04072887,ICENTICAFTOR,4,0.011957150162246879,True,positive_generated,A,1,fail,,,,,,,6
+primary,negative_generated_A,CHEMBL4594287,NCT04535986,ENSIFENTRINE,1,0.0050098290104010493,True,negative_generated,A,1,pass,,,,,,,2
+primary,negative_generated_A,CHEMBL332750,NCT00917150,TETOMILAST,2,0.004176014799302412,True,negative_generated,A,1,unknown,,,,,,,2
+primary,negative_generated_A,CHEMBL2216859,NCT03345407,NEMIRALISIB,3,0.0028711703351508803,True,negative_generated,A,1,fail,,,,,,,4
+primary,negative_generated_A,CHEMBL1256786,NCT00628862,FORMOTEROL,4,0.0015867865396858433,True,negative_generated,A,1,pass,,,,,,,0
+primary,adjusted_generated_A,CHEMBL1095777,NCT00792805,INDACATEROL,1,0.0088700205776943257,True,adjusted_generated,A,1,pass,,,,,,,0
+primary,adjusted_generated_A,CHEMBL2216859,NCT03345407,NEMIRALISIB,2,0.0078622930507013002,True,adjusted_generated,A,1,fail,,,,,,,4
+primary,adjusted_generated_A,CHEMBL332750,NCT00917150,TETOMILAST,3,0.0062717970231404817,True,adjusted_generated,A,1,unknown,,,,,,,2
+primary,adjusted_generated_A,CHEMBL193240,NCT01329029,ROFLUMILAST,4,0.0061731272360683398,True,adjusted_generated,A,1,fail,,,,,,,2
+primary,balanced_direct_A,CHEMBL1201335,NCT02347761,GLYCOPYRRONIUM BROMIDE,1,0.022565860788265498,True,balanced_direct,A,1,pass,,,,,,,1
+primary,balanced_direct_A,CHEMBL193240,NCT01329029,ROFLUMILAST,2,0.012768150538151361,True,balanced_direct,A,1,fail,,,,,,,2
+primary,balanced_direct_A,CHEMBL2216859,NCT03345407,NEMIRALISIB,3,0.011386933826127221,True,balanced_direct,A,1,fail,,,,,,,4
+primary,balanced_direct_A,CHEMBL332750,NCT00917150,TETOMILAST,4,0.010739332792615472,True,balanced_direct,A,1,unknown,,,,,,,2
+primary,positive_direct_A,CHEMBL1201335,NCT02347761,GLYCOPYRRONIUM BROMIDE,1,0.027517992188957802,True,positive_direct,A,1,pass,,,,,,,1
+primary,positive_direct_A,CHEMBL193240,NCT01329029,ROFLUMILAST,2,0.025814077410456805,True,positive_direct,A,1,fail,,,,,,,2
+primary,positive_direct_A,CHEMBL3833319,NCT02459080,REVEFENACIN,3,0.021472579897503459,True,positive_direct,A,1,pass,,,,,,,1
+primary,positive_direct_A,CHEMBL4650318,NCT04072887,ICENTICAFTOR,4,0.021149360844925833,True,positive_direct,A,1,fail,,,,,,,6
+primary,negative_direct_A,CHEMBL332750,NCT00917150,TETOMILAST,1,0.0044796019069397756,True,negative_direct,A,1,unknown,,,,,,,2
+primary,negative_direct_A,CHEMBL4594287,NCT04535986,ENSIFENTRINE,2,0.0035357098690728082,True,negative_direct,A,1,pass,,,,,,,2
+primary,negative_direct_A,CHEMBL1201335,NCT02347761,GLYCOPYRRONIUM BROMIDE,3,0.0027747215861977878,True,negative_direct,A,1,pass,,,,,,,1
+primary,negative_direct_A,CHEMBL1256786,NCT00628862,FORMOTEROL,4,0.00043649229423475952,True,negative_direct,A,1,pass,,,,,,,0
+primary,adjusted_direct_A,CHEMBL193240,NCT01329029,ROFLUMILAST,1,0.017682928212674778,True,adjusted_direct,A,1,fail,,,,,,,2
+primary,adjusted_direct_A,CHEMBL2365940,NCT00676052,DAROTROPIUM BROMIDE,2,0.016146711026154892,True,adjusted_direct,A,1,pass,,,,,,,1
+primary,adjusted_direct_A,CHEMBL4650318,NCT04072887,ICENTICAFTOR,3,0.015422053618160575,True,adjusted_direct,A,1,fail,,,,,,,6
+primary,adjusted_direct_A,CHEMBL2216859,NCT03345407,NEMIRALISIB,4,0.014720933325325748,True,adjusted_direct,A,1,fail,,,,,,,4
+primary,balanced_projected_A,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.0057833125695591452,True,balanced_projected,A,1,pass,,,,,,,1
+primary,balanced_projected_A,CHEMBL1201335,NCT02347761,GLYCOPYRRONIUM BROMIDE,2,0.0045060325066393469,True,balanced_projected,A,1,pass,,,,,,,1
+primary,balanced_projected_A,CHEMBL3833319,NCT02459080,REVEFENACIN,3,0.0021021007561651804,True,balanced_projected,A,1,pass,,,,,,,1
+primary,balanced_projected_A,CHEMBL332750,NCT00917150,TETOMILAST,4,0.0021000303424748407,True,balanced_projected,A,1,unknown,,,,,,,2
+primary,positive_projected_A,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.020621377507040461,True,positive_projected,A,1,pass,,,,,,,1
+primary,positive_projected_A,CHEMBL1095777,NCT00792805,INDACATEROL,2,0.016946683344487821,True,positive_projected,A,1,pass,,,,,,,0
+primary,positive_projected_A,CHEMBL1201335,NCT02347761,GLYCOPYRRONIUM BROMIDE,3,0.015009852948837148,True,positive_projected,A,1,pass,,,,,,,1
+primary,positive_projected_A,CHEMBL4650318,NCT04072887,ICENTICAFTOR,4,0.01451181172980846,True,positive_projected,A,1,fail,,,,,,,6
+primary,negative_projected_A,CHEMBL2365940,NCT00676052,DAROTROPIUM BROMIDE,1,0.000836702576600474,True,negative_projected,A,1,pass,,,,,,,1
+primary,negative_projected_A,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,2,0.00068999752730912879,True,negative_projected,A,1,pass,,,,,,,1
+primary,negative_projected_A,CHEMBL332750,NCT00917150,TETOMILAST,3,0.00065759472138531678,True,negative_projected,A,1,unknown,,,,,,,2
+primary,negative_projected_A,CHEMBL1194325,NCT00363896,ACLIDINIUM BROMIDE,4,0.00019118636926308705,True,negative_projected,A,1,pass,,,,,,,1
+primary,adjusted_projected_A,CHEMBL2216859,NCT03345407,NEMIRALISIB,1,0.0086801797482676524,True,adjusted_projected,A,1,fail,,,,,,,4
+primary,adjusted_projected_A,CHEMBL1095777,NCT00792805,INDACATEROL,2,0.0076229880185632497,True,adjusted_projected,A,1,pass,,,,,,,0
+primary,adjusted_projected_A,CHEMBL2365940,NCT00676052,DAROTROPIUM BROMIDE,3,0.0075054033753583667,True,adjusted_projected,A,1,pass,,,,,,,1
+primary,adjusted_projected_A,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,4,0.0068144255982057981,True,adjusted_projected,A,1,pass,,,,,,,1
+primary,balanced_generated_B,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.0090858712841997528,True,balanced_generated,B,1,pass,,,,,,,1
+primary,balanced_generated_B,CHEMBL3617964,NCT00949975,ALVELESTAT,2,0.0052713585496491572,True,balanced_generated,B,1,fail,,,,,,,5
+primary,balanced_generated_B,CHEMBL1256786,NCT00628862,FORMOTEROL,3,0.0026238411274476453,True,balanced_generated,B,1,pass,,,,,,,0
+primary,balanced_generated_B,CHEMBL332750,NCT00917150,TETOMILAST,4,0.0024808906242781994,True,balanced_generated,B,1,unknown,,,,,,,2
+primary,positive_generated_B,CHEMBL3617964,NCT00949975,ALVELESTAT,1,0.020626852842686214,True,positive_generated,B,1,fail,,,,,,,5
+primary,positive_generated_B,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,2,0.019918628498144526,True,positive_generated,B,1,pass,,,,,,,1
+primary,positive_generated_B,CHEMBL4650318,NCT04072887,ICENTICAFTOR,3,0.010815213039742866,True,positive_generated,B,1,fail,,,,,,,6
+primary,positive_generated_B,CHEMBL1256786,NCT00628862,FORMOTEROL,4,0.008650835270445606,True,positive_generated,B,1,pass,,,,,,,0
+primary,negative_generated_B,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.0035510137597769961,True,negative_generated,B,1,pass,,,,,,,1
+primary,negative_generated_B,CHEMBL332750,NCT00917150,TETOMILAST,2,0.0017943564859646476,True,negative_generated,B,1,unknown,,,,,,,2
+primary,negative_generated_B,CHEMBL1095777,NCT00792805,INDACATEROL,3,0.0011155743403398256,True,negative_generated,B,1,pass,,,,,,,0
+primary,negative_generated_B,CHEMBL193240,NCT01329029,ROFLUMILAST,4,0.00022080729604987857,True,negative_generated,B,1,fail,,,,,,,2
+primary,adjusted_generated_B,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.010697499134065746,True,adjusted_generated,B,1,pass,,,,,,,1
+primary,adjusted_generated_B,CHEMBL193240,NCT01329029,ROFLUMILAST,2,0.0080239667253362585,True,adjusted_generated,B,1,fail,,,,,,,2
+primary,adjusted_generated_B,CHEMBL4594287,NCT04535986,ENSIFENTRINE,3,0.0079789927070279473,True,adjusted_generated,B,1,pass,,,,,,,2
+primary,adjusted_generated_B,CHEMBL3617964,NCT00949975,ALVELESTAT,4,0.0068789554223368235,True,adjusted_generated,B,1,fail,,,,,,,5
+primary,balanced_direct_B,CHEMBL4650318,NCT04072887,ICENTICAFTOR,1,0.014898442566088405,True,balanced_direct,B,1,fail,,,,,,,6
+primary,balanced_direct_B,CHEMBL2216859,NCT03345407,NEMIRALISIB,2,0.011628867379169978,True,balanced_direct,B,1,fail,,,,,,,4
+primary,balanced_direct_B,CHEMBL1256786,NCT00628862,FORMOTEROL,3,0.011063061246846985,True,balanced_direct,B,1,pass,,,,,,,0
+primary,balanced_direct_B,CHEMBL3617964,NCT00949975,ALVELESTAT,4,0.008012901471566098,True,balanced_direct,B,1,fail,,,,,,,5
+primary,positive_direct_B,CHEMBL1256786,NCT00628862,FORMOTEROL,1,0.026478416194122445,True,positive_direct,B,1,pass,,,,,,,0
+primary,positive_direct_B,CHEMBL4650318,NCT04072887,ICENTICAFTOR,2,0.019843784899966587,True,positive_direct,B,1,fail,,,,,,,6
+primary,positive_direct_B,CHEMBL3617964,NCT00949975,ALVELESTAT,3,0.019489162749692084,True,positive_direct,B,1,fail,,,,,,,5
+primary,positive_direct_B,CHEMBL2216859,NCT03345407,NEMIRALISIB,4,0.019047539676251678,True,positive_direct,B,1,fail,,,,,,,4
+primary,negative_direct_B,CHEMBL4650318,NCT04072887,ICENTICAFTOR,1,0.0031501914646035645,True,negative_direct,B,1,fail,,,,,,,6
+primary,negative_direct_B,CHEMBL332750,NCT00917150,TETOMILAST,2,0.0023334657668241184,True,negative_direct,B,1,unknown,,,,,,,2
+primary,negative_direct_B,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,3,0.0014103253925470294,True,negative_direct,B,1,pass,,,,,,,1
+primary,negative_direct_B,CHEMBL1194325,NCT00363896,ACLIDINIUM BROMIDE,4,0.0011869720133514112,True,negative_direct,B,1,pass,,,,,,,1
+primary,adjusted_direct_B,CHEMBL4650318,NCT04072887,ICENTICAFTOR,1,0.022186096769313761,True,adjusted_direct,B,1,fail,,,,,,,6
+primary,adjusted_direct_B,CHEMBL193240,NCT01329029,ROFLUMILAST,2,0.012685027164337493,True,adjusted_direct,B,1,fail,,,,,,,2
+primary,adjusted_direct_B,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,3,0.012473328181605108,True,adjusted_direct,B,1,pass,,,,,,,1
+primary,adjusted_direct_B,CHEMBL4594287,NCT04535986,ENSIFENTRINE,4,0.010060269688376814,True,adjusted_direct,B,1,pass,,,,,,,2
+primary,balanced_projected_B,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.010435013041201254,True,balanced_projected,B,1,pass,,,,,,,1
+primary,balanced_projected_B,CHEMBL3617964,NCT00949975,ALVELESTAT,2,0.005412208276726207,True,balanced_projected,B,1,fail,,,,,,,5
+primary,balanced_projected_B,CHEMBL4650318,NCT04072887,ICENTICAFTOR,3,0.0020645903914859581,True,balanced_projected,B,1,fail,,,,,,,6
+primary,balanced_projected_B,CHEMBL1256786,NCT00628862,FORMOTEROL,4,0.001411435380823098,True,balanced_projected,B,1,pass,,,,,,,0
+primary,positive_projected_B,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.022540721388725742,True,positive_projected,B,1,pass,,,,,,,1
+primary,positive_projected_B,CHEMBL3617964,NCT00949975,ALVELESTAT,2,0.021666916122086155,True,positive_projected,B,1,fail,,,,,,,5
+primary,positive_projected_B,CHEMBL4650318,NCT04072887,ICENTICAFTOR,3,0.012457113143101462,True,positive_projected,B,1,fail,,,,,,,6
+primary,positive_projected_B,CHEMBL216981,NCT01006616,NAVARIXIN,4,0.0094044011202731349,True,positive_projected,B,1,fail,,,,,,,3
+primary,negative_projected_B,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.0030264349996367147,True,negative_projected,B,1,pass,,,,,,,1
+primary,negative_projected_B,CHEMBL2216859,NCT03345407,NEMIRALISIB,2,-0.00046105422699639181,True,negative_projected,B,1,fail,,,,,,,4
+primary,negative_projected_B,CHEMBL1201335,NCT02347761,GLYCOPYRRONIUM BROMIDE,3,-0.00067722150702348894,True,negative_projected,B,1,pass,,,,,,,1
+primary,negative_projected_B,CHEMBL1256786,NCT00628862,FORMOTEROL,4,-0.0011275600601781551,True,negative_projected,B,1,pass,,,,,,,0
+primary,adjusted_projected_B,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.012362444063896144,True,adjusted_projected,B,1,pass,,,,,,,1
+primary,adjusted_projected_B,CHEMBL4594287,NCT04535986,ENSIFENTRINE,2,0.008249420660086406,True,adjusted_projected,B,1,pass,,,,,,,2
+primary,adjusted_projected_B,CHEMBL3617964,NCT00949975,ALVELESTAT,3,0.0071353734024343449,True,adjusted_projected,B,1,fail,,,,,,,5
+primary,adjusted_projected_B,CHEMBL193240,NCT01329029,ROFLUMILAST,4,0.0062753980931245382,True,adjusted_projected,B,1,fail,,,,,,,2
+primary,balanced_generated_all,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.0070567051617922427,True,balanced_generated,all,1,pass,,,,,,,1
+primary,balanced_generated_all,CHEMBL332750,NCT00917150,TETOMILAST,2,0.0030366217607524213,True,balanced_generated,all,1,unknown,,,,,,,2
+primary,balanced_generated_all,CHEMBL3617964,NCT00949975,ALVELESTAT,3,0.0021352332702615088,True,balanced_generated,all,1,fail,,,,,,,5
+primary,balanced_generated_all,CHEMBL4650318,NCT04072887,ICENTICAFTOR,4,0.0018328315189770784,True,balanced_generated,all,1,fail,,,,,,,6
+primary,positive_generated_all,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.018674316146239031,True,positive_generated,all,1,pass,,,,,,,1
+primary,positive_generated_all,CHEMBL3617964,NCT00949975,ALVELESTAT,2,0.011313655289264637,True,positive_generated,all,1,fail,,,,,,,5
+primary,positive_generated_all,CHEMBL1095777,NCT00792805,INDACATEROL,3,0.011040584410710133,True,positive_generated,all,1,pass,,,,,,,0
+primary,positive_generated_all,CHEMBL3833319,NCT02459080,REVEFENACIN,4,0.010410876161142177,True,positive_generated,all,1,pass,,,,,,,1
+primary,negative_generated_all,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.0018439941719719038,True,negative_generated,all,1,pass,,,,,,,1
+primary,negative_generated_all,CHEMBL332750,NCT00917150,TETOMILAST,2,0.0013866068272045829,True,negative_generated,all,1,unknown,,,,,,,2
+primary,negative_generated_all,CHEMBL1900528,NCT00528996,TIOTROPIUM,3,0.00099957604714510993,True,negative_generated,all,1,pass,,,,,,,1
+primary,negative_generated_all,CHEMBL4594287,NCT04535986,ENSIFENTRINE,4,0.00031060409057344915,True,negative_generated,all,1,pass,,,,,,,2
+primary,adjusted_generated_all,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.0085520356531640761,True,adjusted_generated,all,1,pass,,,,,,,1
+primary,adjusted_generated_all,CHEMBL193240,NCT01329029,ROFLUMILAST,2,0.0074478770810541108,True,adjusted_generated,all,1,fail,,,,,,,2
+primary,adjusted_generated_all,CHEMBL485629,NCT00132730,MK-0873,3,0.0070291950971871908,True,adjusted_generated,all,1,unknown,,,,,,,2
+primary,adjusted_generated_all,CHEMBL3617964,NCT00949975,ALVELESTAT,4,0.006805450602259803,True,adjusted_generated,all,1,fail,,,,,,,5
+primary,balanced_direct_all,CHEMBL1201335,NCT02347761,GLYCOPYRRONIUM BROMIDE,1,0.0099694284223154715,True,balanced_direct,all,1,pass,,,,,,,1
+primary,balanced_direct_all,CHEMBL1095777,NCT00792805,INDACATEROL,2,0.0096278569340225318,True,balanced_direct,all,1,pass,,,,,,,0
+primary,balanced_direct_all,CHEMBL4650318,NCT04072887,ICENTICAFTOR,3,0.0094342553514619992,True,balanced_direct,all,1,fail,,,,,,,6
+primary,balanced_direct_all,CHEMBL332750,NCT00917150,TETOMILAST,4,0.0090886414908722488,True,balanced_direct,all,1,unknown,,,,,,,2
+primary,positive_direct_all,CHEMBL1095777,NCT00792805,INDACATEROL,1,0.022757103687110033,True,positive_direct,all,1,pass,,,,,,,0
+primary,positive_direct_all,CHEMBL3833319,NCT02459080,REVEFENACIN,2,0.020455124172747519,True,positive_direct,all,1,pass,,,,,,,1
+primary,positive_direct_all,CHEMBL2216859,NCT03345407,NEMIRALISIB,3,0.018571680365829749,True,positive_direct,all,1,fail,,,,,,,4
+primary,positive_direct_all,CHEMBL3617964,NCT00949975,ALVELESTAT,4,0.017232803078158266,True,positive_direct,all,1,fail,,,,,,,5
+primary,negative_direct_all,CHEMBL332750,NCT00917150,TETOMILAST,1,0.0026699303209700405,True,negative_direct,all,1,unknown,,,,,,,2
+primary,negative_direct_all,CHEMBL4650318,NCT04072887,ICENTICAFTOR,2,0.00071069054837726085,True,negative_direct,all,1,fail,,,,,,,6
+primary,negative_direct_all,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,3,0.00038531535750292793,True,negative_direct,all,1,pass,,,,,,,1
+primary,negative_direct_all,CHEMBL1201335,NCT02347761,GLYCOPYRRONIUM BROMIDE,4,-0.00054986288236093359,True,negative_direct,all,1,pass,,,,,,,1
+primary,adjusted_direct_all,CHEMBL193240,NCT01329029,ROFLUMILAST,1,0.018817649240918374,True,adjusted_direct,all,1,fail,,,,,,,2
+primary,adjusted_direct_all,CHEMBL4650318,NCT04072887,ICENTICAFTOR,2,0.013574687483273517,True,adjusted_direct,all,1,fail,,,,,,,6
+primary,adjusted_direct_all,CHEMBL485629,NCT00132730,MK-0873,3,0.010471470444266122,True,adjusted_direct,all,1,unknown,,,,,,,2
+primary,adjusted_direct_all,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,4,0.0099821825201215578,True,adjusted_direct,all,1,pass,,,,,,,1
+primary,balanced_projected_all,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.0076771231562946726,True,balanced_projected,all,1,pass,,,,,,,1
+primary,balanced_projected_all,CHEMBL3617964,NCT00949975,ALVELESTAT,2,0.0027513421890966658,True,balanced_projected,all,1,fail,,,,,,,5
+primary,balanced_projected_all,CHEMBL3833319,NCT02459080,REVEFENACIN,3,0.0022219175854895508,True,balanced_projected,all,1,pass,,,,,,,1
+primary,balanced_projected_all,CHEMBL1900528,NCT00528996,TIOTROPIUM,4,0.0017333865076068179,True,balanced_projected,all,1,pass,,,,,,,1
+primary,positive_projected_all,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.02099289964588788,True,positive_projected,all,1,pass,,,,,,,1
+primary,positive_projected_all,CHEMBL3617964,NCT00949975,ALVELESTAT,2,0.014134901806891673,True,positive_projected,all,1,fail,,,,,,,5
+primary,positive_projected_all,CHEMBL3833319,NCT02459080,REVEFENACIN,3,0.012227423874702516,True,positive_projected,all,1,pass,,,,,,,1
+primary,positive_projected_all,CHEMBL1095777,NCT00792805,INDACATEROL,4,0.012175761298989111,True,positive_projected,all,1,pass,,,,,,,0
+primary,negative_projected_all,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.0015677615979369475,True,negative_projected,all,1,pass,,,,,,,1
+primary,negative_projected_all,CHEMBL1256786,NCT00628862,FORMOTEROL,2,-0.00071884503156873674,True,negative_projected,all,1,pass,,,,,,,0
+primary,negative_projected_all,CHEMBL1900528,NCT00528996,TIOTROPIUM,3,-0.00074248015667231597,True,negative_projected,all,1,pass,,,,,,,1
+primary,negative_projected_all,CHEMBL1194325,NCT00363896,ACLIDINIUM BROMIDE,4,-0.0012155860029548504,True,negative_projected,all,1,pass,,,,,,,1
+primary,adjusted_projected_all,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.0093282181212609762,True,adjusted_projected,all,1,pass,,,,,,,1
+primary,adjusted_projected_all,CHEMBL3617964,NCT00949975,ALVELESTAT,2,0.0080460865518135801,True,adjusted_projected,all,1,fail,,,,,,,5
+primary,adjusted_projected_all,CHEMBL485629,NCT00132730,MK-0873,3,0.0080303485030391655,True,adjusted_projected,all,1,unknown,,,,,,,2
+primary,adjusted_projected_all,CHEMBL2365940,NCT00676052,DAROTROPIUM BROMIDE,4,0.0078851203771851241,True,adjusted_projected,all,1,pass,,,,,,,1
+primary,balanced_generated_without_B,CHEMBL1900528,NCT00528996,TIOTROPIUM,1,0.007933282071990351,True,balanced_generated,without_B,1,pass,,,,,,,1
+primary,balanced_generated_without_B,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,2,0.005933193164468652,True,balanced_generated,without_B,1,pass,,,,,,,1
+primary,balanced_generated_without_B,CHEMBL332750,NCT00917150,TETOMILAST,3,0.0030641570054047995,True,balanced_generated,without_B,1,unknown,,,,,,,2
+primary,balanced_generated_without_B,CHEMBL3833319,NCT02459080,REVEFENACIN,4,0.0018429849977777534,True,balanced_generated,without_B,1,pass,,,,,,,1
+primary,positive_generated_without_B,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.017818197173852992,True,positive_generated,without_B,1,pass,,,,,,,1
+primary,positive_generated_without_B,CHEMBL3833319,NCT02459080,REVEFENACIN,2,0.01690314950721342,True,positive_generated,without_B,1,pass,,,,,,,1
+primary,positive_generated_without_B,CHEMBL1095777,NCT00792805,INDACATEROL,3,0.014492901986040658,True,positive_generated,without_B,1,pass,,,,,,,0
+primary,positive_generated_without_B,CHEMBL1900528,NCT00528996,TIOTROPIUM,4,0.0080567160336255748,True,positive_generated,without_B,1,pass,,,,,,,1
+primary,negative_generated_without_B,CHEMBL1900528,NCT00528996,TIOTROPIUM,1,0.0039664099786754486,True,negative_generated,without_B,1,pass,,,,,,,1
+primary,negative_generated_without_B,CHEMBL4594287,NCT04535986,ENSIFENTRINE,2,0.0025606338879888809,True,negative_generated,without_B,1,pass,,,,,,,2
+primary,negative_generated_without_B,CHEMBL1256786,NCT00628862,FORMOTEROL,3,0.001314037921176232,True,negative_generated,without_B,1,pass,,,,,,,0
+primary,negative_generated_without_B,CHEMBL332750,NCT00917150,TETOMILAST,4,0.0010350217332676457,True,negative_generated,without_B,1,unknown,,,,,,,2
+primary,adjusted_generated_without_B,CHEMBL2365940,NCT00676052,DAROTROPIUM BROMIDE,1,0.008752314986694364,True,adjusted_generated,without_B,1,pass,,,,,,,1
+primary,adjusted_generated_without_B,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,2,0.0072797136785662563,True,adjusted_generated,without_B,1,pass,,,,,,,1
+primary,adjusted_generated_without_B,CHEMBL1900528,NCT00528996,TIOTROPIUM,3,0.0072338391976315645,True,adjusted_generated,without_B,1,pass,,,,,,,1
+primary,adjusted_generated_without_B,CHEMBL193240,NCT01329029,ROFLUMILAST,4,0.0064985142170895663,True,adjusted_generated,without_B,1,fail,,,,,,,2
+primary,balanced_direct_without_B,CHEMBL1201335,NCT02347761,GLYCOPYRRONIUM BROMIDE,1,0.012355085545027867,True,balanced_direct,without_B,1,pass,,,,,,,1
+primary,balanced_direct_without_B,CHEMBL193240,NCT01329029,ROFLUMILAST,2,0.011752324070696278,True,balanced_direct,without_B,1,fail,,,,,,,2
+primary,balanced_direct_without_B,CHEMBL3833319,NCT02459080,REVEFENACIN,3,0.011536104814564425,True,balanced_direct,without_B,1,pass,,,,,,,1
+primary,balanced_direct_without_B,CHEMBL4594287,NCT04535986,ENSIFENTRINE,4,0.011356162887015419,True,balanced_direct,without_B,1,pass,,,,,,,2
+primary,positive_direct_without_B,CHEMBL3833319,NCT02459080,REVEFENACIN,1,0.025627304563208542,True,positive_direct,without_B,1,pass,,,,,,,1
+primary,positive_direct_without_B,CHEMBL1095777,NCT00792805,INDACATEROL,2,0.025319938058137453,True,positive_direct,without_B,1,pass,,,,,,,0
+primary,positive_direct_without_B,CHEMBL193240,NCT01329029,ROFLUMILAST,3,0.023016896789696463,True,positive_direct,without_B,1,fail,,,,,,,2
+primary,positive_direct_without_B,CHEMBL1201335,NCT02347761,GLYCOPYRRONIUM BROMIDE,4,0.020952929060274805,True,positive_direct,without_B,1,pass,,,,,,,1
+primary,negative_direct_without_B,CHEMBL332750,NCT00917150,TETOMILAST,1,0.0027621555388285869,True,negative_direct,without_B,1,unknown,,,,,,,2
+primary,negative_direct_without_B,CHEMBL1900528,NCT00528996,TIOTROPIUM,2,0.00078403073885409673,True,negative_direct,without_B,1,pass,,,,,,,1
+primary,negative_direct_without_B,CHEMBL4594287,NCT04535986,ENSIFENTRINE,3,0.00055936393064604222,True,negative_direct,without_B,1,pass,,,,,,,2
+primary,negative_direct_without_B,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,4,-0.00021995085109049618,True,negative_direct,without_B,1,pass,,,,,,,1
+primary,adjusted_direct_without_B,CHEMBL193240,NCT01329029,ROFLUMILAST,1,0.02019774328034207,True,adjusted_direct,without_B,1,fail,,,,,,,2
+primary,adjusted_direct_without_B,CHEMBL3617964,NCT00949975,ALVELESTAT,2,0.012344337512366537,True,adjusted_direct,without_B,1,fail,,,,,,,5
+primary,adjusted_direct_without_B,CHEMBL3833319,NCT02459080,REVEFENACIN,3,0.0116647178950714,True,adjusted_direct,without_B,1,pass,,,,,,,1
+primary,adjusted_direct_without_B,CHEMBL1201335,NCT02347761,GLYCOPYRRONIUM BROMIDE,4,0.011392318777580561,True,adjusted_direct,without_B,1,pass,,,,,,,1
+primary,balanced_projected_without_B,CHEMBL1900528,NCT00528996,TIOTROPIUM,1,0.0064934120617696081,True,balanced_projected,without_B,1,pass,,,,,,,1
+primary,balanced_projected_without_B,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,2,0.0064100476641553387,True,balanced_projected,without_B,1,pass,,,,,,,1
+primary,balanced_projected_without_B,CHEMBL3833319,NCT02459080,REVEFENACIN,3,0.0033592474542096648,True,balanced_projected,without_B,1,pass,,,,,,,1
+primary,balanced_projected_without_B,CHEMBL1201335,NCT02347761,GLYCOPYRRONIUM BROMIDE,4,0.0023721954872710001,True,balanced_projected,without_B,1,pass,,,,,,,1
+primary,positive_projected_without_B,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.019891718277602815,True,positive_projected,without_B,1,pass,,,,,,,1
+primary,positive_projected_without_B,CHEMBL3833319,NCT02459080,REVEFENACIN,2,0.019293820113734216,True,positive_projected,without_B,1,pass,,,,,,,1
+primary,positive_projected_without_B,CHEMBL1095777,NCT00792805,INDACATEROL,3,0.014510001183760236,True,positive_projected,without_B,1,pass,,,,,,,0
+primary,positive_projected_without_B,CHEMBL216981,NCT01006616,NAVARIXIN,4,0.010937567691276892,True,positive_projected,without_B,1,fail,,,,,,,3
+primary,negative_projected_without_B,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.00092510566502015034,True,negative_projected,without_B,1,pass,,,,,,,1
+primary,negative_projected_without_B,CHEMBL1900528,NCT00528996,TIOTROPIUM,2,0.00049988917885650122,True,negative_projected,without_B,1,pass,,,,,,,1
+primary,negative_projected_without_B,CHEMBL1256786,NCT00628862,FORMOTEROL,3,0.00016151732641828527,True,negative_projected,without_B,1,pass,,,,,,,0
+primary,negative_projected_without_B,CHEMBL1194325,NCT00363896,ACLIDINIUM BROMIDE,4,8.5752338295900287e-05,True,negative_projected,without_B,1,pass,,,,,,,1
+primary,adjusted_projected_without_B,CHEMBL2365940,NCT00676052,DAROTROPIUM BROMIDE,1,0.010676514447194035,True,adjusted_projected,without_B,1,pass,,,,,,,1
+primary,adjusted_projected_without_B,CHEMBL485629,NCT00132730,MK-0873,2,0.0082391067362426861,True,adjusted_projected,without_B,1,unknown,,,,,,,2
+primary,adjusted_projected_without_B,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,3,0.0078237260055940457,True,adjusted_projected,without_B,1,pass,,,,,,,1
+primary,adjusted_projected_without_B,CHEMBL3833319,NCT02459080,REVEFENACIN,4,0.0072158144044500681,True,adjusted_projected,without_B,1,pass,,,,,,,1
+primary,balanced_generated_without_A,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.0088334142744530848,True,balanced_generated,without_A,1,pass,,,,,,,1
+primary,balanced_generated_without_A,CHEMBL3617964,NCT00949975,ALVELESTAT,2,0.0030489684478632361,True,balanced_generated,without_A,1,fail,,,,,,,5
+primary,balanced_generated_without_A,CHEMBL1194325,NCT00363896,ACLIDINIUM BROMIDE,3,0.0024610981103038131,True,balanced_generated,without_A,1,pass,,,,,,,1
+primary,balanced_generated_without_A,CHEMBL332750,NCT00917150,TETOMILAST,4,0.0024525970262749817,True,balanced_generated,without_A,1,unknown,,,,,,,2
+primary,positive_generated_without_A,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.018430315763592227,True,positive_generated,without_A,1,pass,,,,,,,1
+primary,positive_generated_without_A,CHEMBL3617964,NCT00949975,ALVELESTAT,2,0.015548248897854423,True,positive_generated,without_A,1,fail,,,,,,,5
+primary,positive_generated_without_A,CHEMBL3833319,NCT02459080,REVEFENACIN,3,0.0094315762774761711,True,positive_generated,without_A,1,pass,,,,,,,1
+primary,positive_generated_without_A,CHEMBL2365940,NCT00676052,DAROTROPIUM BROMIDE,4,0.0075413395500425664,True,positive_generated,without_A,1,pass,,,,,,,1
+primary,negative_generated_without_A,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.0028240664074668329,True,negative_generated,without_A,1,pass,,,,,,,1
+primary,negative_generated_without_A,CHEMBL1900528,NCT00528996,TIOTROPIUM,2,0.00096873964962064095,True,negative_generated,without_A,1,pass,,,,,,,1
+primary,negative_generated_without_A,CHEMBL332750,NCT00917150,TETOMILAST,3,5.0411530217081174e-05,True,negative_generated,without_A,1,unknown,,,,,,,2
+primary,negative_generated_without_A,CHEMBL1194325,NCT00363896,ACLIDINIUM BROMIDE,4,3.6283175420266872e-05,True,negative_generated,without_A,1,pass,,,,,,,1
+primary,adjusted_generated_without_A,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.010670985852895927,True,adjusted_generated,without_A,1,pass,,,,,,,1
+primary,adjusted_generated_without_A,CHEMBL4594287,NCT04535986,ENSIFENTRINE,2,0.0084678974348150089,True,adjusted_generated,without_A,1,pass,,,,,,,2
+primary,adjusted_generated_without_A,CHEMBL485629,NCT00132730,MK-0873,3,0.0081852880512526052,True,adjusted_generated,without_A,1,unknown,,,,,,,2
+primary,adjusted_generated_without_A,CHEMBL193240,NCT01329029,ROFLUMILAST,4,0.0071405884043258755,True,adjusted_generated,without_A,1,fail,,,,,,,2
+primary,balanced_direct_without_A,CHEMBL1095777,NCT00792805,INDACATEROL,1,0.0090923894721401406,True,balanced_direct,without_A,1,pass,,,,,,,0
+primary,balanced_direct_without_A,CHEMBL4650318,NCT04072887,ICENTICAFTOR,2,0.0087300019231274419,True,balanced_direct,without_A,1,fail,,,,,,,6
+primary,balanced_direct_without_A,CHEMBL4594287,NCT04535986,ENSIFENTRINE,3,0.0082483842435300339,True,balanced_direct,without_A,1,pass,,,,,,,2
+primary,balanced_direct_without_A,CHEMBL332750,NCT00917150,TETOMILAST,4,0.0078569794817768615,True,balanced_direct,without_A,1,unknown,,,,,,,2
+primary,positive_direct_without_A,CHEMBL1095777,NCT00792805,INDACATEROL,1,0.02296953765075058,True,positive_direct,without_A,1,pass,,,,,,,0
+primary,positive_direct_without_A,CHEMBL4594287,NCT04535986,ENSIFENTRINE,2,0.01930308859994001,True,positive_direct,without_A,1,pass,,,,,,,2
+primary,positive_direct_without_A,CHEMBL3833319,NCT02459080,REVEFENACIN,3,0.019064303353457514,True,positive_direct,without_A,1,pass,,,,,,,1
+primary,positive_direct_without_A,CHEMBL485629,NCT00132730,MK-0873,4,0.017948133913758234,True,positive_direct,without_A,1,unknown,,,,,,,2
+primary,negative_direct_without_A,CHEMBL4650318,NCT04072887,ICENTICAFTOR,1,0.0025841045278934094,True,negative_direct,without_A,1,fail,,,,,,,6
+primary,negative_direct_without_A,CHEMBL332750,NCT00917150,TETOMILAST,2,0.0017271351636490003,True,negative_direct,without_A,1,unknown,,,,,,,2
+primary,negative_direct_without_A,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,3,0.00097817428534084845,True,negative_direct,without_A,1,pass,,,,,,,1
+primary,negative_direct_without_A,CHEMBL1900528,NCT00528996,TIOTROPIUM,4,-0.00083465066087176968,True,negative_direct,without_A,1,pass,,,,,,,1
+primary,adjusted_direct_without_A,CHEMBL193240,NCT01329029,ROFLUMILAST,1,0.017095993124094783,True,adjusted_direct,without_A,1,fail,,,,,,,2
+primary,adjusted_direct_without_A,CHEMBL4594287,NCT04535986,ENSIFENTRINE,2,0.011249127408127217,True,adjusted_direct,without_A,1,pass,,,,,,,2
+primary,adjusted_direct_without_A,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,3,0.010958348380796063,True,adjusted_direct,without_A,1,pass,,,,,,,1
+primary,adjusted_direct_without_A,CHEMBL485629,NCT00132730,MK-0873,4,0.010551708238301052,True,adjusted_direct,without_A,1,unknown,,,,,,,2
+primary,balanced_projected_without_A,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.0088010735728711494,True,balanced_projected,without_A,1,pass,,,,,,,1
+primary,balanced_projected_without_A,CHEMBL3617964,NCT00949975,ALVELESTAT,2,0.0030413058901953933,True,balanced_projected,without_A,1,fail,,,,,,,5
+primary,balanced_projected_without_A,CHEMBL1194325,NCT00363896,ACLIDINIUM BROMIDE,3,0.0019398945061514278,True,balanced_projected,without_A,1,pass,,,,,,,1
+primary,balanced_projected_without_A,CHEMBL3833319,NCT02459080,REVEFENACIN,4,0.0019374501063817553,True,balanced_projected,without_A,1,pass,,,,,,,1
+primary,positive_projected_without_A,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.020803387769680621,True,positive_projected,without_A,1,pass,,,,,,,1
+primary,positive_projected_without_A,CHEMBL3617964,NCT00949975,ALVELESTAT,2,0.017400962845664433,True,positive_projected,without_A,1,fail,,,,,,,5
+primary,positive_projected_without_A,CHEMBL3833319,NCT02459080,REVEFENACIN,3,0.0097305966964895442,True,positive_projected,without_A,1,pass,,,,,,,1
+primary,positive_projected_without_A,CHEMBL216981,NCT01006616,NAVARIXIN,4,0.0094044845775109933,True,positive_projected,without_A,1,fail,,,,,,,3
+primary,negative_projected_without_A,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.0021302099237294225,True,negative_projected,without_A,1,pass,,,,,,,1
+primary,negative_projected_without_A,CHEMBL1900528,NCT00528996,TIOTROPIUM,2,0.00038547836048120985,True,negative_projected,without_A,1,pass,,,,,,,1
+primary,negative_projected_without_A,CHEMBL1256786,NCT00628862,FORMOTEROL,3,-0.00067868944457058261,True,negative_projected,without_A,1,pass,,,,,,,0
+primary,negative_projected_without_A,CHEMBL4650318,NCT04072887,ICENTICAFTOR,4,-0.0010683160703098226,True,negative_projected,without_A,1,fail,,,,,,,6
+primary,adjusted_projected_without_A,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.010767811290401537,True,adjusted_projected,without_A,1,pass,,,,,,,1
+primary,adjusted_projected_without_A,CHEMBL4594287,NCT04535986,ENSIFENTRINE,2,0.010078510790444188,True,adjusted_projected,without_A,1,pass,,,,,,,2
+primary,adjusted_projected_without_A,CHEMBL485629,NCT00132730,MK-0873,3,0.0088547415731265646,True,adjusted_projected,without_A,1,unknown,,,,,,,2
+primary,adjusted_projected_without_A,CHEMBL3617964,NCT00949975,ALVELESTAT,4,0.0067305575305764568,True,adjusted_projected,without_A,1,fail,,,,,,,5
+primary,balanced_generated_without_original,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.0065634571122140514,True,balanced_generated,without_original,1,pass,,,,,,,1
+primary,balanced_generated_without_original,CHEMBL332750,NCT00917150,TETOMILAST,2,0.0034146086487261743,True,balanced_generated,without_original,1,unknown,,,,,,,2
+primary,balanced_generated_without_original,CHEMBL3617964,NCT00949975,ALVELESTAT,3,0.0030359426595255078,True,balanced_generated,without_original,1,fail,,,,,,,5
+primary,balanced_generated_without_original,CHEMBL1256786,NCT00628862,FORMOTEROL,4,0.0026898268836328927,True,balanced_generated,without_original,1,pass,,,,,,,0
+primary,positive_generated_without_original,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.019402398329876343,True,positive_generated,without_original,1,pass,,,,,,,1
+primary,positive_generated_without_original,CHEMBL4650318,NCT04072887,ICENTICAFTOR,2,0.012631285218204098,True,positive_generated,without_original,1,fail,,,,,,,6
+primary,positive_generated_without_original,CHEMBL3617964,NCT00949975,ALVELESTAT,3,0.011903894056060439,True,positive_generated,without_original,1,fail,,,,,,,5
+primary,positive_generated_without_original,CHEMBL1095777,NCT00792805,INDACATEROL,4,0.0093921520721184353,True,positive_generated,without_original,1,pass,,,,,,,0
+primary,negative_generated_without_original,CHEMBL332750,NCT00917150,TETOMILAST,1,0.0031902371680044531,True,negative_generated,without_original,1,unknown,,,,,,,2
+primary,negative_generated_without_original,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,2,0.0018738712196741413,True,negative_generated,without_original,1,pass,,,,,,,1
+primary,negative_generated_without_original,CHEMBL2216859,NCT03345407,NEMIRALISIB,3,0.0011273769227128048,True,negative_generated,without_original,1,fail,,,,,,,4
+primary,negative_generated_without_original,CHEMBL4594287,NCT04535986,ENSIFENTRINE,4,0.00092965475409068923,True,negative_generated,without_original,1,pass,,,,,,,2
+primary,adjusted_generated_without_original,CHEMBL193240,NCT01329029,ROFLUMILAST,1,0.0079454317064587242,True,adjusted_generated,without_original,1,fail,,,,,,,2
+primary,adjusted_generated_without_original,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,2,0.0078632252223341213,True,adjusted_generated,without_original,1,pass,,,,,,,1
+primary,adjusted_generated_without_original,CHEMBL3617964,NCT00949975,ALVELESTAT,3,0.0074724850030546096,True,adjusted_generated,without_original,1,fail,,,,,,,5
+primary,adjusted_generated_without_original,CHEMBL485629,NCT00132730,MK-0873,4,0.0053703702913003738,True,adjusted_generated,without_original,1,unknown,,,,,,,2
+primary,balanced_direct_without_original,CHEMBL1201335,NCT02347761,GLYCOPYRRONIUM BROMIDE,1,0.013759396352422354,True,balanced_direct,without_original,1,pass,,,,,,,1
+primary,balanced_direct_without_original,CHEMBL4650318,NCT04072887,ICENTICAFTOR,2,0.012670513488500991,True,balanced_direct,without_original,1,fail,,,,,,,6
+primary,balanced_direct_without_original,CHEMBL2216859,NCT03345407,NEMIRALISIB,3,0.011715655587762915,True,balanced_direct,without_original,1,fail,,,,,,,4
+primary,balanced_direct_without_original,CHEMBL1256786,NCT00628862,FORMOTEROL,4,0.010324697006661405,True,balanced_direct,without_original,1,pass,,,,,,,0
+primary,positive_direct_without_original,CHEMBL1256786,NCT00628862,FORMOTEROL,1,0.023851080466825113,True,positive_direct,without_original,1,pass,,,,,,,0
+primary,positive_direct_without_original,CHEMBL4650318,NCT04072887,ICENTICAFTOR,2,0.020966455111275123,True,positive_direct,without_original,1,fail,,,,,,,6
+primary,positive_direct_without_original,CHEMBL3617964,NCT00949975,ALVELESTAT,3,0.020255317056004564,True,positive_direct,without_original,1,fail,,,,,,,5
+primary,positive_direct_without_original,CHEMBL1201335,NCT02347761,GLYCOPYRRONIUM BROMIDE,4,0.019996374288321541,True,positive_direct,without_original,1,pass,,,,,,,1
+primary,negative_direct_without_original,CHEMBL332750,NCT00917150,TETOMILAST,1,0.0034926574132864287,True,negative_direct,without_original,1,unknown,,,,,,,2
+primary,negative_direct_without_original,CHEMBL1201335,NCT02347761,GLYCOPYRRONIUM BROMIDE,2,0.00065920575120077341,True,negative_direct,without_original,1,pass,,,,,,,1
+primary,negative_direct_without_original,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,3,0.00038043298360459604,True,negative_direct,without_original,1,pass,,,,,,,1
+primary,negative_direct_without_original,CHEMBL193240,NCT01329029,ROFLUMILAST,4,4.6959180978118033e-05,True,negative_direct,without_original,1,fail,,,,,,,2
+primary,adjusted_direct_without_original,CHEMBL4650318,NCT04072887,ICENTICAFTOR,1,0.021455162346804748,True,adjusted_direct,without_original,1,fail,,,,,,,6
+primary,adjusted_direct_without_original,CHEMBL193240,NCT01329029,ROFLUMILAST,2,0.016959271710574458,True,adjusted_direct,without_original,1,fail,,,,,,,2
+primary,adjusted_direct_without_original,CHEMBL2216859,NCT03345407,NEMIRALISIB,3,0.012153722471612206,True,adjusted_direct,without_original,1,fail,,,,,,,4
+primary,adjusted_direct_without_original,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,4,0.010648027652635027,True,adjusted_direct,without_original,1,pass,,,,,,,1
+primary,balanced_projected_without_original,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.007868833950018167,True,balanced_projected,without_original,1,pass,,,,,,,1
+primary,balanced_projected_without_original,CHEMBL3617964,NCT00949975,ALVELESTAT,2,0.0044299614340118651,True,balanced_projected,without_original,1,fail,,,,,,,5
+primary,balanced_projected_without_original,CHEMBL4650318,NCT04072887,ICENTICAFTOR,3,0.0018601970763257928,True,balanced_projected,without_original,1,fail,,,,,,,6
+primary,balanced_projected_without_original,CHEMBL3833319,NCT02459080,REVEFENACIN,4,0.0013690825552891575,True,balanced_projected,without_original,1,pass,,,,,,,1
+primary,positive_projected_without_original,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.021934769807986101,True,positive_projected,without_original,1,pass,,,,,,,1
+primary,positive_projected_without_original,CHEMBL4650318,NCT04072887,ICENTICAFTOR,2,0.014841234452315416,True,positive_projected,without_original,1,fail,,,,,,,6
+primary,positive_projected_without_original,CHEMBL3617964,NCT00949975,ALVELESTAT,3,0.014579988519104241,True,positive_projected,without_original,1,fail,,,,,,,5
+primary,positive_projected_without_original,CHEMBL1095777,NCT00792805,INDACATEROL,4,0.011016268773120556,True,positive_projected,without_original,1,pass,,,,,,,0
+primary,negative_projected_without_original,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.0017061668763002425,True,negative_projected,without_original,1,pass,,,,,,,1
+primary,negative_projected_without_original,CHEMBL2216859,NCT03345407,NEMIRALISIB,2,-0.0002979906181065162,True,negative_projected,without_original,1,fail,,,,,,,4
+primary,negative_projected_without_original,CHEMBL332750,NCT00917150,TETOMILAST,3,-0.00099314200250294319,True,negative_projected,without_original,1,unknown,,,,,,,2
+primary,negative_projected_without_original,CHEMBL1256786,NCT00628862,FORMOTEROL,4,-0.0010657588710592052,True,negative_projected,without_original,1,pass,,,,,,,0
+primary,adjusted_projected_without_original,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,0.0094049944680683634,True,adjusted_projected,without_original,1,pass,,,,,,,1
+primary,adjusted_projected_without_original,CHEMBL3617964,NCT00949975,ALVELESTAT,2,0.0092625012350456663,True,adjusted_projected,without_original,1,fail,,,,,,,5
+primary,adjusted_projected_without_original,CHEMBL2216859,NCT03345407,NEMIRALISIB,3,0.0066750591737044541,True,adjusted_projected,without_original,1,fail,,,,,,,4
+primary,adjusted_projected_without_original,CHEMBL485629,NCT00132730,MK-0873,4,0.0059267779143457296,True,adjusted_projected,without_original,1,unknown,,,,,,,2
+primary,balanced_generated_worst,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,-2,True,balanced_generated,worst,1,pass,,,,,,,1
+primary,balanced_generated_worst,CHEMBL332750,NCT00917150,TETOMILAST,2,-7,True,balanced_generated,worst,1,unknown,,,,,,,2
+primary,balanced_generated_worst,CHEMBL1095777,NCT00792805,INDACATEROL,3,-10,True,balanced_generated,worst,1,pass,,,,,,,0
+primary,balanced_generated_worst,CHEMBL1194325,NCT00363896,ACLIDINIUM BROMIDE,4,-10,True,balanced_generated,worst,1,pass,,,,,,,1
+primary,positive_generated_worst,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,-2,True,positive_generated,worst,1,pass,,,,,,,1
+primary,positive_generated_worst,CHEMBL3833319,NCT02459080,REVEFENACIN,2,-7,True,positive_generated,worst,1,pass,,,,,,,1
+primary,positive_generated_worst,CHEMBL3617964,NCT00949975,ALVELESTAT,3,-10,True,positive_generated,worst,1,fail,,,,,,,5
+primary,positive_generated_worst,CHEMBL216981,NCT01006616,NAVARIXIN,4,-11,True,positive_generated,worst,0.5,fail,,,,,,,3
+primary,negative_generated_worst,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,-6,True,negative_generated,worst,1,pass,,,,,,,1
+primary,negative_generated_worst,CHEMBL1194325,NCT00363896,ACLIDINIUM BROMIDE,2,-7,True,negative_generated,worst,1,pass,,,,,,,1
+primary,negative_generated_worst,CHEMBL1256786,NCT00628862,FORMOTEROL,3,-9,True,negative_generated,worst,1,pass,,,,,,,0
+primary,negative_generated_worst,CHEMBL4650318,NCT04072887,ICENTICAFTOR,4,-9,True,negative_generated,worst,1,fail,,,,,,,6
+primary,adjusted_generated_worst,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,-7,True,adjusted_generated,worst,1,pass,,,,,,,1
+primary,adjusted_generated_worst,CHEMBL193240,NCT01329029,ROFLUMILAST,2,-8,True,adjusted_generated,worst,1,fail,,,,,,,2
+primary,adjusted_generated_worst,CHEMBL2365940,NCT00676052,DAROTROPIUM BROMIDE,3,-8,True,adjusted_generated,worst,1,pass,,,,,,,1
+primary,adjusted_generated_worst,CHEMBL1194325,NCT00363896,ACLIDINIUM BROMIDE,4,-10,True,adjusted_generated,worst,1,pass,,,,,,,1
+primary,balanced_direct_worst,CHEMBL1095777,NCT00792805,INDACATEROL,1,-7,True,balanced_direct,worst,1,pass,,,,,,,0
+primary,balanced_direct_worst,CHEMBL332750,NCT00917150,TETOMILAST,2,-7,True,balanced_direct,worst,1,unknown,,,,,,,2
+primary,balanced_direct_worst,CHEMBL3617964,NCT00949975,ALVELESTAT,3,-9,True,balanced_direct,worst,1,fail,,,,,,,5
+primary,balanced_direct_worst,CHEMBL193240,NCT01329029,ROFLUMILAST,4,-11,True,balanced_direct,worst,1,fail,,,,,,,2
+primary,positive_direct_worst,CHEMBL1095777,NCT00792805,INDACATEROL,1,-7,True,positive_direct,worst,1,pass,,,,,,,0
+primary,positive_direct_worst,CHEMBL2216859,NCT03345407,NEMIRALISIB,2,-8,True,positive_direct,worst,1,fail,,,,,,,4
+primary,positive_direct_worst,CHEMBL332750,NCT00917150,TETOMILAST,3,-11,True,positive_direct,worst,1,unknown,,,,,,,2
+primary,positive_direct_worst,CHEMBL3617964,NCT00949975,ALVELESTAT,4,-12,True,positive_direct,worst,1,fail,,,,,,,5
+primary,negative_direct_worst,CHEMBL332750,NCT00917150,TETOMILAST,1,-5,True,negative_direct,worst,1,unknown,,,,,,,2
+primary,negative_direct_worst,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,2,-7,True,negative_direct,worst,1,pass,,,,,,,1
+primary,negative_direct_worst,CHEMBL1201335,NCT02347761,GLYCOPYRRONIUM BROMIDE,3,-8,True,negative_direct,worst,1,pass,,,,,,,1
+primary,negative_direct_worst,CHEMBL4650318,NCT04072887,ICENTICAFTOR,4,-11,True,negative_direct,worst,1,fail,,,,,,,6
+primary,adjusted_direct_worst,CHEMBL193240,NCT01329029,ROFLUMILAST,1,-2,True,adjusted_direct,worst,1,fail,,,,,,,2
+primary,adjusted_direct_worst,CHEMBL1194325,NCT00363896,ACLIDINIUM BROMIDE,2,-8,True,adjusted_direct,worst,1,pass,,,,,,,1
+primary,adjusted_direct_worst,CHEMBL3617964,NCT00949975,ALVELESTAT,3,-9,True,adjusted_direct,worst,1,fail,,,,,,,5
+primary,adjusted_direct_worst,CHEMBL485629,NCT00132730,MK-0873,4,-9,True,adjusted_direct,worst,1,unknown,,,,,,,2
+primary,balanced_projected_worst,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,-2,True,balanced_projected,worst,1,pass,,,,,,,1
+primary,balanced_projected_worst,CHEMBL3833319,NCT02459080,REVEFENACIN,2,-5,True,balanced_projected,worst,1,pass,,,,,,,1
+primary,balanced_projected_worst,CHEMBL1194325,NCT00363896,ACLIDINIUM BROMIDE,3,-9,True,balanced_projected,worst,1,pass,,,,,,,1
+primary,balanced_projected_worst,CHEMBL1095777,NCT00792805,INDACATEROL,4,-12,True,balanced_projected,worst,0.33333333333333331,pass,,,,,,,0
+primary,positive_projected_worst,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,-3,True,positive_projected,worst,1,pass,,,,,,,1
+primary,positive_projected_worst,CHEMBL3617964,NCT00949975,ALVELESTAT,2,-10,True,positive_projected,worst,1,fail,,,,,,,5
+primary,positive_projected_worst,CHEMBL3833319,NCT02459080,REVEFENACIN,3,-10,True,positive_projected,worst,1,pass,,,,,,,1
+primary,positive_projected_worst,CHEMBL216981,NCT01006616,NAVARIXIN,4,-11,True,positive_projected,worst,0.5,fail,,,,,,,3
+primary,negative_projected_worst,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,-3,True,negative_projected,worst,1,pass,,,,,,,1
+primary,negative_projected_worst,CHEMBL1256786,NCT00628862,FORMOTEROL,2,-6,True,negative_projected,worst,1,pass,,,,,,,0
+primary,negative_projected_worst,CHEMBL4650318,NCT04072887,ICENTICAFTOR,3,-8,True,negative_projected,worst,1,fail,,,,,,,6
+primary,negative_projected_worst,CHEMBL1201335,NCT02347761,GLYCOPYRRONIUM BROMIDE,4,-10,True,negative_projected,worst,0.5,pass,,,,,,,1
+primary,adjusted_projected_worst,CHEMBL1187833,NCT02119286,UMECLIDINIUM BROMIDE,1,-4,True,adjusted_projected,worst,1,pass,,,,,,,1
+primary,adjusted_projected_worst,CHEMBL485629,NCT00132730,MK-0873,2,-7,True,adjusted_projected,worst,1,unknown,,,,,,,2
+primary,adjusted_projected_worst,CHEMBL2365940,NCT00676052,DAROTROPIUM BROMIDE,3,-9,True,adjusted_projected,worst,1,pass,,,,,,,1
+primary,adjusted_projected_worst,CHEMBL1194325,NCT00363896,ACLIDINIUM BROMIDE,4,-10,True,adjusted_projected,worst,0.5,pass,,,,,,,1
+primary,enrolled,CHEMBL1900528,NCT00528996,TIOTROPIUM,1,2080,True,enrolled,fixed,1,pass,,,,,,,1
+primary,enrolled,CHEMBL193240,NCT01329029,ROFLUMILAST,2,1945,True,enrolled,fixed,1,fail,,,,,,,2
+primary,enrolled,CHEMBL4650318,NCT04072887,ICENTICAFTOR,3,974,True,enrolled,fixed,1,fail,,,,,,,6
+primary,enrolled,CHEMBL2216859,NCT03345407,NEMIRALISIB,4,943,True,enrolled,fixed,1,fail,,,,,,,4

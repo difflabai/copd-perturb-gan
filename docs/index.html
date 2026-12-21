@@ -226,6 +226,8 @@
 <p><img src="attainable.svg" alt="Of 96 lab passes, 40 could reach the top five in their group. The starting rules reached 31. The extra ParticleGAN proposals added none." /></p>
 <p><strong>Giving these compounds their own five places changed the pick.</strong> ParticleGAN found semaxanib and dropped vorinostat. Both passed two cell tests. The original lab score found one pass too. Semaxanib caused lung damage in rats, so we set it aside. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PRIOR_USE.md">See the five choices</a></p>
 <p><img src="prior-use.svg" alt="Semaxanib ranked fourth and passed both checks. The other four choices fell short. Simple regression picked two passes." /></p>
+<p><strong>Tiotropium fell from first to last among 25 COPD drugs</strong> when we rewrote the same structures. Only umeclidinium stayed in the top four. All three lists missed revefenacin. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/NOTATION.md">What we fixed before inference</a></p>
+<p><img src="notation.svg" alt="Among 25 drugs, tiotropium ranked first, second and last under three equivalent spellings. Only umeclidinium stayed in the top four. Revefenacin ranked fifth, 16th and 14th." /></p>
 <p><strong>We recovered 37 more drug comparisons. None passed both checks.</strong> Across 161 drugs, only gemcitabine repeated the gene change at two levels. Other tests showed much less cell growth. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md">See which drugs came close</a></p>
 <p><strong>Losartan is worth studying for serious flare-ups.</strong> Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. <a href="#trial-events">Compare the two trials</a></p>
 <p><strong>We could compare 161 drugs at two amounts.</strong> Checking every possible pair, 14 passed on average. Only gemcitabine held up on every plate. In two other screens, cells at a similar low concentration had about two thirds of the usual growth or activity. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md">Check each drug</a></p>
@@ -22250,6 +22252,1006 @@
 <td>Study size</td>
 <td style="text-align: right;">0 / 3</td>
 <td style="text-align: right;">3</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="equivalent-notation--copd-breathing-questionnaire--molecule-ranking" class="level3">
+<h3>Equivalent notation · COPD breathing questionnaire · molecule ranking</h3>
+<p>Nominal superiority in copd breathing questionnaire. A test of ranking only. Larger effects, harms and replication are separate. Sensitivity on existing outcomes. Same parents and budget. Three input strings are still one drug. The mean combines prediction vectors before scoring. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/NOTATION_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-21-notation-daily/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Compressed · Both signs · Worst rank</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Compressed · Positive only · Canonical</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Compressed · Positive only · Canonical and A</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Measured · Both signs · Canonical</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Measured · Negative only · Canonical</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Measured · Positive only · Canonical</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Measured · Positive only · Canonical and A</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Measured · Positive only · Rewrite A</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Measured · Subtract reference · Canonical</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Measured · Subtract reference · Canonical and A</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>ParticleGAN · Positive only · Canonical</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>ParticleGAN · Positive only · Canonical and A</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Compressed · Both signs · A and B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Compressed · Both signs · Canonical</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Compressed · Both signs · Canonical and A</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Compressed · Both signs · Canonical and B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Compressed · Both signs · Mean of three</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Compressed · Both signs · Rewrite A</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Compressed · Both signs · Rewrite B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Compressed · Negative only · A and B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Compressed · Negative only · Canonical</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Compressed · Negative only · Canonical and A</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Compressed · Negative only · Canonical and B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Compressed · Negative only · Mean of three</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Compressed · Negative only · Rewrite A</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Compressed · Negative only · Rewrite B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Compressed · Negative only · Worst rank</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Compressed · Positive only · A and B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Compressed · Positive only · Canonical and B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Compressed · Positive only · Mean of three</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Compressed · Positive only · Rewrite A</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Compressed · Positive only · Rewrite B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Compressed · Positive only · Worst rank</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Compressed · Subtract reference · A and B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Compressed · Subtract reference · Canonical</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Compressed · Subtract reference · Canonical and A</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Compressed · Subtract reference · Canonical and B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Compressed · Subtract reference · Mean of three</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Compressed · Subtract reference · Rewrite A</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>Compressed · Subtract reference · Rewrite B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Compressed · Subtract reference · Worst rank</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Measured · Both signs · A and B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>Measured · Both signs · Canonical and A</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Measured · Both signs · Canonical and B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>Measured · Both signs · Mean of three</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>Measured · Both signs · Rewrite A</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Measured · Both signs · Rewrite B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>Measured · Both signs · Worst rank</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>Measured · Negative only · A and B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Measured · Negative only · Canonical and A</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Measured · Negative only · Canonical and B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Measured · Negative only · Mean of three</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Measured · Negative only · Rewrite A</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Measured · Negative only · Rewrite B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Measured · Negative only · Worst rank</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Measured · Positive only · A and B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Measured · Positive only · Canonical and B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Measured · Positive only · Mean of three</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Measured · Positive only · Rewrite B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Measured · Positive only · Worst rank</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Measured · Subtract reference · A and B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>Measured · Subtract reference · Canonical and B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Measured · Subtract reference · Mean of three</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>Measured · Subtract reference · Rewrite A</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Measured · Subtract reference · Rewrite B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Measured · Subtract reference · Worst rank</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>ParticleGAN · Both signs · A and B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN · Both signs · Canonical</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>ParticleGAN · Both signs · Canonical and A</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>ParticleGAN · Both signs · Canonical and B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>ParticleGAN · Both signs · Mean of three</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>ParticleGAN · Both signs · Rewrite A</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>ParticleGAN · Both signs · Rewrite B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>ParticleGAN · Both signs · Worst rank</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>ParticleGAN · Negative only · A and B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>ParticleGAN · Negative only · Canonical</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN · Negative only · Canonical and A</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>ParticleGAN · Negative only · Canonical and B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>ParticleGAN · Negative only · Mean of three</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>ParticleGAN · Negative only · Rewrite A</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>ParticleGAN · Negative only · Rewrite B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>ParticleGAN · Negative only · Worst rank</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN · Positive only · A and B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN · Positive only · Canonical and B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>ParticleGAN · Positive only · Mean of three</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN · Positive only · Rewrite A</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>ParticleGAN · Positive only · Rewrite B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>ParticleGAN · Positive only · Worst rank</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>ParticleGAN · Subtract reference · A and B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>ParticleGAN · Subtract reference · Canonical</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>ParticleGAN · Subtract reference · Canonical and A</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>ParticleGAN · Subtract reference · Canonical and B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>ParticleGAN · Subtract reference · Mean of three</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>ParticleGAN · Subtract reference · Rewrite A</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>ParticleGAN · Subtract reference · Rewrite B</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>ParticleGAN · Subtract reference · Worst rank</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Study size</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="equivalent-notation--additional-placebo-comparisons--cellgemma-and-molecule" class="level3">
+<h3>Equivalent notation · Additional placebo comparisons · CellGemma and molecule</h3>
+<p>Favorable estimate on one specified primary measure with a two-sided P below 0.05 or a 95% interval excluding no effect. Sensitivity on existing outcomes. Same parents and budget. Three input strings are still one drug. The mean combines prediction vectors before scoring. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/NOTATION_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-21-notation-primary/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Compressed · Both signs · Canonical</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Both signs · Canonical and A</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Both signs · Worst rank</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Negative only · Canonical and A</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Negative only · Mean of three</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Positive only · Canonical</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured · Both signs · Canonical</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN · Both signs · Canonical</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN · Negative only · Canonical</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN · Positive only · Canonical</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN · Positive only · Canonical and A</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Both signs · Canonical and B</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Both signs · Mean of three</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Both signs · Rewrite A</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Compressed · Negative only · Canonical</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Negative only · Canonical and B</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Negative only · Rewrite A</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Compressed · Negative only · Rewrite B</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Negative only · Worst rank</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Positive only · Canonical and A</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Positive only · Mean of three</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Positive only · Rewrite A</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Subtract reference · Canonical</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Compressed · Subtract reference · Canonical and A</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Compressed · Subtract reference · Rewrite A</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Subtract reference · Worst rank</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Measured · Both signs · Canonical and A</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured · Negative only · Canonical</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured · Negative only · Canonical and A</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Measured · Negative only · Rewrite A</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Measured · Positive only · Canonical</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured · Positive only · Canonical and A</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured · Positive only · Canonical and B</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN · Both signs · Canonical and A</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN · Both signs · Rewrite A</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN · Both signs · Worst rank</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN · Negative only · Canonical and A</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN · Negative only · Canonical and B</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN · Negative only · Mean of three</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN · Negative only · Worst rank</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN · Positive only · Canonical and B</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN · Positive only · Mean of three</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN · Positive only · Rewrite A</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN · Subtract reference · Canonical</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN · Subtract reference · Canonical and A</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN · Subtract reference · Worst rank</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Both signs · A and B</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Both signs · Rewrite B</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Negative only · A and B</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Compressed · Positive only · A and B</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Positive only · Canonical and B</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Positive only · Worst rank</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Subtract reference · Canonical and B</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Compressed · Subtract reference · Mean of three</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Compressed · Subtract reference · Rewrite B</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured · Both signs · A and B</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured · Both signs · Canonical and B</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Measured · Both signs · Mean of three</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Measured · Negative only · A and B</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Measured · Negative only · Canonical and B</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Measured · Negative only · Mean of three</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Measured · Negative only · Rewrite B</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Measured · Negative only · Worst rank</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Measured · Positive only · A and B</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured · Positive only · Mean of three</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured · Positive only · Rewrite A</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured · Subtract reference · Canonical</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured · Subtract reference · Canonical and A</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured · Subtract reference · Canonical and B</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Measured · Subtract reference · Rewrite B</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN · Both signs · A and B</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN · Both signs · Canonical and B</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN · Both signs · Rewrite B</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN · Negative only · A and B</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN · Negative only · Rewrite A</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN · Negative only · Rewrite B</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN · Positive only · A and B</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN · Positive only · Rewrite B</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN · Positive only · Worst rank</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN · Subtract reference · Canonical and B</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN · Subtract reference · Rewrite B</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Positive only · Rewrite B</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed · Subtract reference · A and B</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Measured · Both signs · Rewrite A</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Measured · Both signs · Rewrite B</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured · Both signs · Worst rank</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Measured · Positive only · Rewrite B</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured · Positive only · Worst rank</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Measured · Subtract reference · A and B</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured · Subtract reference · Mean of three</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Measured · Subtract reference · Rewrite A</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured · Subtract reference · Worst rank</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN · Both signs · Mean of three</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN · Subtract reference · A and B</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN · Subtract reference · Mean of three</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN · Subtract reference · Rewrite A</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Study size</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">0</td>
 </tr>
 </tbody>
 </table>
