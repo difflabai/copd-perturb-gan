@@ -51,6 +51,12 @@ Of 968 randomized in the newer study, 924 entered the exacerbation analysis and 
 
 ## What did the model add?
 
+**We cut the error in our first flare-up forecast by 17%.** That fixed a problem in how we trained ParticleGAN. We were still within 0.1% of using one curve for everyone. Treatment group alone could never give the 5% gain we were looking for in these records. [See the limit](CONDITIONAL.md)
+
+![Five percent lower error was impossible with group alone. The best possible gain using these held answers was 0.46%.](../../../docs/first-attack-limit.svg)
+
+### What went wrong in the first model?
+
 ParticleGAN 0.18.0 with ALZ Unified v17 failed to improve first-event forecasts in three held groups. At 3,000 steps the average censoring-weighted Brier error was **0.2487** versus **0.2074** with observed arm curves and **0.2073** pooling both arms. The excess over arm curves was 0.0413 (paired interval 0.0295–0.0530). The model had allocation, time and event indicators in training. No individual predictors were available.
 
 Both final seeds in one fold generated event coordinates entirely below the fixed 0.5 cutoff. All half-size fits produced zero estimated risk. In two post hoc checks, using fractional event mass lowered the full-size error to 0.2145 and matching the training event fraction gave 0.2214. Neither beat the simple curves. Use the trial measurements for this question. [Learning curves](brier.csv) · [Forecasts](forecasts.csv) · [Threshold diagnostics](decoder.csv) · [Alternative rules](diagnostic_brier.csv)

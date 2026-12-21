@@ -51,7 +51,7 @@ from treatment.wider_tests import display as wider_tests
 from treatment.second_donor import display as second_donor
 from treatment.shared_placebo import display as shared_placebo
 from treatment.trial_events import display as trial_events
-from treatment.acetylcysteine import timing_display
+from treatment.acetylcysteine import conditional_display, timing_display
 from treatment.split_studies import display as split_studies
 from treatment.new_screens import display as new_screens
 from treatment.solvent_repeats import display as solvent_repeats
@@ -416,6 +416,7 @@ def build():
     html = report(md, charts, medicines)
     return {
         **{ROOT / "docs" / path: chart.svg() for path, chart in charts.values()},
+        ROOT / "docs/first-attack-limit.svg": conditional_display.render(),
         ROOT / "docs/episode-ranges.svg": timing_display.svg(),
         ROOT / "docs/episode-ranges.csv": (HERE / "treatment/acetylcysteine/episode_ranges.csv").read_text(),
         ROOT / "docs/people.svg": previous_figures.people().svg(),
