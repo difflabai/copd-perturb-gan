@@ -162,6 +162,8 @@
 <p><img src="inverse.svg" alt="We could rank four of eight signals. The first came tenth using all three networks, 41st using the forward model and 50th using the reverse model." /></p>
 <p><strong>We let CellGemma write eight times as much. It still missed the one signal.</strong> Our four COPD picks included three unclear comparisons and one miss. Revefenacin rose from 22nd to 13th of 25. The first prediction alone ranked it second. Running the long version again changed almost every pick. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/FULL_DECODER.md">What changed for each drug?</a></p>
 <p><img src="decoder.svg" alt="None of the four long-answer choices showed a clear daily benefit. Revefenacin ranked 13th." /></p>
+<p><strong>Our only hit failed when the lab tried a fresh supply.</strong> We can now rank all 691 drugs, up from 438. Matching RNA through a third model moved metolazone from 54th to fourth. All five picks already had measurements. Filling gaps found no new lead. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/EXPANDED.md">Which comparisons did we recover?</a></p>
+<p><img src="expanded.svg" alt="Metolazone was fourth of 691 and the sole growth signal in five. It failed with fresh material." /></p>
 <p><strong>Thirteen of 20 still passed both airway tests.</strong> ParticleGAN proposed 17 extra compounds. Five passed. None survived selection. Letting the proposals vote on one pick per group kept one of those five and cost another pass. A random forest found 16. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/SIGNED.md">See the new choices</a></p>
 <p><img src="signed.svg" alt="The earlier rule, the wider search and a vote all found 13 airway passes in 20. The random forest got 16." /></p>
 <p><strong>We recovered 37 more drug comparisons. None passed both checks.</strong> Across 161 drugs, only gemcitabine repeated the gene change at two levels. Other tests showed much less cell growth. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md">See which drugs came close</a></p>
@@ -21143,6 +21145,221 @@
 <td>ParticleGAN v21</td>
 <td style="text-align: right;">1 / 4</td>
 <td style="text-align: right;">2</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="copd--extending-the-search--all-compounds" class="level3">
+<h3>COPD · extending the search · all compounds</h3>
+<p>Both airway growth Z scores above 1.96 at 5 µM Retrospective. Hold out whole chemical families. Compare five picks on exactly the same drugs. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/EXPANDED_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-21-expanded-all/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Forward + chemistry fill</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + hidden</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + hidden · measured tissue</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + landmarks</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + output</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemistry</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemistry estimates only</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemistry fill</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Estimates only</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + chemistry estimates only</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + estimates only</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + first layer</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + hidden · compressed tissue</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + opposite</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + shuffled</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Hidden</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Opposite</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Three neighbors</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="copd--extending-the-search--compounds-with-measured-rna" class="level3">
+<h3>COPD · extending the search · compounds with measured RNA</h3>
+<p>Both airway growth Z scores above 1.96 at 5 µM Retrospective. Hold out whole chemical families. Compare five picks on exactly the same drugs. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/EXPANDED_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-21-expanded-near/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Forward + first layer</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + hidden</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + hidden · measured tissue</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + landmarks</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + output</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemistry</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemistry estimates only</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Earlier combination</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Estimates only</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + chemistry estimates only</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + estimates only</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + hidden · compressed tissue</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + opposite</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward + shuffled</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Hidden</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Opposite</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Three neighbors</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
 </tr>
 </tbody>
 </table>
