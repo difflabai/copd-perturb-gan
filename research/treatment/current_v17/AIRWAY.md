@@ -2,6 +2,8 @@
 
 **Yes for two inhaler comparisons. We still can’t use this score to pick the next drug.** After we trained ParticleGAN on airway samples grouped by smoking history, it picked up a clearer response to budesonide than the average did. The average did a little better with fluticasone. Neither method found a clear shift on our new test with azithromycin.
 
+**Could we tell who benefits from budesonide?** We found a change in airway samples. One gene took the drug from first to eighth when we left it out. Smoking history did not clearly separate the responses. [See the 36-person check](INHALER.md)
+
 ![Our model and the average both detect shifts toward the group without COPD on two earlier inhaler comparisons. Both intervals cross zero in the new azithromycin test.](../../../docs/airway-trials.svg)
 
 Each dot compares the treatment group’s change from baseline with the control group’s change. A positive score means gene activity shifted toward the pattern in people without COPD who had also smoked. The size describes how closely the patterns line up, on a scale of −1 to +1. It does not measure how much a drug helped someone breathe. The studies used different tissue samples and treatments. **Don’t use this chart to rank the drugs.**
