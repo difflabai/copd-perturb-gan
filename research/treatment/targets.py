@@ -1,15 +1,14 @@
 """Read the shared ALZ Unified v17 conditional generators on their learned particles."""
 
-from importlib.metadata import version
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 import torch
+from current_v17.active_release import TRAINED, configuration
+from current_v17.v17 import SPEC_HASH
 from particlegan import get_recipe
 from torch import nn
-
-from current_v17.v17 import SPEC_HASH, configuration
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
@@ -17,7 +16,6 @@ ROOT = HERE.parents[1]
 
 @torch.no_grad()
 def generator_direction():
-    assert version("particlegan") == "0.19.0"
     spec = configuration(HERE)
     assert spec["recipe"] == "unified_v17"
     params = spec["variants"]["primary"]
@@ -34,7 +32,7 @@ def generator_direction():
                 with np.load(HERE / "weights" / f"{key}.npz") as saved:
                     assert saved["formulation_sha256"].item() == SPEC_HASH
                     if (
-                        saved["release"].item() != version("particlegan")
+                        saved["release"].item() != TRAINED
                         or saved["native"].item()
                         or saved["seed"].item() != seed
                         or saved["steps"][-1] != spec["updates"]
