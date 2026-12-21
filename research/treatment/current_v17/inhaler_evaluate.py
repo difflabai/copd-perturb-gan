@@ -42,6 +42,7 @@ FILES = [
 ]
 INPUTS = [
     dec.RECORD,
+    HERE / "INHALER_OMISSION.md",
     HERE / "inhaler_evaluate.py",
     HERE / "inhaler_robustness.py",
     HERE / "inhaler_analysis.py",
@@ -203,6 +204,79 @@ def grade(summary, changes):
     return pd.DataFrame(result)
 
 
+def omissions(mean, z, pos, j):
+    """Delete each gene, refitting the center and scale. Leave one entire comparison empty."""
+    sx = old.a.unit(mean)
+    sv = old.a.unit(z)
+    m = len(mean) / (len(mean) - 1)
+    den = (1 - m * sx**2) * (1 - m * sv**2)
+    bad = np.argwhere(den <= 1e-10)
+    if bad.tolist() != [[j, pos]]:
+        raise ValueError("Changed set of missing directions")
+    mask = np.arange(len(mean)) != pos
+    out = np.full_like(sv, np.nan)
+    out[:, mask] = ((sv @ sx)[:, None] - m * sv * sx)[:, mask] / np.sqrt(den[:, mask])
+    if not np.isfinite(out[:, mask]).all():
+        raise ValueError("Invalid leave-one score")
+    return out
+
+
+def identity(x, z, weights, i, names, genes, method, tag, sample):
+    # Count an undefined comparison as unavailable for all drugs, never as a win.
+    if (
+        method != "projected.no_blank"
+        or tag != "small"
+        or sample not in ("original", "swap")
+    ):
+        row, details = old.identity(x, z, weights, i, names)
+        return dict(
+            **row, unavailable_genes=0, removed_gene="", unavailable_drug=""
+        ), details
+    if len(names) != 29 or len(genes) != 727:
+        raise ValueError("Changed drug list or gene panel")
+    pos = genes.get_loc("STAP2")
+    j = list(names.key).index("CHEMBL1194325")
+    mask = np.arange(z.shape[1]) != pos
+    if (
+        names.name.iloc[j] != "aclidinium"
+        or not np.all(z[j, mask] == 0)
+        or z[j, pos] == 0
+    ):
+        raise ValueError("Unexpected missing compound")
+    values, b, omit = old.c.align(x, old.a.unit(z), *weights)
+    lo, hi = old.c.intervals(b)
+
+    def gap(y):
+        return y[..., i] - np.delete(y, i, axis=-1).max(-1)
+
+    delta = gap(b)
+    lower, upper = old.c.intervals(delta)
+    ranks = np.argsort(np.lexsort((names.key.to_numpy(), -values))) + 1
+    drop = omissions(weights[0] @ x, z, pos, j)
+    row = {
+        "cosine": values[i],
+        "low": lo[i],
+        "high": hi[i],
+        "rank": ranks[i],
+        "first": names.name.iloc[np.argmin(ranks)],
+        "margin": gap(values),
+        "margin_low": lower,
+        "margin_high": upper,
+        "top_rate": (delta > 0).mean(),
+        "omit_people_top": (gap(omit) > 0).sum(),
+        "people": len(x),
+        "omit_genes_top": (gap(drop[:, mask].T) > 0).sum(),
+        "genes": len(genes),
+        "passed": False,
+        "unavailable_genes": 1,
+        "removed_gene": genes[pos],
+        "unavailable_drug": names.name.iloc[j],
+    }
+    return row, pd.DataFrame(
+        {"drug": names.name, "cosine": values, "low": lo, "high": hi, "rank": ranks}
+    )
+
+
 def evaluate(raw, data):
     panel, old_vectors, first, v, more, w, tissue = raw
     ref = pd.Index(tissue.gene)
@@ -247,7 +321,9 @@ def evaluate(raw, data):
                 for method, item in methods.items():
                     state, recipe = method.split(".")
                     y = item[:, idx]
-                    stats, all_scores = old.identity(x, y, weights, i, names)
+                    stats, all_scores = identity(
+                        x, y, weights, i, names, g, method, tag, sample
+                    )
                     m = margin(x, y, weights, i)
                     if abs(stats["margin"] - m[0]) > 1e-11:
                         raise ValueError("Rank discrepancy")
