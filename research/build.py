@@ -62,7 +62,7 @@ from treatment.image_counts import display as image_counts
 from treatment.specificity import display as three_patterns
 from treatment.matched_trials import display as matched_trials
 from treatment.reported_peaks import display as peaks
-from treatment.current_v17 import calibration_chart, inverse_chart, other_trials_chart, linked_chart, notation_chart, metabolic_chart, revefenacin_chart, inhaler_benefit_chart, inhaler_decoder_chart, prior_chart, attainable_chart, expanded_chart
+from treatment.current_v17 import calibration_chart, inverse_chart, inhaler_bone_chart, other_trials_chart, linked_chart, notation_chart, metabolic_chart, revefenacin_chart, inhaler_benefit_chart, inhaler_decoder_chart, prior_chart, attainable_chart, expanded_chart
 from treatment.plate_order import rank_figure
 from score import read_outcomes, score
 
@@ -230,16 +230,26 @@ def clinical_chart():
 def feature(name, body, path, chart, title, models):
     blocks = body.split("\n\n")
     if name == "Drug search":
-        if len(blocks) != 21 or any(not blocks[i].startswith("### ") for i in (0, 6, 9, 12, 14)):
+        if len(blocks) != 24 or any(not blocks[i].startswith("### ") for i in (0, 6, 9, 12, 15, 17)):
             raise ValueError("Expected trials, follow-up and lab screen. See research/PROTOCOL.md")
         (
             verdict, finding, comparison, trial_figure, joint, link_figure,
+            extra_head, extra_text, extra_figure,
             metabolic_head, metabolic_text, metabolic_figure,
             rv_head, rv_text, rv_figure, follow, evidence,
             lab, counts, lab_figure, update, checks, scope, links,
         ) = blocks
         if not metabolic_figure.startswith("![") or not metabolic_figure.endswith("](docs/metabolic.svg)"):
             raise ValueError("Missing diabetes medicine comparison")
+        extra = Chart(
+            title=inhaler_bone_chart.TITLE,
+            subtitle="How often we picked each drug for a flare-up study. The numbers describe ways of writing each chemical.",
+            columns=("Steroid", "Times picked", "Share"),
+            rows=inhaler_bone_chart.table(),
+            marks=[],
+            height=inhaler_bone_chart.HEIGHT,
+            source="current_v17/inhaler_text/frequency.csv",
+        )
         metabolic_alt = escape(metabolic_figure[2:metabolic_figure.rindex("](")])
         if not link_figure.startswith("![") or not link_figure.endswith("](docs/inhaler-benefit.svg)"):
             raise ValueError("Missing 24-week comparison")
@@ -272,6 +282,14 @@ def feature(name, body, path, chart, title, models):
       <img src="inhaler-benefit.svg" width="540" height="475" alt="{joint_alt}">
     </a>
   </figure>
+</section>
+<section class="wrap priority" id="inhaler-bone">
+  <div>
+    <p class="eyebrow">Choosing an inhaler</p>
+    <h2>{escape(extra_head[4:])}</h2>
+    {render(extra_text)}
+  </div>
+{chart_html(extra_figure, "inhaler-bone.svg", extra)}
 </section>
 <section class="wrap priority" id="diabetes-medicines">
   <div>
@@ -487,6 +505,7 @@ def build():
         ),
         ROOT / "docs/order.svg": rank_figure.chart().svg(),
         ROOT / "docs/inverse.svg": inverse_chart.render(),
+        ROOT / "docs/inhaler-bone.svg": inhaler_bone_chart.render(),
         ROOT / "docs/other-trials.svg": other_trials_chart.render(),
         ROOT / "docs/linked.svg": linked_chart.render(),
         ROOT / "docs/notation.svg": notation_chart.render(),
