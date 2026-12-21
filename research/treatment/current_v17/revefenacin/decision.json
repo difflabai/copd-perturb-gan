@@ -1,0 +1,28 @@
+{
+  "88": {
+    "all_missing_positive": false,
+    "checks": {
+      "above_five": false,
+      "all_positive": false,
+      "drop_one": false,
+      "low_positive": false,
+      "opposing_ten": false
+    },
+    "conservative_positive": false,
+    "encouraging": false,
+    "lower_above_five": false
+  },
+  "placebo": {
+    "all_missing_positive": false,
+    "checks": {
+      "above_five": true,
+      "all_positive": true,
+      "drop_one": true,
+      "low_positive": true,
+      "opposing_ten": true
+    },
+    "conservative_positive": false,
+    "encouraging": true,
+    "lower_above_five": false
+  }
+}
