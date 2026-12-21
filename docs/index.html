@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>COPD · We found no new treatment for COPD. · DiffLab</title>
-<meta name="description" content="We ranked 25 drugs. None of ParticleGAN’s four picks had a clear win on a breathing questionnaire. Two fell short and two lacked a usable test. The list based on measured tissue picked up one possible benefit with revefenacin. It didn’t hold up after accounting for other tests.">
+<title>COPD · Our search picked three established COPD drugs. · DiffLab</title>
+<meta name="description" content="We found no new treatment. Of six drugs, our model picked three that improved a score for breathing and daily life. Choosing the three largest trials gave the same drugs in the same order.">
 <link rel="icon" href="brand/favicon-32.png">
 <link rel="stylesheet" href="brand/tokens.css">
 <link rel="stylesheet" href="brand/fonts.css">
-<link rel="stylesheet" href="research.css?v=patient-20">
+<link rel="stylesheet" href="research.css?v=patient-21">
 </head>
 <body>
 <a class="skip" href="#report-start">Skip to findings</a>
@@ -32,22 +32,22 @@
   <div class="wrap comparison">
     <div class="finding">
       <p class="eyebrow">Did we find a new way to make breathing easier in COPD?</p>
-      <h1>We found no new treatment for COPD.</h1>
-      <p>We ranked <strong>25 drugs</strong>. None of ParticleGAN’s four picks had a clear win on a breathing questionnaire. Two fell short and two lacked a usable test. The list based on measured tissue picked up one possible benefit with <strong>revefenacin</strong>. It didn’t hold up after accounting for other tests.</p>
+      <h1>Our search picked three established COPD drugs.</h1>
+      <p><strong>We found no new treatment.</strong> Of six drugs, our model picked three that improved a score for breathing and daily life. Choosing the three largest trials gave the same drugs in the same order.</p>
 
     </div>
 
     <figure>
-      <a class="enlarge" href="second-gene.svg" aria-label="Open full-size chart. Revefenacin fell from second to fifth of 25 on the ParticleGAN list. Measured tissue ranked it third. No other drug in the chart passed the trial test.">
-        <img src="second-gene.svg" width="540" height="647" alt="Revefenacin fell from second to fifth of 25 on the ParticleGAN list. Measured tissue ranked it third. No other drug in the chart passed the trial test.">
+      <a class="enlarge" href="comparators.svg" aria-label="Open full-size chart. Our top three were umeclidinium, budesonide and indacaterol. All had a possible benefit. Ranking by trial size found the same three. Measured tissue put budesonide fifth.">
+        <img src="comparators.svg" width="540" height="612" alt="Our top three were umeclidinium, budesonide and indacaterol. All had a possible benefit. Ranking by trial size found the same three. Measured tissue put budesonide fifth.">
       </a>
       <figcaption>
-        <details><summary>View as a table</summary><table><caption>Breathing and daily life · 4 picks per list from 25 drugs</caption><thead><tr><th scope="col">Drug</th><th scope="col">Before</th><th scope="col">Now</th><th scope="col">Measured</th><th scope="col">Trial</th></tr></thead><tbody><tr><th scope="row">Revefenacin</th><td>2</td><td>5</td><td>3</td><td>Signal</td></tr><tr><th scope="row">Tiotropium</th><td>11</td><td>1</td><td>4</td><td>Missing</td></tr><tr><th scope="row">Tadalafil</th><td>1</td><td>2</td><td>2</td><td>Missing</td></tr><tr><th scope="row">Umeclidinium</th><td>3</td><td>3</td><td>16</td><td>Miss</td></tr><tr><th scope="row">Aclidinium</th><td>9</td><td>4</td><td>9</td><td>Miss</td></tr><tr><th scope="row">Ensifentrine</th><td>6</td><td>6</td><td>1</td><td>Miss</td></tr><tr><th scope="row">Indacaterol</th><td>4</td><td>11</td><td>5</td><td>Missing</td></tr></tbody></table></details>
-        <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/second_gene/display.csv">Source data</a>
+        <details><summary>View as a table</summary><table><caption>3 picks per list from 6 drugs</caption><thead><tr><th scope="col">Drug</th><th scope="col">ParticleGAN</th><th scope="col">Measured</th><th scope="col">Size</th><th scope="col">Trial</th></tr></thead><tbody><tr><th scope="row">Umeclidinium</th><td data-label="ParticleGAN">1</td><td data-label="Measured">3</td><td data-label="Size">1</td><td data-label="Trial">Signal</td></tr><tr><th scope="row">Budesonide</th><td data-label="ParticleGAN">2</td><td data-label="Measured">5</td><td data-label="Size">2</td><td data-label="Trial">Signal</td></tr><tr><th scope="row">Indacaterol</th><td data-label="ParticleGAN">3</td><td data-label="Measured">1</td><td data-label="Size">3</td><td data-label="Trial">Signal</td></tr><tr><th scope="row">Navarixin</th><td data-label="ParticleGAN">4</td><td data-label="Measured">2</td><td data-label="Size">6</td><td data-label="Trial">Unclear</td></tr><tr><th scope="row">Glycopyrronium</th><td data-label="ParticleGAN">5</td><td data-label="Measured">4</td><td data-label="Size">5</td><td data-label="Trial">Signal</td></tr><tr><th scope="row">Formoterol</th><td data-label="ParticleGAN">6</td><td data-label="Measured">6</td><td data-label="Size">4</td><td data-label="Trial">Miss</td></tr></tbody></table></details>
+        <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/comparators/results.csv">Source data</a>
       </figcaption>
     </figure>
     <div class="context">
-      <p>We asked Google’s <strong>CellGemma</strong> which drugs might shift gene activity toward a healthier pattern. We now read both increases and decreases. One list uses tissue patterns learned by <strong>ParticleGAN 0.19.0</strong>, the other uses measurements. <strong>Revefenacin dropped from second to fifth.</strong> <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/SECOND_GENE.md">Compare all 25 drugs</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/EVERYDAY.md">First test</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/RECOVERY.md">Repeat trials</a></p>
+      <p><strong>Budesonide</strong> stood out. At 24 weeks, <strong>50 in 100</strong> improved by at least four points when it was added to two inhaled drugs, compared with <strong>43 in 100</strong> on the two alone. Over a year, pneumonia was more common with budesonide (4.2% vs 2.3%). <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/COMPARATORS.md">Compare the trials</a></p>
 
     </div>
   </div>
@@ -55,12 +55,12 @@
 <section class="wrap priority" id="trial-question">
   <div>
     <p class="eyebrow">What we’d check next</p>
-    <h2>Could acetylcysteine prevent repeat flare-ups?</h2>
+    <h2>Could we predict who benefits from budesonide?</h2>
   </div>
   <div>
-    <p>We counted moderate or severe attacks in a two-year trial. Of the <strong>15 fewer attacks per 100 people</strong> on acetylcysteine, about 11 were repeat attacks. One person can have several attacks.</p>
+    <p>Google’s <strong>CellGemma</strong> ranked budesonide fifth with measured lung data and second with lung patterns learned by <strong>ParticleGAN 0.19.0</strong>. Compressing the measurements alone also put it second. To tell who benefits, we’d compare people who still smoke with those who quit, keeping the other two inhaled drugs the same.</p>
 
-    <p>The trial found no clear benefit on total attacks or lung function, its two main measures. We’d check repeat attacks in people with a recent flare-up who have quit smoking and use maintenance inhalers. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/acetylcysteine/README.md">How we counted</a></p>
+    <p>Our earlier list of 25 drugs missed a possible benefit with <strong>revefenacin</strong>. That result weakened after accounting for other tests. For a new lead, we’d check whether <strong>acetylcysteine</strong> prevents repeat flare-ups in former smokers. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/SECOND_GENE.md">Earlier ranking</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/acetylcysteine/README.md">Repeat flare-ups</a></p>
 
   </div>
 </section>
@@ -77,7 +77,7 @@
         <img src="decision.svg" width="540" height="336" alt="COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.">
       </a>
       <figcaption>
-        <details><summary>View as a table</summary><table><caption>COPD · 529 medicines reviewed</caption><thead><tr><th scope="col">Result</th><th scope="col">Medicines</th></tr></thead><tbody><tr><th scope="row">Passed both checks</th><td>0</td></tr><tr><th scope="row">Fell short</th><td>170</td></tr><tr><th scope="row">Too little data</th><td>359</td></tr></tbody></table></details>
+        <details><summary>View as a table</summary><table><caption>COPD · 529 medicines reviewed</caption><thead><tr><th scope="col">Result</th><th scope="col">Medicines</th></tr></thead><tbody><tr><th scope="row">Passed both checks</th><td data-label="Medicines">0</td></tr><tr><th scope="row">Fell short</th><td data-label="Medicines">170</td></tr><tr><th scope="row">Too little data</th><td data-label="Medicines">359</td></tr></tbody></table></details>
         <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/available_peaks/current.csv">Source data</a>
       </figcaption>
     </figure>
@@ -116,7 +116,7 @@
         <img src="search.svg" width="540" height="433" alt="At 10 µM the growth signal was 1.0% of control for mirdametinib, 0.6% for binimetinib, 21.8% for trametinib and 11.0% for midostaurin. All were below our 80% minimum.">
       </a>
       <figcaption>
-        <details><summary>View as a table</summary><table><caption>All four raised a growth warning</caption><thead><tr><th scope="col">Medicine</th><th scope="col">Growth vs control</th><th scope="col">First ten picks</th></tr></thead><tbody><tr><th scope="row">Mirdametinib</th><td>1.0%</td><td>Yes</td></tr><tr><th scope="row">Binimetinib</th><td>0.6%</td><td>No</td></tr><tr><th scope="row">Trametinib</th><td>21.8%</td><td>No</td></tr><tr><th scope="row">Midostaurin</th><td>11.0%</td><td>No</td></tr></tbody></table></details>
+        <details><summary>View as a table</summary><table><caption>All four raised a growth warning</caption><thead><tr><th scope="col">Medicine</th><th scope="col">Growth vs control</th><th scope="col">First ten picks</th></tr></thead><tbody><tr><th scope="row">Mirdametinib</th><td data-label="Growth vs control">1.0%</td><td data-label="First ten picks">Yes</td></tr><tr><th scope="row">Binimetinib</th><td data-label="Growth vs control">0.6%</td><td data-label="First ten picks">No</td></tr><tr><th scope="row">Trametinib</th><td data-label="Growth vs control">21.8%</td><td data-label="First ten picks">No</td></tr><tr><th scope="row">Midostaurin</th><td data-label="Growth vs control">11.0%</td><td data-label="First ten picks">No</td></tr></tbody></table></details>
         <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/repurpose/assays.csv">Source data</a>
       </figcaption>
     </figure>
@@ -129,7 +129,7 @@
   <h2>Did training with ParticleGAN help?</h2>
   <p>After we fixed training, the model learned how lung cells differed in the first study. The average difference went the other way in a second study, even in the measured cells. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/LABELS.md">What we fixed in ParticleGAN</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/RELEASE.md#run-the-current-training-comparison">Repeat the training</a></p>
 
-  <div class="question"><p><strong>The updated ParticleGAN list missed the one possible benefit.</strong> We gave CellGemma the measured tissue pattern instead and it picked up that result.</p>
+  <div class="question"><p><strong>We got three of three on the extra list, and zero of four on the earlier one.</strong> The extra list was easier. Four of six drugs showed a possible benefit and a fifth lacked a usable comparison. Choosing by trial size tied the model. Of two direct comparisons with a clear winner, we picked one. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/COMPARATORS.md">How we scored them</a></p>
 </div>
   <details class="evidence">
     <summary>Compare model results</summary>
@@ -141,7 +141,7 @@
         <img src="methods.svg" width="540" height="455" alt="Among ten picks each, ParticleGAN found zero repeat signals and then one. A model using two other cell types found one. Both found crizotinib, which had a growth warning.">
       </a>
       <figcaption>
-        <details><summary>View as a table</summary><table><caption>Which gene changes repeated?</caption><thead><tr><th scope="col">Ranking</th><th scope="col">Repeated gene changes</th><th scope="col">Of those, growth warnings</th></tr></thead><tbody><tr><th scope="row">ParticleGAN</th><td>0 of 10</td><td>0</td></tr><tr><th scope="row">ParticleGAN again</th><td>1 of 10</td><td>1</td></tr><tr><th scope="row">Chemical neighbors</th><td>0 of 10</td><td>0</td></tr><tr><th scope="row">CellGemma · drug</th><td>0 of 10</td><td>0</td></tr><tr><th scope="row">One other cell type</th><td>0 of 10</td><td>0</td></tr><tr><th scope="row">Two other cell types</th><td>1 of 10</td><td>1</td></tr></tbody></table></details>
+        <details><summary>View as a table</summary><table><caption>Which gene changes repeated?</caption><thead><tr><th scope="col">Ranking</th><th scope="col">Repeated gene changes</th><th scope="col">Of those, growth warnings</th></tr></thead><tbody><tr><th scope="row">ParticleGAN</th><td data-label="Repeated gene changes">0 of 10</td><td data-label="Of those, growth warnings">0</td></tr><tr><th scope="row">ParticleGAN again</th><td data-label="Repeated gene changes">1 of 10</td><td data-label="Of those, growth warnings">1</td></tr><tr><th scope="row">Chemical neighbors</th><td data-label="Repeated gene changes">0 of 10</td><td data-label="Of those, growth warnings">0</td></tr><tr><th scope="row">CellGemma · drug</th><td data-label="Repeated gene changes">0 of 10</td><td data-label="Of those, growth warnings">0</td></tr><tr><th scope="row">One other cell type</th><td data-label="Repeated gene changes">0 of 10</td><td data-label="Of those, growth warnings">0</td></tr><tr><th scope="row">Two other cell types</th><td data-label="Repeated gene changes">1 of 10</td><td data-label="Of those, growth warnings">1</td></tr></tbody></table></details>
         <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/shared_tests/methods.csv">Source data</a>
       </figcaption>
     </figure>
@@ -153,7 +153,7 @@
         <img src="order.svg" width="540" height="414" alt="At the high level the first and later plates agreed 64% of the time. At lower levels they agreed 57%. Both ParticleGAN retries matched 57% of the high-level comparisons.">
       </a>
       <figcaption>
-        <details><summary>View as a table</summary><table><caption>Which drug changed gene activity more?</caption><thead><tr><th scope="col">Comparison</th><th scope="col">High level</th><th scope="col">Lower levels</th></tr></thead><tbody><tr><th scope="row">Lab repeats</th><td>63.7%</td><td>57.1%</td></tr><tr><th scope="row">Other cells</th><td>56.9%</td><td>53.4%</td></tr><tr><th scope="row">Regression</th><td>57.5%</td><td>54.0%</td></tr><tr><th scope="row">ParticleGAN 1</th><td>56.5%</td><td>53.8%</td></tr><tr><th scope="row">ParticleGAN 2</th><td>56.9%</td><td>54.4%</td></tr></tbody></table></details>
+        <details><summary>View as a table</summary><table><caption>Which drug changed gene activity more?</caption><thead><tr><th scope="col">Comparison</th><th scope="col">High level</th><th scope="col">Lower levels</th></tr></thead><tbody><tr><th scope="row">Lab repeats</th><td data-label="High level">63.7%</td><td data-label="Lower levels">57.1%</td></tr><tr><th scope="row">Other cells</th><td data-label="High level">56.9%</td><td data-label="Lower levels">53.4%</td></tr><tr><th scope="row">Regression</th><td data-label="High level">57.5%</td><td data-label="Lower levels">54.0%</td></tr><tr><th scope="row">ParticleGAN 1</th><td data-label="High level">56.5%</td><td data-label="Lower levels">53.8%</td></tr><tr><th scope="row">ParticleGAN 2</th><td data-label="High level">56.9%</td><td data-label="Lower levels">54.4%</td></tr></tbody></table></details>
         <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/plate_order/orders.csv">Source data</a>
       </figcaption>
     </figure><p><strong>Thirteen of 20 still passed both airway tests.</strong> ParticleGAN proposed 17 extra compounds. Five passed. None survived selection. Letting the proposals vote on one pick per group kept one of those five and cost another pass. A random forest found 16. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/SIGNED.md">See the new choices</a></p>
@@ -807,7 +807,7 @@
     </div>
     <p><strong>Can we trust one reading?</strong> We checked every drug level with usable samples on at least two lab plates, including levels above the estimated blood range. We chose one plate by its ID. When it met the gene target, we asked if the average on the remaining plates did too. Each bar counts drug levels, so one medicine can appear several times.</p>
     <p>Two of 4,087 solvent wells also crossed the threshold. A <a href="https://pubmed.ncbi.nlm.nih.gov/11377644/">trial of bupropion in COPD</a> measured smoking cessation. It leaves lung repair unanswered.</p>
-    <details><summary>See the numbers</summary><div class="table-scroll"><table><caption>How often did a promising result repeat?</caption><thead><tr><th scope="col">Search</th><th scope="col">First above target</th><th scope="col">Repeated</th></tr></thead><tbody><tr><th scope="row">Lung</th><td>19</td><td>8</td></tr><tr><th scope="row">Bone</th><td>36</td><td>23</td></tr><tr><th scope="row">Brain</th><td>24</td><td>3</td></tr></tbody></table></div></details>
+    <details><summary>See the numbers</summary><div class="table-scroll"><table><caption>How often did a promising result repeat?</caption><thead><tr><th scope="col">Search</th><th scope="col">First above target</th><th scope="col">Repeated</th></tr></thead><tbody><tr><th scope="row">Lung</th><td data-label="First above target">19</td><td data-label="Repeated">8</td></tr><tr><th scope="row">Bone</th><td data-label="First above target">36</td><td data-label="Repeated">23</td></tr><tr><th scope="row">Brain</th><td data-label="First above target">24</td><td data-label="Repeated">3</td></tr></tbody></table></div></details>
     <p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/individual_wells/README.md">Which results changed?</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/individual_wells/overview.csv">Chart data</a> · <a href="individual.csv" download>By medicine after identity checks (CSV)</a> · <a href="individual-levels.csv" download>By level (CSV)</a> · <a href="#flags">What about rejected samples?</a></p>
   </details>
   <details id="flags">
@@ -838,7 +838,7 @@
     </div>
     <p>In lung cells, an older experiment raised a concern about palbociclib and selumetinib. We’d recheck those levels first.</p>
     <p>We filtered for estimated blood levels after scoring the original lists. The last row combines models without generated cell profiles. The chart shows the ParticleGAN run that finished without a restart.</p>
-    <details><summary>See the numbers</summary><div class="table-scroll"><table><caption>Warnings found in ten checks</caption><thead><tr><th scope="col">Study</th><th scope="col">How we chose</th><th scope="col">Warnings in 10</th></tr></thead><tbody><tr><th scope="row">NCI and CTRP</th><td>One reading</td><td>2</td></tr><tr><th scope="row">NCI and CTRP</th><td>Growth curve</td><td>6</td></tr><tr><th scope="row">NCI and CTRP</th><td>ParticleGAN</td><td>6</td></tr><tr><th scope="row">NCI and CTRP</th><td>Other models combined</td><td>7</td></tr><tr><th scope="row">Sanger</th><td>One reading</td><td>1</td></tr><tr><th scope="row">Sanger</th><td>Growth curve</td><td>2</td></tr><tr><th scope="row">Sanger</th><td>ParticleGAN</td><td>2</td></tr><tr><th scope="row">Sanger</th><td>Other models combined</td><td>2</td></tr></tbody></table></div></details>
+    <details><summary>See the numbers</summary><div class="table-scroll"><table><caption>Warnings found in ten checks</caption><thead><tr><th scope="col">Study</th><th scope="col">How we chose</th><th scope="col">Warnings in 10</th></tr></thead><tbody><tr><th scope="row">NCI and CTRP</th><td data-label="How we chose">One reading</td><td data-label="Warnings in 10">2</td></tr><tr><th scope="row">NCI and CTRP</th><td data-label="How we chose">Growth curve</td><td data-label="Warnings in 10">6</td></tr><tr><th scope="row">NCI and CTRP</th><td data-label="How we chose">ParticleGAN</td><td data-label="Warnings in 10">6</td></tr><tr><th scope="row">NCI and CTRP</th><td data-label="How we chose">Other models combined</td><td data-label="Warnings in 10">7</td></tr><tr><th scope="row">Sanger</th><td data-label="How we chose">One reading</td><td data-label="Warnings in 10">1</td></tr><tr><th scope="row">Sanger</th><td data-label="How we chose">Growth curve</td><td data-label="Warnings in 10">2</td></tr><tr><th scope="row">Sanger</th><td data-label="How we chose">ParticleGAN</td><td data-label="Warnings in 10">2</td></tr><tr><th scope="row">Sanger</th><td data-label="How we chose">Other models combined</td><td data-label="Warnings in 10">2</td></tr></tbody></table></div></details>
     <p><a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/growth_transfer/README.md">Which tests could change?</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/growth_transfer/scores.csv">Source data</a> · <a href="warning-data.csv" download>All scores (CSV)</a></p>
   </details>
   <details id="blood-data">
@@ -19935,6 +19935,221 @@
 </tr>
 </tbody>
 </table>
+</section>
+<section id="copd-breathing-questionnaire--additional-controls--molecule" class="level3">
+<h3>COPD breathing questionnaire · Additional controls · molecule</h3>
+<p>Nominal superiority on the selected patient outcome. Harms and clinical size assessed separately. Retrospective comparison of interventions with matched placebo or common background. Select the largest trial per drug. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/COMPARATORS_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-21-comparators-molecule/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Both signs · Compressed</td>
+<td style="text-align: right;">3 / 3</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Both signs · ParticleGAN</td>
+<td style="text-align: right;">3 / 3</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Even points · Compressed</td>
+<td style="text-align: right;">3 / 3</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Even points · ParticleGAN</td>
+<td style="text-align: right;">3 / 3</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>First gene replay · Compressed</td>
+<td style="text-align: right;">3 / 3</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>First gene replay · ParticleGAN</td>
+<td style="text-align: right;">3 / 3</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Odd points · Compressed</td>
+<td style="text-align: right;">3 / 3</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Odd points · ParticleGAN</td>
+<td style="text-align: right;">3 / 3</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Positive only · Compressed</td>
+<td style="text-align: right;">3 / 3</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Positive only · ParticleGAN</td>
+<td style="text-align: right;">3 / 3</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Study size</td>
+<td style="text-align: right;">3 / 3</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Subtract reference · Compressed</td>
+<td style="text-align: right;">3 / 3</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Subtract reference · Measured</td>
+<td style="text-align: right;">3 / 3</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Subtract reference · ParticleGAN</td>
+<td style="text-align: right;">3 / 3</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Alphabetical</td>
+<td style="text-align: right;">2 / 3</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Both signs · Measured</td>
+<td style="text-align: right;">2 / 3</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Compressed target</td>
+<td style="text-align: right;">2 / 3</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Even points · Measured</td>
+<td style="text-align: right;">2 / 3</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>First gene replay · Measured</td>
+<td style="text-align: right;">2 / 3</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Measured target</td>
+<td style="text-align: right;">2 / 3</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Negative only · Compressed</td>
+<td style="text-align: right;">2 / 3</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Negative only · Measured</td>
+<td style="text-align: right;">2 / 3</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Negative only · ParticleGAN</td>
+<td style="text-align: right;">2 / 3</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Number of drugs</td>
+<td style="text-align: right;">2 / 3</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Odd points · Measured</td>
+<td style="text-align: right;">2 / 3</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Other indications</td>
+<td style="text-align: right;">2 / 3</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN target</td>
+<td style="text-align: right;">2 / 3</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Positive only · Measured</td>
+<td style="text-align: right;">2 / 3</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Reference target activity</td>
+<td style="text-align: right;">1 / 3</td>
+<td style="text-align: right;">1</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="copd-breathing-questionnaire--additional-controls--target" class="level3">
+<h3>COPD breathing questionnaire · Additional controls · target</h3>
+<p>Nominal superiority on the selected patient outcome. Harms and clinical size assessed separately. Retrospective comparison of interventions with matched placebo or common background. Select the largest trial per drug. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/COMPARATORS_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-21-comparators-target/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Number of drugs</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Other indications</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Study size</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Alphabetical</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Compressed target</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Measured target</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>ParticleGAN target</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Reference target activity</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+</tbody>
+</table>
 <!-- end follow-ups -->
 
 </section>
@@ -19945,7 +20160,7 @@
   </section>
 </main>
 <footer><div class="wrap">
-  <span>Report updated · 20 December 2026</span>
+  <span>Report updated · 21 December 2026</span>
   <a href="https://github.com/difflabai/copd-perturb-gan">Project repository ↗</a>
   <a href="#report-start">Back to top ↑</a>
 </div></footer>

@@ -1,0 +1,91 @@
+panel,method,name,k,source,primary
+both-target,generated,ParticleGAN target,4,target,True
+both-target,direct,Measured target,4,target,False
+both-target,projected,Compressed target,4,target,False
+both-target,abundance,Reference target activity,4,target,False
+both-target,other,Other indications,4,target,False
+both-target,popularity,Number of drugs,4,target,False
+both-target,enrolled,Study size,4,target,False
+both-target,alphabetical,Alphabetical,4,target,False
+placebo-target,generated,ParticleGAN target,2,target,True
+placebo-target,direct,Measured target,2,target,False
+placebo-target,projected,Compressed target,2,target,False
+placebo-target,abundance,Reference target activity,2,target,False
+placebo-target,other,Other indications,2,target,False
+placebo-target,popularity,Number of drugs,2,target,False
+placebo-target,enrolled,Study size,2,target,False
+placebo-target,alphabetical,Alphabetical,2,target,False
+added-target,generated,ParticleGAN target,2,target,True
+added-target,direct,Measured target,2,target,False
+added-target,projected,Compressed target,2,target,False
+added-target,abundance,Reference target activity,2,target,False
+added-target,other,Other indications,2,target,False
+added-target,popularity,Number of drugs,2,target,False
+added-target,enrolled,Study size,2,target,False
+added-target,alphabetical,Alphabetical,2,target,False
+new-target,generated,ParticleGAN target,1,target,True
+new-target,direct,Measured target,1,target,False
+new-target,projected,Compressed target,1,target,False
+new-target,abundance,Reference target activity,1,target,False
+new-target,other,Other indications,1,target,False
+new-target,popularity,Number of drugs,1,target,False
+new-target,enrolled,Study size,1,target,False
+new-target,alphabetical,Alphabetical,1,target,False
+both-molecule,generated,ParticleGAN target,3,target,False
+both-molecule,direct,Measured target,3,target,False
+both-molecule,projected,Compressed target,3,target,False
+both-molecule,abundance,Reference target activity,3,target,False
+both-molecule,other,Other indications,3,target,False
+both-molecule,popularity,Number of drugs,3,target,False
+both-molecule,enrolled,Study size,3,target,False
+both-molecule,alphabetical,Alphabetical,3,target,False
+both-molecule,balanced_generated,Both signs · ParticleGAN,3,CellGemma,True
+both-molecule,balanced_direct,Both signs · Measured,3,CellGemma,False
+both-molecule,balanced_projected,Both signs · Compressed,3,CellGemma,False
+both-molecule,positive_generated,Positive only · ParticleGAN,3,CellGemma,False
+both-molecule,positive_direct,Positive only · Measured,3,CellGemma,False
+both-molecule,positive_projected,Positive only · Compressed,3,CellGemma,False
+both-molecule,negative_generated,Negative only · ParticleGAN,3,CellGemma,False
+both-molecule,negative_direct,Negative only · Measured,3,CellGemma,False
+both-molecule,negative_projected,Negative only · Compressed,3,CellGemma,False
+both-molecule,odd_generated,Odd points · ParticleGAN,3,CellGemma,False
+both-molecule,odd_direct,Odd points · Measured,3,CellGemma,False
+both-molecule,odd_projected,Odd points · Compressed,3,CellGemma,False
+both-molecule,even_generated,Even points · ParticleGAN,3,CellGemma,False
+both-molecule,even_direct,Even points · Measured,3,CellGemma,False
+both-molecule,even_projected,Even points · Compressed,3,CellGemma,False
+both-molecule,adjusted_generated,Subtract reference · ParticleGAN,3,CellGemma,False
+both-molecule,adjusted_direct,Subtract reference · Measured,3,CellGemma,False
+both-molecule,adjusted_projected,Subtract reference · Compressed,3,CellGemma,False
+both-molecule,uncached_generated,First gene replay · ParticleGAN,3,CellGemma,False
+both-molecule,uncached_direct,First gene replay · Measured,3,CellGemma,False
+both-molecule,uncached_projected,First gene replay · Compressed,3,CellGemma,False
+added-molecule,generated,ParticleGAN target,2,target,False
+added-molecule,direct,Measured target,2,target,False
+added-molecule,projected,Compressed target,2,target,False
+added-molecule,abundance,Reference target activity,2,target,False
+added-molecule,other,Other indications,2,target,False
+added-molecule,popularity,Number of drugs,2,target,False
+added-molecule,enrolled,Study size,2,target,False
+added-molecule,alphabetical,Alphabetical,2,target,False
+added-molecule,balanced_generated,Both signs · ParticleGAN,2,CellGemma,True
+added-molecule,balanced_direct,Both signs · Measured,2,CellGemma,False
+added-molecule,balanced_projected,Both signs · Compressed,2,CellGemma,False
+added-molecule,positive_generated,Positive only · ParticleGAN,2,CellGemma,False
+added-molecule,positive_direct,Positive only · Measured,2,CellGemma,False
+added-molecule,positive_projected,Positive only · Compressed,2,CellGemma,False
+added-molecule,negative_generated,Negative only · ParticleGAN,2,CellGemma,False
+added-molecule,negative_direct,Negative only · Measured,2,CellGemma,False
+added-molecule,negative_projected,Negative only · Compressed,2,CellGemma,False
+added-molecule,odd_generated,Odd points · ParticleGAN,2,CellGemma,False
+added-molecule,odd_direct,Odd points · Measured,2,CellGemma,False
+added-molecule,odd_projected,Odd points · Compressed,2,CellGemma,False
+added-molecule,even_generated,Even points · ParticleGAN,2,CellGemma,False
+added-molecule,even_direct,Even points · Measured,2,CellGemma,False
+added-molecule,even_projected,Even points · Compressed,2,CellGemma,False
+added-molecule,adjusted_generated,Subtract reference · ParticleGAN,2,CellGemma,False
+added-molecule,adjusted_direct,Subtract reference · Measured,2,CellGemma,False
+added-molecule,adjusted_projected,Subtract reference · Compressed,2,CellGemma,False
+added-molecule,uncached_generated,First gene replay · ParticleGAN,2,CellGemma,False
+added-molecule,uncached_direct,First gene replay · Measured,2,CellGemma,False
+added-molecule,uncached_projected,First gene replay · Compressed,2,CellGemma,False
