@@ -40,7 +40,7 @@
 
 **Giving these compounds their own five places changed the pick.** ParticleGAN found semaxanib and dropped vorinostat. Both passed two cell tests. The original lab score found one pass too. Semaxanib caused lung damage in rats, so we set it aside. [See the five choices](PRIOR_USE.md)
 
-**Tiotropium fell from first to last among 25 COPD drugs** when we rewrote the same structures. Only umeclidinium stayed in the top four. All three lists missed revefenacin. [What we fixed before inference](NOTATION.md)
+**Tiotropium fell from first to last among 25 COPD drugs** when we rewrote the same structures. Only umeclidinium stayed in the top four. All three lists missed revefenacin. [What we fixed before inference](NOTATION.md) · [Our rounding check](PRECISION.md)
 
 **A better breathing test didn’t always mean better daily life.** We matched both results in 47 COPD trials. Aclidinium improved airflow in three studies, but in one, the placebo group reported just as much relief. We got ParticleGAN working better on repeated data. A simple comparison still predicted daily life more accurately. [See the three trials](LINKED.md)
 

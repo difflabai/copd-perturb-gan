@@ -124,7 +124,7 @@ Of 241 medicines tested at the same two levels, four changed gene activity enoug
 
 ![Semaxanib ranked fourth and passed both checks. The other four choices fell short. Simple regression picked two passes.](docs/prior-use.svg)
 
-**Tiotropium fell from first to last among 25 COPD drugs** when we rewrote the same structures. Only umeclidinium stayed in the top four. All three lists missed revefenacin. [What we fixed before inference](research/treatment/current_v17/NOTATION.md)
+**Tiotropium fell from first to last among 25 COPD drugs** when we rewrote the same structures. Only umeclidinium stayed in the top four. All three lists missed revefenacin. [What we fixed before inference](research/treatment/current_v17/NOTATION.md) · [Our rounding check](research/treatment/current_v17/PRECISION.md)
 
 ![Among 25 drugs, tiotropium ranked first, second and last under three equivalent spellings. Only umeclidinium stayed in the top four. Revefenacin ranked fifth, 16th and 14th.](docs/notation.svg)
 
