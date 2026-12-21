@@ -6,6 +6,8 @@
 
 ![Our top three were umeclidinium, budesonide and indacaterol. All had a possible benefit. Ranking by trial size found the same three. Measured tissue put budesonide fifth.](../../docs/comparators.svg)
 
+**How many improved without a pneumonia record?** At 24 weeks we found **0.7 to 15.1 more per 100** with budesonide across the possible ways to match the trial records. The reports count people differently. Chance could explain the difference, and it could disappear when we include responses after people stopped treatment. [See how we matched the reports](current_v17/INHALER_BENEFIT.md)
+
 ## Could we predict who benefits from budesonide?
 
 **We can’t predict who benefits from budesonide.** With ParticleGAN, Google’s CellGemma matched its own earlier answers for seven of seven repeated drugs. It missed the inhaler people took in all four 29-drug comparisons. In airway samples from 36 people with COPD, budesonide ranked 25th. [See the four comparisons](current_v17/INHALER_DECODER.md) [Original nine-drug test](current_v17/INHALER.md)

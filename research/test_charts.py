@@ -13,7 +13,7 @@ import decision
 from treatment.acetylcysteine import conditional_display
 import explorer
 import figures
-from treatment.current_v17 import calibration_chart, inverse_chart, inhaler_decoder_chart, prior_chart, attainable_chart, expanded_chart
+from treatment.current_v17 import calibration_chart, inverse_chart, inhaler_benefit_chart, inhaler_decoder_chart, prior_chart, attainable_chart, expanded_chart
 from treatment.plate_order import rank_figure
 from build import Anchors, clinical_chart, comparators_chart, everyday_chart, full_chart, inhaler_chart, second_gene_chart, study
 from charts import bars, read
@@ -22,6 +22,13 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class ReportTests(unittest.TestCase):
+    def test_inhaler_benefit_chart(self):
+        self.assertIn("current_v17/INHALER_BENEFIT.md", (ROOT / "docs/index.html").read_text())
+        image = inhaler_benefit_chart.render()
+        self.assertEqual((ROOT / "docs/inhaler-benefit.svg").read_text(), image)
+        self.assertEqual(ET.fromstring(image).get("role"), "img")
+        self.assertIn("Allow group changes", image)
+
     def test_inhaler_decoder_chart(self):
         self.assertIn("current_v17/INHALER_DECODER.md", (ROOT / "docs/index.html").read_text())
         image = inhaler_decoder_chart.render()
