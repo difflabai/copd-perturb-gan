@@ -68,6 +68,10 @@ After we fixed training, the model learned how lung cells differed in the first 
 
 ![At the high level the first and later plates agreed 64% of the time. At lower levels they agreed 57%. Both ParticleGAN retries matched 57% of the high-level comparisons.](docs/order.svg)
 
+**The lab could tell the drugs apart much better than our model.** Repeat airway measurements got 91% of pairs right. With examples from the other series, ParticleGAN, CellGemma and chemistry got 47%. Chemistry alone got 54% and found five RNA signals in ten picks. Our model found four. Belinostat still needs a second level and a test of airway function. [What we learned from the repeats](research/treatment/current_v17/CALIBRATION.md)
+
+![The combined model picked four passes in ten, chemistry five. A repeat could match 91% of drug pairs to RNA readings. The combined model matched 47%.](docs/calibration.svg)
+
 **Thirteen of 20 still passed both airway tests.** ParticleGAN proposed 17 extra compounds. Five passed. None survived selection. Letting the proposals vote on one pick per group kept one of those five and cost another pass. A random forest found 16. [See the new choices](research/treatment/current_v17/SIGNED.md)
 
 ![The earlier rule, the wider search and a vote all found 13 airway passes in 20. The random forest got 16.](docs/signed.svg)
@@ -4468,6 +4472,34 @@ Active in both CFTR variant follow-ups. A missing result earns no pass. Retrospe
 | Positive Shuffled | 5 / 20 | 0 |
 | Shuffled | 5 / 20 | 0 |
 | Shuffled change | 4 / 20 | 0 |
+
+### COPD · learning airway RNA
+
+A positive direct airway RNA score in both lab measurements. Retrospective. Pick five in each of two held-out blocks. Remove related drugs from training. [Source](research/treatment/current_v17/CALIBRATION_PLAN.md) · [Registered lists](research/rounds/2026-12-21-calibration/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Fit Tissue | 7 / 10 | 0 |
+| Training mean | 6 / 10 | 0 |
+| Amount | 5 / 10 | 0 |
+| Chemistry | 5 / 10 | 0 |
+| Fit Measured | 5 / 10 | 0 |
+| Fit Vehicle | 5 / 10 | 0 |
+| Raw Vehicle | 5 / 10 | 0 |
+| Three neighbors | 5 / 10 | 0 |
+| Chemistry + Compressed | 4 / 10 | 0 |
+| Chemistry + ParticleGAN | 4 / 10 | 0 |
+| Chemistry + Tissue | 4 / 10 | 0 |
+| Chemistry + Vehicle | 4 / 10 | 0 |
+| Fit Compressed | 4 / 10 | 0 |
+| Fit ParticleGAN | 4 / 10 | 0 |
+| Projection | 4 / 10 | 0 |
+| Raw ParticleGAN | 4 / 10 | 0 |
+| Shuffled training | 4 / 10 | 0 |
+| Chemistry + Measured | 3 / 10 | 0 |
+| Raw Compressed | 3 / 10 | 0 |
+| Raw Measured | 3 / 10 | 0 |
+| Raw Tissue | 3 / 10 | 0 |
 
 ### COPD breathing questionnaire · Additional controls · molecule
 
