@@ -1,6 +1,8 @@
 """Grade frozen airway and drug response scores. Export aggregate results only."""
 
 import argparse
+import csv
+import gzip
 from pathlib import Path
 
 import numpy as np
@@ -85,6 +87,32 @@ def inputs(folder, control):
         acute[check.index].mean(), check.delta, rtol=0, atol=1e-11
     )
     return trial, drugs, former, stable, acute
+
+
+def add_missing_status(folder, table):
+    """Narrow the worst-case bounds only where an actual baseline was recorded."""
+    with gzip.open(folder / ds.META, "rt") as stream:
+        fields = [
+            r[1:]
+            for r in csv.reader(stream, delimiter="\t")
+            if r and r[0] == "!Sample_characteristics_ch1"
+        ]
+    m = pd.DataFrame(
+        {t[0].split(": ")[0]: [v.split(": ")[1] for v in t] for t in fields}
+    )
+    single = m[~m.subject.duplicated(keep=False)]
+    ok = np.ones(len(table), bool)
+    for field, arm in [("treated", ds.MAIN), ("control", ds.FOR)]:
+        only = single[single.treatment == arm]
+        if not table[field + "_missing"].eq(len(only)).all():
+            raise ValueError("Uncounted missing visit")
+        baseline = only.loc[only.timepoint == "pre-treatment", "smoking_status"]
+        n = int(baseline.eq(ds.SMOKING[1]).sum())
+        unknown = len(only) - int(baseline.isin(ds.SMOKING).sum())
+        ok &= table[field + "_former"].between(n, n + unknown).to_numpy()
+    if not ok.any():
+        raise ValueError("No compatible allocation")
+    return table.assign(consistent_with_baseline=ok)
 
 
 def adverse_omissions(z, d):
@@ -231,30 +259,25 @@ def profile_table(
     if design is not None:
         for m in SIMPLE:
             mol["airway_" + m] = x @ a.decode(bank, m, "all", genes)
-        mol["healthy_average"] = x @ a.unit(template[genes].mean(axis=0).to_numpy())
+        healthy_direction = a.unit(template[genes].mean(axis=0).to_numpy())
+        mol["healthy_average"] = x @ healthy_direction
         mat = np.column_stack(list(mol.values()))
         ref = [(0, j) for j in range(1, len(mol))]
         t, v = c.results(header, list(mol), mat, treat, former, design, ref)
         comparisons.append(t)
         changes.append(v)
-        for i, method in enumerate(mol):
-            shift, boot, _ = (
-                c.align(x, a.unit(np.asarray([template[genes].mean(axis=0)])), *weights)
-                if method == "healthy_average"
-                else (None, None, None)
+        shift, boot, _ = c.align(x, healthy_direction[None, :], *weights)
+        lo, hi = c.intervals(boot)
+        transfer.append(
+            dict(
+                **header,
+                method="healthy_average",
+                genes=len(genes),
+                cosine=shift[0],
+                low=lo[0],
+                high=hi[0],
             )
-            if shift is not None:
-                lo, hi = c.intervals(boot)
-                transfer.append(
-                    dict(
-                        **header,
-                        method=method,
-                        genes=len(genes),
-                        cosine=shift[0],
-                        low=lo[0],
-                        high=hi[0],
-                    )
-                )
+        )
     return comparisons, changes, ranks, transfer
 
 
@@ -338,7 +361,7 @@ def evaluate(folder, control):
         pd.concat(contrasts),
         pd.DataFrame(ranks),
         pd.DataFrame(transfer),
-        pd.concat(bounds),
+        add_missing_status(folder, pd.concat(bounds)),
         pd.DataFrame(omissions),
         pd.DataFrame(recorded),
     ]
