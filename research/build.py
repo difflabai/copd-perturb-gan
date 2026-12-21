@@ -62,7 +62,7 @@ from treatment.image_counts import display as image_counts
 from treatment.specificity import display as three_patterns
 from treatment.matched_trials import display as matched_trials
 from treatment.reported_peaks import display as peaks
-from treatment.current_v17 import calibration_chart, inverse_chart, inhaler_bone_chart, other_trials_chart, linked_chart, notation_chart, metabolic_chart, revefenacin_chart, inhaler_benefit_chart, inhaler_decoder_chart, prior_chart, attainable_chart, expanded_chart
+from treatment.current_v17 import outside_chart, calibration_chart, inverse_chart, inhaler_bone_chart, other_trials_chart, linked_chart, notation_chart, metabolic_chart, revefenacin_chart, inhaler_benefit_chart, inhaler_decoder_chart, prior_chart, attainable_chart, expanded_chart
 from treatment.plate_order import rank_figure
 from score import read_outcomes, score
 
@@ -230,7 +230,22 @@ def clinical_chart():
 def feature(name, body, path, chart, title, models):
     blocks = body.split("\n\n")
     if name == "Drug search":
-        if len(blocks) != 24 or any(not blocks[i].startswith("### ") for i in (0, 6, 9, 12, 15, 17)):
+        if len(blocks) != 27:
+            raise ValueError("Missing additional study comparison")
+        outside_head, outside_text, outside_figure = blocks[6:9]
+        del blocks[6:9]
+        if not outside_head.startswith("### ") or not outside_figure.endswith("](docs/outside.svg)"):
+            raise ValueError("Check the out-of-panel trial chart")
+        outside = Chart(
+            title=outside_chart.TITLE,
+            subtitle='Average lung health advantage for indacaterol with glycopyrronium over salmeterol with fluticasone. Points out of 100. We added the third trial after grading the 21.',
+            columns=('Trial', 'Model', 'Survey'),
+            rows=outside_chart.table(),
+            marks=[],
+            height=outside_chart.HEIGHT,
+            source="current_v17/outside/other_forecasts.csv",
+        )
+        if any(not blocks[i].startswith("### ") for i in (0, 6, 9, 12, 15, 17)):
             raise ValueError("Expected trials, follow-up and lab screen. See research/PROTOCOL.md")
         (
             verdict, finding, comparison, trial_figure, joint, link_figure,
@@ -270,6 +285,14 @@ def feature(name, body, path, chart, title, models):
       {render(comparison)}
     </div>
   </div>
+</section>
+<section class="wrap priority" id="extra-trials">
+  <div>
+    <p class="eyebrow">Another 21 trials</p>
+    <h2>{escape(outside_head[4:])}</h2>
+    {render(outside_text)}
+  </div>
+{chart_html(outside_figure, "outside.svg", outside)}
 </section>
 <section class="wrap priority" id="inhaler-benefit">
   <div>
@@ -480,6 +503,7 @@ def build():
     html = report(md, charts, medicines)
     return {
         **{ROOT / "docs" / path: chart.svg() for path, chart in charts.values()},
+        ROOT / "docs/outside.svg": outside_chart.render(),
         ROOT / "docs/first-attack-limit.svg": conditional_display.render(),
         ROOT / "docs/episode-ranges.svg": timing_display.svg(),
         ROOT / "docs/episode-ranges.csv": (HERE / "treatment/acetylcysteine/episode_ranges.csv").read_text(),
