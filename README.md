@@ -10,7 +10,7 @@
 
 ## Could we pick the best steroid for COPD flare-ups?
 
-**No.** ParticleGAN and CellGemma picked budesonide. All three options reduced flare-up rates in separate trials, and equivalent descriptions changed our pick. In two trials, people with more eosinophils, a type of white blood cell, saw a larger drop in flare-up rates. [Compare the patient groups, pneumonia and fractures](research/treatment/current_v17/INHALER_BONE.md)
+**No.** ParticleGAN and CellGemma picked budesonide. [Rewriting the same number](research/treatment/current_v17/INHALER_PLASMA.md) could change our pick. In two trials, people with more eosinophils, a type of white blood cell, saw a larger drop in flare-ups. [Compare the groups, pneumonia and fractures](research/treatment/current_v17/INHALER_BONE.md)
 
 ![Budesonide came first 170 times, fluticasone furoate 155 and fluticasone propionate 18. Rewriting the same three molecules changed the choice.](docs/inhaler-bone.svg)
 

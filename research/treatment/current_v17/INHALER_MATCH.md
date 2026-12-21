@@ -2,7 +2,11 @@
 
 With the original names and chemical strings, **ParticleGAN plus CellGemma identified the right drug in both COPD airway studies** out of three possibilities. But in one study even the best prediction pointed slightly away from the observed response. Removing one gene was enough to reverse each result. Across 343 equivalent descriptions only **29** ranked the actual drugs first with positive matches in both studies. The published clinical comparisons are more informative for choosing the next study.
 
-| Prediction input | Budesonide, 12 weeks | Fluticasone propionate, 6 months | Passed all checks? |
+**Writing the same amount two ways changed our choice.** Our earlier switch between 1 µM and 1 nM cannot establish that the model learned a dose response. [See both entries side by side](INHALER_PLASMA.md)
+
+**Follow-up.** The reference lung passed with the original descriptions. Changing the chemical writing left just 66 of 343 combinations with two positive first places, compared with 29 for ParticleGAN. [Compare all four profiles](INHALER_REFERENCE.md)
+
+| Prediction input | Budesonide, 12 weeks | Fluticasone propionate, 6 months | Passed the original test? |
 | --- | --- | --- | --- |
 | ParticleGAN | First, +0.072 | First, −0.025 | No |
 | Measured COPD lung | Second, +0.045 | First, +0.028 | No |
