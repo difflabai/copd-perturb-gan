@@ -8,11 +8,15 @@
 
 **How many improved without a pneumonia record?** At 24 weeks we found **0.7 to 15.1 more per 100** with budesonide across the possible ways to match the trial records. The reports count people differently. Chance could explain the difference, and it could disappear when we include responses after people stopped treatment. [See how we matched the reports](research/treatment/current_v17/INHALER_BENEFIT.md)
 
+## Did our revefenacin pick hold up?
+
+**More people reported better breathing-related health on revefenacin.** At the strength sold in the US, about **11 more per 100 assessed** improved compared with placebo after 12 weeks. Missing results for 284 of 1,070 people could change that conclusion. Our first ParticleGAN ranking put this existing COPD drug second of 25. A later version put it 13th. [Compare three trials](research/treatment/current_v17/REVEFENACIN.md) · [Why the rank changed](research/treatment/current_v17/SECOND_GENE.md)
+
+![All three trials favored revefenacin at 175 micrograms. About 15, 6 and 13 more people per 100 assessed improved. Two individual uncertainty intervals include zero. The average was 11 more.](docs/revefenacin.svg)
+
 ## Could we predict who benefits from budesonide?
 
 **We can’t predict who benefits from budesonide.** With ParticleGAN, Google’s CellGemma matched its own earlier answers for seven of seven repeated drugs. It missed the inhaler people took in all four 29-drug comparisons. In airway samples from 36 people with COPD, budesonide ranked 25th. [See the four comparisons](research/treatment/current_v17/INHALER_DECODER.md) [Original nine-drug test](research/treatment/current_v17/INHALER.md)
-
-Our earlier list of 25 drugs missed a possible benefit with **revefenacin**. That result weakened after accounting for other tests. [Earlier ranking](research/treatment/current_v17/SECOND_GENE.md)
 
 ## Could acetylcysteine prevent repeat flare-ups?
 
