@@ -80,6 +80,10 @@ After we fixed training, the model learned how lung cells differed in the first 
 
 ![None of the four long-answer choices showed a clear daily benefit. Revefenacin ranked 13th.](docs/decoder.svg)
 
+**Our only hit failed when the lab tried a fresh supply.** We can now rank all 691 drugs, up from 438. Matching RNA through a third model moved metolazone from 54th to fourth. All five picks already had measurements. Filling gaps found no new lead. [Which comparisons did we recover?](research/treatment/current_v17/EXPANDED.md)
+
+![Metolazone was fourth of 691 and the sole growth signal in five. It failed with fresh material.](docs/expanded.svg)
+
 **Thirteen of 20 still passed both airway tests.** ParticleGAN proposed 17 extra compounds. Five passed. None survived selection. Letting the proposals vote on one pick per group kept one of those five and cost another pass. A random forest found 16. [See the new choices](research/treatment/current_v17/SIGNED.md)
 
 ![The earlier rule, the wider search and a vote all found 13 airway passes in 20. The random forest got 16.](docs/signed.svg)
@@ -4741,6 +4745,57 @@ Favorable estimate on one specified primary measure with a two-sided P below 0.0
 | Compressed change | 1 / 4 | 2 |
 | Enrollment | 1 / 4 | 0 |
 | ParticleGAN v21 | 1 / 4 | 2 |
+
+### COPD · extending the search · all compounds
+
+Both airway growth Z scores above 1.96 at 5 µM Retrospective. Hold out whole chemical families. Compare five picks on exactly the same drugs. [Source](research/treatment/current_v17/EXPANDED_PLAN.md) · [Registered lists](research/rounds/2026-12-21-expanded-all/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Forward + chemistry fill | 1 / 5 | 0 |
+| Forward + hidden | 1 / 5 | 0 |
+| Forward + hidden · measured tissue | 1 / 5 | 0 |
+| Forward + landmarks | 1 / 5 | 0 |
+| Forward + output | 1 / 5 | 0 |
+| Chemistry | 0 / 5 | 0 |
+| Chemistry estimates only | 0 / 5 | 0 |
+| Chemistry fill | 0 / 5 | 0 |
+| Estimates only | 0 / 5 | 0 |
+| Forward | 0 / 5 | 0 |
+| Forward + chemistry estimates only | 0 / 5 | 0 |
+| Forward + estimates only | 0 / 5 | 0 |
+| Forward + first layer | 0 / 5 | 0 |
+| Forward + hidden · compressed tissue | 0 / 5 | 0 |
+| Forward + opposite | 0 / 5 | 0 |
+| Forward + shuffled | 0 / 5 | 0 |
+| Hidden | 0 / 5 | 0 |
+| Opposite | 0 / 5 | 0 |
+| Three neighbors | 0 / 5 | 0 |
+
+### COPD · extending the search · compounds with measured RNA
+
+Both airway growth Z scores above 1.96 at 5 µM Retrospective. Hold out whole chemical families. Compare five picks on exactly the same drugs. [Source](research/treatment/current_v17/EXPANDED_PLAN.md) · [Registered lists](research/rounds/2026-12-21-expanded-near/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Forward + first layer | 1 / 5 | 0 |
+| Forward + hidden | 1 / 5 | 0 |
+| Forward + hidden · measured tissue | 1 / 5 | 0 |
+| Forward + landmarks | 1 / 5 | 0 |
+| Forward + output | 1 / 5 | 0 |
+| Chemistry | 0 / 5 | 0 |
+| Chemistry estimates only | 0 / 5 | 0 |
+| Earlier combination | 0 / 5 | 0 |
+| Estimates only | 0 / 5 | 0 |
+| Forward | 0 / 5 | 0 |
+| Forward + chemistry estimates only | 0 / 5 | 0 |
+| Forward + estimates only | 0 / 5 | 0 |
+| Forward + hidden · compressed tissue | 0 / 5 | 0 |
+| Forward + opposite | 0 / 5 | 0 |
+| Forward + shuffled | 0 / 5 | 0 |
+| Hidden | 0 / 5 | 0 |
+| Opposite | 0 / 5 | 0 |
+| Three neighbors | 0 / 5 | 0 |
 
 ### COPD · reverse drug search · daily
 
