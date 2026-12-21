@@ -2,19 +2,19 @@
 
 ## Drug search
 
-### We found no new treatment for COPD.
+### Our search picked three established COPD drugs.
 
-We ranked **25 drugs**. None of ParticleGAN’s four picks had a clear win on a breathing questionnaire. Two fell short and two lacked a usable test. The list based on measured tissue picked up one possible benefit with **revefenacin**. It didn’t hold up after accounting for other tests.
+**We found no new treatment.** Of six drugs, our model picked three that improved a score for breathing and daily life. Choosing the three largest trials gave the same drugs in the same order.
 
-We asked Google’s **CellGemma** which drugs might shift gene activity toward a healthier pattern. We now read both increases and decreases. One list uses tissue patterns learned by **ParticleGAN 0.19.0**, the other uses measurements. **Revefenacin dropped from second to fifth.** [Compare all 25 drugs](research/treatment/current_v17/SECOND_GENE.md) · [First test](research/treatment/current_v17/EVERYDAY.md) · [Repeat trials](research/treatment/current_v17/RECOVERY.md)
+**Budesonide** stood out. At 24 weeks, **50 in 100** improved by at least four points when it was added to two inhaled drugs, compared with **43 in 100** on the two alone. Over a year, pneumonia was more common with budesonide (4.2% vs 2.3%). [Compare the trials](research/treatment/current_v17/COMPARATORS.md)
 
-![Revefenacin fell from second to fifth of 25 on the ParticleGAN list. Measured tissue ranked it third. No other drug in the chart passed the trial test.](docs/second-gene.svg)
+![Our top three were umeclidinium, budesonide and indacaterol. All had a possible benefit. Ranking by trial size found the same three. Measured tissue put budesonide fifth.](docs/comparators.svg)
 
-### Could acetylcysteine prevent repeat flare-ups?
+### Could we predict who benefits from budesonide?
 
-We counted moderate or severe attacks in a two-year trial. Of the **15 fewer attacks per 100 people** on acetylcysteine, about 11 were repeat attacks. One person can have several attacks.
+Google’s **CellGemma** ranked budesonide fifth with measured lung data and second with lung patterns learned by **ParticleGAN 0.19.0**. Compressing the measurements alone also put it second. To tell who benefits, we’d compare people who still smoke with those who quit, keeping the other two inhaled drugs the same.
 
-The trial found no clear benefit on total attacks or lung function, its two main measures. We’d check repeat attacks in people with a recent flare-up who have quit smoking and use maintenance inhalers. [How we counted](research/treatment/acetylcysteine/README.md)
+Our earlier list of 25 drugs missed a possible benefit with **revefenacin**. That result weakened after accounting for other tests. For a new lead, we’d check whether **acetylcysteine** prevents repeat flare-ups in former smokers. [Earlier ranking](research/treatment/current_v17/SECOND_GENE.md) · [Repeat flare-ups](research/treatment/acetylcysteine/README.md)
 
 ### No drug passed both lab checks.
 
@@ -52,7 +52,7 @@ Of 241 medicines tested at the same two levels, four changed gene activity enoug
 
 After we fixed training, the model learned how lung cells differed in the first study. The average difference went the other way in a second study, even in the measured cells. [What we fixed in ParticleGAN](research/treatment/current_v17/LABELS.md) · [Repeat the training](research/treatment/current_v17/RELEASE.md#run-the-current-training-comparison)
 
-**The updated ParticleGAN list missed the one possible benefit.** We gave CellGemma the measured tissue pattern instead and it picked up that result.
+**We got three of three on the extra list, and zero of four on the earlier one.** The extra list was easier. Four of six drugs showed a possible benefit and a fifth lacked a usable comparison. Choosing by trial size tied the model. Of two direct comparisons with a clear winner, we picked one. [How we scored them](research/treatment/current_v17/COMPARATORS.md)
 
 **We found no consistent advantage for ParticleGAN.** Its first ten picks had no repeat gene changes. Its second ten had one, crizotinib. Cell growth was also low. Only four of 428 medicines showed a repeat gene change in this test. All four had growth warnings. At two levels within the blood estimates, none of 85 medicines repeated the change at both. We gave 33 methods the same 428 medicines. For each of their ten picks, we compared the first lab plate with the remaining plates together. Crizotinib also missed the check that accounts for smoking history. In a separate check, we compared the same samples with all three patterns. Crizotinib matched another pattern more closely on one reading.
 
@@ -4468,6 +4468,57 @@ Active in both CFTR variant follow-ups. A missing result earns no pass. Retrospe
 | Positive Shuffled | 5 / 20 | 0 |
 | Shuffled | 5 / 20 | 0 |
 | Shuffled change | 4 / 20 | 0 |
+
+### COPD breathing questionnaire · Additional controls · molecule
+
+Nominal superiority on the selected patient outcome. Harms and clinical size assessed separately. Retrospective comparison of interventions with matched placebo or common background. Select the largest trial per drug. [Source](research/treatment/current_v17/COMPARATORS_PLAN.md) · [Registered lists](research/rounds/2026-12-21-comparators-molecule/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Both signs · Compressed | 3 / 3 | 0 |
+| Both signs · ParticleGAN | 3 / 3 | 0 |
+| Even points · Compressed | 3 / 3 | 0 |
+| Even points · ParticleGAN | 3 / 3 | 0 |
+| First gene replay · Compressed | 3 / 3 | 0 |
+| First gene replay · ParticleGAN | 3 / 3 | 0 |
+| Odd points · Compressed | 3 / 3 | 0 |
+| Odd points · ParticleGAN | 3 / 3 | 0 |
+| Positive only · Compressed | 3 / 3 | 0 |
+| Positive only · ParticleGAN | 3 / 3 | 0 |
+| Study size | 3 / 3 | 0 |
+| Subtract reference · Compressed | 3 / 3 | 0 |
+| Subtract reference · Measured | 3 / 3 | 0 |
+| Subtract reference · ParticleGAN | 3 / 3 | 0 |
+| Alphabetical | 2 / 3 | 0 |
+| Both signs · Measured | 2 / 3 | 1 |
+| Compressed target | 2 / 3 | 1 |
+| Even points · Measured | 2 / 3 | 1 |
+| First gene replay · Measured | 2 / 3 | 1 |
+| Measured target | 2 / 3 | 1 |
+| Negative only · Compressed | 2 / 3 | 0 |
+| Negative only · Measured | 2 / 3 | 1 |
+| Negative only · ParticleGAN | 2 / 3 | 0 |
+| Number of drugs | 2 / 3 | 0 |
+| Odd points · Measured | 2 / 3 | 1 |
+| Other indications | 2 / 3 | 0 |
+| ParticleGAN target | 2 / 3 | 1 |
+| Positive only · Measured | 2 / 3 | 1 |
+| Reference target activity | 1 / 3 | 1 |
+
+### COPD breathing questionnaire · Additional controls · target
+
+Nominal superiority on the selected patient outcome. Harms and clinical size assessed separately. Retrospective comparison of interventions with matched placebo or common background. Select the largest trial per drug. [Source](research/treatment/current_v17/COMPARATORS_PLAN.md) · [Registered lists](research/rounds/2026-12-21-comparators-target/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Number of drugs | 3 / 4 | 0 |
+| Other indications | 3 / 4 | 0 |
+| Study size | 3 / 4 | 0 |
+| Alphabetical | 2 / 4 | 1 |
+| Compressed target | 2 / 4 | 2 |
+| Measured target | 2 / 4 | 1 |
+| ParticleGAN target | 2 / 4 | 2 |
+| Reference target activity | 1 / 4 | 2 |
 
 <!-- end follow-ups -->
 
