@@ -12,7 +12,7 @@
 
 ### Could we predict who benefits from budesonide?
 
-**We couldn’t tell.** We compared airway samples from 36 people with COPD. Google’s **CellGemma** with **ParticleGAN** matched budesonide best among nine drugs. Leave out one gene and it fell to eighth. Smoking history didn’t clearly separate the responses. We still need to measure who breathes easier. [See what changed the ranking](research/treatment/current_v17/INHALER.md)
+**We can’t predict who benefits from budesonide.** With ParticleGAN, Google’s CellGemma matched its own earlier answers for seven of seven repeated drugs. It missed the inhaler people took in all four 29-drug comparisons. In airway samples from 36 people with COPD, budesonide ranked 25th. [See the four comparisons](research/treatment/current_v17/INHALER_DECODER.md) [Original nine-drug test](research/treatment/current_v17/INHALER.md)
 
 Our earlier list of 25 drugs missed a possible benefit with **revefenacin**. That result weakened after accounting for other tests. [Earlier ranking](research/treatment/current_v17/SECOND_GENE.md)
 
@@ -79,6 +79,10 @@ Of 241 medicines tested at the same two levels, four changed gene activity enoug
 **We let CellGemma write eight times as much. It still missed the one signal.** Our four COPD picks included three unclear comparisons and one miss. Revefenacin rose from 22nd to 13th of 25. The first prediction alone ranked it second. Running the long version again changed almost every pick. [What changed for each drug?](research/treatment/current_v17/FULL_DECODER.md)
 
 ![None of the four long-answer choices showed a clear daily benefit. Revefenacin ranked 13th.](docs/decoder.svg)
+
+**The most repeatable predictions still missed the drug.** In two batches, all seven repeated drug responses paired up correctly after averaging. In six donors’ airway cells, both budesonide and formoterol looked more like the prediction for formoterol. [Check the airway measurements](research/treatment/current_v17/INHALER_DECODER.md)
+
+![Seven of seven repeat predictions matched with ParticleGAN, three with measured tissue and two with compression. The actual inhaler ranked 25th, 27th, 20th and second among 29 drugs.](docs/inhaler-decoder.svg)
 
 **Our only hit failed when the lab tried a fresh supply.** We can now rank all 691 drugs, up from 438. Matching RNA through a third model moved metolazone from 54th to fourth. All five picks already had measurements. Filling gaps found no new lead. [Which comparisons did we recover?](research/treatment/current_v17/EXPANDED.md)
 

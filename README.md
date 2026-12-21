@@ -8,7 +8,7 @@
 
 ## Could we predict who benefits from budesonide?
 
-**We couldn’t tell.** We compared airway samples from 36 people with COPD. Google’s **CellGemma** with **ParticleGAN** matched budesonide best among nine drugs. Leave out one gene and it fell to eighth. Smoking history didn’t clearly separate the responses. We still need to measure who breathes easier. [See what changed the ranking](research/treatment/current_v17/INHALER.md)
+**We can’t predict who benefits from budesonide.** With ParticleGAN, Google’s CellGemma matched its own earlier answers for seven of seven repeated drugs. It missed the inhaler people took in all four 29-drug comparisons. In airway samples from 36 people with COPD, budesonide ranked 25th. [See the four comparisons](research/treatment/current_v17/INHALER_DECODER.md) [Original nine-drug test](research/treatment/current_v17/INHALER.md)
 
 Our earlier list of 25 drugs missed a possible benefit with **revefenacin**. That result weakened after accounting for other tests. [Earlier ranking](research/treatment/current_v17/SECOND_GENE.md)
 
