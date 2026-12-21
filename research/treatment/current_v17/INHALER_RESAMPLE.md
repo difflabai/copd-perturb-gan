@@ -1,0 +1,7 @@
+# Does the comparison depend on the six culture donors?
+
+21 December 2026 · [Culture comparison](INHALER_CULTURES.md)
+
+The first comparison held laboratory measurements fixed. The two-way comparison in the healthy volunteer study favored budesonide with all four measured profiles. In DISARM it favored formoterol with primary donor measurements and budesonide with the BEAS-2B line. That line’s six-hour added-drug match to budesonide was only +0.004 with a negative match to the other drug. A relative win can hide little resemblance. We know those answers already.
+
+Resample **both** sides of the primary-cell comparisons. Keep the six paired treatment records together within donor, drawing six donors with replacement. Pair them with the original 5,000 participant draws for each study, keeping all calculations on the same gene set as the original comparison. Use seed 20261221 for the donor draws. Repeat for the budesonide match alone as well as its advantage over formoterol. Use the existing log scales, and check leaving each culture donor out. Include the 5,000 participant draws for the BEAS-2B comparisons without inventing donors. Give two-sided percentile ranges. In each study record whether the lower 95% bounds for both the match and advantage are above zero. Keep single and added-drug comparisons distinct, with no optimized blend. These are sensitivity checks for known outcomes and imperfect comparators. A claim about differences between populations would require consistent studies, timing and tissue type.
