@@ -13,7 +13,7 @@ import decision
 import explorer
 import figures
 from treatment.plate_order import rank_figure
-from build import Anchors, clinical_chart, comparators_chart, everyday_chart, second_gene_chart, study
+from build import Anchors, clinical_chart, comparators_chart, everyday_chart, inhaler_chart, second_gene_chart, study
 from charts import bars, read
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -436,6 +436,13 @@ class MedicineTests(unittest.TestCase):
         self.assertEqual((ROOT / "docs/second-gene.svg").read_text(), second_gene_chart.render())
         self.assertIn("current_v17/SECOND_GENE.md", site)
         self.assertIn("current_v17/COMPARATORS.md", site)
+        self.assertIn("current_v17/INHALER.md", site)
+        image = inhaler_chart.render()
+        self.assertEqual((ROOT / "docs/inhaler.svg").read_text(), image)
+        self.assertIn("58%", image)
+        self.assertIn("Leave out VIM", image)
+        self.assertEqual([n for _, n in inhaler_chart.rows()[0]], [1, 8, 9, 9])
+        self.assertEqual(ET.fromstring(image).get("role"), "img")
         self.assertEqual((ROOT / "docs/comparators.svg").read_text(), comparators_chart.render())
         chart = clinical_chart()
         *_, rows = comparators_chart.table()

@@ -8,7 +8,7 @@
 
 ## Could we predict who benefits from budesonide?
 
-Google’s **CellGemma** ranked budesonide fifth with measured lung data and second with lung patterns learned by **ParticleGAN 0.19.0**. Compressing the measurements alone also put it second. To tell who benefits, we’d compare people who still smoke with those who quit, keeping the other two inhaled drugs the same.
+**We couldn’t tell.** We compared airway samples from 36 people with COPD. Google’s **CellGemma** with **ParticleGAN 0.19.0** matched budesonide best among nine drugs. Leave out one gene and it fell to eighth. Smoking history didn’t clearly separate the responses. We still need to measure who breathes easier. [See what changed the ranking](research/treatment/current_v17/INHALER.md)
 
 Our earlier list of 25 drugs missed a possible benefit with **revefenacin**. That result weakened after accounting for other tests. For a new lead, we’d check whether **acetylcysteine** prevents repeat flare-ups in former smokers. [Earlier ranking](research/treatment/current_v17/SECOND_GENE.md) · [Repeat flare-ups](research/treatment/acetylcysteine/README.md)
 
