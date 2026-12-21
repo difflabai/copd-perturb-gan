@@ -1,0 +1,22 @@
+method,id,drug,same_as_primary,outcome,hits,expected_random
+ParticleGAN · Both signs,CHEMBL1370,budesonide,True,pass,1,1
+Measured · Both signs,CHEMBL1473,fluticasone propionate,False,pass,1,1
+Compressed · Both signs,CHEMBL1370,budesonide,True,pass,1,1
+ParticleGAN · Positive only,CHEMBL1370,budesonide,True,pass,1,1
+Measured · Positive only,CHEMBL1473,fluticasone propionate,False,pass,1,1
+Compressed · Positive only,CHEMBL1370,budesonide,True,pass,1,1
+ParticleGAN · Negative only,CHEMBL1676,fluticasone furoate,False,pass,1,1
+Measured · Negative only,CHEMBL1676,fluticasone furoate,False,pass,1,1
+Compressed · Negative only,CHEMBL1370,budesonide,True,pass,1,1
+ParticleGAN · Odd points,CHEMBL1370,budesonide,True,pass,1,1
+Measured · Odd points,CHEMBL1473,fluticasone propionate,False,pass,1,1
+Compressed · Odd points,CHEMBL1370,budesonide,True,pass,1,1
+ParticleGAN · Even points,CHEMBL1370,budesonide,True,pass,1,1
+Measured · Even points,CHEMBL1473,fluticasone propionate,False,pass,1,1
+Compressed · Even points,CHEMBL1370,budesonide,True,pass,1,1
+ParticleGAN · Subtract reference,CHEMBL1370,budesonide,True,pass,1,1
+Measured · Subtract reference,CHEMBL1370,budesonide,True,pass,1,1
+Compressed · Subtract reference,CHEMBL1370,budesonide,True,pass,1,1
+ParticleGAN · First gene replay,CHEMBL1370,budesonide,True,pass,1,1
+Measured · First gene replay,CHEMBL1473,fluticasone propionate,False,pass,1,1
+Compressed · First gene replay,CHEMBL1370,budesonide,True,pass,1,1
