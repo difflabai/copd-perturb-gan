@@ -4,6 +4,8 @@
 
 **None of our picks passed twice.** Only one of 18 drugs with a second trial passed both tests. That result depended on which analysis we used. [Compare the 18 pairs](RECOVERY.md)
 
+**No. Revefenacin fell from second to fifth of 25.** The new list missed the one favorable breathing result. Two other picks lacked a usable statistical comparison. [Compare both directions](SECOND_GENE.md)
+
 ![One possible benefit in four picks with either method. The two lists share revefenacin and the same two missing tests.](../../../docs/everyday.svg)
 
 ### A result that changes when we ask how sure we are
