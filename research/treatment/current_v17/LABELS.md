@@ -79,7 +79,7 @@ We [set the decision rule](https://github.com/difflabai/copd-perturb-gan/blob/35
 
 ## Reproduce the check
 
-Use Python 3.11 and the [pinned environment](../requirements.txt) in this directory. The first two commands need only the published files. For refitting use the [release instructions](RELEASE.md) to set `CACHE` and `PROCESSED` and prepare the same private donor splits. Choose a fresh folder outside the repository for `CONTROL`.
+Use Python 3.11 and the [pinned environment](../requirements-0.19.0.txt) in this directory. The first two commands need only the published files. For refitting use the [release instructions](RELEASE.md) to set `CACHE` and `PROCESSED` and prepare the same private donor splits. Choose a fresh folder outside the repository for `CONTROL`.
 
 ```sh
 python -B label_lock.py --lock --check

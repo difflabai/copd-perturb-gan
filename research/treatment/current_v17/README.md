@@ -4,6 +4,8 @@
 
 **Could we tell who benefits from budesonide?** We found a change in airway samples. One gene took the drug from first to eighth when we left it out. Smoking history did not clearly separate the responses. [See the 36-person check](INHALER.md)
 
+**ParticleGAN 0.19.1 reproduced all 18 current fits.** Measured cells still gave the more accurate prediction for new donors. [See the errors and run the comparison](RELEASE.md)
+
 ## Did real measurements help the model?
 
 **The lab could tell the drugs apart much better than our model.** Repeat airway measurements got 91% of pairs right. With examples from the other series, ParticleGAN, CellGemma and chemistry got 47%. Chemistry alone got 54% and found five RNA signals in ten picks. Our model found four. Belinostat still needs a second level and a test of airway function. [What we learned from the repeats](CALIBRATION.md)
@@ -148,7 +150,7 @@ The three held-out folds reuse 12 people in GSE173896, eight with COPD and four 
 
 ## Replay
 
-Use the [pinned environment](../requirements.txt) with the [project's processed AT2 files](../../../protocols/pilot.md). From this directory, the saved fits suffice to verify every table. The tests observe the label inside the penalty during training, check paired inference and verify donor weighting on unbalanced synthetic data.
+Use the [pinned environment](../requirements-0.19.0.txt) with the [project's processed AT2 files](../../../protocols/pilot.md). From this directory, the saved fits suffice to verify every table. The tests observe the label inside the penalty during training, check paired inference and verify donor weighting on unbalanced synthetic data.
 
 ```sh
 python -B -m unittest test_condition

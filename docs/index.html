@@ -127,7 +127,7 @@
 </section>
 <section id="model-test">
   <h2>Did training with ParticleGAN help?</h2>
-  <p>After we fixed training, the model learned how lung cells differed in the first study. The average difference went the other way in a second study, even in the measured cells. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/LABELS.md">What we fixed in ParticleGAN</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/RELEASE.md#run-the-current-training-comparison">Repeat the training</a></p>
+  <p><strong>ParticleGAN 0.19.1 reproduced all 18 current fits.</strong> For donors left out of training, the default model had 1.9% more error than a simple average when predicting the difference between lung cell groups. Even the measured difference reversed in a second study. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/LABELS.md">What we fixed</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/RELEASE.md#run-the-current-training-comparison">See the errors and repeat the training</a></p>
 
   <div class="question"><p><strong>We got three of three on the extra list, and zero of four on the earlier one.</strong> The extra list was easier. Four of six drugs showed a possible benefit and a fifth lacked a usable comparison. Choosing by trial size tied the model. Of two direct comparisons with a clear winner, we picked one. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/COMPARATORS.md">How we scored them</a></p>
 </div>
