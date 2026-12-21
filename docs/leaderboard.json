@@ -207630,6 +207630,1114 @@
       }
     },
     {
+      "id": "2026-12-21-calibration",
+      "status": "Scored",
+      "design": "Retrospective. Pick five in each of two held-out blocks. Remove related drugs from training.",
+      "endpoint": "A positive direct airway RNA score in both lab measurements.",
+      "source": "research/treatment/current_v17/CALIBRATION_PLAN.md",
+      "title": "COPD · learning airway RNA",
+      "results": [
+        {
+          "method": "Fit Tissue",
+          "hits": 7,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.7,
+            0.7
+          ],
+          "picks": [
+            {
+              "id": "ILD1 geldanamycin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 panobinostat (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 resveratrol (3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 camptothecin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 serdemetan (3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 vx-11e (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 bardoxolone (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 apilimod (1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 pifithrin-mu (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 i-bet151 (1 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Training mean",
+          "hits": 6,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.6,
+            0.6
+          ],
+          "picks": [
+            {
+              "id": "ILD1 apicidin (0.03 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 at9283 (0.03 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 bi 2536 (0.001 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 bisindolylmaleimide ii (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 apilimod (1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 azd-3514 (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 bardoxolone (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 brefeldin a (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 cpi-203 (1 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Amount",
+          "hits": 5,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "ILD1 brefeldin a (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 camptothecin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 cgp-60474 (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 geldanamycin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 bardoxolone (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 vx-11e (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 apilimod (1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 azd-3514 (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 cpi-203 (1 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Chemistry",
+          "hits": 5,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "ILD1 camptothecin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 panobinostat (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 ym-155 (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 cgp-60474 (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 ki-8751 (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 spebrutinib (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 azd-3514 (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 i-bet 762 (1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 rgfp966 (1 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Fit Measured",
+          "hits": 5,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "ILD1 ym-155 (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 panobinostat (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 resveratrol (3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 ex-527 (3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 doxorubicin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 vx-11e (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 unc-0638 (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 ssr 69071 (1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 pifithrin-mu (1 uM)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Fit Vehicle",
+          "hits": 5,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 geldanamycin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 panobinostat (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 ym-155 (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 doxorubicin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 i-bet151 (1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 cpi-203 (1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 pevonedistat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 mk-2461 (1 uM)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Raw Vehicle",
+          "hits": 5,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 chaetocin (0.003 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 bortezomib (0.003 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 doxorubicin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 pomalidomide (3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 doxorubicin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 pf-3758309 (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 vx-11e (0.3 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Three neighbors",
+          "hits": 5,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.5,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "ILD1 calcitriol (10 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 ruxolitinib (10 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 resveratrol (3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 dorsomorphin (1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 sapanisertib (10 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 ki-8751 (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 spebrutinib (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 pifithrin-mu (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 i-bet 762 (1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 bardoxolone (0.3 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Chemistry + Compressed",
+          "hits": 4,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "ILD1 ym-155 (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 panobinostat (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 resveratrol (3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 ex-527 (3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 ki-8751 (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 spebrutinib (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 doxorubicin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 pifithrin-mu (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 cpi-203 (1 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Chemistry + ParticleGAN",
+          "hits": 4,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "ILD1 ym-155 (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 panobinostat (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 resveratrol (3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 camptothecin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 ki-8751 (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 spebrutinib (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 doxorubicin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 pifithrin-mu (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 i-bet 762 (1 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Chemistry + Tissue",
+          "hits": 4,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "ILD1 camptothecin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 panobinostat (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 geldanamycin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 cgp-60474 (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 ym-155 (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 vx-11e (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 spebrutinib (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 ki-8751 (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 bardoxolone (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 pifithrin-mu (1 uM)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Chemistry + Vehicle",
+          "hits": 4,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 geldanamycin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 panobinostat (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 ym-155 (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 doxorubicin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 cpi-203 (1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 ki-8751 (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 spebrutinib (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 i-bet151 (1 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Fit Compressed",
+          "hits": 4,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "ILD1 ym-155 (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 resveratrol (3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 ex-527 (3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 serdemetan (3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 panobinostat (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 doxorubicin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 unc-0638 (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 vx-11e (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 pifithrin-mu (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 mk-2461 (1 uM)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Fit ParticleGAN",
+          "hits": 4,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "ILD1 ym-155 (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 resveratrol (3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 serdemetan (3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 ex-527 (3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 doxorubicin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 mk-2461 (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 unc-0638 (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 pifithrin-mu (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 ssr 69071 (1 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Projection",
+          "hits": 4,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "ILD1 ym-155 (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 panobinostat (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 resveratrol (3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 camptothecin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 ki-8751 (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 spebrutinib (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 pifithrin-mu (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 doxorubicin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 i-bet 762 (1 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Raw ParticleGAN",
+          "hits": 4,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 etomoxir (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 bortezomib (0.003 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 crizotinib (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 doxorubicin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 bardoxolone (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 pf-3758309 (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 rgfp966 (1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 azd-3514 (1 uM)",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Shuffled training",
+          "hits": 4,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.4,
+            0.4
+          ],
+          "picks": [
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 panobinostat (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 ym-155 (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 cgp-60474 (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 geldanamycin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 pifithrin-mu (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 sc26196 (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 apilimod (1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 mk-2461 (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 vx-11e (0.3 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Chemistry + Measured",
+          "hits": 3,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.3,
+            0.3
+          ],
+          "picks": [
+            {
+              "id": "ILD1 ym-155 (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 panobinostat (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 gw-843682x (0.01 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 geldanamycin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 camptothecin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 doxorubicin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 spebrutinib (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 azd-3514 (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 pifithrin-mu (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 i-bet 762 (1 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Raw Compressed",
+          "hits": 3,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.3,
+            0.3
+          ],
+          "picks": [
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 geldanamycin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 etomoxir (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 crizotinib (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 doxorubicin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 bardoxolone (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 pf-3758309 (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 azd-3514 (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 rgfp966 (1 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Raw Measured",
+          "hits": 3,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.3,
+            0.3
+          ],
+          "picks": [
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 crizotinib (0.3 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 geldanamycin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 etomoxir (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 doxorubicin (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 bardoxolone (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 pf-3758309 (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 doxorubicin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 pomalidomide (3 uM)",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Raw Tissue",
+          "hits": 3,
+          "budget": 10,
+          "unresolved": 0,
+          "yield_bounds": [
+            0.3,
+            0.3
+          ],
+          "picks": [
+            {
+              "id": "ILD1 ym-155 (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 chaetocin (0.003 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 neratinib (0.1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD1 belinostat (0.1 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD1 digoxin (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 vx-11e (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 bardoxolone (0.3 uM)",
+              "hit": true
+            },
+            {
+              "id": "ILD2 brefeldin a (0.01 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 ki-8751 (1 uM)",
+              "hit": false
+            },
+            {
+              "id": "ILD2 azd-3514 (1 uM)",
+              "hit": false
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-21-calibration/round.json": "e0455c5462bbd4752634ec90edac9f6fde05954be7f71b1a40400380b776b139",
+        "research/rounds/2026-12-21-calibration/picks.json": "ada659abd2afb964deb8233b5e1c3fa0e6ef2d6a761b371f226d8b70c23c2e6c",
+        "research/treatment/current_v17/CALIBRATION_PLAN.md": "806d7da52e992b49001432c5d178d6cfba2fb0e7bf78f3606cfdf5468706e7fe",
+        "research/rounds/2026-12-21-calibration/outcomes.csv": "0f8a31fa4ee820da22c194a5ed29c0251c343b058fefdc5e3e0e851d94a0781b"
+      }
+    },
+    {
       "id": "2026-12-21-comparators-molecule",
       "status": "Scored",
       "design": "Retrospective comparison of interventions with matched placebo or common background. Select the largest trial per drug.",
