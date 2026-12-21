@@ -51,6 +51,7 @@ from treatment.wider_tests import display as wider_tests
 from treatment.second_donor import display as second_donor
 from treatment.shared_placebo import display as shared_placebo
 from treatment.trial_events import display as trial_events
+from treatment.acetylcysteine import timing_display
 from treatment.split_studies import display as split_studies
 from treatment.new_screens import display as new_screens
 from treatment.solvent_repeats import display as solvent_repeats
@@ -259,6 +260,7 @@ def feature(name, body, path, chart, title, models):
     {render(limits)}
   </div>
 </section>
+{timing_display.section(URL)}
 <section class="wrap comparison lab" id="lab-result">
   <div class="finding">
     <p class="eyebrow">Separate lab screen</p>
@@ -414,6 +416,8 @@ def build():
     html = report(md, charts, medicines)
     return {
         **{ROOT / "docs" / path: chart.svg() for path, chart in charts.values()},
+        ROOT / "docs/episode-ranges.svg": timing_display.svg(),
+        ROOT / "docs/episode-ranges.csv": (HERE / "treatment/acetylcysteine/episode_ranges.csv").read_text(),
         ROOT / "docs/people.svg": previous_figures.people().svg(),
         ROOT / "docs/candidates.svg": previous_figures.candidates().svg(),
         ROOT / "docs/everyday.svg": everyday_chart.render(),
