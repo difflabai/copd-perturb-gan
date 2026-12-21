@@ -92,6 +92,10 @@ Of 241 medicines tested at the same two levels, four changed gene activity enoug
 
 ![The earlier rule, the wider search and a vote all found 13 airway passes in 20. The random forest got 16.](docs/signed.svg)
 
+**Only one of three familiar hits could reach our top five.** We missed vorinostat even though it could reach fourth. No mix of the 16 scores could get quinestrol or semaxanib in. These tests don’t establish a benefit for breathing. [What our search could reach](research/treatment/current_v17/ATTAINABLE.md)
+
+![Of 96 lab passes, 40 could reach the top five in their group. The starting rules reached 31. The extra ParticleGAN proposals added none.](docs/attainable.svg)
+
 **We recovered 37 more drug comparisons. None passed both checks.** Across 161 drugs, only gemcitabine repeated the gene change at two levels. Other tests showed much less cell growth. [See which drugs came close](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md)
 
 **Losartan is worth studying for serious flare-ups.** Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. [Compare the two trials](#trial-events)
@@ -4749,6 +4753,36 @@ Favorable estimate on one specified primary measure with a two-sided P below 0.0
 | Compressed change | 1 / 4 | 2 |
 | Enrollment | 1 / 4 | 0 |
 | ParticleGAN v21 | 1 / 4 | 2 |
+
+### Can four inputs help ParticleGAN choose what to measure?
+
+Active in both CFTR variant follow-ups. We proposed combinations in four directions learned inside the training set. Each control had the same budget. Each method chose five compounds in each group of held-out families. [Source](research/treatment/current_v17/DIRECTIONS_PLAN.md) · [Registered lists](research/rounds/2026-12-21-directions/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Forest | 16 / 20 | 0 |
+| Joint Full forest | 16 / 20 | 0 |
+| Minimum Full forest | 15 / 20 | 0 |
+| Product Full forest | 15 / 20 | 0 |
+| Earlier ParticleGAN | 14 / 20 | 0 |
+| Fixed examples | 14 / 20 | 0 |
+| Gaussian directions | 14 / 20 | 0 |
+| Covariance | 13 / 20 | 0 |
+| First logistic | 13 / 20 | 0 |
+| Fresh | 13 / 20 | 0 |
+| Local | 13 / 20 | 0 |
+| Local directions | 13 / 20 | 0 |
+| ParticleGAN | 13 / 20 | 0 |
+| ParticleGAN 0.19.1 | 13 / 20 | 0 |
+| Round 1 | 13 / 20 | 0 |
+| Starting winner | 13 / 20 | 0 |
+| Untrained directions | 13 / 20 | 0 |
+| First four-direction round | 12 / 20 | 0 |
+| Four directions | 12 / 20 | 0 |
+| Previous component search | 12 / 20 | 0 |
+| Stack logistic | 12 / 20 | 0 |
+| Shuffled | 5 / 20 | 0 |
+| Shuffled directions | 5 / 20 | 0 |
 
 ### COPD · extending the search · all compounds
 
