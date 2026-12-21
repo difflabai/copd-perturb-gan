@@ -61,6 +61,8 @@ We checked medicines listed in the US or Canada. We needed two reliable lab read
 
 **Only one of three familiar hits could reach our top five.** We missed vorinostat even though it could reach fourth. No mix of the 16 scores could get quinestrol or semaxanib in. These tests don’t establish a benefit for breathing. [What our search could reach](research/treatment/current_v17/ATTAINABLE.md)
 
+**Giving these compounds their own five places changed the pick.** ParticleGAN found semaxanib and dropped vorinostat. Both passed two cell tests. The original lab score found one pass too. Semaxanib caused lung damage in rats, so we set it aside. [See the five choices](research/treatment/current_v17/PRIOR_USE.md)
+
 [Did feedback help?](research/treatment/current_v17/ITERATION.md) · [What happened in a second lab?](research/treatment/current_v17/SPIN.md) · [More model tests](research/treatment/current_v17/README.md) · [Earlier results](HISTORY.md)
 
 <details>

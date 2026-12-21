@@ -96,6 +96,10 @@ Of 241 medicines tested at the same two levels, four changed gene activity enoug
 
 ![Of 96 lab passes, 40 could reach the top five in their group. The starting rules reached 31. The extra ParticleGAN proposals added none.](docs/attainable.svg)
 
+**Giving these compounds their own five places changed the pick.** ParticleGAN found semaxanib and dropped vorinostat. Both passed two cell tests. The original lab score found one pass too. Semaxanib caused lung damage in rats, so we set it aside. [See the five choices](research/treatment/current_v17/PRIOR_USE.md)
+
+![Semaxanib ranked fourth and passed both checks. The other four choices fell short. Simple regression picked two passes.](docs/prior-use.svg)
+
 **We recovered 37 more drug comparisons. None passed both checks.** Across 161 drugs, only gemcitabine repeated the gene change at two levels. Other tests showed much less cell growth. [See which drugs came close](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md)
 
 **Losartan is worth studying for serious flare-ups.** Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. [Compare the two trials](#trial-events)
@@ -4900,6 +4904,61 @@ A positive direct airway RNA score in both lab measurements. Retrospective. Same
 | Combined · measured | 2 / 10 | 0 |
 | Reverse · measured | 2 / 10 | 0 |
 | Opposite | 1 / 10 | 0 |
+
+### Which five compounds would we pick if medicines had their own slots?
+
+Active in both CFTR variant follow-ups. Retrospective. We reserved every candidate family across all groups and compared five choices per rule. Clinical and historical database matches can include experimental or withdrawn compounds. The smaller product subset and earlier search are reported separately. [Source](research/treatment/current_v17/PRIOR_USE_PLAN.md) · [Registered lists](research/rounds/2026-12-21-prior-use/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Joint First logistic | 2 / 5 | 0 |
+| Raw Joint First logistic | 2 / 5 | 0 |
+| Covariance | 1 / 5 | 0 |
+| Deposited score | 1 / 5 | 0 |
+| Equal vote | 1 / 5 | 0 |
+| Example mean | 1 / 5 | 0 |
+| Fixed examples | 1 / 5 | 0 |
+| Fresh | 1 / 5 | 0 |
+| Joint First boosting | 1 / 5 | 0 |
+| Joint First forest | 1 / 5 | 0 |
+| Joint Full forest | 1 / 5 | 0 |
+| Joint Full logistic | 1 / 5 | 0 |
+| Local | 1 / 5 | 0 |
+| Minimum First boosting | 1 / 5 | 0 |
+| Minimum First forest | 1 / 5 | 0 |
+| Minimum First logistic | 1 / 5 | 0 |
+| Minimum Full forest | 1 / 5 | 0 |
+| ParticleGAN | 1 / 5 | 0 |
+| Product First boosting | 1 / 5 | 0 |
+| Product First forest | 1 / 5 | 0 |
+| Product First logistic | 1 / 5 | 0 |
+| Product Full forest | 1 / 5 | 0 |
+| Product consensus | 1 / 5 | 0 |
+| Raw Average First boosting | 1 / 5 | 0 |
+| Raw Average First forest | 1 / 5 | 0 |
+| Raw Average Full forest | 1 / 5 | 0 |
+| Raw Joint First boosting | 1 / 5 | 0 |
+| Raw Joint First forest | 1 / 5 | 0 |
+| Raw Joint Full forest | 1 / 5 | 0 |
+| Raw Joint Full logistic | 1 / 5 | 0 |
+| Raw Minimum First boosting | 1 / 5 | 0 |
+| Raw Minimum First forest | 1 / 5 | 0 |
+| Raw Minimum First logistic | 1 / 5 | 0 |
+| Raw Minimum Full forest | 1 / 5 | 0 |
+| Raw Product First boosting | 1 / 5 | 0 |
+| Raw Product First forest | 1 / 5 | 0 |
+| Raw Product First logistic | 1 / 5 | 0 |
+| Raw Product Full forest | 1 / 5 | 0 |
+| Raw Product consensus | 1 / 5 | 0 |
+| Round 1 | 1 / 5 | 0 |
+| Starting winner | 1 / 5 | 0 |
+| Minimum Full logistic | 0 / 5 | 0 |
+| Product Full logistic | 0 / 5 | 0 |
+| Raw Average First logistic | 0 / 5 | 0 |
+| Raw Average Full logistic | 0 / 5 | 0 |
+| Raw Minimum Full logistic | 0 / 5 | 0 |
+| Raw Product Full logistic | 0 / 5 | 0 |
+| Shuffled | 0 / 5 | 0 |
 
 ### Does ParticleGAN 0.19.1 change which compounds we would test?
 
