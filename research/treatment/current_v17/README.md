@@ -2,7 +2,7 @@
 
 **All three picks had a signal.** Among six drugs, ParticleGAN and a simple ranking by trial size both found umeclidinium, budesonide and indacaterol. Only budesonide met our larger benefit threshold. Pneumonia was more frequent. These are established treatments. [Compare the trials and harms](COMPARATORS.md)
 
-**Could we tell who benefits from budesonide?** We found a change in airway samples. One gene took the drug from first to eighth when we left it out. Smoking history did not clearly separate the responses. [See the 36-person check](INHALER.md)
+**We can’t predict who benefits from budesonide.** With ParticleGAN, Google’s CellGemma matched its own earlier answers for seven of seven repeated drugs. It missed the inhaler people took in all four 29-drug comparisons. In airway samples from 36 people with COPD, budesonide ranked 25th. [See the four comparisons](INHALER_DECODER.md) [Original nine-drug test](INHALER.md)
 
 **ParticleGAN 0.19.1 reproduced all 18 current fits.** Measured cells still gave the more accurate prediction for new donors. [See the errors and run the comparison](RELEASE.md) The tissue profiles from ParticleGAN 0.19.0 matched exactly.
 
