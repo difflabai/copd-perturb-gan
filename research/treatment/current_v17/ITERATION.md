@@ -1,5 +1,7 @@
 # Did ParticleGAN learn to make better picks from its own results?
 
+[What happened when we allowed negative weights?](SIGNED.md)
+
 **Extra training rounds added no airway passes.** ParticleGAN kept 18 of its first 20 choices. Thirteen passed both tests each time. A random forest got 16. No medicine on our lists made the final 20.
 
 ![Both airway tests passed for 13 of 20 after one or four rounds. Reusing the original examples gave 14, a random forest 16.](../../../docs/iteration.svg)
