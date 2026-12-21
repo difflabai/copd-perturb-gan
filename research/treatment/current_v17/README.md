@@ -8,6 +8,8 @@
 
 **The lab could tell the drugs apart much better than our model.** Repeat airway measurements got 91% of pairs right. With examples from the other series, ParticleGAN, CellGemma and chemistry got 47%. Chemistry alone got 54% and found five RNA signals in ten picks. Our model found four. Belinostat still needs a second level and a test of airway function. [What we learned from the repeats](CALIBRATION.md)
 
+**We moved a growth signal from 41st to 10th, but it failed a repeat.** We added a network that starts with the RNA change we want and looks for drugs that might produce it. None of our first five choices increased growth in both donors. Metolazone was the first to pass, then missed with fresh material. [Which drugs dropped out?](INVERSE.md)
+
 ## Did more measurements give us a COPD lead?
 
 **No. We found enough repeat measurements for 161 drugs, up from 124.** Only gemcitabine showed the gene change on every plate at two plausible concentrations. Growth fell sharply in other tests at nearby levels. We’d set it aside. [See every comparison](PLATES.md)

@@ -158,6 +158,8 @@
       </figcaption>
     </figure><p><strong>The lab could tell the drugs apart much better than our model.</strong> Repeat airway measurements got 91% of pairs right. With examples from the other series, ParticleGAN, CellGemma and chemistry got 47%. Chemistry alone got 54% and found five RNA signals in ten picks. Our model found four. Belinostat still needs a second level and a test of airway function. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/CALIBRATION.md">What we learned from the repeats</a></p>
 <p><img src="calibration.svg" alt="The combined model picked four passes in ten, chemistry five. A repeat could match 91% of drug pairs to RNA readings. The combined model matched 47%." /></p>
+<p><strong>We moved a growth signal from 41st to 10th, but it failed a repeat.</strong> We added a network that starts with the RNA change we want and looks for drugs that might produce it. None of our first five choices increased growth in both donors. Metolazone was the first to pass, then missed with fresh material. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/INVERSE.md">Which drugs dropped out?</a></p>
+<p><img src="inverse.svg" alt="We could rank four of eight signals. The first came tenth using all three networks, 41st using the forward model and 50th using the reverse model." /></p>
 <p><strong>Thirteen of 20 still passed both airway tests.</strong> ParticleGAN proposed 17 extra compounds. Five passed. None survived selection. Letting the proposals vote on one pick per group kept one of those five and cost another pass. A random forest found 16. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/SIGNED.md">See the new choices</a></p>
 <p><img src="signed.svg" alt="The earlier rule, the wider search and a vote all found 13 airway passes in 20. The random forest got 16." /></p>
 <p><strong>We recovered 37 more drug comparisons. None passed both checks.</strong> Across 161 drugs, only gemcitabine repeated the gene change at two levels. Other tests showed much less cell growth. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md">See which drugs came close</a></p>
@@ -20269,6 +20271,276 @@
 <td>Reference target activity</td>
 <td style="text-align: right;">1 / 4</td>
 <td style="text-align: right;">2</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="copd--reverse-drug-search--daily" class="level3">
+<h3>COPD · reverse drug search · daily</h3>
+<p>Nominal superiority in copd breathing questionnaire. A test of ranking only. Larger effects, harms and replication are separate. Retrospective. Same compounds and slots for each ranking, frozen before grading. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/INVERSE_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-21-inverse-daily/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Blank</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Combined</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Combined unscaled</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Combined · measured</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Combined · projected average</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Difference</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Enrollment</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Forward</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Forward · measured</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Forward · projected average</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Opposite</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Reverse</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>Reverse · measured</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>Reverse · projected average</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>Unscaled</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">4</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="copd--reverse-drug-search--lab" class="level3">
+<h3>COPD · reverse drug search · lab</h3>
+<p>Both airway growth Z scores above 1.96 at 5 µM Retrospective. Same compounds and slots for each ranking, frozen before grading. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/INVERSE_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-21-inverse-lab/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Blank</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemistry</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Combined</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Combined unscaled</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Combined · measured</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Combined · projected average</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Difference</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward · measured</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward · projected average</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Opposite</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reverse</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reverse · measured</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reverse · projected average</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Three neighbors</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Unscaled</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="copd--reverse-drug-search--rna" class="level3">
+<h3>COPD · reverse drug search · rna</h3>
+<p>A positive direct airway RNA score in both lab measurements. Retrospective. Same compounds and slots for each ranking, frozen before grading. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/INVERSE_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-21-inverse-rna/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Chemistry</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Difference</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward · measured</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward · projected average</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Three neighbors</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Blank</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Combined · projected average</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reverse</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reverse · projected average</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Combined</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Combined · measured</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reverse · measured</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Opposite</td>
+<td style="text-align: right;">1 / 10</td>
+<td style="text-align: right;">0</td>
 </tr>
 </tbody>
 </table>

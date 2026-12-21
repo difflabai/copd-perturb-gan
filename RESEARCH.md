@@ -72,6 +72,10 @@ After we fixed training, the model learned how lung cells differed in the first 
 
 ![The combined model picked four passes in ten, chemistry five. A repeat could match 91% of drug pairs to RNA readings. The combined model matched 47%.](docs/calibration.svg)
 
+**We moved a growth signal from 41st to 10th, but it failed a repeat.** We added a network that starts with the RNA change we want and looks for drugs that might produce it. None of our first five choices increased growth in both donors. Metolazone was the first to pass, then missed with fresh material. [Which drugs dropped out?](research/treatment/current_v17/INVERSE.md)
+
+![We could rank four of eight signals. The first came tenth using all three networks, 41st using the forward model and 50th using the reverse model.](docs/inverse.svg)
+
 **Thirteen of 20 still passed both airway tests.** ParticleGAN proposed 17 extra compounds. Five passed. None survived selection. Letting the proposals vote on one pick per group kept one of those five and cost another pass. A random forest found 16. [See the new choices](research/treatment/current_v17/SIGNED.md)
 
 ![The earlier rule, the wider search and a vote all found 13 airway passes in 20. The random forest got 16.](docs/signed.svg)
@@ -4551,6 +4555,72 @@ Nominal superiority on the selected patient outcome. Harms and clinical size ass
 | Measured target | 2 / 4 | 1 |
 | ParticleGAN target | 2 / 4 | 2 |
 | Reference target activity | 1 / 4 | 2 |
+
+### COPD · reverse drug search · daily
+
+Nominal superiority in copd breathing questionnaire. A test of ranking only. Larger effects, harms and replication are separate. Retrospective. Same compounds and slots for each ranking, frozen before grading. [Source](research/treatment/current_v17/INVERSE_PLAN.md) · [Registered lists](research/rounds/2026-12-21-inverse-daily/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Blank | 0 / 4 | 3 |
+| Combined | 0 / 4 | 2 |
+| Combined unscaled | 0 / 4 | 3 |
+| Combined · measured | 0 / 4 | 3 |
+| Combined · projected average | 0 / 4 | 2 |
+| Difference | 0 / 4 | 3 |
+| Enrollment | 0 / 4 | 3 |
+| Forward | 0 / 4 | 2 |
+| Forward · measured | 0 / 4 | 2 |
+| Forward · projected average | 0 / 4 | 2 |
+| Opposite | 0 / 4 | 3 |
+| Reverse | 0 / 4 | 4 |
+| Reverse · measured | 0 / 4 | 4 |
+| Reverse · projected average | 0 / 4 | 4 |
+| Unscaled | 0 / 4 | 4 |
+
+### COPD · reverse drug search · lab
+
+Both airway growth Z scores above 1.96 at 5 µM Retrospective. Same compounds and slots for each ranking, frozen before grading. [Source](research/treatment/current_v17/INVERSE_PLAN.md) · [Registered lists](research/rounds/2026-12-21-inverse-lab/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Blank | 1 / 5 | 0 |
+| Chemistry | 0 / 5 | 0 |
+| Combined | 0 / 5 | 0 |
+| Combined unscaled | 0 / 5 | 0 |
+| Combined · measured | 0 / 5 | 0 |
+| Combined · projected average | 0 / 5 | 0 |
+| Difference | 0 / 5 | 0 |
+| Forward | 0 / 5 | 0 |
+| Forward · measured | 0 / 5 | 0 |
+| Forward · projected average | 0 / 5 | 0 |
+| Opposite | 0 / 5 | 0 |
+| Reverse | 0 / 5 | 0 |
+| Reverse · measured | 0 / 5 | 0 |
+| Reverse · projected average | 0 / 5 | 0 |
+| Three neighbors | 0 / 5 | 0 |
+| Unscaled | 0 / 5 | 0 |
+
+### COPD · reverse drug search · rna
+
+A positive direct airway RNA score in both lab measurements. Retrospective. Same compounds and slots for each ranking, frozen before grading. [Source](research/treatment/current_v17/INVERSE_PLAN.md) · [Registered lists](research/rounds/2026-12-21-inverse-rna/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Chemistry | 5 / 10 | 0 |
+| Difference | 4 / 10 | 0 |
+| Forward | 4 / 10 | 0 |
+| Forward · measured | 4 / 10 | 0 |
+| Forward · projected average | 4 / 10 | 0 |
+| Three neighbors | 4 / 10 | 0 |
+| Blank | 3 / 10 | 0 |
+| Combined · projected average | 3 / 10 | 0 |
+| Reverse | 3 / 10 | 0 |
+| Reverse · projected average | 3 / 10 | 0 |
+| Combined | 2 / 10 | 0 |
+| Combined · measured | 2 / 10 | 0 |
+| Reverse · measured | 2 / 10 | 0 |
+| Opposite | 1 / 10 | 0 |
 
 <!-- end follow-ups -->
 
