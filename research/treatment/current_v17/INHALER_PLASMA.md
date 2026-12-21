@@ -11,6 +11,8 @@ We kept the three medicines, their chemical structures, the tissue, the units an
 
 The [scores](inhaler_plasma/fixed.csv) for all three drugs changed sign. We ranked the strongest predicted reversal of the COPD tissue pattern first. Every prediction repeated exactly. We can reproduce the error. The same test has to work across equivalent inputs before we use it to choose a drug.
 
+Using more precise arithmetic [didn’t fix the dose comparison](PRECISION.md). The same drug still changed rank.
+
 ## Would using measured blood levels help?
 
 **No.** We used [reported total blood peaks](inhaler_bone/exposure.csv), rounded to three significant digits. They came from different studies. They give us a realistic range of numbers to test. They cannot tell us the active concentration inside lung tissue. We kept each blood value fixed while changing its notation.

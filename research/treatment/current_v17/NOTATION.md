@@ -4,6 +4,8 @@
 
 ![Among 25 drugs, tiotropium ranked first, second and last under three equivalent spellings. Only umeclidinium stayed in the top four. Revefenacin ranked fifth, 16th and 14th.](../../../docs/notation.svg)
 
+Using more precise arithmetic [didn’t fix the dose comparison](PRECISION.md). The same drug still changed rank.
+
 ## What went wrong?
 
 A molecule can be written as text in more than one way. We checked the atoms, connections, charges and stereochemistry. We kept names, concentration, tissue and even the length in model tokens fixed. We gave the standard text and two rewrites to Google’s CellGemma with the same [ParticleGAN tissue profiles](RELEASE.md). Every repeat of the same prompt matched exactly. Changing the text changed the ranking of **all 25 drugs**.
