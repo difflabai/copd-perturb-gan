@@ -50,7 +50,7 @@ Of 241 medicines tested at the same two levels, four changed gene activity enoug
 
 ### Did training with ParticleGAN help?
 
-After we fixed training, the model learned how lung cells differed in the first study. The average difference went the other way in a second study, even in the measured cells. [What we fixed in ParticleGAN](research/treatment/current_v17/LABELS.md) · [Repeat the training](research/treatment/current_v17/RELEASE.md#run-the-current-training-comparison)
+**ParticleGAN 0.19.1 reproduced all 18 current fits.** For donors left out of training, the default model had 1.9% more error than a simple average when predicting the difference between lung cell groups. Even the measured difference reversed in a second study. [What we fixed](research/treatment/current_v17/LABELS.md) · [See the errors and repeat the training](research/treatment/current_v17/RELEASE.md#run-the-current-training-comparison)
 
 **We got three of three on the extra list, and zero of four on the earlier one.** The extra list was easier. Four of six drugs showed a possible benefit and a fifth lacked a usable comparison. Choosing by trial size tied the model. Of two direct comparisons with a clear winner, we picked one. [How we scored them](research/treatment/current_v17/COMPARATORS.md)
 
