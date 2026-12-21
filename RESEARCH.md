@@ -126,6 +126,10 @@ Of 241 medicines tested at the same two levels, four changed gene activity enoug
 
 ![At 24 weeks aclidinium improved airflow in all three studies. The model predicted about two points of relief each time. The measured differences ranged from 0.71 points worse to 4.22 points better.](docs/linked.svg)
 
+**In ten more trials, we underestimated the relief from umeclidinium.** When it was added to two inhaled medicines, we predicted a 0.71-point gain in breathing-related health. People reported a 1.80-point gain on average. Removing one unreliable study from training made more difference than switching models. [See how we checked](research/treatment/current_v17/OTHER_TRIALS.md)
+
+![We predicted smaller gains than the trials reported in two comparisons involving umeclidinium. We missed the direction of the difference between formoterol and arformoterol.](docs/other-trials.svg)
+
 **We recovered 37 more drug comparisons. None passed both checks.** Across 161 drugs, only gemcitabine repeated the gene change at two levels. Other tests showed much less cell growth. [See which drugs came close](https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md)
 
 **Losartan is worth studying for serious flare-ups.** Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. [Compare the two trials](#trial-events)
