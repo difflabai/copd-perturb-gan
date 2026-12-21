@@ -8,7 +8,7 @@
 
 ## Could we predict who benefits from budesonide?
 
-**We couldn’t tell.** We compared airway samples from 36 people with COPD. Google’s **CellGemma** with **ParticleGAN 0.19.0** matched budesonide best among nine drugs. Leave out one gene and it fell to eighth. Smoking history didn’t clearly separate the responses. We still need to measure who breathes easier. [See what changed the ranking](current_v17/INHALER.md)
+**We couldn’t tell.** We compared airway samples from 36 people with COPD. Google’s **CellGemma** with **ParticleGAN** matched budesonide best among nine drugs. Leave out one gene and it fell to eighth. Smoking history didn’t clearly separate the responses. We still need to measure who breathes easier. [See what changed the ranking](current_v17/INHALER.md)
 
 Our earlier list of 25 drugs missed a possible benefit with **revefenacin**. That result weakened after accounting for other tests. [Earlier ranking](current_v17/SECOND_GENE.md)
 
@@ -41,7 +41,9 @@ We checked medicines listed in the US or Canada. We needed two reliable lab read
 
 ## What did ParticleGAN add?
 
-**ParticleGAN 0.19.1 reproduced all 18 current fits.** For donors left out of training, the default model had 1.9% more error than a simple average when predicting the difference between lung cell groups. Even the measured difference reversed in a second study. [What we fixed](current_v17/LABELS.md) · [See the errors and repeat the training](current_v17/RELEASE.md#run-the-current-training-comparison)
+**ParticleGAN 0.19.1 reproduced all 18 current fits.** For donors left out of training, the default model had 1.9% more error than a simple average when predicting the difference between lung cell groups. Even the measured difference reversed in a second study. [What we fixed](current_v17/LABELS.md) · [See the errors and repeat the training](current_v17/RELEASE.md#run-the-current-training-comparison) The tissue profiles from ParticleGAN 0.19.0 matched exactly.
+
+**The latest release fixed the crash and kept all 20 picks.** With every training family available, 13 passed the two airway lab tests. A simpler rule found 16. [Check the ParticleGAN 0.19.1 replay](current_v17/RIDGE.md)
 
 **We got three of three on the extra list, and zero of four on the earlier one.** The extra list was easier. Four of six drugs showed a possible benefit and a fifth lacked a usable comparison. Choosing by trial size tied the model. Of two direct comparisons with a clear winner, we picked one. [How we scored them](current_v17/COMPARATORS.md)
 

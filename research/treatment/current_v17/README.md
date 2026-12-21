@@ -4,7 +4,9 @@
 
 **Could we tell who benefits from budesonide?** We found a change in airway samples. One gene took the drug from first to eighth when we left it out. Smoking history did not clearly separate the responses. [See the 36-person check](INHALER.md)
 
-**ParticleGAN 0.19.1 reproduced all 18 current fits.** Measured cells still gave the more accurate prediction for new donors. [See the errors and run the comparison](RELEASE.md)
+**ParticleGAN 0.19.1 reproduced all 18 current fits.** Measured cells still gave the more accurate prediction for new donors. [See the errors and run the comparison](RELEASE.md) The tissue profiles from ParticleGAN 0.19.0 matched exactly.
+
+**The latest release fixed the crash and kept all 20 picks.** With every training family available, 13 passed the two airway lab tests. A simpler rule found 16. [Check the ParticleGAN 0.19.1 replay](RIDGE.md)
 
 ## Did real measurements help the model?
 
