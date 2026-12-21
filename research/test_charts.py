@@ -12,14 +12,46 @@ from xml.etree import ElementTree as ET
 import decision
 import explorer
 import figures
+from treatment.current_v17 import calibration_chart, inverse_chart
 from treatment.plate_order import rank_figure
-from build import Anchors, clinical_chart, comparators_chart, everyday_chart, inhaler_chart, second_gene_chart, study
+from build import Anchors, clinical_chart, comparators_chart, everyday_chart, full_chart, inhaler_chart, second_gene_chart, study
 from charts import bars, read
 
 ROOT = Path(__file__).resolve().parents[1]
 
 
 class ReportTests(unittest.TestCase):
+    def test_long_decoder(self):
+        self.assertIn("current_v17/FULL_DECODER.md", (ROOT / "docs/index.html").read_text())
+        image = full_chart.render()
+        self.assertEqual((ROOT / "docs/decoder.svg").read_text(), image)
+        self.assertEqual(ET.fromstring(image).get("role"), "img")
+        n, k, rows = full_chart.rows()
+        self.assertEqual((n, k), (25, 4))
+        for col in range(5):
+            self.assertEqual(sorted(r[col] for _, r, _ in rows if r[col] <= k), list(range(1, k + 1)))
+        self.assertIn("8,192", image)
+
+    def test_inverse_search(self):
+        self.assertIn("current_v17/INVERSE.md", (ROOT / "docs/index.html").read_text())
+        image = inverse_chart.render()
+        self.assertEqual((ROOT / "docs/inverse.svg").read_text(), image)
+        self.assertEqual(ET.fromstring(image).get("role"), "img")
+        n, found, lost, tests = inverse_chart.rows()
+        self.assertEqual((n, found, lost), (438, 4, 4))
+        self.assertEqual(tests["Combined"]["hits"], "0")
+        self.assertEqual({r["slots"] for r in tests.values()}, {"5"})
+
+    def test_assay_calibration(self):
+        self.assertIn("current_v17/CALIBRATION.md", (ROOT / "docs/index.html").read_text())
+        image = calibration_chart.render()
+        self.assertEqual((ROOT / "docs/calibration.svg").read_text(), image)
+        self.assertEqual(ET.fromstring(image).get("role"), "img")
+        n, hits, selected, profiles = calibration_chart.rows()
+        self.assertEqual((n, hits, selected), (72, 29, [4, 5]))
+        self.assertTrue(all(x < profiles[-1] for x in profiles[:-1]))
+        self.assertIn("50%", image)
+
     def test_paired_model_records_are_available(self):
         # Check on a fresh checkout too. A global runs/ ignore used to omit the fits.
         base = ROOT / "research"

@@ -1,0 +1,76 @@
+{
+  "files": {
+    "direct-127-00.npz": "e477122cc4fe059bde7be4b3c53fa4607438dcbf7f61ea1a8bc44073b7347414",
+    "direct-127-01.npz": "331dfd6c6cadf4a24ab6447b79c8cae64f78e251b1504702d8798325b262942d",
+    "direct-127-02.npz": "12ed43cd80901c05887cadc6f67162e4d2726e2bcf182f19f1cce2ce52084e33",
+    "direct-293-00.npz": "b5dc02494b9338a07d21c1f935ebb95c3554d65726dc2c3223ba60e47ae1e8e4",
+    "direct-293-01.npz": "10be26fbd065d6200da76060b70d4090d0b347fe89c9808fc3a474216f003e5e",
+    "direct-293-02.npz": "4e72a369f7c613491cf40012ac4792e2551dd6e7cee34d9492b9d77027668af3",
+    "direct-61-00.npz": "8b0ad6b36284b02d3dcf6322aeeeae6bd48eb6789345fd898916fceb5ac8f74d",
+    "direct-61-01.npz": "45a7445fd32f576402e7e005dbe5bb9e2a47fef2a12789b66e6127a9974e1bb2",
+    "direct-61-02.npz": "9c7ce91026ada5205db0017912c0136095ab8b676025a3a799616a820f094f32",
+    "generated-127-00.npz": "bd9a879483ee56986bacee6f9f23bd79bfe089b442924e644050f8cb67b73eca",
+    "generated-127-01.npz": "067bc496338a2a0c6fdb2d439c1f00213100f4730e682a9c53f225ac9e7e0f61",
+    "generated-127-02.npz": "adadd72f08a1e0800a2066bf5433411540f426535d6230345f8233a139f64eff",
+    "generated-293-00.npz": "f841bd7d3897887702873b9067e346f9af96cc71f41f2c8e92c3ac12c0a8b9dd",
+    "generated-293-01.npz": "6467605a89fbed0c6923d0d645187158ecd7b8264ca72c51a21c8066343706eb",
+    "generated-293-02.npz": "552b0d7084010b366d2c13f26bce06af44bf476fee50f01747c28d92673530b5",
+    "generated-61-00.npz": "83117ec8cd98989a74f5074d256feeee56f8f8019f4b50826be1bb2b4bb7034b",
+    "generated-61-01.npz": "8baacf412857da27e0817a52a469c0613eb89a52d2d896f365818c8263ce9103",
+    "generated-61-02.npz": "7627772bdf95b4291e16b3503d4b81118d8932850c44aaf3dc8885dabd46b5e5",
+    "projected-127-00.npz": "dc0c0f686aa48a7ef0f6eff881b8202fc385d7ca46bebb4f88bbac32249eba84",
+    "projected-127-01.npz": "b5ab51f62c88d4d43d34c3466827d27a1f4ab8912caf2f6fe45efb8bf3a07ce1",
+    "projected-127-02.npz": "87ecb6fad37b221e4b6cd860efa1cb0637a288f3fe5f221792425c08bd807cf2",
+    "projected-293-00.npz": "de233e1b784e95d47cd975bf65478532667a1d2c5039381879d1db59db6846ad",
+    "projected-293-01.npz": "a25241a68116aafce5615a4ad0c35807b5ffe141bae81b21db7b52850b53ebc7",
+    "projected-293-02.npz": "d8e8c0fb8aa9fcf69dcdcecc2f5453a33e68185f806998d3c4f0b185979bded2",
+    "projected-61-00.npz": "12249ac7aa2be7383b8f287e1600f36763257ddd5623efceb31bef301a929f11",
+    "projected-61-01.npz": "ec4a607376712970cdcce735664ea43f100a4a02ca243fc5308eaf1fe599f5d8",
+    "projected-61-02.npz": "4eab991291e87650cb420bfecf31c28bf728ab342602405bd429cc3a6ad61071"
+  },
+  "settings": {
+    "environment": {
+      "attention": "sdpa",
+      "hardware": "NVIDIA RTX A6000",
+      "model": "6212145e0131d3744171739ea5232afc6aaa7c76",
+      "precision": "bfloat16",
+      "torch": "2.14.1+cu130",
+      "transformers": "5.25.1"
+    },
+    "limit": 8192,
+    "size": 10,
+    "source": {
+      "files": {
+        "../generate.py": "bb265757ac76d13836e3a928fe10890a7dde5a7733209c6554be58bd5eafb8a5",
+        "FULL_DECODER_PLAN.md": "3551c457c1f1241d62379dba01f72c9cd9f0c61f5116e180d1a0c15a52185722",
+        "blood_first.py": "0621f77dffab62b41796712756422fe1116eb312076d94ef368d68c4312b387d",
+        "context/profiles.csv.gz": "b6ddfb613e9b7e47480f83c2427d0465a91602624a2d7820ef786e543acccf5d",
+        "context_forward.py": "385eeb95bf4f6d2b87c847e1987ae3e728b04b886386cc5ce1ceaeea850bb458",
+        "everyday/forecast.json": "408aa34c4bc9f1af28dd80718bf0cca5b96399224537e3e97b1e340c44dd723d",
+        "everyday/panel.csv": "e3b56021e1c05a03c2a26327586dfbca0293c482b8ede9903218e5e6435e3245",
+        "everyday/probabilities.csv.gz": "d9db077bc6cd9ce1322269ea39432d960397da870729b7fd88c4127703d3e54a",
+        "full_infer.py": "9b88dfad11d772492f7b548a23ef0efbe03b95b67516823a99500a7a40a58eca",
+        "multi/first/run.json": "370d8cd31ff0f94da4a5f02a52445887ce5c38cdad47ffaa7a3344df50189ab0",
+        "multi/panel.json": "ea3664a08623e9a00887b9f8a905765887a481abc406dc1521696f5176056a49",
+        "multi/prompts.csv": "1e16593768a369d47e4c8263a6e0cd7a9f9458a73ac73741b690019e69a0be5b",
+        "multi/tokens.csv.gz": "3a8c4a18b279ac8f20cd0e8a5e966324c2816866bf5b5660564fb763edbfe2aa"
+      },
+      "model": "6212145e0131d3744171739ea5232afc6aaa7c76",
+      "weights": {
+        "config.json": "5a5168fb3b261feb3af004084ee1f9335a113bbb3eaa065ba6abc6fdb73f595d",
+        "decoders/tahoe/config.json": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce",
+        "decoders/tahoe/mean_delta_global.json": "a1aede845f37e3273573fcbc54173c479289d1486172c8796ca3c7063fba8407",
+        "decoders/tahoe/model.safetensors": "69715e94f9bb6b8f730ead78c64cd1236086784f7f8572ce6aa0fa6e0f6754a0",
+        "generation_config.json": "d3624decedd1d0d6eb94a14435aec476554266ab65672a5b9eff1c03920ec072",
+        "model.safetensors.index.json": "7b527e79e83963cb0665780e0a3ca4f4965004193285ca470f2a82bd75d98769",
+        "tokenizer.json": "5a30584f1062c75d8817ebf2abc46f94293ecd38d0ad2de2b6a8fc9df8879bfe",
+        "tokenizer_config.json": "089594a3924fcfd4cb1c596a7906fbf476193519e5198f780912eed02b177e42"
+      }
+    },
+    "temperature": 0.7
+  },
+  "stops": [
+    1,
+    106
+  ]
+}

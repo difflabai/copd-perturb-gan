@@ -12,7 +12,7 @@ from string import Template
 from xml.etree import ElementTree as ET
 
 from charts import Chart
-from treatment.current_v17 import comparators_chart, everyday_chart, inhaler_chart, second_gene_chart
+from treatment.current_v17 import comparators_chart, everyday_chart, full_chart, inhaler_chart, second_gene_chart
 
 import decision
 import explorer
@@ -61,6 +61,7 @@ from treatment.image_counts import display as image_counts
 from treatment.specificity import display as three_patterns
 from treatment.matched_trials import display as matched_trials
 from treatment.reported_peaks import display as peaks
+from treatment.current_v17 import calibration_chart, inverse_chart
 from treatment.plate_order import rank_figure
 from score import read_outcomes, score
 
@@ -417,6 +418,7 @@ def build():
         ROOT / "docs/candidates.svg": previous_figures.candidates().svg(),
         ROOT / "docs/everyday.svg": everyday_chart.render(),
         ROOT / "docs/comparators.svg": comparators_chart.render(),
+        ROOT / "docs/decoder.svg": full_chart.render(),
         ROOT / "docs/inhaler.svg": inhaler_chart.render(),
         ROOT / "docs/second-gene.svg": second_gene_chart.render(),
         md_path: md,
@@ -433,6 +435,8 @@ def build():
             URL, {r["key"]: decision.outcome(r)[0] for r in medicines}
         ),
         ROOT / "docs/order.svg": rank_figure.chart().svg(),
+        ROOT / "docs/inverse.svg": inverse_chart.render(),
+        ROOT / "docs/calibration.svg": calibration_chart.render(),
         ROOT / "docs/cell-tests.svg": explorer.cell_tests.chart().svg(),
         ROOT / "docs/cell-results.csv": (HERE / "treatment/cell_checks/lookup.csv").read_text(),
         ROOT / "docs/cell-tests.csv": (HERE / "treatment/cell_checks/cells.csv").read_text(),

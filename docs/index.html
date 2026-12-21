@@ -156,7 +156,13 @@
         <details><summary>View as a table</summary><table><caption>Which drug changed gene activity more?</caption><thead><tr><th scope="col">Comparison</th><th scope="col">High level</th><th scope="col">Lower levels</th></tr></thead><tbody><tr><th scope="row">Lab repeats</th><td data-label="High level">63.7%</td><td data-label="Lower levels">57.1%</td></tr><tr><th scope="row">Other cells</th><td data-label="High level">56.9%</td><td data-label="Lower levels">53.4%</td></tr><tr><th scope="row">Regression</th><td data-label="High level">57.5%</td><td data-label="Lower levels">54.0%</td></tr><tr><th scope="row">ParticleGAN 1</th><td data-label="High level">56.5%</td><td data-label="Lower levels">53.8%</td></tr><tr><th scope="row">ParticleGAN 2</th><td data-label="High level">56.9%</td><td data-label="Lower levels">54.4%</td></tr></tbody></table></details>
         <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/plate_order/orders.csv">Source data</a>
       </figcaption>
-    </figure><p><strong>Thirteen of 20 still passed both airway tests.</strong> ParticleGAN proposed 17 extra compounds. Five passed. None survived selection. Letting the proposals vote on one pick per group kept one of those five and cost another pass. A random forest found 16. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/SIGNED.md">See the new choices</a></p>
+    </figure><p><strong>The lab could tell the drugs apart much better than our model.</strong> Repeat airway measurements got 91% of pairs right. With examples from the other series, ParticleGAN, CellGemma and chemistry got 47%. Chemistry alone got 54% and found five RNA signals in ten picks. Our model found four. Belinostat still needs a second level and a test of airway function. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/CALIBRATION.md">What we learned from the repeats</a></p>
+<p><img src="calibration.svg" alt="The combined model picked four passes in ten, chemistry five. A repeat could match 91% of drug pairs to RNA readings. The combined model matched 47%." /></p>
+<p><strong>We moved a growth signal from 41st to 10th, but it failed a repeat.</strong> We added a network that starts with the RNA change we want and looks for drugs that might produce it. None of our first five choices increased growth in both donors. Metolazone was the first to pass, then missed with fresh material. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/INVERSE.md">Which drugs dropped out?</a></p>
+<p><img src="inverse.svg" alt="We could rank four of eight signals. The first came tenth using all three networks, 41st using the forward model and 50th using the reverse model." /></p>
+<p><strong>We let CellGemma write eight times as much. It still missed the one signal.</strong> Our four COPD picks included three unclear comparisons and one miss. Revefenacin rose from 22nd to 13th of 25. The first prediction alone ranked it second. Running the long version again changed almost every pick. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/FULL_DECODER.md">What changed for each drug?</a></p>
+<p><img src="decoder.svg" alt="None of the four long-answer choices showed a clear daily benefit. Revefenacin ranked 13th." /></p>
+<p><strong>Thirteen of 20 still passed both airway tests.</strong> ParticleGAN proposed 17 extra compounds. Five passed. None survived selection. Letting the proposals vote on one pick per group kept one of those five and cost another pass. A random forest found 16. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/SIGNED.md">See the new choices</a></p>
 <p><img src="signed.svg" alt="The earlier rule, the wider search and a vote all found 13 airway passes in 20. The random forest got 16." /></p>
 <p><strong>We recovered 37 more drug comparisons. None passed both checks.</strong> Across 161 drugs, only gemcitabine repeated the gene change at two levels. Other tests showed much less cell growth. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/PLATES.md">See which drugs came close</a></p>
 <p><strong>Losartan is worth studying for serious flare-ups.</strong> Both trials reported fewer people with a serious flare-up on losartan. The larger trial left room for no benefit and found no slowing of emphysema. We wouldn’t change treatment on this evidence. <a href="#trial-events">Compare the two trials</a></p>
@@ -19936,6 +19942,126 @@
 </tbody>
 </table>
 </section>
+<section id="copd--learning-airway-rna" class="level3">
+<h3>COPD · learning airway RNA</h3>
+<p>A positive direct airway RNA score in both lab measurements. Retrospective. Pick five in each of two held-out blocks. Remove related drugs from training. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/CALIBRATION_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-21-calibration/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fit Tissue</td>
+<td style="text-align: right;">7 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Training mean</td>
+<td style="text-align: right;">6 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Amount</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemistry</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Fit Measured</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Fit Vehicle</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Raw Vehicle</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Three neighbors</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemistry + Compressed</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemistry + ParticleGAN</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemistry + Tissue</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemistry + Vehicle</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Fit Compressed</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Fit ParticleGAN</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Projection</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Raw ParticleGAN</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Shuffled training</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemistry + Measured</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Raw Compressed</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Raw Measured</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Raw Tissue</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
 <section id="copd-breathing-questionnaire--additional-controls--molecule" class="level3">
 <h3>COPD breathing questionnaire · Additional controls · molecule</h3>
 <p>Nominal superiority on the selected patient outcome. Harms and clinical size assessed separately. Retrospective comparison of interventions with matched placebo or common background. Select the largest trial per drug. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/COMPARATORS_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-21-comparators-molecule/picks.json">Registered lists</a></p>
@@ -20147,6 +20273,1146 @@
 <td>Reference target activity</td>
 <td style="text-align: right;">1 / 4</td>
 <td style="text-align: right;">2</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="longer-responses--copd-breathing-questionnaire--molecule-ranking" class="level3">
+<h3>Longer responses · COPD breathing questionnaire · molecule ranking</h3>
+<p>Nominal superiority in copd breathing questionnaire. A test of ranking only. Larger effects, harms and replication are separate. Retrospective comparison on known outcomes with frozen daily and primary panels. Do not combine panels. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/FULL_DECODER_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-21-decoder-daily/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1,024 tokens · Compressed</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>1,024 tokens · Compressed · Seed 61</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>1,024 tokens · ParticleGAN · Seed 127</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>8,192 tokens · Compressed · Seed 61</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>8,192 tokens · ParticleGAN · Seed 127</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Both signs · Measured</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>CellGemma blood 324136 · ParticleGAN</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma blood 324136 · complete</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma blood 324136 · compressed</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma blood 324136 · measured</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma tissue and blood · ParticleGAN</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma tissue and blood · compressed</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>CellGemma tissue and blood · measured</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma tissue difference · ParticleGAN</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>CellGemma tissue difference · compressed</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>CellGemma tissue difference · measured</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>CellGemma tissue · ParticleGAN</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>CellGemma tissue · compressed</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>CellGemma tissue · measured</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Even points · Measured</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>First gene replay · Compressed</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>First gene replay · Measured</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>First gene replay · ParticleGAN</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Negative only · Measured</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Odd points · Compressed</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Odd points · Measured</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Odd points · ParticleGAN</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Positive only · Compressed</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Positive only · Measured</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Positive only · ParticleGAN</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Signed presence · Compressed · Seed 293</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Signed presence · Measured</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Signed presence · Measured · Mean vector</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Signed presence · Measured · Seed 293</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Signed presence · ParticleGAN · Seed 127</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Subtract reference · Measured</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>1,024 tokens · Compressed · Mean vector</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>1,024 tokens · Compressed · Seed 127</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>1,024 tokens · Compressed · Seed 293</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>1,024 tokens · Measured</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>1,024 tokens · Measured · Mean vector</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>1,024 tokens · Measured · Seed 127</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>1,024 tokens · Measured · Seed 293</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>1,024 tokens · Measured · Seed 61</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>1,024 tokens · ParticleGAN</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>1,024 tokens · ParticleGAN · Mean vector</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>1,024 tokens · ParticleGAN · Seed 293</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>1,024 tokens · ParticleGAN · Seed 61</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>8,192 tokens · Compressed</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>8,192 tokens · Compressed · Mean vector</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>8,192 tokens · Compressed · Seed 127</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>8,192 tokens · Compressed · Seed 293</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>8,192 tokens · Measured</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>8,192 tokens · Measured · Mean vector</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>8,192 tokens · Measured · Seed 127</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>8,192 tokens · Measured · Seed 293</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>8,192 tokens · Measured · Seed 61</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>8,192 tokens · ParticleGAN</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>8,192 tokens · ParticleGAN · Mean vector</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>8,192 tokens · ParticleGAN · Seed 293</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>8,192 tokens · ParticleGAN · Seed 61</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Alphabetical</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Both signs · Compressed</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Both signs · ParticleGAN</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Compressed target</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Even points · Compressed</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Even points · ParticleGAN</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Measured target</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Negative only · Compressed</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Negative only · ParticleGAN</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Number of drugs</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Other indications</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>ParticleGAN target</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Reference target activity</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Signed presence · Compressed</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Signed presence · Compressed · Mean vector</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Signed presence · Compressed · Seed 127</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Signed presence · Compressed · Seed 61</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Signed presence · Measured · Seed 127</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Signed presence · Measured · Seed 61</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Signed presence · ParticleGAN</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>Signed presence · ParticleGAN · Mean vector</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>Signed presence · ParticleGAN · Seed 293</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Signed presence · ParticleGAN · Seed 61</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>Study size</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Subtract reference · Compressed</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Subtract reference · ParticleGAN</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="longer-responses--additional-placebo-comparisons--cellgemma-and-molecule" class="level3">
+<h3>Longer responses · Additional placebo comparisons · CellGemma and molecule</h3>
+<p>Favorable estimate on one specified primary measure with a two-sided P below 0.05 or a 95% interval excluding no effect. Retrospective comparison on known outcomes with frozen daily and primary panels. Do not combine panels. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/FULL_DECODER_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-21-decoder-primary/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1,024 tokens · Measured · Seed 61</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>8,192 tokens · Measured · Seed 61</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Both signs · Compressed</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Both signs · Measured</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Both signs · ParticleGAN</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma reversal with Compressed change</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma reversal with ParticleGAN v21</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Even points · Compressed</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Even points · Measured</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Even points · ParticleGAN</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>First gene replay · Compressed</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>First gene replay · ParticleGAN</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Negative only · ParticleGAN</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Number of drugs</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Odd points · Compressed</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Odd points · Measured</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Odd points · ParticleGAN</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Other indications</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Positive only · Compressed</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Positive only · ParticleGAN</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Signed presence · Compressed · Seed 127</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Signed presence · Compressed · Seed 61</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Signed presence · Measured · Seed 61</td>
+<td style="text-align: right;">4 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>1,024 tokens · Compressed · Mean vector</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>1,024 tokens · Compressed · Seed 293</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>1,024 tokens · Measured · Seed 293</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>1,024 tokens · ParticleGAN</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>1,024 tokens · ParticleGAN · Seed 61</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>8,192 tokens · Compressed</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>8,192 tokens · Compressed · Mean vector</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>8,192 tokens · Compressed · Seed 61</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>8,192 tokens · Measured · Seed 293</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>8,192 tokens · ParticleGAN · Seed 127</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>8,192 tokens · ParticleGAN · Seed 293</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>8,192 tokens · ParticleGAN · Seed 61</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>CellGemma change with Compressed change</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma change with ParticleGAN v21</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma reversal with Measured change</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>First gene replay · Measured</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Measured change</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Negative only · Compressed</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Negative only · Measured</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Positive only · Measured</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reference abundance</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Separate v17</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Signed presence · Compressed</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Signed presence · Compressed · Mean vector</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Signed presence · Compressed · Seed 293</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Signed presence · Measured</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Signed presence · Measured · Mean vector</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Subtract reference · Compressed</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Subtract reference · ParticleGAN</td>
+<td style="text-align: right;">3 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>1,024 tokens · Compressed</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>1,024 tokens · Compressed · Seed 61</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>1,024 tokens · Measured</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>1,024 tokens · ParticleGAN · Mean vector</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>1,024 tokens · ParticleGAN · Seed 127</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>8,192 tokens · Compressed · Seed 127</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>8,192 tokens · Compressed · Seed 293</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>CellGemma change with Measured change</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Joint v17</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Signed presence · Measured · Seed 127</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Signed presence · Measured · Seed 293</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Signed presence · ParticleGAN</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Signed presence · ParticleGAN · Mean vector</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Signed presence · ParticleGAN · Seed 127</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Signed presence · ParticleGAN · Seed 293</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Signed presence · ParticleGAN · Seed 61</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Subtract reference · Measured</td>
+<td style="text-align: right;">2 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>1,024 tokens · Compressed · Seed 127</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>1,024 tokens · Measured · Mean vector</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>1,024 tokens · Measured · Seed 127</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>1,024 tokens · ParticleGAN · Seed 293</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>8,192 tokens · Measured</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>8,192 tokens · Measured · Mean vector</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>8,192 tokens · Measured · Seed 127</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>8,192 tokens · ParticleGAN</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>8,192 tokens · ParticleGAN · Mean vector</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Compressed change</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Enrollment</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>ParticleGAN v21</td>
+<td style="text-align: right;">1 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="copd--reverse-drug-search--daily" class="level3">
+<h3>COPD · reverse drug search · daily</h3>
+<p>Nominal superiority in copd breathing questionnaire. A test of ranking only. Larger effects, harms and replication are separate. Retrospective. Same compounds and slots for each ranking, frozen before grading. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/INVERSE_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-21-inverse-daily/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Blank</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Combined</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Combined unscaled</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Combined · measured</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Combined · projected average</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Difference</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Enrollment</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Forward</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Forward · measured</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Forward · projected average</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Opposite</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Reverse</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>Reverse · measured</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>Reverse · projected average</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>Unscaled</td>
+<td style="text-align: right;">0 / 4</td>
+<td style="text-align: right;">4</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="copd--reverse-drug-search--lab" class="level3">
+<h3>COPD · reverse drug search · lab</h3>
+<p>Both airway growth Z scores above 1.96 at 5 µM Retrospective. Same compounds and slots for each ranking, frozen before grading. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/INVERSE_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-21-inverse-lab/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Blank</td>
+<td style="text-align: right;">1 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chemistry</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Combined</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Combined unscaled</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Combined · measured</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Combined · projected average</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Difference</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward · measured</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward · projected average</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Opposite</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reverse</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reverse · measured</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reverse · projected average</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Three neighbors</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Unscaled</td>
+<td style="text-align: right;">0 / 5</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="copd--reverse-drug-search--rna" class="level3">
+<h3>COPD · reverse drug search · rna</h3>
+<p>A positive direct airway RNA score in both lab measurements. Retrospective. Same compounds and slots for each ranking, frozen before grading. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/INVERSE_PLAN.md">Source</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/rounds/2026-12-21-inverse-rna/picks.json">Registered lists</a></p>
+<table>
+<thead>
+<tr>
+<th>Ranking method</th>
+<th style="text-align: right;">Passed / picks</th>
+<th style="text-align: right;">Unresolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Chemistry</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Difference</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward · measured</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Forward · projected average</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Three neighbors</td>
+<td style="text-align: right;">4 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Blank</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Combined · projected average</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reverse</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reverse · projected average</td>
+<td style="text-align: right;">3 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Combined</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Combined · measured</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Reverse · measured</td>
+<td style="text-align: right;">2 / 10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Opposite</td>
+<td style="text-align: right;">1 / 10</td>
+<td style="text-align: right;">0</td>
 </tr>
 </tbody>
 </table>
