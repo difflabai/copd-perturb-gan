@@ -20,6 +20,14 @@
 
 **Count people, then check what happened to them.** A single report could change seven of nine [COPD comparisons](current_v17/MATCHED_REPORTS.md) and all six [hip fracture comparisons](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/MATCHED_REPORTS.md) we could score. Our [only dementia comparison](https://github.com/difflabai/alz-perturb-gan/blob/main/research/treatment/current_v17/MATCHED_REPORTS.md) matched the model’s pick. The same study measured thinking directly and found similar decline in both groups. For teams with trial records, the most useful next step is to link serious reports to confirmed attacks, fractures or measured function in the same people.
 
+## Could we cover more drugs?
+
+**We went from 78 of 102 trial comparisons to 99.** We added a second way to connect drugs to tissue data. It uses the drug’s target when we lack a usable structure. The 21 extra comparisons covered 17 medicines. We still needed a clinical measurement from every trial. This gave us a better test of the models, without adding a patient.
+
+* [COPD](current_v17/TARGET_FORECAST.md) — We underestimated the improvement in breathing scores on dupilumab in two trials. The strongest reason to study the right group is fewer flare-ups.
+* [Osteoporosis](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/TARGET_FORECAST.md) — Our forecasts came close for teriparatide and denosumab. Hip density alone did just as well. Retraining without a discontinued drug left the model behind.
+* [Alzheimer’s](https://github.com/difflabai/alz-perturb-gan/blob/main/research/treatment/current_v17/TARGET_FORECAST.md) — We first predicted faster loss of daily skills with donanemab. The larger trial showed slower loss. Keeping real trials in the last step corrected the direction. A simpler calculation did that too.
+
 ## For teams testing the models
 
 We used the same release of ParticleGAN across the projects. We combined its predictions with CellGemma’s, then checked against outcomes in drug families excluded from training.

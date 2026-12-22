@@ -1,0 +1,72 @@
+{
+  "arm": "clinical_half",
+  "center": null,
+  "disease": "copd",
+  "fallback": false,
+  "fold": 0,
+  "inputs": "65625846f08115d049e3516453309213a4c6f08370fae32053efe2251065af6e",
+  "keys": [
+    "CHEMBL1088752",
+    "CHEMBL1742991",
+    "CHEMBL3707229",
+    "CHEMBL3833319",
+    "CHEMBL4594287",
+    "CHEMBL4594594",
+    "CHEMBL4650318",
+    "CHEMBL4650490"
+  ],
+  "records": [
+    {
+      "draws": "a6157a7a54ba4f432fb858e9f7d7e4e21eb74991907de2db1a69aff537cf733d",
+      "params": "e6254f89dfd11fdd955616600074a3e8e08051499c0ccb7b3b064c03e81db91e",
+      "step": 0
+    },
+    {
+      "draws": "955c578fbb55ea9c4d19444130de5053be38b584c7ed2cdbc58334d83c576d2a",
+      "params": "4d82375aaa8f09d3fcea26589d716f71ae5de892c2249c809cc6e78b4e33336e",
+      "step": 750
+    },
+    {
+      "draws": "cf575975ef556d2e2f4fc6300f47f7e4494b76ff58c246446f5b53684c3351d0",
+      "params": "2cfecaf4177b91599d48b3973dbec893c02fb95f9310455c6855633e1b2ab8ac",
+      "step": 1500
+    },
+    {
+      "draws": "841df8aeaa30752f50bdcfb10ee94679b076b5661c9bed961a0c871778183650",
+      "params": "8b006a9fb27fb86bc1d6f081ae13b1707531878be91f3ed857d93aec9f6b52d3",
+      "step": 3000
+    }
+  ],
+  "scored": 0,
+  "sd": [
+    66.22690635232783,
+    2.3246998865444977
+  ],
+  "seed": 251,
+  "source": {
+    "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+    "formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+    "inputs.json": "a6739cd19650c55c511b5ded757f6626902c4b51f22426d5dc52caf64829bd63",
+    "linked_distance.py": "9596167392d0e0d3b1c19c66f77ec2b8ed93de737d7ff8ad3c561faa3e00f5aa",
+    "linked_fit.py": "09fef3833a8a6d7665b2305746b22754892735f610e58bf11fa1542dff2324e7",
+    "molecule_fit.py": "5cbcf2216ea22d6d27feb2df221bacf401e72434e579e6e84775a6f4ac0a79f7",
+    "outside_fit.py": "77c1f32f8e1f2687d1408e704b0a0964463b366b90b7b0fe3710bc18c8c39b1a",
+    "target_fit.py": "485be6b8a7ab2250c8e36171419c45fe57194ce12cae8273300d0e00a3817d6b"
+  },
+  "status": "ok",
+  "train": [
+    "NCT01218126",
+    "NCT02299375",
+    "NCT04039113",
+    "NCT04053634",
+    "NCT04072887",
+    "NCT04268823",
+    "NCT04535986",
+    "NCT04542057",
+    "NCT04631016",
+    "NCT04701983",
+    "NCT05046795"
+  ],
+  "weights": "ce69d604f49d4cf4b121942c8b772e6a31d162a55bd499b55e8b60d7f57648b2",
+  "wheel": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c"
+}

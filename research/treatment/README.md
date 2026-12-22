@@ -22,11 +22,17 @@ Adding **budesonide** to two inhaled medicines helped more people feel better by
 
 ### Did the model help?
 
-We found the glycopyrronium result by matching trials. With **ParticleGAN and Google’s CellGemma**, we predicted how much better people would feel. Airflow alone gave a closer answer for 8 of 14 medicines. [See where the model missed](current_v17/MOLECULE_FORECAST.md)
+Airflow alone beat **ParticleGAN and Google’s CellGemma** for 8 of 14 medicines. [See our first forecasts](current_v17/MOLECULE_FORECAST.md)
 
 <!-- end treatment guide -->
 
 [Open the illustrated report](https://difflabai.github.io/copd-perturb-gan/) · [Look up a medicine](https://difflabai.github.io/copd-perturb-gan/#medicines) · [What to share](SHARE.md) · [Study guide](../../STUDY_GUIDE.md)
+
+## Did we predict how much dupilumab helped?
+
+**We expected about half the reported improvement.** Drug targets took us from 40 to 45 of 47 comparisons. Dupilumab reduced flare-ups in people with high blood eosinophils and frequent attacks despite inhalers. [Check who benefited and what we missed](current_v17/TARGET_FORECAST.md)
+
+![Breathing scores. Predicted 1.78 and 1.30 points, revised to 1.60 and 1.18. Observed 3.36 and 3.37. Second result uncertain.](../../docs/target-forecast.svg)
 
 <details>
 <summary>See more drug comparisons and model results</summary>

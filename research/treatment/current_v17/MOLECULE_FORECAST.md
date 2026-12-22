@@ -2,6 +2,8 @@
 
 **It still missed much of the relief from glycopyrronium.** We asked ParticleGAN to use both the change in airflow and Google CellGemma’s prediction of how lung cells respond to each drug. A simple estimate from airflow alone came closer for eight of the 14 medicines.
 
+[What changed when we used drug targets?](TARGET_FORECAST.md) We underestimated the change in breathing scores in both trials.
+
 **Keep glycopyrronium in the comparison.** The [four trials we matched](MATCHED_EVIDENCE.md) tell us more than this model about whether people noticed a difference. They leave open how long the benefit lasts and whether this inhaler is better than tiotropium.
 
 **We tried a different way of reading the model.** It looked better at first. With eight new runs it missed by 1.63 points on average. Airflow alone missed by 1.43. [See what happened when we gave every drug the same score](FORECAST_STABILITY.md)
