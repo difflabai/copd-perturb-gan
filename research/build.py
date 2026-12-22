@@ -62,7 +62,7 @@ from treatment.image_counts import display as image_counts
 from treatment.specificity import display as three_patterns
 from treatment.matched_trials import display as matched_trials
 from treatment.reported_peaks import display as peaks
-from treatment.current_v17 import outside_chart, calibration_chart, inverse_chart, inhaler_bone_chart, other_trials_chart, linked_chart, notation_chart, metabolic_chart, revefenacin_chart, inhaler_benefit_chart, inhaler_decoder_chart, prior_chart, attainable_chart, expanded_chart
+from treatment.current_v17 import response_chart, outside_chart, calibration_chart, inverse_chart, inhaler_bone_chart, other_trials_chart, linked_chart, notation_chart, metabolic_chart, revefenacin_chart, inhaler_benefit_chart, inhaler_decoder_chart, prior_chart, attainable_chart, expanded_chart
 from treatment.plate_order import rank_figure
 from score import read_outcomes, score
 
@@ -230,8 +230,21 @@ def clinical_chart():
 def feature(name, body, path, chart, title, models):
     blocks = body.split("\n\n")
     if name == "Drug search":
-        if len(blocks) != 27:
-            raise ValueError("Missing additional study comparison")
+        if len(blocks) != 30:
+            raise ValueError("Missing responder comparison")
+        response_head, response_text, response_figure = blocks[6:9]
+        del blocks[6:9]
+        if not response_head.startswith("### ") or not response_figure.endswith("](docs/response.svg)"):
+            raise ValueError("Check the patient response chart")
+        response = Chart(
+            title=response_chart.TITLE,
+            subtitle='Share improving at least four points on a 100-point breathing and daily life survey. Each treatment was tested against its own placebo in a different population.',
+            columns=('Trial', 'Drug', 'Placebo'),
+            rows=response_chart.table(),
+            marks=[],
+            height=response_chart.HEIGHT,
+            source="current_v17/responders/counts.csv",
+        )
         outside_head, outside_text, outside_figure = blocks[6:9]
         del blocks[6:9]
         if not outside_head.startswith("### ") or not outside_figure.endswith("](docs/outside.svg)"):
@@ -285,6 +298,14 @@ def feature(name, body, path, chart, title, models):
       {render(comparison)}
     </div>
   </div>
+</section>
+<section class="wrap priority" id="improvement">
+  <div>
+    <p class="eyebrow">Reported by patients</p>
+    <h2>{escape(response_head[4:])}</h2>
+    {render(response_text)}
+  </div>
+{chart_html(response_figure, "response.svg", response)}
 </section>
 <section class="wrap priority" id="extra-trials">
   <div>
@@ -503,6 +524,7 @@ def build():
     html = report(md, charts, medicines)
     return {
         **{ROOT / "docs" / path: chart.svg() for path, chart in charts.values()},
+        ROOT / "docs/response.svg": response_chart.render(),
         ROOT / "docs/outside.svg": outside_chart.render(),
         ROOT / "docs/first-attack-limit.svg": conditional_display.render(),
         ROOT / "docs/episode-ranges.svg": timing_display.svg(),
