@@ -27,7 +27,7 @@ The combined estimate was worse than the line by 0.318 points (95% family resamp
 
 The main model’s error went from 2.282 at initialization to 2.224 at 750 steps, 1.776 at 1,500 and 1.750 at 3,000. The two runs ended at 1.745 and 1.761. The average signed error was −0.812. Halving the number of training drugs raised the error to 2.008. In 11 of 40 comparisons an input exceeded the training range. Training noise reduced error to 1.490 with airflow alone and 1.452 with both inputs.
 
-**An exploratory result to check again.** Fitting a straight line to ParticleGAN’s generated examples gave 1.299 with both inputs and 1.404 with airflow alone. The combined line was 9.3% better than the simple airflow line through real examples. It beat that line for ten drugs, but lost on one of the two seeds. Compressed tissue gave 1.294 with the same calculation. These are secondary estimates. They do not meet our threshold for replacing the simple rule.
+**The promising early result [did not hold up across eight new runs](FORECAST_STABILITY.md).** Fitting a straight line to ParticleGAN’s generated examples gave 1.299 with both inputs and 1.404 with airflow alone. The combined line was 9.3% better than the simple airflow line through real examples. It beat that line for ten drugs, but lost on one of the two seeds. Compressed tissue gave 1.294 with the same calculation. These are secondary estimates. They do not meet our threshold for replacing the simple rule.
 
 ## How we linked the two models
 
@@ -54,4 +54,4 @@ python -B -m unittest test_molecule_forecast
 
 python -B molecule_fit.py --wheel "$WHEEL" --root "$MODELS" --fit $(seq 0 71)
 python -B molecule_predict.py --wheel "$WHEEL" --root "$MODELS"
-``
+```

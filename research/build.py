@@ -12,6 +12,7 @@ from string import Template
 from xml.etree import ElementTree as ET
 
 from charts import Chart
+from treatment.current_v17 import stability_chart
 from treatment.current_v17 import comparators_chart, everyday_chart, full_chart, inhaler_chart, second_gene_chart
 
 import decision
@@ -638,6 +639,7 @@ def build():
         **{ROOT / "docs" / path: chart.svg() for path, chart in charts.values()},
         ROOT / "docs/completion.svg": completion_chart.render(),
         ROOT / "docs/blood-pressure.svg": blood_pressure_chart.render(),
+        ROOT / "docs/forecast-stability.svg": stability_chart.render(),
         ROOT / "docs/same-question.svg": matched_evidence_chart.render(),
         ROOT / "docs/rank-transfer.svg": rank_transfer_chart.render(),
         ROOT / "docs/response.svg": response_chart.render(),
