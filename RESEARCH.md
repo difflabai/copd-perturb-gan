@@ -10,6 +10,12 @@
 
 ![At 26 weeks, 10.5, 10.1, 13.2 and 3.9 more people per 100 improved with glycopyrronium powder than with placebo. The fourth result and the one-year estimate of 3.5 were uncertain.](docs/same-question.svg)
 
+### Could a blood pressure drug prevent COPD hospital stays?
+
+**We still can’t tell.** ParticleGAN and CellGemma picked lisinopril over losartan. Matching people on their other blood pressure medicines gave us 643 people to compare, up from 451. Too few had a lung-related hospital stay to tell which drug helped more. We recovered a comparison of amlodipine and hydrochlorothiazide. The difference was small and uncertain. [Check the results, including trouble climbing stairs](research/treatment/current_v17/BLOOD_PRESSURE.md)
+
+![Of 15 drug pairs, comparable results rose from zero to one for lung-related hospital stays and from one to four for breathing tests. Neither survey supported a choice.](docs/blood-pressure.svg)
+
 ### Our search picked three established COPD drugs.
 
 **We found no new treatment.** Of six drugs, our model picked three that improved a score for breathing and daily life. Choosing the three largest trials gave the same drugs in the same order.
@@ -42,7 +48,7 @@
 
 ### Did better airflow mean easier daily life?
 
-**We got the direction right in 18 of 21 trials.** So did always picking the first treatment in our table. ParticleGAN missed all three gaps of four points or more on a 100-point lung health survey. [One inhaler comparison](research/treatment/current_v17/OUTSIDE.md) gave a more useful answer. In people with a recent flare-up, about **49 in 100** improved by at least four points on indacaterol with glycopyrronium versus **44 in 100** on salmeterol with fluticasone.
+**We got the direction right in 18 of 21 trials.** So did always picking the first treatment in our table. ParticleGAN missed all three gaps of four points or more on a 100-point lung health survey. [One inhaler comparison](research/treatment/current_v17/OUTSIDE.md) gave a more useful answer. In people with a recent flare-up, about **49 in 100** improved by at least four points on indacaterol with glycopyrronium versus **44 in 100** on salmeterol with fluticasone. **Did the cell model help?** We hid whole drug families from training. Across 14 drugs, the combined forecast missed the survey benefit by 1.75 points on average. [Airflow alone missed by 1.43](research/treatment/current_v17/MOLECULE_FORECAST.md).
 
 ![Indacaterol with glycopyrronium had a small average advantage. ParticleGAN predicted 0.83 and 0.73 points in two trials. People reported 0.80 and 1.20. An extra check gave 1.21 versus 1.23.](docs/outside.svg)
 

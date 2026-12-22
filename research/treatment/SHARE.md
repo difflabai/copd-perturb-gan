@@ -1,4 +1,33 @@
-# What to share from three treatment searches
+# What’s worth sharing from the three treatment searches?
+
+22 December 2026 · Our reanalysis of existing studies
+
+**The best result was finding clinical comparisons our own search had missed.** We recovered an inhaler benefit, found a fracture treatment that our first rule ranked too low and checked whether better thinking scores meant more independence. We found no new use for a medicine. These analyses can guide the next study. They cannot tell an individual which treatment to take.
+
+## A short version to share
+
+> We tested whether ParticleGAN and Google’s CellGemma could use cell data and clinical measurements to find existing drugs that help people in everyday life. The most useful step was comparing the same treatment at the same visit across trials. That brought back results the first rankings missed. Simpler predictions often did as well or better. We published the rankings, the misses and the clinical comparisons so another team can test them on independent data.
+
+| Project | What we found | What we would ask a trial team |
+| --- | --- | --- |
+| [COPD](https://difflabai.github.io/copd-perturb-gan/) | Our ranking left out [glycopyrronium](current_v17/MATCHED_EVIDENCE.md). In three of four trials, 10 to 13 more people per 100 felt better after six months on the powder than on placebo. We found no clear advantage over tiotropium. | How many people felt better, stayed on treatment and avoided a severe flare-up over a year? Keep the original groups and follow people who stopped. |
+| [Osteoporosis](https://difflabai.github.io/osteoporosis-perturb-gan/) | Giving more weight to fractures prevented moved [zoledronic acid](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/MATCHED_EVIDENCE.md) from third to first. In three trials, about 3 to 6 fewer people per 100 had new spine fractures on X-ray over two years than on placebo. | Compared with another available treatment, who had fewer painful fractures, kept moving and avoided serious side effects? |
+| [Alzheimer’s](https://difflabai.github.io/alz-perturb-gan/) | We selected [galantamine](https://github.com/difflabai/alz-perturb-gan/blob/main/research/treatment/current_v17/MATCHED_EVIDENCE.md). Thinking scores improved in three trials. Each left open whether everyday activities improved at six months. A broader review found a small average advantage. | How much help did people need, and how many stayed on treatment? Report daily function and reasons for stopping together. |
+
+**Why budesonide was flagged.** Adding it to two other inhaled medicines helped more people feel better by week 24. Over a year, confirmed pneumonia affected 4.2% versus 2.3%. That triggered our [internal check](current_v17/COMPLETION.md). The trial reports do not link the two outcomes for each participant. The flag says nothing about regulatory status.
+
+## For teams testing the models
+
+We used the same release of ParticleGAN across the projects. We combined its predictions with CellGemma’s, then checked against outcomes in drug families excluded from training.
+
+* [COPD](current_v17/MOLECULE_FORECAST.md) — Airflow alone gave a closer estimate for 8 of 14 medicines. The [extra eight runs](current_v17/FORECAST_STABILITY.md) did better when we hid which drug had which score.
+* [Osteoporosis](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/MOLECULE_FORECAST.md) — Hip density alone was closer for 6 of 9.
+* [Alzheimer’s](https://github.com/difflabai/alz-perturb-gan/blob/main/research/treatment/current_v17/MOLECULE_FORECAST.md) — Average error was 1.65 points on a 100-point daily skills scale. Predicting no difference missed by 1.67.
+
+A useful replication would freeze the drug list, the simpler alternatives and the outcomes before scoring a fresh set of trials. Keep adverse events, symptom relief and ability to function separate. Repeated model runs cannot add patients.
+
+<details>
+<summary>Earlier questions, draft messages and the game-inspired search · 13 December</summary>
 
 13 December 2026 · Secondary analyses of public data · Research use
 
@@ -47,3 +76,5 @@ Across [50 placebo comparisons](trial_effects/README.md), 31 small molecules had
 > We tested whether a model that proposes game strategies could choose better experiments for COPD, osteoporosis and Alzheimer’s disease. It explored more choices with the game settings. It didn’t consistently beat the first lab measurement. We also found three questions worth checking in existing studies. Which COPD flare-ups were prevented? How much of a bone marker change was explained by fewer cells? Does a neuronal response persist at concentrations that reach the brain? We’re sharing the results and the comparisons that changed our minds.
 
 [Earlier specialist notes and drafts](https://github.com/difflabai/copd-perturb-gan/blob/45f4509/research/treatment/SHARE.md) · [Study design](../PROTOCOL.md) · [COPD PR](https://github.com/difflabai/copd-perturb-gan/pull/120) · [Bone PR](https://github.com/difflabai/osteoporosis-perturb-gan/pull/120) · [Alzheimer’s PR](https://github.com/difflabai/alz-perturb-gan/pull/166)
+
+</details>
