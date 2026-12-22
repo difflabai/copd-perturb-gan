@@ -2,6 +2,8 @@
 
 **Dupilumab is the clearest lead here for a particular group.** In two trials of people who still had frequent flare-ups on inhalers and had high blood eosinophils, we counted about **8 and 5 extra people per 100** with a meaningful improvement after one year. The second result is uncertain. Both trials showed fewer flare-ups. This is an [existing treatment](https://www.ema.europa.eu/en/medicines/human/EPAR/dupixent). Our search did not uncover a new use.
 
+[Why people left](COMPLETION.md#two-other-treatments-worth-checking) is a separate check. More left for adverse events on dupilumab in NOTUS and fewer in BOREAS. Both gaps were uncertain.
+
 ![People per 100 meeting the survey target compared with placebo. Dupilumab had 8.4 and 4.9 more. Ensifentrine had 12.3 more and 4.9 fewer.](../../../docs/response.svg)
 
 ## How much change would people notice?

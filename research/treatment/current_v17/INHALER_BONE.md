@@ -20,4 +20,6 @@ Our separate [bone model](https://github.com/difflabai/osteoporosis-perturb-gan/
 
 These results do not establish which inhaler is safest or support changing treatment.
 
+**What about longer use?** Five people on budesonide and three on placebo had a new spine fracture in a three-year study. Nearly half lacked paired spine X-rays. [Three unobserved cases could change the direction](INHALER_TRIALS.md#did-longer-follow-up-settle-the-bone-question).
+
 [Compare the trials, fractures and pneumonia](INHALER_TRIALS.md) · [See what changed our ranking](INHALER_MATCH.md) · [Check the original plan](INHALER_BONE_PLAN.md)

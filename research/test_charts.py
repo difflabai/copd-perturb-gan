@@ -13,7 +13,7 @@ import decision
 from treatment.acetylcysteine import conditional_display
 import explorer
 import figures
-from treatment.current_v17 import response_chart, outside_chart, calibration_chart, inverse_chart, inhaler_bone_chart, other_trials_chart, linked_chart, notation_chart, metabolic_chart, revefenacin_chart, inhaler_benefit_chart, inhaler_decoder_chart, prior_chart, attainable_chart, expanded_chart
+from treatment.current_v17 import completion_chart, response_chart, outside_chart, calibration_chart, inverse_chart, inhaler_bone_chart, other_trials_chart, linked_chart, notation_chart, metabolic_chart, revefenacin_chart, inhaler_benefit_chart, inhaler_decoder_chart, prior_chart, attainable_chart, expanded_chart
 from treatment.plate_order import rank_figure
 from build import Anchors, clinical_chart, comparators_chart, everyday_chart, full_chart, inhaler_chart, second_gene_chart, study
 from charts import bars, read
@@ -22,6 +22,20 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class ReportTests(unittest.TestCase):
+    def test_departures(self):
+        self.assertEqual((ROOT / "docs/completion.svg").read_text(), completion_chart.render())
+        site = (ROOT / "docs/index.html").read_text()
+        self.assertEqual(site.count('src="completion.svg"'), 1)
+        self.assertLess(site.index('id="drug-search"'), site.index('id="trial-exits"'))
+        self.assertLess(site.index('id="trial-exits"'), site.index('id="improvement"'))
+        self.assertIn("/COMPLETION.md", site)
+        self.assertIn("/completion/chart.csv", site)
+        self.assertTrue((ROOT / "research/treatment/current_v17/completion/chart.csv").is_file())
+        self.assertTrue(all(len(r) == 4 for r in completion_chart.table()))
+        self.assertEqual(len(completion_chart.table()), 3)
+        self.assertIn("118/2,157", site)
+        self.assertIn("147/2,143", site)
+
     def test_responder_chart(self):
         self.assertEqual((ROOT / "docs/response.svg").read_text(), response_chart.render())
         site = (ROOT / "docs/index.html").read_text()
@@ -598,7 +612,7 @@ class MedicineTests(unittest.TestCase):
         self.assertLess(site.index('src="comparators.svg"'), site.index('id="trial-question"'))
         self.assertLess(site.index('id="trial-question"'), site.index('src="decision.svg"'))
         self.assertIn(clinical_chart().table(), site)
-        self.assertIn("research.css?v=patient-21", site)
+        self.assertIn("research.css?v=exit-22", site)
         for row in ET.fromstring(clinical_chart().table()).findall("./tbody/tr"):
             self.assertEqual(tuple(el.attrib["data-label"] for el in row.findall("td")), clinical_chart().columns[1:])
         self.assertEqual((ROOT / "docs/everyday.svg").read_text(), everyday_chart.render())

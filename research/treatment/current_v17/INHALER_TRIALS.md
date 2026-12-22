@@ -56,3 +56,24 @@ In [IMPACT](https://portal.dimdi.de/data/ctr/O-2710122-3-0-3231F8-20200728161430
 **Pneumonia was the clearer one-year difference.** Confirmed pneumonia in ETHOS 320 occurred in 90/2,144 versus 48/2,125, or 1.94 more people per 100 (0.88 to 3.02 more). IMPACT reported 317/4,151 versus 97/2,070, or 2.95 more (1.69 to 4.14). TORCH estimated 19.6% versus 13.3% over three years. Definitions differ. These numbers cannot be subtracted from attack rates to give a net benefit.
 
 The [product information, section 5.13](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/212122Orig1s009lbl.pdf#page=10) discusses bone density. Broader [trial reviews](https://pubmed.ncbi.nlm.nih.gov/37592316/) [differ in their conclusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC10676258/). A modest long-term risk remains possible. A useful comparison would track prior fractures, baseline density, smoking and cessation, falls, cumulative steroid exposure including tablets, mobility and deaths in the same people. Our result does not justify starting, switching or stopping medication.
+
+## Did longer follow-up settle the bone question?
+
+**No. Only half of the people randomized had both spine X-rays.** In [EUROSCOP](https://www.nejm.org/doi/full/10.1056/NEJM199906243402503), smokers with mild COPD took inhaled budesonide alone, 400 micrograms twice daily, or placebo for three years. This was a different population and treatment from ETHOS. Lung function changed early. The rate of decline from nine months onward was similar between groups.
+
+| What we could verify | Budesonide | Placebo |
+| --- | ---: | ---: |
+| [Assigned at random](https://pmc.ncbi.nlm.nih.gov/articles/PMC10042218/) | 634 | 643 |
+| Finished the study | 458 | 454 |
+| [Had both spine X-rays](https://publications.ersnet.org/content/erj/19/6/1058) | 322 | 331 |
+| Already had a fracture among those with both images | 43 | 38 |
+| People with a new spine fracture | 5 of 322 | 3 of 331 |
+| No paired X-rays | 312 | 312 |
+
+We estimate **0.65 more people per 100**, with a 95% interval from 1.29 fewer to 2.76 more in the people with paired X-rays. The radiologists required at least 20% and 4 mm of lost height in a vertebra. The original article mentions eight new fractures on budesonide. The [dedicated analysis](https://pubmed.ncbi.nlm.nih.gov/12108857/) explicitly counts five **people**. We used that count and left the discrepancy visible.
+
+**How easily could the direction change?** If no one missing either X-ray had a new fracture, the difference across everyone assigned would be 0.32 more per 100. If three of the 312 without paired images on placebo had a new fracture and none of the 312 on budesonide did, it would be 0.14 fewer. These are examples of what the missing data allow. The trial cannot tell us which scenario happened.
+
+This result cannot answer whether adding a steroid to two inhalers increases hip fractures in people with severe COPD or established osteoporosis. We would need a comparison in that population with fracture follow-up even after people stop treatment.
+
+[Source counts](completion/euroscop.csv) · [Missing-data scenarios](completion/scenarios.csv) · [All 313 possible budesonide counts](completion/tipping.csv) · [Calculation](completion_bone.py)
