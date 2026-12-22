@@ -231060,6 +231060,806 @@
         "research/treatment/current_v17/RIDGE_PLAN.md": "a82a41674f58a7065f15956f82fd4f573af653df134eae7cf49f4b92bc82f8b6",
         "research/rounds/2026-12-21-ridge/outcomes.csv": "34608859cd59db4cd9feeb4746371610fb0ee1efe0782e2ef2c7d1a13543f55c"
       }
+    },
+    {
+      "id": "2026-12-22-ranking-transfer",
+      "status": "Scored",
+      "design": "Retrospective. We chose 16 weights on the other two diseases. ParticleGAN tried to improve on 64 starting rules in 1,200 updates. The distance and precision changes are separate software checks.",
+      "endpoint": "A reported favorable statistical comparison for breathing and daily activity in COPD in the first eligible study. Larger benefits, repeat evidence and harms are separate checks.",
+      "source": "research/treatment/current_v17/RANK_TRANSFER_PLAN.md",
+      "title": "Can other diseases help us rank drugs for breathing and daily activity in COPD?",
+      "results": [
+        {
+          "method": "1,024 tokens · compressed tissue",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.25,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1187833",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL216981",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL779",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Average difference",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.25,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1900528",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Average of the top 24",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.25,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1900528",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Best starting rule",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.25,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1187833",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL779",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Both changes",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.25,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1187833",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL779",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Both directions · measured tissue",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.25,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL4594287",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL779",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1900528",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Equal weights",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.25,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1187833",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL779",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "First position minus reference on generated tissue",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.25,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1187833",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3039531",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "First position · compressed tissue",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.25,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL779",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1095777",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "First position · generated tissue",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.25,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL779",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1095777",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "First position · measured tissue",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.25,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL779",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1095777",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Initial distance change",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.25,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1187833",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL779",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "ParticleGAN 0.19.1",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.25,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1187833",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL779",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Precision change",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.25,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1187833",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL779",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Random proposals",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.25,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1187833",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL779",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Ridge regression",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.25,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL779",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1900528",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            }
+          ]
+        },
+        {
+          "method": "Small changes to the best 24",
+          "hits": 1,
+          "budget": 4,
+          "unresolved": 1,
+          "yield_bounds": [
+            0.25,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1187833",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL779",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3833319",
+              "hit": true
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "1,024 tokens · generated tissue",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL9960",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL190",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "1,024 tokens · measured tissue",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 3,
+          "yield_bounds": [
+            0.0,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL4594287",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL779",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL4650318",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1095777",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "8,192 tokens · compressed tissue",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 3,
+          "yield_bounds": [
+            0.0,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL216981",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL779",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1161",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "8,192 tokens · generated tissue",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 3,
+          "yield_bounds": [
+            0.0,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1201335",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL779",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1363",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "8,192 tokens · measured tissue",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 3,
+          "yield_bounds": [
+            0.0,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL779",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL4650318",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL4594287",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL2010601",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Both directions · compressed tissue",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1900528",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL779",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Both directions · generated tissue",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1900528",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL779",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Target · compressed tissue",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL2216859",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Target · generated tissue",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL2216859",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL3617964",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": false
+            }
+          ]
+        },
+        {
+          "method": "Target · measured tissue",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 2,
+          "yield_bounds": [
+            0.0,
+            0.5
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL3617964",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1187833",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1194325",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": null
+            }
+          ]
+        },
+        {
+          "method": "Trial size",
+          "hits": 0,
+          "budget": 4,
+          "unresolved": 3,
+          "yield_bounds": [
+            0.0,
+            0.75
+          ],
+          "picks": [
+            {
+              "id": "CHEMBL1194325",
+              "hit": false
+            },
+            {
+              "id": "CHEMBL1201335",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1900528",
+              "hit": null
+            },
+            {
+              "id": "CHEMBL1256786",
+              "hit": null
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "research/rounds/2026-12-22-ranking-transfer/round.json": "1284bbccf3faae91157c9f2fc6f5ee961097d6056eb5b4f0d79e52b63b02f016",
+        "research/rounds/2026-12-22-ranking-transfer/picks.json": "c0ffc648a0bcee9137ff0ab3231bd2933c9b744add1b34a795f578686c57a4d3",
+        "research/treatment/current_v17/RANK_TRANSFER_PLAN.md": "7943d085831aa5ac7b18839d7dc44c68cc3d2c976d30427712ad51ba962e033a",
+        "research/rounds/2026-12-22-ranking-transfer/outcomes.csv": "d1e55d6d7e21c75094b12ae573be90186faed0ddf11e18350accd7c84dfa5c52"
+      }
     }
   ]
 }

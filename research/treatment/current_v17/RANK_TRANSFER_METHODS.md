@@ -1,0 +1,73 @@
+# Can a learned mix of scores beat the starting rule?
+
+**No additional favorable picks.** [What this means for treatment research](RANK_TRANSFER.md) · 22 December 2026 · [Original plan](RANK_TRANSFER_PLAN.md) · [Additional sources and decisions](RANK_TRANSFER_EVIDENCE.md) · [Lists saved before scoring](https://github.com/difflabai/copd-perturb-gan/commit/210fc5cd9804e623e57c6b063a1bac2adc1cbaf6)
+
+This was a retrospective test on familiar trials. We kept all 25 drugs from this disease out of fitting and excluded training drugs in the same target or structure family. The rule had 4 places. A drug counted once. The largest eligible study set its score. A second eligible study was a separate test. We counted a signal only for a favorable statistical comparison under the [earlier rules](../trial_effects/SCORING.md). A miss includes an inconclusive test. An unknown means we lack a suitable comparison. The timing of the [extra source checks](rank_transfer/additional_sources.csv) limits what can be inferred. We never trained on the new answers.
+
+## What happened at 1,200 training steps?
+
+The first column of counts uses the original trials as scored in the [shared comparison](../../rounds/2026-12-22-ranking-transfer/round.json). The other columns use the same lists after checking the additional sources. Large means a signal meeting the earlier effect-size screen. Flagged counts each drug once for any earlier warning or at least two extra [study exits after adverse events](COMPLETION.md) per 100. No flag can rule out harms. These labels describe our screening rules.
+
+| Rule | Original signals | Updated signals | Misses | Unknown | Large | Flagged |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| ParticleGAN 0.19.1 | 1 | 1 | 2 | 1 | 1 | 1 |
+| Best starting rule | 1 | 1 | 2 | 1 | 1 | 1 |
+| Require a new proposal | 1 | 2 | 1 | 1 | 1 | 1 |
+| Average of 24 examples | 1 | 2 | 1 | 1 | 1 | 0 |
+| Small local changes | 1 | 1 | 2 | 1 | 1 | 1 |
+| Random proposals | 1 | 1 | 2 | 1 | 1 | 1 |
+| Trial size | 0 | 2 | 1 | 1 | 1 | 0 |
+| Mean difference | 1 | 2 | 1 | 1 | 1 | 0 |
+| Ridge regression | 1 | 2 | 1 | 1 | 1 | 1 |
+| Long CellGemma answer on generated tissue | 0 | 0 | 1 | 3 | 0 | 1 |
+
+**The generator didn’t change the picks.** Both seeds kept the average of all 16 inputs, which scored 96.3% on the training pairs. When we paired each signal with each miss in a different family, this rule got 6 of 6 right on the original data. It fell to 12 of 18 when we recovered the matching tests. Enrollment got 14 of 18. We gave half of the training weight to a single fracture comparison and half to 46 Alzheimer’s comparisons. That made the answer sensitive to the fracture result.
+
+The 28 training drugs with known results included four favorable results. We excluded cilostazol because of a family overlap. With fracture trials alone two signals were selected. With Alzheimer’s trials alone the release stopped early and the precision check found none. Removing all six generated-tissue inputs kept the same four drugs in a different order. The three target scores alone found no signal. Shuffling the known answers within each training disease also found none.
+
+Across the four main picks, one drug passed the larger-effect screen, one had a warning about deaths and one lacked a comparison for adverse-event exits. Two had a second eligible trial. Aclidinium passed only the second test and revefenacin only the first. The other two lack repeats. There were 23 favorable, 13 missed and 28 unclear results in [all 64 studies](rank_transfer/trials.csv). If each picked drug gets one vote, the average proportion of favorable studies for that drug was between 33.3% and 58.3%, depending on the missing results.
+
+The four picks had a 42.2% chance of including at least one of the three observed signals in a single uniform draw. The difference from the starting list stayed zero. Against trial size the difference was −1 signal, from −2 to 0 allowing for unshared unknowns. Removing one family at a time gave −1 to 0 without replacing the dropped picks. No comparison passed the decision rule on either set of labels.
+
+[Every ranking](rank_transfer/predictions.csv) · [Trial details by drug](rank_transfer/parents.csv) · [First-study checks by rank](rank_transfer/review.csv) · [List comparisons, ties and missing outcomes](rank_transfer/differences.csv) · [Decisions](rank_transfer/decision.csv)
+
+## What did ParticleGAN learn?
+
+We tested the same idea as a game controller search. Start with 64 ways to combine 16 scores. Rank them on examples from two diseases. Teach ParticleGAN to propose rules like the best 24. Keep the best proposal only if it improves the ordering of the training examples or breaks a tie by separating their scores. With each of two seeds we checked 24 new rules after 0, 300, 750, 1,200 and 3,000 steps. Average the chosen directions to get the final ranking. The random and local searches had the same budget. No drug benefit or risk is generated by the model.
+
+* **Inputs.** The [16 inputs](rank_transfer/features.csv) use a drug’s target and [previous CellGemma outputs](FULL_DECODER_PLAN.md) at a nominal 1 µM prompt. The three tissue sources are generated, measured and compressed. The prompt is a model setting. It says nothing about the level reached in a patient. See the [release replay](RELEASE.md). We reused saved inference and trained new preference generators with ParticleGAN 0.19.1 and the ALZ unified_v17 recipe.
+* **Comparability.** Pair favorable drugs with misses in the same training disease across different families. Give each ordered family pair equal weight within the disease. Give each disease half the total. Scale inputs using the available scores in each disease without reading its outcomes. The test is whether the search adds a signal over every required control, even under unfavorable assumptions about different unknown drugs, without adding warnings or unknowns. Both seeds must improve on the starter. Fractional credit for boundary ties left the main signal count unchanged. All comparisons share drugs, and neither runs nor pairs add participants.
+* **Fit failures.** 12 of 14 release fits finished. 13 of 14 finished after the [spacing change](RANK_TRANSFER_FIX.md). All 12 [scheduled precision reruns](RANK_TRANSFER_PRECISION.md) finished, including those with both changes. We replayed 189 saved generator states and evaluated 566 lists twice. The proposed fixes are isolated in [PR 766](https://github.com/HyperGAN/ParticleGAN/pull/766) and [PR 767](https://github.com/HyperGAN/ParticleGAN/pull/767). The diagnostic versions cannot replace an incomplete primary result.
+* **Known answer.** We reused the same [artificial test](rank_transfer/synthetic.csv) across projects. Seed 22 stopped at step 3 on the release. With the precision fix, pair ordering accuracy on 160 artificial examples was **87.8% before training, 87.6% after 300 steps, 84.2% after 750, 85.0% after 1,200 and 86.6% after 3,000**. The best starter got 81.2%, averaging the top 24 got 88.8%, and ridge regression got 97.7%. An untrained generator still benefits from selecting proposals on the training pairs. This check shows why we need to measure the extra value of training even when the selected rule beats a single starter.
+
+## Reproduce the calculation
+
+From this directory use Python 3.11 and the [treatment requirements](../requirements.txt). Obtain the original [release wheel](https://pypi.org/project/particlegan/0.19.1/) for verification even when ParticleGAN is already installed. The check loads model arrays without pickled objects. It replays the saved draws and every ranking in a fresh process and checks the original and amended counts. No patient data or accelerators are required.
+
+```sh
+set -e
+export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+unset MKL_CBWR
+export PYTHONPATH=..:../trial_effects
+work=$(mktemp -d)
+python -m pip download --no-deps --only-binary=:all: -d "$work" particlegan==0.19.1
+wheel="$work/particlegan-0.19.1-py3-none-any.whl"
+python -B transfer_inputs.py --check
+python -B rank_transfer_rank.py --wheel "$wheel"
+python -B rank_transfer_eval.py --check
+python -B rank_transfer_followup.py --check
+python -B -m unittest test_rank_transfer
+```
+
+To repeat the training from the other two studies, continue in the same shell. The first command compares the data to the three pinned GitHub commits. The next four commands fit both seeds and save results outside this repository. The diagnostic scripts copy the Python files from the verified wheel to new directories, change one module, and check every source file before importing the model. Each fit uses one CPU thread. Reproducing weights exactly also depends on the numerical environment. The last command compares new fits to the published records without overwriting them.
+
+```sh
+python -B transfer_inputs.py --remote --check
+python -B rank_transfer_fit.py "$work/release" --wheel "$wheel"
+python -B rank_transfer_patch.py "$wheel" "$work/pg766" --prepare --models "$work/spacing"
+python -B rank_transfer_precision.py "$wheel" "$work/pg767" precision --prepare --rerun "$work/release" "$work/precision"
+python -B rank_transfer_precision.py "$wheel" "$work/both" combined --prepare --rerun "$work/spacing" "$work/combined"
+python -B rank_transfer_rank.py --wheel "$wheel" --from-fits "$work/release" "$work/spacing" "$work/precision" "$work/combined"
+```
+
+[Inputs and exclusions](rank_transfer/sources.json) · [Pair weights](rank_transfer/training_pairs.csv) · [64 starting rules](rank_transfer/starts.csv) · [Training log](rank_transfer/runs.csv) · [Every proposed vector](rank_transfer/proposals.csv) · [Chosen weights](rank_transfer/preferences.csv) · [Output hashes](rank_transfer/audit.json)

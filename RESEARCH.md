@@ -20,6 +20,12 @@
 
 ![People leaving after an adverse event per 100. We estimated 0.45 fewer with umeclidinium, 1.4 fewer with budesonide and 1.1 fewer with indacaterol. All three ranges include no difference.](docs/completion.svg)
 
+### Did the new search find more drugs that make breathing easier?
+
+**No. The search missed two of three promising results.** In this separate test of 25 drugs, ParticleGAN kept the same four picks. Of those four, only revefenacin passed our survey test. Picking the four largest trials found tiotropium and formoterol, the two we missed. Our second pick, tadalafil, raised a concern. Three of five deaths in its group happened before the first dose. [Check the trials and the timing](research/treatment/current_v17/RANK_TRANSFER.md).
+
+![ParticleGAN kept the starting order. Umeclidinium and aclidinium missed, tadalafil was unclear, and revefenacin was the one favorable pick. Tiotropium ranked fifth and formoterol last.](docs/rank-transfer.svg)
+
 ### How many more people felt better?
 
 **With dupilumab, about 8 and 5 more people per 100 felt better after a year.** These trials enrolled people with frequent flare-ups and high blood eosinophils. The second result was uncertain. Both trials showed fewer flare-ups. We also checked twice the usual survey target. About eight extra people per 100 reached it in each trial. [See our calculation, ensifentrine and side effects](research/treatment/current_v17/RESPONDERS.md).
@@ -114,7 +120,7 @@ Of 241 medicines tested at the same two levels, four changed gene activity enoug
 
 ![We could rank four of eight signals. The first came tenth using all three networks, 41st using the forward model and 50th using the reverse model.](docs/inverse.svg)
 
-**We let CellGemma write eight times as much. It still missed the one signal.** Our four COPD picks included three unclear comparisons and one miss. Revefenacin rose from 22nd to 13th of 25. The first prediction alone ranked it second. Running the long version again changed almost every pick. [What changed for each drug?](research/treatment/current_v17/FULL_DECODER.md)
+**We let CellGemma write eight times as much. It still missed revefenacin.** Our four COPD picks included three unclear comparisons and one miss. Revefenacin rose from 22nd to 13th of 25. The first prediction alone ranked it second. Running the long version again changed almost every pick. [What changed for each drug?](research/treatment/current_v17/FULL_DECODER.md)
 
 ![None of the four long-answer choices showed a clear daily benefit. Revefenacin ranked 13th.](docs/decoder.svg)
 
@@ -5371,6 +5377,41 @@ Active in both CFTR variant follow-ups. We repeated the same four-round search a
 | Stack logistic | 12 / 20 | 0 |
 | Earlier precision switch shuffled | 5 / 20 | 0 |
 | ParticleGAN 0.19.1 shuffled | 5 / 20 | 0 |
+
+### Can other diseases help us rank drugs for breathing and daily activity in COPD?
+
+A reported favorable statistical comparison for breathing and daily activity in COPD in the first eligible study. Larger benefits, repeat evidence and harms are separate checks. Retrospective. We chose 16 weights on the other two diseases. ParticleGAN tried to improve on 64 starting rules in 1,200 updates. The distance and precision changes are separate software checks. [Source](research/treatment/current_v17/RANK_TRANSFER_PLAN.md) · [Registered lists](research/rounds/2026-12-22-ranking-transfer/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| 1,024 tokens · compressed tissue | 1 / 4 | 2 |
+| Average difference | 1 / 4 | 2 |
+| Average of the top 24 | 1 / 4 | 2 |
+| Best starting rule | 1 / 4 | 1 |
+| Both changes | 1 / 4 | 1 |
+| Both directions · measured tissue | 1 / 4 | 2 |
+| Equal weights | 1 / 4 | 1 |
+| First position minus reference on generated tissue | 1 / 4 | 2 |
+| First position · compressed tissue | 1 / 4 | 2 |
+| First position · generated tissue | 1 / 4 | 2 |
+| First position · measured tissue | 1 / 4 | 2 |
+| Initial distance change | 1 / 4 | 1 |
+| ParticleGAN 0.19.1 | 1 / 4 | 1 |
+| Precision change | 1 / 4 | 1 |
+| Random proposals | 1 / 4 | 1 |
+| Ridge regression | 1 / 4 | 2 |
+| Small changes to the best 24 | 1 / 4 | 1 |
+| 1,024 tokens · generated tissue | 0 / 4 | 2 |
+| 1,024 tokens · measured tissue | 0 / 4 | 3 |
+| 8,192 tokens · compressed tissue | 0 / 4 | 3 |
+| 8,192 tokens · generated tissue | 0 / 4 | 3 |
+| 8,192 tokens · measured tissue | 0 / 4 | 3 |
+| Both directions · compressed tissue | 0 / 4 | 2 |
+| Both directions · generated tissue | 0 / 4 | 2 |
+| Target · compressed tissue | 0 / 4 | 2 |
+| Target · generated tissue | 0 / 4 | 2 |
+| Target · measured tissue | 0 / 4 | 2 |
+| Trial size | 0 / 4 | 3 |
 
 <!-- end follow-ups -->
 

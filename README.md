@@ -14,6 +14,12 @@
 
 ![People leaving after an adverse event per 100. We estimated 0.45 fewer with umeclidinium, 1.4 fewer with budesonide and 1.1 fewer with indacaterol. All three ranges include no difference.](docs/completion.svg)
 
+## Did the new search find more drugs that make breathing easier?
+
+**No. The search missed two of three promising results.** In this separate test of 25 drugs, ParticleGAN kept the same four picks. Of those four, only revefenacin passed our survey test. Picking the four largest trials found tiotropium and formoterol, the two we missed. Our second pick, tadalafil, raised a concern. Three of five deaths in its group happened before the first dose. [Check the trials and the timing](research/treatment/current_v17/RANK_TRANSFER.md).
+
+![ParticleGAN kept the starting order. Umeclidinium and aclidinium missed, tadalafil was unclear, and revefenacin was the one favorable pick. Tiotropium ranked fifth and formoterol last.](docs/rank-transfer.svg)
+
 ## How many more people felt better?
 
 **With dupilumab, about 8 and 5 more people per 100 felt better after a year.** These trials enrolled people with frequent flare-ups and high blood eosinophils. The second result was uncertain. Both trials showed fewer flare-ups. We also checked twice the usual survey target. About eight extra people per 100 reached it in each trial. [See our calculation, ensifentrine and side effects](research/treatment/current_v17/RESPONDERS.md).
@@ -89,7 +95,7 @@ We checked medicines listed in the US or Canada. We needed two reliable lab read
 
 **We moved a growth signal from 41st to 10th, but it failed a repeat.** We added a network that starts with the RNA change we want and looks for drugs that might produce it. None of our first five choices increased growth in both donors. Metolazone was the first to pass, then missed with fresh material. [Which drugs dropped out?](research/treatment/current_v17/INVERSE.md)
 
-**We let CellGemma write eight times as much. It still missed the one signal.** Our four COPD picks included three unclear comparisons and one miss. Revefenacin rose from 22nd to 13th of 25. The first prediction alone ranked it second. Running the long version again changed almost every pick. [What changed for each drug?](research/treatment/current_v17/FULL_DECODER.md)
+**We let CellGemma write eight times as much. It still missed revefenacin.** Our four COPD picks included three unclear comparisons and one miss. Revefenacin rose from 22nd to 13th of 25. The first prediction alone ranked it second. Running the long version again changed almost every pick. [What changed for each drug?](research/treatment/current_v17/FULL_DECODER.md)
 
 **Our only hit failed when the lab tried a fresh supply.** We can now rank all 691 drugs, up from 438. Matching RNA through a third model moved metolazone from 54th to fourth. All five picks already had measurements. Filling gaps found no new lead. [Which comparisons did we recover?](research/treatment/current_v17/EXPANDED.md)
 
