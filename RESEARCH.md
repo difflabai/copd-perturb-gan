@@ -48,7 +48,7 @@
 
 ### Did better airflow mean easier daily life?
 
-**We got the direction right in 18 of 21 trials.** So did always picking the first treatment in our table. ParticleGAN missed all three gaps of four points or more on a 100-point lung health survey. [One inhaler comparison](research/treatment/current_v17/OUTSIDE.md) gave a more useful answer. In people with a recent flare-up, about **49 in 100** improved by at least four points on indacaterol with glycopyrronium versus **44 in 100** on salmeterol with fluticasone.
+**We got the direction right in 18 of 21 trials.** So did always picking the first treatment in our table. ParticleGAN missed all three gaps of four points or more on a 100-point lung health survey. [One inhaler comparison](research/treatment/current_v17/OUTSIDE.md) gave a more useful answer. In people with a recent flare-up, about **49 in 100** improved by at least four points on indacaterol with glycopyrronium versus **44 in 100** on salmeterol with fluticasone. **Did the cell model help?** We hid whole drug families from training. Across 14 drugs, the combined forecast missed the survey benefit by 1.75 points on average. [Airflow alone missed by 1.43](research/treatment/current_v17/MOLECULE_FORECAST.md).
 
 ![Indacaterol with glycopyrronium had a small average advantage. ParticleGAN predicted 0.83 and 0.73 points in two trials. People reported 0.80 and 1.20. An extra check gave 1.21 versus 1.23.](docs/outside.svg)
 
