@@ -62,7 +62,7 @@ from treatment.image_counts import display as image_counts
 from treatment.specificity import display as three_patterns
 from treatment.matched_trials import display as matched_trials
 from treatment.reported_peaks import display as peaks
-from treatment.current_v17 import rank_transfer_chart, completion_chart, response_chart, outside_chart, calibration_chart, inverse_chart, inhaler_bone_chart, other_trials_chart, linked_chart, notation_chart, metabolic_chart, revefenacin_chart, inhaler_benefit_chart, inhaler_decoder_chart, prior_chart, attainable_chart, expanded_chart
+from treatment.current_v17 import blood_pressure_chart, matched_evidence_chart, rank_transfer_chart, completion_chart, response_chart, outside_chart, calibration_chart, inverse_chart, inhaler_bone_chart, other_trials_chart, linked_chart, notation_chart, metabolic_chart, revefenacin_chart, inhaler_benefit_chart, inhaler_decoder_chart, prior_chart, attainable_chart, expanded_chart
 from treatment.plate_order import rank_figure
 from score import read_outcomes, score
 
@@ -230,8 +230,34 @@ def clinical_chart():
 def feature(name, body, path, chart, title, models):
     blocks = body.split("\n\n")
     if name == "Drug search":
-        if len(blocks) != 36:
+        if len(blocks) != 43:
             raise ValueError("Missing responder comparison")
+        primary_head, primary_text, primary_notes, primary_figure = blocks[:4]
+        del blocks[:4]
+        pressure_head, pressure_text, pressure_figure = blocks[:3]
+        del blocks[:3]
+        if not pressure_head.startswith("### ") or not pressure_figure.endswith("](docs/blood-pressure.svg)"):
+            raise ValueError("Check the blood pressure comparison")
+        pressure = Chart(
+            title=blood_pressure_chart.TITLE,
+            subtitle=blood_pressure_chart.SUBTITLE,
+            columns=blood_pressure_chart.COLUMNS,
+            rows=blood_pressure_chart.rows(),
+            marks=[],
+            height=blood_pressure_chart.HEIGHT,
+            source=blood_pressure_chart.SOURCE,
+        )
+        if not primary_head.startswith("### ") or not primary_figure.endswith("](docs/same-question.svg)"):
+            raise ValueError("Check the matched trial summary")
+        clinical = Chart(
+            title=matched_evidence_chart.TITLE,
+            subtitle=matched_evidence_chart.SUBTITLE,
+            columns=matched_evidence_chart.COLUMNS,
+            rows=matched_evidence_chart.rows(),
+            marks=[],
+            height=matched_evidence_chart.HEIGHT,
+            source=matched_evidence_chart.SOURCE,
+        )
         exit_head, exit_text, exit_figure = blocks[6:9]
         del blocks[6:9]
         if not exit_head.startswith("### ") or not exit_figure.endswith("](docs/completion.svg)"):
@@ -316,14 +342,31 @@ def feature(name, body, path, chart, title, models):
   <div class="wrap comparison">
     <div class="finding">
       <p class="eyebrow">{escape(title)}</p>
-      <h1>{escape(verdict[4:])}</h1>
-      {render(finding)}
+      <h1>{escape(primary_head[4:])}</h1>
+      {render(primary_text)}
     </div>
-{chart_html(trial_figure, LEAD, clinical_chart())}
+{chart_html(primary_figure, "same-question.svg", clinical)}
     <div class="context">
-      {render(comparison)}
+      {render(primary_notes)}
     </div>
   </div>
+</section>
+<section class="wrap priority" id="blood-pressure">
+  <div>
+    <p class="eyebrow">A possible new use</p>
+    <h2>{escape(pressure_head[4:])}</h2>
+    {render(pressure_text)}
+  </div>
+{chart_html(pressure_figure, "blood-pressure.svg", pressure)}
+</section>
+<section class="wrap priority" id="initial-search">
+  <div>
+    <p class="eyebrow">Our earlier drug search</p>
+    <h2>{escape(verdict[4:])}</h2>
+    {render(finding)}
+    {render(comparison)}
+  </div>
+{chart_html(trial_figure, LEAD, clinical_chart())}
 </section>
 <section class="wrap priority" id="trial-exits">
   <div>
@@ -567,6 +610,8 @@ def build():
     return {
         **{ROOT / "docs" / path: chart.svg() for path, chart in charts.values()},
         ROOT / "docs/completion.svg": completion_chart.render(),
+        ROOT / "docs/blood-pressure.svg": blood_pressure_chart.render(),
+        ROOT / "docs/same-question.svg": matched_evidence_chart.render(),
         ROOT / "docs/rank-transfer.svg": rank_transfer_chart.render(),
         ROOT / "docs/response.svg": response_chart.render(),
         ROOT / "docs/outside.svg": outside_chart.render(),

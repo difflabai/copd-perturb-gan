@@ -1,4 +1,20 @@
-# Did we find a new way to make breathing easier in COPD?
+# Can an existing drug help people with COPD feel better?
+
+**We found a benefit our COPD ranking missed.**
+
+**Glycopyrronium helped some people feel better at six months.** We matched four trials of the same powder inhaler in current or former smokers. In three, 10 to 13 more people per 100 improved than with placebo. The fourth found 4 more, with room for no difference.
+
+**Our 25-drug search left it off the shortlist.** ParticleGAN underestimated the benefit in both trials we scored. We saw no clear advantage over tiotropium. [Check the one-year result, harms and forecasts](research/treatment/current_v17/MATCHED_EVIDENCE.md)
+
+![At 26 weeks, 10.5, 10.1, 13.2 and 3.9 more people per 100 improved with glycopyrronium powder than with placebo. The fourth result and the one-year estimate of 3.5 were uncertain.](docs/same-question.svg)
+
+## Could a blood pressure drug prevent COPD hospital stays?
+
+**We still can’t tell.** ParticleGAN and CellGemma picked lisinopril over losartan. Matching people on their other blood pressure medicines gave us 643 people to compare, up from 451. Too few had a lung-related hospital stay to tell which drug helped more. We recovered a comparison of amlodipine and hydrochlorothiazide. The difference was small and uncertain. [Check the results, including trouble climbing stairs](research/treatment/current_v17/BLOOD_PRESSURE.md)
+
+![Of 15 drug pairs, comparable results rose from zero to one for lung-related hospital stays and from one to four for breathing tests. Neither survey supported a choice.](docs/blood-pressure.svg)
+
+## Which inhalers did we pick first?
 
 **Our search picked three established COPD drugs.** **We found no new treatment.** Of six drugs, our model picked three that improved a score for breathing and daily life. Choosing the three largest trials gave the same drugs in the same order.
 
