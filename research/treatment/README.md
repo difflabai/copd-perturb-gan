@@ -37,6 +37,10 @@ We found the glycopyrronium result by matching trials. With **ParticleGAN and Go
 
 ![Of 15 drug pairs, comparable results rose from zero to one for lung-related hospital stays and from one to four for breathing tests. Neither survey supported a choice.](../../docs/blood-pressure.svg)
 
+## Did the cell scores alone pick glycopyrronium?
+
+The same ParticleGAN settings we used for Alzheimer’s added revefenacin to the list. Two of four picks had favorable results, matching a simple choice by trial size. Glycopyrronium still ranked 21st of 25. [See all five rankings](current_v17/FORMULATION_CHECK.md)
+
 ## Which inhalers did we pick first?
 
 **Our search picked three established COPD drugs.** **We found no new treatment.** Of six drugs, our model picked three that improved a score for breathing and daily life. Choosing the three largest trials gave the same drugs in the same order.
