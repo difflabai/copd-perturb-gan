@@ -1,0 +1,28 @@
+{
+  "disease": "copd",
+  "environment": {
+    "attention": "sdpa",
+    "hardware": "NVIDIA RTX A6000",
+    "model": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "precision": "bfloat16",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.25.1"
+  },
+  "files": {
+    "DIABETES_CHOICE_PLAN.md": "932ad9b3bcb53a223ea939958c5168e93213aa0746b328361317a65b35ce998c",
+    "additional/diagnostics.csv": "ff077a9aaf9221a0ea6f75fdcdb8bb605daf759d9d3ec436192afc53f31b9f57",
+    "additional/panel.csv": "03fbc0be51adacf2bf9832ff5b4a1c297a316e4b538f9598de00c2f823ce1a3c",
+    "additional/predictions.json": "b3e0c1d9c0e0181318f1ab9e65c1fa62e404ae34552c9e7581e60085c130a1b2",
+    "additional/scores.csv": "8f9c61f825eeb52ff46575c4e75c534b23a2139bdaa95c619c27c64d1d21e7e4",
+    "context_forward.py": "385eeb95bf4f6d2b87c847e1987ae3e728b04b886386cc5ce1ceaeea850bb458",
+    "diabetes_choice/prompts.csv": "a7276369cddf1fad6c990a39067f6930895529dc190604c21a753fb0267c3b2c",
+    "diabetes_infer.py": "66bd875ff7a1eb6e165109d4501633999501ad3e30abd3c5e76dc67c708fc349",
+    "formulation_check/profiles.json": "ac9af51368812762d208f0236ab08f4072ffe66fae113509f6d7c6760fd5187f",
+    "formulation_infer.py": "26ee9a2ae697587cd88eabbbf3c7ac3c9f67ba7fbb66698eba78d9aa50325842",
+    "metabolic/diagnostics.csv": "0a1c06fce6b1a2e7e2978b13fc1abc4bf9547b782f77cd8f1cdbb97a4a47d960",
+    "metabolic/panel.csv": "1ed80be679fa72ad786434559f34e3606618a0e8579dbb3508ea543cc1812750",
+    "metabolic/predictions.json": "d8418845b7e24c3e271e91dd571b3d5163632fa2e097f7ff364f575b5baa0870",
+    "second_gene.py": "e5356a7cc53d13e4d54aef3696cc1640ed6937757890c9c66d97c206976e6d30"
+  },
+  "tissue": "lung"
+}
