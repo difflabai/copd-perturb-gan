@@ -6,7 +6,7 @@
 
 **We saw no clear increase for any of the three picks.** In the budesonide trial, 118 of 2,157 left because of an adverse event, compared with 147 of 2,143 on the same two drugs without budesonide. **Why did we flag budesonide?** More people got pneumonia. [See what triggered each warning](COMPLETION.md).
 
-**No. The search missed two of three promising results.** In this separate test of 25 drugs, ParticleGAN kept the same four picks. Of those four, only revefenacin passed our survey test. Picking the four largest trials found tiotropium and formoterol, the two we missed. Our second pick, tadalafil, raised a concern. Three of five deaths in its group happened before the first dose. [Check the trials and the timing](RANK_TRANSFER.md).
+**No. The search missed two of three promising results.** In this separate test of 25 drugs, ParticleGAN kept the same four picks. Of those four, only revefenacin passed our survey test. Picking the four largest trials found tiotropium and formoterol, the two we missed. Our second pick, tadalafil, raised a concern. Three of five deaths in its group happened before the first dose. [Check the trials and the timing](RANK_TRANSFER.md). [A wider search](PREFERENCES.md) found no extra winners. Looking beyond the largest study uncovered five drugs with at least two favorable survey results.
 
 **With dupilumab, about 8 and 5 more people per 100 felt better after a year.** These trials enrolled people with frequent flare-ups and high blood eosinophils. The second result was uncertain. Both trials showed fewer flare-ups. We also checked twice the usual survey target. About eight extra people per 100 reached it in each trial. [See our calculation, ensifentrine and side effects](RESPONDERS.md).
 

@@ -22,7 +22,7 @@
 
 ### Did the new search find more drugs that make breathing easier?
 
-**No. The search missed two of three promising results.** In this separate test of 25 drugs, ParticleGAN kept the same four picks. Of those four, only revefenacin passed our survey test. Picking the four largest trials found tiotropium and formoterol, the two we missed. Our second pick, tadalafil, raised a concern. Three of five deaths in its group happened before the first dose. [Check the trials and the timing](research/treatment/current_v17/RANK_TRANSFER.md).
+**No. The search missed two of three promising results.** In this separate test of 25 drugs, ParticleGAN kept the same four picks. Of those four, only revefenacin passed our survey test. Picking the four largest trials found tiotropium and formoterol, the two we missed. Our second pick, tadalafil, raised a concern. Three of five deaths in its group happened before the first dose. [Check the trials and the timing](research/treatment/current_v17/RANK_TRANSFER.md). [A wider search](research/treatment/current_v17/PREFERENCES.md) found no extra winners. Looking beyond the largest study uncovered five drugs with at least two favorable survey results.
 
 ![ParticleGAN kept the starting order. Umeclidinium and aclidinium missed, tadalafil was unclear, and revefenacin was the one favorable pick. Tiotropium ranked fifth and formoterol last.](docs/rank-transfer.svg)
 
@@ -5412,6 +5412,41 @@ A reported favorable statistical comparison for breathing and daily activity in 
 | Target · generated tissue | 0 / 4 | 2 |
 | Target · measured tissue | 0 / 4 | 2 |
 | Trial size | 0 / 4 | 3 |
+
+### Can a wider search improve our picks for breathing and daily activity in COPD?
+
+A favorable statistical comparison for breathing and daily activity in COPD in the largest eligible study after the updated review. We check repeat results and harms separately. Retrospective. We gave ParticleGAN the same 24 examples under four settings. Only complete pairs at 1,200 updates on the published release appear here. The effect size and software checks are separate. [Source](research/treatment/current_v17/PREFERENCE_PLAN.md) · [Registered lists](research/rounds/2026-12-22-search-diversity/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| Average difference | 2 / 4 | 1 |
+| Average of the top 24 | 2 / 4 | 1 |
+| Both directions · measured tissue | 2 / 4 | 1 |
+| Ridge regression | 2 / 4 | 1 |
+| Trial size | 2 / 4 | 1 |
+| 1,024 tokens · compressed tissue | 1 / 4 | 2 |
+| Alzheimer’s settings | 1 / 4 | 1 |
+| Alzheimer’s settings with bounded outputs | 1 / 4 | 1 |
+| Best starting rule | 1 / 4 | 1 |
+| Both directions · compressed tissue | 1 / 4 | 1 |
+| Both directions · generated tissue | 1 / 4 | 1 |
+| Controller | 1 / 4 | 1 |
+| Controller with linear outputs | 1 / 4 | 1 |
+| Equal weights | 1 / 4 | 1 |
+| First position minus reference on generated tissue | 1 / 4 | 2 |
+| First position · compressed tissue | 1 / 4 | 2 |
+| First position · generated tissue | 1 / 4 | 2 |
+| First position · measured tissue | 1 / 4 | 2 |
+| Random proposals | 1 / 4 | 1 |
+| Small changes to the best 24 | 1 / 4 | 1 |
+| 1,024 tokens · generated tissue | 0 / 4 | 2 |
+| 1,024 tokens · measured tissue | 0 / 4 | 3 |
+| 8,192 tokens · compressed tissue | 0 / 4 | 3 |
+| 8,192 tokens · generated tissue | 0 / 4 | 3 |
+| 8,192 tokens · measured tissue | 0 / 4 | 3 |
+| Target · compressed tissue | 0 / 4 | 2 |
+| Target · generated tissue | 0 / 4 | 2 |
+| Target · measured tissue | 0 / 4 | 2 |
 
 <!-- end follow-ups -->
 
