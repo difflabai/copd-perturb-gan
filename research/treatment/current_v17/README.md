@@ -2,6 +2,8 @@
 
 **We found a benefit our COPD ranking missed.** Glycopyrronium helped some people feel better at six months. We matched four trials of the same powder inhaler in current or former smokers. In three, 10 to 13 more people per 100 improved than with placebo. The fourth found 4 more, with room for no difference. Our 25-drug search left it off the shortlist. ParticleGAN underestimated the benefit in both trials we scored. We saw no clear advantage over tiotropium. [Check the one-year result, harms and forecasts](MATCHED_EVIDENCE.md)
 
+[What changed when we compared 30 diabetes trials?](MATCHED_REPORTS.md) We still can’t tell which drug prevents more flare-ups.
+
 [See the current candidates](https://difflabai.github.io/copd-perturb-gan/#treatment-guide) · [Compare predictions with patient outcomes](MOLECULE_FORECAST.md) · [Repeat the eight-run test](FORECAST_STABILITY.md) · [Compare diabetes treatments](DIABETES_CHOICE.md) · [Compare the two settings](FORMULATION_CHECK.md) · [Check the latest release used](RELEASE.md)
 
 **All three picks had a signal.** Among six drugs, ParticleGAN and a simple ranking by trial size both found umeclidinium, budesonide and indacaterol. Only budesonide met our larger benefit threshold. Pneumonia was more frequent. These are established treatments. [Compare the trials and harms](COMPARATORS.md)

@@ -2,6 +2,8 @@
 
 **We can’t tell.** Our model picked empagliflozin. In the [one trial that compared those medicines](https://clinicaltrials.gov/study/NCT01177813?tab=results), the serious event list included COPD for **0 of 447 versus 1 of 223** people. One report cannot settle whether either medicine prevents attacks.
 
+[What changed when we compared 30 diabetes trials?](MATCHED_REPORTS.md) We still can’t tell which drug prevents more flare-ups.
+
 ![Three trials listed serious COPD reports. There were none with empagliflozin and one with sitagliptin in their direct trial.](../../../docs/diabetes-choice.svg)
 
 **What the trials tell us.** Only three of 11 trials had usable counts for this question. In the other two, the counts went opposite ways. The combined estimate allowed for a large benefit or a large harm. None of the six trials we added to the earlier search supplied another usable COPD count. A COPD entry alone does not establish a flare-up. These studies didn’t require confirmed smoking-related COPD or measure the same treated flare-up.

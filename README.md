@@ -14,7 +14,7 @@
 
 ### What we’d check next
 
-For people with diabetes and COPD, we’d test whether **empagliflozin** prevents flare-ups. Our model picked it over sitagliptin. Their trial had just one serious COPD report. [Why the question remains open](research/treatment/current_v17/DIABETES_CHOICE.md)
+For people with diabetes and COPD, we’d study **empagliflozin** against **sitagliptin**. Their trial had just one serious COPD report. We checked 29 other trials and still can’t say which drug prevents more flare-ups. [What we could compare](research/treatment/current_v17/MATCHED_REPORTS.md)
 
 ### What could change the decision?
 
@@ -29,13 +29,19 @@ We found the glycopyrronium result by matching trials. With **ParticleGAN and Go
 [Open the illustrated report](https://difflabai.github.io/copd-perturb-gan/) · [Look up a medicine](https://difflabai.github.io/copd-perturb-gan/#medicines) · [What to share](research/treatment/SHARE.md) · [Study guide](STUDY_GUIDE.md)
 
 <details>
-<summary>What did the other inhaler trials find?</summary>
+<summary>See more drug comparisons and model results</summary>
 
 ## Could a blood pressure drug prevent COPD hospital stays?
 
 **We still can’t tell.** ParticleGAN and CellGemma picked lisinopril over losartan. Matching people on their other blood pressure medicines gave us 643 people to compare, up from 451. Too few had a lung-related hospital stay to tell which drug helped more. We recovered a comparison of amlodipine and hydrochlorothiazide. The difference was small and uncertain. [Check the results, including trouble climbing stairs](research/treatment/current_v17/BLOOD_PRESSURE.md)
 
 ![Of 15 drug pairs, comparable results rose from zero to one for lung-related hospital stays and from one to four for breathing tests. Neither survey supported a choice.](docs/blood-pressure.svg)
+
+## We found more COPD reports. Did they change our pick?
+
+**No.** Our model chose empagliflozin over sitagliptin. Their trial had just one serious COPD report. Across 30 diabetes trials we could compare nine drug pairs. Changing one person’s record could change the result for seven. Our model missed both of the others. [Check the 30 trials](research/treatment/current_v17/MATCHED_REPORTS.md)
+
+![Of 18 drug pairs, nine had a lower rate of serious COPD reports on one drug. Only two kept the same lead when we changed one case. Every trial was consistent with chance.](docs/matched-reports.svg)
 
 ## Did the cell scores alone pick glycopyrronium?
 

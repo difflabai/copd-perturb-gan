@@ -16,6 +16,10 @@
 
 **Why budesonide was flagged.** Adding it to two other inhaled medicines helped more people feel better by week 24. Over a year, confirmed pneumonia affected 4.2% versus 2.3%. That triggered our [internal check](current_v17/COMPLETION.md). The trial reports do not link the two outcomes for each participant. The flag says nothing about regulatory status.
 
+## What we learned from 30 diabetes trials
+
+**Count people, then check what happened to them.** A single report could change seven of nine [COPD comparisons](current_v17/MATCHED_REPORTS.md) and all six [hip fracture comparisons](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/MATCHED_REPORTS.md) we could score. Our [only dementia comparison](https://github.com/difflabai/alz-perturb-gan/blob/main/research/treatment/current_v17/MATCHED_REPORTS.md) matched the model’s pick. The same study measured thinking directly and found similar decline in both groups. For teams with trial records, the most useful next step is to link serious reports to confirmed attacks, fractures or measured function in the same people.
+
 ## For teams testing the models
 
 We used the same release of ParticleGAN across the projects. We combined its predictions with CellGemma’s, then checked against outcomes in drug families excluded from training.
