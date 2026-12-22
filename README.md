@@ -8,6 +8,12 @@
 
 **How many improved without a pneumonia record?** At 24 weeks we found **0.7 to 15.1 more per 100** with budesonide across the possible ways to match the trial records. The reports count people differently. Chance could explain the difference, and it could disappear when we include responses after people stopped treatment. [See how we matched the reports](research/treatment/current_v17/INHALER_BENEFIT.md)
 
+## How many more people felt better?
+
+**With dupilumab, about 8 and 5 more people per 100 felt better after a year.** These trials enrolled people with frequent flare-ups and high blood eosinophils. The second result was uncertain. Both trials showed fewer flare-ups. We also checked twice the usual survey target. About eight extra people per 100 reached it in each trial. [See our calculation, ensifentrine and side effects](research/treatment/current_v17/RESPONDERS.md).
+
+![Extra people per 100 with better lung health on a survey. Dupilumab had 8.4 and 4.9 more. Ensifentrine had 12.3 more and 4.9 fewer. Each comparison uses its own placebo group.](docs/response.svg)
+
 ## Did better airflow mean easier daily life?
 
 **We got the direction right in 18 of 21 trials.** So did always picking the first treatment in our table. ParticleGAN missed all three gaps of four points or more on a 100-point lung health survey. [One inhaler comparison](research/treatment/current_v17/OUTSIDE.md) gave a more useful answer. In people with a recent flare-up, about **49 in 100** improved by at least four points on indacaterol with glycopyrronium versus **44 in 100** on salmeterol with fluticasone.
