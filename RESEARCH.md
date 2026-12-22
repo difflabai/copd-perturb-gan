@@ -10,6 +10,12 @@
 
 ![At 26 weeks, 10.5, 10.1, 13.2 and 3.9 more people per 100 improved with glycopyrronium powder than with placebo. The fourth result and the one-year estimate of 3.5 were uncertain.](docs/same-question.svg)
 
+### Did we predict how much dupilumab helped?
+
+**We expected about half the reported improvement.** Drug targets took us from 40 to 45 of 47 comparisons. Dupilumab reduced flare-ups in people with high blood eosinophils and frequent attacks despite inhalers. [Check who benefited and what we missed](research/treatment/current_v17/TARGET_FORECAST.md)
+
+![Breathing scores. Predicted 1.78 and 1.30 points, revised to 1.60 and 1.18. Observed 3.36 and 3.37. Second result uncertain.](docs/target-forecast.svg)
+
 ### Could a blood pressure drug prevent COPD hospital stays?
 
 **We still can’t tell.** ParticleGAN and CellGemma picked lisinopril over losartan. Matching people on their other blood pressure medicines gave us 643 people to compare, up from 451. Too few had a lung-related hospital stay to tell which drug helped more. We recovered a comparison of amlodipine and hydrochlorothiazide. The difference was small and uncertain. [Check the results, including trouble climbing stairs](research/treatment/current_v17/BLOOD_PRESSURE.md)
