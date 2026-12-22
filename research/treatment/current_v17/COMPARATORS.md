@@ -2,6 +2,8 @@
 
 **Three picks, three possible benefits, and a tie with choosing the largest trials.** The clearest result was for budesonide added to two inhaled medicines. Our earlier [25-drug ranking](SECOND_GENE.md) never had that choice. All three already appear in COPD treatments in Europe, including [Incruse](https://www.ema.europa.eu/en/medicines/human/EPAR/incruse-ellipta), [Trixeo](https://www.ema.europa.eu/en/medicines/human/EPAR/trixeo-aerosphere) and [Onbrez](https://www.ema.europa.eu/en/documents/product-information/onbrez-breezhaler-epar-product-information_en.pdf#page=2). This is a check on the search method, with no new treatment to recommend.
 
+**Why we flagged budesonide.** Confirmed pneumonia was more common in ETHOS even though fewer people left for adverse events. [See both counts and check all three picks](COMPLETION.md).
+
 **Could we tell who benefits from budesonide?** We found a change in airway samples. One gene took the drug from first to eighth when we left it out. Smoking history did not clearly separate the responses. [See the 36-person check](INHALER.md)
 
 ![Ranks for six COPD drugs. The model and trial size both put umeclidinium, budesonide and indacaterol first. Measured tissue put budesonide fifth.](../../../docs/comparators.svg)
