@@ -6,6 +6,8 @@
 
 We used Alzheimer’s and fracture trials to choose how to combine 16 scores from drug targets, tissue samples and Google’s CellGemma. Neither run found a rule that beat the starting average in training. **One signal, two misses and one unclear result** made the cut. Fourteen of 25 drugs still lack a clear comparison. This test looks at a breathing questionnaire in placebo trials, separately from the [combination inhaler search](COMPARATORS.md).
 
+[A wider search](PREFERENCES.md) found no extra winners. Looking beyond the largest study uncovered five drugs with at least two favorable survey results.
+
 ## What did we miss?
 
 * **Tiotropium ranked fifth.** Its 5 µg group had better health scores than placebo at week 24, by 3.45 points on a 100-point scale. The [trial report, figure 5](https://www.resmedjournal.com/article/S0954611113000541/pdf#page=7) resolves the comparison. That is below our four-point threshold for a larger average difference. The [next study](https://clinicaltrials.gov/study/NCT01610037?tab=results) used 18 µg and a different visit. We lack the matching test. [Eighteen of 427 vs 32 of 429](https://clinicaltrials.gov/study/NCT00528996?tab=results) left the first study for adverse events. Six of nine reviewed comparisons favored tiotropium, with three unresolved.
