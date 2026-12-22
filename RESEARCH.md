@@ -58,11 +58,11 @@
 
 ![Budesonide came first 170 times, fluticasone furoate 155 and fluticasone propionate 18. Rewriting the same three molecules changed the choice.](docs/inhaler-bone.svg)
 
-### Could a diabetes drug prevent COPD flare-ups?
+### Can diabetes medicines prevent COPD attacks?
 
-**Worth a direct test.** Serious reports labeled COPD were less common on SGLT drugs in 16 of 24 follow-up trials that recorded any. Chance could explain the difference. We also saw more reports of a dangerous acid buildup in the blood. Our model’s top pick, **empagliflozin**, needs a trial measuring flare-ups. [Compare the evidence](research/treatment/current_v17/METABOLIC.md)
+Our model chose **empagliflozin** over sitagliptin. Only one person had a serious COPD report in their direct trial. [See the 11 trials](research/treatment/current_v17/DIABETES_CHOICE.md) · [Check the earlier placebo comparison and harms](research/treatment/current_v17/METABOLIC.md)
 
-![Serious COPD reports in new trials. The odds ratios were 0.92 for canagliflozin, 0.72 for SGLT drugs together and 0.68 for empagliflozin. Every 95% interval includes equal odds.](docs/metabolic.svg)
+![Three trials listed serious COPD reports. There were none with empagliflozin and one with sitagliptin in their direct trial.](docs/diabetes-choice.svg)
 
 ### Did our revefenacin pick hold up?
 
