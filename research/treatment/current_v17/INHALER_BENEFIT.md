@@ -2,6 +2,8 @@
 
 **More people met both conditions in the main analysis. The size of the difference is uncertain.** We checked [our budesonide pick](COMPARATORS.md) over the same 24 weeks for both outcomes. If the reports used the same treatment groups, between **5.8 and 9.2 more people per 100** reported a meaningful improvement without a confirmed pneumonia record. The trial allowed the safety groups to differ. With no information about who changed groups, that range widens to **0.7 to 15.1**. Sampling uncertainty includes no difference.
 
+**[We extended this check to one year](ETHOS_YEAR.md).** More people reported a benefit with budesonide at that visit. More also had pneumonia. The two outcomes remain unlinked.
+
 **What would settle it?** The most useful missing data are a count by original treatment group of how many improved and also had pneumonia, including follow-up after stopping. No new RNA scores can tell us which people these were.
 
 ![In ETHOS, 5.8 to 9.2 more people per 100 improved without a pneumonia record if both analyses used the same groups. Allowing different groups widens the range to 0.7 to 15.1. Counting responses after people stopped treatment makes it −0.9 to 13.5.](../../../docs/inhaler-benefit.svg)
@@ -22,7 +24,7 @@ The counts come from different reports on the same trial. The questionnaire grou
 ## What the missing links can change
 
 * If nobody changed group, at worst all 43 pneumonia cases in the triple group were among responders and none of the 29 in the other group were. That leaves 1,025 of 2,157 versus 893 of 2,143. Reversing the overlaps gives the other endpoint.
-* **25 people recorded under a different inhaler** across the four trial groups could push the observed advantage below our [five per 100 benchmark](COMPARATORS.md). Even assigning all 155 recorded cases to responders in the triple group leaves a small positive gap. In that extreme, 15 additional unrecorded pneumonia cases among the remaining responders, or 15 additional responses in the comparison group, would be enough to erase it. This does not imply that any such records exist.
+* **At least 26 safety records under a different inhaler** across the four groups would be needed to push the observed advantage below our [five per 100 benchmark](COMPARATORS.md). The earlier calculation allowed everyone randomized into the safety table and gave 25. The [updated calculation](ETHOS_YEAR.md) excludes those who never took a dose. Even assigning all 155 recorded cases to responders in the triple group leaves a small positive gap. In that extreme, 15 additional unrecorded pneumonia cases among the remaining responders, or 15 additional responses in the comparison group, would be enough to erase it. This does not imply that any such records exist.
 * The [original rule](https://cdn.clinicaltrials.gov/large-docs/67/NCT02465567/SAP_001.pdf#page=58) counted people who stopped the drug early as nonresponders. Using the trial’s separate counts that allow responses after stopping gave 1,097 versus 956. The advantage could then disappear even with no extra records.
 * Letting anyone outside the main questionnaire totals have improved gives **−1.5 to +16.8** per 100 under unrestricted reassignment. This check does not recover scores missing within those totals.
 

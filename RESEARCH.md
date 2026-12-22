@@ -32,11 +32,17 @@
 
 **We found no new treatment.** Of six drugs, our model picked three that improved a score for breathing and daily life. Choosing the three largest trials gave the same drugs in the same order.
 
-**Budesonide** stood out. At 24 weeks, **50 in 100** improved by at least four points when it was added to two inhaled drugs, compared with **43 in 100** on the two alone. Over a year, pneumonia was more common with budesonide (4.2% vs 2.3%). [Compare the trials](research/treatment/current_v17/COMPARATORS.md)
+**Budesonide** was the only pick to clear our target of five extra people per 100 feeling better. The trial compared adding it to two other inhaled drugs with taking those two alone. [Compare all three picks](research/treatment/current_v17/COMPARATORS.md)
 
 ![Our top three were umeclidinium, budesonide and indacaterol. All had a possible benefit. Ranking by trial size found the same three. Measured tissue put budesonide fifth.](docs/comparators.svg)
 
-**How many improved without a pneumonia record?** At 24 weeks we found **0.7 to 15.1 more per 100** with budesonide across the possible ways to match the trial records. The reports count people differently. Chance could explain the difference, and it could disappear when we include responses after people stopped treatment. [See how we matched the reports](research/treatment/current_v17/INHALER_BENEFIT.md)
+### What changed when the trial added budesonide?
+
+**At a year, about 8 more people per 100 felt better and 2 more had confirmed pneumonia.** Both groups took the same two other inhaled drugs. We matched the follow-up periods. The reports grouped people differently, so we still can’t tell how many improved without a pneumonia record. [Which two counts do we need?](research/treatment/current_v17/ETHOS_YEAR.md)
+
+![At one year, 44.2% with budesonide and 36.5% without reported better breathing and daily life. Confirmed pneumonia affected 4.2% versus 2.3%. Serious cases affected 3.0% versus 1.3%.](docs/ethos-year.svg)
+
+**What about the first 24 weeks?** With budesonide, **0.7 to 15.1 more per 100** improved without a confirmed pneumonia record. The reports count people differently. Chance could explain the difference, and it could disappear when we include responses after people stopped treatment. [See how we matched the reports](research/treatment/current_v17/INHALER_BENEFIT.md)
 
 ![In ETHOS, 5.8 to 9.2 more people per 100 improved without a pneumonia record if both analyses used the same groups. Allowing different groups widens the range to 0.7 to 15.1. Counting responses after people stopped treatment makes it −0.9 to 13.5.](docs/inhaler-benefit.svg)
 

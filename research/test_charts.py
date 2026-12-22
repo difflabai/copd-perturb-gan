@@ -133,6 +133,24 @@ class ReportTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             list(chart.results([r for r in chart.data() if r["trial"] != "NCT03930732"]))
 
+    def test_ethos_year_chart(self):
+        from treatment.current_v17 import ethos_year_chart as chart
+        figure = chart.render()
+        self.assertEqual((ROOT / "docs/ethos-year.svg").read_text(), figure)
+        self.assertEqual(ET.fromstring(figure).findtext("{*}title"), chart.TITLE)
+        self.assertIn("docs/ethos-year.svg", (ROOT / "research/treatment/current_v17/ETHOS_YEAR.md").read_text())
+        site = (ROOT / "docs/index.html").read_text()
+        self.assertIn('id="ethos-year"', site)
+        self.assertIn('src="ethos-year.svg"', site)
+        self.assertIn(chart.SOURCE, site)
+        self.assertIn("ETHOS_YEAR.md", site.split('id="treatment-guide"')[1].split('id="target-forecast"')[0])
+        self.assertEqual([row[1:] for row in chart.rows()], [("44.2%", "36.5%"), ("4.2%", "2.3%"), ("3.0%", "1.3%")])
+        for file in ("README.md", "RESEARCH.md", "research/treatment/README.md"):
+            self.assertIn("docs/ethos-year.svg", (ROOT / file).read_text())
+        self.assertEqual(len(list(chart.results(chart.data()))), 3)
+        with self.assertRaises(ValueError):
+            list(chart.results([r for r in chart.data() if r["outcome"] != "response"]))
+
     def test_matched_evidence(self):
         chart = matched_evidence_chart
         site = (ROOT / "docs/index.html").read_text()
@@ -789,7 +807,7 @@ class MedicineTests(unittest.TestCase):
         self.assertLess(site.index('src="comparators.svg"'), site.index('id="trial-question"'))
         self.assertLess(site.index('id="trial-question"'), site.index('src="decision.svg"'))
         self.assertIn(clinical_chart().table(), site)
-        self.assertIn("research.css?v=answers-22", site)
+        self.assertIn("research.css?v=ethos-22", site)
         for row in ET.fromstring(clinical_chart().table()).findall("./tbody/tr"):
             self.assertEqual(tuple(el.attrib["data-label"] for el in row.findall("td")), clinical_chart().columns[1:])
         self.assertEqual((ROOT / "docs/everyday.svg").read_text(), everyday_chart.render())

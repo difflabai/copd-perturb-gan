@@ -10,6 +10,8 @@
 
 **All three picks had a signal.** Among six drugs, ParticleGAN and a simple ranking by trial size both found umeclidinium, budesonide and indacaterol. Only budesonide met our larger benefit threshold. Pneumonia was more frequent. These are established treatments. [Compare the trials and harms](COMPARATORS.md)
 
+**What changed when the trial added budesonide?** **At a year, about 8 more people per 100 felt better and 2 more had confirmed pneumonia.** Both groups took the same two other inhaled drugs. We matched the follow-up periods. The reports grouped people differently, so we still can’t tell how many improved without a pneumonia record. [Which two counts do we need?](ETHOS_YEAR.md)
+
 **How many improved without a pneumonia record?** At 24 weeks we found **0.7 to 15.1 more per 100** with budesonide across the possible ways to match the trial records. The reports count people differently. Chance could explain the difference, and it could disappear when we include responses after people stopped treatment. [See how we matched the reports](INHALER_BENEFIT.md)
 
 **We saw no clear increase for any of the three picks.** In the budesonide trial, 118 of 2,157 left because of an adverse event, compared with 147 of 2,143 on the same two drugs without budesonide. **Why did we flag budesonide?** More people got pneumonia. [See what triggered each warning](COMPLETION.md).

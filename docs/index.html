@@ -8,7 +8,7 @@
 <link rel="icon" href="brand/favicon-32.png">
 <link rel="stylesheet" href="brand/tokens.css">
 <link rel="stylesheet" href="brand/fonts.css">
-<link rel="stylesheet" href="research.css?v=answers-22">
+<link rel="stylesheet" href="research.css?v=ethos-22">
 </head>
 <body>
 <a class="skip" href="#report-start">Skip to findings</a>
@@ -53,7 +53,7 @@
   </div>
 </section>
 <section class="wrap answer-guide" id="treatment-guide"><h2>We found no new use for a medicine.</h2><div class="answers"><section><h3>What we’d check next</h3><p>For people with diabetes and COPD, we’d study <strong>empagliflozin</strong> against <strong>sitagliptin</strong>. Their trial had just one serious COPD report. We checked 29 other trials and still can’t say which drug prevents more flare-ups. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/MATCHED_REPORTS.md">What we could compare</a></p>
-</section><section><h3>What could change the decision?</h3><p>Adding <strong>budesonide</strong> to two inhaled medicines helped more people feel better by week 24. Over a year, pneumonia affected about 4 in 100 with budesonide and 2 in 100 without. That difference triggered our flag. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/COMPLETION.md">See the benefit and the risk</a></p>
+</section><section><h3>What could change the decision?</h3><p>A year after adding <strong>budesonide</strong> to two inhaled medicines, more people reported better breathing and daily life (44% vs 37%). More had confirmed pneumonia (4.2% vs 2.3%). We flagged that risk in our own analysis. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/ETHOS_YEAR.md">Check both outcomes</a></p>
 </section><section><h3>Did the model help?</h3><p>Airflow alone beat <strong>ParticleGAN and Google’s CellGemma</strong> for 8 of 14 medicines. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/MOLECULE_FORECAST.md">See our first forecasts</a></p>
 </section></div></section>
 <section class="wrap priority" id="target-forecast">
@@ -118,7 +118,7 @@
     <h2>Our search picked three established COPD drugs.</h2>
     <p><strong>We found no new treatment.</strong> Of six drugs, our model picked three that improved a score for breathing and daily life. Choosing the three largest trials gave the same drugs in the same order.</p>
 
-    <p><strong>Budesonide</strong> stood out. At 24 weeks, <strong>50 in 100</strong> improved by at least four points when it was added to two inhaled drugs, compared with <strong>43 in 100</strong> on the two alone. Over a year, pneumonia was more common with budesonide (4.2% vs 2.3%). <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/COMPARATORS.md">Compare the trials</a></p>
+    <p><strong>Budesonide</strong> was the only pick to clear our target of five extra people per 100 feeling better. The trial compared adding it to two other inhaled drugs with taking those two alone. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/COMPARATORS.md">Compare all three picks</a></p>
 
   </div>
 
@@ -129,6 +129,24 @@
       <figcaption>
         <details><summary>View as a table</summary><table><caption>3 picks per list from 6 drugs</caption><thead><tr><th scope="col">Drug</th><th scope="col">ParticleGAN</th><th scope="col">Measured</th><th scope="col">Size</th><th scope="col">Trial</th></tr></thead><tbody><tr><th scope="row">Umeclidinium</th><td data-label="ParticleGAN">1</td><td data-label="Measured">3</td><td data-label="Size">1</td><td data-label="Trial">Signal</td></tr><tr><th scope="row">Budesonide</th><td data-label="ParticleGAN">2</td><td data-label="Measured">5</td><td data-label="Size">2</td><td data-label="Trial">Signal</td></tr><tr><th scope="row">Indacaterol</th><td data-label="ParticleGAN">3</td><td data-label="Measured">1</td><td data-label="Size">3</td><td data-label="Trial">Signal</td></tr><tr><th scope="row">Navarixin</th><td data-label="ParticleGAN">4</td><td data-label="Measured">2</td><td data-label="Size">6</td><td data-label="Trial">Unclear</td></tr><tr><th scope="row">Glycopyrronium</th><td data-label="ParticleGAN">5</td><td data-label="Measured">4</td><td data-label="Size">5</td><td data-label="Trial">Signal</td></tr><tr><th scope="row">Formoterol</th><td data-label="ParticleGAN">6</td><td data-label="Measured">6</td><td data-label="Size">4</td><td data-label="Trial">Miss</td></tr></tbody></table></details>
         <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/comparators/results.csv">Source data</a>
+      </figcaption>
+    </figure>
+</section>
+<section class="wrap priority" id="ethos-year">
+  <div>
+    <p class="eyebrow">Our one-year check</p>
+    <h2>What changed when the trial added budesonide?</h2>
+    <p><strong>At a year, about 8 more people per 100 felt better and 2 more had confirmed pneumonia.</strong> Both groups took the same two other inhaled drugs. We matched the follow-up periods. The reports grouped people differently, so we still can’t tell how many improved without a pneumonia record. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/ETHOS_YEAR.md">Which two counts do we need?</a></p>
+
+  </div>
+
+    <figure>
+      <a class="enlarge" href="ethos-year.svg" aria-label="Open full-size chart. At one year, 44.2% with budesonide and 36.5% without reported better breathing and daily life. Confirmed pneumonia affected 4.2% versus 2.3%. Serious cases affected 3.0% versus 1.3%.">
+        <img src="ethos-year.svg" width="540" height="480" alt="At one year, 44.2% with budesonide and 36.5% without reported better breathing and daily life. Confirmed pneumonia affected 4.2% versus 2.3%. Serious cases affected 3.0% versus 1.3%.">
+      </a>
+      <figcaption>
+        <details><summary>View as a table</summary><table><caption>Adding budesonide for one year</caption><thead><tr><th scope="col">Outcome</th><th scope="col">With budesonide</th><th scope="col">Two drugs alone</th></tr></thead><tbody><tr><th scope="row">Breathing and daily life improved</th><td data-label="With budesonide">44.2%</td><td data-label="Two drugs alone">36.5%</td></tr><tr><th scope="row">Confirmed pneumonia</th><td data-label="With budesonide">4.2%</td><td data-label="Two drugs alone">2.3%</td></tr><tr><th scope="row">Serious confirmed pneumonia</th><td data-label="With budesonide">3.0%</td><td data-label="Two drugs alone">1.3%</td></tr></tbody></table></details>
+        <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/ethos_year/rates.csv">Source data</a>
       </figcaption>
     </figure>
 </section>
@@ -208,7 +226,7 @@
   <div>
     <p class="eyebrow">Our check on benefit and harm</p>
     <h2>What changed over the same 24 weeks?</h2>
-    <p><strong>How many improved without a pneumonia record?</strong> At 24 weeks we found <strong>0.7 to 15.1 more per 100</strong> with budesonide across the possible ways to match the trial records. The reports count people differently. Chance could explain the difference, and it could disappear when we include responses after people stopped treatment. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/INHALER_BENEFIT.md">See how we matched the reports</a></p>
+    <p><strong>What about the first 24 weeks?</strong> With budesonide, <strong>0.7 to 15.1 more per 100</strong> improved without a confirmed pneumonia record. The reports count people differently. Chance could explain the difference, and it could disappear when we include responses after people stopped treatment. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/INHALER_BENEFIT.md">See how we matched the reports</a></p>
 
   </div>
   <figure>
