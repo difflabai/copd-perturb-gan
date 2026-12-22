@@ -2,7 +2,7 @@
 
 **Pneumonia was more common when budesonide was added.** That triggered a check in this project. Our flag carries no information about regulatory status.
 
-**Budesonide still has the clearest daily-life result of the three drugs we picked.** In ETHOS, about eight more people per 100 reported a meaningful improvement. We found no clear increase in people leaving because of an adverse event. Counting exits alone would have missed the pneumonia difference.
+**Budesonide still has the clearest daily-life result of the three drugs we picked.** In ETHOS, about eight more people per 100 reported a meaningful improvement [at one year](ETHOS_YEAR.md). We found no clear increase in people leaving because of an adverse event. Counting exits alone would have missed the pneumonia difference.
 
 ![People leaving after an adverse event per 100. We estimated 0.45 fewer with umeclidinium, 1.4 fewer with budesonide and 1.1 fewer with indacaterol. All three ranges include no difference.](../../../docs/completion.svg)
 
@@ -15,13 +15,14 @@
 | Outcome | With budesonide | Without | Difference per 100 (95% interval) |
 | --- | ---: | ---: | --- |
 | [Breathing and daily life improved by week 24](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/212122Orig1s000MultidisciplineR.pdf#page=67) | 1,068/2,119 | 893/2,096 | +7.8 (+4.8 to +10.8) |
+| [Breathing and daily life improved at week 52](https://des-pneumo.org/wp-content/uploads/2020/09/Rabe-ETHOS-nejmoa1916046_appendix.pdf#page=28) | 937/2,119 | 766/2,096 | +7.7 (+4.7 to +10.6) |
 | [Confirmed pneumonia over 52 weeks](https://des-pneumo.org/wp-content/uploads/2020/09/Rabe-ETHOS-nejmoa1916046_appendix.pdf#page=32) | 90/2,144 | 48/2,125 | +1.94 (+0.88 to +3.02) |
 | [Left because of an adverse event](https://clinicaltrials.gov/study/NCT02465567?tab=results) | 118/2,157 | 147/2,143 | −1.39 (−2.84 to +0.05) |
 | [Did not finish for any reason](completion/outcomes.csv) | 449/2,157 | 563/2,143 | −5.46 (−7.98 to −2.92) |
 
 Improvement meant a drop of at least four points on a lung health survey. Lack of benefit accounted for [103 versus 171 departures](completion/reasons.csv). Serious events overall affected 426/2,144 versus 433/2,125. A specific harm can increase even when the totals are close.
 
-**What would change our decision?** Link improvement, pneumonia and time on treatment for the same people at the same visit. Separate current and former smokers and prior flare-ups. The [available totals](INHALER_BENEFIT.md) cannot tell us exactly how often someone improved without pneumonia. Our [separate bone model](INHALER_BONE.md) raised a different question. [One year of fractures](INHALER_TRIALS.md) looked similar. The longer study lacked paired X-rays for nearly half the participants.
+**What would change our decision?** Link improvement, pneumonia and time on treatment for the same people at the same visit. Separate current and former smokers and prior flare-ups. We checked [both outcomes at one year](ETHOS_YEAR.md), including time on treatment. We still need the overlap among the 937 and 766 people who improved. The [earlier comparison](INHALER_BENEFIT.md) covers 24 weeks. Our [separate bone model](INHALER_BONE.md) raised a different question. [One year of fractures](INHALER_TRIALS.md) looked similar. The longer study lacked paired X-rays for nearly half the participants.
 
 ## Did the other picks hold up?
 

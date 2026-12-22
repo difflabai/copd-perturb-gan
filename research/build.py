@@ -12,6 +12,7 @@ from string import Template
 from xml.etree import ElementTree as ET
 
 from charts import Chart
+from treatment.current_v17 import ethos_year_chart
 from treatment.current_v17 import target_forecast_chart
 from treatment.current_v17 import matched_reports_chart
 from treatment.current_v17 import diabetes_choice_chart
@@ -258,7 +259,7 @@ def treatment_guide():
 def feature(name, body, path, chart, title, models):
     blocks = body.split("\n\n")
     if name == "Drug search":
-        if len(blocks) != 49:
+        if len(blocks) != 52:
             raise ValueError("Missing responder comparison")
         primary_head, primary_text, primary_notes, primary_figure = blocks[:4]
         del blocks[:4]
@@ -311,6 +312,19 @@ def feature(name, body, path, chart, title, models):
             marks=[],
             height=matched_evidence_chart.HEIGHT,
             source=matched_evidence_chart.SOURCE,
+        )
+        year_head, year_text, year_figure = blocks[4:7]
+        del blocks[4:7]
+        if not year_head.startswith("### ") or "ETHOS_YEAR.md" not in year_text:
+            raise ValueError("Missing ETHOS one-year comparison")
+        year = Chart(
+            title=ethos_year_chart.TITLE,
+            subtitle=ethos_year_chart.SUBTITLE,
+            columns=ethos_year_chart.COLUMNS,
+            rows=ethos_year_chart.rows(),
+            marks=[],
+            height=ethos_year_chart.HEIGHT,
+            source=ethos_year_chart.SOURCE,
         )
         exit_head, exit_text, exit_figure = blocks[6:9]
         del blocks[6:9]
@@ -440,6 +454,14 @@ def feature(name, body, path, chart, title, models):
     {render(comparison)}
   </div>
 {chart_html(trial_figure, LEAD, clinical_chart())}
+</section>
+<section class="wrap priority" id="ethos-year">
+  <div>
+    <p class="eyebrow">Our one-year check</p>
+    <h2>{escape(year_head[4:])}</h2>
+    {render(year_text)}
+  </div>
+{chart_html(year_figure, "ethos-year.svg", year)}
 </section>
 <section class="wrap priority" id="trial-exits">
   <div>
@@ -695,6 +717,7 @@ def build():
         ROOT / "docs/diabetes-choice.svg": diabetes_choice_chart.render(),
         ROOT / "docs/matched-reports.svg": matched_reports_chart.render(),
         ROOT / "docs/target-forecast.svg": target_forecast_chart.render(),
+        ROOT / "docs/ethos-year.svg": ethos_year_chart.render(),
         ROOT / "docs/same-question.svg": matched_evidence_chart.render(),
         ROOT / "docs/rank-transfer.svg": rank_transfer_chart.render(),
         ROOT / "docs/response.svg": response_chart.render(),
