@@ -16,6 +16,12 @@
 
 ![Of 15 drug pairs, comparable results rose from zero to one for lung-related hospital stays and from one to four for breathing tests. Neither survey supported a choice.](docs/blood-pressure.svg)
 
+### We found more COPD reports. Did they change our pick?
+
+**No.** Our model chose empagliflozin over sitagliptin. Their trial had just one serious COPD report. Across 30 diabetes trials we could compare nine drug pairs. Changing one person’s record could change the result for seven. Our model missed both of the others. [Check the 30 trials](research/treatment/current_v17/MATCHED_REPORTS.md)
+
+![Of 18 drug pairs, nine had a lower rate of serious COPD reports on one drug. Only two kept the same lead when we changed one case. Every trial was consistent with chance.](docs/matched-reports.svg)
+
 ### Our search picked three established COPD drugs.
 
 **We found no new treatment.** Of six drugs, our model picked three that improved a score for breathing and daily life. Choosing the three largest trials gave the same drugs in the same order.
