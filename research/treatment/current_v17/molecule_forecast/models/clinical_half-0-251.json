@@ -1,0 +1,62 @@
+{
+  "arm": "clinical_half",
+  "center": null,
+  "drugs": 5,
+  "fold": 0,
+  "held": "copd",
+  "matrix": "c579b1652b08d8c4252566c3500b145f1fd585ba9eaa49f7f2de96297cfaced2",
+  "records": [
+    {
+      "draws": "a6157a7a54ba4f432fb858e9f7d7e4e21eb74991907de2db1a69aff537cf733d",
+      "params": "e6254f89dfd11fdd955616600074a3e8e08051499c0ccb7b3b064c03e81db91e",
+      "step": 0
+    },
+    {
+      "draws": "d3eea5152b3591d46b73a8a5096a7f6d132564fb12d5bbb767f547ea586b3c22",
+      "params": "01fdaa8db6ae6e735389f95435dac8a3ca253664ef76da79a239370bdb38979a",
+      "step": 750
+    },
+    {
+      "draws": "1efb052a8462daa3e2ba9c0858a3568351e6f6a6053d2389ce7a7e24ddcee283",
+      "params": "5541cef88590991a5df57ec1db89a45a8991c3a618bbaed68c6e52aadd504107",
+      "step": 1500
+    },
+    {
+      "draws": "9c265708b77ad3724f4f67457dd11c57c04759e8024116b5af85e8a3513f0342",
+      "params": "1770f66a4ff8ba5a61cca401d1132f880eb786e900a21bcf0b99f06018ac5f7b",
+      "step": 3000
+    }
+  ],
+  "release": "b1857b98dd0f803539a25109605247c46ac63900634ab332b5eb98831839242c",
+  "sd": [
+    78.08356421168286,
+    2.527785954809729
+  ],
+  "seed": 251,
+  "source": {
+    "active_release.py": "80c7c320bcf4236c9ea3888f8f5be8d91fea2f41d05a1af5349e6dd4b5635a59",
+    "formulation.active.json": "43c60d7dc98483310148f83eb5f0d6181f0b196d88cafc8291b0ec74d7aadb15",
+    "linked_distance.py": "9596167392d0e0d3b1c19c66f77ec2b8ed93de737d7ff8ad3c561faa3e00f5aa",
+    "linked_fit.py": "09fef3833a8a6d7665b2305746b22754892735f610e58bf11fa1542dff2324e7",
+    "molecule_fit.py": "5cbcf2216ea22d6d27feb2df221bacf401e72434e579e6e84775a6f4ac0a79f7",
+    "outside_fit.py": "77c1f32f8e1f2687d1408e704b0a0964463b366b90b7b0fe3710bc18c8c39b1a",
+    "sources.json": "55d6607c42a3384ce722e3afbf665da9796cef416360fe2e07271eacff610f13"
+  },
+  "status": "ok",
+  "train": [
+    "NCT00567996",
+    "NCT00677807",
+    "NCT00949975",
+    "NCT01023516",
+    "NCT01054170",
+    "NCT01218126",
+    "NCT01712516",
+    "NCT01727141",
+    "NCT02299375",
+    "NCT04072887",
+    "NCT04268823",
+    "NCT04535986",
+    "NCT04542057"
+  ],
+  "weights": "5e2751efd40b9b65e7e70899c585780ed8e0ad03ae04a6dcf5300f361d4eb136"
+}
