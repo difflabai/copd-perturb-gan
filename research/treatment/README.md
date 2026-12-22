@@ -8,6 +8,39 @@
 
 ![At 26 weeks, 10.5, 10.1, 13.2 and 3.9 more people per 100 improved with glycopyrronium powder than with placebo. The fourth result and the one-year estimate of 3.5 were uncertain.](../../docs/same-question.svg)
 
+<!-- treatment guide -->
+
+## We found no new use for a medicine.
+
+### What we’d check next
+
+We’d study **empagliflozin** in people who already need it and have COPD. Trials of similar medicines suggested fewer serious COPD events. Chance could explain the follow-up results. We need direct counts of treated flare-ups. [Compare the diabetes drugs](current_v17/METABOLIC.md)
+
+### What could change the decision?
+
+Adding **budesonide** to two inhaled medicines helped more people feel better by week 24. Over a year, pneumonia affected about 4 in 100 with budesonide and 2 in 100 without. That difference triggered our flag. [See the benefit and the risk](current_v17/COMPLETION.md)
+
+### Did the model help?
+
+We found the glycopyrronium result by matching trials. With **ParticleGAN and Google’s CellGemma**, we predicted how much better people would feel. Airflow alone gave a closer answer for 8 of 14 medicines. [See where the model missed](current_v17/MOLECULE_FORECAST.md)
+
+<!-- end treatment guide -->
+
+[Open the illustrated report](https://difflabai.github.io/copd-perturb-gan/) · [Look up a medicine](https://difflabai.github.io/copd-perturb-gan/#medicines) · [What to share](SHARE.md) · [Study guide](../../STUDY_GUIDE.md)
+
+<details>
+<summary>What did the other inhaler trials find?</summary>
+
+## Could a blood pressure drug prevent COPD hospital stays?
+
+**We still can’t tell.** ParticleGAN and CellGemma picked lisinopril over losartan. Matching people on their other blood pressure medicines gave us 643 people to compare, up from 451. Too few had a lung-related hospital stay to tell which drug helped more. We recovered a comparison of amlodipine and hydrochlorothiazide. The difference was small and uncertain. [Check the results, including trouble climbing stairs](current_v17/BLOOD_PRESSURE.md)
+
+![Of 15 drug pairs, comparable results rose from zero to one for lung-related hospital stays and from one to four for breathing tests. Neither survey supported a choice.](../../docs/blood-pressure.svg)
+
+## Did the cell scores alone pick glycopyrronium?
+
+The same ParticleGAN settings we used for Alzheimer’s added revefenacin to the list. Two of four picks had favorable results, matching a simple choice by trial size. Glycopyrronium still ranked 21st of 25. [See all five rankings](current_v17/FORMULATION_CHECK.md)
+
 ## Which inhalers did we pick first?
 
 **Our search picked three established COPD drugs.** **We found no new treatment.** Of six drugs, our model picked three that improved a score for breathing and daily life. Choosing the three largest trials gave the same drugs in the same order.
@@ -38,7 +71,7 @@
 
 ## Did better airflow mean easier daily life?
 
-**We got the direction right in 18 of 21 trials.** So did always picking the first treatment in our table. ParticleGAN missed all three gaps of four points or more on a 100-point lung health survey. [One inhaler comparison](current_v17/OUTSIDE.md) gave a more useful answer. In people with a recent flare-up, about **49 in 100** improved by at least four points on indacaterol with glycopyrronium versus **44 in 100** on salmeterol with fluticasone.
+**We got the direction right in 18 of 21 trials.** So did always picking the first treatment in our table. ParticleGAN missed all three gaps of four points or more on a 100-point lung health survey. [One inhaler comparison](current_v17/OUTSIDE.md) gave a more useful answer. In people with a recent flare-up, about **49 in 100** improved by at least four points on indacaterol with glycopyrronium versus **44 in 100** on salmeterol with fluticasone. **Did the cell model help?** We hid whole drug families from training. Across 14 drugs, the combined forecast missed the survey benefit by 1.75 points on average. [Airflow alone missed by 1.43](current_v17/MOLECULE_FORECAST.md).
 
 ![Indacaterol with glycopyrronium had a small average advantage. ParticleGAN predicted 0.83 and 0.73 points in two trials. People reported 0.80 and 1.20. An extra check gave 1.21 versus 1.23.](../../docs/outside.svg)
 
@@ -70,9 +103,14 @@
 
 [Open the report](https://difflabai.github.io/copd-perturb-gan/) · [Look up 529 medicines](https://difflabai.github.io/copd-perturb-gan/#medicines) · [Compare the three searches](https://difflabai.github.io/copd-perturb-gan/searches/)
 
+</details>
+
 ## Did the lab screen find a lead?
 
 **No drug passed both lab checks.** Of **529 medicines**, 170 fell short and 359 lacked enough data.
+
+<details>
+<summary>How we checked the lab results</summary>
 
 ![COPD. Of 529 medicines, 0 passed both checks, 170 fell short and 359 had too little data.](../../docs/decision.svg)
 
@@ -91,9 +129,14 @@ We checked medicines listed in the US or Canada. We needed two reliable lab read
 
 </details>
 
+</details>
+
 ## What did ParticleGAN add?
 
 **ParticleGAN 0.19.1 reproduced all 18 current fits.** For donors left out of training, the default model had 1.9% more error than a simple average when predicting the difference between lung cell groups. Even the measured difference reversed in a second study. [What we fixed](current_v17/LABELS.md) · [See the errors and repeat the training](current_v17/RELEASE.md#run-the-current-training-comparison) The tissue profiles from ParticleGAN 0.19.0 matched exactly.
+
+<details>
+<summary>Compare the model tests and all earlier rankings</summary>
 
 **The latest release fixed the crash and kept all 20 picks.** With every training family available, 13 passed the two airway lab tests. A simpler rule found 16. [Check the ParticleGAN 0.19.1 replay](current_v17/RIDGE.md)
 
@@ -136,7 +179,10 @@ We checked medicines listed in the US or Canada. We needed two reliable lab read
 
 </details>
 
-## Check the evidence
+</details>
+
+<details>
+<summary>Check the evidence and earlier studies</summary>
 
 [Serious flare-ups and losartan](trial_events/README.md) · [Lung function after quitting](current_v17/FORMER.md) · [Breathing training](activity/README.md)
 
@@ -145,3 +191,5 @@ We checked medicines listed in the US or Canada. We needed two reliable lab read
 [Drug levels](levels/README.md) · [Growth tests](growth_transfer/README.md) · [Patient comparisons](trial_effects/TRIALS.md) · [Comparing models](transfer/README.md)
 
 [How to run the studies](../../STUDY_GUIDE.md) · [All comparisons](../../RESEARCH.md) · [Earlier pull requests](previous.csv)
+
+</details>
