@@ -4,6 +4,8 @@
 
 **Keep glycopyrronium in the comparison.** The [four trials we matched](MATCHED_EVIDENCE.md) tell us more than this model about whether people noticed a difference. They leave open how long the benefit lasts and whether this inhaler is better than tiotropium.
 
+**We tried a different way of reading the model.** It looked better at first. With eight new runs it missed by 1.63 points on average. Airflow alone missed by 1.43. [See what happened when we gave every drug the same score](FORECAST_STABILITY.md)
+
 ## How much did we miss?
 
 For [GLOW7](https://pmc.ncbi.nlm.nih.gov/articles/PMC4293291/), the model saw a 136 mL improvement in airflow at 26 weeks, calculated from the [registry averages](https://clinicaltrials.gov/study/NCT01566604?tab=results). It had no examples from the family that included glycopyrronium, tiotropium, aclidinium and revefenacin. We asked how far ahead of placebo people would score on average on a survey about breathing and daily life.

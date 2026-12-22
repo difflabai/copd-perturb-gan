@@ -57,6 +57,16 @@ class ReportTests(unittest.TestCase):
         for name in ("README.md", "RESEARCH.md", "research/treatment/README.md", "docs/index.html"):
             self.assertIn("current_v17/MOLECULE_FORECAST.md", (ROOT / name).read_text())
 
+    def test_stability_chart(self):
+        from treatment.current_v17 import stability_chart as chart
+        figure = chart.render()
+        self.assertEqual((ROOT / "docs/forecast-stability.svg").read_text(), figure)
+        self.assertEqual(ET.fromstring(figure).findtext("{*}title"), chart.TITLE)
+        self.assertIn("docs/forecast-stability.svg", (ROOT / "research/treatment/current_v17/FORECAST_STABILITY.md").read_text())
+        self.assertEqual(len(list(chart.results(chart.data()))), 4)
+        with self.assertRaises(ValueError):
+            list(chart.results([r for r in chart.data() if r["method"] != "origin"]))
+
     def test_matched_evidence(self):
         chart = matched_evidence_chart
         site = (ROOT / "docs/index.html").read_text()

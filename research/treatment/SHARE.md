@@ -20,7 +20,7 @@
 
 We used the same release of ParticleGAN across the projects. We combined its predictions with CellGemma’s, then checked against outcomes in drug families excluded from training.
 
-* [COPD](current_v17/MOLECULE_FORECAST.md) — Airflow alone gave a closer estimate for 8 of 14 medicines.
+* [COPD](current_v17/MOLECULE_FORECAST.md) — Airflow alone gave a closer estimate for 8 of 14 medicines. The [extra eight runs](current_v17/FORECAST_STABILITY.md) did better when we hid which drug had which score.
 * [Osteoporosis](https://github.com/difflabai/osteoporosis-perturb-gan/blob/main/research/treatment/current_v17/MOLECULE_FORECAST.md) — Hip density alone was closer for 6 of 9.
 * [Alzheimer’s](https://github.com/difflabai/alz-perturb-gan/blob/main/research/treatment/current_v17/MOLECULE_FORECAST.md) — Average error was 1.65 points on a 100-point daily skills scale. Predicting no difference missed by 1.67.
 
