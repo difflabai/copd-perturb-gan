@@ -13,7 +13,7 @@ import decision
 from treatment.acetylcysteine import conditional_display
 import explorer
 import figures
-from treatment.current_v17 import rank_transfer_chart, completion_chart, response_chart, outside_chart, calibration_chart, inverse_chart, inhaler_bone_chart, other_trials_chart, linked_chart, notation_chart, metabolic_chart, revefenacin_chart, inhaler_benefit_chart, inhaler_decoder_chart, prior_chart, attainable_chart, expanded_chart
+from treatment.current_v17 import matched_evidence_chart, rank_transfer_chart, completion_chart, response_chart, outside_chart, calibration_chart, inverse_chart, inhaler_bone_chart, other_trials_chart, linked_chart, notation_chart, metabolic_chart, revefenacin_chart, inhaler_benefit_chart, inhaler_decoder_chart, prior_chart, attainable_chart, expanded_chart
 from treatment.plate_order import rank_figure
 from build import Anchors, clinical_chart, comparators_chart, everyday_chart, full_chart, inhaler_chart, second_gene_chart, study
 from charts import bars, read
@@ -22,6 +22,29 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class ReportTests(unittest.TestCase):
+    def test_matched_evidence(self):
+        chart = matched_evidence_chart
+        site = (ROOT / "docs/index.html").read_text()
+        self.assertEqual((ROOT / "docs/same-question.svg").read_text(), chart.render())
+        self.assertIn("<h1>We found a benefit our COPD ranking missed.</h1>", site)
+        self.assertEqual(site.count("<h1>"), 1)
+        self.assertEqual(site.count('src="same-question.svg"'), 1)
+        self.assertLess(site.index('id="drug-search"'), site.index('src="same-question.svg"'))
+        self.assertLess(site.index('src="same-question.svg"'), site.index('id="initial-search"'))
+        self.assertLess(site.index('id="initial-search"'), site.index('id="trial-exits"'))
+        self.assertIn("current_v17/MATCHED_EVIDENCE.md", site)
+        self.assertIn(chart.SOURCE, site)
+        self.assertEqual(len(chart.rows()), 5 if chart.LUNG else 3)
+        self.assertEqual(ET.fromstring(chart.render()).findtext("{*}title"), chart.TITLE)
+        for item in chart.rows():
+            self.assertEqual(len(item), len(chart.COLUMNS))
+            self.assertIn(item[0], site)
+        for path in ("README.md", "research/treatment/README.md", "RESEARCH.md"):
+            overview = (ROOT / path).read_text()
+            self.assertIn("We found a benefit our COPD ranking missed.", overview)
+            self.assertEqual(overview.count("docs/same-question.svg"), 1)
+            self.assertIn("MATCHED_EVIDENCE.md", overview)
+
     def test_preference_search(self):
         chart = rank_transfer_chart
         self.assertEqual((ROOT / "docs/rank-transfer.svg").read_text(), chart.render())
@@ -623,12 +646,12 @@ class MedicineTests(unittest.TestCase):
     def test_verdict_before_other_tests(self):
         title = "Our search picked three established COPD drugs."
         site = (ROOT / "docs/index.html").read_text()
-        self.assertIn(f"<h1>{title}</h1>", site)
+        self.assertIn(f"<h2>{title}</h2>", site)
         self.assertLess(site.index(title), site.index('src="comparators.svg"'))
         self.assertLess(site.index('src="comparators.svg"'), site.index('id="trial-question"'))
         self.assertLess(site.index('id="trial-question"'), site.index('src="decision.svg"'))
         self.assertIn(clinical_chart().table(), site)
-        self.assertIn("research.css?v=rank-22", site)
+        self.assertIn("research.css?v=trials-22", site)
         for row in ET.fromstring(clinical_chart().table()).findall("./tbody/tr"):
             self.assertEqual(tuple(el.attrib["data-label"] for el in row.findall("td")), clinical_chart().columns[1:])
         self.assertEqual((ROOT / "docs/everyday.svg").read_text(), everyday_chart.render())
@@ -674,9 +697,12 @@ class MedicineTests(unittest.TestCase):
             if "repurpose/" in path:
                 self.assertIn("No drug passed both lab checks.", doc[:220])
             else:
-                self.assertIn(title, doc[:220])
+                self.assertIn("We found a benefit our COPD ranking missed.", doc[:220])
+                self.assertIn(title, doc)
             if "repurpose/" not in path:
-                alt = next(l for l in doc.splitlines() if l.startswith("!["))
+                images = [line for line in doc.splitlines() if line.startswith("![")]
+                self.assertIn("same-question.svg", images[0])
+                alt = images[1]
                 self.assertIn("comparators.svg", alt)
                 self.assertIn("No drug passed both lab checks.", doc)
                 self.assertIn("ParticleGAN 0.19.0", doc)

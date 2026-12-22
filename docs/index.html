@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>COPD · Our search picked three established COPD drugs. · DiffLab</title>
-<meta name="description" content="We found no new treatment. Of six drugs, our model picked three that improved a score for breathing and daily life. Choosing the three largest trials gave the same drugs in the same order.">
+<title>COPD · We found a benefit our COPD ranking missed. · DiffLab</title>
+<meta name="description" content="Glycopyrronium helped some people feel better at six months. We matched four trials of the same powder inhaler in current or former smokers. In three, 10 to 13 more people per 100 improved than with placebo. The fourth found 4 more, with room for no difference.">
 <link rel="icon" href="brand/favicon-32.png">
 <link rel="stylesheet" href="brand/tokens.css">
 <link rel="stylesheet" href="brand/fonts.css">
-<link rel="stylesheet" href="research.css?v=rank-22">
+<link rel="stylesheet" href="research.css?v=trials-22">
 </head>
 <body>
 <a class="skip" href="#report-start">Skip to findings</a>
@@ -31,11 +31,36 @@
 <section class="lead" id="drug-search">
   <div class="wrap comparison">
     <div class="finding">
-      <p class="eyebrow">Did we find a new way to make breathing easier in COPD?</p>
-      <h1>Our search picked three established COPD drugs.</h1>
-      <p><strong>We found no new treatment.</strong> Of six drugs, our model picked three that improved a score for breathing and daily life. Choosing the three largest trials gave the same drugs in the same order.</p>
+      <p class="eyebrow">Can an existing drug help people with COPD feel better?</p>
+      <h1>We found a benefit our COPD ranking missed.</h1>
+      <p><strong>Glycopyrronium helped some people feel better at six months.</strong> We matched four trials of the same powder inhaler in current or former smokers. In three, 10 to 13 more people per 100 improved than with placebo. The fourth found 4 more, with room for no difference.</p>
 
     </div>
+
+    <figure>
+      <a class="enlarge" href="same-question.svg" aria-label="Open full-size chart. At 26 weeks, 10.5, 10.1, 13.2 and 3.9 more people per 100 improved with glycopyrronium powder than with placebo. The fourth result and the one-year estimate of 3.5 were uncertain.">
+        <img src="same-question.svg" width="540" height="519" alt="At 26 weeks, 10.5, 10.1, 13.2 and 3.9 more people per 100 improved with glycopyrronium powder than with placebo. The fourth result and the one-year estimate of 3.5 were uncertain.">
+      </a>
+      <figcaption>
+        <details><summary>View as a table</summary><table><caption>How many more felt better?</caption><thead><tr><th scope="col">Study</th><th scope="col">Inhaler</th><th scope="col">Placebo</th><th scope="col">Extra per 100</th><th scope="col">p</th></tr></thead><tbody><tr><th scope="row">GLOW1 · 26 weeks</th><td data-label="Inhaler">56.8%</td><td data-label="Placebo">46.3%</td><td data-label="Extra per 100">10.5</td><td data-label="p">0.006</td></tr><tr><th scope="row">GLOW2 · 26 weeks</th><td data-label="Inhaler">58.9%</td><td data-label="Placebo">48.8%</td><td data-label="Extra per 100">10.1</td><td data-label="p">0.006</td></tr><tr><th scope="row">GLOW7 · 26 weeks</th><td data-label="Inhaler">68.1%</td><td data-label="Placebo">54.9%</td><td data-label="Extra per 100">13.2</td><td data-label="p">&lt;0.05</td></tr><tr><th scope="row">SHINE · 26 weeks</th><td data-label="Inhaler">60.5%</td><td data-label="Placebo">56.6%</td><td data-label="Extra per 100">3.9</td><td data-label="p">0.403</td></tr><tr><th scope="row">GLOW2 · 52 weeks</th><td data-label="Inhaler">54.3%</td><td data-label="Placebo">50.8%</td><td data-label="Extra per 100">3.5</td><td data-label="p">0.312</td></tr></tbody></table></details>
+        <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/same_question/response.csv">Source data</a>
+      </figcaption>
+    </figure>
+    <div class="context">
+      <p><strong>Our 25-drug search left it off the shortlist.</strong> ParticleGAN underestimated the benefit in both trials we scored. We saw no clear advantage over tiotropium. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/MATCHED_EVIDENCE.md">Check the one-year result, harms and forecasts</a></p>
+
+    </div>
+  </div>
+</section>
+<section class="wrap priority" id="initial-search">
+  <div>
+    <p class="eyebrow">Our earlier drug search</p>
+    <h2>Our search picked three established COPD drugs.</h2>
+    <p><strong>We found no new treatment.</strong> Of six drugs, our model picked three that improved a score for breathing and daily life. Choosing the three largest trials gave the same drugs in the same order.</p>
+
+    <p><strong>Budesonide</strong> stood out. At 24 weeks, <strong>50 in 100</strong> improved by at least four points when it was added to two inhaled drugs, compared with <strong>43 in 100</strong> on the two alone. Over a year, pneumonia was more common with budesonide (4.2% vs 2.3%). <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/COMPARATORS.md">Compare the trials</a></p>
+
+  </div>
 
     <figure>
       <a class="enlarge" href="comparators.svg" aria-label="Open full-size chart. Our top three were umeclidinium, budesonide and indacaterol. All had a possible benefit. Ranking by trial size found the same three. Measured tissue put budesonide fifth.">
@@ -46,11 +71,6 @@
         <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/comparators/results.csv">Source data</a>
       </figcaption>
     </figure>
-    <div class="context">
-      <p><strong>Budesonide</strong> stood out. At 24 weeks, <strong>50 in 100</strong> improved by at least four points when it was added to two inhaled drugs, compared with <strong>43 in 100</strong> on the two alone. Over a year, pneumonia was more common with budesonide (4.2% vs 2.3%). <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/COMPARATORS.md">Compare the trials</a></p>
-
-    </div>
-  </div>
 </section>
 <section class="wrap priority" id="trial-exits">
   <div>
