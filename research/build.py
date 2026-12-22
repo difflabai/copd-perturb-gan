@@ -12,6 +12,7 @@ from string import Template
 from xml.etree import ElementTree as ET
 
 from charts import Chart
+from treatment.current_v17 import diabetes_choice_chart
 from treatment.current_v17 import formulation_chart
 from treatment.current_v17 import stability_chart
 from treatment.current_v17 import comparators_chart, everyday_chart, full_chart, inhaler_chart, second_gene_chart
@@ -344,7 +345,7 @@ def feature(name, body, path, chart, title, models):
             rv_head, rv_text, rv_figure, follow, evidence,
             lab, counts, lab_figure, update, checks, scope, links,
         ) = blocks
-        if not metabolic_figure.startswith("![") or not metabolic_figure.endswith("](docs/metabolic.svg)"):
+        if not metabolic_figure.startswith("![") or not metabolic_figure.endswith("](docs/diabetes-choice.svg)"):
             raise ValueError("Missing diabetes medicine comparison")
         extra = Chart(
             title=inhaler_bone_chart.TITLE,
@@ -450,13 +451,13 @@ def feature(name, body, path, chart, title, models):
 </section>
 <section class="wrap priority" id="diabetes-medicines">
   <div>
-    <p class="eyebrow">Looking for a new use</p>
+    <p class="eyebrow">Comparing diabetes medicines</p>
     <h2>{escape(metabolic_head[4:])}</h2>
     {render(metabolic_text)}
   </div>
   <figure>
-    <a class="enlarge" href="metabolic.svg" aria-label="Open full-size chart. {metabolic_alt}">
-      <img src="metabolic.svg" width="540" height="550" alt="{metabolic_alt}">
+    <a class="enlarge" href="diabetes-choice.svg" aria-label="Open full-size chart. {metabolic_alt}">
+      <img src="diabetes-choice.svg" width="540" height="479" alt="{metabolic_alt}">
     </a>
   </figure>
 </section>
@@ -647,6 +648,7 @@ def build():
         ROOT / "docs/blood-pressure.svg": blood_pressure_chart.render(),
         ROOT / "docs/forecast-stability.svg": stability_chart.render(),
         ROOT / "docs/formulation-check.svg": formulation_chart.render(),
+        ROOT / "docs/diabetes-choice.svg": diabetes_choice_chart.render(),
         ROOT / "docs/same-question.svg": matched_evidence_chart.render(),
         ROOT / "docs/rank-transfer.svg": rank_transfer_chart.render(),
         ROOT / "docs/response.svg": response_chart.render(),

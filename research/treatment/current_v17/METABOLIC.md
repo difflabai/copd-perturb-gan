@@ -1,5 +1,7 @@
 # Is there a diabetes drug worth studying for COPD?
 
+[See our later direct comparison of two kinds of diabetes medicine](DIABETES_CHOICE.md)
+
 **Yes, as a research question.** We’d check whether people who already need an SGLT drug, have smoking-related COPD and take **empagliflozin** have fewer treated flare-ups than people on a suitable alternative. We can’t tell whether it makes breathing easier, slows lung damage or helps people stay active. **No new treatment follows from these results.**
 
 **What we found.** A serious report labeled COPD was less common on an SGLT drug in 10 of 12 initial trials and 16 of 24 informative follow-up trials. The new results alone could be chance. The first drug that stood out, **canagliflozin**, lost most of its apparent advantage. Empagliflozin, our actual model pick, had a similar direction both times. The evidence can’t distinguish it from other drugs in the group.

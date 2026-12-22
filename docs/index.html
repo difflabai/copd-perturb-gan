@@ -52,7 +52,7 @@
     </div>
   </div>
 </section>
-<section class="wrap answer-guide" id="treatment-guide"><h2>We found no new use for a medicine.</h2><div class="answers"><section><h3>What we’d check next</h3><p>We’d study <strong>empagliflozin</strong> in people who already need it and have COPD. Trials of similar medicines suggested fewer serious COPD events. Chance could explain the follow-up results. We need direct counts of treated flare-ups. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/METABOLIC.md">Compare the diabetes drugs</a></p>
+<section class="wrap answer-guide" id="treatment-guide"><h2>We found no new use for a medicine.</h2><div class="answers"><section><h3>What we’d check next</h3><p>For people with diabetes and COPD, we’d test whether <strong>empagliflozin</strong> prevents flare-ups. Our model picked it over sitagliptin. Their trial had just one serious COPD report. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/DIABETES_CHOICE.md">Why the question remains open</a></p>
 </section><section><h3>What could change the decision?</h3><p>Adding <strong>budesonide</strong> to two inhaled medicines helped more people feel better by week 24. Over a year, pneumonia affected about 4 in 100 with budesonide and 2 in 100 without. That difference triggered our flag. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/COMPLETION.md">See the benefit and the risk</a></p>
 </section><section><h3>Did the model help?</h3><p>We found the glycopyrronium result by matching trials. With <strong>ParticleGAN and Google’s CellGemma</strong>, we predicted how much better people would feel. Airflow alone gave a closer answer for 8 of 14 medicines. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/MOLECULE_FORECAST.md">See where the model missed</a></p>
 </section></div></section>
@@ -201,14 +201,14 @@
 </section>
 <section class="wrap priority" id="diabetes-medicines">
   <div>
-    <p class="eyebrow">Looking for a new use</p>
-    <h2>Could a diabetes drug prevent COPD flare-ups?</h2>
-    <p><strong>Worth a direct test.</strong> Serious reports labeled COPD were less common on SGLT drugs in 16 of 24 follow-up trials that recorded any. Chance could explain the difference. We also saw more reports of a dangerous acid buildup in the blood. Our model’s top pick, <strong>empagliflozin</strong>, needs a trial measuring flare-ups. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/METABOLIC.md">Compare the evidence</a></p>
+    <p class="eyebrow">Comparing diabetes medicines</p>
+    <h2>Can diabetes medicines prevent COPD attacks?</h2>
+    <p>Our model chose <strong>empagliflozin</strong> over sitagliptin. Only one person had a serious COPD report in their direct trial. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/DIABETES_CHOICE.md">See the 11 trials</a> · <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/current_v17/METABOLIC.md">Check the earlier placebo comparison and harms</a></p>
 
   </div>
   <figure>
-    <a class="enlarge" href="metabolic.svg" aria-label="Open full-size chart. Serious COPD reports in new trials. The odds ratios were 0.92 for canagliflozin, 0.72 for SGLT drugs together and 0.68 for empagliflozin. Every 95% interval includes equal odds.">
-      <img src="metabolic.svg" width="540" height="550" alt="Serious COPD reports in new trials. The odds ratios were 0.92 for canagliflozin, 0.72 for SGLT drugs together and 0.68 for empagliflozin. Every 95% interval includes equal odds.">
+    <a class="enlarge" href="diabetes-choice.svg" aria-label="Open full-size chart. Three trials listed serious COPD reports. There were none with empagliflozin and one with sitagliptin in their direct trial.">
+      <img src="diabetes-choice.svg" width="540" height="479" alt="Three trials listed serious COPD reports. There were none with empagliflozin and one with sitagliptin in their direct trial.">
     </a>
   </figure>
 </section>
