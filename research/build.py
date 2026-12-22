@@ -12,6 +12,7 @@ from string import Template
 from xml.etree import ElementTree as ET
 
 from charts import Chart
+from treatment.current_v17 import formulation_chart
 from treatment.current_v17 import stability_chart
 from treatment.current_v17 import comparators_chart, everyday_chart, full_chart, inhaler_chart, second_gene_chart
 
@@ -378,7 +379,7 @@ def feature(name, body, path, chart, title, models):
 {treatment_guide()}
 <section class="wrap priority" id="blood-pressure">
   <div>
-    <p class="eyebrow">A possible new use</p>
+    <p class="eyebrow">Checking other medicines</p>
     <h2>{escape(pressure_head[4:])}</h2>
     {render(pressure_text)}
   </div>
@@ -511,7 +512,12 @@ def feature(name, body, path, chart, title, models):
         summary_text, question, alt, rest = models.split("\n\n", 3)
         before = render("\n\n".join([summary_text, question]))
         order = chart_html(alt, "order.svg", rank_figure.chart())
-        extra = f'<div id="what-did-the-models-add">{before}{order}{render(rest)}</div>'
+        replay = (
+            '<p id="recipe-check"><strong>Glycopyrronium in the cell screen.</strong> '
+            'The same ParticleGAN settings we used for Alzheimer’s added revefenacin to the list. Two of four picks had favorable results, matching a simple choice by trial size. Glycopyrronium still ranked 21st of 25. '
+            f'<a href="{URL}/blob/main/research/treatment/current_v17/FORMULATION_CHECK.md">See all five rankings</a></p>'
+        )
+        extra = f'<div id="what-did-the-models-add">{before}{order}{replay}{render(rest)}</div>'
     return f"""
 <section id="{anchor}">
   <h2>{headline}</h2>
@@ -640,6 +646,7 @@ def build():
         ROOT / "docs/completion.svg": completion_chart.render(),
         ROOT / "docs/blood-pressure.svg": blood_pressure_chart.render(),
         ROOT / "docs/forecast-stability.svg": stability_chart.render(),
+        ROOT / "docs/formulation-check.svg": formulation_chart.render(),
         ROOT / "docs/same-question.svg": matched_evidence_chart.render(),
         ROOT / "docs/rank-transfer.svg": rank_transfer_chart.render(),
         ROOT / "docs/response.svg": response_chart.render(),
