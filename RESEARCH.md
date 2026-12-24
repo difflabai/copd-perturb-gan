@@ -5484,6 +5484,12 @@ A favorable statistical comparison for breathing and daily activity in COPD in t
 
 ## Evidence and reproduction
 
+### Could azithromycin prevent more COPD flare-ups?
+
+**About 11 fewer people per 100 had a treated flare-up** when azithromycin was added to usual care for one year in a selected high-risk group. Hearing changes, heart rhythm risks and antibiotic resistance limit who might benefit.
+
+[Check the trial counts and safety limits](https://difflabai.github.io/copd-perturb-gan/flare-ups.html) · [View the chart](docs/flare-ups.svg) · [Sources and limitations](research/treatment/evidence_update/README.md)
+
 Run `python3 -B research/build.py --check` from the repository root to verify the scored round and report. The JSON includes each selected identity, outcome and input hash. [Machine-readable leaderboard](docs/leaderboard.json) · [Round adapter](research/round.py) · [How to score the next round](research/PROTOCOL.md#replay-or-open-a-round)
 
 [Full 355-drug study](docs/screen.html) · [Model card and weights](MODEL_CARD.md) · [Reproduce the underlying screens](REPRODUCE.md)

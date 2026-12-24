@@ -14,7 +14,7 @@
 
 ### What we’d check next
 
-For people with diabetes and COPD, we’d study **empagliflozin** against **sitagliptin**. Their trial had just one serious COPD report. We checked 29 other trials and still can’t say which drug prevents more flare-ups. [What we could compare](current_v17/MATCHED_REPORTS.md)
+**Azithromycin** reduced treated flare-ups in selected patients. Whether it prevents hospital stays remains uncertain. Hearing changes and antibiotic resistance matter. [Check the evidence](https://difflabai.github.io/copd-perturb-gan/flare-ups.html)
 
 ### What could change the decision?
 

@@ -11,6 +11,7 @@ from pathlib import Path
 from string import Template
 from xml.etree import ElementTree as ET
 
+import evidence_page
 from charts import Chart
 from treatment.current_v17 import ethos_year_chart
 from treatment.current_v17 import target_forecast_chart
@@ -420,6 +421,7 @@ def feature(name, body, path, chart, title, models):
   </div>
 </section>
 {treatment_guide()}
+{evidence_page.feature(render, chart_html)}
 <section class="wrap priority" id="target-forecast">
   <div>
     <p class="eyebrow">Our forecasts and the trial results</p>
@@ -600,6 +602,15 @@ def feature(name, body, path, chart, title, models):
 </section>"""
 
 
+def program_links():
+    programs = []
+    for slug, name in PROJECTS.items():
+        current = ' aria-current="page"' if slug == study.PROJECT else ""
+        url = "./" if current else f"https://difflabai.github.io/{slug}/"
+        programs.append(f'<a href="{url}"{current}>{name}</a>')
+    return "".join(programs)
+
+
 def report(md, charts, medicines):
     title, *parts = md.strip().split("\n## ")
     sections = [part.split("\n", 1) for part in parts]
@@ -617,11 +628,6 @@ def report(md, charts, medicines):
         or names[3:] != ["What did the models add?", *history]
     ):
         raise ValueError("Use the common report title and section order")
-    programs = []
-    for slug, name in PROJECTS.items():
-        current = ' aria-current="page"' if slug == study.PROJECT else ""
-        url = "./" if current else f"https://difflabai.github.io/{slug}/"
-        programs.append(f'<a href="{url}"{current}>{name}</a>')
     panels = [
         feature(
             name, body.strip(), *charts[name], title.strip()[2:], sections[3][1].strip()
@@ -639,7 +645,7 @@ def report(md, charts, medicines):
     return Template((HERE / "page.html").read_text()).substitute(
         title=escape(f"{study.NAME} · {verdict[4:]}"),
         repo=URL,
-        nav="".join(programs),
+        nav=program_links(),
         snapshot=study.AS_OF,
         medicines=explorer.panel(medicines, URL),
         lead=panels[0],
@@ -738,6 +744,7 @@ def build():
         )
         + "\n",
         ROOT / "docs/index.html": html,
+        **evidence_page.pages(render, chart_html, study.NAME, URL, program_links()),
         ROOT / "docs/follow.html": explorer.follow.page(URL),
         ROOT / "docs/follow.csv": (HERE / "treatment/daily_function/results.csv").read_text(),
         ROOT / "docs/exams.html": explorer.exams.page(URL),

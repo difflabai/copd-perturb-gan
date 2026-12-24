@@ -22,6 +22,57 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class ReportTests(unittest.TestCase):
+    def test_dated_update(self):
+        from treatment.evidence_update import chart as update
+
+        chart = update.chart()
+        slug = update.SLUG
+        site = (ROOT / "docs/index.html").read_text()
+        page = (ROOT / f"docs/{slug}.html").read_text()
+        chart_file = ROOT / f"docs/{slug}.svg"
+        self.assertEqual(chart_file.read_text(), chart.svg())
+        self.assertEqual(ET.fromstring(chart.svg()).findtext("{*}title"), chart.title)
+        self.assertLess(site.index('id="treatment-guide"'), site.index(f'id="{slug}"'))
+        self.assertLess(site.index(f'id="{slug}"'), site.index('id="target-forecast"'))
+        self.assertIn(f'href="{slug}.html"', site)
+        self.assertIn(f'href="./#{slug}"', page)
+        self.assertIn('id="medicines"', site)
+        self.assertIn('id="evidence"', page)
+        self.assertEqual(page.count("<h1>"), 1)
+        self.assertNotIn("<script", page)
+        for html in (site, page):
+            self.assertIn("research.css?v=study-24", html)
+            self.assertIn(update.DATE, html)
+            self.assertEqual(html.count(f'src="{slug}.svg"'), 1)
+            self.assertEqual(html.count(chart.table()), 1)
+            self.assertIn("research/treatment/" + chart.source, html)
+        for path in ("README.md", "research/treatment/README.md", "RESEARCH.md"):
+            self.assertIn(f"/{slug}.html", (ROOT / path).read_text())
+
+    def test_trial_counts_and_intervals(self):
+        from treatment.evidence_update import chart as update
+
+        data = read(update.SOURCE)
+        expected = ((317, 558, 380, 559, -16.75, -5.49), (217, 570, 217, 572, -5.48, 5.75))
+        self.assertEqual(len(data), len(expected))
+        for row, (x, n, y, m, lower, upper) in zip(data, expected, strict=True):
+            rates, _, (diff, low, high) = update.measures(row)
+            self.assertEqual(rates, (x / n, y / m))
+            self.assertAlmostEqual(diff, 100 * (x / n - y / m))
+            self.assertAlmostEqual(low, lower, places=2)
+            self.assertAlmostEqual(high, upper, places=2)
+
+    def test_reject_invalid_comparisons(self):
+        from treatment.evidence_update import chart as update
+
+        data = read(update.SOURCE)
+        for bad in (data[:-1], data[::-1], data + data):
+            with self.assertRaises(ValueError):
+                update.render(bad)
+        for key in ("treated", "n_control", "difference_pp", "low_pp", "high_pp", "active"):
+            with self.subTest(field=key), self.assertRaises(ValueError):
+                update.render([dict(data[0], **{key: "0"}), data[1]])
+
     def test_blood_pressure_coverage(self):
         from treatment.current_v17 import blood_pressure_chart as chart
         site = (ROOT / "docs/index.html").read_text()
@@ -807,7 +858,7 @@ class MedicineTests(unittest.TestCase):
         self.assertLess(site.index('src="comparators.svg"'), site.index('id="trial-question"'))
         self.assertLess(site.index('id="trial-question"'), site.index('src="decision.svg"'))
         self.assertIn(clinical_chart().table(), site)
-        self.assertIn("research.css?v=ethos-22", site)
+        self.assertIn("research.css?v=study-24", site)
         for row in ET.fromstring(clinical_chart().table()).findall("./tbody/tr"):
             self.assertEqual(tuple(el.attrib["data-label"] for el in row.findall("td")), clinical_chart().columns[1:])
         self.assertEqual((ROOT / "docs/everyday.svg").read_text(), everyday_chart.render())
