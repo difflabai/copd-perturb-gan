@@ -22,6 +22,73 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class ReportTests(unittest.TestCase):
+    def test_patient_overview(self):
+        from treatment.evidence_update import chart as update
+
+        report = (ROOT / "RESEARCH.md").read_text()
+        opening = report.split("\n## Drug search\n", 1)[0].strip()
+        title, result, table, note, plan = opening.split("\n\n")
+        self.assertTrue(title.startswith("# " + study.NAME + " · "))
+        self.assertTrue(plan.startswith("**What’s next?** "))
+        self.assertLess(len(opening.split()), 130)
+        headline = result.split("**")[1]
+        self.assertEqual(headline, "About 11 fewer people in 100 needed treatment for a flare-up.")
+        for path in ("README.md", "research/treatment/README.md"):
+            raw = (ROOT / path).read_text()
+            self.assertEqual(raw.split("<!-- end overview -->")[0].strip(), opening)
+            self.assertLess(raw.index(plan), raw.index("<details>"))
+        slug = update.SLUG
+        page = (ROOT / f"docs/{slug}.html").read_text()
+        site = (ROOT / "docs/index.html").read_text()
+        lead = site.split(f'id="{slug}">', 1)[1].split("</section>", 1)[0]
+        self.assertIn(f"<h1>{headline}</h1>", lead)
+        self.assertIn(f"<title>{study.NAME} · {headline}", site)
+        self.assertIn("What’s next?", lead)
+        self.assertIn(f'href="#{slug}"', site)
+        findings = "https://difflabai.github.io/copd-perturb-gan/findings.html"
+        for text in (
+            site, page, (ROOT / "README.md").read_text(),
+            (ROOT / "research/treatment/README.md").read_text(),
+        ):
+            self.assertIn(findings, text)
+        self.assertNotIn("<details", lead)
+        self.assertEqual(lead.count("<table>"), 1)
+        # Deep links must work in both README locations and on the static site.
+        for text in (result, note):
+            href = text.split("](", 1)[1].split(")", 1)[0]
+            root = f"https://difflabai.github.io/{study.PROJECT}/"
+            self.assertTrue(href.startswith(f"{root}{slug}.html#"))
+            fragment = href.split("#", 1)[1]
+            self.assertIn(f'href="{slug}.html#{fragment}"', lead)
+            self.assertIn(f'<section id="{fragment}"', page)
+        rows = [[s.strip() for s in line.strip("|").split("|")] for line in table.splitlines()[2:]]
+        for row in rows:
+            for value in row:
+                self.assertIn(f">{value}</td>", lead)
+        flare, _ = read(update.SOURCE)
+        (a, b), _, (delta, _, _) = update.measures(flare)
+        self.assertEqual(rows, [[flare["active"], f"{a * 100:.0f} in 100"],
+                                [flare["comparator"], f"{b * 100:.0f} in 100"]])
+        self.assertIn(f"{-delta:.0f} fewer people in 100", result)
+        self.assertIn("high risk", result)
+        self.assertIn("antibiotic resistance", note)
+
+    def test_shared_findings(self):
+        page = (ROOT / "docs/findings.html").read_text()
+        notes = (ROOT / "research/treatment/SHARE.md").read_text().split("<!-- earlier reports -->")[0]
+        self.assertIn("<h1>What can existing medicines do?</h1>", page)
+        self.assertEqual(page.count('aria-current="page"'), 1)
+        self.assertEqual(page.count('<section id="'), 5)
+        self.assertNotIn("Earlier questions, draft messages", page)
+        for path in (
+            "alz-perturb-gan/jepa.html#how-we-checked-the-trial",
+            "alz-perturb-gan/jepa.html#how-we-tested-the-models",
+            "copd-perturb-gan/flare-ups.html#how-we-counted-flare-ups",
+            "osteoporosis-perturb-gan/clinical-fractures.html#how-we-counted-fractures",
+        ):
+            self.assertIn(path, page)
+            self.assertIn(path, notes)
+
     def test_dated_update(self):
         from treatment.evidence_update import chart as update
 
@@ -32,7 +99,8 @@ class ReportTests(unittest.TestCase):
         chart_file = ROOT / f"docs/{slug}.svg"
         self.assertEqual(chart_file.read_text(), chart.svg())
         self.assertEqual(ET.fromstring(chart.svg()).findtext("{*}title"), chart.title)
-        self.assertLess(site.index('id="treatment-guide"'), site.index(f'id="{slug}"'))
+        self.assertLess(site.index(f'id="{slug}"'), site.index('id="study-data"'))
+        self.assertLess(site.index('id="study-data"'), site.index('id="treatment-guide"'))
         self.assertLess(site.index(f'id="{slug}"'), site.index('id="target-forecast"'))
         self.assertIn(f'href="{slug}.html"', site)
         self.assertIn(f'href="./#{slug}"', page)
@@ -41,7 +109,7 @@ class ReportTests(unittest.TestCase):
         self.assertEqual(page.count("<h1>"), 1)
         self.assertNotIn("<script", page)
         for html in (site, page):
-            self.assertIn("research.css?v=study-24", html)
+            self.assertIn("research.css?v=overview-24", html)
             self.assertIn(update.DATE, html)
             self.assertEqual(html.count(f'src="{slug}.svg"'), 1)
             self.assertEqual(html.count(chart.table()), 1)
@@ -174,7 +242,7 @@ class ReportTests(unittest.TestCase):
                 self.assertIn(value, block)
                 self.assertIn(value, figure)
         for path in ("README.md", "research/treatment/README.md"):
-            public = (ROOT / path).read_text().split("<details>")[0]
+            public = (ROOT / path).read_text().split("<details>", 1)[1].split("</details>", 1)[0]
             self.assertIn("target-forecast.svg", public)
             self.assertIn("TARGET_FORECAST.md", public)
         raw = chart.data()
@@ -194,7 +262,7 @@ class ReportTests(unittest.TestCase):
         self.assertIn('id="ethos-year"', site)
         self.assertIn('src="ethos-year.svg"', site)
         self.assertIn(chart.SOURCE, site)
-        self.assertIn("ETHOS_YEAR.md", site.split('id="treatment-guide"')[1].split('id="target-forecast"')[0])
+        self.assertIn("ETHOS_YEAR.md", site.split('id="clinical-comparisons"')[1])
         self.assertEqual([row[1:] for row in chart.rows()], [("44.2%", "36.5%"), ("4.2%", "2.3%"), ("3.0%", "1.3%")])
         for file in ("README.md", "RESEARCH.md", "research/treatment/README.md"):
             self.assertIn("docs/ethos-year.svg", (ROOT / file).read_text())
@@ -206,7 +274,7 @@ class ReportTests(unittest.TestCase):
         chart = matched_evidence_chart
         site = (ROOT / "docs/index.html").read_text()
         self.assertEqual((ROOT / "docs/same-question.svg").read_text(), chart.render())
-        self.assertIn("<h1>We found a benefit our COPD ranking missed.</h1>", site)
+        self.assertIn("<h2>We found a benefit our COPD ranking missed.</h2>", site)
         self.assertEqual(site.count("<h1>"), 1)
         self.assertEqual(site.count('src="same-question.svg"'), 1)
         self.assertLess(site.index('id="drug-search"'), site.index('src="same-question.svg"'))
@@ -509,12 +577,12 @@ class ReportTests(unittest.TestCase):
     def test_treatment_guide(self):
         site = (ROOT / "docs/index.html").read_text()
         index = site.index('id="treatment-guide"')
-        self.assertLess(site.index('id="drug-search"'), index)
+        self.assertLess(index, site.index('id="drug-search"'))
         self.assertLess(index, site.index('id="clinical-comparisons"'))
         self.assertIn('href="#clinical-comparisons"', site)
         self.assertIn('href="#treatment-guide"', site)
         self.assertIn('id="initial-search"', site[index:])
-        guide = site[index:site.index('<details class="wrap more-results"')]
+        guide = site[index:site.index('id="drug-search"')]
         self.assertEqual(guide.count("<h3>"), 3)
         self.assertIn("We found no new use for a medicine.", guide)
         self.assertIn("MOLECULE_FORECAST.md", guide)
@@ -525,7 +593,8 @@ class ReportTests(unittest.TestCase):
             self.assertEqual(raw.count("<details>"), raw.count("</details>"))
             self.assertEqual(raw.count("<!-- treatment guide -->"), 1)
             visible = raw.split("<details>")[0]
-            self.assertIn("same-question.svg", visible)
+            self.assertNotIn("same-question.svg", visible)
+            self.assertIn("Earlier drug comparisons and model results", raw)
             self.assertIn("Look up a medicine", visible)
             self.assertLess(len(visible.split()), 350)
             self.assertIn("What we’d check next", visible)
@@ -858,7 +927,7 @@ class MedicineTests(unittest.TestCase):
         self.assertLess(site.index('src="comparators.svg"'), site.index('id="trial-question"'))
         self.assertLess(site.index('id="trial-question"'), site.index('src="decision.svg"'))
         self.assertIn(clinical_chart().table(), site)
-        self.assertIn("research.css?v=study-24", site)
+        self.assertIn("research.css?v=overview-24", site)
         for row in ET.fromstring(clinical_chart().table()).findall("./tbody/tr"):
             self.assertEqual(tuple(el.attrib["data-label"] for el in row.findall("td")), clinical_chart().columns[1:])
         self.assertEqual((ROOT / "docs/everyday.svg").read_text(), everyday_chart.render())
@@ -904,7 +973,8 @@ class MedicineTests(unittest.TestCase):
             if "repurpose/" in path:
                 self.assertIn("No drug passed both lab checks.", doc[:220])
             else:
-                self.assertIn("We found a benefit our COPD ranking missed.", doc[:220])
+                self.assertIn("We found a benefit our COPD ranking missed.", doc)
+                self.assertIn("About 11 fewer people in 100 needed treatment for a flare-up.", doc[:220])
                 self.assertIn(title, doc)
             if "repurpose/" not in path:
                 images = [line for line in doc.splitlines() if line.startswith("![")]

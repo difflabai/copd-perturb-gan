@@ -1,12 +1,19 @@
-# Can an existing drug help people with COPD feel better?
+# COPD · Does azithromycin prevent flare-ups?
 
-**We found a benefit our COPD ranking missed.**
+**About 11 fewer people in 100 needed treatment for a flare-up.** A one-year trial compared this antibiotic with placebo in people at high risk. Both groups continued usual care. [How we counted flare-ups](https://difflabai.github.io/copd-perturb-gan/flare-ups.html#how-we-counted-flare-ups)
 
-**Glycopyrronium helped some people feel better at six months.** We matched four trials of the same powder inhaler in current or former smokers. In three, 10 to 13 more people per 100 improved than with placebo. The fourth found 4 more, with room for no difference.
+| Added to usual care | At least one treated flare-up |
+|:--|--:|
+| Azithromycin | 57 in 100 |
+| Placebo | 68 in 100 |
 
-**Our 25-drug search left it off the shortlist.** ParticleGAN underestimated the benefit in both trials we scored. We saw no clear advantage over tiotropium. [Check the one-year result, harms and forecasts](research/treatment/current_v17/MATCHED_EVIDENCE.md)
+**What’s uncertain?** The trial left open whether hospital stays fell. Hearing changes, heart rhythm problems and antibiotic resistance limit use. [Who the trial excluded](https://difflabai.github.io/copd-perturb-gan/flare-ups.html#what-does-the-overall-safety-count-miss)
 
-![At 26 weeks, 10.5, 10.1, 13.2 and 3.9 more people per 100 improved with glycopyrronium powder than with placebo. The fourth result and the one-year estimate of 3.5 were uncertain.](docs/same-question.svg)
+**What’s next?** Compare azithromycin with roflumilast on hospital stays, deaths and side effects that make people stop treatment.
+
+<!-- end overview -->
+
+24 December 2026 · [All three studies](https://difflabai.github.io/copd-perturb-gan/findings.html) · [Full report](https://difflabai.github.io/copd-perturb-gan/) · [Look up a medicine](https://difflabai.github.io/copd-perturb-gan/#medicines) · [Research notes](research/treatment/SHARE.md) · [Study guide](STUDY_GUIDE.md)
 
 <!-- treatment guide -->
 
@@ -14,28 +21,34 @@
 
 ### What we’d check next
 
-**Azithromycin** reduced treated flare-ups in selected patients. Whether it prevents hospital stays remains uncertain. Hearing changes and antibiotic resistance matter. [Check the evidence](https://difflabai.github.io/copd-perturb-gan/flare-ups.html)
+The **RELIANCE** trial combines hospital stays and deaths. We’d check them separately so a change in one cannot hide a change in the other. [See the comparison](https://difflabai.github.io/copd-perturb-gan/flare-ups.html#what-should-we-compare-next)
 
 ### What could change the decision?
 
-A year after adding **budesonide** to two inhaled medicines, more people reported better breathing and daily life (44% vs 37%). More had confirmed pneumonia (4.2% vs 2.3%). We flagged that risk in our own analysis. [Check both outcomes](research/treatment/current_v17/ETHOS_YEAR.md)
+A drop in flare-ups can come with other harms. Check hearing and antibiotic resistance with azithromycin, and weight loss with roflumilast. [Check the safety evidence](https://github.com/difflabai/alz-perturb-gan/blob/main/research/treatment/available_medicines/extension/tolerability/README.md)
 
 ### Did the model help?
 
-Airflow alone beat **ParticleGAN and Google’s CellGemma** for 8 of 14 medicines. [See our first forecasts](research/treatment/current_v17/MOLECULE_FORECAST.md)
+The flare-up counts came from a trial. In a separate test, airflow alone beat **ParticleGAN and Google’s CellGemma** for 8 of 14 medicines. [Check our predictions](research/treatment/current_v17/MOLECULE_FORECAST.md)
 
 <!-- end treatment guide -->
 
-[Open the illustrated report](https://difflabai.github.io/copd-perturb-gan/) · [Look up a medicine](https://difflabai.github.io/copd-perturb-gan/#medicines) · [What to share](research/treatment/SHARE.md) · [Study guide](STUDY_GUIDE.md)
+<details>
+<summary>Earlier drug comparisons and model results</summary>
+
+## We found a benefit our COPD ranking missed.
+
+**Glycopyrronium helped some people feel better at six months.** We matched four trials of the same powder inhaler in current or former smokers. In three, 10 to 13 more people per 100 improved than with placebo. The fourth found 4 more, with room for no difference.
+
+**Our 25-drug search left it off the shortlist.** ParticleGAN underestimated the benefit in both trials we scored. We saw no clear advantage over tiotropium. [Check the one-year result, harms and forecasts](research/treatment/current_v17/MATCHED_EVIDENCE.md)
+
+![At 26 weeks, 10.5, 10.1, 13.2 and 3.9 more people per 100 improved with glycopyrronium powder than with placebo. The fourth result and the one-year estimate of 3.5 were uncertain.](docs/same-question.svg)
 
 ## Did we predict how much dupilumab helped?
 
 **We expected about half the reported improvement.** Drug targets took us from 40 to 45 of 47 comparisons. Dupilumab reduced flare-ups in people with high blood eosinophils and frequent attacks despite inhalers. [Check who benefited and what we missed](research/treatment/current_v17/TARGET_FORECAST.md)
 
 ![Breathing scores. Predicted 1.78 and 1.30 points, revised to 1.60 and 1.18. Observed 3.36 and 3.37. Second result uncertain.](docs/target-forecast.svg)
-
-<details>
-<summary>See more drug comparisons and model results</summary>
 
 ## Could a blood pressure drug prevent COPD hospital stays?
 

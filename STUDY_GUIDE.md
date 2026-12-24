@@ -4,7 +4,7 @@
 
 [Pilot setup and commands](REPRODUCE.md) · [Training audit](protocols/conditional.md) · [Model card](MODEL_CARD.md)
 
-[24 December 2026 · Azithromycin for repeated flare-ups](research/treatment/evidence_update/README.md) · [Illustrated update](https://difflabai.github.io/copd-perturb-gan/flare-ups.html)
+[24 December 2026 · Azithromycin and treated flare-ups](research/treatment/evidence_update/README.md) · [How we counted flare-ups and checked harms](https://difflabai.github.io/copd-perturb-gan/flare-ups.html#how-we-counted-flare-ups)
 
 ## Setup
 

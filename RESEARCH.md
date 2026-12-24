@@ -1,4 +1,15 @@
-# Can an existing drug help people with COPD feel better?
+# COPD · Does azithromycin prevent flare-ups?
+
+**About 11 fewer people in 100 needed treatment for a flare-up.** A one-year trial compared this antibiotic with placebo in people at high risk. Both groups continued usual care. [How we counted flare-ups](https://difflabai.github.io/copd-perturb-gan/flare-ups.html#how-we-counted-flare-ups)
+
+| Added to usual care | At least one treated flare-up |
+|:--|--:|
+| Azithromycin | 57 in 100 |
+| Placebo | 68 in 100 |
+
+**What’s uncertain?** The trial left open whether hospital stays fell. Hearing changes, heart rhythm problems and antibiotic resistance limit use. [Who the trial excluded](https://difflabai.github.io/copd-perturb-gan/flare-ups.html#what-does-the-overall-safety-count-miss)
+
+**What’s next?** Compare azithromycin with roflumilast on hospital stays, deaths and side effects that make people stop treatment.
 
 ## Drug search
 

@@ -8,14 +8,14 @@
 <link rel="icon" href="brand/favicon-32.png">
 <link rel="stylesheet" href="brand/tokens.css">
 <link rel="stylesheet" href="brand/fonts.css">
-<link rel="stylesheet" href="research.css?v=study-24">
+<link rel="stylesheet" href="research.css?v=overview-24">
 </head>
 <body>
 <a class="skip" href="#report-start">Skip to findings</a>
 <header>
   <div class="wrap mast">
     <a class="brand" href="https://difflab.ai/" aria-label="DiffLab home"><img src="brand/lockup-dark.png" alt="difflab.ai"></a>
-    <nav class="programs" aria-label="Research programs"><a href="https://difflabai.github.io/alz-perturb-gan/">Alzheimer’s</a><a href="https://difflabai.github.io/osteoporosis-perturb-gan/">Osteoporosis</a><a href="./" aria-current="page">COPD</a></nav>
+    <nav class="programs" aria-label="Research programs"><a href="https://difflabai.github.io/copd-perturb-gan/findings.html">All studies</a><a href="https://difflabai.github.io/alz-perturb-gan/">Alzheimer’s</a><a href="./" aria-current="page">COPD</a><a href="https://difflabai.github.io/osteoporosis-perturb-gan/">Osteoporosis</a></nav>
   </div>
   <div class="section-bar"><nav class="wrap contents study-links" aria-label="Study navigation">
     <a href="./#flare-ups">← Full report</a>
@@ -48,11 +48,20 @@
       </div>
     </div>
     <div class="wrap study-body" id="evidence">
-      <section id="what-changed-in-one-year" class="level2">
+      <section id="how-we-counted-flare-ups" class="level2">
+<h2>How we counted flare-ups</h2>
+<ol type="1">
+<li><strong>Start with people at high risk.</strong> In the <a href="https://pubmed.ncbi.nlm.nih.gov/21864166/">one-year MACRO trial</a>, everyone continued their usual care. Random assignment determined who also got azithromycin and who got a placebo.</li>
+<li><strong>Count people once.</strong> We counted anyone who needed treatment for at least one flare-up. Among those with follow-up, that was 317 of 558 on azithromycin and 380 of 559 on placebo. Dividing each count by its group size gives 56.8% and 68.0%. The gap is about <strong>11 fewer people per 100</strong>.</li>
+<li><strong>Check the missing visits.</strong> Twenty-five people had no follow-up. Even assigning a flare-up to all 12 missing people on azithromycin and none of the 13 on placebo left about nine fewer people per 100 with a treated flare-up.</li>
+</ol>
+<p>This comparison comes from patients in a randomized trial. It cannot tell us whether the medicine repaired lung damage. <a href="#check-the-evidence">See the counts and calculation</a></p>
+</section>
+<section id="what-changed-in-one-year" class="level2">
 <h2>What changed in one year?</h2>
-<p>The <a href="https://www.nejm.org/doi/full/10.1056/NEJMoa1104623">MACRO trial</a> compared an antibiotic with placebo on top of usual care. The main outcome was time to a first COPD flare-up that required treatment. The median was <strong>266 days on azithromycin and 174 days on placebo</strong>. A person could have more than one flare-up.</p>
+<p>The <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3220999/">main outcome</a> was time to a first COPD flare-up that required treatment. The median was <strong>266 days on azithromycin and 174 days on placebo</strong>. A person could have more than one flare-up.</p>
 <ul>
-<li><strong>People.</strong> At least one treated flare-up affected 317/558 people on azithromycin and 380/559 on placebo. The unadjusted difference was 11.17 fewer people per 100 with a 95% interval of 5.49 to 16.75 fewer.</li>
+<li><strong>People.</strong> The unadjusted difference was 11.17 fewer people per 100 with a 95% interval of 5.49 to 16.75 fewer.</li>
 <li><strong>Episodes.</strong> The two groups experienced 1.48 and 1.83 flare-ups per person-year. The difference of 0.35 episodes includes repeat events.</li>
 <li><strong>Hospital care.</strong> The trial recorded 156 and 200 COPD admissions. The <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3220999/#T2">time-to-event comparison</a> gave a hazard ratio of 0.82 with an interval of 0.64 to 1.07. That interval includes no difference.</li>
 </ul>
@@ -70,7 +79,8 @@
 </section>
 <section id="what-should-we-compare-next" class="level2">
 <h2>What should we compare next?</h2>
-<p>For people still having frequent flare-ups despite optimized care, the question is whether a treatment reduces admissions with harms they can tolerate. The <a href="https://clinicaltrials.gov/study/NCT04069312">RELIANCE study</a> compared azithromycin with roflumilast. Its main outcome combines hospitalization for any reason with death. Those outcomes and treatment discontinuations deserve separate scrutiny. <a href="https://www.nice.org.uk/guidance/ng115/chapter/Recommendations">NICE guidance for selected patients</a>.</p>
+<p><strong>Compare azithromycin with roflumilast for people who still have frequent flare-ups despite usual care.</strong> The <a href="https://clinicaltrials.gov/study/NCT04069312">RELIANCE trial</a> combines hospitalization for any reason with death in its main outcome. We would check each outcome separately, then count who stopped treatment and why.</p>
+<p>Fewer hospital stays would matter only alongside the death count and harms. We would check hearing, heart rhythm and antibiotic resistance with azithromycin, and digestive problems and weight loss with roflumilast. <a href="https://github.com/difflabai/alz-perturb-gan/blob/main/research/treatment/available_medicines/extension/tolerability/README.md">Safety and tolerability</a> · <a href="https://www.nice.org.uk/guidance/ng115/chapter/Recommendations">NICE guidance for selected patients</a></p>
 <p>This analysis uses trial counts. We ran the new <a href="https://github.com/difflabai/alz-perturb-gan/blob/main/research/treatment/seaad_jepa/BENCHMARK.md">JEPA and ParticleGAN benchmark</a> in Alzheimer’s brain data only. It provided no lung treatment predictions.</p>
 </section>
 <section id="check-the-evidence" class="level2">

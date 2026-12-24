@@ -6,11 +6,19 @@
 
 The trial did not establish fewer hospital admissions or recovery of damaged lungs. This is an existing restricted use. Our review found no new indication.
 
+## How we counted flare-ups
+
+1. **Start with people at high risk.** In the [one-year MACRO trial](https://pubmed.ncbi.nlm.nih.gov/21864166/), everyone continued their usual care. Random assignment determined who also got azithromycin and who got a placebo.
+2. **Count people once.** We counted anyone who needed treatment for at least one flare-up. Among those with follow-up, that was 317 of 558 on azithromycin and 380 of 559 on placebo. Dividing each count by its group size gives 56.8% and 68.0%. The gap is about **11 fewer people per 100**.
+3. **Check the missing visits.** Twenty-five people had no follow-up. Even assigning a flare-up to all 12 missing people on azithromycin and none of the 13 on placebo left about nine fewer people per 100 with a treated flare-up.
+
+This comparison comes from patients in a randomized trial. It cannot tell us whether the medicine repaired lung damage. [See the counts and calculation](#check-the-evidence)
+
 ## What changed in one year?
 
-The [MACRO trial](https://www.nejm.org/doi/full/10.1056/NEJMoa1104623) compared an antibiotic with placebo on top of usual care. The main outcome was time to a first COPD flare-up that required treatment. The median was **266 days on azithromycin and 174 days on placebo**. A person could have more than one flare-up.
+The [main outcome](https://pmc.ncbi.nlm.nih.gov/articles/PMC3220999/) was time to a first COPD flare-up that required treatment. The median was **266 days on azithromycin and 174 days on placebo**. A person could have more than one flare-up.
 
-* **People.** At least one treated flare-up affected 317/558 people on azithromycin and 380/559 on placebo. The unadjusted difference was 11.17 fewer people per 100 with a 95% interval of 5.49 to 16.75 fewer.
+* **People.** The unadjusted difference was 11.17 fewer people per 100 with a 95% interval of 5.49 to 16.75 fewer.
 * **Episodes.** The two groups experienced 1.48 and 1.83 flare-ups per person-year. The difference of 0.35 episodes includes repeat events.
 * **Hospital care.** The trial recorded 156 and 200 COPD admissions. The [time-to-event comparison](https://pmc.ncbi.nlm.nih.gov/articles/PMC3220999/#T2) gave a hazard ratio of 0.82 with an interval of 0.64 to 1.07. That interval includes no difference.
 
@@ -30,7 +38,9 @@ Among newly colonized people who had bacteria tested, [the registry](https://cli
 
 ## What should we compare next?
 
-For people still having frequent flare-ups despite optimized care, the question is whether a treatment reduces admissions with harms they can tolerate. The [RELIANCE study](https://clinicaltrials.gov/study/NCT04069312) compared azithromycin with roflumilast. Its main outcome combines hospitalization for any reason with death. Those outcomes and treatment discontinuations deserve separate scrutiny. [NICE guidance for selected patients](https://www.nice.org.uk/guidance/ng115/chapter/Recommendations).
+**Compare azithromycin with roflumilast for people who still have frequent flare-ups despite usual care.** The [RELIANCE trial](https://clinicaltrials.gov/study/NCT04069312) combines hospitalization for any reason with death in its main outcome. We would check each outcome separately, then count who stopped treatment and why.
+
+Fewer hospital stays would matter only alongside the death count and harms. We would check hearing, heart rhythm and antibiotic resistance with azithromycin, and digestive problems and weight loss with roflumilast. [Safety and tolerability](https://github.com/difflabai/alz-perturb-gan/blob/main/research/treatment/available_medicines/extension/tolerability/README.md) · [NICE guidance for selected patients](https://www.nice.org.uk/guidance/ng115/chapter/Recommendations)
 
 This analysis uses trial counts. We ran the new [JEPA and ParticleGAN benchmark](https://github.com/difflabai/alz-perturb-gan/blob/main/research/treatment/seaad_jepa/BENCHMARK.md) in Alzheimer’s brain data only. It provided no lung treatment predictions.
 

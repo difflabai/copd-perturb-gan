@@ -11,7 +11,7 @@ SOURCE = "evidence_update/events.csv"
 
 SLUG = "flare-ups"
 TOPIC = "COPD · Treatment evidence"
-LINK = "Check the benefit, safety and missing visits"
+LINK = "How many people had flare-ups or serious side effects?"
 TITLE = "COPD outcomes over one year"
 SUBTITLE = "Share of people affected in the MACRO trial"
 LIMIT = 0.8

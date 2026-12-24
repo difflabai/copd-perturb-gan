@@ -1,6 +1,49 @@
-# What’s worth sharing from the three treatment searches?
+# What can existing medicines do?
 
-22 December 2026 · Our reanalysis of existing studies
+We checked what helped patients in trials and whether AI could guide the next study.
+
+## [Alzheimer’s](https://difflabai.github.io/alz-perturb-gan/)
+
+**No clear winner for daily skills**
+
+Daily tasks got harder in both groups. After a year, galantamine and donepezil differed by 0.21 points out of 60.
+
+[How we checked the trial](https://difflabai.github.io/alz-perturb-gan/jepa.html#how-we-checked-the-trial)
+
+## [COPD](https://difflabai.github.io/copd-perturb-gan/)
+
+**11 fewer in 100 needed flare-up treatment**
+
+Over a year, 57 in 100 on azithromycin needed treatment, versus 68 on placebo. The trial enrolled people at high risk of flare-ups.
+
+[How we counted flare-ups](https://difflabai.github.io/copd-perturb-gan/flare-ups.html#how-we-counted-flare-ups)
+
+## [Osteoporosis](https://difflabai.github.io/osteoporosis-perturb-gan/)
+
+**4 to 5 fewer in 100 had another fracture**
+
+After spine or hip fractures, alendronate and zoledronic acid each helped compared with placebo in separate trials.
+
+[How we counted fractures](https://difflabai.github.io/osteoporosis-perturb-gan/clinical-fractures.html#how-we-counted-fractures)
+
+## Did AI help?
+
+We trained 70 ParticleGAN models on Alzheimer’s brain cell data, including 20 with a method called JEPA. A simple average was better at predicting gene activity. We won’t use JEPA to choose medicines on this evidence. [How we tested the models](https://difflabai.github.io/alz-perturb-gan/jepa.html#how-we-tested-the-models)
+
+## What would we check next?
+
+* **Alzheimer’s** · Compare [daily skills and side effects at equal cost](https://difflabai.github.io/alz-perturb-gan/jepa.html#what-could-change-the-treatment-decision).
+* **COPD** · Check [hospital stays, deaths and harms separately](https://difflabai.github.io/copd-perturb-gan/flare-ups.html#what-should-we-compare-next).
+* **Osteoporosis** · Compare [who finishes treatment safely, avoids fractures and stays mobile](https://difflabai.github.io/osteoporosis-perturb-gan/clinical-fractures.html#what-could-change-the-choice).
+
+We found no new use for a medicine. These are research priorities. Discuss any treatment change with a clinician.
+
+<!-- earlier reports -->
+
+[All three studies · 24 December 2026](https://difflabai.github.io/copd-perturb-gan/findings.html)
+
+<details>
+<summary>Previous findings and forecasts · 22 December 2026</summary>
 
 **The best result was finding clinical comparisons our own search had missed.** We recovered an inhaler benefit, found a fracture treatment that our first rule ranked too low and checked whether better thinking scores meant more independence. We found no new use for a medicine. These analyses can guide the next study. They cannot tell an individual which treatment to take.
 
@@ -37,6 +80,8 @@ We used the same release of ParticleGAN across the projects. We combined its pre
 * [Alzheimer’s](https://github.com/difflabai/alz-perturb-gan/blob/main/research/treatment/current_v17/MOLECULE_FORECAST.md) — Average error was 1.65 points on a 100-point daily skills scale. Predicting no difference missed by 1.67.
 
 A useful replication would freeze the drug list, the simpler alternatives and the outcomes before scoring a fresh set of trials. Keep adverse events, symptom relief and ability to function separate. Repeated model runs cannot add patients.
+
+</details>
 
 <details>
 <summary>Earlier questions, draft messages and the game-inspired search · 13 December</summary>
