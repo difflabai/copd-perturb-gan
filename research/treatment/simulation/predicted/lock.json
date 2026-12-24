@@ -1,0 +1,49 @@
+{
+  "study": "copd",
+  "recipe": "unified_v17",
+  "trained_on": "0.19.1",
+  "inference_stack": {
+    "particlegan": "0.20.0",
+    "numpy": "1.26.4",
+    "pandas": "1.5.3",
+    "torch": "2.14.1+cu130",
+    "rdkit": "2025.9.6",
+    "scipy": "1.16.0",
+    "scikit-learn": "1.4.2"
+  },
+  "model_archive": "current_v17/formulation_check",
+  "inputs": {
+    "simulation/screen.py": "b3e1237fded9638ade272b1da90292561472d0f6b936bdc0fb28ca9155ce8949",
+    "simulation/populations.py": "7db269a5a9641ec2ca326a735b1b678bb4dc3b3717bd4251fc9fb7e416669965",
+    "simulation/simulate.py": "0db97489aaa8d622f0f750470d0fd4e6ab8ed1ace65d38c9d0bf0dff5b622187",
+    "simulation/PLAN.md": "d103ce74874a9d357a5201a27ec2f480730b4920a948be7fe930d73d053768b2",
+    "wider_tests/compounds.csv": "6c521e8ca62ebe16968b4813c75d2485ca15f883e6025367a44f441500751c1f",
+    "wider_tests/amounts.csv": "52c9d3beb70e57caaea75eb4ffcd0b199dcb38475a8690b06b7f298ab3c01fd6",
+    "wider_tests/vectors.csv.gz": "97e0e36b54309ea66b5708b2f2c6559ef31894d75ff5407b6b5301ce65ac8c41",
+    "extended/enrolled.csv": "ecf7a59c3878719b5d3821d08aba8921466938ad542a238ea838554dbb78d012",
+    "extended/products.csv": "9653a36995676caf14432e57325ed6e7dc6dad6830bdcd76b493db9827cb97f0",
+    "repurpose/products.csv": "630312ae02d2689d8bab7b63c53107489230bb587f9adf578ab79b8739354d5a",
+    "repurpose/freeze.json": "25ca747aa27a226e9ad00cf937a560be1e8ec50dd7dca7fc8826d4443244646a",
+    "current_v17/v17.py": "c130786641cfc059fc6c84eb9dd3f19ed2bb4c9b18d09320eb1684e91a17194b",
+    "current_v17/context_data.py": "198ff8f73e12f35a6ae4b693afe5d8240e90e4306c6af311028c815ac9fe3258",
+    "current_v17/reconstruct.py": "1340fc75ef817dcdfa9621904e2e5d7321a397d6a3a4de6abb4dd08c315c3526",
+    "current_v17/formulation_check/profiles.json": "ac9af51368812762d208f0236ab08f4072ffe66fae113509f6d7c6760fd5187f",
+    "wider_tests/identity.csv": "fafe3f4499e223e5bc4735c16f7fd19e26f01752f2e9909f5037c0065a3e1211",
+    "current_v17/lung_data.py": "6f233f96f70c71450ea285847742537337f4e7f3f5a0e09921177076db84c324",
+    "current_v17/lung/inputs.json": "e36db3aa896093657dccc41335b8966e0f9ffc745f5d01a43388d235aaf9a64b"
+  },
+  "profiles": {
+    "ridge": "490b5b8119c20185cf17d0bffaf38f4336cfdb9bce39a0309e06f56dec28b690",
+    "nearest": "f74a9b1a71dd6ad00a362e6be3a369bbef3fc130b83035c8ddbab1bc5f198adc",
+    "constant": "6f1d1d50c12136895c7a5e1aa4d326a1d11e79a17355830916c8e7053018a416"
+  },
+  "outputs": {
+    "models.csv": "702747283fc164fa2b65090ec5d516df8ae499d272e0d4abbd41fe7d5aaf5858",
+    "genes.csv": "1ffc338551b374f26db4b12a3acf63bf61df9d9d75ef669023ceaf645bae34f2",
+    "runs.csv.gz": "b7af5e5a49a6599bff520ef1661183e6f3365abc720474444e34bf9ad9235c1f",
+    "ranks.csv": "14eb3ea0737e9057c8bed294a15ab837b6b332de932c96961f44d92d7fea63ce",
+    "screen_picks.json": "509592edc110a3ab7dc95002993b693ce5b210ffcb227f80c1320dc508fd799a",
+    "peak_picks.json": "469a6189c819ba076959dc037420bea7121ccfbedf89205915f1bbac5db316e6",
+    "split.csv": "7524275bfe653fd968b8a742a81bf0201c861de9ff68a349b5f5ea71055a2439"
+  }
+}
