@@ -1,28 +1,28 @@
-# What can existing medicines do?
+# Finding existing medicines that might help
 
-We checked what helped patients in trials and whether AI could guide the next study.
+Our machine learning models simulate gene activity to guide the search. Trials show how patients fared.
 
 ## [Alzheimer’s](https://difflabai.github.io/alz-perturb-gan/)
 
-**No clear winner for daily skills**
+**Can we protect memory and independence?**
 
-Daily tasks got harder in both groups. After a year, galantamine and donepezil differed by 0.21 points out of 60.
+No clear winner for daily skills. After a year, galantamine and donepezil differed by 0.21 points out of 60.
 
 [How we checked the trial](https://difflabai.github.io/alz-perturb-gan/jepa.html#how-we-checked-the-trial)
 
 ## [COPD](https://difflabai.github.io/copd-perturb-gan/)
 
-**11 fewer in 100 needed flare-up treatment**
+**Can we ease breathing and prevent flare-ups?**
 
-In a high-risk group, 57 in 100 on azithromycin needed treatment in a year, versus 68 on placebo.
+In a high-risk group, 57 in 100 on azithromycin needed flare-up care in a year, versus 68 on placebo.
 
 [How we counted flare-ups](https://difflabai.github.io/copd-perturb-gan/flare-ups.html#how-we-counted-flare-ups)
 
 ## [Osteoporosis](https://difflabai.github.io/osteoporosis-perturb-gan/)
 
-**4 to 5 fewer in 100 had another fracture**
+**Can we prevent fractures and keep people mobile?**
 
-After spine or hip fractures, alendronate and zoledronic acid each helped compared with placebo in separate trials.
+In separate trials, 4 to 5 fewer people in 100 had another fracture on alendronate or zoledronic acid than on placebo.
 
 [How we counted fractures](https://difflabai.github.io/osteoporosis-perturb-gan/clinical-fractures.html#how-we-counted-fractures)
 
