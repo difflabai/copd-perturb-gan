@@ -1,6 +1,6 @@
 # COPD · Does azithromycin prevent flare-ups?
 
-**About 11 fewer people in 100 needed treatment for a flare-up.** A one-year trial compared this antibiotic with placebo in people at high risk. Both groups continued usual care. [How we counted flare-ups](https://difflabai.github.io/copd-perturb-gan/flare-ups.html#how-we-counted-flare-ups)
+**About 11 fewer people in 100 needed treatment for a flare-up.** People at high risk added this antibiotic or a placebo to usual care for one year. [How we counted flare-ups](https://difflabai.github.io/copd-perturb-gan/flare-ups.html#how-we-counted-flare-ups)
 
 | Added to usual care | At least one treated flare-up |
 |:--|--:|

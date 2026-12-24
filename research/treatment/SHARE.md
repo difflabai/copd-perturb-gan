@@ -14,7 +14,7 @@ Daily tasks got harder in both groups. After a year, galantamine and donepezil d
 
 **11 fewer in 100 needed flare-up treatment**
 
-Over a year, 57 in 100 on azithromycin needed treatment, versus 68 on placebo. The trial enrolled people at high risk of flare-ups.
+In a high-risk group, 57 in 100 on azithromycin needed treatment in a year, versus 68 on placebo.
 
 [How we counted flare-ups](https://difflabai.github.io/copd-perturb-gan/flare-ups.html#how-we-counted-flare-ups)
 
