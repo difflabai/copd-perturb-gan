@@ -1,5 +1,58 @@
 # Finding existing medicines that might help
 
+Our machine learning models simulate gene activity at two drug concentrations. **All eight signals disappeared when we doubled the assumed change.**
+
+## [Alzheimer’s](https://difflabai.github.io/alz-perturb-gan/)
+
+**Can we protect memory and independence?**
+
+**0 of 10 medicines** narrowed the gap in brain cell activity at both levels.
+
+[Explore the simulation](https://difflabai.github.io/alz-perturb-gan/simulation.html#explore) · [Checks](https://difflabai.github.io/alz-perturb-gan/simulation.html#checks)
+
+## [COPD](https://difflabai.github.io/copd-perturb-gan/)
+
+**Can we ease breathing and prevent flare-ups?**
+
+**2 of 170 medicines** narrowed the gap in lung tissue at both levels. They were imatinib and benzydamine.
+
+[Explore the simulation](https://difflabai.github.io/copd-perturb-gan/simulation.html#explore) · [Checks](https://difflabai.github.io/copd-perturb-gan/simulation.html#checks)
+
+## [Osteoporosis](https://difflabai.github.io/osteoporosis-perturb-gan/)
+
+**Can we prevent fractures and keep people mobile?**
+
+**6 of 161 medicines** shifted bone cells toward an earlier stage at both levels.
+
+[Explore the simulation](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html#explore) · [Checks](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html#checks)
+
+## Did ParticleGAN help?
+
+We repeated the simulation using only group averages. Both COPD signals and five of the six bone signals appeared again. **ParticleGAN added one signal, for penicillin V.** Just two of the six bone models agreed on it. [Check the six runs](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html?drug=CHEMBL615&runs=1#explore)
+
+We also chose three medicines per project using ParticleGAN, then three using a simple average. We checked their gene patterns against separate human samples at both concentrations. **ParticleGAN scored zero out of three in every project.** The average found one uncertain match in Alzheimer’s. This test cannot establish patient benefit.
+
+In a separate experiment we tried predicting each drug’s effect on gene activity from its chemical structure. All three projects missed every lab match in their first five picks. [Alzheimer’s picks](https://difflabai.github.io/alz-perturb-gan/simulation.html#shortlist) · [COPD picks](https://difflabai.github.io/copd-perturb-gan/simulation.html#shortlist) · [Osteoporosis picks](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html#shortlist)
+
+## What would we check next?
+
+* **Alzheimer’s** · Do human neurons keep their connections and activity at a concentration that can reach the brain?
+* **COPD** · Can airway cells move mucus more effectively without losing healthy cells?
+* **Osteoporosis** · Does a medicine reduce bone breakdown while allowing new bone to form?
+
+We measured a gap in gene activity between people with and without the disease in the brain and lung studies. For bone, we compared two stages of normal cell development. Each medicine supplied a direction measured in lab cells. We then varied how far to move in that direction. The actual concentrations stayed fixed.
+
+The [earlier JEPA test](https://difflabai.github.io/alz-perturb-gan/jepa.html#how-we-tested-the-models) also favored a simple average. We used the existing ParticleGAN generators for this simulation. We did not use JEPA to predict drug effects.
+
+Read the separate patient comparisons for [daily skills](https://difflabai.github.io/alz-perturb-gan/jepa.html#how-we-checked-the-trial), [flare-ups](https://difflabai.github.io/copd-perturb-gan/flare-ups.html#how-we-counted-flare-ups) and [fractures](https://difflabai.github.io/osteoporosis-perturb-gan/clinical-fractures.html#how-we-counted-fractures).
+
+<!-- earlier reports -->
+
+<details>
+<summary>Patient comparisons · 24 December 2026</summary>
+
+## Previous overview
+
 Our machine learning models simulate gene activity to guide the search. Trials show how patients fared.
 
 ## [Alzheimer’s](https://difflabai.github.io/alz-perturb-gan/)
@@ -38,7 +91,8 @@ We trained 70 ParticleGAN models on Alzheimer’s brain cell data, including 20 
 
 We found no new use for a medicine. These are research priorities. Discuss any treatment change with a clinician.
 
-<!-- earlier reports -->
+</details>
+
 
 [All three studies · 24 December 2026](https://difflabai.github.io/copd-perturb-gan/findings.html)
 

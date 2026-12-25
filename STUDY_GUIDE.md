@@ -1,6 +1,8 @@
 # COPD studies, models and reproduction steps
 
-**Which existing medicines might ease breathing and prevent flare-ups?** To guide our search, we use machine learning models to simulate gene activity in lung cells.
+**Which existing medicines might ease breathing and prevent flare-ups?** Our machine learning models simulate gene activity in lung tissue from former smokers with and without COPD.
+
+[Simulated medicine rankings](https://difflabai.github.io/copd-perturb-gan/simulation.html) · [What changed the decision](research/treatment/simulation/README.md) · [Reproduce both tests](research/treatment/simulation/REPLAY.md)
 
 [Project overview](README.md) · [Treatment studies](research/treatment/NOTES.md) · [Full report](RESEARCH.md)
 

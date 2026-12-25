@@ -1,17 +1,18 @@
 # COPD · Which existing medicines might ease breathing and prevent flare-ups?
 
-To guide our search, we use machine learning models to simulate gene activity in lung cells.
+Our machine learning models simulate gene activity in lung tissue from former smokers with and without COPD.
 
-**About 11 fewer people in 100 needed treatment for a flare-up.** In a one-year trial, people at high risk added azithromycin or placebo to usual care. [How we counted flare-ups](https://difflabai.github.io/copd-perturb-gan/flare-ups.html#how-we-counted-flare-ups)
+**Imatinib and benzydamine narrowed the simulated gap at both concentrations.** We had two usable measurements for 170 of 529 medicines. [Explore the simulation](https://difflabai.github.io/copd-perturb-gan/simulation.html#explore)
 
-| Added to usual care | At least one treated flare-up |
+| Concentration | Moved closer |
 |:--|--:|
-| Azithromycin | 57 in 100 |
-| Placebo | 68 in 100 |
+| Higher | 9 of 170 |
+| Lower | 5 of 170 |
+| Both | 2 of 170 |
 
-**Fewer hospital stays?** Unclear. Risks include hearing changes, heart rhythm problems and antibiotic resistance. [Trial exclusions](https://difflabai.github.io/copd-perturb-gan/flare-ups.html#what-does-the-overall-safety-count-miss)
+Doubling the assumed change in gene activity erased both signals at the same concentrations. [How we checked](https://difflabai.github.io/copd-perturb-gan/simulation.html#checks)
 
-**What’s next?** Compare hospital stays, deaths and side effects on azithromycin and roflumilast.
+**What’s next?** Check whether human airway cells clear mucus better and stay alive.
 
 ## Drug search
 
@@ -5492,6 +5493,57 @@ A favorable statistical comparison for breathing and daily activity in COPD in t
 | Target · compressed tissue | 0 / 4 | 2 |
 | Target · generated tissue | 0 / 4 | 2 |
 | Target · measured tissue | 0 / 4 | 2 |
+
+### Did population simulation identify more lab results for COPD? Blood peak subset
+
+Airway cell growth above the cutoff in both donors at 5 µM. The repeat purchase is a separate check. Retrospective comparison of 46 listed medicines. The first lists used predicted RNA. The diagnostic lists used recorded drug RNA. The exposure subset uses an estimated blood peak. Tissue levels remain unknown. [Source](research/treatment/simulation/PLAN.md) · [Registered lists](research/rounds/2026-12-24-simulation-peak/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| ParticleGAN · predicted RNA | 0 / 3 | 0 |
+| Observed mean · predicted RNA | 0 / 3 | 0 |
+| Observed population · predicted RNA | 0 / 3 | 0 |
+| Projected population · predicted RNA | 0 / 3 | 0 |
+| ParticleGAN mean · predicted RNA | 0 / 3 | 0 |
+| Three neighbors and observed mean · predicted RNA | 0 / 3 | 0 |
+| Opposite step in ParticleGAN · predicted RNA | 0 / 3 | 0 |
+| ParticleGAN · measured RNA | 0 / 3 | 0 |
+| Observed mean · measured RNA | 0 / 3 | 0 |
+| Observed population · measured RNA | 0 / 3 | 0 |
+| Projected population · measured RNA | 0 / 3 | 0 |
+| ParticleGAN mean · measured RNA | 0 / 3 | 0 |
+| Opposite step in ParticleGAN · measured RNA | 0 / 3 | 0 |
+
+### Did population simulation identify more lab results for COPD?
+
+Airway cell growth above the cutoff in both donors at 5 µM. The repeat purchase is a separate check. Retrospective comparison of 304 listed medicines. The first lists used predicted RNA. The diagnostic lists used recorded drug RNA. [Source](research/treatment/simulation/PLAN.md) · [Registered lists](research/rounds/2026-12-24-simulation-screen/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| ParticleGAN · measured RNA | 1 / 5 | 0 |
+| Projected population · measured RNA | 1 / 5 | 0 |
+| ParticleGAN mean · measured RNA | 1 / 5 | 0 |
+| ParticleGAN · predicted RNA | 0 / 5 | 0 |
+| Observed mean · predicted RNA | 0 / 5 | 0 |
+| Observed population · predicted RNA | 0 / 5 | 0 |
+| Projected population · predicted RNA | 0 / 5 | 0 |
+| ParticleGAN mean · predicted RNA | 0 / 5 | 0 |
+| Three neighbors and observed mean · predicted RNA | 0 / 5 | 0 |
+| Opposite step in ParticleGAN · predicted RNA | 0 / 5 | 0 |
+| Observed mean · measured RNA | 0 / 5 | 0 |
+| Observed population · measured RNA | 0 / 5 | 0 |
+| Opposite step in ParticleGAN · measured RNA | 0 / 5 | 0 |
+
+### Did gene activity point the same way at two concentrations for COPD?
+
+Agreement of the two drug responses with each other and with the external tissue reference. Retrospective. Pick three from 170 medicines using only the higher concentration. The other concentration and growth warnings were checked separately. [Source](research/treatment/simulation/LEVEL_PLAN.md) · [Registered lists](research/rounds/2026-12-24-simulation-two-levels/picks.json)
+
+| Ranking method | Passed / picks | Unresolved |
+| --- | ---: | ---: |
+| ParticleGAN | 0 / 3 | 0 |
+| Observed mean | 0 / 3 | 0 |
+| Projected population | 0 / 3 | 0 |
+| Opposite step in ParticleGAN | 0 / 3 | 0 |
 
 <!-- end follow-ups -->
 

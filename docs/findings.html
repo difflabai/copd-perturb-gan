@@ -23,7 +23,7 @@
     <div class="wrap">
       <p class="eyebrow">Treatment research · 24 December 2026</p>
       <h1>Finding existing medicines that might help</h1>
-      <p>Our machine learning models simulate gene activity to guide the search. Trials show how patients fared.</p>
+      <p>Our machine learning models simulate gene activity at two drug concentrations. <strong>All eight signals disappeared when we doubled the assumed change.</strong></p>
     </div>
   </div>
   <div class="wrap">
@@ -31,35 +31,39 @@
       <section id="alzheimers" class="level2">
 <h2><a href="https://difflabai.github.io/alz-perturb-gan/">Alzheimer’s</a></h2>
 <p><strong>Can we protect memory and independence?</strong></p>
-<p>No clear winner for daily skills. After a year, galantamine and donepezil differed by 0.21 points out of 60.</p>
-<p><a href="https://difflabai.github.io/alz-perturb-gan/jepa.html#how-we-checked-the-trial">How we checked the trial</a></p>
+<p><strong>0 of 10 medicines</strong> narrowed the gap in brain cell activity at both levels.</p>
+<p><a href="https://difflabai.github.io/alz-perturb-gan/simulation.html#explore">Explore the simulation</a> · <a href="https://difflabai.github.io/alz-perturb-gan/simulation.html#checks">Checks</a></p>
 </section>
 <section id="copd" class="level2">
 <h2><a href="https://difflabai.github.io/copd-perturb-gan/">COPD</a></h2>
 <p><strong>Can we ease breathing and prevent flare-ups?</strong></p>
-<p>In a high-risk group, 57 in 100 on azithromycin needed flare-up care in a year, versus 68 on placebo.</p>
-<p><a href="https://difflabai.github.io/copd-perturb-gan/flare-ups.html#how-we-counted-flare-ups">How we counted flare-ups</a></p>
+<p><strong>2 of 170 medicines</strong> narrowed the gap in lung tissue at both levels. They were imatinib and benzydamine.</p>
+<p><a href="https://difflabai.github.io/copd-perturb-gan/simulation.html#explore">Explore the simulation</a> · <a href="https://difflabai.github.io/copd-perturb-gan/simulation.html#checks">Checks</a></p>
 </section>
 <section id="osteoporosis" class="level2">
 <h2><a href="https://difflabai.github.io/osteoporosis-perturb-gan/">Osteoporosis</a></h2>
 <p><strong>Can we prevent fractures and keep people mobile?</strong></p>
-<p>In separate trials, 4 to 5 fewer people in 100 had another fracture on alendronate or zoledronic acid than on placebo.</p>
-<p><a href="https://difflabai.github.io/osteoporosis-perturb-gan/clinical-fractures.html#how-we-counted-fractures">How we counted fractures</a></p>
+<p><strong>6 of 161 medicines</strong> shifted bone cells toward an earlier stage at both levels.</p>
+<p><a href="https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html#explore">Explore the simulation</a> · <a href="https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html#checks">Checks</a></p>
 </section>
     </div>
     <div class="follow-up">
-      <section id="did-ai-help" class="level2">
-<h2>Did AI help?</h2>
-<p>We trained 70 ParticleGAN models on Alzheimer’s brain cell data, including 20 with a method called JEPA. A simple average was better at predicting gene activity. We won’t use JEPA to choose medicines on this evidence. <a href="https://difflabai.github.io/alz-perturb-gan/jepa.html#how-we-tested-the-models">How we tested the models</a></p>
+      <section id="did-particlegan-help" class="level2">
+<h2>Did ParticleGAN help?</h2>
+<p>We repeated the simulation using only group averages. Both COPD signals and five of the six bone signals appeared again. <strong>ParticleGAN added one signal, for penicillin V.</strong> Just two of the six bone models agreed on it. <a href="https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html?drug=CHEMBL615&amp;runs=1#explore">Check the six runs</a></p>
+<p>We also chose three medicines per project using ParticleGAN, then three using a simple average. We checked their gene patterns against separate human samples at both concentrations. <strong>ParticleGAN scored zero out of three in every project.</strong> The average found one uncertain match in Alzheimer’s. This test cannot establish patient benefit.</p>
+<p>In a separate experiment we tried predicting each drug’s effect on gene activity from its chemical structure. All three projects missed every lab match in their first five picks. <a href="https://difflabai.github.io/alz-perturb-gan/simulation.html#shortlist">Alzheimer’s picks</a> · <a href="https://difflabai.github.io/copd-perturb-gan/simulation.html#shortlist">COPD picks</a> · <a href="https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html#shortlist">Osteoporosis picks</a></p>
 </section>
 <section id="what-would-we-check-next" class="level2">
 <h2>What would we check next?</h2>
 <ul>
-<li><strong>Alzheimer’s</strong> · Compare <a href="https://difflabai.github.io/alz-perturb-gan/jepa.html#what-could-change-the-treatment-decision">daily skills and side effects at equal cost</a>.</li>
-<li><strong>COPD</strong> · Check <a href="https://difflabai.github.io/copd-perturb-gan/flare-ups.html#what-should-we-compare-next">hospital stays, deaths and harms separately</a>.</li>
-<li><strong>Osteoporosis</strong> · Compare <a href="https://difflabai.github.io/osteoporosis-perturb-gan/clinical-fractures.html#what-could-change-the-choice">who finishes treatment safely, avoids fractures and stays mobile</a>.</li>
+<li><strong>Alzheimer’s</strong> · Do human neurons keep their connections and activity at a concentration that can reach the brain?</li>
+<li><strong>COPD</strong> · Can airway cells move mucus more effectively without losing healthy cells?</li>
+<li><strong>Osteoporosis</strong> · Does a medicine reduce bone breakdown while allowing new bone to form?</li>
 </ul>
-<p>We found no new use for a medicine. These are research priorities. Discuss any treatment change with a clinician.</p>
+<p>We measured a gap in gene activity between people with and without the disease in the brain and lung studies. For bone, we compared two stages of normal cell development. Each medicine supplied a direction measured in lab cells. We then varied how far to move in that direction. The actual concentrations stayed fixed.</p>
+<p>The <a href="https://difflabai.github.io/alz-perturb-gan/jepa.html#how-we-tested-the-models">earlier JEPA test</a> also favored a simple average. We used the existing ParticleGAN generators for this simulation. We did not use JEPA to predict drug effects.</p>
+<p>Read the separate patient comparisons for <a href="https://difflabai.github.io/alz-perturb-gan/jepa.html#how-we-checked-the-trial">daily skills</a>, <a href="https://difflabai.github.io/copd-perturb-gan/flare-ups.html#how-we-counted-flare-ups">flare-ups</a> and <a href="https://difflabai.github.io/osteoporosis-perturb-gan/clinical-fractures.html#how-we-counted-fractures">fractures</a>.</p>
 </section>
     </div>
   </div>

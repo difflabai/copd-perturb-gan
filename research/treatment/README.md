@@ -1,25 +1,47 @@
 # COPD · Which existing medicines might ease breathing and prevent flare-ups?
 
-To guide our search, we use machine learning models to simulate gene activity in lung cells.
+Our machine learning models simulate gene activity in lung tissue from former smokers with and without COPD.
 
-**About 11 fewer people in 100 needed treatment for a flare-up.** In a one-year trial, people at high risk added azithromycin or placebo to usual care. [How we counted flare-ups](https://difflabai.github.io/copd-perturb-gan/flare-ups.html#how-we-counted-flare-ups)
+**Imatinib and benzydamine narrowed the simulated gap at both concentrations.** We had two usable measurements for 170 of 529 medicines. [Explore the simulation](https://difflabai.github.io/copd-perturb-gan/simulation.html#explore)
 
-| Added to usual care | At least one treated flare-up |
+| Concentration | Moved closer |
 |:--|--:|
-| Azithromycin | 57 in 100 |
-| Placebo | 68 in 100 |
+| Higher | 9 of 170 |
+| Lower | 5 of 170 |
+| Both | 2 of 170 |
 
-**Fewer hospital stays?** Unclear. Risks include hearing changes, heart rhythm problems and antibiotic resistance. [Trial exclusions](https://difflabai.github.io/copd-perturb-gan/flare-ups.html#what-does-the-overall-safety-count-miss)
+Doubling the assumed change in gene activity erased both signals at the same concentrations. [How we checked](https://difflabai.github.io/copd-perturb-gan/simulation.html#checks)
 
-**What’s next?** Compare hospital stays, deaths and side effects on azithromycin and roflumilast.
+**What’s next?** Check whether human airway cells clear mucus better and stay alive.
 
 <!-- end overview -->
 
-24 December 2026 · [All three studies](https://difflabai.github.io/copd-perturb-gan/findings.html) · [Full report](https://difflabai.github.io/copd-perturb-gan/) · [Look up a medicine](https://difflabai.github.io/copd-perturb-gan/#medicines) · [Research notes](SHARE.md) · [Study guide](../../STUDY_GUIDE.md)
+24 December 2026 · [Simulation and code](https://difflabai.github.io/copd-perturb-gan/simulation.html) · [All three studies](https://difflabai.github.io/copd-perturb-gan/findings.html) · [Full report](https://difflabai.github.io/copd-perturb-gan/) · [Look up a medicine](https://difflabai.github.io/copd-perturb-gan/#medicines) · [Research notes](SHARE.md) · [Study guide](../../STUDY_GUIDE.md)
 
 <!-- treatment guide -->
 
 ## We found no new use for a medicine.
+
+### Did the model help?
+
+In a separate simulation of 304 medicines, ParticleGAN and a simple average each picked five. Neither list found any of the five medicines that increased airway cell growth in both donors. [Compare the lists](https://difflabai.github.io/copd-perturb-gan/simulation.html#shortlist)
+
+### What changed the ranking?
+
+When we used measured drug responses, metolazone rose from 139th to 4th. It passed the first growth test but failed the repeat. Increased growth alone cannot show easier breathing. [Trace this result](https://difflabai.github.io/copd-perturb-gan/simulation.html#misses)
+
+### What we’d check next
+
+Start with a measured change in airway function. Check whether the simulation predicts it in new donors and beats a simple average before spending more on the model. [Read the decision](simulation/README.md#next-test)
+
+<!-- end treatment guide -->
+
+<details>
+<summary>Earlier drug comparisons and model results</summary>
+
+[Previous comparison in patients](https://difflabai.github.io/copd-perturb-gan/flare-ups.html)
+
+## Earlier clinical plan
 
 ### What we’d check next
 
@@ -32,11 +54,6 @@ A drop in flare-ups can come with other harms. Check hearing and antibiotic resi
 ### Did the model help?
 
 The flare-up counts came from a trial. In a separate test, airflow alone beat **ParticleGAN and Google’s CellGemma** for 8 of 14 medicines. [Check our predictions](current_v17/MOLECULE_FORECAST.md)
-
-<!-- end treatment guide -->
-
-<details>
-<summary>Earlier drug comparisons and model results</summary>
 
 ## We found a benefit our COPD ranking missed.
 
