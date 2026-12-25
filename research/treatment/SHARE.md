@@ -1,50 +1,82 @@
 # Finding existing medicines that might help
 
-Our machine learning models simulate gene activity at two drug concentrations. **All eight signals disappeared when we doubled the assumed change.**
+Our machine learning models simulate gene activity. We used lab readings at two drug concentrations. We counted medicines that narrowed the gap between the simulated groups on average across six runs. We didn’t measure changes in patients.
+
+| Study | Higher | Lower | Both |
+|:--|--:|--:|--:|
+| [Alzheimer’s](#alzheimers) | 1 of 10 | 0 of 10 | 0 of 10 |
+| [COPD](#copd) | 9 of 170 | 5 of 170 | 2 of 170 |
+| [Osteoporosis](#osteoporosis) | 21 of 161 | 18 of 161 | 6 of 161 |
 
 ## [Alzheimer’s](https://difflabai.github.io/alz-perturb-gan/)
 
 **Can we protect memory and independence?**
 
-**0 of 10 medicines** narrowed the gap in brain cell activity at both levels.
+We compared brain cells from people with and without Alzheimer’s. [Pazopanib](https://difflabai.github.io/alz-perturb-gan/simulation.html?drug=CHEMBL477772&runs=1#explore) narrowed the simulated gap by 0.0032% at the higher concentration. At the lower concentration, it widened by 0.0549%.
 
-[Explore the simulation](https://difflabai.github.io/alz-perturb-gan/simulation.html#explore) · [Checks](https://difflabai.github.io/alz-perturb-gan/simulation.html#checks)
+[See the medicines](https://difflabai.github.io/alz-perturb-gan/#results-by-medicine) · [Explore all 10](https://difflabai.github.io/alz-perturb-gan/simulation.html#explore)
 
 ## [COPD](https://difflabai.github.io/copd-perturb-gan/)
 
 **Can we ease breathing and prevent flare-ups?**
 
-**2 of 170 medicines** narrowed the gap in lung tissue at both levels. They were imatinib and benzydamine.
+We compared lung tissue from former smokers with and without COPD. [Imatinib](https://difflabai.github.io/copd-perturb-gan/simulation.html?drug=CHEMBL941&runs=1#explore) moved closer at both concentrations in 4 of 6 runs. [Benzydamine](https://difflabai.github.io/copd-perturb-gan/simulation.html?drug=CHEMBL12610&runs=1#explore) did so in 2 of 6.
 
-[Explore the simulation](https://difflabai.github.io/copd-perturb-gan/simulation.html#explore) · [Checks](https://difflabai.github.io/copd-perturb-gan/simulation.html#checks)
+[See the medicines](https://difflabai.github.io/copd-perturb-gan/#results-by-medicine) · [Explore all 170](https://difflabai.github.io/copd-perturb-gan/simulation.html#explore)
 
 ## [Osteoporosis](https://difflabai.github.io/osteoporosis-perturb-gan/)
 
 **Can we prevent fractures and keep people mobile?**
 
-**6 of 161 medicines** shifted bone cells toward an earlier stage at both levels.
+We compared two stages of normal development in cells that break down bone. [Gemcitabine](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html?drug=CHEMBL888&runs=1#explore) and [pralatrexate](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html?drug=CHEMBL1201746&runs=1#explore) moved closer to the earlier stage in all six runs at both levels. Both raised a cell growth warning.
 
-[Explore the simulation](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html#explore) · [Checks](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html#checks)
+[See the medicines](https://difflabai.github.io/osteoporosis-perturb-gan/#results-by-medicine) · [Explore all 161](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html#explore)
 
-## Did ParticleGAN help?
+## What changed when we varied the simulation?
 
-We repeated the simulation using only group averages. Both COPD signals and five of the six bone signals appeared again. **ParticleGAN added one signal, for penicillin V.** Just two of the six bone models agreed on it. [Check the six runs](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html?drug=CHEMBL615&runs=1#explore)
+Lab tests told us which genes rose or fell. We set the shift to 10% of the distance between the two group averages, then tried 5% and 20%. How many medicines narrowed the gap at both drug concentrations?
 
-We also chose three medicines per project using ParticleGAN, then three using a simple average. We checked their gene patterns against separate human samples at both concentrations. **ParticleGAN scored zero out of three in every project.** The average found one uncertain match in Alzheimer’s. This test cannot establish patient benefit.
+| Study | 5% | 10% | 20% |
+|:--|--:|--:|--:|
+| Alzheimer’s | 0 | 0 | 0 |
+| COPD | 11 | 2 | 0 |
+| Osteoporosis | 11 | 6 | 0 |
 
-In a separate experiment we tried predicting each drug’s effect on gene activity from its chemical structure. All three projects missed every lab match in their first five picks. [Alzheimer’s picks](https://difflabai.github.io/alz-perturb-gan/simulation.html#shortlist) · [COPD picks](https://difflabai.github.io/copd-perturb-gan/simulation.html#shortlist) · [Osteoporosis picks](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html#shortlist)
+We trained twice on each of three overlapping sets of samples. The six runs show how the results vary with training. They cannot give us six independent tests.
+
+## How did the two methods compare?
+
+ParticleGAN simulated groups of cells or tissue samples. We repeated the calculation using only the observed group averages. Here’s how many medicines narrowed the gap at both concentrations with the planned 10% shift.
+
+| Study | ParticleGAN | Averages | In common |
+|:--|--:|--:|--:|
+| Alzheimer’s | 0 | 0 | 0 |
+| COPD | 2 | 8 | 2 |
+| Osteoporosis | 6 | 5 | 5 |
+
+[Penicillin V](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html?drug=CHEMBL615&runs=1#explore) appeared only with ParticleGAN in the bone study. Its simulated gap narrowed at both levels in two of six runs. Both used the same group of samples. In the other four runs, the gap widened at the lower level.
+
+We also checked the first three choices from each method against gene activity in separate human samples. ParticleGAN had 0 of 3 matches in each project. The average had 1 of 3 for Alzheimer’s and 0 of 3 in each other project.
+
+[Brain samples](https://difflabai.github.io/alz-perturb-gan/simulation.html#checks) · [Lung samples](https://difflabai.github.io/copd-perturb-gan/simulation.html#checks) · [Bone cells](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html#checks)
+
+## What did the first drug predictions pick up?
+
+In a separate experiment, we predicted gene changes from chemical structure and chose five medicines for each project. Each list had its own test.
+
+* [Alzheimer’s](https://difflabai.github.io/alz-perturb-gan/simulation.html#shortlist) · None of the five met both the tau and cell energy criteria in lab neurons.
+* [COPD](https://difflabai.github.io/copd-perturb-gan/simulation.html#shortlist) · None of the five increased airway cell growth in both donors.
+* [Osteoporosis](https://difflabai.github.io/osteoporosis-perturb-gan/simulation.html#shortlist) · None of the five appeared on a mouse study’s follow-up list. We lack individual results for the unlisted drugs.
 
 ## What would we check next?
 
-* **Alzheimer’s** · Do human neurons keep their connections and activity at a concentration that can reach the brain?
-* **COPD** · Can airway cells move mucus more effectively without losing healthy cells?
-* **Osteoporosis** · Does a medicine reduce bone breakdown while allowing new bone to form?
+These experiments measured changes in gene patterns and compared them with existing data. They did not measure whether people felt or functioned better.
 
-We measured a gap in gene activity between people with and without the disease in the brain and lung studies. For bone, we compared two stages of normal cell development. Each medicine supplied a direction measured in lab cells. We then varied how far to move in that direction. The actual concentrations stayed fixed.
+* **Alzheimer’s** · Can neurons keep their connections and activity at concentrations that reach the brain?
+* **COPD** · Can airway cells clear mucus more effectively and stay alive?
+* **Osteoporosis** · Can cells reduce bone breakdown while still forming new bone?
 
-The [earlier JEPA test](https://difflabai.github.io/alz-perturb-gan/jepa.html#how-we-tested-the-models) also favored a simple average. We used the existing ParticleGAN generators for this simulation. We did not use JEPA to predict drug effects.
-
-Read the separate patient comparisons for [daily skills](https://difflabai.github.io/alz-perturb-gan/jepa.html#how-we-checked-the-trial), [flare-ups](https://difflabai.github.io/copd-perturb-gan/flare-ups.html#how-we-counted-flare-ups) and [fractures](https://difflabai.github.io/osteoporosis-perturb-gan/clinical-fractures.html#how-we-counted-fractures).
+The [earlier JEPA experiment](https://difflabai.github.io/alz-perturb-gan/jepa.html#how-we-tested-the-models) and the patient comparisons for [daily skills](https://difflabai.github.io/alz-perturb-gan/jepa.html#how-we-checked-the-trial), [flare-ups](https://difflabai.github.io/copd-perturb-gan/flare-ups.html#how-we-counted-flare-ups) and [fractures](https://difflabai.github.io/osteoporosis-perturb-gan/clinical-fractures.html#how-we-counted-fractures) answer separate questions.
 
 <!-- earlier reports -->
 

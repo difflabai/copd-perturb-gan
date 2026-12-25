@@ -9,6 +9,7 @@
 <link rel="stylesheet" href="brand/tokens.css">
 <link rel="stylesheet" href="brand/fonts.css">
 <link rel="stylesheet" href="research.css?v=purpose-24">
+<link rel="stylesheet" href="observations.css">
 </head>
 <body>
 <a class="skip" href="#report-start">Skip to findings</a>
@@ -20,10 +21,10 @@
 </header>
 <main id="report-start">
   <div class="section-bar"><nav class="wrap contents study-links" aria-label="Report sections">
+    <a href="#results-by-medicine">Results</a>
     <a href="simulation.html">Simulation</a>
-    <a href="#treatment-guide">Plan</a>
-    <a href="#clinical-comparisons">Trials</a>
-    <a href="#model-test">Models</a>
+    <a href="#treatment-guide">Checks</a>
+    <a href="#earlier-work">Earlier work</a>
     <a href="#medicines">Drugs</a>
     <a href="#archive">Archive</a>
   </nav></div>
@@ -33,14 +34,14 @@
     <p class="purpose">Our machine learning models simulate gene activity in lung tissue from former smokers with and without COPD.</p>
     <div class="overview-grid">
       <div class="finding">
-        <p><strong>Imatinib and benzydamine narrowed the simulated gap at both concentrations.</strong> We had two usable measurements for 170 of 529 medicines. <a href="simulation.html#explore">Explore the simulation</a></p>
+        <p><strong>170 of 529 medicines</strong> had two lab readings within estimated blood levels. We counted medicines that shifted gene activity toward the pattern seen without COPD. <a href="simulation.html#explained">How it works</a></p>
       </div>
       <div class="comparison-data">
         <table>
 <thead>
 <tr>
 <th style="text-align: left;">Concentration</th>
-<th style="text-align: right;">Moved closer</th>
+<th style="text-align: right;">Closer on average</th>
 </tr>
 </thead>
 <tbody>
@@ -59,16 +60,35 @@
 </tbody>
 </table>
       </div>
-      <div class="interpretation"><p>Doubling the assumed change in gene activity erased both signals at the same concentrations. <a href="simulation.html#checks">How we checked</a></p></div>
+      <div class="interpretation"><p>The gap narrowed at both concentrations in 4 of 6 runs for imatinib and 2 of 6 for benzydamine. <a href="simulation.html?drug=CHEMBL941&amp;runs=1#explore">See imatinib’s runs</a></p></div>
     </div>
-    <div class="forward"><p><strong>What’s next?</strong> Check whether human airway cells clear mucus better and stay alive.</p></div>
+    <div class="forward"><p>We averaged six simulations using drug responses from lung cancer cells. We didn’t measure breathing or flare-ups.</p></div>
   </div>
 </section>
 
-<section class="wrap answer-guide" id="treatment-guide"><h2>We found no new use for a medicine.</h2><div class="answers"><section><h3>Did the model help?</h3><p>In a separate simulation of 304 medicines, ParticleGAN and a simple average each picked five. Neither list found any of the five medicines that increased airway cell growth in both donors. <a href="https://difflabai.github.io/copd-perturb-gan/simulation.html#shortlist">Compare the lists</a></p>
-</section><section><h3>What changed the ranking?</h3><p>When we used measured drug responses, metolazone rose from 139th to 4th. It passed the first growth test but failed the repeat. Increased growth alone cannot show easier breathing. <a href="https://difflabai.github.io/copd-perturb-gan/simulation.html#misses">Trace this result</a></p>
-</section><section><h3>What we’d check next</h3><p>Start with a measured change in airway function. Check whether the simulation predicts it in new donors and beats a simple average before spending more on the model. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/simulation/README.md#next-test">Read the decision</a></p>
+<section class="wrap observations" id="results-by-medicine" aria-labelledby="medicine-observations">
+  <h2 id="medicine-observations">Results by medicine</h2>
+  <p>We chose the first three medicines using only the higher concentration. The remaining rows include every other medicine whose average gap narrowed at both concentrations.</p>
+  <p>The percentages show the average change in the gap between simulated gene patterns. A plus sign means closer and a minus sign means farther apart.</p>
+  <table>
+    <caption>Rank at the higher concentration, before rounding</caption>
+    <thead><tr><th scope="col">Medicine</th><th scope="col">Higher</th><th scope="col">Lower</th><th scope="col">Runs closer at both</th><th scope="col">Cell growth</th></tr></thead>
+    <tbody><tr><th scope="row"><span>1.</span> <a href="simulation.html?drug=CHEMBL866&amp;runs=1#explore">Mycophenolic acid</a></th><td data-label="Higher">+0.0588%</td><td data-label="Lower">−0.1591%</td><td data-label="Runs closer at both">0 of 6<span class="run-marks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td data-label="Cell growth">No warning</td></tr><tr><th scope="row"><span>2.</span> <a href="simulation.html?drug=CHEMBL1422&amp;runs=1#explore">Sitagliptin</a></th><td data-label="Higher">+0.0588%</td><td data-label="Lower">−0.0480%</td><td data-label="Runs closer at both">0 of 6<span class="run-marks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td data-label="Cell growth">Incomplete</td></tr><tr><th scope="row"><span>3.</span> <a href="simulation.html?drug=CHEMBL325041&amp;runs=1#explore">Bortezomib</a></th><td data-label="Higher">+0.0393%</td><td data-label="Lower">−0.1353%</td><td data-label="Runs closer at both">0 of 6<span class="run-marks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td data-label="Cell growth">Warning</td></tr><tr><th scope="row"><span>5.</span> <a href="simulation.html?drug=CHEMBL941&amp;runs=1#explore">Imatinib</a></th><td data-label="Higher">+0.0197%</td><td data-label="Lower">+0.0831%</td><td data-label="Runs closer at both">4 of 6<span class="run-marks" aria-hidden="true"><i class="closer"></i><i class="closer"></i><i class="closer"></i><i class="closer"></i><i></i><i></i></span></td><td data-label="Cell growth">No warning</td></tr><tr><th scope="row"><span>8.</span> <a href="simulation.html?drug=CHEMBL12610&amp;runs=1#explore">Benzydamine</a></th><td data-label="Higher">+0.0027%</td><td data-label="Lower">+0.0230%</td><td data-label="Runs closer at both">2 of 6<span class="run-marks" aria-hidden="true"><i></i><i></i><i class="closer"></i><i class="closer"></i><i></i><i></i></span></td><td data-label="Cell growth">No warning</td></tr></tbody>
+  </table>
+  <p class="run-note">A filled dot means the gap narrowed at both concentrations in that run. Each pair used the same training samples. Select a medicine to see all six runs. The cell growth check cannot establish safety.</p>
+  <div class="assumptions">
+    <h3>What changed with the size of the simulated shift?</h3>
+    <p>Lab measurements told us which genes rose or fell. We kept both concentrations fixed and varied how far the model moved in that direction. At 5% of the distance between the two observed group averages, 11 of 170 medicines moved closer at both levels. At the planned 10% shift, the count was 2. At 20%, it was 0.</p>
+    <p><a href="https://github.com/difflabai/copd-perturb-gan/blob/f8bca6617747a082b96d5683d1002bb2933e9c24/research/treatment/simulation/levels/high/ranks.csv">Original ranking</a> · <a href="simulation.html#explore">Compare all medicines</a> · <a href="simulation.html#checks">View the model checks</a></p>
+  </div>
+</section><section class="wrap answer-guide" id="treatment-guide"><h2>What else we checked</h2><div class="answers"><section><h3>A comparison with group averages</h3><p>When we used group averages, eight medicines moved closer at both concentrations. They included the two we saw in our ParticleGAN simulations. Neither imatinib nor benzydamine met the separate gene pattern check in lung samples. <a href="https://difflabai.github.io/copd-perturb-gan/simulation.html#checks">See both checks</a></p>
+</section><section><h3>A separate test of 304 medicines</h3><p>ParticleGAN’s first five picks missed all five drugs that increased airway cell growth in both donors. Using measured gene responses in place of chemical predictions moved metolazone from 139th to 4th. Its growth result did not repeat. <a href="https://difflabai.github.io/copd-perturb-gan/simulation.html#shortlist">See the first list</a> · <a href="https://difflabai.github.io/copd-perturb-gan/simulation.html#misses">Follow metolazone</a></p>
+</section><section><h3>What’s still open?</h3><p>Would airway cells clear mucus more effectively and stay alive? We would measure both in samples from new donors, then check which way of choosing medicines predicted those results. <a href="https://github.com/difflabai/copd-perturb-gan/blob/main/research/treatment/simulation/README.md#next-test">What we would measure</a></p>
 </section></div></section>
+  <details id="earlier-work" class="wrap more-results earlier-work">
+    <summary>Earlier studies and patient comparisons</summary>
+    <p><a href="#clinical-comparisons">Patient comparisons</a> · <a href="#lab-result">Lab screen</a> · <a href="#model-test">Earlier model tests</a></p>
+
 
 <details class="wrap more-results study-update" id="study-data">
   <summary id="flare-ups">Earlier study · How many people had flare-ups or serious side effects?</summary>
@@ -395,7 +415,7 @@
 </div>
   </div>
 </section>
-  <div class="wrap follow-up">
+    <div class="wrap follow-up">
 
 <section id="next-experiment">
   <h2>Why did we set four drugs aside?</h2>
@@ -582,7 +602,8 @@
 </div>
   </details>
 </section>
-  </div>
+    </div>
+  </details>
 
 <section id="medicines" class="wrap medicines" aria-labelledby="browse-title">
   <h2 id="browse-title">Look up a medicine</h2>
@@ -24481,7 +24502,7 @@
 <footer><div class="wrap">
   <span>Report updated · 24 December 2026</span>
   <a href="https://github.com/difflabai/copd-perturb-gan">Project repository ↗</a>
-  <a href="#simulation">Latest result ↑</a>
+  <a href="#simulation">Back to the study ↑</a>
 </div></footer>
 <script src="medicines.js?v=peaks-17"></script>
 <script>

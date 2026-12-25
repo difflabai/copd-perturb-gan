@@ -2,7 +2,7 @@
 
 Our machine learning models simulate gene activity in lung tissue from former smokers with and without COPD.
 
-**Imatinib and benzydamine narrowed the simulated gap at both concentrations.** We could compare two concentrations for 170 of 529 listed medicines. No medicine cleared the checks we set before scoring.
+**170 of 529 medicines** had two usable lab readings. Imatinib and benzydamine ranked fifth and eighth at the higher concentration. Their average gaps narrowed at both levels. The first three medicines had wider gaps at the lower level.
 
 [Explore every medicine in this test](https://difflabai.github.io/copd-perturb-gan/simulation.html#explore) · [Simulation code](levels.py) · [Reproduce the numbers](REPLAY.md)
 
@@ -75,6 +75,8 @@ The product labels flag [fluid retention with imatinib](https://www.dailymed.nlm
 [Full benchmark](comparison/methods.csv) · [Original test rules](PLAN.md) · [Scoring code](assays.py)
 
 ## Next test
+
+None of the medicines met all the criteria we set for this simulation. The next question needs a measurement of cell function.
 
 Keep the simple average. Require better recovery of a functional measurement such as mucus clearance in viable human airway cells from new donors. Check exposure in lung tissue separately. A clinical claim still needs evidence of easier breathing or fewer flare-ups alongside harms.
 

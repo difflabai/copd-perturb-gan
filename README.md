@@ -2,17 +2,37 @@
 
 Our machine learning models simulate gene activity in lung tissue from former smokers with and without COPD.
 
-**Imatinib and benzydamine narrowed the simulated gap at both concentrations.** We had two usable measurements for 170 of 529 medicines. [Explore the simulation](https://difflabai.github.io/copd-perturb-gan/simulation.html#explore)
+**170 of 529 medicines** had two lab readings within estimated blood levels. We counted medicines that shifted gene activity toward the pattern seen without COPD. [How it works](https://difflabai.github.io/copd-perturb-gan/simulation.html#explained)
 
-| Concentration | Moved closer |
+| Concentration | Closer on average |
 |:--|--:|
 | Higher | 9 of 170 |
 | Lower | 5 of 170 |
 | Both | 2 of 170 |
 
-Doubling the assumed change in gene activity erased both signals at the same concentrations. [How we checked](https://difflabai.github.io/copd-perturb-gan/simulation.html#checks)
+The gap narrowed at both concentrations in 4 of 6 runs for imatinib and 2 of 6 for benzydamine. [See imatinib’s runs](https://difflabai.github.io/copd-perturb-gan/simulation.html?drug=CHEMBL941&runs=1#explore)
 
-**What’s next?** Check whether human airway cells clear mucus better and stay alive.
+We averaged six simulations using drug responses from lung cancer cells. We didn’t measure breathing or flare-ups.
+
+## Results by medicine
+
+We chose the first three medicines using only the higher concentration. The remaining rows include every other medicine whose average gap narrowed at both concentrations.
+
+The percentages show the average change in the gap between simulated gene patterns. A plus sign means closer and a minus sign means farther apart.
+
+| Medicine | Higher | Lower | Runs closer at both | Cell growth |
+|:--|--:|--:|--:|:--|
+| 1. [Mycophenolic acid](https://difflabai.github.io/copd-perturb-gan/simulation.html?drug=CHEMBL866&runs=1#explore) | +0.0588% | −0.1591% | 0 of 6 | No warning |
+| 2. [Sitagliptin](https://difflabai.github.io/copd-perturb-gan/simulation.html?drug=CHEMBL1422&runs=1#explore) | +0.0588% | −0.0480% | 0 of 6 | Incomplete |
+| 3. [Bortezomib](https://difflabai.github.io/copd-perturb-gan/simulation.html?drug=CHEMBL325041&runs=1#explore) | +0.0393% | −0.1353% | 0 of 6 | Warning |
+| 5. [Imatinib](https://difflabai.github.io/copd-perturb-gan/simulation.html?drug=CHEMBL941&runs=1#explore) | +0.0197% | +0.0831% | 4 of 6 | No warning |
+| 8. [Benzydamine](https://difflabai.github.io/copd-perturb-gan/simulation.html?drug=CHEMBL12610&runs=1#explore) | +0.0027% | +0.0230% | 2 of 6 | No warning |
+
+The six runs used overlapping training samples. The cell growth check cannot establish safety.
+
+Lab measurements told us which genes rose or fell. We kept both concentrations fixed and varied how far the model moved in that direction. At 5% of the distance between the two observed group averages, 11 of 170 medicines moved closer at both levels. At the planned 10% shift, the count was 2. At 20%, it was 0.
+
+[Original ranking](https://github.com/difflabai/copd-perturb-gan/blob/f8bca6617747a082b96d5683d1002bb2933e9c24/research/treatment/simulation/levels/high/ranks.csv) · [Compare all medicines](https://difflabai.github.io/copd-perturb-gan/simulation.html#explore) · [View the model checks](https://difflabai.github.io/copd-perturb-gan/simulation.html#checks)
 
 <!-- end overview -->
 
@@ -20,19 +40,19 @@ Doubling the assumed change in gene activity erased both signals at the same con
 
 <!-- treatment guide -->
 
-## We found no new use for a medicine.
+## What else we checked
 
-### Did the model help?
+### A comparison with group averages
 
-In a separate simulation of 304 medicines, ParticleGAN and a simple average each picked five. Neither list found any of the five medicines that increased airway cell growth in both donors. [Compare the lists](https://difflabai.github.io/copd-perturb-gan/simulation.html#shortlist)
+When we used group averages, eight medicines moved closer at both concentrations. They included the two we saw in our ParticleGAN simulations. Neither imatinib nor benzydamine met the separate gene pattern check in lung samples. [See both checks](https://difflabai.github.io/copd-perturb-gan/simulation.html#checks)
 
-### What changed the ranking?
+### A separate test of 304 medicines
 
-When we used measured drug responses, metolazone rose from 139th to 4th. It passed the first growth test but failed the repeat. Increased growth alone cannot show easier breathing. [Trace this result](https://difflabai.github.io/copd-perturb-gan/simulation.html#misses)
+ParticleGAN’s first five picks missed all five drugs that increased airway cell growth in both donors. Using measured gene responses in place of chemical predictions moved metolazone from 139th to 4th. Its growth result did not repeat. [See the first list](https://difflabai.github.io/copd-perturb-gan/simulation.html#shortlist) · [Follow metolazone](https://difflabai.github.io/copd-perturb-gan/simulation.html#misses)
 
-### What we’d check next
+### What’s still open?
 
-Start with a measured change in airway function. Check whether the simulation predicts it in new donors and beats a simple average before spending more on the model. [Read the decision](research/treatment/simulation/README.md#next-test)
+Would airway cells clear mucus more effectively and stay alive? We would measure both in samples from new donors, then check which way of choosing medicines predicted those results. [What we would measure](research/treatment/simulation/README.md#next-test)
 
 <!-- end treatment guide -->
 

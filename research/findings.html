@@ -9,6 +9,7 @@
 <link rel="stylesheet" href="brand/tokens.css">
 <link rel="stylesheet" href="brand/fonts.css">
 <link rel="stylesheet" href="research.css?v=purpose-24">
+<link rel="stylesheet" href="observations.css">
 </head>
 <body>
 <a class="skip" href="#report-start">Skip to findings</a>
@@ -18,26 +19,31 @@
     <nav class="programs" aria-label="Research programs">$nav</nav>
   </div>
 </header>
-<main id="report-start" class="findings">
+<main id="report-start" class="findings study-overview">
   <div class="lead">
-    <div class="wrap">
-      <p class="eyebrow">Treatment research · $date</p>
-      <h1>$title</h1>
-      $intro
+    <div class="wrap program-intro">
+      <div>
+        <p class="eyebrow">Treatment research · $date</p>
+        <h1>$title</h1>
+        $intro
+      </div>
+      <div class="panel-counts">
+        $measurements
+      </div>
     </div>
   </div>
   <div class="wrap">
     <div class="findings-grid">
       $studies
     </div>
-    <div class="follow-up">
+    <div class="follow-up comparison-notes">
       $followup
     </div>
   </div>
 </main>
 <footer><div class="wrap">
   <span>DiffLab · $date</span>
-  <a href="https://github.com/difflabai/alz-perturb-gan/blob/main/research/treatment/available_medicines/README.md">Medicines review</a>
+  <a href="$repo/tree/main/research/treatment/simulation">Simulation code</a>
   <a href="$repo/blob/main/research/treatment/SHARE.md">Earlier results</a>
   <a href="#report-start">Back to top ↑</a>
 </div></footer>
